@@ -70,4 +70,4 @@ The intended single Flutter app belongs under `/app/`. Today Hugo generates `app
 
 Use the build and browser commands in the [README](../README.md). The browser runner owns its server and isolated contexts, records screenshots/results, and closes resources. Local browser evidence does not establish physical-device, screen-reader, Safari, or released-app verification.
 
-The initial design has not been deployed. Cloudflare setup is a later step described in [Deployment](DEPLOYMENT.md); no sibling's service or domain identity should be reused.
+Cloudflare uses a distinct `pathtoscrubs-com` Worker with Static Assets and the `pathtoscrubs.com` custom domain, as described in [Deployment](DEPLOYMENT.md). The Worker redirects HTTP to HTTPS and delegates the original HTTPS request to the assets binding. The authored 404 and path prefixes remain intact. See dated release receipts for actual live publication evidence.

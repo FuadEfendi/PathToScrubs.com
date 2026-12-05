@@ -2,7 +2,7 @@
 
 An initial Hugo/HBStack website for people preparing to apply to nursing programs. The homepage action is **Explore ATI TEAS 7**. HESI A2 and NLN NEX follow as planned offerings, with useful exam overviews and a school-requirements checklist available now.
 
-**This version has no exam banks, learner accounts, payments, configured Analytics, or Flutter app.** The future app route `/app/` is an honest holding page. The initial design has not been deployed; [deployment notes](docs/DEPLOYMENT.md) describe the separate Cloudflare setup needed later.
+**This version has no exam banks, learner accounts, payments, configured Analytics, or Flutter app.** The future app route `/app/` is an honest holding page. [Deployment notes](docs/DEPLOYMENT.md) describe the site's Cloudflare configuration and release verification.
 
 ## Local development
 

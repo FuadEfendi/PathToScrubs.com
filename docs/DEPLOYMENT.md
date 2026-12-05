@@ -1,33 +1,44 @@
-# Deployment status and future Cloudflare setup
+# Cloudflare website deployment
 
-**The initial Path to Scrubs design has not been deployed.** This repository currently contains a static Hugo site only. It has no configured Cloudflare Worker, account binding, domain route, Wrangler dependency, deployment script, or production release receipt. A source commit/push does not establish publication.
+Path to Scrubs uses **Cloudflare Workers Static Assets** with a small HTTPS redirect Worker. `wrangler.jsonc` owns the separate `pathtoscrubs-com` service and the exact `pathtoscrubs.com` custom domain. Workers.dev and preview URLs are disabled. No `www` binding is configured.
 
-The preceding Save Me a Desk release supplies a tested hosting pattern, not a Path to Scrubs deployment. Its account credentials, Worker name, domain bindings, release IDs, and generated output must not be copied as this site's identity.
+The December 5 preflight verified the owner's active `pathtoscrubs.com` zone and found no matching Worker, Pages project, or Worker custom-domain binding. Existing Wrangler OAuth supplies deployment access. Credentials remain in the owner's private Wrangler configuration; never copy them into this repository. DNS-record listing is not available to that credential, so custom-domain provisioning uses the supported Worker operation and live DNS/HTTPS verification.
 
-## Local build
+## Repeatable release
 
-From this repository:
+From this repository, install the pinned dependencies and run the focused checks:
 
 ```sh
 npm ci
+npm test
 npm run build
 ```
 
-The build writes static output to `public/`. Run the browser checks documented in the [README](../README.md), inspect screenshots, and commit/push the task-owned source after validation. These commands do not deploy anything.
+Review relevant website changes through the documented browser runner. Complete source QA, acquire this checkout's short Git claim, commit only task-owned changes on `main`, push normally, verify the remote SHA, and release the Git claim before uploading.
 
-## When Cloudflare deployment is authorized
+```sh
+npm run deploy:site
+```
 
-1. Inspect the owner's current Cloudflare account and the `pathtoscrubs.com` zone. Reconcile any existing site, Worker, domain binding, or DNS records before making changes. Keep credentials private and preserve unrelated services and records.
-2. Create this repository's own hosting configuration with a distinct Worker/service identity and the exact `pathtoscrubs.com` custom domain. Use Workers Static Assets for the Hugo output if the sibling pattern still fits. Explicitly configure any additional hostname rather than assuming `www` exists.
-3. Use the tested HTTP-to-HTTPS redirect and static-asset delegation pattern from Save Me a Desk after review. Preserve path/query strings, authored 404 behavior, and normal directory URLs. The existing `static/_headers` provides intended response headers; verify them in the selected hosting mode.
-4. Pin the necessary deployment tooling, document the new commands and safe serialization, run a dry run and hosting checks, and commit/push the exact source before upload. Do not run a sibling's deployment script from its checkout.
-5. Deploy the validated site, record the returned service/version and domain state, then verify normal DNS, HTTPS, key pages, canonical URLs, fingerprinted assets, raw SVGs, fonts, redirects, and missing-path responses.
-6. Run public browser checks on the real origin, including narrow layouts, keyboard navigation, checklist behavior, no-JavaScript content, math, and the `/app/` holding page. Save durable source/deployment/QA evidence, update this status, and close task-owned browsers and servers.
+The script holds its own `.local-state/website-deploy.lock`, rebuilds `public/` with Hugo, then invokes the pinned Wrangler CLI. It releases that lock on exit. Reconcile an existing lock with its owner before retrying. The deployment uploads `public/` as assets and `worker/index.mjs` as the Worker; it does not publish the repository root, QA scratch, or private state.
 
-Until that work is authorized and completed, no production URL should be reported as live.
+The Worker preserves path/query strings when redirecting HTTP to HTTPS and delegates HTTPS requests to the assets binding. Static Assets uses directory-index URLs and the authored `404.html`. `static/_headers` provides cache and content-type protections; verify the actual responses after release.
+
+## Live verification
+
+Use ordinary DNS and certificate validation against the public domain:
+
+```sh
+node scripts/check-live.mjs --base https://pathtoscrubs.com --build public --output .local-qa/tasks/release/manual/owner/http
+node scripts/check-browser.mjs --base https://pathtoscrubs.com --build public --output .local-qa/tasks/release/manual/owner/browser
+```
+
+Use a registered, task-owned workspace in real release work. The HTTP checker compares exact live/build bytes, canonical URLs, MIME types, local assets/fonts/SVGs, the app holding page, 404, and redirects. The browser runner verifies desktop/mobile layouts, keyboard use, checklist state, enlarged text, no-JavaScript access, and math/diagram rendering. It closes its own contexts and browser; live mode starts no local server.
+
+Record the deployed source SHA, Cloudflare deployment/version and domain binding, DNS/HTTPS results, and browser evidence under `docs/releases/`. Source push alone is not live publication. Keep the exact generated build until readback is complete, then retain durable evidence before cleaning task-owned temporary files.
 
 ## Future Flutter app
 
-The public website and the future single app are intended to share the domain, with Flutter under `/app/`. Hugo currently owns that path with a holding page. A separately authorized application release must replace or exclude the holding output, mount the actual Flutter assets with the correct base path, and verify its routing and service-worker scope.
+The website and future single app share the domain, with Flutter intended under `/app/`. Hugo currently owns that path with a holding page. A separately authorized app release must replace or exclude the holding output, mount actual Flutter assets with the correct base path, and verify routing and service-worker scope.
 
-Website deployment alone must not create an app build, invent exam IDs, redirect to an unrelated Mastery app, enable payments, or claim that practice is available. The source skeleton has no active Analytics measurement ID; any later measurement configuration must use the owner's actual property and the shared Analytics rule.
+Website deployment creates no app build, question bank, exam ID, account collection, payment integration, or Analytics property. The initial public offering remains planned.

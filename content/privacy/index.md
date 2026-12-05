@@ -15,7 +15,7 @@ The getting-started checklist runs in your browser. Its checkmarks are not submi
 
 ## Hosting and external links
 
-The website's hosting service may process ordinary request information, such as an IP address, requested page, and browser information, to deliver and protect the site. External links take you to independent websites with their own privacy practices.
+Cloudflare hosts this website and may process ordinary request information, such as an IP address, requested page, and browser information, to deliver and protect the site. External links take you to independent websites with their own privacy practices.
 
 ## Contact
 
