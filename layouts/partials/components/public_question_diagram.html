@@ -1,0 +1,68 @@
+{{- $asset := .Page.Resources.Get .src -}}
+{{- if not $asset -}}
+  {{- errorf "Missing public question diagram %s on %s" .src .Page.RelPermalink -}}
+{{- else -}}
+  {{- $svg := $asset.Content -}}
+  {{- $hash := sha256 $svg -}}
+  {{- if ne .src (printf "diagrams/question-diagram-%s.svg" $hash) -}}
+    {{- errorf "Public question diagram content hash mismatch on %s" .Page.RelPermalink -}}
+  {{- end -}}
+  {{- if or (not (findRE `data-diagram-style="neutral-white-v1"` $svg)) (findRE `(?i)<[!?]|<\s*(script|style|foreignObject|image|use|a)\b|\s(on[a-z]+|[a-z]+:href|href)\s*=|url\s*\(` $svg) -}}
+    {{- errorf "Unsupported public question SVG on %s" .Page.RelPermalink -}}
+  {{- end -}}
+  {{- $prefix := printf "practice-diagram-%s-%s-%v" (substr (md5 .Page.RelPermalink) 0 8) (substr $hash 0 12) .instance -}}
+  {{- /* Palette changes affect this embed only. The download remains the exact
+        validated SVG copied from the reviewed question's renderer output. */ -}}
+  {{- $svg = replace $svg `id="` (printf `id="%s-` $prefix) -}}
+  {{- $svg = replace $svg "#FFFFFF" "transparent" -}}
+  {{- $svg = replace $svg "#F1F1F1" "var(--mastery-diagram-fill)" -}}
+  {{- /* The neutral renderer uses these fills for sequence participants and notes. */ -}}
+  {{- $svg = replace $svg "#E3E3E3" "var(--mastery-diagram-fill)" -}}
+  {{- $svg = replace $svg "#FAFAFA" "var(--mastery-diagram-fill)" -}}
+  {{- $svg = replace $svg "#181818" "var(--mastery-diagram-stroke)" -}}
+  {{- /* PlantUML package outlines can retain its short black stroke default. */ -}}
+  {{- $svg = replaceRE `(?i)stroke:\s*(#000000|#000|black)\s*;` "stroke:var(--mastery-diagram-stroke);" $svg -}}
+  {{- /* Neutral state/activity markers need the same contrast as their outlines. */ -}}
+  {{- $svg = replaceRE `(?i)(\s(?:fill|stroke)\s*=\s*")#(?:222222|222)(")` `${1}var(--mastery-diagram-stroke)${2}` $svg -}}
+  {{- $svg = replaceRE `(?i)(fill|stroke):\s*#(?:222222|222)\s*;` `${1}:var(--mastery-diagram-stroke);` $svg -}}
+  {{- $svg = replace $svg "#111827" "var(--mastery-diagram-text)" -}}
+  {{- $svg = replace $svg `<svg ` `<svg aria-hidden="true" focusable="false" ` -}}
+  <figure class="mastery-public-question-diagram">
+    <div class="mastery-public-question-diagram__viewport" tabindex="0" role="img" aria-label="{{ .alt }}"{{ with .scrollStart }} data-scroll-start="{{ . }}"{{ end }}>
+      {{- $svg | safeHTML -}}
+    </div>
+    <figcaption>
+      <p class="mastery-public-question-diagram__hint">Scroll sideways if needed. <a href="{{ $asset.RelPermalink }}" target="_blank" rel="noopener">Open full-size diagram<span class="visually-hidden"> in a new tab</span></a></p>
+      <details class="mastery-public-question-diagram__description">
+        <summary>Text description</summary>
+        <p>{{ .alt }}</p>
+      </details>
+    </figcaption>
+  </figure>
+  {{- if not (.Page.Store.Get "public-question-diagram-scroll-init") -}}
+    {{- .Page.Store.Set "public-question-diagram-scroll-init" true -}}
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        document.querySelectorAll('.mastery-public-question-diagram__viewport').forEach(function (viewport) {
+          if (viewport.scrollWidth > viewport.clientWidth) {
+            // A left-to-right conversion can explicitly preserve its first value.
+            if (viewport.dataset.scrollStart === 'start') {
+              viewport.scrollLeft = 0;
+              return;
+            }
+            const labels = viewport.querySelectorAll('svg text');
+            let first = null;
+            labels.forEach(function (label) {
+              const box = label.getBBox();
+              if (!first || box.y < first.y) first = box;
+            });
+            // Show the starting node of a wide flow before the learner scrolls.
+            viewport.scrollLeft = first
+              ? first.x + first.width / 2 - viewport.clientWidth / 2
+              : (viewport.scrollWidth - viewport.clientWidth) / 2;
+          }
+        });
+      });
+    </script>
+  {{- end -}}
+{{- end -}}

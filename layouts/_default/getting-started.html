@@ -1,0 +1,23 @@
+{{ define "main" }}
+<main id="main-content" tabindex="-1">
+  <section class="pts-page-hero"><div class="pts-container"><p class="pts-eyebrow">Getting started</p><h1>{{ .Title }}</h1><p class="pts-lead">You don't need every answer today. These five details will help you choose preparation that fits your program.</p></div></section>
+  <div class="pts-container pts-article-grid">
+    <div><section class="pts-checklist" aria-labelledby="checklist-heading"><h2 id="checklist-heading">Your before-you-study checklist</h2><p>Use your program's current admissions page, or ask its admissions team. Check each item once you have the details.</p>
+      <fieldset data-checklist><legend class="visually-hidden">School requirements to confirm</legend>
+        <label class="pts-check"><input type="checkbox" name="school-check" value="exam"><span><strong>The exact exam and version</strong><span>Confirm the test name for your school, program, and intake. Do not assume another school's requirements apply.</span></span></label>
+        <label class="pts-check"><input type="checkbox" name="school-check" value="subjects"><span><strong>The subjects or modules you need</strong><span>Especially for HESI A2, get the specific required modules. Ask whether any separate assessments are needed.</span></span></label>
+        <label class="pts-check"><input type="checkbox" name="school-check" value="scores"><span><strong>The score and attempt rules</strong><span>Check overall and section minimums, score validity, retake limits, and any waiting period.</span></span></label>
+        <label class="pts-check"><input type="checkbox" name="school-check" value="dates"><span><strong>The testing and application deadlines</strong><span>Allow time for results to reach your school. Check whether its test deadline differs from the application deadline.</span></span></label>
+        <label class="pts-check"><input type="checkbox" name="school-check" value="logistics"><span><strong>The approved testing arrangements</strong><span>Confirm booking, test location or remote options, ID requirements, fees, and how to request accommodations if needed.</span></span></label>
+      </fieldset>
+      <div class="pts-checklist__status"><p data-checklist-progress role="status" aria-live="polite" aria-atomic="true">0 of 5 checked</p><button type="button" class="pts-reset" data-checklist-reset hidden>Reset checklist</button></div><p class="pts-small">For your own planning. Checkmarks stay on this page only and reset when you refresh or leave.</p><noscript><p>The checklist still works without JavaScript; the progress counter and reset button need JavaScript.</p></noscript>
+    </section>
+    <section class="pts-prose pts-next-step"><h2>Then give your plan a realistic starting point</h2><p>List the subjects you need, choose a few study times you can keep, and begin with a topic you want to understand better. Adjust the plan as you learn what needs more attention.</p><p>Our <a href="/exams/">exam overviews</a> explain the subject areas. For dates, score requirements, and admission decisions, use your school's current instructions.</p></section>
+    <section class="pts-study-example" aria-labelledby="example-heading"><p class="pts-eyebrow">A small study habit</p><h2 id="example-heading">Let the units help you.</h2><p>Have 1.25 hours to study? Multiply by 60 minutes per hour. The hours cancel, leaving minutes.</p><div class="pts-equation">\[1.25\,\text{hours}\times\frac{60\,\text{minutes}}{1\,\text{hour}}=75\,\text{minutes}\]</div>
+    {{ partial "components/public_question_diagram.html" (dict "Page" . "src" .Params.study_diagram "alt" "To convert hours to minutes, multiply the number of hours by 60. Example: 1.25 hours multiplied by 60 equals 75 minutes." "instance" "study-units" "scrollStart" "start") }}
+    <p>That gives you three 25-minute blocks before you add any breaks. Writing the units makes it easier to see whether the calculation answers your question.</p><p class="pts-small">An original worked example, not an exam question or a recommended test pace.</p></section>
+    </div>
+    <aside class="pts-exam-aside"><p class="pts-eyebrow">Your school is the source</p><h2>Not sure where to look?</h2><p>Start with the admissions page for your exact nursing program. Look for entrance testing, application requirements, or assessment information.</p><p>If the exam name, module list, or deadline is unclear, ask the admissions team before paying for a test or preparation.</p><hr><h2>Explore the exam routes</h2><ul class="pts-link-list">{{ range site.Data.exams }}<li><a href="{{ .url }}">{{ .title }}</a></li>{{ end }}</ul></aside>
+  </div>
+</main>
+{{ end }}

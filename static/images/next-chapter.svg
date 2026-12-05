@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="560" viewBox="0 0 600 560" fill="none">
+<title>A future in scrubs</title>
+<desc>An original illustration of a teal scrub top and open notebook, joined by a winding study path.</desc>
+<rect x="35" y="24" width="530" height="480" rx="150" fill="#DCECEE"/>
+<path d="M74 177h460M58 224h492M49 271h511M48 318h512M57 365h492M75 412h455M126 70v394M174 42v442M222 29v465M270 24v480M318 24v480M366 24v480M414 34v460M462 53v420M510 91v359" stroke="#C5DCDF" stroke-width="1" opacity=".65"/>
+<circle cx="111" cy="118" r="33" fill="#F5C5B7"/>
+<path d="m95 118 10 10 21-22" stroke="#8D4939" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M119 165c-62 49-41 119 37 126 74 7 129-11 152 42 16 38-8 80 27 110 27 23 84 10 112-25" stroke="#6D9295" stroke-width="2" stroke-dasharray="5 9" stroke-linecap="round"/>
+<g transform="rotate(9 363 199)">
+<path d="m292 83-79 49 38 77 40-22v151h153V187l40 22 38-77-79-49-76 55z" fill="#9EBDB9" transform="translate(5 10)"/>
+<path d="m292 83-79 49 38 77 40-22v151h153V187l40 22 38-77-79-49-76 55z" fill="#287B74" stroke="#165A56" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="m294 84 73 54 73-54-20-5-53 36-53-36z" fill="#174F4D"/>
+<path d="m292 83 75 55 76-55M294 186v141h146V187M221 146l28 56M513 146l-28 56" stroke="#65A49A" stroke-width="2"/>
+<path d="M384 171h39v49q-19 14-39 0z" fill="#246A65" stroke="#71ACA1" stroke-width="2"/>
+<path d="M385 183h37M304 262h47v48h-47zM384 262h47v48h-47z" stroke="#71ACA1" stroke-width="2"/>
+<path d="M314 82v70c0 37 46 37 46 0V129" stroke="#E2EDE4" stroke-width="5" stroke-linecap="round"/>
+<path d="M336 177v27c0 17 29 25 48 9l12-12" stroke="#183E44" stroke-width="5" stroke-linecap="round"/>
+<circle cx="402" cy="198" r="13" fill="#E2EDE4" stroke="#183E44" stroke-width="4"/>
+<circle cx="402" cy="198" r="5" fill="#92B5B0"/>
+</g>
+<g transform="rotate(-9 211 383)">
+<path d="M71 310q65-23 140 5 75-28 140-5v161q-62-20-140 1-76-21-140-1z" fill="#99B0AD" transform="translate(5 7)"/>
+<path d="M70 307q66-22 141 6 75-28 141-6v158q-64-20-141 3-77-23-141-3z" fill="#FFFEF8" stroke="#9CB2AD" stroke-width="2"/>
+<path d="M211 313v155M79 458q60-16 124 3M219 461q66-19 125-3" stroke="#CDDBD2" stroke-width="2"/>
+<path d="M92 341q46-10 96 3" stroke="#9EB5AE" stroke-width="3" stroke-linecap="round"/>
+<path d="M92 365q46-10 96 3M92 383q46-10 96 3M92 401q46-10 96 3M92 419q46-10 96 3" stroke="#DAE3DB" stroke-width="2"/>
+<path d="M234 340q45-10 93-6M234 363q45-10 93-6M234 386q45-10 93-6M234 409q45-10 93-6M234 432q45-10 93-6" stroke="#DAE3DB" stroke-width="2"/>
+<path d="M239 347q31-6 61-4" stroke="#E7B29A" stroke-width="9" stroke-linecap="round" opacity=".55"/>
+<path d="m102 436 6 6 12-13" stroke="#3B7C6E" stroke-width="3" stroke-linecap="round"/>
+<path d="M129 438h43" stroke="#9EB5AE" stroke-width="2"/>
+</g>
+<g transform="rotate(24 430 428)"><rect x="424" y="366" width="13" height="112" rx="3" fill="#D48068"/><rect x="425" y="374" width="4" height="93" fill="#E9AA8C"/><path d="m424 478 6.5 20 6.5-20" fill="#DDBB8D"/><path d="m428 490 2.5 8 2.5-8" fill="#29464D"/><path d="M424 378h13" stroke="#B56753" stroke-width="3"/></g>
+<circle cx="504" cy="390" r="34" fill="#F1DED3" stroke="#CFAB98" stroke-width="2"/>
+<circle cx="504" cy="390" r="24" fill="#B7835E"/><path d="M538 382c25-6 23 28 0 23" stroke="#CFAB98" stroke-width="7"/>
+<path d="M494 365c-7-13 8-19 1-31M510 365c-7-13 8-19 1-31" stroke="#789B9D" stroke-width="2" stroke-linecap="round"/>
+<path d="M470 80v18M461 89h18M88 491v14M81 498h14" stroke="#A87A63" stroke-width="2" stroke-linecap="round"/>
+</svg>

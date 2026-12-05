@@ -1,0 +1,53 @@
+baseURL: https://pathtoscrubs.com/
+title: Path to Scrubs
+languageCode: en-US
+defaultContentLanguage: en
+enableRobotsTXT: true
+disableKinds: [taxonomy, term, RSS]
+enableGitInfo: false
+timeout: 120s
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          block: [['\[', '\]']]
+          inline: [['\(', '\)']]
+  tableOfContents:
+    startLevel: 2
+    endLevel: 2
+module:
+  imports:
+    - path: github.com/hbstack/base
+    - path: github.com/hbstack/bootstrap
+    - path: github.com/hugomods/katex
+    - path: github.com/hugomods/images
+  mounts:
+    - source: assets
+      target: assets
+    - source: node_modules/katex/dist
+      target: assets/mods/katex
+params:
+  description: Find your starting point for nursing entrance prep. Explore ATI TEAS 7, HESI A2, and NLN NEX, and make a plan around your school's requirements.
+  title_separator: '|'
+  title_sections: false
+  hb:
+    color: light
+    sass_transpiler: dartsass
+    styles:
+      primary: '#12645e'
+  hugopress:
+    modules:
+      scrubs:
+        hooks:
+          head-end:
+            cacheable: false
+      katex:
+        hooks:
+          head-end:
+            disable: true
+          body-end:
+            disable: true

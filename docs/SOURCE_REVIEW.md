@@ -1,0 +1,36 @@
+# Entrance exam source review
+
+Verified December 5, 2026 (America/Toronto) for the initial website skeleton. Scope: public editorial overviews and future offering labels only. No bank configuration, question generation, catalog admission, or publication was performed. All three Path to Scrubs offerings remain planned with no available questions.
+
+## ATI TEAS 7
+
+- [Current version page](https://www.atitesting.com/teas/register/ati-teas-version-7-exam): identifies Version 7, released June 3, 2022.
+- [ATI blueprint versions](https://help.atitesting.com/how-many-versions-of-the-ati-teas-are-there/): describes seven released blueprints. No Version 8 announcement or Version 7 final-sitting date was found in checked official material.
+- [Exam structure](https://help.atitesting.com/what-is-on-the-ati-teas-version-7/): 170 total questions, 150 scored and 20 unscored, 209 minutes.
+- [Exam details](https://www.atitesting.com/teas/exam-details): Reading 45 questions/55 minutes; Math 38/57; Science 50/60; English and Language Usage 37/37. Section totals include unscored questions.
+- [Question formats](https://help.atitesting.com/what-type-of-questions-are-on-the-ati-teas-version-7/): multiple choice plus multiple select, fill in the blank, ordered response, and hot spot. This source describes ATI's test, not supported features of the future Path to Scrubs app.
+
+Editorial decision: first planned offering; topic practice and timed sets. No current inventory, pricing, mock count, launch date, or app capability claim. The owner's proposed 300-question initial inventory would not support two nonoverlapping 170-question mocks; that would require at least 340 questions. Neither quantity is advertised as existing inventory.
+
+## HESI Admission Assessment (A2)
+
+- [Elsevier's review guide](https://shop.elsevier.com/books/admission-assessment-exam-review/hesi/978-0-443-11409-0): Math, Reading Comprehension, Vocabulary, Grammar, Biology, Chemistry, Anatomy and Physiology. The sixth edition is listed as current; its edition is not an exam-version identifier.
+- [Current Elsevier assessments](https://www.elsevier.com/products/hesi/hesi-exam-solutions-nursing): continues to list the Admission Assessment among its assessment offerings. No retirement or successor assessment was identified in checked material.
+- [UTHealth Pacesetter requirements](https://nursing.uth.edu/programs/bsn/pacesetter/hesi): school-specific seven-section requirement and same-session rule. Its scores, attempts, administration arrangements, and validity policies are not universal HESI rules.
+
+Editorial decision: second planned offering. Future product pages should expose supported modules and verified per-module question counts before purchase. No current module coverage or counts are claimed.
+
+## NLN Nursing Entrance Exam (NEX)
+
+- [Official technical brief](https://www.nln.org/docs/default-source/assessment-services/nex_technical-brief_2025_v2-final.pdf): document header updated January 26, 2026, despite the 2025 filename. Verbal, Mathematics, Science; 60 minutes each; 145 scored plus 18 unscored pilot questions; four-option multiple-choice format. NEX is the current assessed identity; no later successor or final-sitting date was found in checked official material.
+- [Carroll November 2026 admissions briefing](https://www.carrollcc.edu/wp-content/uploads/STUDENT_Carroll-Community-College-Nursing-Program-Information-Session_Nov-2026.pdf#page=4): page 4 identifies NEX as its accepted entrance exam for the described 2027 cycle. Its on-campus requirement, score threshold, and deadline must remain school-specific examples.
+
+Editorial decision: third planned offering, with its own blueprint. Do not market a TEAS bank as interchangeable with NEX.
+
+## Recheck and evidence limits
+
+These sources were read through the browser research tool. No PDFs or other source documents were downloaded to the repository. The links above identify the inspected originals.
+
+Availability is supported by current provider material; a search finding no successor is not proof that no future change will occur. Recheck provider version/availability and any named school requirements before a bank launch, substantive content refresh, or within 90 days of this review, whichever comes first. Do not inherit another institution's admissions thresholds as product guarantees.
+
+No question submission: 0 phases, 0 questions, 0 replacements, 0 additions.

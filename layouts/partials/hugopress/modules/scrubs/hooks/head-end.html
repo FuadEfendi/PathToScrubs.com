@@ -1,0 +1,20 @@
+{{ if ne .Page.Kind "404" }}
+<link rel="canonical" href="{{ .Page.Permalink }}">
+<meta property="og:title" content="{{ .Page.Title }}">
+<meta property="og:description" content="{{ .Page.Description }}">
+<meta property="og:url" content="{{ .Page.Permalink }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.Title }}">
+{{ else }}<meta name="robots" content="noindex">{{ end }}
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#142e3b">
+{{- $script := resources.Get "js/site.js" | minify | fingerprint -}}
+<script defer src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}"></script>
+{{ if .Page.Params.math }}
+{{- $css := partialCached "katex/assets/css-resource" .Page | minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{- $math := partialCached "katex/assets/js-resource" .Page | fingerprint -}}
+<script defer src="{{ $math.RelPermalink }}" integrity="{{ $math.Data.Integrity }}"></script>
+{{- $init := resources.Get "js/math.js" | minify | fingerprint -}}
+<script defer src="{{ $init.RelPermalink }}" integrity="{{ $init.Data.Integrity }}"></script>
+{{ end }}

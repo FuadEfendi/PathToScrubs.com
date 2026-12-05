@@ -1,0 +1,15 @@
+{
+  "name": "path-to-scrubs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "hugo server --bind 127.0.0.1 --disableFastRender",
+    "build": "hugo --minify --gc",
+    "check:browser": "node scripts/check-browser.mjs"
+  },
+  "devDependencies": {
+    "autoprefixer": "10.4.21",
+    "katex": "0.19.1",
+    "postcss-cli": "11.0.1"
+  }
+}

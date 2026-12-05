@@ -1,0 +1,33 @@
+- key: teas
+  title: ATI TEAS 7
+  full_name: Test of Essential Academic Skills
+  url: /exams/ati-teas-7/
+  status: Planned first
+  short: Four subjects. One focused starting point.
+  description: Build the reading, math, science, and language foundations that nursing school starts with.
+  subjects: [Reading, Math, Science, English and Language Usage]
+  focus: Topic practice and timed sets
+  guidance: Confirm that your program accepts ATI TEAS 7, then check its score and attempt requirements.
+  official: https://help.atitesting.com/what-is-on-the-ati-teas-version-7/
+- key: hesi
+  title: HESI A2
+  full_name: HESI Admission Assessment
+  url: /exams/hesi-a2/
+  status: Planned next
+  short: Start with the modules your school needs.
+  description: Schools select different combinations. Match your preparation to your program's required subjects.
+  subjects: [Math, Reading Comprehension, Vocabulary, Grammar, Biology, Chemistry, Anatomy & Physiology]
+  focus: Clear coverage for each supported module
+  guidance: Get your school's exact module list before choosing any preparation product.
+  official: https://shop.elsevier.com/books/admission-assessment-exam-review/hesi/978-0-443-11409-0
+- key: nex
+  title: NLN NEX
+  full_name: NLN Nursing Entrance Exam
+  url: /exams/nln-nex/
+  status: Planned later
+  short: A distinct exam deserves its own preparation.
+  description: A separate route covering verbal skills, mathematics, and science for programs that require NEX.
+  subjects: [Verbal, Mathematics, Science]
+  focus: Practice built to the NEX blueprint
+  guidance: Check your program's current admissions cycle and confirm it requires NEX.
+  official: https://www.nln.org/docs/default-source/assessment-services/nex_technical-brief_2025_v2-final.pdf

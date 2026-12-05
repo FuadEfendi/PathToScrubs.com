@@ -1,0 +1,10 @@
+/node_modules/
+/public/
+/resources/
+/.hugo_build.lock
+/hugo_stats.json
+/.local-qa/
+/.local-state/
+.DS_Store
+/assets/jsconfig.json
+/.wrangler/

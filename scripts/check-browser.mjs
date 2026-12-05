@@ -1,0 +1,458 @@
+#!/usr/bin/env node
+// Exercise only the public website in isolated, task-owned browser contexts.
+// This runner never opens user browser profiles, sends forms, or creates accounts.
+import assert from 'node:assert/strict';
+import { createServer } from 'node:http';
+import { readFile, realpath, stat, mkdir, writeFile } from 'node:fs/promises';
+import path from 'node:path';
+import { pathToFileURL } from 'node:url';
+
+const options = {};
+const args = process.argv.slice(2);
+for (let index = 0; index < args.length; index += 2) {
+  const key = args[index];
+  if (!['--build', '--output', '--base', '--math'].includes(key) || !args[index + 1] || args[index + 1].startsWith('--')) {
+    throw new Error('Usage: node scripts/check-browser.mjs --build DIRECTORY --output DIRECTORY [--base HTTPS_ORIGIN] [--math required|optional]');
+  }
+  options[key.slice(2)] = args[index + 1];
+}
+assert(options.build && options.output, '--build and --output are required.');
+options.math ??= 'required';
+assert(['required', 'optional'].includes(options.math), '--math must be required or optional.');
+if (options.base) {
+  const url = new URL(options.base);
+  assert(url.protocol === 'https:' && url.pathname === '/' && !url.search && !url.hash && !url.username && !url.password,
+    '--base must be an HTTPS origin without a path, query or credentials.');
+  options.base = url.origin;
+}
+const build = await realpath(path.resolve(options.build));
+assert((await stat(path.join(build, 'index.html'))).isFile(), 'Build Hugo before running browser checks.');
+const output = path.resolve(options.output);
+await mkdir(output, { recursive: true });
+let playwright;
+try { playwright = await import('playwright'); }
+catch (error) {
+  if (error.code !== 'ERR_MODULE_NOT_FOUND') throw error;
+  playwright = await import(pathToFileURL('/opt/homebrew/lib/node_modules/playwright/index.mjs').href);
+}
+
+const mimeTypes = {
+  '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8',
+  '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8',
+  '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png',
+  '.jpg': 'image/jpeg', '.webp': 'image/webp', '.ico': 'image/x-icon',
+  '.woff': 'font/woff', '.woff2': 'font/woff2', '.ttf': 'font/ttf', '.xml': 'application/xml',
+};
+const server = createServer(async (request, response) => {
+  try {
+    if (!['GET', 'HEAD'].includes(request.method)) { response.writeHead(405); response.end(); return; }
+    const url = new URL(request.url, 'http://localhost');
+    let filename = path.resolve(build, `.${decodeURIComponent(url.pathname)}`);
+    if (filename !== build && !filename.startsWith(`${build}${path.sep}`)) { response.writeHead(403); response.end(); return; }
+    const info = await stat(filename);
+    if (info.isDirectory()) {
+      if (!url.pathname.endsWith('/')) {
+        response.writeHead(301, { Location: `${url.pathname}/${url.search}` }); response.end(); return;
+      }
+      filename = path.join(filename, 'index.html');
+    }
+    const resolved = await realpath(filename);
+    if (!resolved.startsWith(`${build}${path.sep}`) || !(await stat(resolved)).isFile()) {
+      response.writeHead(403); response.end(); return;
+    }
+    response.writeHead(200, { 'Content-Type': mimeTypes[path.extname(filename)] ?? 'application/octet-stream', 'Cache-Control': 'no-store' });
+    response.end(request.method === 'HEAD' ? undefined : await readFile(filename));
+  } catch (error) {
+    const missing = ['ENOENT', 'ENOTDIR'].includes(error.code);
+    response.writeHead(missing ? 404 : 500, { 'Content-Type': 'text/html; charset=utf-8' });
+    const body = missing ? await readFile(path.join(build, '404.html')).catch(() => 'Not found') : 'Local QA resource unavailable';
+    response.end(request.method === 'HEAD' ? undefined : body);
+  }
+});
+
+const routes = [
+  ['home', '/'], ['exams', '/exams/'], ['teas', '/exams/ati-teas-7/'],
+  ['hesi', '/exams/hesi-a2/'], ['nex', '/exams/nln-nex/'],
+  ['getting-started', '/getting-started/'], ['about', '/about/'], ['privacy', '/privacy/'], ['app', '/app/'],
+];
+const report = {
+  generatedAt: new Date().toISOString(), build, target: options.base ?? 'local build',
+  browser: 'isolated Playwright Chromium',
+  scope: 'Public website, school-requirements checklist, and future app holding page; no exams or Flutter app released.',
+  checks: [], screenshots: [], errors: [], externalRequests: [], failedRequests: [], httpFailures: [],
+  cleanup: { contextsClosed: 0, browserClosed: false, serverStarted: !options.base, serverClosed: false },
+};
+let browser;
+let baseURL;
+let activePage;
+const contexts = new Set();
+const localLinks = new Set();
+const fonts = new Set();
+
+async function screenshot(page, name) {
+  const file = `${name}.png`;
+  await page.evaluate(() => window.scrollTo({ top: 0, left: 0, behavior: 'instant' }));
+  await page.screenshot({ path: path.join(output, file), fullPage: true, animations: 'disabled' });
+  report.screenshots.push(file);
+}
+async function check(name, action) {
+  process.stdout.write(`Checking ${name}\n`);
+  try {
+    const details = await action();
+    report.checks.push({ name, status: 'pass', ...(details ? { details } : {}) });
+  } catch (error) {
+    report.checks.push({ name, status: 'fail', error: error.message });
+    if (activePage && !activePage.isClosed()) await screenshot(activePage, `failure-${report.checks.length}`).catch(() => {});
+  }
+}
+async function makeContext(width, { javaScriptEnabled = true } = {}) {
+  const context = await browser.newContext({
+    viewport: { width, height: width >= 768 ? 900 : 844 }, deviceScaleFactor: 1,
+    isMobile: width < 768, hasTouch: width < 768, javaScriptEnabled,
+    reducedMotion: 'reduce', colorScheme: 'light',
+  });
+  contexts.add(context);
+  await context.route('**/*', async (route) => {
+    const url = new URL(route.request().url());
+    if (['http:', 'https:'].includes(url.protocol) && url.origin !== baseURL) {
+      report.externalRequests.push({ url: url.href, resourceType: route.request().resourceType() });
+      await route.abort('blockedbyclient');
+    } else await route.continue();
+  });
+  context.on('page', (page) => {
+    page.setDefaultTimeout(options.base ? 15000 : 7000);
+    page.on('pageerror', (error) => report.errors.push({ type: 'pageerror', message: error.message, page: page.url() }));
+    page.on('console', (message) => {
+      if (message.type() === 'error') report.errors.push({ type: 'console', message: message.text() });
+    });
+    page.on('requestfailed', (request) => {
+      const error = request.failure()?.errorText ?? '';
+      if (!error.includes('ERR_ABORTED')) report.failedRequests.push({ url: request.url(), error });
+    });
+    page.on('response', (response) => {
+      if (response.status() >= 400) report.httpFailures.push({ url: response.url(), status: response.status() });
+      if (/\.(?:woff2?|ttf)(?:\?|$)/i.test(response.url())) fonts.add(response.url());
+    });
+  });
+  return context;
+}
+async function closeContext(context) {
+  await context.close(); contexts.delete(context); report.cleanup.contextsClosed += 1;
+}
+async function usePage(width, action, config = {}) {
+  const context = await makeContext(width, config);
+  const page = await context.newPage(); activePage = page;
+  try { return await action(page); }
+  catch (error) { await screenshot(page, `${width}-failure-${report.checks.length + 1}`).catch(() => {}); throw error; }
+  finally { await closeContext(context); activePage = undefined; }
+}
+async function ready(page, route) {
+  const response = await page.goto(new URL(route, baseURL).href, { waitUntil: 'load' });
+  assert(response?.ok(), `${route} did not load successfully`);
+  await page.evaluate(() => document.fonts?.ready);
+}
+async function noOverflow(page, label) {
+  const metrics = await page.evaluate(() => ({
+    viewport: document.documentElement.clientWidth,
+    page: Math.max(document.documentElement.scrollWidth, document.body.scrollWidth),
+  }));
+  assert(metrics.page <= metrics.viewport + 2, `${label}: horizontal page overflow (${metrics.page}px > ${metrics.viewport}px)`);
+}
+async function focused(locator, label) {
+  assert(await locator.evaluate((element) => document.activeElement === element), `${label}: expected keyboard focus`);
+}
+async function activate(locator) { await locator.focus(); await locator.press('Enter'); }
+async function collectLinks(page) {
+  for (const href of await page.locator('a[href]').evaluateAll((links) => links.map((link) => link.href))) {
+    const url = new URL(href);
+    if (url.origin === baseURL) localLinks.add(`${url.pathname}${url.search}${url.hash}`);
+  }
+}
+async function metadata(page, route) {
+  assert.equal(await page.locator('main').count(), 1, `${route}: one main landmark`);
+  assert.equal(await page.locator('h1').count(), 1, `${route}: one page heading`);
+  assert((await page.locator('h1').innerText()).trim().length > 3, `${route}: meaningful heading`);
+  assert((await page.title()).includes('Path to Scrubs'), `${route}: branded document title`);
+  assert.equal(await page.locator('link[rel="canonical"]').getAttribute('href'), `https://pathtoscrubs.com${route}`, `${route}: canonical`);
+  assert((await page.locator('meta[name="description"]').getAttribute('content'))?.trim().length > 20, `${route}: description`);
+  assert.equal(await page.locator('#main-content').count(), 1);
+}
+async function math(page) {
+  const count = await page.locator('.katex').count();
+  if (!count && options.math === 'optional') return { checked: false, reason: 'No math demonstration is present.' };
+  assert(count > 0, 'The study illustration needs rendered equations');
+  assert.equal(await page.locator('.katex-error').count(), 0, 'KaTeX has no error placeholders');
+  assert.equal(await page.locator('.katex .katex-mathml math').count(), count, 'Every equation provides MathML');
+  for (const display of await page.locator('.katex-display:visible').all()) {
+    const metrics = await display.evaluate((element) => ({ width: element.clientWidth, scroll: element.scrollWidth, overflow: getComputedStyle(element).overflowX }));
+    if (metrics.scroll > metrics.width + 2) {
+      assert(['auto', 'scroll'].includes(metrics.overflow), 'Wide math needs contained horizontal scrolling');
+      await page.waitForFunction((element) => element.tabIndex >= 0, await display.elementHandle());
+      await display.focus(); await display.press('ArrowRight');
+      await page.waitForFunction((element) => element.scrollLeft > 0, await display.elementHandle());
+      await display.evaluate((element) => element.scrollTo({ left: 0, behavior: 'instant' }));
+    }
+  }
+  return { checked: true, equations: count };
+}
+
+try {
+  if (options.base) baseURL = options.base;
+  else {
+    await new Promise((resolve, reject) => { server.once('error', reject); server.listen(0, '127.0.0.1', resolve); });
+    baseURL = `http://127.0.0.1:${server.address().port}`;
+  }
+  browser = await playwright.chromium.launch({ headless: true });
+  report.browserVersion = browser.version();
+
+  for (const width of [1280, 768, 390, 320]) await check(`All website routes at ${width}px`, () => usePage(width, async (page) => {
+    for (const [name, route] of routes) {
+      await ready(page, route);
+      await metadata(page, route); await noOverflow(page, `${width}px ${route}`); await collectLinks(page);
+      await screenshot(page, `${width}-${name}`);
+    }
+    return { width, routes: routes.map(([, route]) => route) };
+  }));
+
+  for (const width of [1280, 390]) await check(`Keyboard navigation and FAQ at ${width}px`, () => usePage(width, async (page) => {
+    await ready(page, '/');
+    await page.keyboard.press('Tab');
+    const skip = page.locator('a[href="#main-content"]').first();
+    await focused(skip, 'First-tab skip link');
+    await skip.press('Enter');
+    assert.equal(new URL(page.url()).hash, '#main-content');
+    await page.keyboard.press('Tab');
+    const primary = page.locator('#main-content a[href="/exams/ati-teas-7/"]').first();
+    await focused(primary, 'First content action after skip');
+    await primary.press('Enter'); await page.waitForURL('**/exams/ati-teas-7/');
+    await ready(page, '/');
+    const menu = page.locator('[data-menu-toggle]');
+    let mobileMenuChecked = false;
+    if (await menu.isVisible()) {
+      mobileMenuChecked = true;
+      assert.equal(await menu.getAttribute('aria-expanded'), 'false');
+      await activate(menu);
+      assert.equal(await menu.getAttribute('aria-expanded'), 'true');
+      const links = page.locator('#primary-navigation a');
+      assert(await links.count() > 0);
+      assert(await links.first().isVisible(), 'Expanded menu exposes navigation');
+      await menu.press('Tab'); await focused(links.first(), 'Tab enters expanded menu');
+      await page.keyboard.press('Escape');
+      assert.equal(await menu.getAttribute('aria-expanded'), 'false');
+      await focused(menu, 'Escape returns focus to menu toggle');
+      assert(await links.first().isHidden(), 'Closed mobile menu does not leave hidden links focusable');
+      await activate(menu); await activate(links.first());
+      assert.notEqual(new URL(page.url()).pathname, '/', 'Menu links navigate');
+      await ready(page, '/');
+    }
+    const faq = page.locator('main details').first();
+    assert(await faq.count() > 0, 'Home includes a native FAQ disclosure');
+    const summary = faq.locator('summary');
+    await activate(summary); assert(await faq.evaluate((node) => node.open), 'Enter expands the FAQ');
+    await summary.press('Space'); assert(!(await faq.evaluate((node) => node.open)), 'Space collapses the FAQ');
+    await noOverflow(page, `${width}px keyboard navigation`);
+    return { width, mobileMenuChecked, skipLink: true, mainAction: true, faq: true };
+  }));
+
+  await check('School checklist works with keyboard and resets on refresh', () => usePage(390, async (page) => {
+    await ready(page, '/getting-started/');
+    const boxes = page.locator('[data-checklist] input[type="checkbox"]');
+    const progress = page.locator('[data-checklist-progress]');
+    assert.equal(await boxes.count(), 5, 'Five school-requirement items');
+    assert.match(await progress.innerText(), /\b0\s+of\s+5\b/);
+    for (const box of await boxes.all()) assert(await box.isVisible(), 'Each checklist item is visible');
+    assert(await progress.getAttribute('aria-live') || await progress.getAttribute('role') === 'status', 'Checklist progress is announced');
+    for (let index = 0; index < 5; index += 1) {
+      const box = boxes.nth(index); await box.focus(); await box.press('Space');
+      assert(await box.isChecked(), 'Space checks an item');
+      assert.match(await progress.innerText(), new RegExp(`\\b${index + 1}\\s+of\\s+5\\b`));
+    }
+    await screenshot(page, '390-checklist-complete');
+    await activate(page.locator('[data-checklist-reset]'));
+    assert.equal(await page.locator('[data-checklist] input:checked').count(), 0);
+    assert.match(await progress.innerText(), /\b0\s+of\s+5\b/);
+    await focused(boxes.first(), 'Reset returns focus to first item');
+    await boxes.first().press('Space');
+    await page.reload({ waitUntil: 'load' });
+    assert.equal(await page.locator('[data-checklist] input:checked').count(), 0, 'Checklist state is not retained across refresh');
+    assert.match(await progress.innerText(), /\b0\s+of\s+5\b/);
+    const mathResult = await math(page);
+    await noOverflow(page, '390px checklist and math');
+    return { items: 5, keyboard: true, reset: true, refreshReset: true, math: mathResult };
+  }));
+
+  await check('Worked example and neutral SVG are readable and keyboard-scrollable', () => usePage(390, async (page) => {
+    await ready(page, '/getting-started/');
+    const example = page.locator('.pts-study-example');
+    await math(page);
+    assert.match(await example.innerText(), /75\s*minutes/, 'The worked example exposes its 75-minute result');
+    const figure = example.locator('.mastery-public-question-diagram');
+    assert.equal(await figure.count(), 1, 'The worked example contains one diagram');
+    const viewport = figure.locator('.mastery-public-question-diagram__viewport[role="img"]');
+    const label = await viewport.getAttribute('aria-label');
+    assert(label?.length > 30 && /1\.25.*60.*75 minutes/.test(label), 'Diagram text alternative explains the complete conversion');
+    assert.equal(await viewport.getAttribute('tabindex'), '0', 'The diagram scroll container is keyboard reachable');
+    const svg = viewport.locator('svg[data-diagram-style="neutral-white-v1"]');
+    assert.equal(await svg.count(), 1, 'The embedded SVG retains its neutral renderer contract');
+    assert.equal(await svg.getAttribute('aria-hidden'), 'true', 'Avoid duplicate diagram announcements inside the labeled wrapper');
+    const metrics = await viewport.evaluate((element) => {
+      const svg = element.querySelector('svg');
+      const bounds = svg.getBoundingClientRect();
+      return {
+        width: element.clientWidth, scrollWidth: element.scrollWidth,
+        svgWidth: bounds.width, intrinsicWidth: svg.viewBox.baseVal.width,
+        labels: [...svg.querySelectorAll('text')].map((text) => {
+          const rect = text.getBoundingClientRect();
+          return { text: text.textContent, size: Number.parseFloat(getComputedStyle(text).fontSize),
+            inside: rect.left >= bounds.left - 1 && rect.right <= bounds.right + 1 && rect.top >= bounds.top - 1 && rect.bottom <= bounds.bottom + 1 };
+        }),
+      };
+    });
+    assert(metrics.labels.length > 0 && metrics.labels.every((item) => item.size >= 16 && item.inside), 'Diagram labels remain readable inside the SVG');
+    assert(metrics.svgWidth >= metrics.intrinsicWidth - 1, 'Mobile preserves the intrinsic diagram size');
+    assert(metrics.scrollWidth > metrics.width + 2, 'The wide study diagram scrolls inside its mobile viewport');
+    await viewport.evaluate((element) => element.scrollTo({ left: 0, behavior: 'instant' }));
+    await viewport.focus(); await viewport.press('ArrowRight');
+    await page.waitForFunction((element) => element.scrollLeft > 0, await viewport.elementHandle());
+    await viewport.evaluate((element) => element.scrollTo({ left: 0, behavior: 'instant' }));
+    const details = figure.locator('details');
+    await activate(details.locator('summary')); assert(await details.evaluate((element) => element.open));
+    assert.match(await details.innerText(), /75 minutes/);
+    await noOverflow(page, '390px worked example with diagram');
+    await screenshot(page, '390-worked-example');
+    const href = await figure.locator('a[href$=".svg"]').getAttribute('href');
+    assert(href?.startsWith('/'), 'The full-size SVG is local');
+    const response = await fetch(new URL(href, baseURL));
+    assert.equal(response.status, 200, 'The raw SVG returns HTTP 200');
+    assert.match(response.headers.get('content-type') ?? '', /image\/svg\+xml/);
+    const raw = await response.text();
+    assert.match(raw, /data-diagram-style="neutral-white-v1"/);
+    assert.match(raw, /<title\b[^>]*>[^<]+<\/title>/i, 'The raw SVG has a title');
+    assert(!/<[!?]|<\s*(script|style|foreignObject|image|use|a)\b|\s(on[a-z]+|[a-z]+:href|href)\s*=|url\s*\(/i.test(raw), 'The raw SVG contains no scripts, external references, or dynamic markup');
+    await ready(page, href);
+    // An SVG document has no HTML body; use its viewport instead of an HTML
+    // full-page animation pass, which Chromium can leave pending indefinitely.
+    await page.screenshot({ path: path.join(output, 'worked-example-raw-svg.png'), fullPage: false, timeout: 15000 });
+    report.screenshots.push('worked-example-raw-svg.png');
+    return { mathResult: '75 minutes', rawSVG: href, keyboardScroll: true, metrics };
+  }));
+
+  await check('App status and missing-page responses are honest', () => usePage(1280, async (page) => {
+    await ready(page, '/app/');
+    const content = await page.locator('main').innerText();
+    assert.match(content, /practice app and question banks aren.t available yet/i);
+    assert.match(content, /nothing to purchase today/i);
+    assert.equal(await page.locator('main form, main input[type="email"], main input[type="password"]').count(), 0, 'The holding page collects no account or purchase details');
+    assert.equal(await page.getByRole('button', { name: /buy|purchase|checkout|subscribe|start trial/i }).count(), 0, 'No active checkout button');
+    assert.equal(await page.getByRole('link', { name: /buy now|purchase|checkout|subscribe|start trial/i }).count(), 0, 'No active checkout link');
+    const missingPath = '/qa-this-page-does-not-exist/';
+    const response = await fetch(new URL(missingPath, baseURL));
+    assert.equal(response.status, 404, 'An unknown route must return HTTP 404');
+    const html = await response.text();
+    const missing = await page.evaluate((source) => {
+      const doc = new DOMParser().parseFromString(source, 'text/html');
+      return { robots: doc.querySelector('meta[name="robots"]')?.content ?? '', heading: doc.querySelector('h1')?.textContent ?? '', home: !!doc.querySelector('main a[href="/"]') };
+    }, html);
+    assert.match(missing.robots, /\bnoindex\b/i, 'The 404 page is marked noindex');
+    assert(missing.heading.trim() && missing.home, 'The 404 response contains the authored recovery page');
+    return { appAvailable: false, activeCheckout: false, missingPageStatus: response.status, robots: missing.robots };
+  }));
+
+  await check('Mobile pages support 200% text resize', () => usePage(390, async (page) => {
+    for (const [name, route] of routes) {
+      await ready(page, route);
+      const sizes = await page.evaluate(() => {
+        const root = Number.parseFloat(getComputedStyle(document.documentElement).fontSize);
+        const body = Number.parseFloat(getComputedStyle(document.body).fontSize);
+        document.documentElement.style.fontSize = `${root * 2}px`;
+        document.body.style.fontSize = `${body * 2}px`;
+        return { root, after: Number.parseFloat(getComputedStyle(document.documentElement).fontSize) };
+      });
+      assert(sizes.after >= sizes.root * 1.99, 'Root font size doubled');
+      await noOverflow(page, `390px 200% text ${route}`);
+      for (const table of await page.locator('.table-responsive').all()) {
+        if (await table.evaluate((element) => element.scrollWidth > element.clientWidth + 2)) {
+          await page.waitForFunction((element) => element.tabIndex === 0, await table.elementHandle());
+          await table.focus(); await table.press('ArrowRight');
+          await page.waitForFunction((element) => element.scrollLeft > 0, await table.elementHandle());
+          await table.evaluate((element) => element.scrollTo({ left: 0, behavior: 'instant' }));
+        }
+      }
+      if (route === '/getting-started/') await math(page);
+      if (['home', 'getting-started', 'teas'].includes(name)) await screenshot(page, `390-text-200-${name}`);
+    }
+    return { viewport: 390, textScale: 2, routes: routes.length };
+  }));
+
+  await check('No-JavaScript navigation, checklist and content remain usable', () => usePage(390, async (page) => {
+    await ready(page, '/');
+    const nav = page.locator('#primary-navigation');
+    assert(await nav.isVisible(), 'Navigation stays visible without JavaScript');
+    const links = nav.locator('a');
+    assert(await links.count() > 0);
+    for (const link of await links.all()) assert(await link.isVisible(), 'All navigation links remain visible without JavaScript');
+    const faq = page.locator('main details').first();
+    await activate(faq.locator('summary'));
+    assert(await faq.evaluate((node) => node.open), 'Native FAQ does not require JavaScript');
+    await noOverflow(page, 'No-JavaScript home');
+    await screenshot(page, '390-no-javascript-home');
+    await ready(page, '/getting-started/');
+    const boxes = page.locator('[data-checklist] input[type="checkbox"]');
+    assert.equal(await boxes.count(), 5);
+    for (const box of await boxes.all()) assert(await box.isVisible(), 'Checklist remains readable without JavaScript');
+    await boxes.first().focus(); await boxes.first().press('Space'); assert(await boxes.first().isChecked());
+    await noOverflow(page, 'No-JavaScript checklist');
+    await screenshot(page, '390-no-javascript-checklist');
+    return { visibleNavigation: true, nativeFAQ: true, usableChecklist: true };
+  }, { javaScriptEnabled: false }));
+
+  await check('Every internal link and fragment resolves', () => usePage(1280, async (page) => {
+    const paths = [...localLinks].sort();
+    assert(paths.includes('/exams/') && paths.includes('/getting-started/') && paths.includes('/app/'));
+    const checkedPages = new Map();
+    for (const href of paths) {
+      const url = new URL(href, baseURL);
+      assert.equal(url.origin, baseURL);
+      const resource = `${url.origin}${url.pathname}${url.search}`;
+      if (!checkedPages.has(resource)) {
+        const response = await fetch(resource); assert(response.ok, `Broken internal link: ${href} (${response.status})`);
+        checkedPages.set(resource, response.headers.get('content-type') ?? '');
+      }
+      if (url.hash && checkedPages.get(resource).includes('text/html')) {
+        await ready(page, `${url.pathname}${url.search}`);
+        const id = decodeURIComponent(url.hash.slice(1));
+        assert(await page.evaluate((value) => !!document.getElementById(value) || [...document.getElementsByName(value)].some((node) => node.tagName === 'A'), id), `Missing fragment: ${href}`);
+      }
+    }
+    return { links: paths, pages: checkedPages.size };
+  }));
+
+  await check('Assets stay local with no browser or network errors', async () => {
+    if (options.math === 'required') {
+      assert([...fonts].some((url) => /katex/i.test(url)), 'Rendered equations load local KaTeX fonts');
+    }
+    assert([...fonts].every((url) => new URL(url).origin === baseURL));
+    assert.equal(report.externalRequests.length, 0, 'Unexpected external asset requests');
+    assert.equal(report.errors.length, 0, 'Console or JavaScript errors');
+    assert.equal(report.failedRequests.length, 0, 'Failed resource requests');
+    assert.equal(report.httpFailures.length, 0, 'HTTP resource failures');
+    return { localFontFiles: fonts.size, externalRequests: 0, browserErrors: 0 };
+  });
+} catch (error) {
+  report.checks.push({ name: 'Browser verification setup', status: 'fail', error: error.message });
+} finally {
+  for (const context of contexts) {
+    try { await closeContext(context); } catch (error) { report.errors.push({ type: 'cleanup', message: error.message }); }
+  }
+  if (browser) {
+    try { await browser.close(); report.cleanup.browserClosed = !browser.isConnected(); }
+    catch (error) { report.errors.push({ type: 'cleanup', message: error.message }); }
+  }
+  if (server.listening) { server.closeAllConnections(); await new Promise((resolve) => server.close(resolve)); }
+  report.cleanup.serverClosed = !server.listening;
+  report.status = report.checks.every((item) => item.status === 'pass') && report.errors.length === 0
+    && report.cleanup.browserClosed && report.cleanup.serverClosed ? 'pass' : 'fail';
+  await writeFile(path.join(output, 'browser-review.json'), `${JSON.stringify(report, null, 2)}\n`);
+  process.stdout.write(`Browser review: ${report.status.toUpperCase()} (${path.join(output, 'browser-review.json')})\n`);
+  process.exitCode = report.status === 'pass' ? 0 : 1;
+}

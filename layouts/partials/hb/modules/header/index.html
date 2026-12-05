@@ -1,0 +1,14 @@
+<a class="pts-skip" href="#main-content">Skip to content</a>
+<div class="pts-announcement"><div class="pts-container"><span>A new home for nursing entrance prep</span><a href="/exams/">See what's planned</a></div></div>
+<header class="pts-header">
+  <div class="pts-container pts-header__inner">
+    <a class="pts-brand" href="/" aria-label="Path to Scrubs home">{{ partial "scrubs/brand-mark.html" . }}<span>Path to Scrubs<span class="pts-brand__dot">.</span></span></a>
+    <button class="pts-menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="primary-navigation" hidden><span>Menu</span><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+    <nav id="primary-navigation" aria-label="Main navigation" class="pts-nav">
+      <a href="/exams/" {{ if hasPrefix .Page.RelPermalink "/exams/" }}aria-current="true"{{ end }}>Entrance exams</a>
+      <a href="/getting-started/" {{ if eq .Page.RelPermalink "/getting-started/" }}aria-current="page"{{ end }}>Getting started</a>
+      <a href="/about/" {{ if eq .Page.RelPermalink "/about/" }}aria-current="page"{{ end }}>Our approach</a>
+      <a class="pts-nav__cta" href="/exams/ati-teas-7/">Explore TEAS 7</a>
+    </nav>
+  </div>
+</header>

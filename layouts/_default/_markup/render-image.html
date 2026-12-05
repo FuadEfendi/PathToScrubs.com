@@ -1,0 +1,5 @@
+{{- if and (eq .Title "Practice diagram") (findRE `^diagrams/question-diagram-[a-f0-9]{64}\.svg$` .Destination) -}}
+  {{- partial "components/public_question_diagram.html" (dict "Page" .Page "src" .Destination "alt" (.Text | plainify) "instance" .Ordinal) -}}
+{{- else -}}
+  {{- partial "images/image" (dict "Filename" .Destination "Alt" .Text "Caption" .Title "Page" .Page) -}}
+{{- end -}}

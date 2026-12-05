@@ -1,0 +1,62 @@
+// Only generated, validated public question diagrams use this component.
+.mastery-public-question-diagram {
+    --mastery-diagram-fill: #e7effd;
+    --mastery-diagram-stroke: #3766a8;
+    --mastery-diagram-text: var(--mastery-text, #1e3653);
+    width: fit-content;
+    max-width: 100%;
+    margin: 1rem 0;
+    padding: .75rem;
+    border: 1px solid var(--mastery-border, #cad5e2);
+    border-radius: .75rem;
+    background: transparent;
+
+    &__viewport {
+        max-width: 100%;
+        overflow-x: auto;
+        scrollbar-width: auto;
+
+        // Keep labels at their original readable size; narrow screens scroll
+        // rather than shrinking text together with the diagram.
+        svg {
+            display: block;
+            max-width: none;
+        }
+
+        &:focus-visible {
+            outline: 2px solid var(--mastery-blue, #0f56d9);
+            outline-offset: 2px;
+        }
+    }
+
+    figcaption {
+        margin-top: .75rem;
+        font-size: .875rem;
+        line-height: 1.5;
+        color: var(--mastery-muted, #53657d);
+    }
+
+    &__hint {
+        margin: 0 0 .25rem;
+    }
+
+    &__description {
+        summary {
+            cursor: pointer;
+            min-height: 2.75rem;
+            align-content: center;
+            color: var(--mastery-blue-deep, #0f3f97);
+        }
+
+        p {
+            margin: .5rem 0 0;
+            max-width: 65ch;
+            overflow-wrap: anywhere;
+        }
+    }
+}
+
+[data-bs-theme="dark"] .mastery-public-question-diagram {
+    --mastery-diagram-fill: #24364e;
+    --mastery-diagram-stroke: #8ab7ff;
+}
