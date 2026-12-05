@@ -2,6 +2,8 @@
 
 Path to Scrubs uses **Cloudflare Workers Static Assets** with a small HTTPS redirect Worker. `wrangler.jsonc` owns the separate `pathtoscrubs-com` service and the exact `pathtoscrubs.com` custom domain. Workers.dev and preview URLs are disabled. No `www` binding is configured.
 
+The website is live at **https://pathtoscrubs.com/**. See the [December 5 release receipt](releases/2026-12-05-cloudflare/README.md) for the deployed source, version, and verification results.
+
 The December 5 preflight verified the owner's active `pathtoscrubs.com` zone and found no matching Worker, Pages project, or Worker custom-domain binding. Existing Wrangler OAuth supplies deployment access. Credentials remain in the owner's private Wrangler configuration; never copy them into this repository. DNS-record listing is not available to that credential, so custom-domain provisioning uses the supported Worker operation and live DNS/HTTPS verification.
 
 ## Repeatable release

@@ -1,0 +1,67 @@
+{
+  "result": "live and verified",
+  "url": "https://pathtoscrubs.com/",
+  "deployedSource": "dff9dc11fd3f4498575646dfd8dae05b6e95733b",
+  "sourcePushedBeforeUpload": true,
+  "worker": "pathtoscrubs-com",
+  "deploymentId": "327f4d0a-0505-4638-b8fd-8ecfa0e52a23",
+  "deployedAtUTC": "2026-12-05T21:43:23.59364Z",
+  "deployedAtToronto": "2026-12-05 16:43:23 EST",
+  "versions": [
+    {
+      "version_id": "03a26f5f-ab5b-464f-81a6-427d670bf3c6",
+      "percentage": 100
+    }
+  ],
+  "customDomain": {
+    "id": "29a2a30cfe545e542c03890893b045353e18ced9",
+    "zone_id": "40439da0e42c9dd736426d8607c9b22b",
+    "zone_name": "pathtoscrubs.com",
+    "hostname": "pathtoscrubs.com",
+    "service": "pathtoscrubs-com",
+    "environment": "production",
+    "cert_id": "ad176060-c887-4c8d-8ab9-86b918f04dd9",
+    "previews_enabled": false,
+    "enabled": true
+  },
+  "workersDev": {
+    "enabled": false,
+    "previews_enabled": false
+  },
+  "dns": {
+    "authoritative": "joyce.ns.cloudflare.com",
+    "publicResolver": "1.1.1.1",
+    "answer": "172.64.80.1",
+    "overrideUsed": false
+  },
+  "checks": {
+    "unitTests": 2,
+    "wranglerDryRun": "pass",
+    "liveHttpChecks": 84,
+    "browserSuites": 13,
+    "consoleErrors": 0,
+    "externalAssetRequests": 0,
+    "verifiedWidths": [
+      1280,
+      768,
+      390,
+      320
+    ],
+    "textResizePercent": 200,
+    "physicalDeviceOrScreenReaderTest": false
+  },
+  "cleanup": {
+    "contextsClosed": 12,
+    "browserClosed": true,
+    "serverStarted": false,
+    "serverClosed": true
+  },
+  "scope": {
+    "websiteDeployed": true,
+    "flutterAppDeployed": false,
+    "qbankPhaseSubmitted": false,
+    "questionsSubmitted": 0,
+    "replacements": 0,
+    "additions": 0
+  }
+}

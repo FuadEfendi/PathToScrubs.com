@@ -1,0 +1,186 @@
+
+> deploy:site
+> bash scripts/deploy_site.sh
+
+Start building sites … 
+hugo v0.158.0-f41be7959a44108641f1e081adf5c4be7fc1bb63+extended darwin/arm64 BuildDate=2026-03-16T17:42:04Z VendorInfo=gohugoio
+
+WARN  Dart Sass: DEPRECATED [import]: /Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/hbstack/hb@v0.14.0/assets/hb/scss/index.tmpl.scss:3:8: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [import]: /Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/hbstack/hb@v0.14.0/assets/hb/scss/index.tmpl.scss:6:8: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [import]: /Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/hbstack/hb@v0.14.0/assets/hb/scss/index.tmpl.scss:17:8: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [import]: /Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/hbstack/hb@v0.14.0/assets/hb/scss/index.tmpl.scss:18:8: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [import]: /Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/hbstack/hb@v0.14.0/assets/hb/scss/index.tmpl.scss:19:8: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [global-builtin]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:206:10: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use color.mix instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [global-builtin]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:211:10: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use color.mix instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [global-builtin]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_variables.scss:341:26: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use color.mix instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [global-builtin]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:10:29: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use math.unit instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [global-builtin]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:10:50: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use math.unit instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [color-functions]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:184:9: red() is deprecated. Suggestion:
+
+color.channel($color, "red", $space: rgb)
+
+More info: https://sass-lang.com/d/color-functions
+WARN  Dart Sass: DEPRECATED [color-functions]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:185:9: green() is deprecated. Suggestion:
+
+color.channel($color, "green", $space: rgb)
+
+More info: https://sass-lang.com/d/color-functions
+WARN  Dart Sass: DEPRECATED [color-functions]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:186:9: blue() is deprecated. Suggestion:
+
+color.channel($color, "blue", $space: rgb)
+
+More info: https://sass-lang.com/d/color-functions
+WARN  Dart Sass: DEPRECATED [color-functions]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:36:10: red() is deprecated. Suggestion:
+
+color.channel($color, "red", $space: rgb)
+
+More info: https://sass-lang.com/d/color-functions
+WARN  Dart Sass: DEPRECATED [color-functions]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:36:23: green() is deprecated. Suggestion:
+
+color.channel($color, "green", $space: rgb)
+
+More info: https://sass-lang.com/d/color-functions
+WARN  Dart Sass: 255 repetitive deprecation warnings omitted.
+Run in verbose mode to see all warnings.
+
+                  │ EN 
+──────────────────┼────
+ Pages            │ 12 
+ Paginator pages  │  0 
+ Non-page files   │  1 
+ Static files     │  3 
+ Processed images │  0 
+ Aliases          │  0 
+ Cleaned          │  0 
+
+Total in 875 ms
+
+ ⛅️ wrangler 4.171.0
+────────────────────
+🌀 Building list of assets...
+✨ Read 99 files from the assets directory /Users/fe/Projects/flutter/PathToScrubs.com/public
+🌀 Starting asset upload...
+🌀 Found 84 new or modified static assets to upload. Proceeding with upload...
++ /robots.txt
++ /favicon.svg
++ /getting-started/diagrams/question-diagram-cb37e1ed6e9f656dd82a45ecae6a6774303ff438e358ada0f1d7f1d16723f18e.svg
++ /css/fonts/KaTeX_Size3-Regular.woff2
++ /app/index.html
++ /css/fonts/KaTeX_Size1-Regular.woff2
++ /css/fonts/KaTeX_Size2-Regular.woff
++ /css/fonts/KaTeX_Caligraphic-Regular.woff2
++ /css/fonts/KaTeX_Size3-Regular.ttf
++ /exams/hesi-a2/index.html
++ /css/fonts/KaTeX_Script-Regular.woff2
++ /css/fonts/KaTeX_Size4-Regular.ttf
++ /css/fonts/KaTeX_Fraktur-Bold.woff2
++ /css/fonts/KaTeX_SansSerif-Italic.woff2
++ /css/fonts/KaTeX_SansSerif-Regular.woff
++ /css/fonts/KaTeX_Fraktur-Regular.woff
++ /css/fonts/KaTeX_SansSerif-Italic.woff
++ /js/hb.97e6620140dc7253a0d9696f481ec5943d49b32850d1d0c88ba03b3f68e567e6.js
++ /css/fonts/KaTeX_Script-Regular.ttf
++ /css/fonts/KaTeX_Math-BoldItalic.woff
++ /css/fonts/KaTeX_SansSerif-Regular.ttf
++ /css/fonts/KaTeX_Main-Italic.woff
++ /css/katex.min.5d83b25788f60202e7d48c66963a28fc746a3ccb783b2b3e6b7880932d020d17.css
++ /css/fonts/KaTeX_Typewriter-Regular.ttf
++ /css/fonts/KaTeX_Main-Regular.woff
++ /css/fonts/KaTeX_Main-BoldItalic.ttf
++ /css/fonts/KaTeX_Main-Bold.ttf
++ /css/hb.css.map
++ /js/init.8669f048a0e9a5d47dc657306109ab437da6683ad925fbd6a451aef72542a787.js
++ /sitemap.xml
++ /js/site.min.6d93bc83d2571ed4eb1806df098a287301b8718744fbc427b5730add000362f0.js
++ /404.html
++ /css/fonts/KaTeX_Size4-Regular.woff2
++ /privacy/index.html
++ /about/index.html
++ /css/fonts/KaTeX_Caligraphic-Bold.woff2
++ /css/fonts/KaTeX_Caligraphic-Regular.woff
++ /exams/nln-nex/index.html
++ /index.html
++ /css/fonts/KaTeX_Script-Regular.woff
++ /getting-started/index.html
++ /css/fonts/KaTeX_SansSerif-Bold.woff2
++ /css/fonts/KaTeX_Caligraphic-Regular.ttf
++ /css/fonts/KaTeX_Fraktur-Bold.woff
++ /css/fonts/KaTeX_SansSerif-Bold.woff
++ /css/fonts/KaTeX_Math-BoldItalic.woff2
++ /css/fonts/KaTeX_Main-BoldItalic.woff2
++ /css/fonts/KaTeX_Math-Italic.woff
++ /css/fonts/KaTeX_Fraktur-Regular.ttf
++ /css/fonts/KaTeX_SansSerif-Italic.ttf
++ /css/fonts/KaTeX_Main-Bold.woff2
++ /css/fonts/KaTeX_AMS-Regular.woff2
++ /css/fonts/KaTeX_Math-BoldItalic.ttf
++ /css/fonts/KaTeX_AMS-Regular.woff
++ /css/fonts/KaTeX_Main-Regular.ttf
++ /css/hb.4646669ee411b485ceb2f001ee3253ad3a0fc9a7f8bf66035ff6c984c2966848.css
++ /.build/purgecss.json
++ /js/math.min.225b2628128281904a31cdc7e9f7f243fb9ff158bf5921ba2d3a6651aeacb602.js
++ /images/next-chapter.svg
++ /css/fonts/KaTeX_Size3-Regular.woff
++ /css/fonts/KaTeX_Size2-Regular.woff2
++ /css/fonts/KaTeX_Size4-Regular.woff
++ /css/fonts/KaTeX_Size1-Regular.woff
++ /exams/index.html
++ /css/fonts/KaTeX_Caligraphic-Bold.woff
++ /exams/ati-teas-7/index.html
++ /css/fonts/KaTeX_SansSerif-Regular.woff2
++ /css/fonts/KaTeX_Fraktur-Regular.woff2
++ /css/fonts/KaTeX_Size2-Regular.ttf
++ /css/fonts/KaTeX_Size1-Regular.ttf
++ /css/fonts/KaTeX_Caligraphic-Bold.ttf
++ /css/fonts/KaTeX_Typewriter-Regular.woff2
++ /css/fonts/KaTeX_Typewriter-Regular.woff
++ /css/fonts/KaTeX_Math-Italic.woff2
++ /css/fonts/KaTeX_Main-Italic.woff2
++ /css/fonts/KaTeX_Main-BoldItalic.woff
++ /css/fonts/KaTeX_Fraktur-Bold.ttf
++ /css/fonts/KaTeX_SansSerif-Bold.ttf
++ /css/fonts/KaTeX_Main-Regular.woff2
++ /css/fonts/KaTeX_Main-Bold.woff
++ /css/fonts/KaTeX_Math-Italic.ttf
++ /css/fonts/KaTeX_Main-Italic.ttf
++ /css/fonts/KaTeX_AMS-Regular.ttf
++ /js/katex.3bb9ac93322bf93bc6b72dc761d7845e4501ba8200aa27eb68cb8f650731e93b.js
+Uploaded 28 of 84 assets
+Uploaded 56 of 84 assets
+Uploaded 84 of 84 assets
+✨ Success! Uploaded 84 files (1.38 sec)
+
+Total Upload: 0.34 KiB / gzip: 0.23 KiB
+Your Worker has access to the following bindings:
+Binding            Resource      
+env.ASSETS         Assets        
+
+Uploaded pathtoscrubs-com (3.30 sec)
+Deployed pathtoscrubs-com triggers (1.11 sec)
+  pathtoscrubs.com (custom domain)
+Current Version ID: 03a26f5f-ab5b-464f-81a6-427d670bf3c6
