@@ -1,0 +1,242 @@
+{
+  "checkedAtUtc": "2026-12-06T23:47:27.191030+00:00",
+  "articleSha256": "2dfbf93329369ab1d8eb115f2c3b6f656f90f1d5606007092e2287c4186db556",
+  "priorAcceptedPdfSha256": "ecd15e3b1ef77a6a34a07a46ed5e8a924878ce2d268c57952f973da6cd1951ed",
+  "pdfSha256": "28c4ee5e56fe25cc858e504e6f779ac58cf0988926476248f0f951cde0c885a8",
+  "pages": 39,
+  "bytes": 1519899,
+  "outlineEntries": 52,
+  "allPagesNonempty": true,
+  "textBoundsIssues": [],
+  "changedPages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "pageComparisons": [
+    {
+      "page": 1,
+      "pixelIdenticalToPriorAccepted": false
+    },
+    {
+      "page": 2,
+      "pixelIdenticalToPriorAccepted": false
+    },
+    {
+      "page": 3,
+      "pixelIdenticalToPriorAccepted": false
+    },
+    {
+      "page": 4,
+      "pixelIdenticalToPriorAccepted": false
+    },
+    {
+      "page": 5,
+      "pixelIdenticalToPriorAccepted": false
+    },
+    {
+      "page": 6,
+      "pixelIdenticalToPriorAccepted": false
+    },
+    {
+      "page": 7,
+      "pixelIdenticalToPriorAccepted": false
+    },
+    {
+      "page": 8,
+      "pixelIdenticalToPriorAccepted": false
+    },
+    {
+      "page": 9,
+      "pixelIdenticalToPriorAccepted": false
+    },
+    {
+      "page": 10,
+      "pixelIdenticalToPriorAccepted": false
+    },
+    {
+      "page": 11,
+      "pixelIdenticalToPriorAccepted": false
+    },
+    {
+      "page": 12,
+      "pixelIdenticalToPriorAccepted": false
+    },
+    {
+      "page": 13,
+      "pixelIdenticalToPriorAccepted": false
+    },
+    {
+      "page": 14,
+      "pixelIdenticalToPriorAccepted": false
+    },
+    {
+      "page": 15,
+      "pixelIdenticalToPriorAccepted": true
+    },
+    {
+      "page": 16,
+      "pixelIdenticalToPriorAccepted": true
+    },
+    {
+      "page": 17,
+      "pixelIdenticalToPriorAccepted": true
+    },
+    {
+      "page": 18,
+      "pixelIdenticalToPriorAccepted": true
+    },
+    {
+      "page": 19,
+      "pixelIdenticalToPriorAccepted": true
+    },
+    {
+      "page": 20,
+      "pixelIdenticalToPriorAccepted": true
+    },
+    {
+      "page": 21,
+      "pixelIdenticalToPriorAccepted": true
+    },
+    {
+      "page": 22,
+      "pixelIdenticalToPriorAccepted": true
+    },
+    {
+      "page": 23,
+      "pixelIdenticalToPriorAccepted": true
+    },
+    {
+      "page": 24,
+      "pixelIdenticalToPriorAccepted": true
+    },
+    {
+      "page": 25,
+      "pixelIdenticalToPriorAccepted": true
+    },
+    {
+      "page": 26,
+      "pixelIdenticalToPriorAccepted": true
+    },
+    {
+      "page": 27,
+      "pixelIdenticalToPriorAccepted": true
+    },
+    {
+      "page": 28,
+      "pixelIdenticalToPriorAccepted": true
+    },
+    {
+      "page": 29,
+      "pixelIdenticalToPriorAccepted": true
+    },
+    {
+      "page": 30,
+      "pixelIdenticalToPriorAccepted": true
+    },
+    {
+      "page": 31,
+      "pixelIdenticalToPriorAccepted": true
+    },
+    {
+      "page": 32,
+      "pixelIdenticalToPriorAccepted": true
+    },
+    {
+      "page": 33,
+      "pixelIdenticalToPriorAccepted": true
+    },
+    {
+      "page": 34,
+      "pixelIdenticalToPriorAccepted": true
+    },
+    {
+      "page": 35,
+      "pixelIdenticalToPriorAccepted": true
+    },
+    {
+      "page": 36,
+      "pixelIdenticalToPriorAccepted": true
+    },
+    {
+      "page": 37,
+      "pixelIdenticalToPriorAccepted": true
+    },
+    {
+      "page": 38,
+      "pixelIdenticalToPriorAccepted": true
+    },
+    {
+      "page": 39,
+      "pixelIdenticalToPriorAccepted": true
+    }
+  ],
+  "all23QuestionAnswerMarkers": {
+    "V1": 3,
+    "V2": 3,
+    "V3": 4,
+    "V4": 2,
+    "V5": 4,
+    "M1": 3,
+    "M2": 3,
+    "M3": 3,
+    "M4": 3,
+    "M5": 3,
+    "M6": 2,
+    "M7": 3,
+    "S1": 3,
+    "S2": 2,
+    "S3": 3,
+    "S4": 3,
+    "S5": 2,
+    "S6": 3,
+    "S7": 3,
+    "S8": 3,
+    "S9": 3,
+    "S10": 2,
+    "S11": 3
+  },
+  "all11DetailsSummaries": {
+    "Worked reading example: later attendance versus total use": true,
+    "Worked percentages: changed bases and successive adjustments": true,
+    "Worked ratio example: red and blue objects": true,
+    "Worked data examples: pooled means, rates and an outlier": true,
+    "Worked chromosome count before and after meiosis": true,
+    "Worked inheritance example: genotype and phenotype probabilities": true,
+    "Worked experiment: isolate light from a water confounder": true,
+    "Original Verbal practice: word meaning, rules and inference": true,
+    "Original Mathematics practice: signs, units, bases and data": true,
+    "Original Science practice: mechanisms, routes and prevention": true,
+    "Answer explanations for all 23 original demonstrations": true
+  },
+  "all6NamedSvgLinksInPdf": {
+    "figures/sheet-nex-exam-map-adc20b8b728de105c42fa3ccef2b29664181918361ac5ad6c67946f81d9cfa98.svg": true,
+    "figures/sheet-nex-verbal-3a4322ed62d5bfa9ed3988149b4dbb15cc847bc55703cfa48b912a3f3335b864.svg": true,
+    "figures/sheet-nex-math-0bb0e25625727c596afda64e45cfbcc963135110b04c4604dcffe5132d085d44.svg": true,
+    "figures/sheet-nex-biology-e8ad326de2ff8dafa27170e5285e5bcdc254cf02c5fa0d719d3b1453c2a47144.svg": true,
+    "figures/sheet-nex-anatomy-physiology-91738208b3387048cfd3bccddf5d29bb0d7a788d06ed05fce175899bce853506.svg": true,
+    "figures/sheet-nex-chemistry-health-bbffc79ef315cfed3538515cacf05a4013c2bb3d0d732e5350fcc3188fcec8f9.svg": true
+  },
+  "corePreservation": {
+    "sourceCommit": "14feb957c46512051e302146007bfc15a1627e2e",
+    "previousArticleSha256": "ffbf25ea5a3c8bd4e291f93b82644a71ae241e08f83576eddc652c55b6ce1125",
+    "quickReviewThroughEndByteIdentical": true
+  },
+  "downloadLabels": {
+    "compact": "6 A4 pages, 1.1 MB",
+    "full": "39 pages, 1.5 MB",
+    "accurate": true
+  },
+  "copiedToBundle": true
+}

@@ -9,7 +9,7 @@ math: true
 draft: true
 ---
 
-[Download the full Cheat Sheet PDF](nln-nex-cheat-sheet-full.pdf) (39 pages, 1.5 MB)
+[Download the compact Printable reference sheets PDF](nln-nex-cheat-sheet.pdf) (6 A4 pages, 1.1 MB) · [Download the full Cheat Sheet PDF](nln-nex-cheat-sheet-full.pdf) (39 pages, 1.5 MB)
 
 Dedicated Path to Scrubs NEX question practice is being prepared. The original study demonstrations in this article are separate from a released bank-backed public sample. [Return to the NEX overview](../).
 
@@ -20,6 +20,17 @@ Dedicated Path to Scrubs NEX question practice is being prepared. The original s
 </style>
 
 Use this quick review and reference to prepare for the NLN Nursing Entrance Exam (NEX) by prioritizing the official content areas, practicing the decisions each question type requires, and checking formulas and commonly confused concepts at a glance.
+
+## Printable reference sheets
+
+Use the compact PDF for printing, or open an individual A4 SVG sheet at full size to zoom or print it.
+
+- [Exam map, pacing and scoring (SVG)](figures/sheet-nex-exam-map-adc20b8b728de105c42fa3ccef2b29664181918361ac5ad6c67946f81d9cfa98.svg)
+- [Verbal: word clues and reading evidence (SVG)](figures/sheet-nex-verbal-3a4322ed62d5bfa9ed3988149b4dbb15cc847bc55703cfa48b912a3f3335b864.svg)
+- [Mathematics: formulas, units and models (SVG)](figures/sheet-nex-math-0bb0e25625727c596afda64e45cfbcc963135110b04c4604dcffe5132d085d44.svg)
+- [Biology: cells, inheritance and living systems (SVG)](figures/sheet-nex-biology-e8ad326de2ff8dafa27170e5285e5bcdc254cf02c5fa0d719d3b1453c2a47144.svg)
+- [Anatomy and Physiology: routes and feedback (SVG)](figures/sheet-nex-anatomy-physiology-91738208b3387048cfd3bccddf5d29bb0d7a788d06ed05fce175899bce853506.svg)
+- [Chemistry and Health: concepts and decisions (SVG)](figures/sheet-nex-chemistry-health-bbffc79ef315cfed3538515cacf05a4013c2bb3d0d732e5350fcc3188fcec8f9.svg)
 
 ## Quick Review
 

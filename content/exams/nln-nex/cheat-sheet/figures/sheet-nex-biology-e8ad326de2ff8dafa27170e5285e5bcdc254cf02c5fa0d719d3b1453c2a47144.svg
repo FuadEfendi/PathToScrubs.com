@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="nex-bio-title nex-bio-desc" font-family="Arial, 'Liberation Sans', sans-serif" font-size="14.3" fill="#172e33">
+  <title id="nex-bio-title">NLN NEX Biology: Cells, inheritance and living systems</title>
+  <desc id="nex-bio-desc">Match cellular structures to functions, use solute concentration to predict initial water movement, trace what separates in division, and distinguish evolutionary mechanisms from experimental confounders.</desc>
+  <style>
+    .nxb-cap{font-size:13px;font-weight:700;letter-spacing:1px;fill:#146454}
+    .nxb-h{font-size:21px;font-weight:700}
+    .nxb-b{font-weight:700}
+    .nxb-note{font-size:13.7px;fill:#3a5455}
+  </style>
+  <rect width="794" height="1123" fill="#fff"/>
+  <path d="M34 33V111" stroke="#207664" stroke-width="4"/>
+  <text x="49" y="45" class="nxb-cap">NLN NEX   /   SCIENCE</text>
+  <text x="48" y="85" font-size="41" font-weight="700">Biology</text>
+  <text x="49" y="107">Cells, inheritance, ecology and investigations</text>
+  <text x="760" y="69" font-size="31" font-weight="700" fill="#146454" text-anchor="end">20 / 55</text>
+  <text x="760" y="88" text-anchor="end" class="nxb-cap">SCORED SCIENCE ITEMS</text>
+  <text x="760" y="108" text-anchor="end" class="nxb-note">10 knowledge · 7 application · 3 interpretation</text>
+
+  <text x="34" y="144" class="nxb-h">Cells: match the structure to the job</text>
+  <text x="34" y="167">Prokaryotes lack a membrane-bound nucleus; typical prokaryotic and eukaryotic cells have ribosomes.</text>
+  <rect x="34" y="180" width="726" height="133" rx="5" fill="#f3f7f4"/>
+  <path d="M397 183V310M34 205H760M34 226H760M34 247H760M34 268H760M34 289H760" stroke="#d5e3dc"/>
+  <g font-size="14">
+    <text x="44" y="200"><tspan class="nxb-b">Membrane</tspan><tspan> · selective phospholipid bilayer + proteins</tspan></text>
+    <text x="44" y="221"><tspan class="nxb-b">Nucleus</tspan><tspan> · most DNA; nucleolus builds ribosome parts</tspan></text>
+    <text x="44" y="242"><tspan class="nxb-b">Ribosomes</tspan><tspan> · translate mRNA into polypeptides</tspan></text>
+    <text x="44" y="263"><tspan class="nxb-b">Rough ER</tspan><tspan> · handles secreted and membrane proteins</tspan></text>
+    <text x="44" y="284"><tspan class="nxb-b">Smooth ER</tspan><tspan> · makes lipids; no attached ribosomes</tspan></text>
+    <text x="44" y="305"><tspan class="nxb-b">Golgi</tspan><tspan> · modifies, sorts and packages products</tspan></text>
+
+    <text x="407" y="200"><tspan class="nxb-b">Mitochondria</tspan><tspan> · aerobic respiration in eukaryotes</tspan></text>
+    <text x="407" y="221"><tspan class="nxb-b">Chloroplasts</tspan><tspan> · photosynthesis; not in all plant cells</tspan></text>
+    <text x="407" y="242"><tspan class="nxb-b">Lysosomes</tspan><tspan> · digest and recycle cell material</tspan></text>
+    <text x="407" y="263"><tspan class="nxb-b">Cytoskeleton</tspan><tspan> · shape, movement and cell division</tspan></text>
+    <text x="407" y="284"><tspan class="nxb-b">Plant wall</tspan><tspan> · cellulose support outside the membrane</tspan></text>
+    <text x="407" y="305"><tspan class="nxb-b">Central vacuole</tspan><tspan> · storage and turgor in plants</tspan></text>
+  </g>
+  <rect x="34" y="322" width="726" height="65" rx="5" fill="#e6f1e9"/>
+  <text x="46" y="342"><tspan class="nxb-b">Photosynthesis:</tspan><tspan> CO₂ + H₂O + light → sugars + O₂. Sugar carbon comes from CO₂.</tspan></text>
+  <text x="46" y="360"><tspan class="nxb-b">Aerobic respiration:</tspan><tspan> glucose + O₂ → CO₂ + H₂O; energy to ATP and heat. Plants respire day and night.</tspan></text>
+  <text x="46" y="378">Glycolysis starts in the cytoplasm; later aerobic stages use mitochondria in eukaryotes.</text>
+
+  <text x="34" y="418" class="nxb-h">Predict movement across a membrane</text>
+  <g>
+    <rect x="34" y="432" width="326" height="124" rx="6" fill="#ecf5f5" stroke="#c3d9d7"/>
+    <path d="M197 456V510" fill="none" stroke="#547679" stroke-width="2" stroke-dasharray="4 3"/>
+    <text x="115" y="452" text-anchor="middle" class="nxb-note">Lower effective solute</text>
+    <text x="278" y="452" text-anchor="middle" class="nxb-note">Higher effective solute</text>
+    <g fill="#607278">
+      <circle cx="59" cy="470" r="3.7"/><circle cx="105" cy="499" r="3.7"/><circle cx="159" cy="464" r="3.7"/>
+      <circle cx="218" cy="471" r="3.7"/><circle cx="248" cy="498" r="3.7"/><circle cx="270" cy="462" r="3.7"/>
+      <circle cx="285" cy="500" r="3.7"/><circle cx="312" cy="466" r="3.7"/><circle cx="339" cy="497" r="3.7"/><circle cx="337" cy="475" r="3.7"/>
+    </g>
+    <path d="M88 482H286" stroke="#145f73" stroke-width="3"/>
+    <path d="M286 476L298 482L286 488Z" fill="#145f73"/>
+    <text x="197" y="523" text-anchor="middle" fill="#145f73" class="nxb-b">Initial net H₂O flow</text>
+    <text x="197" y="543" text-anchor="middle" class="nxb-note">Equal pressure; solute cannot cross.</text>
+  </g>
+  <text x="378" y="450"><tspan class="nxb-b">Simple diffusion:</tspan><tspan> down gradient; no ATP input.</tspan></text>
+  <text x="378" y="470"><tspan class="nxb-b">Facilitated:</tspan><tspan> down gradient via protein; still passive.</tspan></text>
+  <text x="378" y="490"><tspan class="nxb-b">Active:</tspan><tspan> can go against gradient; needs energy.</tspan></text>
+  <text x="378" y="510">Endocytosis in / exocytosis out: energy-using vesicles.</text>
+  <text x="378" y="530"><tspan class="nxb-b">Outside hypertonic</tspan><tspan> → water leaves; animal cell shrinks.</tspan></text>
+  <text x="378" y="550"><tspan class="nxb-b">Hypotonic</tspan><tspan> → water enters; animal swells, plant turgid.</tspan></text>
+  <text x="378" y="570"><tspan class="nxb-b">Isotonic</tspan><tspan> → no net flow; water still moves both ways.</tspan></text>
+
+  <path d="M34 585H760" stroke="#bed5cb"/>
+  <text x="34" y="610" class="nxb-h">Copy DNA once. Then track what separates.</text>
+  <text x="34" y="633" class="nxb-cap">CELL DIVISION</text>
+  <text x="406" y="633" class="nxb-cap">GENE EXPRESSION AND INHERITANCE</text>
+  <path d="M394 631V789" stroke="#d0dfd8"/>
+  <text x="34" y="654">
+    <tspan x="34">S phase copies DNA, not chromosome number.</tspan>
+    <tspan x="34" dy="19">Mitosis: P condense → M line up → A sisters split</tspan>
+    <tspan x="34" dy="19">→ T nuclei reform; cytokinesis divides cytoplasm.</tspan>
+    <tspan x="34" dy="19">One division → two diploid cells (from a 2n parent).</tspan>
+    <tspan x="34" dy="19">Meiosis I: homologs split. Meiosis II: sisters split.</tspan>
+    <tspan x="34" dy="19">No S between I and II; typically four haploid products.</tspan>
+    <tspan x="34" dy="19">2n = 12 after S → 6 duplicated per product after I →</tspan>
+    <tspan x="34" dy="19">6 unduplicated after II. Count joined sisters as one.</tspan>
+  </text>
+  <text x="406" y="654">
+    <tspan x="406">Replication: DNA → DNA; base pairs A–T, C–G.</tspan>
+    <tspan x="406" dy="19">Transcription: DNA → RNA (U replaces T).</tspan>
+    <tspan x="406" dy="19">Translation: mRNA → polypeptide (ribosome + tRNA).</tspan>
+    <tspan x="406" dy="19">Genotype: allele combination; phenotype: trait.</tspan>
+    <tspan x="406" dy="19">Aa × Aa → ¼ AA, ½ Aa, ¼ aa (per offspring).</tspan>
+    <tspan x="406" dy="19">Complete dominance: ¾ show the dominant trait.</tspan>
+    <tspan x="406" dy="19">Incomplete: intermediate. Codominance: both show.</tspan>
+    <tspan x="406" dy="19">X-linked: fathers pass X to daughters, not sons.</tspan>
+  </text>
+  <rect x="34" y="799" width="726" height="29" rx="4" fill="#e6f1e9"/>
+  <text x="45" y="818" font-size="13.7"><tspan class="nxb-b">Variation:</tspan><tspan> crossing over in prophase I + independent assortment. Linked genes may not assort independently.</tspan></text>
+
+  <text x="34" y="854" class="nxb-h" font-size="20">Plants, populations and food webs</text>
+  <text x="406" y="854" class="nxb-h" font-size="20">Lab reasoning and microbes</text>
+  <g font-size="14.1">
+    <text x="34" y="875">
+      <tspan x="34">Xylem: water/minerals. Phloem: sugar source → sink.</tspan>
+      <tspan x="34" dy="18">Stomata close → less water loss, less CO₂ entry.</tspan>
+      <tspan x="34" dy="18">Pollination ≠ fertilization. Ovule → seed; ovary → fruit.</tspan>
+      <tspan x="34" dy="18">Selection: heritable advantage → more offspring.</tspan>
+      <tspan x="34" dy="18">Drift = chance; gene flow = alleles move; mutation</tspan>
+      <tspan x="34" dy="18">creates variants. Individuals do not evolve traits.</tspan>
+      <tspan x="34" dy="18">Population: one species; community: populations;</tspan>
+      <tspan x="34" dy="18">ecosystem: community + nonliving conditions.</tspan>
+      <tspan x="34" dy="18" font-size="13">Food → consumer (check key). Energy flows; matter cycles.</tspan>
+      <tspan x="34" dy="18">Mutualism +/+; commensalism +/0; parasitism +/−.</tspan>
+      <tspan x="34" dy="18">Carrying capacity depends on resources and conditions.</tspan>
+      <tspan x="34" dy="18">Domain → kingdom → phylum → class → order →</tspan>
+      <tspan x="34" dy="18">family → genus → species (narrowest).</tspan>
+    </text>
+    <text x="406" y="875">
+      <tspan x="406">Independent = varied; dependent = measured.</tspan>
+      <tspan x="406" dy="18">Keep other factors alike; control group = baseline.</tspan>
+      <tspan x="406" dy="18">Random assignment helps balance groups; random</tspan>
+      <tspan x="406" dy="18">sampling helps represent the population.</tspan>
+      <tspan x="406" dy="18">Light and water both differ? You cannot isolate</tspan>
+      <tspan x="406" dy="18">light’s effect on seedling height (confounding).</tspan>
+      <tspan x="406" dy="18">Accuracy = close to true; precision = repeatable.</tspan>
+      <tspan x="406" dy="18">Ocular × objective: 10× × 40× = 400×. Higher</tspan>
+      <tspan x="406" dy="18">magnification usually means a smaller field of view.</tspan>
+      <tspan x="406" dy="18">Bacteria are cells; viruses require host cells.</tspan>
+      <tspan x="406" dy="18">Antibiotics don’t treat viruses. Fungi are eukaryotes.</tspan>
+      <tspan x="406" dy="18">Cleaning removes soil. Disinfection ≠ sterilization:</tspan>
+      <tspan x="406" dy="18">sterilization eliminates viable microbes, even spores.</tspan>
+    </text>
+  </g>
+</svg>

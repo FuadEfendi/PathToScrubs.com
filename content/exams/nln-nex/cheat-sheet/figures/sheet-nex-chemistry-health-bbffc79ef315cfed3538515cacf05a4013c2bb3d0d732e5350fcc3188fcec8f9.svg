@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="nex-ch-title nex-ch-desc" font-family="Arial, 'Liberation Sans', sans-serif" font-size="14.4" fill="#1c303b">
+  <title id="nex-ch-title">NLN NEX Science: Chemistry and health decisions</title>
+  <desc id="nex-ch-desc">Choose chemistry formulas by the condition held fixed. For health scenarios, distinguish prevention before onset, early detection, and limiting complications, and separate preventive measures from urgent response.</desc>
+  <style>
+    .nxc-cap{font-size:13px;font-weight:700;letter-spacing:.9px;fill:#245781}
+    .nxh-cap{font-size:13px;font-weight:700;letter-spacing:.9px;fill:#385d45}
+    .nxc-h{font-size:19px;font-weight:700}
+    .nxc-b{font-weight:700}
+  </style>
+  <rect width="1123" height="794" fill="#fff"/>
+  <text x="32" y="43" class="nxc-cap">NLN NEX   /   SCIENCE</text>
+  <path d="M32 54H546" stroke="#5881a3" stroke-width="2"/>
+  <path d="M568 54H1091" stroke="#608371" stroke-width="2"/>
+  <path d="M557 69V762" stroke="#d4dedf"/>
+  <text x="32" y="88" font-size="35" font-weight="700">Chemistry</text>
+  <text x="546" y="86" text-anchor="end" class="nxc-cap">5 SCORED</text>
+  <text x="32" y="109">Name the particles, then identify what changes and what stays fixed.</text>
+  <text x="568" y="88" font-size="35" font-weight="700">Health</text>
+  <text x="1091" y="86" text-anchor="end" class="nxh-cap">8 SCORED</text>
+  <text x="568" y="109">Classify prevention by the target condition and the purpose of the action.</text>
+
+  <rect x="32" y="124" width="514" height="132" rx="5" fill="#eaf1f7"/>
+  <text x="44" y="146" class="nxc-h">Count the particles</text>
+  <path d="M200 156V196M371 156V196" stroke="#bccfdf"/>
+  <g text-anchor="middle">
+    <text x="116" y="169" class="nxc-cap">PROTONS</text><text x="285" y="169" class="nxc-cap">NEUTRONS</text><text x="457" y="169" class="nxc-cap">ELECTRONS</text>
+    <text x="116" y="192" font-size="20" font-weight="700">Z</text>
+    <text x="285" y="192" font-size="20" font-weight="700">A − Z</text>
+    <text x="457" y="192" font-size="20" font-weight="700">Z − q</text>
+  </g>
+  <text x="44" y="212">Z = atomic number; A = mass number; q = signed charge.</text>
+  <text x="44" y="230">Z = 17, A = 37, q = −1: 20 neutrons, 18 electrons.</text>
+  <text x="44" y="248">Isotopes differ in neutrons; ions differ in electrons. Atomic mass is weighted.</text>
+
+  <text x="32" y="281" class="nxc-h">Bonding and matter</text>
+  <text x="32" y="303">
+    <tspan x="32">Period = row; group = column (similar main-group valence patterns).</tspan>
+    <tspan x="32" dy="20">Ionic: opposite ions attract. Covalent: atoms share electron pairs.</tspan>
+    <tspan x="32" dy="20">Geometry matters: CO₂ bond dipoles cancel; H₂O is polar.</tspan>
+    <tspan x="32" dy="20">H bonds between water molecules are not their covalent O–H bonds.</tspan>
+    <tspan x="32" dy="20">Element: one atom type. Compound: fixed ratio of bonded elements.</tspan>
+    <tspan x="32" dy="20">Solution: uniform dissolved solute; tincture: alcohol-based solution.</tspan>
+    <tspan x="32" dy="20">Emulsion: droplets of immiscible liquids, not a true solution.</tspan>
+    <tspan x="32" dy="20">A phase change is physical; a chemical change makes new substances.</tspan>
+  </text>
+
+  <text x="32" y="470" class="nxc-h">Gas laws and dilution</text>
+  <text x="32" y="491">Fixed gas amount. Temperature ratios use kelvin: T = C + 273.15.</text>
+  <rect x="32" y="500" width="514" height="88" rx="4" fill="#f2f6fa"/>
+  <path d="M32 524H546M32 545H546M32 566H546M157 500V588M322 500V588" stroke="#d6e0e9"/>
+  <text y="519"><tspan x="44" class="nxc-b">T fixed</tspan><tspan x="171" class="nxc-b">P₁V₁ = P₂V₂</tspan><tspan x="336">V ↓ → P ↑</tspan></text>
+  <text y="540"><tspan x="44" class="nxc-b">P fixed</tspan><tspan x="171" class="nxc-b">V₁/T₁ = V₂/T₂</tspan><tspan x="336">T ↑ → V ↑</tspan></text>
+  <text y="561"><tspan x="44" class="nxc-b">V fixed</tspan><tspan x="171" class="nxc-b">P₁/T₁ = P₂/T₂</tspan><tspan x="336">T ↑ → P ↑</tspan></text>
+  <text y="582"><tspan x="44" class="nxc-b" font-size="13">Dilution: C=conc.</tspan><tspan x="171" class="nxc-b">C₁V₁ = C₂V₂</tspan><tspan x="336">Solute fixed; V₂ is final volume.</tspan></text>
+  <text x="32" y="608">Concentrated: much solute per amount. Saturated: at the solubility limit.</text>
+
+  <text x="32" y="636" class="nxc-h">Reactions, pH and equilibrium</text>
+  <text x="32" y="658">
+    <tspan x="32">Combine: A + B → AB. Decompose: AB → A + B. Replacement: swap.</tspan>
+    <tspan x="32" dy="19">Balance with coefficients, not subscripts. Acid + hydroxide → salt + water.</tspan>
+    <tspan x="32" dy="19">Lower pH → more H⁺. Each unit is tenfold: pH 4 has 100× the H⁺ of pH 6.</tspan>
+    <tspan x="32" dy="19">pH 7 is neutral near room temperature. Buffers resist modest pH shifts.</tspan>
+    <tspan x="32" dy="19">Strength = extent of ionization; concentration = amount per volume.</tspan>
+    <tspan x="32" dy="19">Catalyst lowers activation energy; same equilibrium, reached faster.</tspan>
+    <tspan x="32" dy="19">At equilibrium, forward and reverse rates (not concentrations) match.</tspan>
+  </text>
+
+  <g>
+    <rect x="568" y="124" width="163" height="73" rx="5" fill="#e9f3ec" stroke="#c4d8c9"/>
+    <rect x="746" y="124" width="163" height="73" rx="5" fill="#edf2e6" stroke="#cdd9bf"/>
+    <rect x="924" y="124" width="167" height="73" rx="5" fill="#f4efe3" stroke="#ded3b9"/>
+    <g text-anchor="middle">
+      <text x="649.5" y="146" class="nxh-cap">PRIMARY</text>
+      <text x="827.5" y="146" class="nxh-cap">SECONDARY</text>
+      <text x="1007.5" y="146" class="nxh-cap">TERTIARY</text>
+      <text x="649.5" y="168" class="nxc-b">Prevent onset</text>
+      <text x="827.5" y="168" class="nxc-b">Detect early</text>
+      <text x="1007.5" y="168" class="nxc-b">Limit complications</text>
+      <text x="649.5" y="187">Vaccination</text>
+      <text x="827.5" y="187">Asymptomatic screen</text>
+      <text x="1007.5" y="187">Stroke rehab</text>
+    </g>
+  </g>
+  <text x="568" y="219">Same BP cuff: screen for unknown hypertension vs manage known disease.</text>
+  <text x="568" y="239">Screen ≠ diagnosis. False + flags someone without it; false − misses it.</text>
+
+  <text x="568" y="266" class="nxc-h">Immunity: where protection comes from</text>
+  <text x="568" y="288"><tspan class="nxc-b">Active:</tspan><tspan> own response (e.g., vaccine); takes time, can create memory.</tspan></text>
+  <text x="568" y="307"><tspan class="nxc-b">Passive:</tspan><tspan> transferred antibodies; quick, temporary, no recipient memory.</tspan></text>
+  <text x="568" y="326"><tspan class="nxc-b">Community:</tspan><tspan> less spread when enough are protected; not a guarantee.</tspan></text>
+
+  <text x="568" y="352" class="nxc-h">Health in context</text>
+  <text x="568" y="374">
+    <tspan x="568">Dimensions: physical (sleep/fitness); mental (thinking/attention);</tspan>
+    <tspan x="568" dy="18">emotional (feelings/coping); social (support); spiritual (meaning/values).</tspan>
+    <tspan x="568" dy="18">Individual = one person; community = shared conditions; population =</tspan>
+    <tspan x="568" dy="18">a defined group (often compared by rates). Match the stem’s target.</tspan>
+    <tspan x="568" dy="18">Inequity: an avoidable, unfair difference. Safe routes address a barrier</tspan>
+    <tspan x="568" dy="18">that reminders don’t. Compare rates, not counts; check confounders.</tspan>
+    <tspan x="568" dy="20">Protein aids repair; carbs supply fuel; fats aid absorption of some vitamins.</tspan>
+    <tspan x="568" dy="18">Iron → hemoglobin; calcium + vitamin D → bone. Sleep aids recovery.</tspan>
+  </text>
+
+  <rect x="568" y="519" width="523" height="246" rx="6" fill="#f2f5ef"/>
+  <text x="580" y="543" class="nxc-h">Safety: prevention vs urgent action</text>
+  <text x="580" y="563"><tspan class="nxc-b">Food:</tspan><tspan> clean, separate, cook, chill. Thermometer: poultry 165°F;</tspan></text>
+  <text x="580" y="581">refrigerator ≤40°F. Refrigeration slows growth; it does not sterilize.</text>
+  <text x="580" y="602"><tspan class="nxc-b">Home:</tspan><tspan> smoke and CO alarms differ; clear trip hazards. Secure medicines</tspan></text>
+  <text x="580" y="620">and cleaners in their original containers. Do not mix cleaning products.</text>
+  <path d="M580 629H1079" stroke="#cad8c9"/>
+  <text x="580" y="649"><tspan class="nxc-b">Emergency (U.S.):</tspan><tspan> check scene safety; call 911 and follow the dispatcher.</tspan></text>
+  <text x="580" y="667">Unresponsive and not breathing normally (even if gasping): start CPR</text>
+  <text x="580" y="685">right away; have someone bring an AED if available. Follow its prompts.</text>
+  <text x="580" y="703">Heavy bleeding: get help and use direct pressure if safe. Minor thermal</text>
+  <text x="580" y="721">burn: cool running water, not ice. Poisoning: don’t induce vomiting.</text>
+  <text x="580" y="739"><tspan class="nxc-b">Poison Help: 1-800-222-1222;</tspan><tspan> 911 for collapse or trouble breathing.</tspan></text>
+  <text x="580" y="757" font-size="13" fill="#3f5547">Recognition priorities only; not a substitute for first-aid training.</text>
+</svg>

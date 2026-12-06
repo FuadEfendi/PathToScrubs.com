@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="nex-ap-title nex-ap-desc" font-family="Arial, 'Liberation Sans', sans-serif" font-size="14.2" fill="#262a3e">
+  <title id="nex-ap-title">NLN NEX Anatomy and Physiology: Routes and feedback</title>
+  <desc id="nex-ap-desc">Follow blood from tissues through the right heart to the lungs, then through the left heart back to tissues. Trace other body routes and connect structures to the effects they produce.</desc>
+  <defs>
+    <marker id="nex-ap-arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L9 4.5L0 9Z" fill="#554878"/>
+    </marker>
+  </defs>
+  <style>
+    .nxa-cap{font-size:13px;font-weight:700;letter-spacing:.8px;fill:#574571}
+    .nxa-h{font-size:21px;font-weight:700}
+    .nxa-b{font-weight:700}
+    .nxa-lab{font-size:13.5px;fill:#493f63}
+    .nxa-arrow{stroke:#554878;stroke-width:1.8;fill:none;marker-end:url(#nex-ap-arrow)}
+  </style>
+  <rect width="794" height="1123" fill="#fff"/>
+  <text x="34" y="44" class="nxa-cap">NLN NEX   /   HUMAN ANATOMY AND PHYSIOLOGY</text>
+  <text x="34" y="85" font-size="36" font-weight="700">Trace the route. Predict the response.</text>
+  <text x="34" y="109">11 anatomy + 11 physiology scored · Link structure → process → outcome.</text>
+
+  <rect x="34" y="122" width="726" height="107" rx="6" fill="#f4f1f8"/>
+  <path d="M395 132V201" stroke="#dcd4e6"/>
+  <text x="46" y="144" class="nxa-cap">ANATOMICAL POSITION</text>
+  <text x="408" y="144" class="nxa-cap">FOUR TISSUE TYPES</text>
+  <text x="46" y="164">
+    <tspan x="46">Superior/inferior: above/below; anterior/posterior:</tspan>
+    <tspan x="46" dy="18">front/back. Medial/lateral: toward/away from midline.</tspan>
+    <tspan x="46" dy="18">Proximal/distal: nearer/farther from attachment.</tspan>
+  </text>
+  <text x="408" y="164">
+    <tspan x="408">Epithelial: covers, lines and secretes. Connective:</tspan>
+    <tspan x="408" dy="18">supports, binds or transports. Muscle: contracts.</tspan>
+    <tspan x="408" dy="18">Nervous: detects, processes and transmits signals.</tspan>
+  </text>
+  <text x="46" y="220"><tspan class="nxa-b">Planes:</tspan><tspan> sagittal divides left/right; frontal front/back; transverse upper/lower.</tspan></text>
+
+  <text x="34" y="255" class="nxa-h">Two circuits, one loop</text>
+  <text x="760" y="254" text-anchor="end" class="nxa-cap">ARTERY AWAY  /  VEIN TOWARD THE HEART</text>
+  <g stroke-width="1.2">
+    <g fill="#e9eff9" stroke="#afbedb">
+      <rect x="46" y="276" width="142" height="31" rx="6"/>
+      <rect x="326" y="276" width="142" height="31" rx="6"/>
+    </g>
+    <g fill="#f6eaf0" stroke="#d0b8c8">
+      <rect x="606" y="372" width="142" height="31" rx="6"/>
+      <rect x="326" y="372" width="142" height="31" rx="6"/>
+    </g>
+    <g fill="#eef3ec" stroke="#b7cbb6">
+      <rect x="606" y="276" width="142" height="31" rx="6"/>
+      <rect x="46" y="372" width="142" height="31" rx="6"/>
+    </g>
+  </g>
+  <path d="M191 292H321" class="nxa-arrow"/>
+  <path d="M471 292H601" class="nxa-arrow"/>
+  <path d="M677 311V367" class="nxa-arrow"/>
+  <path d="M603 388H473" class="nxa-arrow"/>
+  <path d="M323 388H193" class="nxa-arrow"/>
+  <path d="M117 368V312" class="nxa-arrow"/>
+  <g text-anchor="middle" class="nxa-b">
+    <text x="117" y="296">Right atrium</text><text x="397" y="296">Right ventricle</text><text x="677" y="296">Lung capillaries</text>
+    <text x="677" y="393">Left atrium</text><text x="397" y="393">Left ventricle</text><text x="117" y="393">Tissue capillaries</text>
+  </g>
+  <g class="nxa-lab" text-anchor="middle">
+    <text x="256" y="284">Tricuspid valve</text><text x="536" y="284">Pulmonary valve</text>
+    <text x="536" y="309">Pulmonary arteries</text>
+    <text x="536" y="380">Mitral valve</text><text x="256" y="380">Aortic valve</text>
+    <text x="256" y="406">Aorta / arteries</text>
+  </g>
+  <g class="nxa-lab">
+    <text x="130" y="333">Systemic veins</text><text x="130" y="351">+ venae cavae</text>
+    <text x="664" y="333" text-anchor="end">Pulmonary</text><text x="664" y="351" text-anchor="end">veins</text>
+  </g>
+  <text x="397" y="333" text-anchor="middle" class="nxa-b" fill="#405846">Lungs: O₂ enters blood; CO₂ exits</text>
+  <text x="397" y="351" text-anchor="middle" class="nxa-b" fill="#405846">Tissues: O₂ leaves blood; CO₂ enters</text>
+  <text x="34" y="428">Atria receive; ventricles pump. Valves prevent backflow. The left ventricle drives the higher-pressure circuit.</text>
+  <text x="34" y="446">Systolic: ventricular contraction. Diastolic: relaxation. Coronary vessels supply the heart muscle.</text>
+  <text x="34" y="464">Red cells carry O₂ via hemoglobin; white cells defend; platelets help clot; plasma carries cells and solutes.</text>
+
+  <path d="M34 480H760M395 490V727" stroke="#d9d1e2"/>
+  <text x="34" y="506" class="nxa-h">Air and food</text>
+  <text x="408" y="506" class="nxa-h">Urine and feedback</text>
+  <text x="34" y="529">
+    <tspan x="34" class="nxa-b">Air: nose/mouth → pharynx → larynx → trachea</tspan>
+    <tspan x="34" dy="18">→ bronchi → bronchioles → alveoli (gas exchange).</tspan>
+    <tspan x="34" dy="18">Inhale: diaphragm contracts and descends →</tspan>
+    <tspan x="34" dy="18">chest volume rises → pressure falls → air enters.</tspan>
+    <tspan x="34" dy="18">Quiet exhale: diaphragm relaxes; elastic recoil.</tspan>
+    <tspan x="34" dy="22" class="nxa-b">Food: mouth → esophagus → stomach → small</tspan>
+    <tspan x="34" dy="18" class="nxa-b">intestine → large intestine → rectum → anus.</tspan>
+    <tspan x="34" dy="18">Salivary amylase starts starch digestion; pepsin, protein.</tspan>
+    <tspan x="34" dy="18">Small intestine: most digestion and absorption.</tspan>
+    <tspan x="34" dy="18">Liver makes bile; gallbladder stores it. Bile disperses</tspan>
+    <tspan x="34" dy="18">fat; it isn’t an enzyme. Pancreas sends enzymes and</tspan>
+    <tspan x="34" dy="18">bicarbonate. Most long-chain fats enter lacteals.</tspan>
+  </text>
+  <text x="408" y="529">
+    <tspan x="408">Filter: blood → nephron; cells and most proteins stay.</tspan>
+    <tspan x="408" dy="18">Reabsorb: tubule → blood; secrete: blood → tubule.</tspan>
+    <tspan x="408" dy="18" class="nxa-b">Urine: kidney → ureter → bladder → urethra.</tspan>
+    <tspan x="408" dy="18">ADH ↑ → collecting-duct water reabsorption ↑ →</tspan>
+    <tspan x="408" dy="18">less, more concentrated urine. Hypothalamus makes</tspan>
+    <tspan x="408" dy="18">ADH; posterior pituitary releases it.</tspan>
+    <tspan x="408" dy="22">Negative feedback opposes change; positive</tspan>
+    <tspan x="408" dy="18">feedback amplifies change until an endpoint (labor).</tspan>
+    <tspan x="408" dy="18">Glucose high → insulin → uptake/storage; low →</tspan>
+    <tspan x="408" dy="18">glucagon → liver releases glucose.</tspan>
+    <tspan x="408" dy="18">Low Ca²⁺ → PTH raises it. Thyroid: metabolic rate.</tspan>
+    <tspan x="408" dy="18">Aldosterone: ↑ Na⁺ reabsorption, ↑ K⁺ secretion.</tspan>
+  </text>
+
+  <rect x="34" y="744" width="726" height="29" rx="4" fill="#f1ebf7"/>
+  <text x="45" y="763" font-size="13.8"><tspan class="nxa-b">Endocrine → blood; exocrine → ducts.</tspan><tspan>   Adrenal medulla: epinephrine. Cortex: cortisol and aldosterone.</tspan></text>
+
+  <text x="34" y="798" class="nxa-h">Signals, senses and skin</text>
+  <text x="408" y="798" font-size="20" font-weight="700">Support, defense and reproduction</text>
+  <path d="M395 788V1090" stroke="#d9d1e2"/>
+  <text x="34" y="820">
+    <tspan x="34">CNS = brain/spinal cord; PNS = outside CNS.</tspan>
+    <tspan x="34" dy="18">Reflex: receptor → afferent (arrives) → CNS →</tspan>
+    <tspan x="34" dy="18">efferent (exits) → effector; awareness can follow.</tspan>
+    <tspan x="34" dy="18">Somatic: skeletal muscle. Autonomic: heart, smooth</tspan>
+    <tspan x="34" dy="18">muscle and glands. Sympathetic ↑ heart rate;</tspan>
+    <tspan x="34" dy="18">parasympathetic slows it and supports digestion.</tspan>
+    <tspan x="34" dy="18">Dendrites receive; axon sends; myelin speeds signals.</tspan>
+    <tspan x="34" dy="18">Cerebrum: higher functions; cerebellum: coordination</tspan>
+    <tspan x="34" dy="18">and balance; brainstem: vital functions (breathing).</tspan>
+    <tspan x="34" dy="18">Eye: cornea/lens focus; iris adjusts pupil; rods (dim)</tspan>
+    <tspan x="34" dy="18">and cones (color, detail) in retina → optic nerve.</tspan>
+    <tspan x="34" dy="18">Ear: cochlea detects sound; vestibular organs balance.</tspan>
+    <tspan x="34" dy="18">Skin: epidermis barrier; dermis vessels/glands/senses;</tspan>
+    <tspan x="34" dy="18">subcutaneous tissue cushions and insulates.</tspan>
+    <tspan x="34" dy="18">Heat ↑ → sweat evaporation and skin vasodilation</tspan>
+    <tspan x="34" dy="18">can increase heat loss (negative feedback).</tspan>
+  </text>
+  <text x="408" y="820">
+    <tspan x="408">Bone: support, protection, minerals; red marrow</tspan>
+    <tspan x="408" dy="18">makes blood cells. Axial: skull, spine, rib cage;</tspan>
+    <tspan x="408" dy="18">appendicular: limbs and girdles. Tendon muscle →</tspan>
+    <tspan x="408" dy="18">bone; ligament bone → bone; cartilage cushions.</tspan>
+    <tspan x="408" dy="18">Skeletal: striated and usually voluntary. Cardiac:</tspan>
+    <tspan x="408" dy="18">striated, involuntary. Smooth: nonstriated, involuntary.</tspan>
+    <tspan x="408" dy="18">Lymph returns tissue fluid to veins; nodes filter lymph,</tspan>
+    <tspan x="408" dy="18">spleen filters blood; thymus helps T cells mature.</tspan>
+    <tspan x="408" dy="18">Innate: barriers, inflammation, phagocytes. Adaptive:</tspan>
+    <tspan x="408" dy="18">B cells → antibodies; T cells coordinate or target cells.</tspan>
+    <tspan x="408" dy="18">Testes make sperm; epididymis matures/stores sperm</tspan>
+    <tspan x="408" dy="18">→ vas deferens; accessory glands add seminal fluid.</tspan>
+    <tspan x="408" dy="18">FSH supports follicles; LH surge triggers ovulation.</tspan>
+    <tspan x="408" dy="18">Fertilization: uterine tube. Implantation: uterine lining.</tspan>
+    <tspan x="408" dy="18">Progesterone supports lining after ovulation. Placenta:</tspan>
+    <tspan x="408" dy="18">exchange across a barrier, not shared circulation.</tspan>
+  </text>
+</svg>

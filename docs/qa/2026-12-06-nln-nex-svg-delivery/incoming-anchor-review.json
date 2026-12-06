@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "incomingLinks": [
+    {
+      "from": "exams/nln-nex/index.html",
+      "href": "/exams/nln-nex/cheat-sheet/",
+      "fragmentValid": true
+    },
+    {
+      "from": "exams/nln-nex/cheat-sheet/index.html",
+      "href": "#main-content",
+      "fragmentValid": true
+    }
+  ],
+  "targetAnchors": 53
+}

@@ -1,0 +1,52 @@
+{
+  "actualBeforeFinding": {
+    "sourceHash": "5cf70fba55c0243151b66617802635c7f97c79e0fe3146371a82a9de41bb93e7",
+    "first": {
+      "index": 86,
+      "text": "Food \u2192 consumer (check key). Energy flows; matter cycles.",
+      "x": 34.000339078616584,
+      "y": 1005.5605989203109,
+      "right": 409.07847991827225,
+      "bottom": 1021.560599386639,
+      "fontPt": 10.570438766139803
+    },
+    "second": {
+      "index": 99,
+      "text": "magnification usually means a smaller field of view.",
+      "x": 405.839959612088,
+      "y": 1005.5605989203109,
+      "right": 724.5899590121139,
+      "bottom": 1021.560599386639,
+      "fontPt": 10.570438766139803
+    },
+    "actualIntersectionWidthCssPx": 3.2385203061842276,
+    "diagnosis": "Prior5%area threshold suppressed a real narrow text intersection. Primary actualPNG review found it; threshold removed and changed04/06sources are being rechecked.",
+    "automatedOriginalZeroWasFalseNegative": true
+  },
+  "afterRepairBounds": [
+    {
+      "order": 4,
+      "sha256": "e8ad326de2ff8dafa27170e5285e5bcdc254cf02c5fa0d719d3b1453c2a47144",
+      "text": "Food \u2192 consumer (check key). Energy flows; matter cycles.",
+      "rightSvgPx": 379.9467689914237,
+      "requiredRight": 391,
+      "fontPt": 9.745794607079253,
+      "overlaps": [],
+      "outside": []
+    },
+    {
+      "order": 6,
+      "sha256": "bbffc79ef315cfed3538515cacf05a4013c2bb3d0d732e5350fcc3188fcec8f9",
+      "text": "Dilution: C=conc.",
+      "rightSvgPx": 151.2181243896484,
+      "requiredRight": 157,
+      "fontPt": 9.745794607079253,
+      "overlaps": [],
+      "outside": []
+    }
+  ],
+  "newRule": "Any pair of painted text-run boxes intersecting by more than0.5px in both axes is flagged; no overlap-area percentage filter.",
+  "currentSixSheetCandidates": 0,
+  "beforeRegressionDetected": true,
+  "repairOwner": "Primary; reduced only the two named line font sizes to13px, preserving content."
+}

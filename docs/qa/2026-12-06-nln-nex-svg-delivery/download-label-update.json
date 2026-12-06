@@ -1,0 +1,13 @@
+{
+  "checkedAtUtc": "2026-12-06T23:46:09.977998+00:00",
+  "authorization": "Primary explicitly authorized only two inline download page/size labels.",
+  "beforeSha256": "c0ecdfb6c0ad8145794c24e1b21c83642e7cd0f099586ed628ba2e3a0ad6e1c2",
+  "afterCompactLabelSha256": "2dfbf93329369ab1d8eb115f2c3b6f656f90f1d5606007092e2287c4186db556",
+  "compactLabelBefore": "(6 A4 pages)",
+  "compactLabelAfter": "(6 A4 pages, 1.1 MB)",
+  "fullLabelPendingActualExport": false,
+  "compactPdfCopiedSha256": "9715d2504ebd8586eec456036475a1a5c0799afa017fd0c3f8bf6d5ac0a4687f",
+  "fullLabelUnchangedBecauseMeasuredStatsMatch": true,
+  "finalArticleSha256": "2dfbf93329369ab1d8eb115f2c3b6f656f90f1d5606007092e2287c4186db556",
+  "fullPdfSha256": "28c4ee5e56fe25cc858e504e6f779ac58cf0988926476248f0f951cde0c885a8"
+}

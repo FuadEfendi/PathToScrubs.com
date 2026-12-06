@@ -1,0 +1,221 @@
+{
+  "application": "Scrubs",
+  "examId": "nln-nex",
+  "workflow": "Growth",
+  "scope": "nln-nex-svg-delivery-20261206-2330z",
+  "stage": "local_svg_pdf_website_qa_complete",
+  "status": "PASS",
+  "checkedAtUtc": "2026-12-06T23:53:42.359559+00:00",
+  "owner": "scrubs-nln-svg-render-20261206-2330z",
+  "semanticAcceptanceOwner": "Primary /root; child performed mechanical review and authorized inline-stat editing only.",
+  "frozenAcceptedArticleSha256": "ffbf25ea5a3c8bd4e291f93b82644a71ae241e08f83576eddc652c55b6ce1125",
+  "currentArticleSha256": "2dfbf93329369ab1d8eb115f2c3b6f656f90f1d5606007092e2287c4186db556",
+  "articleCorePreservation": {
+    "sourceCommit": "14feb957c46512051e302146007bfc15a1627e2e",
+    "previousArticleSha256": "ffbf25ea5a3c8bd4e291f93b82644a71ae241e08f83576eddc652c55b6ce1125",
+    "quickReviewThroughEndByteIdentical": true
+  },
+  "title": "NLN NEX Quick Review and Quick Reference",
+  "draft": true,
+  "compactPdf": {
+    "file": "nln-nex-cheat-sheet.pdf",
+    "pages": 6,
+    "bytes": 1117833,
+    "sha256": "9715d2504ebd8586eec456036475a1a5c0799afa017fd0c3f8bf6d5ac0a4687f",
+    "a4": true,
+    "orientations": [
+      "portrait",
+      "landscape",
+      "landscape",
+      "portrait",
+      "portrait",
+      "landscape"
+    ],
+    "vectorNoRasterImages": true,
+    "allSourceTextRunsPresent": true,
+    "minimumExtractedFontPt": 9.742500305175781,
+    "grayscaleVisualPass": true
+  },
+  "fullPdf": {
+    "file": "nln-nex-cheat-sheet-full.pdf",
+    "pages": 39,
+    "bytes": 1519899,
+    "sha256": "28c4ee5e56fe25cc858e504e6f779ac58cf0988926476248f0f951cde0c885a8",
+    "outlineEntries": 52,
+    "all11NotesAnd23ExamplesPresent": true,
+    "sixClickableNamedSvgLinks": true,
+    "changedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "unchangedPagesReused": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ]
+  },
+  "sheets": [
+    {
+      "order": 1,
+      "file": "figures/sheet-nex-exam-map-adc20b8b728de105c42fa3ccef2b29664181918361ac5ad6c67946f81d9cfa98.svg",
+      "sha256": "adc20b8b728de105c42fa3ccef2b29664181918361ac5ad6c67946f81d9cfa98"
+    },
+    {
+      "order": 2,
+      "file": "figures/sheet-nex-verbal-3a4322ed62d5bfa9ed3988149b4dbb15cc847bc55703cfa48b912a3f3335b864.svg",
+      "sha256": "3a4322ed62d5bfa9ed3988149b4dbb15cc847bc55703cfa48b912a3f3335b864"
+    },
+    {
+      "order": 3,
+      "file": "figures/sheet-nex-math-0bb0e25625727c596afda64e45cfbcc963135110b04c4604dcffe5132d085d44.svg",
+      "sha256": "0bb0e25625727c596afda64e45cfbcc963135110b04c4604dcffe5132d085d44"
+    },
+    {
+      "order": 4,
+      "file": "figures/sheet-nex-biology-e8ad326de2ff8dafa27170e5285e5bcdc254cf02c5fa0d719d3b1453c2a47144.svg",
+      "sha256": "e8ad326de2ff8dafa27170e5285e5bcdc254cf02c5fa0d719d3b1453c2a47144"
+    },
+    {
+      "order": 5,
+      "file": "figures/sheet-nex-anatomy-physiology-91738208b3387048cfd3bccddf5d29bb0d7a788d06ed05fce175899bce853506.svg",
+      "sha256": "91738208b3387048cfd3bccddf5d29bb0d7a788d06ed05fce175899bce853506"
+    },
+    {
+      "order": 6,
+      "file": "figures/sheet-nex-chemistry-health-bbffc79ef315cfed3538515cacf05a4013c2bb3d0d732e5350fcc3188fcec8f9.svg",
+      "sha256": "bbffc79ef315cfed3538515cacf05a4013c2bb3d0d732e5350fcc3188fcec8f9"
+    }
+  ],
+  "collisionHistory": {
+    "originalCandidateHadRealOverlap": true,
+    "automatedAreaCutoffMissedIt": true,
+    "primaryActualVisualReviewFoundIt": true,
+    "repairedByPrimary": true,
+    "finalCurrentIntersections": 0,
+    "biologyLineRightSvgPx": 379.9467689914237,
+    "chemistryLabelRightSvgPx": 151.2181243896484,
+    "evidence": "collision-review.json"
+  },
+  "visualAcceptance": {
+    "primaryAcceptedSixSourceSheets": true,
+    "primaryAcceptedCompactGrayscaleContact": true,
+    "primaryAcceptedReflowedFullPages1Through14": true,
+    "mechanicalAgentInspectedCompactGrayscaleAndFullChangedContacts": true,
+    "details": "Current labels, arrows and table dividers are readable. Actual Biology collision is retained in before/after evidence. Full pages15\u201339 exactly reuse prior accepted pixels."
+  },
+  "browser": {
+    "status": "PASS",
+    "cases": 4,
+    "mathExpressionsPerCase": 221,
+    "mathErrors": 0,
+    "namedSvgDownloads": 6,
+    "pdfDownloads": 2,
+    "allDownloadsExactBytesAndMime": true,
+    "internalLinksChecked": 11,
+    "incomingAnchors": "PASS",
+    "viewports": [
+      1280,
+      390,
+      320
+    ],
+    "enlargedTextWidths": [
+      320,
+      390
+    ],
+    "colorPreferences": [
+      "light",
+      "dark"
+    ],
+    "actualArticleSurface": "Existing white reading surface, rgb(255,255,255), under both media preferences. This is not a dark-artwork claim.",
+    "notesMouseKeyboardAndBeforeAfterPrint": "PASS; actual browser print includes all11notes/all23markers and restores the prior closed state.",
+    "noJsOpenNotes": 11,
+    "productionDraftOmission": {
+      "article": true,
+      "bothPdfs": true,
+      "sixSvgSheets": true,
+      "hubLink": true
+    }
+  },
+  "npmBuild": {
+    "command": "HUGO_PUBLISHDIR=/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/nln-nex-svg-delivery-20261206-2330z/scrubs-nln-svg-render-20261206-2330z/production-public npm run build",
+    "workingDirectory": "/Users/fe/Projects/flutter/PathToScrubs.com",
+    "exitCode": 0,
+    "pages": 27,
+    "log": "npm-build.log",
+    "existingStagedAppMounted": true,
+    "applicationBuildExecuted": false
+  },
+  "cleanup": {
+    "contextsClosed": 5,
+    "browserClosed": true,
+    "serverClosed": true
+  },
+  "retainedWorkspace": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/nln-nex-svg-delivery-20261206-2330z/scrubs-nln-svg-render-20261206-2330z",
+    "reason": "Primary explicitly requires the source/evidence checkpoint to be committed before cleanup. All required final receipts and selected proofs are durable.",
+    "nextCleanupOwner": "scrubs-nln-svg-render-20261206-2330z or primary using the named-workspace helper"
+  },
+  "evidence": {
+    "siteDirectory": "docs/qa/2026-12-06-nln-nex-svg-delivery",
+    "compactColorAndGrayContacts": [
+      "compact-contact-color.png",
+      "compact-contact-gray.png"
+    ],
+    "acceptedSvgContact": "accepted-svg-contact.png",
+    "fullChangedPageContacts": [
+      "full-pages-01-09.png",
+      "full-pages-10-18.png"
+    ],
+    "detailsOnlyInSite": true
+  },
+  "scopeBoundaries": {
+    "paidApiRequests": 0,
+    "semanticContentEdits": 0,
+    "onlyInlineCompactStatLabelEdited": true,
+    "appOrInfrastructureChanges": 0,
+    "gitOperations": 0,
+    "deployments": 0
+  },
+  "questionSubmission": {
+    "performed": false,
+    "phase": null,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0,
+    "visitScope": "Delivery-only; no question phase prepared or submitted."
+  }
+}

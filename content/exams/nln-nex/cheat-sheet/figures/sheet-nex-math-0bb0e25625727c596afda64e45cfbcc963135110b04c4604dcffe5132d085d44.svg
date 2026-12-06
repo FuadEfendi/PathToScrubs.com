@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="nex-math-title nex-math-desc" font-family="Arial, 'Liberation Sans', sans-serif" font-size="14.2" fill="#1b2b38">
+  <title id="nex-math-title">NLN NEX Mathematics: Formulas, units and model selection</title>
+  <desc id="nex-math-desc">A quick reference for signed calculations, fractions, percent bases, unit conversion, rates, geometry, linear models, and statistics. The conversion diagram crosses out hours and leaves minutes.</desc>
+  <style>
+    .nxt-cap{font-size:13px;font-weight:700;letter-spacing:1px;fill:#80451d}
+    .nxt-sec{font-size:20px;font-weight:700}
+    .nxt-h{font-size:17.5px;font-weight:700}
+    .nxt-form{font-size:16.5px;font-weight:700;fill:#704117}
+    .nxt-b{font-weight:700}
+  </style>
+  <rect width="1123" height="794" fill="#fff"/>
+  <text x="32" y="43" class="nxt-cap">NLN NEX   /   MATHEMATICS</text>
+  <text x="32" y="82" font-size="36" font-weight="700">Set up the model before you calculate</text>
+  <text x="32" y="108">40 scored: Numbers 12 · Measurement 14 · Algebra 7 · Data 7</text>
+  <text x="1091" y="108" text-anchor="end" class="nxt-cap">45 ADMINISTERED   ·   60 MIN   ·   80 SEC/ITEM AVG.</text>
+  <path d="M32 121H355M373 121H751M769 121H1091" stroke="#b97138" stroke-width="2.5"/>
+  <path d="M364 133V712M760 133V712" stroke="#d7dbe0"/>
+
+  <text x="32" y="147" class="nxt-sec">Numbers and operations</text>
+  <text x="32" y="173" class="nxt-form">Grouping → powers → ×/÷ → +/−</text>
+  <text x="32" y="193">
+    <tspan x="32">Ties go left to right: 24 ÷ 6 × 2 = 8.</tspan>
+    <tspan x="32" dy="18">A fraction bar groups the top and bottom.</tspan>
+    <tspan x="32" dy="23">−7 − (−4) = −3. Subtract by adding the opposite.</tspan>
+    <tspan x="32" dy="18">Same signs × or ÷ → +; unlike → −. Never ÷ 0.</tspan>
+    <tspan x="32" dy="18">−3² = −9; (−3)² = 9. √9 = 3; x² = 9 → x = ±3.</tspan>
+    <tspan x="32" dy="18">Distribute to every term: −2(x − 3) = −2x + 6.</tspan>
+    <tspan x="32" dy="18">0.0042 = 4.2 × 10⁻³. Estimate, then round last.</tspan>
+    <tspan x="32" dy="18">Rational decimals end or repeat; √2 is irrational.</tspan>
+  </text>
+
+  <text x="32" y="345" class="nxt-h">Fractions and decimals</text>
+  <text x="32" y="365">
+    <tspan x="32">Add/subtract: common denominator (use LCM).</tspan>
+    <tspan x="32" dy="18">Multiply: cancel common factors, not terms.</tspan>
+    <tspan x="32" dy="18">Divide: flip only the divisor, then multiply.</tspan>
+    <tspan x="32" dy="18">2⅗ = 13/5; a leading minus covers the whole.</tspan>
+    <tspan x="32" dy="18">Align decimal points to add or subtract.</tspan>
+    <tspan x="32" dy="18">To divide, shift both: 2.4 ÷ 0.06 = 240 ÷ 6 = 40.</tspan>
+  </text>
+  <rect x="32" y="466" width="323" height="42" rx="4" fill="#f5eee4"/>
+  <text x="44" y="483" class="nxt-b">⅛ = 0.125 = 12.5%   ·   ¼ = 0.25 = 25%</text>
+  <text x="44" y="501" class="nxt-b">⅜ = 0.375 = 37.5%   ·   ¾ = 0.75 = 75%</text>
+
+  <text x="32" y="532" class="nxt-h">Percent: name the base</text>
+  <text x="32" y="555" class="nxt-form">part = p × base   |   p = part ÷ base</text>
+  <text x="32" y="575">p is decimal: 0.6% = 0.006. Base = part ÷ p.</text>
+  <text x="32" y="597" class="nxt-form">new = original × (1 ± p)</text>
+  <text x="32" y="616">Undo the change by dividing by its factor.</text>
+  <text x="32" y="638" class="nxt-b">Relative change = (new − original) / original</text>
+  <text x="32" y="657">× 100 to report as percent. Undefined if old = 0.</text>
+  <text x="32" y="680">40% → 50%: +10 points, but +25% relative.</text>
+  <text x="32" y="700">Up 20%, down 20%: 1.20 × 0.80 = 0.96.</text>
+
+  <text x="373" y="147" class="nxt-sec">Measurement and rates</text>
+  <rect x="373" y="157" width="378" height="66" rx="5" fill="#f5eee4"/>
+  <text x="385" y="176" class="nxt-cap">CANCEL THE OLD UNIT</text>
+  <g font-weight="700" font-size="18">
+    <text x="391" y="206">2.5</text><text x="421" y="206">h</text><text x="450" y="206">×</text>
+    <text x="518" y="194" text-anchor="middle" font-size="16">60 min</text>
+    <text x="505" y="215" font-size="16">1</text><text x="520" y="215" font-size="16">h</text>
+    <text x="570" y="206">= 150 min</text>
+  </g>
+  <path d="M485 199H551" stroke="#243542" stroke-width="1.5"/>
+  <path d="M418 209L433 195M518 218L531 205" stroke="#a6502b" stroke-width="2.4"/>
+  <text x="373" y="243">Convert the numerator and denominator of a rate.</text>
+  <text x="373" y="262">72 km/h = 72,000 m / 3,600 s = 20 m/s.</text>
+  <text x="373" y="282" class="nxt-b">Rate r = q/t; q = rt; t = q/r (r ≠ 0).</text>
+  <text x="373" y="301">Overall rate = total amount ÷ total time.</text>
+  <text x="373" y="320">Direct: y/x = k (through origin). Inverse: xy = k.</text>
+  <text x="373" y="339">3:2 red:blue → red is 3/5 of the total, not 3/2.</text>
+  <text x="373" y="358">Map 1:50,000: 4 cm → 200,000 cm = 2 km.</text>
+
+  <text x="373" y="383" class="nxt-h">Common conversions</text>
+  <text x="373" y="403">
+    <tspan x="373">1 km = 1000 m; 1 m = 100 cm = 1000 mm</tspan>
+    <tspan x="373" dy="18">1 kg = 1000 g; 1 g = 1000 mg; 1 mg = 1000 µg</tspan>
+    <tspan x="373" dy="18">1 L = 1000 mL; 1 mL = 1 cm³; 1 h = 3600 s</tspan>
+    <tspan x="373" dy="18">12 in = 1 ft; 3 ft = 1 yd; 5280 ft = 1 mi</tspan>
+    <tspan x="373" dy="18">1 U.S. gal = 4 qt = 8 pt = 16 cups = 128 fl oz</tspan>
+    <tspan x="373" dy="18">16 oz = 1 lb (mass); 1 in = 2.54 cm; 1 kg ≈ 2.20 lb</tspan>
+    <tspan x="373" dy="18">F = (9/5)C + 32; C = (5/9)(F − 32) for readings</tspan>
+    <tspan x="373" dy="18">1 mi ≈ 1.61 km; 1 U.S. fl oz ≈ 29.57 mL</tspan>
+  </text>
+
+  <text x="373" y="553" class="nxt-h">Geometry: border, covering or capacity?</text>
+  <rect x="373" y="562" width="378" height="109" rx="4" fill="#f6f5f1"/>
+  <path d="M373 585H751M373 603H751M373 621H751M373 639H751M373 657H751" stroke="#e2ddd2"/>
+  <g font-size="14.1">
+    <text y="580"><tspan x="382" class="nxt-b">Perimeter</tspan><tspan x="468">Rectangle 2(ℓ + w); circle 2πr = πd</tspan></text>
+    <text y="598"><tspan x="382" class="nxt-b">Area</tspan><tspan x="468">Rectangle ℓw; triangle ½bh; circle πr²</tspan></text>
+    <text y="616"><tspan x="382" class="nxt-b">Volume</tspan><tspan x="468">Box ℓwh; cylinder πr²h</tspan></text>
+    <text y="634"><tspan x="382" class="nxt-b">Surface</tspan><tspan x="468">Closed box 2(ℓw + ℓh + wh)</tspan></text>
+    <text y="652"><tspan x="382" class="nxt-b">Similar</tspan><tspan x="468">Length × k; area × k²; volume × k³</tspan></text>
+    <text y="668"><tspan x="382" class="nxt-b">Unit² / ³</tspan><tspan x="468">Square or cube the linear conversion.</tspan></text>
+  </g>
+  <text x="373" y="691">Radius = d/2; height h must be perpendicular.</text>
+  <text x="373" y="709">Need 4.2? Buy 5. Have 4.2? Count 4 full.</text>
+
+  <text x="769" y="147" class="nxt-sec">Algebra and data</text>
+  <text x="769" y="173" class="nxt-b">Name x and its units. Then translate.</text>
+  <text x="769" y="193">
+    <tspan x="769">“5 less than x” → x − 5; “x below 5” → x &lt; 5.</tspan>
+    <tspan x="769" dy="18">“Twice the sum” → 2(x + 3), not 2x + 3.</tspan>
+    <tspan x="769" dy="18">At least → ≥; at most → ≤; more than → &gt;.</tspan>
+    <tspan x="769" dy="23">Combine like terms; operate on both sides.</tspan>
+    <tspan x="769" dy="18">Flip inequality only when multiplying or dividing</tspan>
+    <tspan x="769" dy="18">both sides by a negative: −3x ≥ 12 → x ≤ −4.</tspan>
+    <tspan x="769" dy="18">Identity → all allowed x; contradiction → none.</tspan>
+  </text>
+  <text x="769" y="325" class="nxt-form">y = mx + b;   m = (y₂ − y₁) / (x₂ − x₁)</text>
+  <text x="769" y="345">Slope is output per input; b is output at x = 0.</text>
+  <text x="769" y="363">Fixed fee + hourly charge ≠ direct proportion.</text>
+  <text x="769" y="381">12 + 5h ≤ 30 → h ≤ 3.6 → at most 3 whole hours.</text>
+
+  <text x="769" y="408" class="nxt-h">Data: choose the statistic</text>
+  <text x="769" y="430">
+    <tspan x="769">Mean = Σx/n; weighted mean = Σ(xf)/Σf.</tspan>
+    <tspan x="769" dy="18">Pool means using group sizes as weights.</tspan>
+    <tspan x="769" dy="18">Median: sort; average the middle two if even.</tspan>
+    <tspan x="769" dy="18">Mode: most frequent. Range: max − min.</tspan>
+    <tspan x="769" dy="18">An outlier pulls the mean more than the median.</tspan>
+  </text>
+  <rect x="769" y="513" width="322" height="42" rx="4" fill="#f5eee4"/>
+  <text x="780" y="531">10 at mean 80 and 30 at mean 60:</text>
+  <text x="780" y="549" class="nxt-b">(800 + 1800)/40 = 65, not 70.</text>
+
+  <text x="769" y="580" class="nxt-h">Read the display</text>
+  <text x="769" y="601">
+    <tspan x="769">Bar: categories; histogram: numeric bins.</tspan>
+    <tspan x="769" dy="18">Line: trend and slope; pie: share of its whole.</tspan>
+    <tspan x="769" dy="18">Scatter: association ≠ cause. Note extrapolation.</tspan>
+    <tspan x="769" dy="18">Two-way table: “among” picks the denominator.</tspan>
+    <tspan x="769" dy="18">12/20 = 60% beats 18/40 = 45%, despite counts.</tspan>
+    <tspan x="769" dy="18">Check axes, units (e.g. thousands), legend, period.</tspan>
+    <tspan x="769" dy="18">Falling but still above zero ≠ negative.</tspan>
+  </text>
+
+  <rect x="32" y="729" width="1059" height="34" rx="4" fill="#f1e8da"/>
+  <text x="44" y="751" class="nxt-cap">ANSWER AUDIT</text>
+  <text x="187" y="751" font-weight="700">Right base or denominator?   ·   Units cancel?   ·   Sign and magnitude plausible?   ·   Whole objects: round up or down?</text>
+</svg>

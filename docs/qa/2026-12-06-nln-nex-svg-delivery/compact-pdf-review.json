@@ -1,0 +1,123 @@
+{
+  "checkedAtUtc": "2026-12-06T23:45:17.732182+00:00",
+  "pdf": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/nln-nex-svg-delivery-20261206-2330z/scrubs-nln-svg-render-20261206-2330z/compact/nln-nex-cheat-sheet.pdf",
+  "sha256": "9715d2504ebd8586eec456036475a1a5c0799afa017fd0c3f8bf6d5ac0a4687f",
+  "pages": 6,
+  "bytes": 1117833,
+  "allA4": true,
+  "allTextNonempty": true,
+  "allVectorNoRasterImages": true,
+  "orderedSources": [
+    "adc20b8b728de105c42fa3ccef2b29664181918361ac5ad6c67946f81d9cfa98",
+    "3a4322ed62d5bfa9ed3988149b4dbb15cc847bc55703cfa48b912a3f3335b864",
+    "0bb0e25625727c596afda64e45cfbcc963135110b04c4604dcffe5132d085d44",
+    "e8ad326de2ff8dafa27170e5285e5bcdc254cf02c5fa0d719d3b1453c2a47144",
+    "91738208b3387048cfd3bccddf5d29bb0d7a788d06ed05fce175899bce853506",
+    "bbffc79ef315cfed3538515cacf05a4013c2bb3d0d732e5350fcc3188fcec8f9"
+  ],
+  "pagesReview": [
+    {
+      "order": 1,
+      "source": "/Users/fe/Projects/flutter/PathToScrubs.com/content/exams/nln-nex/cheat-sheet/figures/sheet-nex-exam-map-adc20b8b728de105c42fa3ccef2b29664181918361ac5ad6c67946f81d9cfa98.svg",
+      "sourceSha256": "adc20b8b728de105c42fa3ccef2b29664181918361ac5ad6c67946f81d9cfa98",
+      "a4Points": [
+        594.9599609375,
+        841.9199829101562
+      ],
+      "textCharacters": 2659,
+      "vectorDrawingCount": 16,
+      "rasterImageCount": 0,
+      "textBoundsIssues": [],
+      "minExtractedFontPt": 9.742500305175781,
+      "maxExtractedFontPt": 29.235002517700195,
+      "textRuns": 147,
+      "unmatchedSourceTextRuns": []
+    },
+    {
+      "order": 2,
+      "source": "/Users/fe/Projects/flutter/PathToScrubs.com/content/exams/nln-nex/cheat-sheet/figures/sheet-nex-verbal-3a4322ed62d5bfa9ed3988149b4dbb15cc847bc55703cfa48b912a3f3335b864.svg",
+      "sourceSha256": "3a4322ed62d5bfa9ed3988149b4dbb15cc847bc55703cfa48b912a3f3335b864",
+      "a4Points": [
+        841.9199829101562,
+        594.9599609375
+      ],
+      "textCharacters": 3170,
+      "vectorDrawingCount": 15,
+      "rasterImageCount": 0,
+      "textBoundsIssues": [],
+      "minExtractedFontPt": 9.742500305175781,
+      "maxExtractedFontPt": 27.735002517700195,
+      "textRuns": 95,
+      "unmatchedSourceTextRuns": []
+    },
+    {
+      "order": 3,
+      "source": "/Users/fe/Projects/flutter/PathToScrubs.com/content/exams/nln-nex/cheat-sheet/figures/sheet-nex-math-0bb0e25625727c596afda64e45cfbcc963135110b04c4604dcffe5132d085d44.svg",
+      "sourceSha256": "0bb0e25625727c596afda64e45cfbcc963135110b04c4604dcffe5132d085d44",
+      "a4Points": [
+        841.9199829101562,
+        594.9599609375
+      ],
+      "textCharacters": 3775,
+      "vectorDrawingCount": 11,
+      "rasterImageCount": 0,
+      "textBoundsIssues": [],
+      "minExtractedFontPt": 9.742500305175781,
+      "maxExtractedFontPt": 26.985002517700195,
+      "textRuns": 103,
+      "unmatchedSourceTextRuns": []
+    },
+    {
+      "order": 4,
+      "source": "/Users/fe/Projects/flutter/PathToScrubs.com/content/exams/nln-nex/cheat-sheet/figures/sheet-nex-biology-e8ad326de2ff8dafa27170e5285e5bcdc254cf02c5fa0d719d3b1453c2a47144.svg",
+      "sourceSha256": "e8ad326de2ff8dafa27170e5285e5bcdc254cf02c5fa0d719d3b1453c2a47144",
+      "a4Points": [
+        594.9599609375,
+        841.9199829101562
+      ],
+      "textCharacters": 4027,
+      "vectorDrawingCount": 22,
+      "rasterImageCount": 0,
+      "textBoundsIssues": [],
+      "minExtractedFontPt": 9.742500305175781,
+      "maxExtractedFontPt": 30.735002517700195,
+      "textRuns": 104,
+      "unmatchedSourceTextRuns": []
+    },
+    {
+      "order": 5,
+      "source": "/Users/fe/Projects/flutter/PathToScrubs.com/content/exams/nln-nex/cheat-sheet/figures/sheet-nex-anatomy-physiology-91738208b3387048cfd3bccddf5d29bb0d7a788d06ed05fce175899bce853506.svg",
+      "sourceSha256": "91738208b3387048cfd3bccddf5d29bb0d7a788d06ed05fce175899bce853506",
+      "a4Points": [
+        594.9599609375,
+        841.9199829101562
+      ],
+      "textCharacters": 4304,
+      "vectorDrawingCount": 24,
+      "rasterImageCount": 0,
+      "textBoundsIssues": [],
+      "minExtractedFontPt": 9.742500305175781,
+      "maxExtractedFontPt": 26.985002517700195,
+      "textRuns": 98,
+      "unmatchedSourceTextRuns": []
+    },
+    {
+      "order": 6,
+      "source": "/Users/fe/Projects/flutter/PathToScrubs.com/content/exams/nln-nex/cheat-sheet/figures/sheet-nex-chemistry-health-bbffc79ef315cfed3538515cacf05a4013c2bb3d0d732e5350fcc3188fcec8f9.svg",
+      "sourceSha256": "bbffc79ef315cfed3538515cacf05a4013c2bb3d0d732e5350fcc3188fcec8f9",
+      "a4Points": [
+        841.9199829101562,
+        594.9599609375
+      ],
+      "textCharacters": 3750,
+      "vectorDrawingCount": 13,
+      "rasterImageCount": 0,
+      "textBoundsIssues": [],
+      "minExtractedFontPt": 9.742500305175781,
+      "maxExtractedFontPt": 26.235002517700195,
+      "textRuns": 92,
+      "unmatchedSourceTextRuns": []
+    }
+  ],
+  "scope": "Mechanical compact PDF checks; semantic/visual acceptance belongs to primary."
+}
