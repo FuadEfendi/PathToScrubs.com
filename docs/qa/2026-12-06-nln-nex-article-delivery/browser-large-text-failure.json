@@ -1,0 +1,94 @@
+{
+  "checkedAtUtc": "2026-12-06T22:50:36.081Z",
+  "articleSha256": "76d844da123f5ba1582aba4eda2a3bd3b48defdf83211f003fe9d8cafd7f5a44",
+  "scope": "Mechanical local draft source QA; no editorial acceptance, live or app-runtime claim.",
+  "cases": [],
+  "links": [],
+  "assets": [],
+  "screenshots": [],
+  "print": {},
+  "cleanup": {
+    "contextsClosed": 1,
+    "browserClosed": true,
+    "serverClosed": true
+  },
+  "externalLinks": [],
+  "overflow": {
+    "viewport": 390,
+    "scrollWidth": 446,
+    "elements": [
+      {
+        "tag": "SPAN",
+        "class": "",
+        "text": "1/4 AA, 1/2 Aa, 1/4 aa1/4\\ AA,\\ 1/2\\ Aa,\\ 1/4\\ aa1/4 AA, 1/2 Aa, 1/4 aa",
+        "left": 40,
+        "right": 445.75,
+        "top": 117107.203125,
+        "width": 405.75,
+        "overflow": "visible"
+      },
+      {
+        "tag": "SPAN",
+        "class": "katex",
+        "text": "1/4 AA, 1/2 Aa, 1/4 aa1/4\\ AA,\\ 1/2\\ Aa,\\ 1/4\\ aa1/4 AA, 1/2 Aa, 1/4 aa",
+        "left": 40,
+        "right": 445.75,
+        "top": 117103.203125,
+        "width": 405.75,
+        "overflow": "visible"
+      },
+      {
+        "tag": "SPAN",
+        "class": "katex-html",
+        "text": "1/4 AA, 1/2 Aa, 1/4 aa",
+        "left": 40,
+        "right": 445.75,
+        "top": 117103.203125,
+        "width": 405.75,
+        "overflow": "visible"
+      },
+      {
+        "tag": "SPAN",
+        "class": "katex-base",
+        "text": "1/4 AA, 1/2 Aa, 1/4 aa",
+        "left": 40,
+        "right": 445.75,
+        "top": 117103.203125,
+        "width": 405.75,
+        "overflow": "visible"
+      },
+      {
+        "tag": "SPAN",
+        "class": "mord",
+        "text": "1/4",
+        "left": 337,
+        "right": 395.09375,
+        "top": 117103.203125,
+        "width": 58.09375,
+        "overflow": "visible"
+      },
+      {
+        "tag": "SPAN",
+        "class": "mspace",
+        "text": " ",
+        "left": 395.09375,
+        "right": 404.78125,
+        "top": 117103.203125,
+        "width": 9.6875,
+        "overflow": "visible"
+      },
+      {
+        "tag": "SPAN",
+        "class": "mord mathnormal",
+        "text": "aa",
+        "left": 404.78125,
+        "right": 445.75,
+        "top": 117110.203125,
+        "width": 40.96875,
+        "overflow": "visible"
+      }
+    ]
+  },
+  "status": "FAIL",
+  "error": "AssertionError [ERR_ASSERTION]: Page overflow\n    at file:///Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/nln-nex-article-delivery-20261206-2231z/scrubs-nln-render-20261206-2231z/article-browser-qa.mjs:70:7"
+}

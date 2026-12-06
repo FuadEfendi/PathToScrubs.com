@@ -1,0 +1,281 @@
+{
+  "pages": 39,
+  "bytes": 1511478,
+  "figures": [
+    {
+      "source": "figures/fig-reading-evidence-1ae7ebe4f03b302d2ca61afda4fbb6b097bb2d1bcfd74413672e1c1bfaf1d3c9.svg",
+      "minMatchedFigureLabelFontPt": 13.11,
+      "labelsMatched": 15,
+      "labelsTotal": 15,
+      "missing": [],
+      "labels": [
+        {
+          "label": "Choose the evidence operation",
+          "page": 6,
+          "fontPt": 15.87
+        },
+        {
+          "label": "Stated",
+          "page": 6,
+          "fontPt": 14.49
+        },
+        {
+          "label": "information",
+          "page": 6,
+          "fontPt": 14.49
+        },
+        {
+          "label": "Find the relevant statement.",
+          "page": 6,
+          "fontPt": 14.49
+        },
+        {
+          "label": "Match meaning and qualifiers.",
+          "page": 6,
+          "fontPt": 14.49
+        },
+        {
+          "label": "Application",
+          "page": 6,
+          "fontPt": 14.49
+        },
+        {
+          "label": "Identify every rule condition.",
+          "page": 6,
+          "fontPt": 14.49
+        },
+        {
+          "label": "Test the new case against them.",
+          "page": 6,
+          "fontPt": 14.49
+        },
+        {
+          "label": "Inference",
+          "page": 6,
+          "fontPt": 14.49
+        },
+        {
+          "label": "Link relevant textual clues.",
+          "page": 6,
+          "fontPt": 14.49
+        },
+        {
+          "label": "Use the fewest added assumptions.",
+          "page": 6,
+          "fontPt": 14.49
+        },
+        {
+          "label": "Other tasks",
+          "page": 6,
+          "fontPt": 14.49
+        },
+        {
+          "label": "Use the requested main-idea,",
+          "page": 6,
+          "fontPt": 14.49
+        },
+        {
+          "label": "purpose, tone or reference strategy.",
+          "page": 6,
+          "fontPt": 14.49
+        },
+        {
+          "label": "For every task: check scope and point of view.",
+          "page": 6,
+          "fontPt": 13.11
+        }
+      ]
+    },
+    {
+      "source": "figures/fig-unit-cancellation-58456c4149e863775fbcc4394a79e105d58c582bc99df53d0ff95900d548584f.svg",
+      "minMatchedFigureLabelFontPt": 15.58,
+      "labelsMatched": 6,
+      "labelsTotal": 6,
+      "missing": [],
+      "labels": [
+        {
+          "label": "Starting amount",
+          "page": 10,
+          "fontPt": 15.58
+        },
+        {
+          "label": "2.5 h",
+          "page": 10,
+          "fontPt": 17.71
+        },
+        {
+          "label": "Multiply by",
+          "page": 10,
+          "fontPt": 15.58
+        },
+        {
+          "label": "60 min / 1 h",
+          "page": 10,
+          "fontPt": 17.71
+        },
+        {
+          "label": "Result",
+          "page": 10,
+          "fontPt": 15.58
+        },
+        {
+          "label": "150 min",
+          "page": 10,
+          "fontPt": 17.71
+        }
+      ]
+    },
+    {
+      "source": "figures/fig-osmosis-direction-590473a39bbb61dd3718d4e1e9e8dd8d2274cf544af4a51d393fd75b054dddb0.svg",
+      "minMatchedFigureLabelFontPt": 15.29,
+      "labelsMatched": 5,
+      "labelsTotal": 5,
+      "missing": [],
+      "labels": [
+        {
+          "label": "Lower effective solute",
+          "page": 14,
+          "fontPt": 16.02
+        },
+        {
+          "label": "Higher effective solute",
+          "page": 14,
+          "fontPt": 16.02
+        },
+        {
+          "label": "Net water movement",
+          "page": 14,
+          "fontPt": 16.02
+        },
+        {
+          "label": "Dashed line: water-permeable membrane.",
+          "page": 14,
+          "fontPt": 15.29
+        },
+        {
+          "label": "Dots: nonpenetrating solute.",
+          "page": 14,
+          "fontPt": 15.29
+        }
+      ]
+    },
+    {
+      "source": "figures/fig-blood-circuit-bc01a70acc0f0f25ff2c7ad4bbab7cc99051be688315dedcbb4ee24ed8e9f295.svg",
+      "minMatchedFigureLabelFontPt": 13.41,
+      "labelsMatched": 8,
+      "labelsTotal": 8,
+      "missing": [],
+      "labels": [
+        {
+          "label": "Body tissues",
+          "page": 19,
+          "fontPt": 13.41
+        },
+        {
+          "label": "Right heart",
+          "page": 19,
+          "fontPt": 13.41
+        },
+        {
+          "label": "Lungs",
+          "page": 19,
+          "fontPt": 13.41
+        },
+        {
+          "label": "Left heart",
+          "page": 19,
+          "fontPt": 13.41
+        },
+        {
+          "label": "Systemic veins",
+          "page": 19,
+          "fontPt": 13.41
+        },
+        {
+          "label": "Pulmonary arteries",
+          "page": 19,
+          "fontPt": 13.41
+        },
+        {
+          "label": "Pulmonary veins",
+          "page": 19,
+          "fontPt": 13.41
+        },
+        {
+          "label": "Aorta and systemic arteries return blood to the tissues",
+          "page": 19,
+          "fontPt": 13.41
+        }
+      ]
+    },
+    {
+      "source": "figures/fig-prevention-purpose-d0080eb39d72aeb681a9ed0da60fa706ae88957857598f5dab6e35b1a8ea2c0f.svg",
+      "minMatchedFigureLabelFontPt": 13.11,
+      "labelsMatched": 12,
+      "labelsTotal": 12,
+      "missing": [],
+      "labels": [
+        {
+          "label": "Match the target condition and the goal",
+          "page": 27,
+          "fontPt": 15.87
+        },
+        {
+          "label": "Prevent onset",
+          "page": 27,
+          "fontPt": 14.49
+        },
+        {
+          "label": "Primary prevention",
+          "page": 27,
+          "fontPt": 14.49
+        },
+        {
+          "label": "Reduce the chance of the condition starting.",
+          "page": 27,
+          "fontPt": 14.49
+        },
+        {
+          "label": "Detect early",
+          "page": 27,
+          "fontPt": 14.49
+        },
+        {
+          "label": "Secondary prevention",
+          "page": 27,
+          "fontPt": 14.49
+        },
+        {
+          "label": "Look for an unrecognized condition.",
+          "page": 27,
+          "fontPt": 14.49
+        },
+        {
+          "label": "Limit established",
+          "page": 27,
+          "fontPt": 14.49
+        },
+        {
+          "label": "condition's effects",
+          "page": 27,
+          "fontPt": 14.49
+        },
+        {
+          "label": "Tertiary prevention",
+          "page": 27,
+          "fontPt": 14.49
+        },
+        {
+          "label": "Reduce complications or loss of function.",
+          "page": 27,
+          "fontPt": 14.49
+        },
+        {
+          "label": "Classify the purpose, rather than the location of the action.",
+          "page": 27,
+          "fontPt": 13.11
+        }
+      ]
+    }
+  ]
+}

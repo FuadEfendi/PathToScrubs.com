@@ -1,0 +1,215 @@
+{
+  "checkedAtUtc": "2026-12-06T22:56:35.382Z",
+  "articleSha256": "ffbf25ea5a3c8bd4e291f93b82644a71ae241e08f83576eddc652c55b6ce1125",
+  "scope": "Mechanical local draft source QA; no editorial acceptance, live or app-runtime claim.",
+  "cases": [
+    {
+      "width": 320,
+      "theme": "light",
+      "scale": 2,
+      "equations": 221,
+      "mathErrors": 0,
+      "figures": 5,
+      "scrollableTables": 55,
+      "scrollableFigures": 5,
+      "scrollableEquations": 3,
+      "detailsMouseKeyboard": true,
+      "beforeAfterPrint": true,
+      "globalOverflow": false,
+      "actualSurface": "rgb(255, 255, 255)"
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "scale": 2,
+      "equations": 221,
+      "mathErrors": 0,
+      "figures": 5,
+      "scrollableTables": 55,
+      "scrollableFigures": 5,
+      "scrollableEquations": 3,
+      "detailsMouseKeyboard": true,
+      "beforeAfterPrint": true,
+      "globalOverflow": false,
+      "actualSurface": "rgb(255, 255, 255)"
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "scale": 2,
+      "equations": 221,
+      "mathErrors": 0,
+      "figures": 5,
+      "scrollableTables": 55,
+      "scrollableFigures": 5,
+      "scrollableEquations": 3,
+      "detailsMouseKeyboard": true,
+      "beforeAfterPrint": true,
+      "globalOverflow": false,
+      "actualSurface": "rgb(255, 255, 255)"
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "scale": 2,
+      "equations": 221,
+      "mathErrors": 0,
+      "figures": 5,
+      "scrollableTables": 55,
+      "scrollableFigures": 5,
+      "scrollableEquations": 3,
+      "detailsMouseKeyboard": true,
+      "beforeAfterPrint": true,
+      "globalOverflow": false,
+      "actualSurface": "rgb(255, 255, 255)"
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "scale": 1,
+      "equations": 221,
+      "mathErrors": 0,
+      "figures": 5,
+      "scrollableTables": 14,
+      "scrollableFigures": 5,
+      "scrollableEquations": 1,
+      "detailsMouseKeyboard": true,
+      "beforeAfterPrint": true,
+      "globalOverflow": false,
+      "actualSurface": "rgb(255, 255, 255)"
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "scale": 1,
+      "equations": 221,
+      "mathErrors": 0,
+      "figures": 5,
+      "scrollableTables": 0,
+      "scrollableFigures": 0,
+      "scrollableEquations": 0,
+      "detailsMouseKeyboard": true,
+      "beforeAfterPrint": true,
+      "globalOverflow": false,
+      "actualSurface": "rgb(255, 255, 255)"
+    }
+  ],
+  "links": [
+    {
+      "path": "/exams/nln-nex/",
+      "status": 200,
+      "mime": "text/html"
+    },
+    {
+      "path": "/exams/nln-nex/cheat-sheet/nln-nex-cheat-sheet-full.pdf",
+      "status": 200,
+      "mime": "application/pdf",
+      "sha256": "ecd15e3b1ef77a6a34a07a46ed5e8a924878ce2d268c57952f973da6cd1951ed",
+      "bytes": 1512053
+    },
+    {
+      "path": "/exams/nln-nex/",
+      "status": 200,
+      "mime": "text/html"
+    },
+    {
+      "path": "/exams/nln-nex/",
+      "status": 200,
+      "mime": "text/html"
+    }
+  ],
+  "assets": [
+    {
+      "path": "/exams/nln-nex/cheat-sheet/figures/fig-reading-evidence-1ae7ebe4f03b302d2ca61afda4fbb6b097bb2d1bcfd74413672e1c1bfaf1d3c9.caa7217a9c15a368ce27ff0c2d3360c9.svg",
+      "sha256": "1ae7ebe4f03b302d2ca61afda4fbb6b097bb2d1bcfd74413672e1c1bfaf1d3c9",
+      "bytes": 3646,
+      "status": 200
+    },
+    {
+      "path": "/exams/nln-nex/cheat-sheet/figures/fig-unit-cancellation-58456c4149e863775fbcc4394a79e105d58c582bc99df53d0ff95900d548584f.fccef6e14dcd6f6b87e12118be7c93d2.svg",
+      "sha256": "58456c4149e863775fbcc4394a79e105d58c582bc99df53d0ff95900d548584f",
+      "bytes": 1410,
+      "status": 200
+    },
+    {
+      "path": "/exams/nln-nex/cheat-sheet/figures/fig-osmosis-direction-590473a39bbb61dd3718d4e1e9e8dd8d2274cf544af4a51d393fd75b054dddb0.090df7d18ecba2af90d15f5b6fa9cbfd.svg",
+      "sha256": "590473a39bbb61dd3718d4e1e9e8dd8d2274cf544af4a51d393fd75b054dddb0",
+      "bytes": 1670,
+      "status": 200
+    },
+    {
+      "path": "/exams/nln-nex/cheat-sheet/figures/fig-blood-circuit-bc01a70acc0f0f25ff2c7ad4bbab7cc99051be688315dedcbb4ee24ed8e9f295.ac81616d1f528fbcbfaeaaec5617be9e.svg",
+      "sha256": "bc01a70acc0f0f25ff2c7ad4bbab7cc99051be688315dedcbb4ee24ed8e9f295",
+      "bytes": 1848,
+      "status": 200
+    },
+    {
+      "path": "/exams/nln-nex/cheat-sheet/figures/fig-prevention-purpose-d0080eb39d72aeb681a9ed0da60fa706ae88957857598f5dab6e35b1a8ea2c0f.9a294f29dc1b398323efc071a51fec00.svg",
+      "sha256": "d0080eb39d72aeb681a9ed0da60fa706ae88957857598f5dab6e35b1a8ea2c0f",
+      "bytes": 3020,
+      "status": 200
+    }
+  ],
+  "screenshots": [
+    "320-light-text2-genotype.png",
+    "320-light-text2-opening.png",
+    "320-dark-text2-genotype.png",
+    "320-dark-text2-opening.png",
+    "390-light-text2-genotype.png",
+    "390-light-text2-opening.png",
+    "390-dark-text2-genotype.png",
+    "390-dark-text2-opening.png",
+    "390-light-text1-genotype.png",
+    "390-light-text1-opening.png",
+    "390-light-text1-figure-1.png",
+    "390-light-text1-figure-2.png",
+    "390-light-text1-figure-3.png",
+    "390-light-text1-figure-4.png",
+    "390-light-text1-figure-5.png",
+    "1280-light-text1-genotype.png",
+    "1280-light-text1-opening.png"
+  ],
+  "print": {
+    "eventOpensAll11": true,
+    "eventRestoresPriorState": true,
+    "actualPrintRestoresPriorState": true,
+    "pdf": "browser-print.pdf",
+    "closedForPrint": [
+      0,
+      1
+    ]
+  },
+  "cleanup": {
+    "contextsClosed": 7,
+    "browserClosed": true,
+    "serverClosed": true
+  },
+  "externalLinks": [
+    "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+    "https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely",
+    "https://www.heart.org/en/health-topics/cardiac-arrest/about-cardiac-arrest",
+    "https://www.redcross.org/take-a-class/resources/learn-first-aid/burns",
+    "https://www.redcross.org/take-a-class/resources/learn-first-aid/bleeding-life-threatening-external",
+    "https://www.redcross.org/take-a-class/resources/learn-first-aid/poison-exposure",
+    "https://www.nln.org/docs/default-source/assessment-services/nex_technical-brief_2025_v2-final.pdf",
+    "https://www.nln.org/docs/default-source/assessment-services/nex-technical-manual-2024-03-21.pdf",
+    "https://www.nln.org/education/assessment-services/student-resources",
+    "https://www.nln.org/education/assessment-services/student-resources/virtual-exams",
+    "https://drive.google.com/file/d/1tDyVBKpL4KRwAGBPmhbkWJjhrDrQ1flT/view?usp=sharing"
+  ],
+  "targetedFormatRepair": true,
+  "focusedOverflowOnly": false,
+  "noJavaScript": {
+    "all11ExamplesOpen": true
+  },
+  "productionDraftOmission": true,
+  "articleUnchanged": true,
+  "status": "PASS",
+  "reusedOrdinaryCases": {
+    "receipt": "browser-ordinary-cases-before-format-repair.json",
+    "sourceSha256": "76d844da123f5ba1582aba4eda2a3bd3b48defdf83211f003fe9d8cafd7f5a44",
+    "count": 6,
+    "scope": "1280/390/320px light/dark preference ordinary-size layout, figures, tables and details behavior. Primary authorized reuse after exactly two formatting-only math changes; latest six targeted cases cover320/390px200% light/dark plus390/1280 ordinary, exactfinal221equations, links, print and download hash."
+  },
+  "colorPreferenceBehavior": "Light and dark OS color preferences tested. Existing site keeps its white reading surface in both."
+}

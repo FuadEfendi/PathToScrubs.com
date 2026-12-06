@@ -1,0 +1,61 @@
+{
+  "checkedAtUtc": "2026-12-06T22:54:46.500Z",
+  "articleSha256": "ffbf25ea5a3c8bd4e291f93b82644a71ae241e08f83576eddc652c55b6ce1125",
+  "scope": "Mechanical local draft source QA; no editorial acceptance, live or app-runtime claim.",
+  "cases": [
+    {
+      "width": 320,
+      "theme": "light",
+      "scale": 2,
+      "equations": 221,
+      "mathErrors": 0,
+      "figures": 5,
+      "globalOverflow": false
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "scale": 2,
+      "equations": 221,
+      "mathErrors": 0,
+      "figures": 5,
+      "globalOverflow": false
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "scale": 2,
+      "equations": 221,
+      "mathErrors": 0,
+      "figures": 5,
+      "globalOverflow": false
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "scale": 2,
+      "equations": 221,
+      "mathErrors": 0,
+      "figures": 5,
+      "globalOverflow": false
+    }
+  ],
+  "links": [],
+  "assets": [],
+  "screenshots": [],
+  "print": {},
+  "cleanup": {
+    "contextsClosed": 5,
+    "browserClosed": true,
+    "serverClosed": true
+  },
+  "externalLinks": [],
+  "targetedFormatRepair": false,
+  "focusedOverflowOnly": true,
+  "noJavaScript": {
+    "all11ExamplesOpen": true
+  },
+  "productionDraftOmission": true,
+  "articleUnchanged": true,
+  "status": "PASS"
+}

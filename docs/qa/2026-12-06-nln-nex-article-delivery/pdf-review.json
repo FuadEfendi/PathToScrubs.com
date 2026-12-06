@@ -1,0 +1,157 @@
+{
+  "checkedAtUtc": "2026-12-06T22:46:24.729273+00:00",
+  "articleSha256": "ffbf25ea5a3c8bd4e291f93b82644a71ae241e08f83576eddc652c55b6ce1125",
+  "figures": [
+    {
+      "source": "figures/fig-reading-evidence-1ae7ebe4f03b302d2ca61afda4fbb6b097bb2d1bcfd74413672e1c1bfaf1d3c9.svg",
+      "sha256": "1ae7ebe4f03b302d2ca61afda4fbb6b097bb2d1bcfd74413672e1c1bfaf1d3c9",
+      "png": "figure-01.png",
+      "viewBox": {
+        "x": 0,
+        "y": 0,
+        "width": 760,
+        "height": 514
+      },
+      "textElements": 15,
+      "textOutsideViewBox": []
+    },
+    {
+      "source": "figures/fig-unit-cancellation-58456c4149e863775fbcc4394a79e105d58c582bc99df53d0ff95900d548584f.svg",
+      "sha256": "58456c4149e863775fbcc4394a79e105d58c582bc99df53d0ff95900d548584f",
+      "png": "figure-02.png",
+      "viewBox": {
+        "x": 0,
+        "y": 0,
+        "width": 740,
+        "height": 145
+      },
+      "textElements": 6,
+      "textOutsideViewBox": []
+    },
+    {
+      "source": "figures/fig-osmosis-direction-590473a39bbb61dd3718d4e1e9e8dd8d2274cf544af4a51d393fd75b054dddb0.svg",
+      "sha256": "590473a39bbb61dd3718d4e1e9e8dd8d2274cf544af4a51d393fd75b054dddb0",
+      "png": "figure-03.png",
+      "viewBox": {
+        "x": 0,
+        "y": 0,
+        "width": 720,
+        "height": 250
+      },
+      "textElements": 5,
+      "textOutsideViewBox": []
+    },
+    {
+      "source": "figures/fig-blood-circuit-bc01a70acc0f0f25ff2c7ad4bbab7cc99051be688315dedcbb4ee24ed8e9f295.svg",
+      "sha256": "bc01a70acc0f0f25ff2c7ad4bbab7cc99051be688315dedcbb4ee24ed8e9f295",
+      "png": "figure-04.png",
+      "viewBox": {
+        "x": 0,
+        "y": 0,
+        "width": 860,
+        "height": 230
+      },
+      "textElements": 8,
+      "textOutsideViewBox": []
+    },
+    {
+      "source": "figures/fig-prevention-purpose-d0080eb39d72aeb681a9ed0da60fa706ae88957857598f5dab6e35b1a8ea2c0f.svg",
+      "sha256": "d0080eb39d72aeb681a9ed0da60fa706ae88957857598f5dab6e35b1a8ea2c0f",
+      "png": "figure-05.png",
+      "viewBox": {
+        "x": 0,
+        "y": 0,
+        "width": 760,
+        "height": 418
+      },
+      "textElements": 12,
+      "textOutsideViewBox": []
+    }
+  ],
+  "pdf": {
+    "file": "content/exams/nln-nex/cheat-sheet/nln-nex-cheat-sheet-full.pdf",
+    "sha256": "ecd15e3b1ef77a6a34a07a46ed5e8a924878ce2d268c57952f973da6cd1951ed",
+    "pages": 39,
+    "bytes": 1512053,
+    "outlineEntries": 51,
+    "allPagesNonempty": true,
+    "textOutsidePage": [],
+    "siteImprint": true,
+    "detailsSummaries": {
+      "Worked reading example: later attendance versus total use": true,
+      "Worked percentages: changed bases and successive adjustments": true,
+      "Worked ratio example: red and blue objects": true,
+      "Worked data examples: pooled means, rates and an outlier": true,
+      "Worked chromosome count before and after meiosis": true,
+      "Worked inheritance example: genotype and phenotype probabilities": true,
+      "Worked experiment: isolate light from a water confounder": true,
+      "Original Verbal practice: word meaning, rules and inference": true,
+      "Original Mathematics practice: signs, units, bases and data": true,
+      "Original Science practice: mechanisms, routes and prevention": true,
+      "Answer explanations for all 23 original demonstrations": true
+    },
+    "all23AnswerHeading": true,
+    "figurePngCount": 5,
+    "pageRenders": 39,
+    "all23ExampleAndAnswerMarkers": {
+      "V1": 3,
+      "V2": 3,
+      "V3": 4,
+      "V4": 2,
+      "V5": 4,
+      "M1": 3,
+      "M2": 3,
+      "M3": 3,
+      "M4": 3,
+      "M5": 3,
+      "M6": 2,
+      "M7": 3,
+      "S1": 3,
+      "S2": 2,
+      "S3": 3,
+      "S4": 3,
+      "S5": 2,
+      "S6": 3,
+      "S7": 3,
+      "S8": 3,
+      "S9": 3,
+      "S10": 2,
+      "S11": 3
+    },
+    "all23AtLeastTwice": true
+  },
+  "cleanup": {
+    "figureBrowserClosed": true
+  },
+  "reuseEvidence": "Complete39-page print-size layout scan reused for unchanged pages. Parent formatting repairs changed onlypage16 (genotype inline group split) andpage9 (display calculation); both latest pages visually inspected. Every final page has been rendered and checked for bounds/nonempty content.",
+  "actualLayoutVisualReview": {
+    "reviewedBy": "Codex mechanical render agent; semantic acceptance remains primary",
+    "all39PagesScanned": true,
+    "contacts": [
+      "pages-01-09.png",
+      "pages-10-18.png",
+      "pages-19-27.png",
+      "pages-28-36.png",
+      "pages-37-39.png"
+    ],
+    "figuresAll5Inspected": true,
+    "detailPagesInspected": [
+      6,
+      9,
+      16,
+      27
+    ],
+    "findings": "Consistent margins, headings, repeated table headers and continuation rows. No clipping/overlap/missing glyphs found in the complete contact scan. Repaired figure labels and arrows are readable; figure-label metrics verify all46 labels. Final source/figure meanings were reviewed by primary separately.",
+    "primaryVisualReadback": "Primary reported visual PASS on print-size pages6/27 and the five-figure contact."
+  },
+  "finalFormatRepairs": {
+    "changedSincePrintSizeProof": [
+      9,
+      16
+    ],
+    "changedSincePreviousFinal": [
+      9
+    ],
+    "actualVisualCheck": "Latest page9 display-math calculation and page16 wrapped genotype fractions inspected; clean margins, complete symbols and readable surrounding paragraph. Other37pages reuse pixel-identical approved print-size evidence."
+  }
+}

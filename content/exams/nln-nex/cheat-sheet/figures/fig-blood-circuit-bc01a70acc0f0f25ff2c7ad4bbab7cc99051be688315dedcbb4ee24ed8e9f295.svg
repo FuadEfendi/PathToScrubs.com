@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="230" viewBox="0 0 860 230">
+  <rect x="0" y="0" width="100%" height="100%" fill="#ffffff" />
+  <title>Pulmonary and systemic blood circuit</title>
+  <desc>Systemic veins return blood from tissues to the right heart. Pulmonary arteries go from the right heart to the lungs, and pulmonary veins return from the lungs to the left heart. The left heart sends blood through the aorta and systemic arteries back to the tissues.</desc>
+  <defs>
+    <marker id="blood-head" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+      <path d="M0 0 L9 4.5 L0 9 Z" fill="#222222" />
+    </marker>
+  </defs>
+  <g stroke="#222222" stroke-width="2">
+    <rect x="24" y="72" width="154" height="56" rx="8" fill="#ffffff" />
+    <rect x="247" y="72" width="154" height="56" rx="8" fill="#ffffff" />
+    <rect x="469" y="72" width="154" height="56" rx="8" fill="#ffffff" />
+    <rect x="692" y="72" width="144" height="56" rx="8" fill="#ffffff" />
+  </g>
+  <g fill="none" stroke="#222222" stroke-width="2.5" marker-end="url(#blood-head)">
+    <path d="M181 100 H241" />
+    <path d="M404 100 H463" />
+    <path d="M626 100 H686" />
+    <path d="M764 130 V176 H101 V133" />
+  </g>
+  <g fill="#222222" text-anchor="middle" font-family="sans-serif">
+    <text x="101" y="107" font-size="22">Body tissues</text>
+    <text x="324" y="107" font-size="22">Right heart</text>
+    <text x="546" y="107" font-size="22">Lungs</text>
+    <text x="764" y="107" font-size="22">Left heart</text>
+    <text x="212" y="54" font-size="22">Systemic veins</text>
+    <text x="435" y="54" font-size="22">Pulmonary arteries</text>
+    <text x="657" y="54" font-size="22">Pulmonary veins</text>
+    <text x="432" y="207" font-size="22">Aorta and systemic arteries return blood to the tissues</text>
+  </g>
+</svg>

@@ -1,0 +1,65 @@
+{
+  "checkedAtUtc": "2026-12-06T22:53:02.052Z",
+  "articleSha256": "652eb8c91b170dfcd70e03461136f5dcd22d40b78ff3d1ee8cdb3cbe192d8315",
+  "scope": "Mechanical local draft source QA; no editorial acceptance, live or app-runtime claim.",
+  "cases": [],
+  "links": [],
+  "assets": [],
+  "screenshots": [],
+  "print": {},
+  "cleanup": {
+    "contextsClosed": 1,
+    "browserClosed": true,
+    "serverClosed": true
+  },
+  "externalLinks": [],
+  "targetedFormatRepair": true,
+  "overflow": {
+    "viewport": 320,
+    "scrollWidth": 328,
+    "elements": [
+      {
+        "tag": "SPAN",
+        "class": "",
+        "text": "80(0.75)(1.05)=$6380(0.75)(1.05)=\\$6380(0.75)(1.05)=$63",
+        "left": 40,
+        "right": 328.328125,
+        "top": 78781.3125,
+        "width": 288.328125,
+        "overflow": "visible"
+      },
+      {
+        "tag": "SPAN",
+        "class": "katex",
+        "text": "80(0.75)(1.05)=$6380(0.75)(1.05)=\\$6380(0.75)(1.05)=$63",
+        "left": 40,
+        "right": 328.328125,
+        "top": 78777.3125,
+        "width": 288.328125,
+        "overflow": "visible"
+      },
+      {
+        "tag": "SPAN",
+        "class": "katex-html",
+        "text": "80(0.75)(1.05)=$63",
+        "left": 40,
+        "right": 328.328125,
+        "top": 78777.3125,
+        "width": 288.328125,
+        "overflow": "visible"
+      },
+      {
+        "tag": "SPAN",
+        "class": "katex-base",
+        "text": "80(0.75)(1.05)=",
+        "left": 40,
+        "right": 328.328125,
+        "top": 78777.3125,
+        "width": 288.328125,
+        "overflow": "visible"
+      }
+    ]
+  },
+  "status": "FAIL",
+  "error": "AssertionError [ERR_ASSERTION]: Page overflow\n    at file:///Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/nln-nex-article-delivery-20261206-2231z/scrubs-nln-render-20261206-2231z/article-browser-qa.mjs:73:7"
+}
