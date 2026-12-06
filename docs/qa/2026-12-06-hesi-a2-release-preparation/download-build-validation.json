@@ -1,0 +1,9 @@
+{
+  "articlePages": 37,
+  "referenceSheetPages": 6,
+  "status": "PASS_LOCAL_SOURCE_BUILD",
+  "checkedAtUtc": "2026-12-06T18:54:09.442151+00:00",
+  "articleSha256": "0db1a3397c61103b5d0e938e0eeadf4f74e00aa8eddef75ff23d1871d51ac314",
+  "sourceReview": "mastery-scrubs/elsevier/hesi-a2/qa/growth-phase1-refresh-20261206/website-release-source-review.json",
+  "liveVerified": false
+}

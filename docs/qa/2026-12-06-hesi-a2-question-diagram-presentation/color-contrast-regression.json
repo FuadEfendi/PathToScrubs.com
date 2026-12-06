@@ -1,0 +1,88 @@
+{
+  "name": "Dark diagram labels contrast with opaque nodes and the transparent canvas surface",
+  "status": "pass",
+  "details": {
+    "paints": {
+      "bodyBackground": "rgb(255, 255, 255)",
+      "surface": "rgb(20, 35, 56)",
+      "svgBackground": "rgba(0, 0, 0, 0)",
+      "canvasFill": "rgba(0, 0, 0, 0)",
+      "nodeFills": [
+        "rgb(36, 54, 78)",
+        "rgb(36, 54, 78)"
+      ],
+      "labels": [
+        {
+          "text": "1.25 hours",
+          "fill": "rgb(238, 245, 255)"
+        },
+        {
+          "text": "75 minutes",
+          "fill": "rgb(238, 245, 255)"
+        },
+        {
+          "text": "Multiply by 60",
+          "fill": "rgb(238, 245, 255)"
+        },
+        {
+          "text": "1 hour = 60 minutes",
+          "fill": "rgb(238, 245, 255)"
+        }
+      ],
+      "supportingText": [
+        {
+          "text": "Scroll sideways if needed. Open full-size diagram in a new tab",
+          "color": "rgb(196, 212, 231)"
+        },
+        {
+          "text": "Open full-size diagram in a new tab",
+          "color": "rgb(170, 209, 255)"
+        },
+        {
+          "text": "Text description",
+          "color": "rgb(170, 209, 255)"
+        },
+        {
+          "text": "To convert hours to minutes, multiply the number of hours by 60. Example: 1.25 hours multiplied by 60 equals 75 minutes.",
+          "color": "rgb(196, 212, 231)"
+        }
+      ]
+    },
+    "labelContrasts": [
+      {
+        "text": "1.25 hours",
+        "surface": 14.420960139768916,
+        "nodes": [
+          11.175618213806164,
+          11.175618213806164
+        ]
+      },
+      {
+        "text": "75 minutes",
+        "surface": 14.420960139768916,
+        "nodes": [
+          11.175618213806164,
+          11.175618213806164
+        ]
+      },
+      {
+        "text": "Multiply by 60",
+        "surface": 14.420960139768916,
+        "nodes": [
+          11.175618213806164,
+          11.175618213806164
+        ]
+      },
+      {
+        "text": "1 hour = 60 minutes",
+        "surface": 14.420960139768916,
+        "nodes": [
+          11.175618213806164,
+          11.175618213806164
+        ]
+      }
+    ],
+    "minimumTextContrast": 4.5,
+    "pageThemeUnchanged": true
+  }
+}

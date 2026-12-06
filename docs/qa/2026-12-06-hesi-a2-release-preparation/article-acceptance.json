@@ -1,0 +1,30 @@
+{
+  "editorialAccepted": true,
+  "reviewedBy": "Codex active session / scrubs-hesi-sheets-20261206-1634z",
+  "reviewedAtUtc": "2026-12-06T18:53:38.503499+00:00",
+  "articleSha256": "0db1a3397c61103b5d0e938e0eeadf4f74e00aa8eddef75ff23d1871d51ac314",
+  "priorAcceptedArticleSha256": "afb5d1b8e67deb537f9007cd780d4bb2f40fefbfa84cca551de9c0481f941fb8",
+  "article": "../PathToScrubs.com/content/exams/hesi-a2/cheat-sheet/index.md",
+  "titlePreserved": "HESI A2 Cheat Sheet",
+  "educationalBodyPreservedExactly": true,
+  "revision": "Only draft flag and introductory practice availability/app/module links changed for authorized release preparation. Title, date, educational sections, examples, figure bytes and accepted SVG-sheet meaning preserved.",
+  "fullPdf": {
+    "file": "hesi-a2-cheat-sheet-full.pdf",
+    "sha256": "213681a4f08cfe4a499e3600c53d1791aff06d8b0f232cab036b42d31e14b150",
+    "pages": 37,
+    "bytes": 1667663
+  },
+  "reusedOriginalAcceptance": "docs/cheat-sheets/growth/Scrubs/hesi-a2/delivery/batch_6b1585d2014c8190842a410c8895f56b/Scrubs/hesi-a2/article-acceptance.json",
+  "newEvidence": "docs/cheat-sheets/growth/Scrubs/hesi-a2/sheets/Scrubs/hesi-a2/delivery/batch_6b158cdbcf2481908258ba4318da150c/Scrubs/hesi-a2/sheet-review.json",
+  "release": "Local release candidate; primary verifies QBank readiness before commit/deployment.",
+  "originalFrozenArticleSha256": "d93cb5b674bea23e7591b0897f23e7412aa29756f3f3156b12eafab986f10729",
+  "priorRevisionReceipt": "docs/cheat-sheets/growth/Scrubs/hesi-a2/sheets/Scrubs/hesi-a2/delivery/batch_6b158cdbcf2481908258ba4318da150c/Scrubs/hesi-a2/article-revision-acceptance.json",
+  "pdfReview": "../PathToScrubs.com/docs/qa/2026-12-06-hesi-a2-release-preparation/full-pdf-review.json",
+  "preservation": {
+    "priorArticle": "docs/cheat-sheets/growth/Scrubs/hesi-a2/sheets/Scrubs/hesi-a2/delivery/batch_6b158cdbcf2481908258ba4318da150c/Scrubs/hesi-a2/article-before-release.md",
+    "priorArticleSha256": "afb5d1b8e67deb537f9007cd780d4bb2f40fefbfa84cca551de9c0481f941fb8",
+    "priorFullPdf": "docs/cheat-sheets/growth/Scrubs/hesi-a2/sheets/Scrubs/hesi-a2/delivery/batch_6b158cdbcf2481908258ba4318da150c/Scrubs/hesi-a2/hesi-a2-cheat-sheet-full-before-release.pdf",
+    "priorFullPdfSha256": "5bc5d1dcb94729fc4f307d957b532d2e37d672d1ae77573776ca96ceccbf5d4d",
+    "exactScopedReplacementVerified": true
+  }
+}

@@ -6,8 +6,10 @@ exam_id: hesi-a2
 date: 2026-12-06
 weight: 70
 math: true
-draft: true
+draft: false
 ---
+
+[Download the compact Printable reference sheets PDF](hesi-a2-cheat-sheet.pdf) (6 A4 pages, 1.4 MB) · [Download the full Cheat Sheet PDF](hesi-a2-cheat-sheet-full.pdf) (37 pages, 1.7 MB)
 
 <style>
 .hesi-article-figure { overflow-x: auto; margin: 1rem 0; }
@@ -15,11 +17,20 @@ draft: true
 @media print { .hesi-article-figure { overflow: visible; } .hesi-article-figure img { min-width: 0; } }
 </style>
 
-[Download the full Cheat Sheet PDF](hesi-a2-cheat-sheet-full.pdf) (37 pages, 1.7 MB)
-
 Review the seven HESI A2 academic modules with worked examples, decision rules and lookup tables. Start with the modules your school requires, then use your errors to choose what to revisit.
 
-The Path to Scrubs HESI A2 practice bank is in development. The examples below are original study demonstrations, separate from a bank-backed public sample.
+For question practice, [open HESI A2 in the app](/app/#/quiz-setup/hesi-a2) and check the [module coverage](../). The examples below are original study demonstrations, separate from the bank-backed public sample.
+
+## Printable reference sheets
+
+Use the compact PDF for printing, or open the individual A4 SVG sheets below. Each sheet opens at print size; scroll or zoom to inspect its detail.
+
+- [Basic Math Skills (SVG)](figures/sheet-hesi-a2-math-4834c437ef9fc5b1bccb26197232ce9fefd0d6b846af00b0d88751f6be00c1c8.svg)
+- [Reading Comprehension and Vocabulary (SVG)](figures/sheet-hesi-a2-reading-vocab-78790916c5a87340afcefc289855c02f359d10e8c301c10b9747bb68f25eb510.svg)
+- [Grammar and Usage (SVG)](figures/sheet-hesi-a2-grammar-acfeb519b2e6514781d6aaf2632bedf14b3f0a117270b732f106a6cbdc924f85.svg)
+- [Biology (SVG)](figures/sheet-hesi-a2-biology-97d8699f1b776401982414e3ec7413ded6791ded9f67153fdae73cb06369bcac.svg)
+- [Chemistry (SVG)](figures/sheet-hesi-a2-chemistry-0443cd51d4801362f8f689d3bce2cf1c1bc4076c116e93dc75905067b881ab19.svg)
+- [Anatomy and Physiology (SVG)](figures/sheet-hesi-a2-anatomy-a7bb8d221c1802d698b176a9896b77f157cb32b5866f15878e9474903afcf7cb.svg)
 
 ## Scope, sources, and your study plan
 
@@ -944,3 +955,20 @@ These are study conversions. For any question that supplies a conversion factor,
 | Response loop | Stimulus → receptor → control center → effector → response. Decide whether the response counteracts the disturbance or amplifies it toward an endpoint. |
 
 **Last pass before answering:** Check the stem for **NOT**, the number for its **unit and base**, the passage answer for **scope**, the sentence for its **true subject**, and the science answer for **direction and location**. Those checks catch many errors even when you already know the underlying material.
+
+
+<script>
+(function () {
+  let printState = null;
+  window.addEventListener('beforeprint', function () {
+    if (printState) return;
+    printState = Array.from(document.querySelectorAll('details.cheat-sheet-notes, details.cheat-sheet-walkthrough')).map(function (note) { return [note, note.open]; });
+    printState.forEach(function (entry) { entry[0].open = true; });
+  });
+  window.addEventListener('afterprint', function () {
+    if (!printState) return;
+    printState.forEach(function (entry) { entry[0].open = entry[1]; });
+    printState = null;
+  });
+})();
+</script>

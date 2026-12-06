@@ -397,4 +397,4 @@ Each proposed addition reports an accurate result from the pilot. Which sentence
 
 ## Keep practicing
 
-Use the explanation to identify the skill behind an error, then try the corresponding topic in the [ATI TEAS 7 app bank](/app/#/quiz-setup/ati-teas-7). One free practice session includes up to ten questions. The current bank contains Reading 78, Math 68, Science 88, and English and Language Usage 66. HESI A2 and NLN NEX remain planned.
+Use the explanation to identify the skill behind an error, then try the corresponding topic in the [ATI TEAS 7 app bank](/app/#/quiz-setup/ati-teas-7). One free practice session includes up to ten questions. The current bank contains Reading 78, Math 68, Science 88, and English and Language Usage 66. HESI A2 practice is also available; NLN NEX remains planned.

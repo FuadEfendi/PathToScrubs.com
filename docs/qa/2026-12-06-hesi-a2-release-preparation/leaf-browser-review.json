@@ -1,0 +1,741 @@
+{
+  "scope": "Local source activation candidate only; release and QBank decisions belong to primary.",
+  "pages": [
+    {
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "light",
+      "route": "/exams/hesi-a2/",
+      "metrics": {
+        "title": "HESI Admission Assessment (A2)",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "1280-light-hub.png"
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "light",
+      "route": "/exams/hesi-a2/exam-blueprint/",
+      "metrics": {
+        "title": "HESI A2 Exam Blueprint",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "1280-light-exam-blueprint.png"
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "light",
+      "route": "/exams/hesi-a2/study-plan/",
+      "metrics": {
+        "title": "HESI A2 Study Plan",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "1280-light-study-plan.png"
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "light",
+      "route": "/exams/hesi-a2/official-resources/",
+      "metrics": {
+        "title": "HESI A2 Official Resources",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "1280-light-official-resources.png"
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "light",
+      "route": "/exams/hesi-a2/scenario-guide/",
+      "metrics": {
+        "title": "HESI A2 Scenario Guide",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 2,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "1280-light-scenario-guide.png"
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "light",
+      "route": "/exams/hesi-a2/exam-experience/",
+      "metrics": {
+        "title": "HESI A2 Exam Experience",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "1280-light-exam-experience.png"
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "light",
+      "route": "/exams/hesi-a2/cheat-sheet/",
+      "metrics": {
+        "title": "HESI A2 Cheat Sheet",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 249,
+        "mathErrors": 0,
+        "openExamples": 6
+      },
+      "file": "1280-light-cheat-sheet.png"
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "dark",
+      "route": "/exams/hesi-a2/",
+      "metrics": {
+        "title": "HESI Admission Assessment (A2)",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "1280-dark-hub.png"
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "dark",
+      "route": "/exams/hesi-a2/exam-blueprint/",
+      "metrics": {
+        "title": "HESI A2 Exam Blueprint",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "1280-dark-exam-blueprint.png"
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "dark",
+      "route": "/exams/hesi-a2/study-plan/",
+      "metrics": {
+        "title": "HESI A2 Study Plan",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "1280-dark-study-plan.png"
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "dark",
+      "route": "/exams/hesi-a2/official-resources/",
+      "metrics": {
+        "title": "HESI A2 Official Resources",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "1280-dark-official-resources.png"
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "dark",
+      "route": "/exams/hesi-a2/scenario-guide/",
+      "metrics": {
+        "title": "HESI A2 Scenario Guide",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 2,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "1280-dark-scenario-guide.png"
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "dark",
+      "route": "/exams/hesi-a2/exam-experience/",
+      "metrics": {
+        "title": "HESI A2 Exam Experience",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "1280-dark-exam-experience.png"
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "dark",
+      "route": "/exams/hesi-a2/cheat-sheet/",
+      "metrics": {
+        "title": "HESI A2 Cheat Sheet",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 249,
+        "mathErrors": 0,
+        "openExamples": 6
+      },
+      "file": "1280-dark-cheat-sheet.png"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "light",
+      "route": "/exams/hesi-a2/",
+      "metrics": {
+        "title": "HESI Admission Assessment (A2)",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "320-light-hub.png"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "light",
+      "route": "/exams/hesi-a2/exam-blueprint/",
+      "metrics": {
+        "title": "HESI A2 Exam Blueprint",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "320-light-exam-blueprint.png"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "light",
+      "route": "/exams/hesi-a2/study-plan/",
+      "metrics": {
+        "title": "HESI A2 Study Plan",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "320-light-study-plan.png"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "light",
+      "route": "/exams/hesi-a2/official-resources/",
+      "metrics": {
+        "title": "HESI A2 Official Resources",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "320-light-official-resources.png"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "light",
+      "route": "/exams/hesi-a2/scenario-guide/",
+      "metrics": {
+        "title": "HESI A2 Scenario Guide",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 2,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "320-light-scenario-guide.png"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "light",
+      "route": "/exams/hesi-a2/exam-experience/",
+      "metrics": {
+        "title": "HESI A2 Exam Experience",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "320-light-exam-experience.png"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "light",
+      "route": "/exams/hesi-a2/cheat-sheet/",
+      "metrics": {
+        "title": "HESI A2 Cheat Sheet",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 249,
+        "mathErrors": 0,
+        "openExamples": 6
+      },
+      "file": "320-light-cheat-sheet.png"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "dark",
+      "route": "/exams/hesi-a2/",
+      "metrics": {
+        "title": "HESI Admission Assessment (A2)",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "320-dark-hub.png"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "dark",
+      "route": "/exams/hesi-a2/exam-blueprint/",
+      "metrics": {
+        "title": "HESI A2 Exam Blueprint",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "320-dark-exam-blueprint.png"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "dark",
+      "route": "/exams/hesi-a2/study-plan/",
+      "metrics": {
+        "title": "HESI A2 Study Plan",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "320-dark-study-plan.png"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "dark",
+      "route": "/exams/hesi-a2/official-resources/",
+      "metrics": {
+        "title": "HESI A2 Official Resources",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "320-dark-official-resources.png"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "dark",
+      "route": "/exams/hesi-a2/scenario-guide/",
+      "metrics": {
+        "title": "HESI A2 Scenario Guide",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 2,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "320-dark-scenario-guide.png"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "dark",
+      "route": "/exams/hesi-a2/exam-experience/",
+      "metrics": {
+        "title": "HESI A2 Exam Experience",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "320-dark-exam-experience.png"
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "dark",
+      "route": "/exams/hesi-a2/cheat-sheet/",
+      "metrics": {
+        "title": "HESI A2 Cheat Sheet",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 249,
+        "mathErrors": 0,
+        "openExamples": 6
+      },
+      "file": "320-dark-cheat-sheet.png"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "light",
+      "route": "/exams/hesi-a2/",
+      "metrics": {
+        "title": "HESI Admission Assessment (A2)",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "390-light-hub.png"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "light",
+      "route": "/exams/hesi-a2/exam-blueprint/",
+      "metrics": {
+        "title": "HESI A2 Exam Blueprint",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "390-light-exam-blueprint.png"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "light",
+      "route": "/exams/hesi-a2/study-plan/",
+      "metrics": {
+        "title": "HESI A2 Study Plan",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "390-light-study-plan.png"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "light",
+      "route": "/exams/hesi-a2/official-resources/",
+      "metrics": {
+        "title": "HESI A2 Official Resources",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "390-light-official-resources.png"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "light",
+      "route": "/exams/hesi-a2/scenario-guide/",
+      "metrics": {
+        "title": "HESI A2 Scenario Guide",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 2,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "390-light-scenario-guide.png"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "light",
+      "route": "/exams/hesi-a2/exam-experience/",
+      "metrics": {
+        "title": "HESI A2 Exam Experience",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "390-light-exam-experience.png"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "light",
+      "route": "/exams/hesi-a2/cheat-sheet/",
+      "metrics": {
+        "title": "HESI A2 Cheat Sheet",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 249,
+        "mathErrors": 0,
+        "openExamples": 6
+      },
+      "file": "390-light-cheat-sheet.png"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "dark",
+      "route": "/exams/hesi-a2/",
+      "metrics": {
+        "title": "HESI Admission Assessment (A2)",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "390-dark-hub.png"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "dark",
+      "route": "/exams/hesi-a2/exam-blueprint/",
+      "metrics": {
+        "title": "HESI A2 Exam Blueprint",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "390-dark-exam-blueprint.png"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "dark",
+      "route": "/exams/hesi-a2/study-plan/",
+      "metrics": {
+        "title": "HESI A2 Study Plan",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "390-dark-study-plan.png"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "dark",
+      "route": "/exams/hesi-a2/official-resources/",
+      "metrics": {
+        "title": "HESI A2 Official Resources",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "390-dark-official-resources.png"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "dark",
+      "route": "/exams/hesi-a2/scenario-guide/",
+      "metrics": {
+        "title": "HESI A2 Scenario Guide",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 2,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "390-dark-scenario-guide.png"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "dark",
+      "route": "/exams/hesi-a2/exam-experience/",
+      "metrics": {
+        "title": "HESI A2 Exam Experience",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 0,
+        "mathErrors": 0,
+        "openExamples": 0
+      },
+      "file": "390-dark-exam-experience.png"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "dark",
+      "route": "/exams/hesi-a2/cheat-sheet/",
+      "metrics": {
+        "title": "HESI A2 Cheat Sheet",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "horizontalOverflow": false,
+        "mathCount": 249,
+        "mathErrors": 0,
+        "openExamples": 6
+      },
+      "file": "390-dark-cheat-sheet.png"
+    }
+  ],
+  "downloads": [
+    {
+      "route": "/exams/hesi-a2/cheat-sheet/hesi-a2-cheat-sheet.pdf",
+      "label": "Download the compact Printable reference sheets PDF",
+      "bytes": 1405691,
+      "mime": "application/pdf",
+      "sha256": "85e51bc059a45d00cf31219482b05454919535d42b5815e7c7944126111a935b"
+    },
+    {
+      "route": "/exams/hesi-a2/cheat-sheet/hesi-a2-cheat-sheet-full.pdf",
+      "label": "Download the full Cheat Sheet PDF",
+      "bytes": 1667663,
+      "mime": "application/pdf",
+      "sha256": "213681a4f08cfe4a499e3600c53d1791aff06d8b0f232cab036b42d31e14b150"
+    },
+    {
+      "route": "/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-math-4834c437ef9fc5b1bccb26197232ce9fefd0d6b846af00b0d88751f6be00c1c8.svg",
+      "label": "Basic Math Skills (SVG)",
+      "bytes": 8699,
+      "mime": "image/svg+xml",
+      "sha256": "4834c437ef9fc5b1bccb26197232ce9fefd0d6b846af00b0d88751f6be00c1c8"
+    },
+    {
+      "route": "/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-reading-vocab-78790916c5a87340afcefc289855c02f359d10e8c301c10b9747bb68f25eb510.svg",
+      "label": "Reading Comprehension and Vocabulary (SVG)",
+      "bytes": 11315,
+      "mime": "image/svg+xml",
+      "sha256": "78790916c5a87340afcefc289855c02f359d10e8c301c10b9747bb68f25eb510"
+    },
+    {
+      "route": "/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-grammar-acfeb519b2e6514781d6aaf2632bedf14b3f0a117270b732f106a6cbdc924f85.svg",
+      "label": "Grammar and Usage (SVG)",
+      "bytes": 11013,
+      "mime": "image/svg+xml",
+      "sha256": "acfeb519b2e6514781d6aaf2632bedf14b3f0a117270b732f106a6cbdc924f85"
+    },
+    {
+      "route": "/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-biology-97d8699f1b776401982414e3ec7413ded6791ded9f67153fdae73cb06369bcac.svg",
+      "label": "Biology (SVG)",
+      "bytes": 10512,
+      "mime": "image/svg+xml",
+      "sha256": "97d8699f1b776401982414e3ec7413ded6791ded9f67153fdae73cb06369bcac"
+    },
+    {
+      "route": "/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-chemistry-0443cd51d4801362f8f689d3bce2cf1c1bc4076c116e93dc75905067b881ab19.svg",
+      "label": "Chemistry (SVG)",
+      "bytes": 11326,
+      "mime": "image/svg+xml",
+      "sha256": "0443cd51d4801362f8f689d3bce2cf1c1bc4076c116e93dc75905067b881ab19"
+    },
+    {
+      "route": "/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-anatomy-a7bb8d221c1802d698b176a9896b77f157cb32b5866f15878e9474903afcf7cb.svg",
+      "label": "Anatomy and Physiology (SVG)",
+      "bytes": 12841,
+      "mime": "image/svg+xml",
+      "sha256": "a7bb8d221c1802d698b176a9896b77f157cb32b5866f15878e9474903afcf7cb"
+    }
+  ],
+  "cleanup": {
+    "isolatedBrowserClosed": true,
+    "localServerRequiresClose": null,
+    "localServerClosed": true
+  },
+  "status": "pass"
+}

@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="a-title a-desc" font-family="Arial, DejaVu Sans, sans-serif" font-size="13.6" fill="#20343a">
+  <title id="a-title">HESI A2 Cheat Sheet — Anatomy and Physiology</title>
+  <desc id="a-desc">The upper diagram traces blood through the right heart, lungs, and left heart with valves labeled. Below, three columns summarize anatomical relationships, movement, neural and endocrine control, breathing and immunity, and the digestive, urinary, and reproductive routes.</desc>
+  <style>
+    .a-k{font-size:12px;font-weight:700;letter-spacing:1.5px;fill:#245863}
+    .a-h{font-size:18.8px;font-weight:700;fill:#245863}
+    .a-b{font-weight:700}
+    .a-rule{fill:none;stroke:#c1d1d3;stroke-width:1}
+  </style>
+  <defs>
+    <marker id="a-blue" viewBox="0 0 7 8" refX="6.8" refY="4" markerWidth="6" markerHeight="7" orient="auto">
+      <path d="M0 0L7 4 0 8Z" fill="#245863"/>
+    </marker>
+    <marker id="a-red" viewBox="0 0 7 8" refX="6.8" refY="4" markerWidth="6" markerHeight="7" orient="auto">
+      <path d="M0 0L7 4 0 8Z" fill="#813f41"/>
+    </marker>
+  </defs>
+  <rect width="1123" height="794" fill="#fff"/>
+  <text x="34" y="34" class="a-k">HESI A2 / QUICK REVIEW + REFERENCE</text>
+  <text x="1089" y="34" class="a-k" text-anchor="end">06 / 06</text>
+  <text x="34" y="77" font-size="41" class="a-b">Anatomy &amp; Physiology</text>
+  <text x="1089" y="75" font-size="15" text-anchor="end">Anatomy: what and where? Physiology: what does it do?</text>
+
+  <text x="34" y="110" class="a-h">Blood route</text>
+  <text x="159" y="110" font-size="14">Right heart → lungs; left heart → body. Arteries leave the heart; veins return to it.</text>
+  <rect x="34" y="123" width="111" height="67" rx="6" fill="#f0f4f4" stroke="#b6c9cc"/>
+  <rect x="977" y="123" width="112" height="67" rx="6" fill="#f0f4f4" stroke="#b6c9cc"/>
+  <g text-anchor="middle" class="a-b">
+    <text x="89" y="153">Systemic</text><text x="89" y="170">tissues</text>
+    <text x="1033" y="153">Lung</text><text x="1033" y="170">capillaries</text>
+  </g>
+  <g fill="#e2eef1">
+    <rect x="165" y="123" width="115" height="29" rx="4"/><rect x="300" y="123" width="113" height="29" rx="4"/>
+    <rect x="433" y="123" width="106" height="29" rx="4"/><rect x="559" y="123" width="110" height="29" rx="4"/>
+    <rect x="689" y="123" width="125" height="29" rx="4"/><rect x="834" y="123" width="122" height="29" rx="4"/>
+  </g>
+  <g fill="#f5e9e9">
+    <rect x="165" y="161" width="115" height="29" rx="4"/><rect x="300" y="161" width="113" height="29" rx="4"/>
+    <rect x="433" y="161" width="106" height="29" rx="4"/><rect x="559" y="161" width="110" height="29" rx="4"/>
+    <rect x="689" y="161" width="125" height="29" rx="4"/><rect x="834" y="161" width="122" height="29" rx="4"/>
+  </g>
+  <g stroke="#245863" stroke-width="1.5" marker-end="url(#a-blue)">
+    <path d="M146 137.5H162"/><path d="M281 137.5H297"/><path d="M414 137.5H430"/>
+    <path d="M540 137.5H556"/><path d="M670 137.5H686"/><path d="M815 137.5H831"/><path d="M957 137.5H974"/>
+  </g>
+  <g stroke="#813f41" stroke-width="1.5" marker-end="url(#a-red)">
+    <path d="M976 175.5H959"/><path d="M833 175.5H817"/><path d="M688 175.5H672"/>
+    <path d="M558 175.5H542"/><path d="M432 175.5H416"/><path d="M299 175.5H283"/><path d="M164 175.5H148"/>
+  </g>
+  <g text-anchor="middle" font-size="13.1">
+    <g fill="#214c56">
+      <text x="222" y="142" class="a-b">Venae cavae</text><text x="356" y="142" class="a-b">Right atrium</text>
+      <text x="486" y="142">Tricuspid valve</text><text x="614" y="142" class="a-b">Right ventricle</text>
+      <text x="751" y="135">Pulmonary</text><text x="751" y="148">semilunar valve</text>
+      <text x="895" y="142" class="a-b">Pulmonary arteries</text>
+    </g>
+    <g fill="#753b3d">
+      <text x="222" y="173" class="a-b">Aorta / systemic</text><text x="222" y="186">arteries</text>
+      <text x="356" y="173">Aortic</text><text x="356" y="186">semilunar valve</text>
+      <text x="486" y="180" class="a-b">Left ventricle</text>
+      <text x="614" y="173">Mitral valve</text><text x="614" y="186">(bicuspid)</text>
+      <text x="751" y="180" class="a-b">Left atrium</text><text x="895" y="180" class="a-b">Pulmonary veins</text>
+    </g>
+  </g>
+  <rect x="34" y="199" width="1055" height="58" rx="5" fill="#edf4f4"/>
+  <g font-size="13.5">
+    <text x="44" y="215"><tspan class="a-b">Conduction:</tspan> SA → AV (filling delay) → bundle of His → bundle branches → Purkinje fibers.</text>
+    <text x="674" y="215"><tspan class="a-b">CO = HR × SV:</tspan> 75 beats/min × 70 mL/beat = 5.25 L/min.</text>
+    <text x="44" y="233">Systole ejects; diastole fills. Pressure moves valves. Left ventricle has a thicker wall.</text>
+    <text x="674" y="233">RBCs carry O₂; WBCs defend; platelets form the clotting plug.</text>
+    <text x="44" y="251">Capillaries exchange. Plasma has clotting proteins; serum lacks fibrinogen.</text>
+    <text x="674" y="251">ABO: A/B named antigens; AB both, O neither. Rh⁺ has D antigen.</text>
+  </g>
+  <path d="M371 269V760M730 269V760" class="a-rule"/>
+
+  <text x="34" y="280" class="a-h">Position, planes and cavities</text>
+  <text x="34" y="301">Anatomical position: face and palms forward; use</text>
+  <text x="34" y="318">the subject’s left and right.</text>
+  <g>
+    <text x="34" y="338"><tspan class="a-b">Superior / inferior</tspan><tspan x="176">toward head / feet</tspan></text>
+    <text x="34" y="354"><tspan class="a-b">Anterior / posterior</tspan><tspan x="176">toward front / back</tspan></text>
+    <text x="34" y="370"><tspan class="a-b">Medial / lateral</tspan><tspan x="176">toward / away from midline</tspan></text>
+    <text x="34" y="386"><tspan class="a-b">Proximal / distal</tspan><tspan x="176">nearer / farther from attachment</tspan></text>
+    <text x="34" y="402"><tspan class="a-b">Superficial / deep</tspan><tspan x="176">nearer / farther from surface</tspan></text>
+    <text x="34" y="418"><tspan class="a-b">Supine / prone</tspan><tspan x="176">face up / face down</tspan></text>
+  </g>
+  <text x="34" y="439"><tspan class="a-b">Sagittal:</tspan> L/R (mid = equal); <tspan class="a-b">coronal:</tspan> front/back.</text>
+  <text x="34" y="456"><tspan class="a-b">Transverse:</tspan> upper/lower. Diaphragm separates</text>
+  <text x="34" y="473">thorax above from abdominopelvic cavity below.</text>
+  <text x="34" y="490">Dorsal: cranial (brain) and vertebral (cord).</text>
+  <text x="34" y="507">Pleura: lungs; pericardium: heart in mediastinum.</text>
+  <text x="34" y="524">Visceral serosa covers organ; parietal lines wall.</text>
+  <text x="34" y="541">RUQ liver/gallbladder, LUQ stomach/spleen,</text>
+  <text x="34" y="558">RLQ usually appendix, LLQ often sigmoid colon.</text>
+
+  <text x="34" y="582" class="a-h">Tissues, skin and movement</text>
+  <text x="34" y="602">Cells → tissues → organs → systems → organism.</text>
+  <text x="34" y="618">Epithelial covers; connective supports/transports.</text>
+  <text x="34" y="634">Muscle contracts; nervous tissue signals.</text>
+  <text x="34" y="650">Epidermis: no vessels. Dermis: vessels/glands.</text>
+  <text x="34" y="666">Axial: skull, spine, ribs, sternum.</text>
+  <text x="34" y="682">Appendicular: limbs/girdles. Marrow: red → blood;</text>
+  <text x="34" y="698">yellow → fat. Osteoblast builds; osteoclast resorbs.</text>
+  <text x="34" y="714">Osteocyte maintains. Tendon: muscle → bone.</text>
+  <text x="34" y="730">Ligament: bone → bone. Skeletal/cardiac striated;</text>
+  <text x="34" y="746">smooth nonstriated. Skeletal somatic; others involuntary.</text>
+  <text x="34" y="762">Ca²⁺ + ATP: filaments slide, keeping their length.</text>
+
+  <text x="385" y="280" class="a-h">Control and coordination</text>
+  <text x="385" y="301">Stimulus → sensor → center → effector → response.</text>
+  <text x="385" y="318">Negative feedback counters; positive amplifies.</text>
+  <text x="385" y="335">Reflex: receptor → afferent → CNS → efferent → effector.</text>
+  <text x="385" y="352">Somatic: skeletal. Autonomic: cardiac/smooth/glands.</text>
+  <text x="385" y="369">Sympathetic often ↑ HR; parasympathetic ↓ HR, aids gut.</text>
+  <text x="385" y="386">Cerebrum thought; cerebellum balance/coordination;</text>
+  <text x="385" y="403">brainstem breathing; hypothalamus homeostasis.</text>
+  <text x="385" y="420">CNS = brain + cord; myelin speeds axon conduction.</text>
+
+  <text x="385" y="444" class="a-h">Hormones and responses</text>
+  <text x="385" y="464">Endocrine → circulation; exocrine → duct or surface.</text>
+  <text x="385" y="481"><tspan class="a-b">Anterior pituitary:</tspan> TSH thyroid, ACTH adrenal cortex,</text>
+  <text x="385" y="498">GH growth, FSH/LH gonads, prolactin milk production.</text>
+  <text x="385" y="515"><tspan class="a-b">Posterior releases:</tspan> ADH (water), oxytocin (milk</text>
+  <text x="385" y="532">ejection and labor); both made in hypothalamus.</text>
+  <text x="385" y="549">Thyroid T₃/T₄: metabolic rate. Parathyroid PTH: ↑ Ca²⁺.</text>
+  <text x="385" y="566">Adrenal cortex: cortisol (stress); aldosterone ↑ Na⁺</text>
+  <text x="385" y="583">reabsorption and K⁺ secretion. Medulla: epi/norepi.</text>
+  <text x="385" y="600">Islets: insulin (β) ↓ blood glucose; glucagon (α) ↑ it.</text>
+
+  <text x="385" y="624" class="a-h">Ventilation and immune defense</text>
+  <text x="385" y="644">Air: nose/mouth → pharynx → larynx → trachea</text>
+  <text x="385" y="661">→ bronchi → bronchioles → alveoli (exchange).</text>
+  <text x="385" y="678">Inhale: diaphragm down, volume ↑, pressure ↓.</text>
+  <text x="385" y="695">Resting exhale reverses; surfactant ↓ surface tension.</text>
+  <text x="385" y="712">O₂ alveoli → blood → tissues; CO₂ reverses (diffusion).</text>
+  <text x="385" y="729">Lymph returns to veins. Nodes filter lymph; spleen blood.</text>
+  <text x="385" y="746">Innate: rapid. Adaptive: specific, memory; B cells can</text>
+  <text x="385" y="763">make antibodies. B cells mature in marrow, T in thymus.</text>
+
+  <text x="743" y="280" class="a-h">Digestion: food and secretions</text>
+  <text x="743" y="301">Mouth → pharynx → esophagus → stomach →</text>
+  <text x="743" y="318">duodenum → jejunum → ileum → large intestine</text>
+  <text x="743" y="335">→ rectum → anus. Peristalsis propels contents.</text>
+  <text x="743" y="352">Salivary amylase starts starch; pepsin digests protein.</text>
+  <text x="743" y="369">Liver makes bile; gallbladder stores it. Bile is not</text>
+  <text x="743" y="386">an enzyme; it emulsifies fat in the small intestine.</text>
+  <text x="743" y="403">Pancreas supplies digestive enzymes and bicarbonate.</text>
+  <text x="743" y="420">Small intestine: most digestion/uptake; many dietary</text>
+  <text x="743" y="437">lipids enter lacteals. Colon recovers water and salts.</text>
+
+  <text x="743" y="460" class="a-h">Kidney: track direction</text>
+  <rect x="743" y="468" width="346" height="60" rx="4" fill="#e8f1f2"/>
+  <path d="M743 488H1089M743 508H1089M875 468V528" class="a-rule"/>
+  <text x="752" y="483" class="a-b">Filter: glomerulus</text><text x="886" y="483">Blood → Bowman’s capsule</text>
+  <text x="752" y="503" class="a-b">Reabsorb</text><text x="886" y="503">Tubule → blood</text>
+  <text x="752" y="523" class="a-b">Secrete</text><text x="886" y="523">Blood → established tubule</text>
+  <text x="743" y="548" class="a-b">Excreted = filtered − reabsorbed + secreted.</text>
+  <text x="743" y="565">Capsule → proximal tubule → loop of Henle →</text>
+  <text x="743" y="582">distal tubule → collecting duct → renal pelvis →</text>
+  <text x="743" y="599">ureter → bladder → urethra (out of body).</text>
+  <text x="743" y="616">Proximal: bulk recovery. Loop: down H₂O; thick up salt.</text>
+  <text x="743" y="633">ADH makes collecting ducts more permeable to water.</text>
+
+  <text x="743" y="656" class="a-h">Reproductive sequence</text>
+  <text x="743" y="676">Sperm: testis → epididymis (mature) → vas deferens.</text>
+  <text x="743" y="693">Seminal vesicles and prostate add fluid; semen ≠ sperm.</text>
+  <text x="743" y="710">FSH supports follicle development and sperm production.</text>
+  <text x="743" y="727">LH surge → ovulation → corpus luteum → progesterone.</text>
+  <text x="743" y="744">Fertilization: uterine tube. Implantation: endometrium.</text>
+  <text x="743" y="761">Progesterone supports the lining; its fall precedes menses.</text>
+<text x="1089" y="783" font-size="9.5" text-anchor="end" fill="#52636a">Path to Scrubs · PathToScrubs.com · Study reference</text>
+</svg>

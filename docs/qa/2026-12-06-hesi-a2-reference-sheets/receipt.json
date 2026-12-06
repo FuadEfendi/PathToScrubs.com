@@ -1,0 +1,135 @@
+{
+  "application": "Scrubs",
+  "examId": "hesi-a2",
+  "editorialAccepted": true,
+  "reviewedBy": "Codex active session / scrubs-hesi-sheets-20261206-1634z",
+  "reviewedAtUtc": "2026-12-06T18:27:10.029751+00:00",
+  "stage": "locally_accepted_draft",
+  "acceptedArticleSha256": "d93cb5b674bea23e7591b0897f23e7412aa29756f3f3156b12eafab986f10729",
+  "currentArticleSha256": "afb5d1b8e67deb537f9007cd780d4bb2f40fefbfa84cca551de9c0481f941fb8",
+  "files": {
+    "figures/sheet-hesi-a2-math-4834c437ef9fc5b1bccb26197232ce9fefd0d6b846af00b0d88751f6be00c1c8.svg": "4834c437ef9fc5b1bccb26197232ce9fefd0d6b846af00b0d88751f6be00c1c8",
+    "figures/sheet-hesi-a2-reading-vocab-78790916c5a87340afcefc289855c02f359d10e8c301c10b9747bb68f25eb510.svg": "78790916c5a87340afcefc289855c02f359d10e8c301c10b9747bb68f25eb510",
+    "figures/sheet-hesi-a2-grammar-acfeb519b2e6514781d6aaf2632bedf14b3f0a117270b732f106a6cbdc924f85.svg": "acfeb519b2e6514781d6aaf2632bedf14b3f0a117270b732f106a6cbdc924f85",
+    "figures/sheet-hesi-a2-biology-97d8699f1b776401982414e3ec7413ded6791ded9f67153fdae73cb06369bcac.svg": "97d8699f1b776401982414e3ec7413ded6791ded9f67153fdae73cb06369bcac",
+    "figures/sheet-hesi-a2-chemistry-0443cd51d4801362f8f689d3bce2cf1c1bc4076c116e93dc75905067b881ab19.svg": "0443cd51d4801362f8f689d3bce2cf1c1bc4076c116e93dc75905067b881ab19",
+    "figures/sheet-hesi-a2-anatomy-a7bb8d221c1802d698b176a9896b77f157cb32b5866f15878e9474903afcf7cb.svg": "a7bb8d221c1802d698b176a9896b77f157cb32b5866f15878e9474903afcf7cb",
+    "hesi-a2-cheat-sheet.pdf": "85e51bc059a45d00cf31219482b05454919535d42b5815e7c7944126111a935b"
+  },
+  "fullPdf": {
+    "file": "hesi-a2-cheat-sheet-full.pdf",
+    "sha256": "5bc5d1dcb94729fc4f307d957b532d2e37d672d1ae77573776ca96ceccbf5d4d",
+    "pages": 37,
+    "bytes": 1666178
+  },
+  "compactPdf": {
+    "file": "hesi-a2-cheat-sheet.pdf",
+    "sha256": "85e51bc059a45d00cf31219482b05454919535d42b5815e7c7944126111a935b",
+    "pages": 6,
+    "bytes": 1405691,
+    "rasterImages": 0,
+    "pageOrder": [
+      "sheet-hesi-a2-math",
+      "sheet-hesi-a2-reading-vocab",
+      "sheet-hesi-a2-grammar",
+      "sheet-hesi-a2-biology",
+      "sheet-hesi-a2-chemistry",
+      "sheet-hesi-a2-anatomy"
+    ]
+  },
+  "provider": {
+    "batchId": "batch_6b158cdbcf2481908258ba4318da150c",
+    "status": "completed",
+    "checkedAtUtc": "2026-12-06T18:06:06.017097Z",
+    "path": "docs/cheat-sheets/growth/Scrubs/hesi-a2/sheets/Scrubs/hesi-a2/delivery/batch_6b158cdbcf2481908258ba4318da150c/status-20261206T180606017097Z.json",
+    "sha256": "6e3324e70de6cbe734bde53766c81bd985443b053e0fa24fa7220f9268d9b589",
+    "requestCounts": {
+      "total": 1,
+      "completed": 1,
+      "failed": 0
+    },
+    "statusRequestsThisInvocation": 1,
+    "freshGenerationRequests": 0
+  },
+  "sourceReconciliation": {
+    "officialScope": "mastery-scrubs/elsevier/hesi-a2/qa/growth-phase1-20261206/official-scope.json",
+    "officialSuccessor": "Reused same-day exact-version official evidence: A2 remains offered, with no final sitting or successor found. HESI NG is the delivery platform; sixth edition identifies the review book.",
+    "frozenArticlePreserved": true,
+    "oldFullPdfSha256": "e8c85b37ffafd76af95bed168e64c6ca9cf2e14da79aac3fd879410dfa6b2f29",
+    "educationalBodyPreservedExactly": true,
+    "change": "Added named compact-PDF and six SVG links plus a page-local print-state hook. Preserved the title, date, all prior educational text and five article-figure bytes."
+  },
+  "perSheetFacts": {
+    "math": [
+      "Arithmetic, fraction and decimal examples checked.",
+      "Percent bases and inverse change checked:68/0.85=80;0.8x1.2=0.96;40%to50%is10percentage points or25%relative.",
+      "2.5U.S.pints=40fluid ounces. Household/metric approximations remain qualified."
+    ],
+    "reading-vocab": [
+      "The Cedar Clinic result, confounding factor and missing afternoon data match the accepted passage.",
+      "Evidence selection, word parts and healthcare vocabulary contrasts checked."
+    ],
+    "grammar": [
+      "Clause boundaries, agreement, subject/object case, modifiers, possessives and word pairs checked.",
+      "The four shortened editing labels preserve the same decisions."
+    ],
+    "biology": [
+      "Cell structures, gradients, tonicity and opposing-pressure condition checked.",
+      "Respiration/photosynthesis locations, balanced matter, water-derived oxygen and carbon-dioxide-derived carbon checked.",
+      "Replication, transcription, translation and chromosome separation checked."
+    ],
+    "chemistry": [
+      "Chloride17protons/18neutrons/18electrons and35.5u weighted average checked.",
+      "Reaction examples balanced;0.60molFe produces0.30molFe2O3 with sufficient oxygen.",
+      "pH100-fold change, catalyst barrier and enthalpy difference checked."
+    ],
+    "anatomy": [
+      "Blood circuit, all four valves and75x70mL/min=5.25L/min checked.",
+      "Neural, endocrine, respiratory, digestive, renal and reproductive directions checked.",
+      "Reflow preserves bone-cell, tendon/ligament and sliding-filament distinctions."
+    ]
+  },
+  "repairs": [
+    "Math: added visible separators between independent percent and temperature formulas.",
+    "Reading/Vocabulary: shortened two descriptions that overlapped the next column.",
+    "Grammar: shortened four process-step labels so arrows remain clear.",
+    "Biology: split a two-subpath connection so ATP/NADPH and return carriers both receive their intended arrowheads.",
+    "Anatomy: reflowed two overflowing lines and retained complete skeletal/bone/muscle distinctions.",
+    "All6: added PathToScrubsprintimprint; unchanged originalpaidSVGs retained."
+  ],
+  "actualVisualReview": {
+    "everySvgReviewed": 6,
+    "everyCompactPageReviewed": 6,
+    "everyCompactPageColorAndGrayscaleReviewed": true,
+    "everyFullPdfPageReviewed": 37,
+    "printSizes": "Two A4 portrait and four A4 landscape sheets. Actual vector pages and labels inspected.",
+    "diagramMeaning": "Checked arrow directions, photosynthesis carriers, activation barrier, renal transfers, blood route and all four valves.",
+    "numericLayoutTriage": "Four remaining bounding-box warnings concern tightly stacked two-line valve labels. Actual glyphs are visually clear. All cross-column text overlap and the missing arrowhead were repaired.",
+    "phone": "For all six print assets, inspected native SVG document start/end pans at320x568 and390x844. Body labels remain at their native13.1-14.3CSSpx size. The unobscured document viewport has no fixed article header.",
+    "article": "Checked1280x900,320x568 and390x844. There are249 rendered math expressions,0errors and no horizontal page overflow. No-JavaScript content retains six open examples and two named PDF links. Checked200% text.",
+    "requestedThemeStates": "Exercised Light and Dark requests and data attributes. Actual site CSS remains fixed light with a white body, and the SVGs remain fixed white print-paper assets. No effective dark article surface or theme-adaptive diagram PASS is claimed. Requested-theme SVG crops were pixel-identical24/24.",
+    "downloadReadback": "Six SVGs and two PDFs returnedHTTP200, correct MIME and exact accepted hashes from the built article.",
+    "liveReadback": "Pending the first HESI release. New resources remain draft."
+  },
+  "printRepair": {
+    "priorObservedFailure": "A deliberately collapsed example was absent from browser printing of the prior article hash.",
+    "scopedRepair": "A page-local beforeprint handler opens the six examples; afterprint restores their previous states. Shared runtime is unchanged.",
+    "actualBrowserPrintIncludesDeliberatelyCollapsedExample": true,
+    "restoredOriginalCollapsedState": true,
+    "downloadableFullPdfIncludesAllExamples": true,
+    "browserPrintLayoutScope": "The53-page browser print tested inclusion and state only. The required37-page full download received complete visual review."
+  },
+  "siteQa": "../PathToScrubs.com/docs/qa/2026-12-06-hesi-a2-reference-sheets/",
+  "cleanup": {
+    "browserClosed": true,
+    "serverStopped": true,
+    "workspaceRetainedUntilPrimaryCommit": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-sheets-20261206/scrubs-hesi-sheets-20261206-1634z"
+  },
+  "questionSubmission": {
+    "phase": null,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  },
+  "publication": "Locally accepted draft only. No agent commit, push, deployment or app/QBank change."
+}

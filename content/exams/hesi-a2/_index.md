@@ -1,6 +1,6 @@
 ---
 title: HESI Admission Assessment (A2)
-description: Understand HESI A2 subjects and school-specific requirements, plus our plan to show practice coverage by module. The question bank is not available yet.
+description: Review HESI A2 modules and school-specific requirements. Practice with 300 reviewed questions across seven academic modules and use worked explanations and printable review resources.
 layout: exam
 exam_id: hesi-a2
 exam_key: hesi
@@ -32,12 +32,24 @@ Baylor's listed route requires Math and the English composite and does not requi
 
 Keep your own list of required modules. For each one, note a topic you can already explain and a topic you need to revisit. This gives you a useful starting point without assuming that equal study time belongs to every subject.
 
-## What we're planning
+## Practice by academic module
 
-HESI A2 is planned after ATI TEAS 7. Our aim is to make the coverage clear before you choose a product: which modules are included, how many practice questions each contains, and what is still unavailable.
+The released HESI A2 bank has **300 original four-option, single-answer questions** with worked explanations. Choose the academic modules your school requires.
 
-If your school requires Anatomy and Physiology, you should be able to see its coverage directly. A large overall question count should not leave you guessing about the module you need most.
+| Practice module | Released questions |
+| --- | ---: |
+| Basic Math Skills | 55 |
+| Reading Comprehension | 55 |
+| Vocabulary and General Knowledge | 55 |
+| Grammar | 54 |
+| Biology | 27 |
+| Chemistry | 27 |
+| Anatomy and Physiology | 27 |
 
-**The HESI A2 question bank is not available yet.** There is no checkout, published module inventory, or announced launch date. We'll publish actual coverage when reviewed practice is ready.
+[Open HESI A2 in the practice app](/app/#/quiz-setup/hesi-a2) or try the [ten sample questions with answers and explanations](free-practice-exam/) on this website. Start with one free practice session of up to ten questions in a module you want to strengthen.
+
+This first bank supports academic module practice. It does not cover the separate Critical Thinking assessment or personal assessments, reproduce every official response control, or predict an admissions score. Follow your school's module and testing requirements.
+
+Use the [Cheat Sheet](cheat-sheet/) for worked examples, the full 37-page PDF and six printable reference sheets. The [study plan](study-plan/) helps turn an error into your next exercise. NLN NEX remains planned. The three-exam paid pass is not open.
 
 Use the [school requirements checklist](/getting-started/) to organize the details for your application.

@@ -1,0 +1,240 @@
+{
+  "priorPages": 37,
+  "currentPages": 37,
+  "pageResults": [
+    {
+      "page": 1,
+      "pixelIdentical": false,
+      "textNonempty": true
+    },
+    {
+      "page": 2,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 3,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 4,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 5,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 6,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 7,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 8,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 9,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 10,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 11,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 12,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 13,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 14,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 15,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 16,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 17,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 18,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 19,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 20,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 21,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 22,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 23,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 24,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 25,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 26,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 27,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 28,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 29,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 30,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 31,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 32,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 33,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 34,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 35,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 36,
+      "pixelIdentical": true,
+      "textNonempty": true
+    },
+    {
+      "page": 37,
+      "pixelIdentical": true,
+      "textNonempty": true
+    }
+  ],
+  "changedPages": [
+    1
+  ],
+  "unchangedPages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "siteImprint": true,
+  "practiceLinkPresent": true,
+  "pdfSha256": "213681a4f08cfe4a499e3600c53d1791aff06d8b0f232cab036b42d31e14b150",
+  "actualVisualReview": {
+    "changedPage1Inspected": true,
+    "findings": "Page1 title, PathToScrubs imprint, new practice/module links, scope table and lower-page source text readable without clipping or overlap. Pages2\u201337 reuse the prior complete visual review because rendered pixels are identical.",
+    "reusedReview": "docs/qa/2026-12-06-hesi-a2-reference-sheets/receipt.json"
+  }
+}

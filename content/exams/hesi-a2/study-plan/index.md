@@ -3,7 +3,7 @@ title: HESI A2 Study Plan
 description: Plan HESI A2 preparation around required modules, specific error patterns and a fresh exercise that checks each correction.
 exam_id: hesi-a2
 weight: 30
-draft: true
+draft: false
 ---
 
 ## First, write down your required modules

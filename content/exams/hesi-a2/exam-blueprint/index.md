@@ -3,7 +3,7 @@ title: HESI A2 Exam Blueprint
 description: Understand the seven HESI A2 academic modules, Elsevier’s scored-item reference and how school requirements affect your preparation.
 exam_id: hesi-a2
 weight: 10
-draft: true
+draft: false
 ---
 
 ## Seven academic modules, selected by your program
@@ -32,6 +32,6 @@ The 2026 student guide illustrates a module-selection screen with its own exampl
 
 A proportion problem starts by identifying the quantities being compared and keeping their units aligned. For a reading inference, point to the passage detail that makes the conclusion reasonable. For A&P, connect a labeled structure to its normal function instead of choosing an answer because it contains a familiar organ name.
 
-The planned Path to Scrubs bank supports academic module practice. Critical Thinking, personal assessments and a universal full-exam simulator are outside this first offering. Available modules and reviewed question counts will be shown when the bank releases.
+The Path to Scrubs bank has 300 single-answer questions across these seven academic modules. See the [module counts and practice access](../). Critical Thinking, personal assessments and a universal full-exam simulator are outside this first offering.
 
 [Choose your next study task](../study-plan/) · [Check official resources](../official-resources/)

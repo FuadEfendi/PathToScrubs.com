@@ -1,0 +1,27 @@
+{
+  "examId": "hesi-a2",
+  "reviewer": "PrimaryactiveCodexsession",
+  "status": "PASSlocal",
+  "sourceQa": "../tokenizer-db/mastery-scrubs/elsevier/hesi-a2/qa/growth-phase1-delivery-20261206/release/public-sample-source-qa.json",
+  "browserQa": "sample-review.json",
+  "actualVisualInspection": [
+    "320light/darkvalve",
+    "390light/darkvalve",
+    "390mixednumberquestionoptions/answer",
+    "320200%textwrapping"
+  ],
+  "exactMatchingFigureEvidenceReuse": "All8website diagrams inspected under identicalCSS sourcebabaac52904bc1c2c0534b4e705263e15eab076ff391d19031d53dcc4cdd76d5 and exactSVGbytes; finalpublicsamplepressureasset/placement also inspected.",
+  "renderedQuestions": 10,
+  "rationalesVerified": 40,
+  "servedDownloads": 13,
+  "moduleMix": {
+    "Math": 2,
+    "Reading": 2,
+    "Vocabulary": 2,
+    "Grammar": 1,
+    "Biology": 1,
+    "Chemistry": 1,
+    "AnatomyAndPhysiology": 1
+  },
+  "liveState": "pendingpairedsitedeployment"
+}

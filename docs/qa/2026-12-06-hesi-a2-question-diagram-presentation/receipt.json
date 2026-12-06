@@ -1,0 +1,59 @@
+{
+  "generatedAt": "2026-12-06T18:47:50.955719+00:00",
+  "scope": "Mechanical website renderer evidence. Primary owns QBank factual/semantic/visual acceptance.",
+  "stage": "awaiting_primary_visual_inspection",
+  "canonicalSha256": "29cce0a01304abe731c8bb4a417613dee180312bc2e653daff145fb20518f5f3",
+  "attempts": [
+    {
+      "attempt": 2,
+      "finding": "Phone diagram viewport screenshots were captured before scrolling completed; diagrams began below the visible viewport. Do not use these screenshots as viewport evidence.",
+      "source": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-sheets-20261206/scrubs-hesi-sheets-20261206-1634z/question-fixture/attempt02/capture-manifest.json"
+    },
+    {
+      "attempt": 3,
+      "finding": "Explicit instant window scroll plus two animation frames positioned first figure inside phone viewport. Primary diagnosed original dark component: nodes darkened but label text remained dark and transparent component exposed white body.",
+      "source": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-sheets-20261206/scrubs-hesi-sheets-20261206-1634z/question-fixture/attempt02/capture-manifest-attempt03.json"
+    },
+    {
+      "attempt": 4,
+      "finding": "Authorized bounded SCSS repair supplies light diagram labels, dark component surface and readable caption/details/link colors. Final mechanical captures bind exact canonical/raw SVG bytes and production source/built CSS hashes.",
+      "captureSets": 48,
+      "pngs": 240,
+      "source": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-sheets-20261206/scrubs-hesi-sheets-20261206-1634z/question-fixture/attempt04",
+      "acceptanceByChild": false
+    }
+  ],
+  "repair": {
+    "file": "assets/hb/modules/custom/scss/_public-question-diagrams.scss",
+    "sha256": "babaac52904bc1c2c0534b4e705263e15eab076ff391d19031d53dcc4cdd76d5",
+    "bodyThemeChanged": false,
+    "rawSvgBytesChanged": false,
+    "regression": "Existing scripts/check-browser.mjs now measures generated opaque node/text and transparent canvas/component-surface contrast.",
+    "regressionResult": {
+      "status": "pass",
+      "file": "color-contrast-regression.json",
+      "testRunnerSha256": "9c308adaa856ff57fc60270d5d55118728c4ea3bd87b41262323879c0cd6d952"
+    }
+  },
+  "browserCleanup": {
+    "isolatedCaptureBrowserClosed": true,
+    "oldServer53212Closed": true,
+    "retainedFinalServer": {
+      "pid": 58786,
+      "host": "127.0.0.1",
+      "port": 54274,
+      "url": "http://127.0.0.1:54274",
+      "build": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-sheets-20261206/scrubs-hesi-sheets-20261206-1634z/question-fixture/attempt04/build",
+      "owner": "scrubs-hesi-sheets-20261206-1634z",
+      "retainedReason": "Primary requested live local access for mechanical fixture inspection; close after primary finishes."
+    },
+    "reason": "Parent requested final live fixture inspection; scratch source and full individual captures retained until evidence checkpoint."
+  },
+  "publication": "No commit, push, deployment, provider request or QBank mutation by child.",
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  }
+}

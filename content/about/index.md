@@ -13,12 +13,12 @@ Explore the three exam overviews, compare their subjects, and use the [getting-s
 
 ## Reviewed practice and future offerings
 
-ATI TEAS 7 now has 300 reviewed single-answer questions with explanations, readable equations, and diagrams where they help explain a concept. Try the [ten-question sample](/exams/ati-teas-7/free-practice-exam/) or open the [practice app](/app/#/quiz-setup/ati-teas-7). HESI coverage will identify the supported modules and their question counts before purchase. Each exam will have its own reviewed content.
+ATI TEAS 7 now has 300 reviewed single-answer questions with explanations, readable equations, and diagrams where they help explain a concept. Try the [ten-question sample](/exams/ati-teas-7/free-practice-exam/) or open the [practice app](/app/#/quiz-setup/ati-teas-7). For HESI A2, [see the seven supported modules and their question counts](/exams/hesi-a2/). Each bank has its own reviewed content.
 
-HESI A2 and NLN NEX banks remain in development. The ATI TEAS 7 bank is available for free topic practice; the planned three-exam paid pass remains separate. This website does not take payments or enroll you in a nursing program.
+ATI TEAS 7 and HESI A2 banks are available for free topic practice. NLN NEX remains in development, and the planned three-exam paid pass remains separate. This website does not take payments or enroll you in a nursing program.
 
 ## Get in touch
 
-For questions about this project, email [support@masteryexamprep.com](mailto:support@masteryexamprep.com?subject=Path%20to%20Scrubs). Please mention Path to Scrubs so we can route your message. For admissions decisions, accommodations, or exam booking, contact your school or exam provider directly.
+For questions about this project, email [support@pathtoscrubs.com](mailto:support@pathtoscrubs.com). For admissions decisions, accommodations, or exam booking, contact your school or exam provider directly.
 
 Path to Scrubs is independent and is not affiliated with or endorsed by ATI, Elsevier, or the National League for Nursing. Exam names belong to their respective owners.

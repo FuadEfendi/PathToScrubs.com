@@ -1,0 +1,24 @@
+{
+  "pages": 37,
+  "outlineEntries": 47,
+  "nonemptyPages": true,
+  "badBounds": [],
+  "scriptCodeAbsent": true,
+  "examplesIncluded": {
+    "Cedar Clinic tested a text reminder": true,
+    "tentative schedule": true,
+    "35.5": true,
+    "5.25 L/min": true,
+    "Reabsorption": true,
+    "weighted-average isotope example": true
+  },
+  "sheetLinksInFullPdf": 6,
+  "manualVisualReview": {
+    "allPages": [
+      1,
+      37
+    ],
+    "everyPageInspected": true,
+    "findings": "All37pages reviewed in readable contact sheets; formulas,tables,5sourcefigures,6exampleblocks,6sheetlinks and pagebreaks have no observed clipping or overlap."
+  }
+}

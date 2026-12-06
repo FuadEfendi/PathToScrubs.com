@@ -3,13 +3,13 @@ title: HESI A2 Scenario Guide
 description: Work through HESI A2 study demonstrations for conversions, reading inferences, grammar agreement and a simple science model.
 exam_id: hesi-a2
 weight: 50
-draft: true
+draft: false
 math: true
 ---
 
 ## Use a method that exposes the deciding step
 
-These are original study demonstrations. They teach ways to approach academic tasks; they are separate from the future bank-backed public sample.
+These are original study demonstrations. They teach ways to approach academic tasks; they are separate from the bank-backed public sample.
 
 ## A conversion: make the units decide the setup
 

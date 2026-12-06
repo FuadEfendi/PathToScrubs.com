@@ -1,0 +1,71 @@
+{
+  "pages": 6,
+  "details": [
+    {
+      "page": 1,
+      "points": [
+        594.9599609375,
+        841.9199829101562
+      ],
+      "textCharacters": 3018,
+      "rasterImageObjects": 0,
+      "vectorDrawings": 11,
+      "siteImprint": true
+    },
+    {
+      "page": 2,
+      "points": [
+        841.9199829101562,
+        594.9599609375
+      ],
+      "textCharacters": 3771,
+      "rasterImageObjects": 0,
+      "vectorDrawings": 11,
+      "siteImprint": true
+    },
+    {
+      "page": 3,
+      "points": [
+        594.9599609375,
+        841.9199829101562
+      ],
+      "textCharacters": 3813,
+      "rasterImageObjects": 0,
+      "vectorDrawings": 8,
+      "siteImprint": true
+    },
+    {
+      "page": 4,
+      "points": [
+        841.9199829101562,
+        594.9599609375
+      ],
+      "textCharacters": 4044,
+      "rasterImageObjects": 0,
+      "vectorDrawings": 16,
+      "siteImprint": true
+    },
+    {
+      "page": 5,
+      "points": [
+        841.9199829101562,
+        594.9599609375
+      ],
+      "textCharacters": 3842,
+      "rasterImageObjects": 0,
+      "vectorDrawings": 15,
+      "siteImprint": true
+    },
+    {
+      "page": 6,
+      "points": [
+        841.9199829101562,
+        594.9599609375
+      ],
+      "textCharacters": 4896,
+      "rasterImageObjects": 0,
+      "vectorDrawings": 47,
+      "siteImprint": true
+    }
+  ]
+}

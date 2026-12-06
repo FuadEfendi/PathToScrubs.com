@@ -1,0 +1,227 @@
+{
+  "editorialAccepted": true,
+  "reviewedBy": "Codex active session / scrubs-hesi-sheets-20261206-1634z",
+  "reviewedAtUtc": "2026-12-06T18:54:59.287420+00:00",
+  "stage": "local_release_candidate",
+  "releaseGate": "Primary sample grading/released-browser checks, coordinated source commit and site-only deployment/readback remain with primary.",
+  "sourceChanges": {
+    "layouts/home.html": {
+      "beforeSha256": "da4b74a03d5950f63eb4574141f89fbb4a2ba869e810e3e03ff192dbe58e8e12",
+      "currentSha256": "3ae2ff5ced69441e2a59032995c593b3f7d91afa306aeef2ed7b464a0c3a73b4"
+    },
+    "data/exams.yaml": {
+      "beforeSha256": "a7bfd9b9139526695733b5483ebc8583f7a0a1da52b7aba7d1c74e828b0a4cb6",
+      "currentSha256": "1e4e9d6d1b8cfe79ae0a758c3b3913836a4c766e8b115c4c925167687d1a838f"
+    },
+    "layouts/partials/hb/modules/footer/index.html": {
+      "beforeSha256": "832d1b40d4a0596edeb1f205b1611b699e0010f3756b0d7ba8c379553db239d0",
+      "currentSha256": "aa50c6ee5796b73677296d24c3fa8bce9fbb2eaabb853b195e84b2e7211a4bdb"
+    },
+    "content/about/index.md": {
+      "beforeSha256": "a3938e4d619ad48fda04bc2a0484d42234d606cbb7817fcf1ff26ef0a5edcb8a",
+      "currentSha256": "07e0539ebd6e7279b3ee8f1e2be9468da7df930486c39512bea75c585140af54"
+    },
+    "content/exams/_index.md": {
+      "beforeSha256": "4cd96549d7ac6bd6463a0f6f6e4bb93f449a4fc71f196e464340ee470fad6f97",
+      "currentSha256": "020dfa5f3af5710d1301838747d0f8c996cd5f05e73af5ad04f5ceb0990430ee"
+    },
+    "content/exams/hesi-a2/_index.md": {
+      "beforeSha256": "526b9c92e552e763b9128b1050e205136e06154f1206d86738369df9c09c9a72",
+      "currentSha256": "b613042293208fa7826166ad5e0aa616e36212c5fc897c3e8597aecb725d7015"
+    },
+    "content/exams/ati-teas-7/_index.md": {
+      "beforeSha256": "b4918136495d9d2cf70331106292bafe4998aa5b37ebff28dbf8a80b2044704d",
+      "currentSha256": "6288e223a7d83337eafb6d77825d97b8cde943cd4f0b2b130a7eaececb6e7805"
+    },
+    "content/exams/hesi-a2/cheat-sheet/index.md": {
+      "beforeSha256": "afb5d1b8e67deb537f9007cd780d4bb2f40fefbfa84cca551de9c0481f941fb8",
+      "currentSha256": "0db1a3397c61103b5d0e938e0eeadf4f74e00aa8eddef75ff23d1871d51ac314"
+    },
+    "content/exams/hesi-a2/exam-experience/index.md": {
+      "beforeSha256": "0684460873c38455be1c6ca665ec2b87bacba19a29eeb08bca37898f9e9c30ef",
+      "currentSha256": "02e2d4ca02f52db1081fcfea74271d9fed22e3d19d19564adc3580ea6fbc2c14"
+    },
+    "content/exams/hesi-a2/scenario-guide/index.md": {
+      "beforeSha256": "3b23d87304b20d1e9fb1111e52c2a28380bd64153dbbb72523a1a1afac92146d",
+      "currentSha256": "9dae6b2a5e12dedb158b2580d013b63293e62cb5103bccaca9855b43adda75af"
+    },
+    "content/exams/hesi-a2/official-resources/index.md": {
+      "beforeSha256": "c714122ab948ae573fd5cbfa8b93735e0b6bb13b5c6b5f173a6e8c1d04b7a944",
+      "currentSha256": "39bb4e15961870b88188b40b7a548a27819cb1f119931149480cbe57c060f3bf"
+    },
+    "content/exams/hesi-a2/study-plan/index.md": {
+      "beforeSha256": "a70f1e2f6be67dc29a91cbcd0666008642084083918a27a0180d0e86179ec072",
+      "currentSha256": "98d0e772c0a43201c60b4206dee131cbdbac76fa46088654202d30d18df55ef0"
+    },
+    "content/exams/hesi-a2/exam-blueprint/index.md": {
+      "beforeSha256": "283ff3ea117fad8d743ac17f88af8ef6f47aff42ae99344672b69987ed664d2e",
+      "currentSha256": "e094a78bd7c892af413344ff53024963fced81a44a15063575b07c80e4a770e5"
+    }
+  },
+  "titlesPreserved": {
+    "content/about/index.md": "A thoughtful start to your next chapter",
+    "content/exams/_index.md": "Find your entrance exam",
+    "content/exams/hesi-a2/_index.md": "HESI Admission Assessment (A2)",
+    "content/exams/ati-teas-7/_index.md": "ATI TEAS 7",
+    "content/exams/hesi-a2/cheat-sheet/index.md": "HESI A2 Cheat Sheet",
+    "content/exams/hesi-a2/exam-experience/index.md": "HESI A2 Exam Experience",
+    "content/exams/hesi-a2/scenario-guide/index.md": "HESI A2 Scenario Guide",
+    "content/exams/hesi-a2/official-resources/index.md": "HESI A2 Official Resources",
+    "content/exams/hesi-a2/study-plan/index.md": "HESI A2 Study Plan",
+    "content/exams/hesi-a2/exam-blueprint/index.md": "HESI A2 Exam Blueprint"
+  },
+  "moduleCounts": {
+    "Basic Math Skills": 55,
+    "Reading Comprehension": 55,
+    "Vocabulary and General Knowledge": 55,
+    "Grammar": 54,
+    "Biology": 27,
+    "Chemistry": 27,
+    "Anatomy and Physiology": 27
+  },
+  "totalQuestionsInPreparedCopy": 300,
+  "questionFormat": "Four-option single-answer",
+  "appHandoff": "/app/#/quiz-setup/hesi-a2",
+  "scope": "Website source activation, scoped public-diagram presentation repair, source/download QA. No QBank semantic or visual acceptance by child. Primary-owned public sample files only hashed for final build binding; no question semantic/key judgment by child.",
+  "sourceEvidenceReuse": {
+    "officialScope": "mastery-scrubs/elsevier/hesi-a2/qa/growth-phase1-20261206/official-scope.json",
+    "successor": "Reused current same-day official A2 availability and successor check. A2 offered; no final sitting or successor identified. NG names a delivery platform; sixth edition names a book.",
+    "articleAndLeafReview": "Prior full editorial review reused for exact unchanged educational content; current release availability paragraphs and module counts reviewed in this session."
+  },
+  "article": {
+    "sha256": "0db1a3397c61103b5d0e938e0eeadf4f74e00aa8eddef75ff23d1871d51ac314",
+    "revisionAcceptance": {
+      "editorialAccepted": true,
+      "reviewedBy": "Codex active session / scrubs-hesi-sheets-20261206-1634z",
+      "reviewedAtUtc": "2026-12-06T18:53:38.503499+00:00",
+      "articleSha256": "0db1a3397c61103b5d0e938e0eeadf4f74e00aa8eddef75ff23d1871d51ac314",
+      "priorAcceptedArticleSha256": "afb5d1b8e67deb537f9007cd780d4bb2f40fefbfa84cca551de9c0481f941fb8",
+      "article": "../PathToScrubs.com/content/exams/hesi-a2/cheat-sheet/index.md",
+      "titlePreserved": "HESI A2 Cheat Sheet",
+      "educationalBodyPreservedExactly": true,
+      "revision": "Only draft flag and introductory practice availability/app/module links changed for authorized release preparation. Title, date, educational sections, examples, figure bytes and accepted SVG-sheet meaning preserved.",
+      "fullPdf": {
+        "file": "hesi-a2-cheat-sheet-full.pdf",
+        "sha256": "213681a4f08cfe4a499e3600c53d1791aff06d8b0f232cab036b42d31e14b150",
+        "pages": 37,
+        "bytes": 1667663
+      },
+      "reusedOriginalAcceptance": "docs/cheat-sheets/growth/Scrubs/hesi-a2/delivery/batch_6b1585d2014c8190842a410c8895f56b/Scrubs/hesi-a2/article-acceptance.json",
+      "newEvidence": "docs/cheat-sheets/growth/Scrubs/hesi-a2/sheets/Scrubs/hesi-a2/delivery/batch_6b158cdbcf2481908258ba4318da150c/Scrubs/hesi-a2/sheet-review.json",
+      "release": "Local release candidate; primary verifies QBank readiness before commit/deployment.",
+      "originalFrozenArticleSha256": "d93cb5b674bea23e7591b0897f23e7412aa29756f3f3156b12eafab986f10729",
+      "priorRevisionReceipt": "docs/cheat-sheets/growth/Scrubs/hesi-a2/sheets/Scrubs/hesi-a2/delivery/batch_6b158cdbcf2481908258ba4318da150c/Scrubs/hesi-a2/article-revision-acceptance.json",
+      "pdfReview": "../PathToScrubs.com/docs/qa/2026-12-06-hesi-a2-release-preparation/full-pdf-review.json",
+      "preservation": {
+        "priorArticle": "docs/cheat-sheets/growth/Scrubs/hesi-a2/sheets/Scrubs/hesi-a2/delivery/batch_6b158cdbcf2481908258ba4318da150c/Scrubs/hesi-a2/article-before-release.md",
+        "priorArticleSha256": "afb5d1b8e67deb537f9007cd780d4bb2f40fefbfa84cca551de9c0481f941fb8",
+        "priorFullPdf": "docs/cheat-sheets/growth/Scrubs/hesi-a2/sheets/Scrubs/hesi-a2/delivery/batch_6b158cdbcf2481908258ba4318da150c/Scrubs/hesi-a2/hesi-a2-cheat-sheet-full-before-release.pdf",
+        "priorFullPdfSha256": "5bc5d1dcb94729fc4f307d957b532d2e37d672d1ae77573776ca96ceccbf5d4d",
+        "exactScopedReplacementVerified": true
+      }
+    },
+    "fullPdf": {
+      "pages": 37,
+      "bytes": 1667663,
+      "sha256": "213681a4f08cfe4a499e3600c53d1791aff06d8b0f232cab036b42d31e14b150"
+    },
+    "compactPdf": {
+      "pages": 6,
+      "sha256": "85e51bc059a45d00cf31219482b05454919535d42b5815e7c7944126111a935b"
+    },
+    "print": "Existing page-local inclusion/state fix preserved; earlier53-page browser-print result tested inclusion/state only. Required37-page full PDF remains the fully reviewed artifact."
+  },
+  "validation": {
+    "npmTest": "2pass",
+    "npmRunBuildRequireApp": "PASS; reused owner-built staged bundle, no application build",
+    "browserRunner": {
+      "checks": 16,
+      "status": "pass",
+      "file": "browser-review.json",
+      "build": "Final current source including primary-generated HESI10sample and ATI final availability sentence"
+    },
+    "hesiLocalPages": {
+      "states": 42,
+      "status": "pass",
+      "file": "leaf-browser-review.json"
+    },
+    "exactDownloads": {
+      "count": 8,
+      "status": "PASS; two PDFs and six SVGs HTTP200/correct MIME/source-identical bytes"
+    },
+    "pdfReview": "full-pdf-review.json",
+    "diagramColorRegression": "../2026-12-06-hesi-a2-question-diagram-presentation/color-contrast-regression.json",
+    "diagramContrast": {
+      "labelsVsNodes": 11.175618213806164,
+      "labelsVsSurface": 14.420960139768916,
+      "minimum": 4.5
+    },
+    "productionSourceIsolation": {
+      "reviewedHesiLeaves": 7,
+      "scratchFixtureRouteAbsent": true,
+      "appBundle": "Reused staged owner release; no app build/upload"
+    },
+    "gitDiffCheck": "PASS"
+  },
+  "themeEvidence": "Surrounding site body remains fixed white under requested Light/Dark. Print sheets are fixed white A4 paper assets. Only the public-question-diagram component gets its proper dark surface/labels. No effective dark article/body claim.",
+  "cleanup": {
+    "isolatedBrowsersClosed": true,
+    "oldServer53212Closed": true,
+    "activationServer55306Closed": true,
+    "retainedFinalFixture": {
+      "pid": 58786,
+      "host": "127.0.0.1",
+      "port": 54274,
+      "url": "http://127.0.0.1:54274",
+      "build": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-sheets-20261206/scrubs-hesi-sheets-20261206-1634z/question-fixture/attempt04/build",
+      "owner": "scrubs-hesi-sheets-20261206-1634z",
+      "retainedReason": "Primary requested live local access for mechanical fixture inspection; close after primary finishes."
+    },
+    "workspace": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-sheets-20261206/scrubs-hesi-sheets-20261206-1634z",
+    "retentionReason": "Primary inspecting final diagrams; retain until committed evidence permits owned workspace cleanup."
+  },
+  "publication": "No child commit/push/deployment; prepared source remains uncommitted.",
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  },
+  "primaryPublicationReport": {
+    "source": "Parent task message in current owner invocation",
+    "questionsPublished": 300,
+    "diagramAssetsPublished": 8,
+    "diagramIndexesPublished": 8,
+    "catalog": "Exact new HESI doc created; ATI unchanged, per primary",
+    "poolsAndBackendReaders": "Passed, per primary",
+    "publicSample": "Primary generated10fromverifiedpublishedrecords and owns sample key/browser checks."
+  },
+  "currentSourceSnapshot": {
+    "content/exams/hesi-a2/_index.md": "b613042293208fa7826166ad5e0aa616e36212c5fc897c3e8597aecb725d7015",
+    "content/exams/hesi-a2/cheat-sheet/hesi-a2-cheat-sheet-full.pdf": "213681a4f08cfe4a499e3600c53d1791aff06d8b0f232cab036b42d31e14b150",
+    "content/exams/hesi-a2/cheat-sheet/hesi-a2-cheat-sheet.pdf": "85e51bc059a45d00cf31219482b05454919535d42b5815e7c7944126111a935b",
+    "content/exams/hesi-a2/cheat-sheet/index.md": "0db1a3397c61103b5d0e938e0eeadf4f74e00aa8eddef75ff23d1871d51ac314",
+    "content/exams/hesi-a2/exam-experience/index.md": "02e2d4ca02f52db1081fcfea74271d9fed22e3d19d19564adc3580ea6fbc2c14",
+    "content/exams/hesi-a2/free-practice-exam/questions.json": "eb69ee521ba728dc9d0dbece9cb40208f577db4a0a3edff0a19e9e4ff6ebad0b",
+    "content/exams/hesi-a2/free-practice-exam/index.md": "4d9ecce4f9054218974acb085466faec08b17c0c6959de8fbb6c4119fcee511c",
+    "content/exams/hesi-a2/scenario-guide/index.md": "9dae6b2a5e12dedb158b2580d013b63293e62cb5103bccaca9855b43adda75af",
+    "content/exams/hesi-a2/official-resources/index.md": "39bb4e15961870b88188b40b7a548a27819cb1f119931149480cbe57c060f3bf",
+    "content/exams/hesi-a2/study-plan/index.md": "98d0e772c0a43201c60b4206dee131cbdbac76fa46088654202d30d18df55ef0",
+    "content/exams/hesi-a2/exam-blueprint/index.md": "e094a78bd7c892af413344ff53024963fced81a44a15063575b07c80e4a770e5",
+    "content/exams/hesi-a2/free-practice-exam/diagrams/question-diagram-926f1ff15f3b55620fe6b2008c2cca2692cdad680aa435f58c623460e48be419.svg": "926f1ff15f3b55620fe6b2008c2cca2692cdad680aa435f58c623460e48be419",
+    "content/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-chemistry-0443cd51d4801362f8f689d3bce2cf1c1bc4076c116e93dc75905067b881ab19.svg": "0443cd51d4801362f8f689d3bce2cf1c1bc4076c116e93dc75905067b881ab19",
+    "content/exams/hesi-a2/cheat-sheet/figures/fig-nephron-directions-27491e32a8819faf946786767226c22a3e09e1fed4f5d2c3dc4fc2c8b2da7e3e.svg": "27491e32a8819faf946786767226c22a3e09e1fed4f5d2c3dc4fc2c8b2da7e3e",
+    "content/exams/hesi-a2/cheat-sheet/figures/fig-reading-evidence.puml": "2f5ff5b9cfb7165df932883cc42088fdbfe501b0ff1ed9bb88e61107926db1e6",
+    "content/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-anatomy-a7bb8d221c1802d698b176a9896b77f157cb32b5866f15878e9474903afcf7cb.svg": "a7bb8d221c1802d698b176a9896b77f157cb32b5866f15878e9474903afcf7cb",
+    "content/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-reading-vocab-78790916c5a87340afcefc289855c02f359d10e8c301c10b9747bb68f25eb510.svg": "78790916c5a87340afcefc289855c02f359d10e8c301c10b9747bb68f25eb510",
+    "content/exams/hesi-a2/cheat-sheet/figures/fig-reading-evidence-d8204ebb179f5a6d7ebafb5b47dac64b1d67047a4c927ef36027b097f3d1f4fc.svg": "d8204ebb179f5a6d7ebafb5b47dac64b1d67047a4c927ef36027b097f3d1f4fc",
+    "content/exams/hesi-a2/cheat-sheet/figures/fig-circulation-d1bf422ecb61a8ce0e4a882e5352eea3f40cf2ed62f09f1ed01845e8caf1d93e.svg": "d1bf422ecb61a8ce0e4a882e5352eea3f40cf2ed62f09f1ed01845e8caf1d93e",
+    "content/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-grammar-acfeb519b2e6514781d6aaf2632bedf14b3f0a117270b732f106a6cbdc924f85.svg": "acfeb519b2e6514781d6aaf2632bedf14b3f0a117270b732f106a6cbdc924f85",
+    "content/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-biology-97d8699f1b776401982414e3ec7413ded6791ded9f67153fdae73cb06369bcac.svg": "97d8699f1b776401982414e3ec7413ded6791ded9f67153fdae73cb06369bcac",
+    "content/exams/hesi-a2/cheat-sheet/figures/fig-activation-energy-858fdbed75d07ba36ad5ea2c42e92dd8fef1d33d2083fb0d7ca1a91d26e2da0f.svg": "858fdbed75d07ba36ad5ea2c42e92dd8fef1d33d2083fb0d7ca1a91d26e2da0f",
+    "content/exams/hesi-a2/cheat-sheet/figures/fig-photosynthesis-flow-cf3f1d31c22916a008469d19c49e6211f0e5d235554fd7bb9ffc363d6f64d96a.svg": "cf3f1d31c22916a008469d19c49e6211f0e5d235554fd7bb9ffc363d6f64d96a",
+    "content/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-math-4834c437ef9fc5b1bccb26197232ce9fefd0d6b846af00b0d88751f6be00c1c8.svg": "4834c437ef9fc5b1bccb26197232ce9fefd0d6b846af00b0d88751f6be00c1c8",
+    "docs/public-samples/hesi-a2-initial-20261206.json": "03e79a4c92a892199124cab11afc5ddff9c4958c28af1ee0224d35bd32a5f986"
+  },
+  "finalSourceBuildVerifiedAtUtc": "2026-12-06T18:58:46.295114+00:00"
+}

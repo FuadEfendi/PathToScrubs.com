@@ -213,6 +213,20 @@ async function math(page) {
   return { checked: true, equations: count };
 }
 
+function computedColor(value) {
+  const channels = value.match(/[\d.]+/g)?.map(Number);
+  assert(channels?.length >= 3, `Expected a computed RGB color, received ${value}`);
+  return { rgb: channels.slice(0, 3), alpha: channels[3] ?? 1 };
+}
+function contrastRatio(first, second) {
+  const luminance = (value) => computedColor(value).rgb.map((channel) => {
+    const normalized = channel / 255;
+    return normalized <= .04045 ? normalized / 12.92 : ((normalized + .055) / 1.055) ** 2.4;
+  }).reduce((sum, channel, index) => sum + channel * [.2126, .7152, .0722][index], 0);
+  const values = [luminance(first), luminance(second)].sort((a, b) => b - a);
+  return (values[0] + .05) / (values[1] + .05);
+}
+
 try {
   if (options.base) baseURL = options.base;
   else {
@@ -352,6 +366,52 @@ try {
     await page.screenshot({ path: path.join(output, 'worked-example-raw-svg.png'), fullPage: false, timeout: 15000 });
     report.screenshots.push('worked-example-raw-svg.png');
     return { mathResult: '75 minutes', rawSVG: href, keyboardScroll: true, metrics };
+  }));
+
+  await check('Dark diagram labels contrast with opaque nodes and the transparent canvas surface', () => usePage(320, async (page) => {
+    await ready(page, '/getting-started/');
+    const bodyBackgroundBefore = await page.locator('body').evaluate((element) => getComputedStyle(element).backgroundColor);
+    await page.emulateMedia({ colorScheme: 'dark' });
+    await page.evaluate(() => { document.documentElement.dataset.bsTheme = 'dark'; });
+    const figure = page.locator('.pts-study-example .mastery-public-question-diagram');
+    await figure.locator('details').evaluate((element) => { element.open = true; });
+    const paints = await figure.evaluate((element) => {
+      const svg = element.querySelector('svg');
+      const canvas = [...svg.querySelectorAll('rect')].find((node) =>
+        Number(node.getAttribute('width')) === svg.viewBox.baseVal.width &&
+        Number(node.getAttribute('height')) === svg.viewBox.baseVal.height);
+      const nodes = [...svg.querySelectorAll('rect, polygon, path')].filter((node) =>
+        `${node.getAttribute('fill')} ${node.getAttribute('style')}`.includes('--mastery-diagram-fill'));
+      return {
+        bodyBackground: getComputedStyle(document.body).backgroundColor,
+        surface: getComputedStyle(element).backgroundColor,
+        svgBackground: getComputedStyle(svg).backgroundColor,
+        canvasFill: canvas ? getComputedStyle(canvas).fill : null,
+        nodeFills: nodes.map((node) => getComputedStyle(node).fill),
+        labels: [...svg.querySelectorAll('text')].map((node) => ({ text: node.textContent, fill: getComputedStyle(node).fill })),
+        supportingText: [...element.querySelectorAll('figcaption p, summary, a')].map((node) => ({ text: node.textContent, color: getComputedStyle(node).color })),
+      };
+    });
+    assert.equal(computedColor(paints.surface).alpha, 1, 'Dark component provides an opaque surface independently of the page');
+    assert.equal(computedColor(paints.svgBackground).alpha, 0, 'Embedded SVG background stays transparent');
+    assert(paints.canvasFill, 'Generated study SVG has a full-size canvas rectangle');
+    assert.equal(computedColor(paints.canvasFill).alpha, 0, 'Generated SVG canvas reveals the component surface');
+    assert(paints.nodeFills.length > 0, 'Exercise actual generated opaque diagram nodes');
+    assert(paints.nodeFills.every((fill) => computedColor(fill).alpha === 1), 'Diagram nodes remain opaque');
+    assert(paints.labels.length > 0, 'Exercise rendered diagram labels');
+    const labelContrasts = paints.labels.map((label) => ({
+      text: label.text,
+      surface: contrastRatio(label.fill, paints.surface),
+      nodes: paints.nodeFills.map((fill) => contrastRatio(label.fill, fill)),
+    }));
+    assert(labelContrasts.every((item) => item.surface >= 4.5 && item.nodes.every((ratio) => ratio >= 4.5)),
+      'Every diagram label meets 4.5:1 against both the component surface and opaque nodes');
+    assert(paints.supportingText.every((item) => contrastRatio(item.color, paints.surface) >= 4.5),
+      'Caption, expanded description, summary and links contrast with the component surface');
+    assert.equal(paints.bodyBackground, bodyBackgroundBefore, 'The component repair preserves the surrounding page background');
+    await noOverflow(page, '320px dark diagram component');
+    await screenshot(page, '320-dark-worked-example');
+    return { paints, labelContrasts, minimumTextContrast: 4.5, pageThemeUnchanged: true };
   }));
 
   for (const width of [1280, 390]) await check(`Practice app link at ${width}px`, () => usePage(width, async (page) => {

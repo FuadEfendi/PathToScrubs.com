@@ -1,0 +1,763 @@
+{
+  "checkedAtUtc": "2026-12-06T18:22:03.382Z",
+  "localDraftOnly": true,
+  "surfaces": [
+    {
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "light",
+      "htmlTheme": "light",
+      "bodyBackground": "rgb(255, 255, 255)",
+      "bodyText": "rgb(23, 47, 59)",
+      "pageOverflow": false,
+      "math": 249,
+      "mathErrors": 0,
+      "openExamples": 6,
+      "effectiveArticleDesign": "Fixed light author CSS; no user-facing theme control or theme-adaptive article claim."
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "dark",
+      "htmlTheme": "dark",
+      "bodyBackground": "rgb(255, 255, 255)",
+      "bodyText": "rgb(23, 47, 59)",
+      "pageOverflow": false,
+      "math": 249,
+      "mathErrors": 0,
+      "openExamples": 6,
+      "effectiveArticleDesign": "Fixed light author CSS; no user-facing theme control or theme-adaptive article claim."
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "light",
+      "htmlTheme": "light",
+      "bodyBackground": "rgb(255, 255, 255)",
+      "bodyText": "rgb(23, 47, 59)",
+      "pageOverflow": false,
+      "math": 249,
+      "mathErrors": 0,
+      "openExamples": 6,
+      "effectiveArticleDesign": "Fixed light author CSS; no user-facing theme control or theme-adaptive article claim."
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "dark",
+      "htmlTheme": "dark",
+      "bodyBackground": "rgb(255, 255, 255)",
+      "bodyText": "rgb(23, 47, 59)",
+      "pageOverflow": false,
+      "math": 249,
+      "mathErrors": 0,
+      "openExamples": 6,
+      "effectiveArticleDesign": "Fixed light author CSS; no user-facing theme control or theme-adaptive article claim."
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "light",
+      "htmlTheme": "light",
+      "bodyBackground": "rgb(255, 255, 255)",
+      "bodyText": "rgb(23, 47, 59)",
+      "pageOverflow": false,
+      "math": 249,
+      "mathErrors": 0,
+      "openExamples": 6,
+      "effectiveArticleDesign": "Fixed light author CSS; no user-facing theme control or theme-adaptive article claim."
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "dark",
+      "htmlTheme": "dark",
+      "bodyBackground": "rgb(255, 255, 255)",
+      "bodyText": "rgb(23, 47, 59)",
+      "pageOverflow": false,
+      "math": 249,
+      "mathErrors": 0,
+      "openExamples": 6,
+      "effectiveArticleDesign": "Fixed light author CSS; no user-facing theme control or theme-adaptive article claim."
+    }
+  ],
+  "downloads": [
+    {
+      "label": "Download the compact Printable reference sheets PDF",
+      "status": 200,
+      "mime": "application/pdf",
+      "bytes": 1405691,
+      "sha256": "85e51bc059a45d00cf31219482b05454919535d42b5815e7c7944126111a935b",
+      "path": "/exams/hesi-a2/cheat-sheet/hesi-a2-cheat-sheet.pdf"
+    },
+    {
+      "label": "Download the full Cheat Sheet PDF",
+      "status": 200,
+      "mime": "application/pdf",
+      "bytes": 1666178,
+      "sha256": "5bc5d1dcb94729fc4f307d957b532d2e37d672d1ae77573776ca96ceccbf5d4d",
+      "path": "/exams/hesi-a2/cheat-sheet/hesi-a2-cheat-sheet-full.pdf"
+    },
+    {
+      "label": "Basic Math Skills (SVG)",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "bytes": 8699,
+      "sha256": "4834c437ef9fc5b1bccb26197232ce9fefd0d6b846af00b0d88751f6be00c1c8",
+      "path": "/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-math-4834c437ef9fc5b1bccb26197232ce9fefd0d6b846af00b0d88751f6be00c1c8.svg"
+    },
+    {
+      "label": "Reading Comprehension and Vocabulary (SVG)",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "bytes": 11315,
+      "sha256": "78790916c5a87340afcefc289855c02f359d10e8c301c10b9747bb68f25eb510",
+      "path": "/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-reading-vocab-78790916c5a87340afcefc289855c02f359d10e8c301c10b9747bb68f25eb510.svg"
+    },
+    {
+      "label": "Grammar and Usage (SVG)",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "bytes": 11013,
+      "sha256": "acfeb519b2e6514781d6aaf2632bedf14b3f0a117270b732f106a6cbdc924f85",
+      "path": "/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-grammar-acfeb519b2e6514781d6aaf2632bedf14b3f0a117270b732f106a6cbdc924f85.svg"
+    },
+    {
+      "label": "Biology (SVG)",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "bytes": 10512,
+      "sha256": "97d8699f1b776401982414e3ec7413ded6791ded9f67153fdae73cb06369bcac",
+      "path": "/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-biology-97d8699f1b776401982414e3ec7413ded6791ded9f67153fdae73cb06369bcac.svg"
+    },
+    {
+      "label": "Chemistry (SVG)",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "bytes": 11326,
+      "sha256": "0443cd51d4801362f8f689d3bce2cf1c1bc4076c116e93dc75905067b881ab19",
+      "path": "/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-chemistry-0443cd51d4801362f8f689d3bce2cf1c1bc4076c116e93dc75905067b881ab19.svg"
+    },
+    {
+      "label": "Anatomy and Physiology (SVG)",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "bytes": 12841,
+      "sha256": "a7bb8d221c1802d698b176a9896b77f157cb32b5866f15878e9474903afcf7cb",
+      "path": "/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-anatomy-a7bb8d221c1802d698b176a9896b77f157cb32b5866f15878e9474903afcf7cb.svg"
+    }
+  ],
+  "sheetContexts": [
+    {
+      "sheet": 1,
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "light",
+      "root": "svg",
+      "viewport": [
+        320,
+        568
+      ],
+      "svgBounds": [
+        793.6875,
+        1122.515625
+      ],
+      "docScroll": [
+        794,
+        1123
+      ],
+      "font": "14.3px",
+      "canvas": "Fixed white print-paper SVG; no theme transform is applied.",
+      "scrolledToEnd": [
+        474,
+        555
+      ]
+    },
+    {
+      "sheet": 2,
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "light",
+      "root": "svg",
+      "viewport": [
+        320,
+        568
+      ],
+      "svgBounds": [
+        1122.515625,
+        793.6875
+      ],
+      "docScroll": [
+        1123,
+        794
+      ],
+      "font": "14.2px",
+      "canvas": "Fixed white print-paper SVG; no theme transform is applied.",
+      "scrolledToEnd": [
+        803,
+        226
+      ]
+    },
+    {
+      "sheet": 3,
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "light",
+      "root": "svg",
+      "viewport": [
+        320,
+        568
+      ],
+      "svgBounds": [
+        793.6875,
+        1122.515625
+      ],
+      "docScroll": [
+        794,
+        1123
+      ],
+      "font": "14.1px",
+      "canvas": "Fixed white print-paper SVG; no theme transform is applied.",
+      "scrolledToEnd": [
+        474,
+        555
+      ]
+    },
+    {
+      "sheet": 4,
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "light",
+      "root": "svg",
+      "viewport": [
+        320,
+        568
+      ],
+      "svgBounds": [
+        1122.515625,
+        793.6875
+      ],
+      "docScroll": [
+        1123,
+        794
+      ],
+      "font": "14px",
+      "canvas": "Fixed white print-paper SVG; no theme transform is applied.",
+      "scrolledToEnd": [
+        803,
+        226
+      ]
+    },
+    {
+      "sheet": 5,
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "light",
+      "root": "svg",
+      "viewport": [
+        320,
+        568
+      ],
+      "svgBounds": [
+        1122.515625,
+        793.6875
+      ],
+      "docScroll": [
+        1123,
+        794
+      ],
+      "font": "13.9px",
+      "canvas": "Fixed white print-paper SVG; no theme transform is applied.",
+      "scrolledToEnd": [
+        803,
+        226
+      ]
+    },
+    {
+      "sheet": 6,
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "light",
+      "root": "svg",
+      "viewport": [
+        320,
+        568
+      ],
+      "svgBounds": [
+        1122.515625,
+        793.6875
+      ],
+      "docScroll": [
+        1123,
+        794
+      ],
+      "font": "13.6px",
+      "canvas": "Fixed white print-paper SVG; no theme transform is applied.",
+      "scrolledToEnd": [
+        803,
+        226
+      ]
+    },
+    {
+      "sheet": 1,
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "dark",
+      "root": "svg",
+      "viewport": [
+        320,
+        568
+      ],
+      "svgBounds": [
+        793.6875,
+        1122.515625
+      ],
+      "docScroll": [
+        794,
+        1123
+      ],
+      "font": "14.3px",
+      "canvas": "Fixed white print-paper SVG; no theme transform is applied.",
+      "scrolledToEnd": [
+        474,
+        555
+      ]
+    },
+    {
+      "sheet": 2,
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "dark",
+      "root": "svg",
+      "viewport": [
+        320,
+        568
+      ],
+      "svgBounds": [
+        1122.515625,
+        793.6875
+      ],
+      "docScroll": [
+        1123,
+        794
+      ],
+      "font": "14.2px",
+      "canvas": "Fixed white print-paper SVG; no theme transform is applied.",
+      "scrolledToEnd": [
+        803,
+        226
+      ]
+    },
+    {
+      "sheet": 3,
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "dark",
+      "root": "svg",
+      "viewport": [
+        320,
+        568
+      ],
+      "svgBounds": [
+        793.6875,
+        1122.515625
+      ],
+      "docScroll": [
+        794,
+        1123
+      ],
+      "font": "14.1px",
+      "canvas": "Fixed white print-paper SVG; no theme transform is applied.",
+      "scrolledToEnd": [
+        474,
+        555
+      ]
+    },
+    {
+      "sheet": 4,
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "dark",
+      "root": "svg",
+      "viewport": [
+        320,
+        568
+      ],
+      "svgBounds": [
+        1122.515625,
+        793.6875
+      ],
+      "docScroll": [
+        1123,
+        794
+      ],
+      "font": "14px",
+      "canvas": "Fixed white print-paper SVG; no theme transform is applied.",
+      "scrolledToEnd": [
+        803,
+        226
+      ]
+    },
+    {
+      "sheet": 5,
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "dark",
+      "root": "svg",
+      "viewport": [
+        320,
+        568
+      ],
+      "svgBounds": [
+        1122.515625,
+        793.6875
+      ],
+      "docScroll": [
+        1123,
+        794
+      ],
+      "font": "13.9px",
+      "canvas": "Fixed white print-paper SVG; no theme transform is applied.",
+      "scrolledToEnd": [
+        803,
+        226
+      ]
+    },
+    {
+      "sheet": 6,
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "dark",
+      "root": "svg",
+      "viewport": [
+        320,
+        568
+      ],
+      "svgBounds": [
+        1122.515625,
+        793.6875
+      ],
+      "docScroll": [
+        1123,
+        794
+      ],
+      "font": "13.6px",
+      "canvas": "Fixed white print-paper SVG; no theme transform is applied.",
+      "scrolledToEnd": [
+        803,
+        226
+      ]
+    },
+    {
+      "sheet": 1,
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "light",
+      "root": "svg",
+      "viewport": [
+        390,
+        844
+      ],
+      "svgBounds": [
+        793.6875,
+        1122.515625
+      ],
+      "docScroll": [
+        794,
+        1123
+      ],
+      "font": "14.3px",
+      "canvas": "Fixed white print-paper SVG; no theme transform is applied.",
+      "scrolledToEnd": [
+        404,
+        279
+      ]
+    },
+    {
+      "sheet": 2,
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "light",
+      "root": "svg",
+      "viewport": [
+        390,
+        844
+      ],
+      "svgBounds": [
+        1122.515625,
+        793.6875
+      ],
+      "docScroll": [
+        1123,
+        844
+      ],
+      "font": "14.2px",
+      "canvas": "Fixed white print-paper SVG; no theme transform is applied.",
+      "scrolledToEnd": [
+        733,
+        0
+      ]
+    },
+    {
+      "sheet": 3,
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "light",
+      "root": "svg",
+      "viewport": [
+        390,
+        844
+      ],
+      "svgBounds": [
+        793.6875,
+        1122.515625
+      ],
+      "docScroll": [
+        794,
+        1123
+      ],
+      "font": "14.1px",
+      "canvas": "Fixed white print-paper SVG; no theme transform is applied.",
+      "scrolledToEnd": [
+        404,
+        279
+      ]
+    },
+    {
+      "sheet": 4,
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "light",
+      "root": "svg",
+      "viewport": [
+        390,
+        844
+      ],
+      "svgBounds": [
+        1122.515625,
+        793.6875
+      ],
+      "docScroll": [
+        1123,
+        844
+      ],
+      "font": "14px",
+      "canvas": "Fixed white print-paper SVG; no theme transform is applied.",
+      "scrolledToEnd": [
+        733,
+        0
+      ]
+    },
+    {
+      "sheet": 5,
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "light",
+      "root": "svg",
+      "viewport": [
+        390,
+        844
+      ],
+      "svgBounds": [
+        1122.515625,
+        793.6875
+      ],
+      "docScroll": [
+        1123,
+        844
+      ],
+      "font": "13.9px",
+      "canvas": "Fixed white print-paper SVG; no theme transform is applied.",
+      "scrolledToEnd": [
+        733,
+        0
+      ]
+    },
+    {
+      "sheet": 6,
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "light",
+      "root": "svg",
+      "viewport": [
+        390,
+        844
+      ],
+      "svgBounds": [
+        1122.515625,
+        793.6875
+      ],
+      "docScroll": [
+        1123,
+        844
+      ],
+      "font": "13.6px",
+      "canvas": "Fixed white print-paper SVG; no theme transform is applied.",
+      "scrolledToEnd": [
+        733,
+        0
+      ]
+    },
+    {
+      "sheet": 1,
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "dark",
+      "root": "svg",
+      "viewport": [
+        390,
+        844
+      ],
+      "svgBounds": [
+        793.6875,
+        1122.515625
+      ],
+      "docScroll": [
+        794,
+        1123
+      ],
+      "font": "14.3px",
+      "canvas": "Fixed white print-paper SVG; no theme transform is applied.",
+      "scrolledToEnd": [
+        404,
+        279
+      ]
+    },
+    {
+      "sheet": 2,
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "dark",
+      "root": "svg",
+      "viewport": [
+        390,
+        844
+      ],
+      "svgBounds": [
+        1122.515625,
+        793.6875
+      ],
+      "docScroll": [
+        1123,
+        844
+      ],
+      "font": "14.2px",
+      "canvas": "Fixed white print-paper SVG; no theme transform is applied.",
+      "scrolledToEnd": [
+        733,
+        0
+      ]
+    },
+    {
+      "sheet": 3,
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "dark",
+      "root": "svg",
+      "viewport": [
+        390,
+        844
+      ],
+      "svgBounds": [
+        793.6875,
+        1122.515625
+      ],
+      "docScroll": [
+        794,
+        1123
+      ],
+      "font": "14.1px",
+      "canvas": "Fixed white print-paper SVG; no theme transform is applied.",
+      "scrolledToEnd": [
+        404,
+        279
+      ]
+    },
+    {
+      "sheet": 4,
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "dark",
+      "root": "svg",
+      "viewport": [
+        390,
+        844
+      ],
+      "svgBounds": [
+        1122.515625,
+        793.6875
+      ],
+      "docScroll": [
+        1123,
+        844
+      ],
+      "font": "14px",
+      "canvas": "Fixed white print-paper SVG; no theme transform is applied.",
+      "scrolledToEnd": [
+        733,
+        0
+      ]
+    },
+    {
+      "sheet": 5,
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "dark",
+      "root": "svg",
+      "viewport": [
+        390,
+        844
+      ],
+      "svgBounds": [
+        1122.515625,
+        793.6875
+      ],
+      "docScroll": [
+        1123,
+        844
+      ],
+      "font": "13.9px",
+      "canvas": "Fixed white print-paper SVG; no theme transform is applied.",
+      "scrolledToEnd": [
+        733,
+        0
+      ]
+    },
+    {
+      "sheet": 6,
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "dark",
+      "root": "svg",
+      "viewport": [
+        390,
+        844
+      ],
+      "svgBounds": [
+        1122.515625,
+        793.6875
+      ],
+      "docScroll": [
+        1123,
+        844
+      ],
+      "font": "13.6px",
+      "canvas": "Fixed white print-paper SVG; no theme transform is applied.",
+      "scrolledToEnd": [
+        733,
+        0
+      ]
+    }
+  ],
+  "cleanup": {
+    "browserClosed": true,
+    "serverStopped": true
+  },
+  "printStateRestored": true,
+  "keyboardReopen": true,
+  "enlargedTextPageOverflow": false,
+  "noJs": {
+    "openExamples": 6,
+    "namedDownloads": 2
+  }
+}

@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="c-title c-desc" font-family="Arial, DejaVu Sans, sans-serif" font-size="13.9" fill="#252940">
+  <title id="c-title">HESI A2 Cheat Sheet — Chemistry</title>
+  <desc id="c-desc">A three-column chemistry reference covering matter and atomic counts, bonding and reaction recognition, and mole, solution, and pH calculations. An energy diagram compares catalyzed and uncatalyzed paths with the same endpoints.</desc>
+  <style>
+    .c-k{font-size:12px;font-weight:700;letter-spacing:1.5px;fill:#46467d}
+    .c-h{font-size:19.5px;font-weight:700;fill:#46467d}
+    .c-b{font-weight:700}
+    .c-s{font-size:13.4px}
+    .c-rule{fill:none;stroke:#c8cadb;stroke-width:1}
+  </style>
+  <rect width="1123" height="794" fill="#fff"/>
+  <text x="34" y="38" class="c-k">HESI A2 / QUICK REVIEW + REFERENCE</text>
+  <text x="1089" y="38" class="c-k" text-anchor="end">05 / 06</text>
+  <text x="34" y="84" font-size="43" class="c-b">Chemistry</text>
+  <text x="276" y="82" font-size="17">Identify the particles. Conserve atoms and charge. Convert to moles before using equation ratios.</text>
+  <path d="M34 110H1089M363 128V758M736 128V758" class="c-rule"/>
+
+  <text x="34" y="146" class="c-h">Classify matter</text>
+  <text x="34" y="169"><tspan class="c-b">Element:</tspan> one atom type, even in O₂.</text>
+  <text x="34" y="188"><tspan class="c-b">Compound:</tspan> elements in a fixed proportion.</text>
+  <text x="34" y="207"><tspan class="c-b">Homogeneous mixture:</tspan> uniform (salt water).</text>
+  <text x="34" y="226"><tspan class="c-b">Heterogeneous:</tspan> varies by region (sand + water).</text>
+  <text x="34" y="245"><tspan class="c-b">Physical:</tspan> same chemical identity (melting).</text>
+  <text x="34" y="264"><tspan class="c-b">Chemical:</tspan> new substances form (rusting).</text>
+  <text x="34" y="283">Bubbles alone aren’t proof; water may be boiling.</text>
+
+  <rect x="34" y="294" width="318" height="81" rx="5" fill="#eef0f8"/>
+  <text x="44" y="312" class="c-b">Forward absorbs heat; reverse releases it.</text>
+  <text x="44" y="331">Solid → liquid: melt / reverse: freeze</text>
+  <text x="44" y="349">Liquid → gas: vaporize / reverse: condense</text>
+  <text x="44" y="367">Solid → gas: sublime / reverse: deposit</text>
+
+  <text x="34" y="401" class="c-h">Count particles in an atom</text>
+  <text x="34" y="425" font-size="15.2" class="c-b">p⁺ = Z   ·   n = A − Z   ·   e⁻ = Z − q</text>
+  <text x="34" y="444">A is mass number; q is signed ionic charge.</text>
+  <text x="34" y="463">³⁵₁₇Cl⁻: 17 protons, 18 neutrons, 18 electrons.</text>
+  <text x="34" y="482">Isotopes: same Z, different neutron count.</text>
+  <text x="34" y="501">Mean atomic mass = Σ (fraction × isotope mass).</text>
+  <text x="34" y="520">0.75(35 u) + 0.25(37 u) = 35.5 u.</text>
+
+  <text x="34" y="548" class="c-h">Periodic table cues</text>
+  <text x="34" y="570">Groups = columns; periods = rows.</text>
+  <text x="34" y="588">Metals left/center; nonmetals upper right + H.</text>
+  <text x="34" y="606">Alkali metals +1 (not H); group 2 usually +2.</text>
+  <text x="34" y="624">Group 17 often −1; group 18 has filled shells.</text>
+  <text x="34" y="642">Valence e⁻: 1, 2 for groups 1, 2; groups 13–18</text>
+  <text x="34" y="660">have 3–8, except He has 2.</text>
+  <rect x="34" y="670" width="318" height="61" rx="4" fill="#eef0f8"/>
+  <path d="M34 691H352M34 711H352M212 670V731M290 670V731" class="c-rule"/>
+  <g class="c-s">
+    <text x="44" y="686" class="c-b">General trends</text>
+    <text x="251" y="686" text-anchor="middle" class="c-b">Across →</text>
+    <text x="321" y="686" text-anchor="middle" class="c-b">Down</text>
+    <text x="44" y="706">Atomic radius</text>
+    <text x="44" y="725">Ionization energy and EN</text>
+    <g text-anchor="middle" class="c-b">
+      <text x="251" y="706">↓</text><text x="321" y="706">↑</text>
+      <text x="251" y="725">↑</text><text x="321" y="725">↓</text>
+    </g>
+  </g>
+  <text x="34" y="746" class="c-s">Same element: cation smaller, anion larger.</text>
+  <text x="34" y="763" class="c-s">Electronegativity (EN) attracts shared electrons.</text>
+
+  <text x="376" y="146" class="c-h">Bonds and attractions</text>
+  <text x="376" y="169"><tspan class="c-b">Ionic:</tspan> opposite ions attract in a lattice (MgCl₂).</text>
+  <text x="376" y="188"><tspan class="c-b">Covalent:</tspan> shared electron pairs (O–H, O₂).</text>
+  <text x="376" y="207"><tspan class="c-b">Metallic:</tspan> delocalized valence electrons.</text>
+  <text x="376" y="226">Net dipole depends on shape: H₂O is bent and polar;</text>
+  <text x="376" y="245">linear CO₂ is nonpolar despite polar bonds.</text>
+  <text x="376" y="264">Between particles: <tspan class="c-b">dispersion</tspan> (all); <tspan class="c-b">dipole–dipole</tspan></text>
+  <text x="376" y="283">(polar); <tspan class="c-b">H bond</tspan> (H bonded to N, O or F + acceptor);</text>
+  <text x="376" y="302"><tspan class="c-b">ion–dipole</tspan> (e.g., water surrounding a dissolved ion).</text>
+  <text x="376" y="321">Boiling H₂O overcomes attractions, not O–H bonds.</text>
+
+  <text x="376" y="349" class="c-h">Write, name, balance</text>
+  <text x="376" y="371">Ionic formula: smallest whole ratio with net charge 0.</text>
+  <text x="376" y="390">Al³⁺ with O²⁻: Al₂O₃. Ca²⁺ with NO₃⁻: Ca(NO₃)₂.</text>
+  <text x="376" y="409">NaCl: sodium chloride. FeCl₃: iron(III) chloride.</text>
+  <text x="376" y="428">III is ion charge. Molecular prefixes count atoms:</text>
+  <text x="376" y="447">CO = carbon monoxide; CO₂ = carbon dioxide.</text>
+  <rect x="376" y="457" width="348" height="46" rx="5" fill="#eef0f8"/>
+  <text x="387" y="477" font-size="18" class="c-b" fill="#46467d">4 Fe + 3 O₂ → 2 Fe₂O₃</text>
+  <text x="387" y="496" class="c-s">Change coefficients only. Conserve atoms and charge.</text>
+  <text x="376" y="521">(aq) = dissolved in water. Coefficients give mole ratios.</text>
+
+  <text x="376" y="546" class="c-h">Recognize reaction patterns</text>
+  <g class="c-s">
+    <text x="376" y="569"><tspan class="c-b">Synthesis</tspan><tspan x="511">CaO + CO₂ → CaCO₃</tspan></text>
+    <text x="376" y="589"><tspan class="c-b">Decomposition</tspan><tspan x="511">CaCO₃ → CaO + CO₂</tspan></text>
+    <text x="376" y="609"><tspan class="c-b">Single replacement</tspan><tspan x="511">Zn + CuSO₄ → ZnSO₄ + Cu</tspan></text>
+    <text x="376" y="629"><tspan class="c-b">Double replacement</tspan><tspan x="511">CaCl₂ + Na₂CO₃ → CaCO₃ + 2 NaCl</tspan></text>
+    <text x="376" y="649"><tspan class="c-b">Neutralization</tspan><tspan x="511">HCl + NaOH → NaCl + H₂O</tspan></text>
+    <text x="376" y="669"><tspan class="c-b">Combustion</tspan><tspan x="511">CH₄ + 2 O₂ → CO₂ + 2 H₂O</tspan></text>
+  </g>
+  <text x="376" y="690">Double: ions swap partners (CaCO₃ precipitates above).</text>
+  <text x="376" y="713"><tspan class="c-b">OIL RIG:</tspan> Oxidation Is Loss; Reduction Is Gain (of e⁻).</text>
+  <text x="376" y="732">Zn oxidized: number rises. Cu²⁺ reduced: number falls.</text>
+  <text x="376" y="751">Oxidizing agent is reduced. Reaction labels can overlap.</text>
+
+  <text x="748" y="146" class="c-h">Calculation desk</text>
+  <text x="748" y="169" font-size="15" class="c-b">n = m/M (g ÷ g/mol)   ·   N = n × Nₐ</text>
+  <text x="748" y="188">Nₐ ≈ 6.022 × 10²³ mol⁻¹. Name the entity counted.</text>
+  <text x="748" y="207">Molar mass = Σ (atomic mass × atom count).</text>
+  <text x="748" y="226">mol wanted = mol given × (wanted/given coeff.).</text>
+  <text x="748" y="245">4 Fe : 2 Fe₂O₃ → 0.60 mol Fe gives 0.30 mol oxide.</text>
+  <text x="748" y="264"><tspan class="c-b">Molarity:</tspan> c = n/V; V in liters of <tspan class="c-b">solution</tspan>.</text>
+  <text x="748" y="283">0.30 mol ÷ 0.60 L = 0.50 mol/L</text>
+  <text x="748" y="302"><tspan class="c-b">Dilution:</tspan> c₁V₁ = c₂V₂; same amount of solute.</text>
+  <text x="748" y="321">Use final volume, not volume of solvent added.</text>
+
+  <text x="748" y="347" class="c-h">Ions to recognize</text>
+  <rect x="748" y="355" width="341" height="78" rx="4" fill="#eef0f8"/>
+  <path d="M913 355V433M748 374H1089M748 394H1089M748 414H1089" class="c-rule"/>
+  <g class="c-s">
+    <text x="758" y="370"><tspan class="c-b">NH₄⁺</tspan> ammonium</text><text x="923" y="370"><tspan class="c-b">OH⁻</tspan> hydroxide</text>
+    <text x="758" y="390"><tspan class="c-b">NO₃⁻</tspan> nitrate</text><text x="923" y="390"><tspan class="c-b">HCO₃⁻</tspan> bicarbonate</text>
+    <text x="758" y="410"><tspan class="c-b">CO₃²⁻</tspan> carbonate</text><text x="923" y="410"><tspan class="c-b">SO₄²⁻</tspan> sulfate</text>
+    <text x="758" y="429"><tspan class="c-b">PO₄³⁻</tspan> phosphate</text><text x="923" y="429"><tspan class="c-b">Cl⁻</tspan> chloride (monatomic)</text>
+  </g>
+  <text x="748" y="452"><tspan class="c-b">Diatomic elements:</tspan> H₂, N₂, O₂, F₂, Cl₂, Br₂, I₂</text>
+
+  <text x="748" y="477" class="c-h">Acids, bases and pH</text>
+  <text x="748" y="498">Acid donates H⁺; base accepts. Strength = ionization.</text>
+  <text x="748" y="516">Concentration = amount per volume, not strength.</text>
+  <text x="748" y="534" class="c-b">pH = −log₁₀[H₃O⁺]; pH + pOH ≈ 14 at 25 °C.</text>
+  <text x="748" y="552">At 25 °C: below 7 acidic; 7 neutral; above 7 basic.</text>
+  <text x="748" y="570">A 2-unit pH drop → [H₃O⁺] ×100. Buffers resist shifts.</text>
+
+  <text x="748" y="601" class="c-h">A catalyst lowers the barrier</text>
+  <path d="M767 613V724H934" fill="none" stroke="#525b72" stroke-width="1.2"/>
+  <path d="M771 675H927M787 625H845" stroke="#9da6be" stroke-dasharray="2 4" fill="none"/>
+  <path d="M775 675H797C816 675 822 625 845 625C868 625 873 702 902 702H929" fill="none" stroke="#454578" stroke-width="2.2"/>
+  <path d="M775 675H797C819 675 828 650 845 650C869 650 875 702 902 702H929" fill="none" stroke="#356c68" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <path d="M783 625H791M787 625V675M783 675H791M918 675H926M922 675V702M918 702H926" fill="none" stroke="#525b72" stroke-width="1"/>
+  <text x="754" y="622" font-size="12.8" font-style="italic">H</text>
+  <text x="792" y="648" font-size="12.8">Eₐ</text>
+  <text x="851" y="741" text-anchor="middle" font-size="12.8">Reaction progress</text>
+  <path d="M943 622h22" stroke="#454578" stroke-width="2.2"/>
+  <path d="M943 642h22" stroke="#356c68" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <g font-size="13.2">
+    <text x="970" y="627">Uncatalyzed</text><text x="970" y="647">Catalyzed</text>
+    <text x="943" y="670">Barrier: start to peak</text>
+    <text x="943" y="688">ΔH: product − reactant</text>
+    <text x="943" y="706">Exothermic here: ΔH &lt; 0</text>
+    <text x="943" y="724">Endothermic: ΔH &gt; 0</text>
+  </g>
+  <text x="748" y="761" class="c-s">Same starting and ending H; same equilibrium position.</text>
+<text x="1089" y="783" font-size="9.5" text-anchor="end" fill="#52636a">Path to Scrubs · PathToScrubs.com · Study reference</text>
+</svg>

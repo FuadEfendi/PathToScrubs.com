@@ -1,0 +1,4878 @@
+{
+  "attempt": 4,
+  "purpose": "Mechanical capture only; no semantic or visual QA verdict. Primary owns inspection.",
+  "canonicalSha256": "29cce0a01304abe731c8bb4a417613dee180312bc2e653daff145fb20518f5f3",
+  "rendererFiles": {
+    "layouts/_default/_markup/render-image.html": "b23c991bc390def6c56e780c2ace8759cfde125cac380334635021c4babeb55b",
+    "layouts/partials/components/public_question_diagram.html": "aa31eea3570144d6fa722c72a28ad2bf913b467c5839c2d89f7941ca45eb3ab0",
+    "assets/hb/modules/custom/scss/_public-question-diagrams.scss": "babaac52904bc1c2c0534b4e705263e15eab076ff391d19031d53dcc4cdd76d5",
+    "assets/hb/modules/custom/scss/index.scss": "5f61181ddf9b8e77e36121ee9e65d6d0dd8fb236e7fc488c389de558d264db11"
+  },
+  "baseUrl": "http://127.0.0.1:54274",
+  "captures": [
+    {
+      "itemIndex": 1,
+      "id": "elsevier_hesi-a2_t5_s3_lo5_APPLY-MCQ-P",
+      "questionSha256": "cb5c618051490201269625403f03d32eec69e02686213ca0a01d84c328ce71d8",
+      "asset": {
+        "id": "puml_4967d141014be0ed4f8811fc",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_4967d141014be0ed4f8811fc.svg",
+        "sha256": "b44d68bda2c2d6436f9e0ef2d970786b5b709db3b7c8b95ddc6ccef9acf3bd8e",
+        "fixture": "diagrams/question-diagram-b44d68bda2c2d6436f9e0ef2d970786b5b709db3b7c8b95ddc6ccef9acf3bd8e.svg"
+      },
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "light",
+      "metrics": {
+        "htmlTheme": "light",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.46875,
+          "width": 280,
+          "height": 376
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 254,
+          "height": 248
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 238,
+          "height": 248
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 254,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:238px;height:248px;background:transparent;",
+        "captionColor": "rgb(80, 99, 108)",
+        "linkColor": "rgb(10, 75, 71)",
+        "summaryColor": "rgb(10, 75, 71)",
+        "textPaints": [
+          {
+            "text": "Carbon dioxide in air",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Sugar in bean plant",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Sugar in caterpillar",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "P",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Feeding",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Q",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "R",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(229, 242, 236)",
+          "rgb(18, 100, 94)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "01-320-light-stem-context.png",
+        "diagramViewport": "01-320-light-diagram-viewport.png",
+        "diagramEnd": "01-320-light-diagram-end.png",
+        "fullQuestion": "01-320-light-full-question.png",
+        "rawFullsize": "01-320-light-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 2,
+      "id": "elsevier_hesi-a2_t7_s2_lo1_APPLY-MCQ-P",
+      "questionSha256": "aefa6bc3034c50497bfc21024264fd15daf9e0126206a600bb8cdac4e8589d2f",
+      "asset": {
+        "id": "puml_de311d834f3d8aee5c3cc3ca",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_de311d834f3d8aee5c3cc3ca.svg",
+        "sha256": "159ab77ebd183e684509da7123a199be7000412b2198530842106847ba224d51",
+        "fixture": "diagrams/question-diagram-159ab77ebd183e684509da7123a199be7000412b2198530842106847ba224d51.svg"
+      },
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "light",
+      "metrics": {
+        "htmlTheme": "light",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.46875,
+          "width": 280,
+          "height": 408
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 254,
+          "height": 280
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 127,
+          "height": 280
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 254,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:127px;height:280px;background:transparent;",
+        "captionColor": "rgb(80, 99, 108)",
+        "linkColor": "rgb(10, 75, 71)",
+        "summaryColor": "rgb(10, 75, 71)",
+        "textPaints": [
+          {
+            "text": "Axon: site M",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Axon: site N",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Cell body",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Dendrites",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(229, 242, 236)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "02-320-light-stem-context.png",
+        "diagramViewport": "02-320-light-diagram-viewport.png",
+        "diagramEnd": "02-320-light-diagram-end.png",
+        "fullQuestion": "02-320-light-full-question.png",
+        "rawFullsize": "02-320-light-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 3,
+      "id": "elsevier_hesi-a2_t7_s2_lo7_APPLY-MCQ-P",
+      "questionSha256": "b0a6e69f7b34c8270f0819738caa398117e6c423076d1eca4e862dffd9f3040f",
+      "asset": {
+        "id": "puml_9d6f3976fd0cceac5c46c2f0",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_9d6f3976fd0cceac5c46c2f0.svg",
+        "sha256": "d9496b5a0aedf577195e44257466cccb36d52fc257560e22a2e50006cc6e6cfe",
+        "fixture": "diagrams/question-diagram-d9496b5a0aedf577195e44257466cccb36d52fc257560e22a2e50006cc6e6cfe.svg"
+      },
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "light",
+      "metrics": {
+        "htmlTheme": "light",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 7.6875,
+          "width": 280,
+          "height": 631
+        },
+        "viewport": {
+          "x": 33,
+          "y": 20.6875,
+          "width": 254,
+          "height": 503
+        },
+        "svg": {
+          "x": 33,
+          "y": 20.6875,
+          "width": 225,
+          "height": 503
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 254,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:225px;height:503px;background:transparent;",
+        "captionColor": "rgb(80, 99, 108)",
+        "linkColor": "rgb(10, 75, 71)",
+        "summaryColor": "rgb(10, 75, 71)",
+        "textPaints": [
+          {
+            "text": "Right atrium",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Right ventricle",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Lung capillaries",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Left atrium",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Left ventricle",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Body tissue capillaries",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Point X",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Vessel P",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Vessel Q",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Vessel R",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Vessel S",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(229, 242, 236)",
+          "rgb(18, 100, 94)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "03-320-light-stem-context.png",
+        "diagramViewport": "03-320-light-diagram-viewport.png",
+        "diagramEnd": "03-320-light-diagram-end.png",
+        "fullQuestion": "03-320-light-full-question.png",
+        "rawFullsize": "03-320-light-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 4,
+      "id": "elsevier_hesi-a2_t7_s2_lo8_APPLY-MCQ-P",
+      "questionSha256": "af2bb71c942cecc85dd35997aec03f37c17c26aa0027ea9bb6826820f1404cde",
+      "asset": {
+        "id": "puml_c0c5393689b1605413bfbe9c",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_c0c5393689b1605413bfbe9c.svg",
+        "sha256": "926f1ff15f3b55620fe6b2008c2cca2692cdad680aa435f58c623460e48be419",
+        "fixture": "diagrams/question-diagram-926f1ff15f3b55620fe6b2008c2cca2692cdad680aa435f58c623460e48be419.svg"
+      },
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "light",
+      "metrics": {
+        "htmlTheme": "light",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 7.859375,
+          "width": 280,
+          "height": 427
+        },
+        "viewport": {
+          "x": 33,
+          "y": 20.859375,
+          "width": 254,
+          "height": 299
+        },
+        "svg": {
+          "x": 33,
+          "y": 20.859375,
+          "width": 148,
+          "height": 299
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 254,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:148px;height:299px;background:transparent;",
+        "captionColor": "rgb(80, 99, 108)",
+        "linkColor": "rgb(10, 75, 71)",
+        "summaryColor": "rgb(10, 75, 71)",
+        "textPaints": [
+          {
+            "text": "Left atrium",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "9 mmHg",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Left ventricle",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "5 mmHg",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Aorta",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "80 mmHg",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Mitral valve",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Aortic valve",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(229, 242, 236)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "04-320-light-stem-context.png",
+        "diagramViewport": "04-320-light-diagram-viewport.png",
+        "diagramEnd": "04-320-light-diagram-end.png",
+        "fullQuestion": "04-320-light-full-question.png",
+        "rawFullsize": "04-320-light-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 5,
+      "id": "elsevier_hesi-a2_t7_s3_lo3_APPLY-MCQ-P",
+      "questionSha256": "5c2a10d12b907897fdd837725f220fdad3334693519d69203d8c5257fd1caf34",
+      "asset": {
+        "id": "puml_51f36213f9aec7880d69c42c",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_51f36213f9aec7880d69c42c.svg",
+        "sha256": "9c78b3b642bf8165a84ab7053df1cc65fc5fd5fe2fa69bbdd13202ae8bb3e077",
+        "fixture": "diagrams/question-diagram-9c78b3b642bf8165a84ab7053df1cc65fc5fd5fe2fa69bbdd13202ae8bb3e077.svg"
+      },
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "light",
+      "metrics": {
+        "htmlTheme": "light",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.46875,
+          "width": 280,
+          "height": 430
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 254,
+          "height": 302
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 230,
+          "height": 302
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 254,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:230px;height:302px;background:transparent;",
+        "captionColor": "rgb(80, 99, 108)",
+        "linkColor": "rgb(10, 75, 71)",
+        "summaryColor": "rgb(10, 75, 71)",
+        "textPaints": [
+          {
+            "text": "Lung capillaries",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Left side of heart",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Leg capillaries",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Right side of heart",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "X",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Y",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(229, 242, 236)",
+          "rgb(18, 100, 94)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "05-320-light-stem-context.png",
+        "diagramViewport": "05-320-light-diagram-viewport.png",
+        "diagramEnd": "05-320-light-diagram-end.png",
+        "fullQuestion": "05-320-light-full-question.png",
+        "rawFullsize": "05-320-light-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 6,
+      "id": "elsevier_hesi-a2_t7_s3_lo5_APPLY-MCQ-P",
+      "questionSha256": "54d737d897e9ef056f838f599851dc3c50293a93081e6e1d0312f25554d239d5",
+      "asset": {
+        "id": "puml_aaae58a6d8b76681061779be",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_aaae58a6d8b76681061779be.svg",
+        "sha256": "98e385310fcd6339aefef20582b39a28207844360cfc96baeab43a7b650e3c30",
+        "fixture": "diagrams/question-diagram-98e385310fcd6339aefef20582b39a28207844360cfc96baeab43a7b650e3c30.svg"
+      },
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "light",
+      "metrics": {
+        "htmlTheme": "light",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.25,
+          "width": 280,
+          "height": 422
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.25,
+          "width": 254,
+          "height": 294
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.25,
+          "width": 260,
+          "height": 294
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 260,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:260px;height:294px;background:transparent;",
+        "captionColor": "rgb(80, 99, 108)",
+        "linkColor": "rgb(10, 75, 71)",
+        "summaryColor": "rgb(10, 75, 71)",
+        "textPaints": [
+          {
+            "text": "Villus",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Lumen",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Surface lining",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Blood capillary",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Lacteal",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Glucose",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Fat-derived",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "material",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "none",
+          "rgb(229, 242, 236)",
+          "rgb(18, 100, 94)"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "06-320-light-stem-context.png",
+        "diagramViewport": "06-320-light-diagram-viewport.png",
+        "diagramEnd": "06-320-light-diagram-end.png",
+        "fullQuestion": "06-320-light-full-question.png",
+        "rawFullsize": "06-320-light-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 7,
+      "id": "elsevier_hesi-a2_t7_s3_lo7_APPLY-MCQ-P",
+      "questionSha256": "273863986d51a8d37420f4102f1cf75c9f01c08f8342a482cf93f92a90f1a96e",
+      "asset": {
+        "id": "puml_c39b1ebef92fe5869dcffad4",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_c39b1ebef92fe5869dcffad4.svg",
+        "sha256": "978789d42fc3f146b3c6961e0d880c4de9742845ff3f2b780b4ff8eb1a76daf9",
+        "fixture": "diagrams/question-diagram-978789d42fc3f146b3c6961e0d880c4de9742845ff3f2b780b4ff8eb1a76daf9.svg"
+      },
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "light",
+      "metrics": {
+        "htmlTheme": "light",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.46875,
+          "width": 280,
+          "height": 459
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 254,
+          "height": 331
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 236,
+          "height": 331
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 254,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:236px;height:331px;background:transparent;",
+        "captionColor": "rgb(80, 99, 108)",
+        "linkColor": "rgb(10, 75, 71)",
+        "summaryColor": "rgb(10, 75, 71)",
+        "textPaints": [
+          {
+            "text": "Glomerular blood",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Bowman's capsule",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Filtrate",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Nephron tubule",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Tubular fluid",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Nearby capillaries",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Blood",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Urine",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(229, 242, 236)",
+          "rgb(18, 100, 94)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "07-320-light-stem-context.png",
+        "diagramViewport": "07-320-light-diagram-viewport.png",
+        "diagramEnd": "07-320-light-diagram-end.png",
+        "fullQuestion": "07-320-light-full-question.png",
+        "rawFullsize": "07-320-light-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 8,
+      "id": "elsevier_hesi-a2_t7_s3_lo9_APPLY-MCQ-P",
+      "questionSha256": "744cc96b087e68549dc68cf7f1c5e02a65fe761a543e369bea06e2e806e8da4c",
+      "asset": {
+        "id": "puml_8fe143fb60d75ca1fa4d4014",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_8fe143fb60d75ca1fa4d4014.svg",
+        "sha256": "32ff260620c5de5a48d5f4693141102ab6dec364cedab0b4f10cabc75ef772b7",
+        "fixture": "diagrams/question-diagram-32ff260620c5de5a48d5f4693141102ab6dec364cedab0b4f10cabc75ef772b7.svg"
+      },
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "light",
+      "metrics": {
+        "htmlTheme": "light",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.46875,
+          "width": 280,
+          "height": 576
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 254,
+          "height": 448
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 146,
+          "height": 448
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 254,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:146px;height:448px;background:transparent;",
+        "captionColor": "rgb(80, 99, 108)",
+        "linkColor": "rgb(10, 75, 71)",
+        "summaryColor": "rgb(10, 75, 71)",
+        "textPaints": [
+          {
+            "text": "Ovary",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Sealed opening",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Uterine tube",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Uterus",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Cervix",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Vagina",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "near",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(229, 242, 236)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "08-320-light-stem-context.png",
+        "diagramViewport": "08-320-light-diagram-viewport.png",
+        "diagramEnd": "08-320-light-diagram-end.png",
+        "fullQuestion": "08-320-light-full-question.png",
+        "rawFullsize": "08-320-light-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 1,
+      "id": "elsevier_hesi-a2_t5_s3_lo5_APPLY-MCQ-P",
+      "questionSha256": "cb5c618051490201269625403f03d32eec69e02686213ca0a01d84c328ce71d8",
+      "asset": {
+        "id": "puml_4967d141014be0ed4f8811fc",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_4967d141014be0ed4f8811fc.svg",
+        "sha256": "b44d68bda2c2d6436f9e0ef2d970786b5b709db3b7c8b95ddc6ccef9acf3bd8e",
+        "fixture": "diagrams/question-diagram-b44d68bda2c2d6436f9e0ef2d970786b5b709db3b7c8b95ddc6ccef9acf3bd8e.svg"
+      },
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.46875,
+          "width": 280,
+          "height": 376
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 254,
+          "height": 248
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 238,
+          "height": 248
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 254,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgb(20, 35, 56)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:238px;height:248px;background:transparent;",
+        "captionColor": "rgb(196, 212, 231)",
+        "linkColor": "rgb(170, 209, 255)",
+        "summaryColor": "rgb(170, 209, 255)",
+        "textPaints": [
+          {
+            "text": "Carbon dioxide in air",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Sugar in bean plant",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Sugar in caterpillar",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "P",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Feeding",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Q",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "R",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(36, 54, 78)",
+          "rgb(138, 183, 255)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "01-320-dark-stem-context.png",
+        "diagramViewport": "01-320-dark-diagram-viewport.png",
+        "diagramEnd": "01-320-dark-diagram-end.png",
+        "fullQuestion": "01-320-dark-full-question.png",
+        "rawFullsize": "01-320-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 2,
+      "id": "elsevier_hesi-a2_t7_s2_lo1_APPLY-MCQ-P",
+      "questionSha256": "aefa6bc3034c50497bfc21024264fd15daf9e0126206a600bb8cdac4e8589d2f",
+      "asset": {
+        "id": "puml_de311d834f3d8aee5c3cc3ca",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_de311d834f3d8aee5c3cc3ca.svg",
+        "sha256": "159ab77ebd183e684509da7123a199be7000412b2198530842106847ba224d51",
+        "fixture": "diagrams/question-diagram-159ab77ebd183e684509da7123a199be7000412b2198530842106847ba224d51.svg"
+      },
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.46875,
+          "width": 280,
+          "height": 408
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 254,
+          "height": 280
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 127,
+          "height": 280
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 254,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgb(20, 35, 56)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:127px;height:280px;background:transparent;",
+        "captionColor": "rgb(196, 212, 231)",
+        "linkColor": "rgb(170, 209, 255)",
+        "summaryColor": "rgb(170, 209, 255)",
+        "textPaints": [
+          {
+            "text": "Axon: site M",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Axon: site N",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Cell body",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Dendrites",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(36, 54, 78)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "02-320-dark-stem-context.png",
+        "diagramViewport": "02-320-dark-diagram-viewport.png",
+        "diagramEnd": "02-320-dark-diagram-end.png",
+        "fullQuestion": "02-320-dark-full-question.png",
+        "rawFullsize": "02-320-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 3,
+      "id": "elsevier_hesi-a2_t7_s2_lo7_APPLY-MCQ-P",
+      "questionSha256": "b0a6e69f7b34c8270f0819738caa398117e6c423076d1eca4e862dffd9f3040f",
+      "asset": {
+        "id": "puml_9d6f3976fd0cceac5c46c2f0",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_9d6f3976fd0cceac5c46c2f0.svg",
+        "sha256": "d9496b5a0aedf577195e44257466cccb36d52fc257560e22a2e50006cc6e6cfe",
+        "fixture": "diagrams/question-diagram-d9496b5a0aedf577195e44257466cccb36d52fc257560e22a2e50006cc6e6cfe.svg"
+      },
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 7.6875,
+          "width": 280,
+          "height": 631
+        },
+        "viewport": {
+          "x": 33,
+          "y": 20.6875,
+          "width": 254,
+          "height": 503
+        },
+        "svg": {
+          "x": 33,
+          "y": 20.6875,
+          "width": 225,
+          "height": 503
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 254,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgb(20, 35, 56)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:225px;height:503px;background:transparent;",
+        "captionColor": "rgb(196, 212, 231)",
+        "linkColor": "rgb(170, 209, 255)",
+        "summaryColor": "rgb(170, 209, 255)",
+        "textPaints": [
+          {
+            "text": "Right atrium",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Right ventricle",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Lung capillaries",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Left atrium",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Left ventricle",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Body tissue capillaries",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Point X",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Vessel P",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Vessel Q",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Vessel R",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Vessel S",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(36, 54, 78)",
+          "rgb(138, 183, 255)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "03-320-dark-stem-context.png",
+        "diagramViewport": "03-320-dark-diagram-viewport.png",
+        "diagramEnd": "03-320-dark-diagram-end.png",
+        "fullQuestion": "03-320-dark-full-question.png",
+        "rawFullsize": "03-320-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 4,
+      "id": "elsevier_hesi-a2_t7_s2_lo8_APPLY-MCQ-P",
+      "questionSha256": "af2bb71c942cecc85dd35997aec03f37c17c26aa0027ea9bb6826820f1404cde",
+      "asset": {
+        "id": "puml_c0c5393689b1605413bfbe9c",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_c0c5393689b1605413bfbe9c.svg",
+        "sha256": "926f1ff15f3b55620fe6b2008c2cca2692cdad680aa435f58c623460e48be419",
+        "fixture": "diagrams/question-diagram-926f1ff15f3b55620fe6b2008c2cca2692cdad680aa435f58c623460e48be419.svg"
+      },
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 7.859375,
+          "width": 280,
+          "height": 427
+        },
+        "viewport": {
+          "x": 33,
+          "y": 20.859375,
+          "width": 254,
+          "height": 299
+        },
+        "svg": {
+          "x": 33,
+          "y": 20.859375,
+          "width": 148,
+          "height": 299
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 254,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgb(20, 35, 56)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:148px;height:299px;background:transparent;",
+        "captionColor": "rgb(196, 212, 231)",
+        "linkColor": "rgb(170, 209, 255)",
+        "summaryColor": "rgb(170, 209, 255)",
+        "textPaints": [
+          {
+            "text": "Left atrium",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "9 mmHg",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Left ventricle",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "5 mmHg",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Aorta",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "80 mmHg",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Mitral valve",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Aortic valve",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(36, 54, 78)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "04-320-dark-stem-context.png",
+        "diagramViewport": "04-320-dark-diagram-viewport.png",
+        "diagramEnd": "04-320-dark-diagram-end.png",
+        "fullQuestion": "04-320-dark-full-question.png",
+        "rawFullsize": "04-320-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 5,
+      "id": "elsevier_hesi-a2_t7_s3_lo3_APPLY-MCQ-P",
+      "questionSha256": "5c2a10d12b907897fdd837725f220fdad3334693519d69203d8c5257fd1caf34",
+      "asset": {
+        "id": "puml_51f36213f9aec7880d69c42c",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_51f36213f9aec7880d69c42c.svg",
+        "sha256": "9c78b3b642bf8165a84ab7053df1cc65fc5fd5fe2fa69bbdd13202ae8bb3e077",
+        "fixture": "diagrams/question-diagram-9c78b3b642bf8165a84ab7053df1cc65fc5fd5fe2fa69bbdd13202ae8bb3e077.svg"
+      },
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.46875,
+          "width": 280,
+          "height": 430
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 254,
+          "height": 302
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 230,
+          "height": 302
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 254,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgb(20, 35, 56)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:230px;height:302px;background:transparent;",
+        "captionColor": "rgb(196, 212, 231)",
+        "linkColor": "rgb(170, 209, 255)",
+        "summaryColor": "rgb(170, 209, 255)",
+        "textPaints": [
+          {
+            "text": "Lung capillaries",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Left side of heart",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Leg capillaries",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Right side of heart",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "X",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Y",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(36, 54, 78)",
+          "rgb(138, 183, 255)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "05-320-dark-stem-context.png",
+        "diagramViewport": "05-320-dark-diagram-viewport.png",
+        "diagramEnd": "05-320-dark-diagram-end.png",
+        "fullQuestion": "05-320-dark-full-question.png",
+        "rawFullsize": "05-320-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 6,
+      "id": "elsevier_hesi-a2_t7_s3_lo5_APPLY-MCQ-P",
+      "questionSha256": "54d737d897e9ef056f838f599851dc3c50293a93081e6e1d0312f25554d239d5",
+      "asset": {
+        "id": "puml_aaae58a6d8b76681061779be",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_aaae58a6d8b76681061779be.svg",
+        "sha256": "98e385310fcd6339aefef20582b39a28207844360cfc96baeab43a7b650e3c30",
+        "fixture": "diagrams/question-diagram-98e385310fcd6339aefef20582b39a28207844360cfc96baeab43a7b650e3c30.svg"
+      },
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.25,
+          "width": 280,
+          "height": 422
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.25,
+          "width": 254,
+          "height": 294
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.25,
+          "width": 260,
+          "height": 294
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 260,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgb(20, 35, 56)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:260px;height:294px;background:transparent;",
+        "captionColor": "rgb(196, 212, 231)",
+        "linkColor": "rgb(170, 209, 255)",
+        "summaryColor": "rgb(170, 209, 255)",
+        "textPaints": [
+          {
+            "text": "Villus",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Lumen",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Surface lining",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Blood capillary",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Lacteal",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Glucose",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Fat-derived",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "material",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "none",
+          "rgb(36, 54, 78)",
+          "rgb(138, 183, 255)"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "06-320-dark-stem-context.png",
+        "diagramViewport": "06-320-dark-diagram-viewport.png",
+        "diagramEnd": "06-320-dark-diagram-end.png",
+        "fullQuestion": "06-320-dark-full-question.png",
+        "rawFullsize": "06-320-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 7,
+      "id": "elsevier_hesi-a2_t7_s3_lo7_APPLY-MCQ-P",
+      "questionSha256": "273863986d51a8d37420f4102f1cf75c9f01c08f8342a482cf93f92a90f1a96e",
+      "asset": {
+        "id": "puml_c39b1ebef92fe5869dcffad4",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_c39b1ebef92fe5869dcffad4.svg",
+        "sha256": "978789d42fc3f146b3c6961e0d880c4de9742845ff3f2b780b4ff8eb1a76daf9",
+        "fixture": "diagrams/question-diagram-978789d42fc3f146b3c6961e0d880c4de9742845ff3f2b780b4ff8eb1a76daf9.svg"
+      },
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.46875,
+          "width": 280,
+          "height": 459
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 254,
+          "height": 331
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 236,
+          "height": 331
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 254,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgb(20, 35, 56)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:236px;height:331px;background:transparent;",
+        "captionColor": "rgb(196, 212, 231)",
+        "linkColor": "rgb(170, 209, 255)",
+        "summaryColor": "rgb(170, 209, 255)",
+        "textPaints": [
+          {
+            "text": "Glomerular blood",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Bowman's capsule",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Filtrate",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Nephron tubule",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Tubular fluid",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Nearby capillaries",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Blood",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Urine",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(36, 54, 78)",
+          "rgb(138, 183, 255)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "07-320-dark-stem-context.png",
+        "diagramViewport": "07-320-dark-diagram-viewport.png",
+        "diagramEnd": "07-320-dark-diagram-end.png",
+        "fullQuestion": "07-320-dark-full-question.png",
+        "rawFullsize": "07-320-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 8,
+      "id": "elsevier_hesi-a2_t7_s3_lo9_APPLY-MCQ-P",
+      "questionSha256": "744cc96b087e68549dc68cf7f1c5e02a65fe761a543e369bea06e2e806e8da4c",
+      "asset": {
+        "id": "puml_8fe143fb60d75ca1fa4d4014",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_8fe143fb60d75ca1fa4d4014.svg",
+        "sha256": "32ff260620c5de5a48d5f4693141102ab6dec364cedab0b4f10cabc75ef772b7",
+        "fixture": "diagrams/question-diagram-32ff260620c5de5a48d5f4693141102ab6dec364cedab0b4f10cabc75ef772b7.svg"
+      },
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.46875,
+          "width": 280,
+          "height": 576
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 254,
+          "height": 448
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 146,
+          "height": 448
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 254,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgb(20, 35, 56)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:146px;height:448px;background:transparent;",
+        "captionColor": "rgb(196, 212, 231)",
+        "linkColor": "rgb(170, 209, 255)",
+        "summaryColor": "rgb(170, 209, 255)",
+        "textPaints": [
+          {
+            "text": "Ovary",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Sealed opening",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Uterine tube",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Uterus",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Cervix",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Vagina",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "near",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(36, 54, 78)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "08-320-dark-stem-context.png",
+        "diagramViewport": "08-320-dark-diagram-viewport.png",
+        "diagramEnd": "08-320-dark-diagram-end.png",
+        "fullQuestion": "08-320-dark-full-question.png",
+        "rawFullsize": "08-320-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 1,
+      "id": "elsevier_hesi-a2_t5_s3_lo5_APPLY-MCQ-P",
+      "questionSha256": "cb5c618051490201269625403f03d32eec69e02686213ca0a01d84c328ce71d8",
+      "asset": {
+        "id": "puml_4967d141014be0ed4f8811fc",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_4967d141014be0ed4f8811fc.svg",
+        "sha256": "b44d68bda2c2d6436f9e0ef2d970786b5b709db3b7c8b95ddc6ccef9acf3bd8e",
+        "fixture": "diagrams/question-diagram-b44d68bda2c2d6436f9e0ef2d970786b5b709db3b7c8b95ddc6ccef9acf3bd8e.svg"
+      },
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "light",
+      "metrics": {
+        "htmlTheme": "light",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.078125,
+          "width": 343.859375,
+          "height": 355
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.078125,
+          "width": 317.859375,
+          "height": 248
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.078125,
+          "width": 238,
+          "height": 248
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:238px;height:248px;background:transparent;",
+        "captionColor": "rgb(80, 99, 108)",
+        "linkColor": "rgb(10, 75, 71)",
+        "summaryColor": "rgb(10, 75, 71)",
+        "textPaints": [
+          {
+            "text": "Carbon dioxide in air",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Sugar in bean plant",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Sugar in caterpillar",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "P",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Feeding",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Q",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "R",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(229, 242, 236)",
+          "rgb(18, 100, 94)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "01-390-light-stem-context.png",
+        "diagramViewport": "01-390-light-diagram-viewport.png",
+        "diagramEnd": "01-390-light-diagram-end.png",
+        "fullQuestion": "01-390-light-full-question.png",
+        "rawFullsize": "01-390-light-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 2,
+      "id": "elsevier_hesi-a2_t7_s2_lo1_APPLY-MCQ-P",
+      "questionSha256": "aefa6bc3034c50497bfc21024264fd15daf9e0126206a600bb8cdac4e8589d2f",
+      "asset": {
+        "id": "puml_de311d834f3d8aee5c3cc3ca",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_de311d834f3d8aee5c3cc3ca.svg",
+        "sha256": "159ab77ebd183e684509da7123a199be7000412b2198530842106847ba224d51",
+        "fixture": "diagrams/question-diagram-159ab77ebd183e684509da7123a199be7000412b2198530842106847ba224d51.svg"
+      },
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "light",
+      "metrics": {
+        "htmlTheme": "light",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.078125,
+          "width": 343.859375,
+          "height": 387
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.078125,
+          "width": 317.859375,
+          "height": 280
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.078125,
+          "width": 127,
+          "height": 280
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:127px;height:280px;background:transparent;",
+        "captionColor": "rgb(80, 99, 108)",
+        "linkColor": "rgb(10, 75, 71)",
+        "summaryColor": "rgb(10, 75, 71)",
+        "textPaints": [
+          {
+            "text": "Axon: site M",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Axon: site N",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Cell body",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Dendrites",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(229, 242, 236)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "02-390-light-stem-context.png",
+        "diagramViewport": "02-390-light-diagram-viewport.png",
+        "diagramEnd": "02-390-light-diagram-end.png",
+        "fullQuestion": "02-390-light-full-question.png",
+        "rawFullsize": "02-390-light-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 3,
+      "id": "elsevier_hesi-a2_t7_s2_lo7_APPLY-MCQ-P",
+      "questionSha256": "b0a6e69f7b34c8270f0819738caa398117e6c423076d1eca4e862dffd9f3040f",
+      "asset": {
+        "id": "puml_9d6f3976fd0cceac5c46c2f0",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_9d6f3976fd0cceac5c46c2f0.svg",
+        "sha256": "d9496b5a0aedf577195e44257466cccb36d52fc257560e22a2e50006cc6e6cfe",
+        "fixture": "diagrams/question-diagram-d9496b5a0aedf577195e44257466cccb36d52fc257560e22a2e50006cc6e6cfe.svg"
+      },
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "light",
+      "metrics": {
+        "htmlTheme": "light",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.296875,
+          "width": 343.859375,
+          "height": 610
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.296875,
+          "width": 317.859375,
+          "height": 503
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.296875,
+          "width": 225,
+          "height": 503
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:225px;height:503px;background:transparent;",
+        "captionColor": "rgb(80, 99, 108)",
+        "linkColor": "rgb(10, 75, 71)",
+        "summaryColor": "rgb(10, 75, 71)",
+        "textPaints": [
+          {
+            "text": "Right atrium",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Right ventricle",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Lung capillaries",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Left atrium",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Left ventricle",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Body tissue capillaries",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Point X",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Vessel P",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Vessel Q",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Vessel R",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Vessel S",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(229, 242, 236)",
+          "rgb(18, 100, 94)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "03-390-light-stem-context.png",
+        "diagramViewport": "03-390-light-diagram-viewport.png",
+        "diagramEnd": "03-390-light-diagram-end.png",
+        "fullQuestion": "03-390-light-full-question.png",
+        "rawFullsize": "03-390-light-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 4,
+      "id": "elsevier_hesi-a2_t7_s2_lo8_APPLY-MCQ-P",
+      "questionSha256": "af2bb71c942cecc85dd35997aec03f37c17c26aa0027ea9bb6826820f1404cde",
+      "asset": {
+        "id": "puml_c0c5393689b1605413bfbe9c",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_c0c5393689b1605413bfbe9c.svg",
+        "sha256": "926f1ff15f3b55620fe6b2008c2cca2692cdad680aa435f58c623460e48be419",
+        "fixture": "diagrams/question-diagram-926f1ff15f3b55620fe6b2008c2cca2692cdad680aa435f58c623460e48be419.svg"
+      },
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "light",
+      "metrics": {
+        "htmlTheme": "light",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.46875,
+          "width": 343.859375,
+          "height": 406
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 317.859375,
+          "height": 299
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 148,
+          "height": 299
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:148px;height:299px;background:transparent;",
+        "captionColor": "rgb(80, 99, 108)",
+        "linkColor": "rgb(10, 75, 71)",
+        "summaryColor": "rgb(10, 75, 71)",
+        "textPaints": [
+          {
+            "text": "Left atrium",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "9 mmHg",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Left ventricle",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "5 mmHg",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Aorta",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "80 mmHg",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Mitral valve",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Aortic valve",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(229, 242, 236)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "04-390-light-stem-context.png",
+        "diagramViewport": "04-390-light-diagram-viewport.png",
+        "diagramEnd": "04-390-light-diagram-end.png",
+        "fullQuestion": "04-390-light-full-question.png",
+        "rawFullsize": "04-390-light-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 5,
+      "id": "elsevier_hesi-a2_t7_s3_lo3_APPLY-MCQ-P",
+      "questionSha256": "5c2a10d12b907897fdd837725f220fdad3334693519d69203d8c5257fd1caf34",
+      "asset": {
+        "id": "puml_51f36213f9aec7880d69c42c",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_51f36213f9aec7880d69c42c.svg",
+        "sha256": "9c78b3b642bf8165a84ab7053df1cc65fc5fd5fe2fa69bbdd13202ae8bb3e077",
+        "fixture": "diagrams/question-diagram-9c78b3b642bf8165a84ab7053df1cc65fc5fd5fe2fa69bbdd13202ae8bb3e077.svg"
+      },
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "light",
+      "metrics": {
+        "htmlTheme": "light",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.078125,
+          "width": 343.859375,
+          "height": 409
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.078125,
+          "width": 317.859375,
+          "height": 302
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.078125,
+          "width": 230,
+          "height": 302
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:230px;height:302px;background:transparent;",
+        "captionColor": "rgb(80, 99, 108)",
+        "linkColor": "rgb(10, 75, 71)",
+        "summaryColor": "rgb(10, 75, 71)",
+        "textPaints": [
+          {
+            "text": "Lung capillaries",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Left side of heart",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Leg capillaries",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Right side of heart",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "X",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Y",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(229, 242, 236)",
+          "rgb(18, 100, 94)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "05-390-light-stem-context.png",
+        "diagramViewport": "05-390-light-diagram-viewport.png",
+        "diagramEnd": "05-390-light-diagram-end.png",
+        "fullQuestion": "05-390-light-full-question.png",
+        "rawFullsize": "05-390-light-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 6,
+      "id": "elsevier_hesi-a2_t7_s3_lo5_APPLY-MCQ-P",
+      "questionSha256": "54d737d897e9ef056f838f599851dc3c50293a93081e6e1d0312f25554d239d5",
+      "asset": {
+        "id": "puml_aaae58a6d8b76681061779be",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_aaae58a6d8b76681061779be.svg",
+        "sha256": "98e385310fcd6339aefef20582b39a28207844360cfc96baeab43a7b650e3c30",
+        "fixture": "diagrams/question-diagram-98e385310fcd6339aefef20582b39a28207844360cfc96baeab43a7b650e3c30.svg"
+      },
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "light",
+      "metrics": {
+        "htmlTheme": "light",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.46875,
+          "width": 343.859375,
+          "height": 401
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 317.859375,
+          "height": 294
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 260,
+          "height": 294
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:260px;height:294px;background:transparent;",
+        "captionColor": "rgb(80, 99, 108)",
+        "linkColor": "rgb(10, 75, 71)",
+        "summaryColor": "rgb(10, 75, 71)",
+        "textPaints": [
+          {
+            "text": "Villus",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Lumen",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Surface lining",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Blood capillary",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Lacteal",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Glucose",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Fat-derived",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "material",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "none",
+          "rgb(229, 242, 236)",
+          "rgb(18, 100, 94)"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "06-390-light-stem-context.png",
+        "diagramViewport": "06-390-light-diagram-viewport.png",
+        "diagramEnd": "06-390-light-diagram-end.png",
+        "fullQuestion": "06-390-light-full-question.png",
+        "rawFullsize": "06-390-light-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 7,
+      "id": "elsevier_hesi-a2_t7_s3_lo7_APPLY-MCQ-P",
+      "questionSha256": "273863986d51a8d37420f4102f1cf75c9f01c08f8342a482cf93f92a90f1a96e",
+      "asset": {
+        "id": "puml_c39b1ebef92fe5869dcffad4",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_c39b1ebef92fe5869dcffad4.svg",
+        "sha256": "978789d42fc3f146b3c6961e0d880c4de9742845ff3f2b780b4ff8eb1a76daf9",
+        "fixture": "diagrams/question-diagram-978789d42fc3f146b3c6961e0d880c4de9742845ff3f2b780b4ff8eb1a76daf9.svg"
+      },
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "light",
+      "metrics": {
+        "htmlTheme": "light",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.078125,
+          "width": 343.859375,
+          "height": 438
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.078125,
+          "width": 317.859375,
+          "height": 331
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.078125,
+          "width": 236,
+          "height": 331
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:236px;height:331px;background:transparent;",
+        "captionColor": "rgb(80, 99, 108)",
+        "linkColor": "rgb(10, 75, 71)",
+        "summaryColor": "rgb(10, 75, 71)",
+        "textPaints": [
+          {
+            "text": "Glomerular blood",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Bowman's capsule",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Filtrate",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Nephron tubule",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Tubular fluid",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Nearby capillaries",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Blood",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Urine",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(229, 242, 236)",
+          "rgb(18, 100, 94)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "07-390-light-stem-context.png",
+        "diagramViewport": "07-390-light-diagram-viewport.png",
+        "diagramEnd": "07-390-light-diagram-end.png",
+        "fullQuestion": "07-390-light-full-question.png",
+        "rawFullsize": "07-390-light-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 8,
+      "id": "elsevier_hesi-a2_t7_s3_lo9_APPLY-MCQ-P",
+      "questionSha256": "744cc96b087e68549dc68cf7f1c5e02a65fe761a543e369bea06e2e806e8da4c",
+      "asset": {
+        "id": "puml_8fe143fb60d75ca1fa4d4014",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_8fe143fb60d75ca1fa4d4014.svg",
+        "sha256": "32ff260620c5de5a48d5f4693141102ab6dec364cedab0b4f10cabc75ef772b7",
+        "fixture": "diagrams/question-diagram-32ff260620c5de5a48d5f4693141102ab6dec364cedab0b4f10cabc75ef772b7.svg"
+      },
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "light",
+      "metrics": {
+        "htmlTheme": "light",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.078125,
+          "width": 343.859375,
+          "height": 555
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.078125,
+          "width": 317.859375,
+          "height": 448
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.078125,
+          "width": 146,
+          "height": 448
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:146px;height:448px;background:transparent;",
+        "captionColor": "rgb(80, 99, 108)",
+        "linkColor": "rgb(10, 75, 71)",
+        "summaryColor": "rgb(10, 75, 71)",
+        "textPaints": [
+          {
+            "text": "Ovary",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Sealed opening",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Uterine tube",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Uterus",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Cervix",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Vagina",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "near",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(229, 242, 236)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "08-390-light-stem-context.png",
+        "diagramViewport": "08-390-light-diagram-viewport.png",
+        "diagramEnd": "08-390-light-diagram-end.png",
+        "fullQuestion": "08-390-light-full-question.png",
+        "rawFullsize": "08-390-light-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 1,
+      "id": "elsevier_hesi-a2_t5_s3_lo5_APPLY-MCQ-P",
+      "questionSha256": "cb5c618051490201269625403f03d32eec69e02686213ca0a01d84c328ce71d8",
+      "asset": {
+        "id": "puml_4967d141014be0ed4f8811fc",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_4967d141014be0ed4f8811fc.svg",
+        "sha256": "b44d68bda2c2d6436f9e0ef2d970786b5b709db3b7c8b95ddc6ccef9acf3bd8e",
+        "fixture": "diagrams/question-diagram-b44d68bda2c2d6436f9e0ef2d970786b5b709db3b7c8b95ddc6ccef9acf3bd8e.svg"
+      },
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.078125,
+          "width": 343.859375,
+          "height": 355
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.078125,
+          "width": 317.859375,
+          "height": 248
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.078125,
+          "width": 238,
+          "height": 248
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgb(20, 35, 56)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:238px;height:248px;background:transparent;",
+        "captionColor": "rgb(196, 212, 231)",
+        "linkColor": "rgb(170, 209, 255)",
+        "summaryColor": "rgb(170, 209, 255)",
+        "textPaints": [
+          {
+            "text": "Carbon dioxide in air",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Sugar in bean plant",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Sugar in caterpillar",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "P",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Feeding",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Q",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "R",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(36, 54, 78)",
+          "rgb(138, 183, 255)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "01-390-dark-stem-context.png",
+        "diagramViewport": "01-390-dark-diagram-viewport.png",
+        "diagramEnd": "01-390-dark-diagram-end.png",
+        "fullQuestion": "01-390-dark-full-question.png",
+        "rawFullsize": "01-390-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 2,
+      "id": "elsevier_hesi-a2_t7_s2_lo1_APPLY-MCQ-P",
+      "questionSha256": "aefa6bc3034c50497bfc21024264fd15daf9e0126206a600bb8cdac4e8589d2f",
+      "asset": {
+        "id": "puml_de311d834f3d8aee5c3cc3ca",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_de311d834f3d8aee5c3cc3ca.svg",
+        "sha256": "159ab77ebd183e684509da7123a199be7000412b2198530842106847ba224d51",
+        "fixture": "diagrams/question-diagram-159ab77ebd183e684509da7123a199be7000412b2198530842106847ba224d51.svg"
+      },
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.078125,
+          "width": 343.859375,
+          "height": 387
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.078125,
+          "width": 317.859375,
+          "height": 280
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.078125,
+          "width": 127,
+          "height": 280
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgb(20, 35, 56)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:127px;height:280px;background:transparent;",
+        "captionColor": "rgb(196, 212, 231)",
+        "linkColor": "rgb(170, 209, 255)",
+        "summaryColor": "rgb(170, 209, 255)",
+        "textPaints": [
+          {
+            "text": "Axon: site M",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Axon: site N",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Cell body",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Dendrites",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(36, 54, 78)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "02-390-dark-stem-context.png",
+        "diagramViewport": "02-390-dark-diagram-viewport.png",
+        "diagramEnd": "02-390-dark-diagram-end.png",
+        "fullQuestion": "02-390-dark-full-question.png",
+        "rawFullsize": "02-390-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 3,
+      "id": "elsevier_hesi-a2_t7_s2_lo7_APPLY-MCQ-P",
+      "questionSha256": "b0a6e69f7b34c8270f0819738caa398117e6c423076d1eca4e862dffd9f3040f",
+      "asset": {
+        "id": "puml_9d6f3976fd0cceac5c46c2f0",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_9d6f3976fd0cceac5c46c2f0.svg",
+        "sha256": "d9496b5a0aedf577195e44257466cccb36d52fc257560e22a2e50006cc6e6cfe",
+        "fixture": "diagrams/question-diagram-d9496b5a0aedf577195e44257466cccb36d52fc257560e22a2e50006cc6e6cfe.svg"
+      },
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.296875,
+          "width": 343.859375,
+          "height": 610
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.296875,
+          "width": 317.859375,
+          "height": 503
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.296875,
+          "width": 225,
+          "height": 503
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgb(20, 35, 56)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:225px;height:503px;background:transparent;",
+        "captionColor": "rgb(196, 212, 231)",
+        "linkColor": "rgb(170, 209, 255)",
+        "summaryColor": "rgb(170, 209, 255)",
+        "textPaints": [
+          {
+            "text": "Right atrium",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Right ventricle",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Lung capillaries",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Left atrium",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Left ventricle",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Body tissue capillaries",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Point X",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Vessel P",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Vessel Q",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Vessel R",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Vessel S",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(36, 54, 78)",
+          "rgb(138, 183, 255)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "03-390-dark-stem-context.png",
+        "diagramViewport": "03-390-dark-diagram-viewport.png",
+        "diagramEnd": "03-390-dark-diagram-end.png",
+        "fullQuestion": "03-390-dark-full-question.png",
+        "rawFullsize": "03-390-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 4,
+      "id": "elsevier_hesi-a2_t7_s2_lo8_APPLY-MCQ-P",
+      "questionSha256": "af2bb71c942cecc85dd35997aec03f37c17c26aa0027ea9bb6826820f1404cde",
+      "asset": {
+        "id": "puml_c0c5393689b1605413bfbe9c",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_c0c5393689b1605413bfbe9c.svg",
+        "sha256": "926f1ff15f3b55620fe6b2008c2cca2692cdad680aa435f58c623460e48be419",
+        "fixture": "diagrams/question-diagram-926f1ff15f3b55620fe6b2008c2cca2692cdad680aa435f58c623460e48be419.svg"
+      },
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.46875,
+          "width": 343.859375,
+          "height": 406
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 317.859375,
+          "height": 299
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 148,
+          "height": 299
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgb(20, 35, 56)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:148px;height:299px;background:transparent;",
+        "captionColor": "rgb(196, 212, 231)",
+        "linkColor": "rgb(170, 209, 255)",
+        "summaryColor": "rgb(170, 209, 255)",
+        "textPaints": [
+          {
+            "text": "Left atrium",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "9 mmHg",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Left ventricle",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "5 mmHg",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Aorta",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "80 mmHg",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Mitral valve",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Aortic valve",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(36, 54, 78)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "04-390-dark-stem-context.png",
+        "diagramViewport": "04-390-dark-diagram-viewport.png",
+        "diagramEnd": "04-390-dark-diagram-end.png",
+        "fullQuestion": "04-390-dark-full-question.png",
+        "rawFullsize": "04-390-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 5,
+      "id": "elsevier_hesi-a2_t7_s3_lo3_APPLY-MCQ-P",
+      "questionSha256": "5c2a10d12b907897fdd837725f220fdad3334693519d69203d8c5257fd1caf34",
+      "asset": {
+        "id": "puml_51f36213f9aec7880d69c42c",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_51f36213f9aec7880d69c42c.svg",
+        "sha256": "9c78b3b642bf8165a84ab7053df1cc65fc5fd5fe2fa69bbdd13202ae8bb3e077",
+        "fixture": "diagrams/question-diagram-9c78b3b642bf8165a84ab7053df1cc65fc5fd5fe2fa69bbdd13202ae8bb3e077.svg"
+      },
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.078125,
+          "width": 343.859375,
+          "height": 409
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.078125,
+          "width": 317.859375,
+          "height": 302
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.078125,
+          "width": 230,
+          "height": 302
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgb(20, 35, 56)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:230px;height:302px;background:transparent;",
+        "captionColor": "rgb(196, 212, 231)",
+        "linkColor": "rgb(170, 209, 255)",
+        "summaryColor": "rgb(170, 209, 255)",
+        "textPaints": [
+          {
+            "text": "Lung capillaries",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Left side of heart",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Leg capillaries",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Right side of heart",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "X",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Y",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(36, 54, 78)",
+          "rgb(138, 183, 255)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "05-390-dark-stem-context.png",
+        "diagramViewport": "05-390-dark-diagram-viewport.png",
+        "diagramEnd": "05-390-dark-diagram-end.png",
+        "fullQuestion": "05-390-dark-full-question.png",
+        "rawFullsize": "05-390-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 6,
+      "id": "elsevier_hesi-a2_t7_s3_lo5_APPLY-MCQ-P",
+      "questionSha256": "54d737d897e9ef056f838f599851dc3c50293a93081e6e1d0312f25554d239d5",
+      "asset": {
+        "id": "puml_aaae58a6d8b76681061779be",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_aaae58a6d8b76681061779be.svg",
+        "sha256": "98e385310fcd6339aefef20582b39a28207844360cfc96baeab43a7b650e3c30",
+        "fixture": "diagrams/question-diagram-98e385310fcd6339aefef20582b39a28207844360cfc96baeab43a7b650e3c30.svg"
+      },
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.46875,
+          "width": 343.859375,
+          "height": 401
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 317.859375,
+          "height": 294
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 260,
+          "height": 294
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgb(20, 35, 56)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:260px;height:294px;background:transparent;",
+        "captionColor": "rgb(196, 212, 231)",
+        "linkColor": "rgb(170, 209, 255)",
+        "summaryColor": "rgb(170, 209, 255)",
+        "textPaints": [
+          {
+            "text": "Villus",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Lumen",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Surface lining",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Blood capillary",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Lacteal",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Glucose",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Fat-derived",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "material",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "none",
+          "rgb(36, 54, 78)",
+          "rgb(138, 183, 255)"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "06-390-dark-stem-context.png",
+        "diagramViewport": "06-390-dark-diagram-viewport.png",
+        "diagramEnd": "06-390-dark-diagram-end.png",
+        "fullQuestion": "06-390-dark-full-question.png",
+        "rawFullsize": "06-390-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 7,
+      "id": "elsevier_hesi-a2_t7_s3_lo7_APPLY-MCQ-P",
+      "questionSha256": "273863986d51a8d37420f4102f1cf75c9f01c08f8342a482cf93f92a90f1a96e",
+      "asset": {
+        "id": "puml_c39b1ebef92fe5869dcffad4",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_c39b1ebef92fe5869dcffad4.svg",
+        "sha256": "978789d42fc3f146b3c6961e0d880c4de9742845ff3f2b780b4ff8eb1a76daf9",
+        "fixture": "diagrams/question-diagram-978789d42fc3f146b3c6961e0d880c4de9742845ff3f2b780b4ff8eb1a76daf9.svg"
+      },
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.078125,
+          "width": 343.859375,
+          "height": 438
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.078125,
+          "width": 317.859375,
+          "height": 331
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.078125,
+          "width": 236,
+          "height": 331
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgb(20, 35, 56)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:236px;height:331px;background:transparent;",
+        "captionColor": "rgb(196, 212, 231)",
+        "linkColor": "rgb(170, 209, 255)",
+        "summaryColor": "rgb(170, 209, 255)",
+        "textPaints": [
+          {
+            "text": "Glomerular blood",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Bowman's capsule",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Filtrate",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Nephron tubule",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Tubular fluid",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Nearby capillaries",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Blood",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Urine",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(36, 54, 78)",
+          "rgb(138, 183, 255)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "07-390-dark-stem-context.png",
+        "diagramViewport": "07-390-dark-diagram-viewport.png",
+        "diagramEnd": "07-390-dark-diagram-end.png",
+        "fullQuestion": "07-390-dark-full-question.png",
+        "rawFullsize": "07-390-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 8,
+      "id": "elsevier_hesi-a2_t7_s3_lo9_APPLY-MCQ-P",
+      "questionSha256": "744cc96b087e68549dc68cf7f1c5e02a65fe761a543e369bea06e2e806e8da4c",
+      "asset": {
+        "id": "puml_8fe143fb60d75ca1fa4d4014",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_8fe143fb60d75ca1fa4d4014.svg",
+        "sha256": "32ff260620c5de5a48d5f4693141102ab6dec364cedab0b4f10cabc75ef772b7",
+        "fixture": "diagrams/question-diagram-32ff260620c5de5a48d5f4693141102ab6dec364cedab0b4f10cabc75ef772b7.svg"
+      },
+      "width": 390,
+      "height": 844,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.078125,
+          "width": 343.859375,
+          "height": 555
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.078125,
+          "width": 317.859375,
+          "height": 448
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.078125,
+          "width": 146,
+          "height": 448
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgb(20, 35, 56)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:146px;height:448px;background:transparent;",
+        "captionColor": "rgb(196, 212, 231)",
+        "linkColor": "rgb(170, 209, 255)",
+        "summaryColor": "rgb(170, 209, 255)",
+        "textPaints": [
+          {
+            "text": "Ovary",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Sealed opening",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Uterine tube",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Uterus",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Cervix",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Vagina",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "near",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(36, 54, 78)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "08-390-dark-stem-context.png",
+        "diagramViewport": "08-390-dark-diagram-viewport.png",
+        "diagramEnd": "08-390-dark-diagram-end.png",
+        "fullQuestion": "08-390-dark-full-question.png",
+        "rawFullsize": "08-390-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 1,
+      "id": "elsevier_hesi-a2_t5_s3_lo5_APPLY-MCQ-P",
+      "questionSha256": "cb5c618051490201269625403f03d32eec69e02686213ca0a01d84c328ce71d8",
+      "asset": {
+        "id": "puml_4967d141014be0ed4f8811fc",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_4967d141014be0ed4f8811fc.svg",
+        "sha256": "b44d68bda2c2d6436f9e0ef2d970786b5b709db3b7c8b95ddc6ccef9acf3bd8e",
+        "fixture": "diagrams/question-diagram-b44d68bda2c2d6436f9e0ef2d970786b5b709db3b7c8b95ddc6ccef9acf3bd8e.svg"
+      },
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "light",
+      "metrics": {
+        "htmlTheme": "light",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 208,
+          "y": 8.25,
+          "width": 343.859375,
+          "height": 355
+        },
+        "viewport": {
+          "x": 221,
+          "y": 21.25,
+          "width": 317.859375,
+          "height": 248
+        },
+        "svg": {
+          "x": 221,
+          "y": 21.25,
+          "width": 238,
+          "height": 248
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:238px;height:248px;background:transparent;",
+        "captionColor": "rgb(80, 99, 108)",
+        "linkColor": "rgb(10, 75, 71)",
+        "summaryColor": "rgb(10, 75, 71)",
+        "textPaints": [
+          {
+            "text": "Carbon dioxide in air",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Sugar in bean plant",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Sugar in caterpillar",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "P",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Feeding",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Q",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "R",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(229, 242, 236)",
+          "rgb(18, 100, 94)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "01-1280-light-stem-context.png",
+        "diagramViewport": "01-1280-light-diagram-viewport.png",
+        "diagramEnd": "01-1280-light-diagram-end.png",
+        "fullQuestion": "01-1280-light-full-question.png",
+        "rawFullsize": "01-1280-light-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 2,
+      "id": "elsevier_hesi-a2_t7_s2_lo1_APPLY-MCQ-P",
+      "questionSha256": "aefa6bc3034c50497bfc21024264fd15daf9e0126206a600bb8cdac4e8589d2f",
+      "asset": {
+        "id": "puml_de311d834f3d8aee5c3cc3ca",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_de311d834f3d8aee5c3cc3ca.svg",
+        "sha256": "159ab77ebd183e684509da7123a199be7000412b2198530842106847ba224d51",
+        "fixture": "diagrams/question-diagram-159ab77ebd183e684509da7123a199be7000412b2198530842106847ba224d51.svg"
+      },
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "light",
+      "metrics": {
+        "htmlTheme": "light",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 208,
+          "y": 7.859375,
+          "width": 343.859375,
+          "height": 387
+        },
+        "viewport": {
+          "x": 221,
+          "y": 20.859375,
+          "width": 317.859375,
+          "height": 280
+        },
+        "svg": {
+          "x": 221,
+          "y": 20.859375,
+          "width": 127,
+          "height": 280
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:127px;height:280px;background:transparent;",
+        "captionColor": "rgb(80, 99, 108)",
+        "linkColor": "rgb(10, 75, 71)",
+        "summaryColor": "rgb(10, 75, 71)",
+        "textPaints": [
+          {
+            "text": "Axon: site M",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Axon: site N",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Cell body",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Dendrites",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(229, 242, 236)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "02-1280-light-stem-context.png",
+        "diagramViewport": "02-1280-light-diagram-viewport.png",
+        "diagramEnd": "02-1280-light-diagram-end.png",
+        "fullQuestion": "02-1280-light-full-question.png",
+        "rawFullsize": "02-1280-light-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 3,
+      "id": "elsevier_hesi-a2_t7_s2_lo7_APPLY-MCQ-P",
+      "questionSha256": "b0a6e69f7b34c8270f0819738caa398117e6c423076d1eca4e862dffd9f3040f",
+      "asset": {
+        "id": "puml_9d6f3976fd0cceac5c46c2f0",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_9d6f3976fd0cceac5c46c2f0.svg",
+        "sha256": "d9496b5a0aedf577195e44257466cccb36d52fc257560e22a2e50006cc6e6cfe",
+        "fixture": "diagrams/question-diagram-d9496b5a0aedf577195e44257466cccb36d52fc257560e22a2e50006cc6e6cfe.svg"
+      },
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "light",
+      "metrics": {
+        "htmlTheme": "light",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 208,
+          "y": 7.859375,
+          "width": 343.859375,
+          "height": 610
+        },
+        "viewport": {
+          "x": 221,
+          "y": 20.859375,
+          "width": 317.859375,
+          "height": 503
+        },
+        "svg": {
+          "x": 221,
+          "y": 20.859375,
+          "width": 225,
+          "height": 503
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:225px;height:503px;background:transparent;",
+        "captionColor": "rgb(80, 99, 108)",
+        "linkColor": "rgb(10, 75, 71)",
+        "summaryColor": "rgb(10, 75, 71)",
+        "textPaints": [
+          {
+            "text": "Right atrium",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Right ventricle",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Lung capillaries",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Left atrium",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Left ventricle",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Body tissue capillaries",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Point X",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Vessel P",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Vessel Q",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Vessel R",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Vessel S",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(229, 242, 236)",
+          "rgb(18, 100, 94)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "03-1280-light-stem-context.png",
+        "diagramViewport": "03-1280-light-diagram-viewport.png",
+        "diagramEnd": "03-1280-light-diagram-end.png",
+        "fullQuestion": "03-1280-light-full-question.png",
+        "rawFullsize": "03-1280-light-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 4,
+      "id": "elsevier_hesi-a2_t7_s2_lo8_APPLY-MCQ-P",
+      "questionSha256": "af2bb71c942cecc85dd35997aec03f37c17c26aa0027ea9bb6826820f1404cde",
+      "asset": {
+        "id": "puml_c0c5393689b1605413bfbe9c",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_c0c5393689b1605413bfbe9c.svg",
+        "sha256": "926f1ff15f3b55620fe6b2008c2cca2692cdad680aa435f58c623460e48be419",
+        "fixture": "diagrams/question-diagram-926f1ff15f3b55620fe6b2008c2cca2692cdad680aa435f58c623460e48be419.svg"
+      },
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "light",
+      "metrics": {
+        "htmlTheme": "light",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 208,
+          "y": 8.25,
+          "width": 343.859375,
+          "height": 406
+        },
+        "viewport": {
+          "x": 221,
+          "y": 21.25,
+          "width": 317.859375,
+          "height": 299
+        },
+        "svg": {
+          "x": 221,
+          "y": 21.25,
+          "width": 148,
+          "height": 299
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:148px;height:299px;background:transparent;",
+        "captionColor": "rgb(80, 99, 108)",
+        "linkColor": "rgb(10, 75, 71)",
+        "summaryColor": "rgb(10, 75, 71)",
+        "textPaints": [
+          {
+            "text": "Left atrium",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "9 mmHg",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Left ventricle",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "5 mmHg",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Aorta",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "80 mmHg",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Mitral valve",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Aortic valve",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(229, 242, 236)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "04-1280-light-stem-context.png",
+        "diagramViewport": "04-1280-light-diagram-viewport.png",
+        "diagramEnd": "04-1280-light-diagram-end.png",
+        "fullQuestion": "04-1280-light-full-question.png",
+        "rawFullsize": "04-1280-light-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 5,
+      "id": "elsevier_hesi-a2_t7_s3_lo3_APPLY-MCQ-P",
+      "questionSha256": "5c2a10d12b907897fdd837725f220fdad3334693519d69203d8c5257fd1caf34",
+      "asset": {
+        "id": "puml_51f36213f9aec7880d69c42c",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_51f36213f9aec7880d69c42c.svg",
+        "sha256": "9c78b3b642bf8165a84ab7053df1cc65fc5fd5fe2fa69bbdd13202ae8bb3e077",
+        "fixture": "diagrams/question-diagram-9c78b3b642bf8165a84ab7053df1cc65fc5fd5fe2fa69bbdd13202ae8bb3e077.svg"
+      },
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "light",
+      "metrics": {
+        "htmlTheme": "light",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 208,
+          "y": 8.25,
+          "width": 343.859375,
+          "height": 409
+        },
+        "viewport": {
+          "x": 221,
+          "y": 21.25,
+          "width": 317.859375,
+          "height": 302
+        },
+        "svg": {
+          "x": 221,
+          "y": 21.25,
+          "width": 230,
+          "height": 302
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:230px;height:302px;background:transparent;",
+        "captionColor": "rgb(80, 99, 108)",
+        "linkColor": "rgb(10, 75, 71)",
+        "summaryColor": "rgb(10, 75, 71)",
+        "textPaints": [
+          {
+            "text": "Lung capillaries",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Left side of heart",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Leg capillaries",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Right side of heart",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "X",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Y",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(229, 242, 236)",
+          "rgb(18, 100, 94)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "05-1280-light-stem-context.png",
+        "diagramViewport": "05-1280-light-diagram-viewport.png",
+        "diagramEnd": "05-1280-light-diagram-end.png",
+        "fullQuestion": "05-1280-light-full-question.png",
+        "rawFullsize": "05-1280-light-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 6,
+      "id": "elsevier_hesi-a2_t7_s3_lo5_APPLY-MCQ-P",
+      "questionSha256": "54d737d897e9ef056f838f599851dc3c50293a93081e6e1d0312f25554d239d5",
+      "asset": {
+        "id": "puml_aaae58a6d8b76681061779be",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_aaae58a6d8b76681061779be.svg",
+        "sha256": "98e385310fcd6339aefef20582b39a28207844360cfc96baeab43a7b650e3c30",
+        "fixture": "diagrams/question-diagram-98e385310fcd6339aefef20582b39a28207844360cfc96baeab43a7b650e3c30.svg"
+      },
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "light",
+      "metrics": {
+        "htmlTheme": "light",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 208,
+          "y": 8.25,
+          "width": 343.859375,
+          "height": 401
+        },
+        "viewport": {
+          "x": 221,
+          "y": 21.25,
+          "width": 317.859375,
+          "height": 294
+        },
+        "svg": {
+          "x": 221,
+          "y": 21.25,
+          "width": 260,
+          "height": 294
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:260px;height:294px;background:transparent;",
+        "captionColor": "rgb(80, 99, 108)",
+        "linkColor": "rgb(10, 75, 71)",
+        "summaryColor": "rgb(10, 75, 71)",
+        "textPaints": [
+          {
+            "text": "Villus",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Lumen",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Surface lining",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Blood capillary",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Lacteal",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Glucose",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Fat-derived",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "material",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "none",
+          "rgb(229, 242, 236)",
+          "rgb(18, 100, 94)"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "06-1280-light-stem-context.png",
+        "diagramViewport": "06-1280-light-diagram-viewport.png",
+        "diagramEnd": "06-1280-light-diagram-end.png",
+        "fullQuestion": "06-1280-light-full-question.png",
+        "rawFullsize": "06-1280-light-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 7,
+      "id": "elsevier_hesi-a2_t7_s3_lo7_APPLY-MCQ-P",
+      "questionSha256": "273863986d51a8d37420f4102f1cf75c9f01c08f8342a482cf93f92a90f1a96e",
+      "asset": {
+        "id": "puml_c39b1ebef92fe5869dcffad4",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_c39b1ebef92fe5869dcffad4.svg",
+        "sha256": "978789d42fc3f146b3c6961e0d880c4de9742845ff3f2b780b4ff8eb1a76daf9",
+        "fixture": "diagrams/question-diagram-978789d42fc3f146b3c6961e0d880c4de9742845ff3f2b780b4ff8eb1a76daf9.svg"
+      },
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "light",
+      "metrics": {
+        "htmlTheme": "light",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 208,
+          "y": 7.859375,
+          "width": 343.859375,
+          "height": 438
+        },
+        "viewport": {
+          "x": 221,
+          "y": 20.859375,
+          "width": 317.859375,
+          "height": 331
+        },
+        "svg": {
+          "x": 221,
+          "y": 20.859375,
+          "width": 236,
+          "height": 331
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:236px;height:331px;background:transparent;",
+        "captionColor": "rgb(80, 99, 108)",
+        "linkColor": "rgb(10, 75, 71)",
+        "summaryColor": "rgb(10, 75, 71)",
+        "textPaints": [
+          {
+            "text": "Glomerular blood",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Bowman's capsule",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Filtrate",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Nephron tubule",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Tubular fluid",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Nearby capillaries",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Blood",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Urine",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(229, 242, 236)",
+          "rgb(18, 100, 94)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "07-1280-light-stem-context.png",
+        "diagramViewport": "07-1280-light-diagram-viewport.png",
+        "diagramEnd": "07-1280-light-diagram-end.png",
+        "fullQuestion": "07-1280-light-full-question.png",
+        "rawFullsize": "07-1280-light-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 8,
+      "id": "elsevier_hesi-a2_t7_s3_lo9_APPLY-MCQ-P",
+      "questionSha256": "744cc96b087e68549dc68cf7f1c5e02a65fe761a543e369bea06e2e806e8da4c",
+      "asset": {
+        "id": "puml_8fe143fb60d75ca1fa4d4014",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_8fe143fb60d75ca1fa4d4014.svg",
+        "sha256": "32ff260620c5de5a48d5f4693141102ab6dec364cedab0b4f10cabc75ef772b7",
+        "fixture": "diagrams/question-diagram-32ff260620c5de5a48d5f4693141102ab6dec364cedab0b4f10cabc75ef772b7.svg"
+      },
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "light",
+      "metrics": {
+        "htmlTheme": "light",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 208,
+          "y": 7.859375,
+          "width": 343.859375,
+          "height": 555
+        },
+        "viewport": {
+          "x": 221,
+          "y": 20.859375,
+          "width": 317.859375,
+          "height": 448
+        },
+        "svg": {
+          "x": 221,
+          "y": 20.859375,
+          "width": 146,
+          "height": 448
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:146px;height:448px;background:transparent;",
+        "captionColor": "rgb(80, 99, 108)",
+        "linkColor": "rgb(10, 75, 71)",
+        "summaryColor": "rgb(10, 75, 71)",
+        "textPaints": [
+          {
+            "text": "Ovary",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Sealed opening",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Uterine tube",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Uterus",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Cervix",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Vagina",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "near",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(229, 242, 236)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "08-1280-light-stem-context.png",
+        "diagramViewport": "08-1280-light-diagram-viewport.png",
+        "diagramEnd": "08-1280-light-diagram-end.png",
+        "fullQuestion": "08-1280-light-full-question.png",
+        "rawFullsize": "08-1280-light-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 1,
+      "id": "elsevier_hesi-a2_t5_s3_lo5_APPLY-MCQ-P",
+      "questionSha256": "cb5c618051490201269625403f03d32eec69e02686213ca0a01d84c328ce71d8",
+      "asset": {
+        "id": "puml_4967d141014be0ed4f8811fc",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_4967d141014be0ed4f8811fc.svg",
+        "sha256": "b44d68bda2c2d6436f9e0ef2d970786b5b709db3b7c8b95ddc6ccef9acf3bd8e",
+        "fixture": "diagrams/question-diagram-b44d68bda2c2d6436f9e0ef2d970786b5b709db3b7c8b95ddc6ccef9acf3bd8e.svg"
+      },
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 208,
+          "y": 8.25,
+          "width": 343.859375,
+          "height": 355
+        },
+        "viewport": {
+          "x": 221,
+          "y": 21.25,
+          "width": 317.859375,
+          "height": 248
+        },
+        "svg": {
+          "x": 221,
+          "y": 21.25,
+          "width": 238,
+          "height": 248
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgb(20, 35, 56)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:238px;height:248px;background:transparent;",
+        "captionColor": "rgb(196, 212, 231)",
+        "linkColor": "rgb(170, 209, 255)",
+        "summaryColor": "rgb(170, 209, 255)",
+        "textPaints": [
+          {
+            "text": "Carbon dioxide in air",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Sugar in bean plant",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Sugar in caterpillar",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "P",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Feeding",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Q",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "R",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(36, 54, 78)",
+          "rgb(138, 183, 255)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "01-1280-dark-stem-context.png",
+        "diagramViewport": "01-1280-dark-diagram-viewport.png",
+        "diagramEnd": "01-1280-dark-diagram-end.png",
+        "fullQuestion": "01-1280-dark-full-question.png",
+        "rawFullsize": "01-1280-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 2,
+      "id": "elsevier_hesi-a2_t7_s2_lo1_APPLY-MCQ-P",
+      "questionSha256": "aefa6bc3034c50497bfc21024264fd15daf9e0126206a600bb8cdac4e8589d2f",
+      "asset": {
+        "id": "puml_de311d834f3d8aee5c3cc3ca",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_de311d834f3d8aee5c3cc3ca.svg",
+        "sha256": "159ab77ebd183e684509da7123a199be7000412b2198530842106847ba224d51",
+        "fixture": "diagrams/question-diagram-159ab77ebd183e684509da7123a199be7000412b2198530842106847ba224d51.svg"
+      },
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 208,
+          "y": 7.859375,
+          "width": 343.859375,
+          "height": 387
+        },
+        "viewport": {
+          "x": 221,
+          "y": 20.859375,
+          "width": 317.859375,
+          "height": 280
+        },
+        "svg": {
+          "x": 221,
+          "y": 20.859375,
+          "width": 127,
+          "height": 280
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgb(20, 35, 56)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:127px;height:280px;background:transparent;",
+        "captionColor": "rgb(196, 212, 231)",
+        "linkColor": "rgb(170, 209, 255)",
+        "summaryColor": "rgb(170, 209, 255)",
+        "textPaints": [
+          {
+            "text": "Axon: site M",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Axon: site N",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Cell body",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Dendrites",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(36, 54, 78)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "02-1280-dark-stem-context.png",
+        "diagramViewport": "02-1280-dark-diagram-viewport.png",
+        "diagramEnd": "02-1280-dark-diagram-end.png",
+        "fullQuestion": "02-1280-dark-full-question.png",
+        "rawFullsize": "02-1280-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 3,
+      "id": "elsevier_hesi-a2_t7_s2_lo7_APPLY-MCQ-P",
+      "questionSha256": "b0a6e69f7b34c8270f0819738caa398117e6c423076d1eca4e862dffd9f3040f",
+      "asset": {
+        "id": "puml_9d6f3976fd0cceac5c46c2f0",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_9d6f3976fd0cceac5c46c2f0.svg",
+        "sha256": "d9496b5a0aedf577195e44257466cccb36d52fc257560e22a2e50006cc6e6cfe",
+        "fixture": "diagrams/question-diagram-d9496b5a0aedf577195e44257466cccb36d52fc257560e22a2e50006cc6e6cfe.svg"
+      },
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 208,
+          "y": 7.859375,
+          "width": 343.859375,
+          "height": 610
+        },
+        "viewport": {
+          "x": 221,
+          "y": 20.859375,
+          "width": 317.859375,
+          "height": 503
+        },
+        "svg": {
+          "x": 221,
+          "y": 20.859375,
+          "width": 225,
+          "height": 503
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgb(20, 35, 56)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:225px;height:503px;background:transparent;",
+        "captionColor": "rgb(196, 212, 231)",
+        "linkColor": "rgb(170, 209, 255)",
+        "summaryColor": "rgb(170, 209, 255)",
+        "textPaints": [
+          {
+            "text": "Right atrium",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Right ventricle",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Lung capillaries",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Left atrium",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Left ventricle",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Body tissue capillaries",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Point X",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Vessel P",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Vessel Q",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Vessel R",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Vessel S",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(36, 54, 78)",
+          "rgb(138, 183, 255)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "03-1280-dark-stem-context.png",
+        "diagramViewport": "03-1280-dark-diagram-viewport.png",
+        "diagramEnd": "03-1280-dark-diagram-end.png",
+        "fullQuestion": "03-1280-dark-full-question.png",
+        "rawFullsize": "03-1280-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 4,
+      "id": "elsevier_hesi-a2_t7_s2_lo8_APPLY-MCQ-P",
+      "questionSha256": "af2bb71c942cecc85dd35997aec03f37c17c26aa0027ea9bb6826820f1404cde",
+      "asset": {
+        "id": "puml_c0c5393689b1605413bfbe9c",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_c0c5393689b1605413bfbe9c.svg",
+        "sha256": "926f1ff15f3b55620fe6b2008c2cca2692cdad680aa435f58c623460e48be419",
+        "fixture": "diagrams/question-diagram-926f1ff15f3b55620fe6b2008c2cca2692cdad680aa435f58c623460e48be419.svg"
+      },
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 208,
+          "y": 8.25,
+          "width": 343.859375,
+          "height": 406
+        },
+        "viewport": {
+          "x": 221,
+          "y": 21.25,
+          "width": 317.859375,
+          "height": 299
+        },
+        "svg": {
+          "x": 221,
+          "y": 21.25,
+          "width": 148,
+          "height": 299
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgb(20, 35, 56)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:148px;height:299px;background:transparent;",
+        "captionColor": "rgb(196, 212, 231)",
+        "linkColor": "rgb(170, 209, 255)",
+        "summaryColor": "rgb(170, 209, 255)",
+        "textPaints": [
+          {
+            "text": "Left atrium",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "9 mmHg",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Left ventricle",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "5 mmHg",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Aorta",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "80 mmHg",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Mitral valve",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Aortic valve",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(36, 54, 78)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "04-1280-dark-stem-context.png",
+        "diagramViewport": "04-1280-dark-diagram-viewport.png",
+        "diagramEnd": "04-1280-dark-diagram-end.png",
+        "fullQuestion": "04-1280-dark-full-question.png",
+        "rawFullsize": "04-1280-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 5,
+      "id": "elsevier_hesi-a2_t7_s3_lo3_APPLY-MCQ-P",
+      "questionSha256": "5c2a10d12b907897fdd837725f220fdad3334693519d69203d8c5257fd1caf34",
+      "asset": {
+        "id": "puml_51f36213f9aec7880d69c42c",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_51f36213f9aec7880d69c42c.svg",
+        "sha256": "9c78b3b642bf8165a84ab7053df1cc65fc5fd5fe2fa69bbdd13202ae8bb3e077",
+        "fixture": "diagrams/question-diagram-9c78b3b642bf8165a84ab7053df1cc65fc5fd5fe2fa69bbdd13202ae8bb3e077.svg"
+      },
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 208,
+          "y": 8.25,
+          "width": 343.859375,
+          "height": 409
+        },
+        "viewport": {
+          "x": 221,
+          "y": 21.25,
+          "width": 317.859375,
+          "height": 302
+        },
+        "svg": {
+          "x": 221,
+          "y": 21.25,
+          "width": 230,
+          "height": 302
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgb(20, 35, 56)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:230px;height:302px;background:transparent;",
+        "captionColor": "rgb(196, 212, 231)",
+        "linkColor": "rgb(170, 209, 255)",
+        "summaryColor": "rgb(170, 209, 255)",
+        "textPaints": [
+          {
+            "text": "Lung capillaries",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Left side of heart",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Leg capillaries",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Right side of heart",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "X",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Y",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(36, 54, 78)",
+          "rgb(138, 183, 255)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "05-1280-dark-stem-context.png",
+        "diagramViewport": "05-1280-dark-diagram-viewport.png",
+        "diagramEnd": "05-1280-dark-diagram-end.png",
+        "fullQuestion": "05-1280-dark-full-question.png",
+        "rawFullsize": "05-1280-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 6,
+      "id": "elsevier_hesi-a2_t7_s3_lo5_APPLY-MCQ-P",
+      "questionSha256": "54d737d897e9ef056f838f599851dc3c50293a93081e6e1d0312f25554d239d5",
+      "asset": {
+        "id": "puml_aaae58a6d8b76681061779be",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_aaae58a6d8b76681061779be.svg",
+        "sha256": "98e385310fcd6339aefef20582b39a28207844360cfc96baeab43a7b650e3c30",
+        "fixture": "diagrams/question-diagram-98e385310fcd6339aefef20582b39a28207844360cfc96baeab43a7b650e3c30.svg"
+      },
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 208,
+          "y": 8.25,
+          "width": 343.859375,
+          "height": 401
+        },
+        "viewport": {
+          "x": 221,
+          "y": 21.25,
+          "width": 317.859375,
+          "height": 294
+        },
+        "svg": {
+          "x": 221,
+          "y": 21.25,
+          "width": 260,
+          "height": 294
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgb(20, 35, 56)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:260px;height:294px;background:transparent;",
+        "captionColor": "rgb(196, 212, 231)",
+        "linkColor": "rgb(170, 209, 255)",
+        "summaryColor": "rgb(170, 209, 255)",
+        "textPaints": [
+          {
+            "text": "Villus",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Lumen",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Surface lining",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Blood capillary",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Lacteal",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Glucose",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Fat-derived",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "material",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "none",
+          "rgb(36, 54, 78)",
+          "rgb(138, 183, 255)"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "06-1280-dark-stem-context.png",
+        "diagramViewport": "06-1280-dark-diagram-viewport.png",
+        "diagramEnd": "06-1280-dark-diagram-end.png",
+        "fullQuestion": "06-1280-dark-full-question.png",
+        "rawFullsize": "06-1280-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 7,
+      "id": "elsevier_hesi-a2_t7_s3_lo7_APPLY-MCQ-P",
+      "questionSha256": "273863986d51a8d37420f4102f1cf75c9f01c08f8342a482cf93f92a90f1a96e",
+      "asset": {
+        "id": "puml_c39b1ebef92fe5869dcffad4",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_c39b1ebef92fe5869dcffad4.svg",
+        "sha256": "978789d42fc3f146b3c6961e0d880c4de9742845ff3f2b780b4ff8eb1a76daf9",
+        "fixture": "diagrams/question-diagram-978789d42fc3f146b3c6961e0d880c4de9742845ff3f2b780b4ff8eb1a76daf9.svg"
+      },
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 208,
+          "y": 7.859375,
+          "width": 343.859375,
+          "height": 438
+        },
+        "viewport": {
+          "x": 221,
+          "y": 20.859375,
+          "width": 317.859375,
+          "height": 331
+        },
+        "svg": {
+          "x": 221,
+          "y": 20.859375,
+          "width": 236,
+          "height": 331
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgb(20, 35, 56)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:236px;height:331px;background:transparent;",
+        "captionColor": "rgb(196, 212, 231)",
+        "linkColor": "rgb(170, 209, 255)",
+        "summaryColor": "rgb(170, 209, 255)",
+        "textPaints": [
+          {
+            "text": "Glomerular blood",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Bowman's capsule",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Filtrate",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Nephron tubule",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Tubular fluid",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Nearby capillaries",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Blood",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Urine",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(36, 54, 78)",
+          "rgb(138, 183, 255)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "07-1280-dark-stem-context.png",
+        "diagramViewport": "07-1280-dark-diagram-viewport.png",
+        "diagramEnd": "07-1280-dark-diagram-end.png",
+        "fullQuestion": "07-1280-dark-full-question.png",
+        "rawFullsize": "07-1280-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 8,
+      "id": "elsevier_hesi-a2_t7_s3_lo9_APPLY-MCQ-P",
+      "questionSha256": "744cc96b087e68549dc68cf7f1c5e02a65fe761a543e369bea06e2e806e8da4c",
+      "asset": {
+        "id": "puml_8fe143fb60d75ca1fa4d4014",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_8fe143fb60d75ca1fa4d4014.svg",
+        "sha256": "32ff260620c5de5a48d5f4693141102ab6dec364cedab0b4f10cabc75ef772b7",
+        "fixture": "diagrams/question-diagram-32ff260620c5de5a48d5f4693141102ab6dec364cedab0b4f10cabc75ef772b7.svg"
+      },
+      "width": 1280,
+      "height": 900,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 208,
+          "y": 7.859375,
+          "width": 343.859375,
+          "height": 555
+        },
+        "viewport": {
+          "x": 221,
+          "y": 20.859375,
+          "width": 317.859375,
+          "height": 448
+        },
+        "svg": {
+          "x": 221,
+          "y": 20.859375,
+          "width": 146,
+          "height": 448
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 318,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgb(20, 35, 56)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:146px;height:448px;background:transparent;",
+        "captionColor": "rgb(196, 212, 231)",
+        "linkColor": "rgb(170, 209, 255)",
+        "summaryColor": "rgb(170, 209, 255)",
+        "textPaints": [
+          {
+            "text": "Ovary",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Sealed opening",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Uterine tube",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Uterus",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Cervix",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Vagina",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "near",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(36, 54, 78)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "08-1280-dark-stem-context.png",
+        "diagramViewport": "08-1280-dark-diagram-viewport.png",
+        "diagramEnd": "08-1280-dark-diagram-end.png",
+        "fullQuestion": "08-1280-dark-full-question.png",
+        "rawFullsize": "08-1280-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    }
+  ],
+  "browserCleanup": {
+    "closed": true,
+    "isolatedContextsOnly": true,
+    "retainedLocalServer": {
+      "pid": 58786,
+      "host": "127.0.0.1",
+      "port": 54274,
+      "url": "http://127.0.0.1:54274",
+      "build": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-sheets-20261206/scrubs-hesi-sheets-20261206-1634z/question-fixture/attempt04/build",
+      "owner": "scrubs-hesi-sheets-20261206-1634z",
+      "retainedReason": "Primary requested live local access for mechanical fixture inspection; close after primary finishes."
+    }
+  },
+  "builtCssFiles": {
+    "app/app-install.css": "f0a1e3af016e583f87e31b8cb948bd992682d5bf2221ffc23d386569912dfcff",
+    "css/hb.35c65fd2c364d4d9bc7e7a7d8ece263400384df38f901c61ad67cdae13d72de1.css": "35c65fd2c364d4d9bc7e7a7d8ece263400384df38f901c61ad67cdae13d72de1",
+    "css/katex.min.5d83b25788f60202e7d48c66963a28fc746a3ccb783b2b3e6b7880932d020d17.css": "5d83b25788f60202e7d48c66963a28fc746a3ccb783b2b3e6b7880932d020d17"
+  },
+  "actualFigureVisibilityCheck": {
+    "allSvgTopsWithinViewport": true,
+    "allFiguresStartNearViewportTop": true,
+    "fixedHeaderCount": 0,
+    "horizontalPageOverflowCount": 0
+  },
+  "captureCount": 240,
+  "contacts": [
+    "contacts/diagram-ends-1280-dark.png",
+    "contacts/diagram-ends-1280-light.png",
+    "contacts/diagram-ends-320-dark.png",
+    "contacts/diagram-ends-320-light.png",
+    "contacts/diagram-ends-390-dark.png",
+    "contacts/diagram-ends-390-light.png",
+    "contacts/diagram-viewports-1280-dark.png",
+    "contacts/diagram-viewports-1280-light.png",
+    "contacts/diagram-viewports-320-dark.png",
+    "contacts/diagram-viewports-320-light.png",
+    "contacts/diagram-viewports-390-dark.png",
+    "contacts/diagram-viewports-390-light.png",
+    "contacts/raw-fullsize-all8.png"
+  ]
+}

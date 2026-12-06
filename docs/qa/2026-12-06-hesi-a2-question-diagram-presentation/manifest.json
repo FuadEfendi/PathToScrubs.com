@@ -1,0 +1,127 @@
+{
+  "attempt": 4,
+  "purpose": "Mechanical capture only after component dark-palette repair. Primary owns semantic and visual judgment.",
+  "canonicalSource": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/questions/elsevier_hesi-a2_questions.json",
+  "canonicalSha256": "29cce0a01304abe731c8bb4a417613dee180312bc2e653daff145fb20518f5f3",
+  "rendererFiles": {
+    "layouts/_default/_markup/render-image.html": "b23c991bc390def6c56e780c2ace8759cfde125cac380334635021c4babeb55b",
+    "layouts/partials/components/public_question_diagram.html": "aa31eea3570144d6fa722c72a28ad2bf913b467c5839c2d89f7941ca45eb3ab0",
+    "assets/hb/modules/custom/scss/_public-question-diagrams.scss": "babaac52904bc1c2c0534b4e705263e15eab076ff391d19031d53dcc4cdd76d5",
+    "assets/hb/modules/custom/scss/index.scss": "5f61181ddf9b8e77e36121ee9e65d6d0dd8fb236e7fc488c389de558d264db11"
+  },
+  "items": [
+    {
+      "id": "elsevier_hesi-a2_t5_s3_lo5_APPLY-MCQ-P",
+      "route": "/qa-hesi-diagrams/elsevier-hesi-a2-t5-s3-lo5-apply-mcq-p/",
+      "questionSha256": "cb5c618051490201269625403f03d32eec69e02686213ca0a01d84c328ce71d8",
+      "fixtureSource": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-sheets-20261206/scrubs-hesi-sheets-20261206-1634z/question-fixture/attempt02/content/qa-hesi-diagrams/elsevier-hesi-a2-t5-s3-lo5-apply-mcq-p/index.md",
+      "assets": [
+        {
+          "id": "puml_4967d141014be0ed4f8811fc",
+          "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_4967d141014be0ed4f8811fc.svg",
+          "sha256": "b44d68bda2c2d6436f9e0ef2d970786b5b709db3b7c8b95ddc6ccef9acf3bd8e",
+          "fixture": "diagrams/question-diagram-b44d68bda2c2d6436f9e0ef2d970786b5b709db3b7c8b95ddc6ccef9acf3bd8e.svg"
+        }
+      ]
+    },
+    {
+      "id": "elsevier_hesi-a2_t7_s2_lo1_APPLY-MCQ-P",
+      "route": "/qa-hesi-diagrams/elsevier-hesi-a2-t7-s2-lo1-apply-mcq-p/",
+      "questionSha256": "aefa6bc3034c50497bfc21024264fd15daf9e0126206a600bb8cdac4e8589d2f",
+      "fixtureSource": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-sheets-20261206/scrubs-hesi-sheets-20261206-1634z/question-fixture/attempt02/content/qa-hesi-diagrams/elsevier-hesi-a2-t7-s2-lo1-apply-mcq-p/index.md",
+      "assets": [
+        {
+          "id": "puml_de311d834f3d8aee5c3cc3ca",
+          "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_de311d834f3d8aee5c3cc3ca.svg",
+          "sha256": "159ab77ebd183e684509da7123a199be7000412b2198530842106847ba224d51",
+          "fixture": "diagrams/question-diagram-159ab77ebd183e684509da7123a199be7000412b2198530842106847ba224d51.svg"
+        }
+      ]
+    },
+    {
+      "id": "elsevier_hesi-a2_t7_s2_lo7_APPLY-MCQ-P",
+      "route": "/qa-hesi-diagrams/elsevier-hesi-a2-t7-s2-lo7-apply-mcq-p/",
+      "questionSha256": "b0a6e69f7b34c8270f0819738caa398117e6c423076d1eca4e862dffd9f3040f",
+      "fixtureSource": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-sheets-20261206/scrubs-hesi-sheets-20261206-1634z/question-fixture/attempt02/content/qa-hesi-diagrams/elsevier-hesi-a2-t7-s2-lo7-apply-mcq-p/index.md",
+      "assets": [
+        {
+          "id": "puml_9d6f3976fd0cceac5c46c2f0",
+          "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_9d6f3976fd0cceac5c46c2f0.svg",
+          "sha256": "d9496b5a0aedf577195e44257466cccb36d52fc257560e22a2e50006cc6e6cfe",
+          "fixture": "diagrams/question-diagram-d9496b5a0aedf577195e44257466cccb36d52fc257560e22a2e50006cc6e6cfe.svg"
+        }
+      ]
+    },
+    {
+      "id": "elsevier_hesi-a2_t7_s2_lo8_APPLY-MCQ-P",
+      "route": "/qa-hesi-diagrams/elsevier-hesi-a2-t7-s2-lo8-apply-mcq-p/",
+      "questionSha256": "af2bb71c942cecc85dd35997aec03f37c17c26aa0027ea9bb6826820f1404cde",
+      "fixtureSource": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-sheets-20261206/scrubs-hesi-sheets-20261206-1634z/question-fixture/attempt02/content/qa-hesi-diagrams/elsevier-hesi-a2-t7-s2-lo8-apply-mcq-p/index.md",
+      "assets": [
+        {
+          "id": "puml_c0c5393689b1605413bfbe9c",
+          "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_c0c5393689b1605413bfbe9c.svg",
+          "sha256": "926f1ff15f3b55620fe6b2008c2cca2692cdad680aa435f58c623460e48be419",
+          "fixture": "diagrams/question-diagram-926f1ff15f3b55620fe6b2008c2cca2692cdad680aa435f58c623460e48be419.svg"
+        }
+      ]
+    },
+    {
+      "id": "elsevier_hesi-a2_t7_s3_lo3_APPLY-MCQ-P",
+      "route": "/qa-hesi-diagrams/elsevier-hesi-a2-t7-s3-lo3-apply-mcq-p/",
+      "questionSha256": "5c2a10d12b907897fdd837725f220fdad3334693519d69203d8c5257fd1caf34",
+      "fixtureSource": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-sheets-20261206/scrubs-hesi-sheets-20261206-1634z/question-fixture/attempt02/content/qa-hesi-diagrams/elsevier-hesi-a2-t7-s3-lo3-apply-mcq-p/index.md",
+      "assets": [
+        {
+          "id": "puml_51f36213f9aec7880d69c42c",
+          "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_51f36213f9aec7880d69c42c.svg",
+          "sha256": "9c78b3b642bf8165a84ab7053df1cc65fc5fd5fe2fa69bbdd13202ae8bb3e077",
+          "fixture": "diagrams/question-diagram-9c78b3b642bf8165a84ab7053df1cc65fc5fd5fe2fa69bbdd13202ae8bb3e077.svg"
+        }
+      ]
+    },
+    {
+      "id": "elsevier_hesi-a2_t7_s3_lo5_APPLY-MCQ-P",
+      "route": "/qa-hesi-diagrams/elsevier-hesi-a2-t7-s3-lo5-apply-mcq-p/",
+      "questionSha256": "54d737d897e9ef056f838f599851dc3c50293a93081e6e1d0312f25554d239d5",
+      "fixtureSource": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-sheets-20261206/scrubs-hesi-sheets-20261206-1634z/question-fixture/attempt02/content/qa-hesi-diagrams/elsevier-hesi-a2-t7-s3-lo5-apply-mcq-p/index.md",
+      "assets": [
+        {
+          "id": "puml_aaae58a6d8b76681061779be",
+          "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_aaae58a6d8b76681061779be.svg",
+          "sha256": "98e385310fcd6339aefef20582b39a28207844360cfc96baeab43a7b650e3c30",
+          "fixture": "diagrams/question-diagram-98e385310fcd6339aefef20582b39a28207844360cfc96baeab43a7b650e3c30.svg"
+        }
+      ]
+    },
+    {
+      "id": "elsevier_hesi-a2_t7_s3_lo7_APPLY-MCQ-P",
+      "route": "/qa-hesi-diagrams/elsevier-hesi-a2-t7-s3-lo7-apply-mcq-p/",
+      "questionSha256": "273863986d51a8d37420f4102f1cf75c9f01c08f8342a482cf93f92a90f1a96e",
+      "fixtureSource": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-sheets-20261206/scrubs-hesi-sheets-20261206-1634z/question-fixture/attempt02/content/qa-hesi-diagrams/elsevier-hesi-a2-t7-s3-lo7-apply-mcq-p/index.md",
+      "assets": [
+        {
+          "id": "puml_c39b1ebef92fe5869dcffad4",
+          "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_c39b1ebef92fe5869dcffad4.svg",
+          "sha256": "978789d42fc3f146b3c6961e0d880c4de9742845ff3f2b780b4ff8eb1a76daf9",
+          "fixture": "diagrams/question-diagram-978789d42fc3f146b3c6961e0d880c4de9742845ff3f2b780b4ff8eb1a76daf9.svg"
+        }
+      ]
+    },
+    {
+      "id": "elsevier_hesi-a2_t7_s3_lo9_APPLY-MCQ-P",
+      "route": "/qa-hesi-diagrams/elsevier-hesi-a2-t7-s3-lo9-apply-mcq-p/",
+      "questionSha256": "744cc96b087e68549dc68cf7f1c5e02a65fe761a543e369bea06e2e806e8da4c",
+      "fixtureSource": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-sheets-20261206/scrubs-hesi-sheets-20261206-1634z/question-fixture/attempt02/content/qa-hesi-diagrams/elsevier-hesi-a2-t7-s3-lo9-apply-mcq-p/index.md",
+      "assets": [
+        {
+          "id": "puml_8fe143fb60d75ca1fa4d4014",
+          "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_8fe143fb60d75ca1fa4d4014.svg",
+          "sha256": "32ff260620c5de5a48d5f4693141102ab6dec364cedab0b4f10cabc75ef772b7",
+          "fixture": "diagrams/question-diagram-32ff260620c5de5a48d5f4693141102ab6dec364cedab0b4f10cabc75ef772b7.svg"
+        }
+      ]
+    }
+  ],
+  "fixtureSourceAttempt": 2
+}

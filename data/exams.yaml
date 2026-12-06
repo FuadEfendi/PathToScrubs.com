@@ -14,12 +14,12 @@
   title: HESI A2
   full_name: HESI Admission Assessment
   url: /exams/hesi-a2/
-  status: Planned next
-  practice_available: false
+  status: Practice available
+  practice_available: true
   short: Start with the modules your school needs.
   description: Schools select different combinations. Match your preparation to your program's required subjects.
   subjects: [Math, Reading Comprehension, Vocabulary, Grammar, Biology, Chemistry, Anatomy & Physiology]
-  focus: Clear coverage for each supported module
+  focus: 300 single-answer questions across seven academic modules
   guidance: Get your school's exact module list before choosing any preparation product.
   official: https://shop.elsevier.com/books/admission-assessment-exam-review/hesi/978-0-443-11409-0
 - key: nex

@@ -59,4 +59,28 @@
 [data-bs-theme="dark"] .mastery-public-question-diagram {
     --mastery-diagram-fill: #24364e;
     --mastery-diagram-stroke: #8ab7ff;
+    --mastery-diagram-text: #eef5ff;
+    color: #eef5ff;
+    background: #142338;
+    border-color: #526a89;
+
+    figcaption,
+    .mastery-public-question-diagram__description p {
+        color: #c4d4e7;
+    }
+
+    a,
+    .mastery-public-question-diagram__description summary {
+        color: #aad1ff;
+    }
+
+    a:hover {
+        color: #eef5ff;
+    }
+
+    .mastery-public-question-diagram__viewport:focus-visible,
+    a:focus-visible,
+    .mastery-public-question-diagram__description summary:focus-visible {
+        outline-color: #aad1ff;
+    }
 }

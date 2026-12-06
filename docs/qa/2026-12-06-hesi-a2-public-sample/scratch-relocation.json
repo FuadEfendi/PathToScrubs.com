@@ -1,0 +1,7 @@
+{
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "oldUnregisteredPath": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-release-20261206/542cbc02-d728-4717-867d-76518cc69b34",
+  "registeredPath": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-public-sample-release-20261206/542cbc02-d728-4717-867d-76518cc69b34",
+  "action": "Moved only root-created sample artifacts into registered workspace; removed empty root-owned previous directory. No evidence discarded.",
+  "reason": "Initial adapted technicalrunner created directory before workspace registration; registration correctly rejected blindadoption."
+}

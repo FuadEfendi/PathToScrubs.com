@@ -1,0 +1,13 @@
+{
+  "status": "PASS_LOCAL_DRAFT_DOWNLOADS",
+  "downloads": {
+    "articlePages": 37,
+    "referenceSheetPages": 6
+  },
+  "currentArticleSha256": "afb5d1b8e67deb537f9007cd780d4bb2f40fefbfa84cca551de9c0481f941fb8",
+  "review": "mastery-scrubs/elsevier/hesi-a2/qa/growth-phase1-refresh-20261206/website-svg-delivery-prelaunch.json",
+  "reviewSha256": "903a6bb84fe279cd0e21bd83b8172f38322baa545710e846035c077fe5cd8c2d",
+  "liveVerification": false,
+  "sourceRoles": "All current sources covered by prelaunch review.",
+  "providerRequests": 0
+}

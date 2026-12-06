@@ -1,0 +1,203 @@
+{
+  "attempt": 2,
+  "status": "superseded; not usable as actual viewport evidence",
+  "finding": "Smooth-scroll screenshot timing left SVG below phone viewport. Full-page evidence allowed primary to diagnose dark text on dark node fills with transparent surface over white body. No QA PASS.",
+  "rendererFiles": {
+    "layouts/_default/_markup/render-image.html": "b23c991bc390def6c56e780c2ace8759cfde125cac380334635021c4babeb55b",
+    "layouts/partials/components/public_question_diagram.html": "aa31eea3570144d6fa722c72a28ad2bf913b467c5839c2d89f7941ca45eb3ab0",
+    "assets/hb/modules/custom/scss/_public-question-diagrams.scss": "b0083f20ab9df85cf790bcd1feafc97e3180343229ba998c2004801f92a1517e"
+  },
+  "canonicalSha256": "29cce0a01304abe731c8bb4a417613dee180312bc2e653daff145fb20518f5f3",
+  "observations": [
+    {
+      "itemIndex": 1,
+      "id": "elsevier_hesi-a2_t5_s3_lo5_APPLY-MCQ-P",
+      "questionSha256": "cb5c618051490201269625403f03d32eec69e02686213ca0a01d84c328ce71d8",
+      "asset": {
+        "id": "puml_4967d141014be0ed4f8811fc",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_4967d141014be0ed4f8811fc.svg",
+        "sha256": "b44d68bda2c2d6436f9e0ef2d970786b5b709db3b7c8b95ddc6ccef9acf3bd8e",
+        "fixture": "diagrams/question-diagram-b44d68bda2c2d6436f9e0ef2d970786b5b709db3b7c8b95ddc6ccef9acf3bd8e.svg"
+      },
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "light",
+      "metrics": {
+        "htmlTheme": "light",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 634.46875,
+          "width": 280,
+          "height": 376
+        },
+        "viewport": {
+          "x": 33,
+          "y": 647.46875,
+          "width": 254,
+          "height": 248
+        },
+        "svg": {
+          "x": 33,
+          "y": 647.46875,
+          "width": 238,
+          "height": 248
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 254,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:238px;height:248px;background:0 0",
+        "textPaints": [
+          {
+            "text": "Carbon dioxide in air",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Sugar in bean plant",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Sugar in caterpillar",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "P",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Feeding",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Q",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "R",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(229, 242, 236)",
+          "rgb(18, 100, 94)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "01-320-light-stem-context.png",
+        "diagramViewport": "01-320-light-diagram-viewport.png",
+        "fullQuestion": "01-320-light-full-question.png",
+        "rawFullsize": "01-320-light-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    },
+    {
+      "itemIndex": 1,
+      "id": "elsevier_hesi-a2_t5_s3_lo5_APPLY-MCQ-P",
+      "questionSha256": "cb5c618051490201269625403f03d32eec69e02686213ca0a01d84c328ce71d8",
+      "asset": {
+        "id": "puml_4967d141014be0ed4f8811fc",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_4967d141014be0ed4f8811fc.svg",
+        "sha256": "b44d68bda2c2d6436f9e0ef2d970786b5b709db3b7c8b95ddc6ccef9acf3bd8e",
+        "fixture": "diagrams/question-diagram-b44d68bda2c2d6436f9e0ef2d970786b5b709db3b7c8b95ddc6ccef9acf3bd8e.svg"
+      },
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 634.46875,
+          "width": 280,
+          "height": 376
+        },
+        "viewport": {
+          "x": 33,
+          "y": 647.46875,
+          "width": 254,
+          "height": 248
+        },
+        "svg": {
+          "x": 33,
+          "y": 647.46875,
+          "width": 238,
+          "height": 248
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 254,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgba(0, 0, 0, 0)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:238px;height:248px;background:0 0",
+        "textPaints": [
+          {
+            "text": "Carbon dioxide in air",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Sugar in bean plant",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Sugar in caterpillar",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "P",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Feeding",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "Q",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          },
+          {
+            "text": "R",
+            "font": "14px",
+            "fill": "rgb(23, 47, 59)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(36, 54, 78)",
+          "rgb(138, 183, 255)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "01-320-dark-stem-context.png",
+        "diagramViewport": "01-320-dark-diagram-viewport.png",
+        "fullQuestion": "01-320-dark-full-question.png",
+        "rawFullsize": "01-320-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "attempt": 4,
+  "purpose": "Mechanical capture only; no semantic or visual QA verdict. Primary owns inspection.",
+  "canonicalSha256": "29cce0a01304abe731c8bb4a417613dee180312bc2e653daff145fb20518f5f3",
+  "rendererFiles": {
+    "layouts/_default/_markup/render-image.html": "b23c991bc390def6c56e780c2ace8759cfde125cac380334635021c4babeb55b",
+    "layouts/partials/components/public_question_diagram.html": "aa31eea3570144d6fa722c72a28ad2bf913b467c5839c2d89f7941ca45eb3ab0",
+    "assets/hb/modules/custom/scss/_public-question-diagrams.scss": "babaac52904bc1c2c0534b4e705263e15eab076ff391d19031d53dcc4cdd76d5",
+    "assets/hb/modules/custom/scss/index.scss": "5f61181ddf9b8e77e36121ee9e65d6d0dd8fb236e7fc488c389de558d264db11"
+  },
+  "baseUrl": "http://127.0.0.1:54274",
+  "captures": [
+    {
+      "itemIndex": 1,
+      "id": "elsevier_hesi-a2_t5_s3_lo5_APPLY-MCQ-P",
+      "questionSha256": "cb5c618051490201269625403f03d32eec69e02686213ca0a01d84c328ce71d8",
+      "asset": {
+        "id": "puml_4967d141014be0ed4f8811fc",
+        "source": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/diagrams/plantuml/puml_4967d141014be0ed4f8811fc.svg",
+        "sha256": "b44d68bda2c2d6436f9e0ef2d970786b5b709db3b7c8b95ddc6ccef9acf3bd8e",
+        "fixture": "diagrams/question-diagram-b44d68bda2c2d6436f9e0ef2d970786b5b709db3b7c8b95ddc6ccef9acf3bd8e.svg"
+      },
+      "width": 320,
+      "height": 568,
+      "requestedTheme": "dark",
+      "metrics": {
+        "htmlTheme": "dark",
+        "bodyBackground": "rgb(255, 255, 255)",
+        "bodyText": "rgb(23, 47, 59)",
+        "figure": {
+          "x": 20,
+          "y": 8.46875,
+          "width": 280,
+          "height": 376
+        },
+        "viewport": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 254,
+          "height": 248
+        },
+        "svg": {
+          "x": 33,
+          "y": 21.46875,
+          "width": 238,
+          "height": 248
+        },
+        "scrollLeft": 0,
+        "scrollWidth": 254,
+        "viewportBackground": "rgba(0, 0, 0, 0)",
+        "figureBackground": "rgb(20, 35, 56)",
+        "svgBackground": "rgba(0, 0, 0, 0)",
+        "svgRootStyle": "width:238px;height:248px;background:transparent;",
+        "captionColor": "rgb(196, 212, 231)",
+        "linkColor": "rgb(170, 209, 255)",
+        "summaryColor": "rgb(170, 209, 255)",
+        "textPaints": [
+          {
+            "text": "Carbon dioxide in air",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Sugar in bean plant",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Sugar in caterpillar",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "P",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Feeding",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "Q",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          },
+          {
+            "text": "R",
+            "font": "14px",
+            "fill": "rgb(238, 245, 255)"
+          }
+        ],
+        "nodeFills": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(36, 54, 78)",
+          "rgb(138, 183, 255)",
+          "none"
+        ],
+        "fixedHeaders": [],
+        "pageOverflow": false
+      },
+      "files": {
+        "stemContext": "01-320-dark-stem-context.png",
+        "diagramViewport": "01-320-dark-diagram-viewport.png",
+        "fullQuestion": "01-320-dark-full-question.png",
+        "rawFullsize": "01-320-dark-raw-fullsize.png"
+      },
+      "sourceBytesVerified": true
+    }
+  ],
+  "browserCleanup": {
+    "closed": true,
+    "isolatedContextsOnly": true,
+    "retainedLocalServer": {
+      "pid": 58786,
+      "host": "127.0.0.1",
+      "port": 54274,
+      "url": "http://127.0.0.1:54274",
+      "build": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-sheets-20261206/scrubs-hesi-sheets-20261206-1634z/question-fixture/attempt04/build",
+      "owner": "scrubs-hesi-sheets-20261206-1634z",
+      "retainedReason": "Primary requested live local access for mechanical fixture inspection; close after primary finishes."
+    }
+  }
+}

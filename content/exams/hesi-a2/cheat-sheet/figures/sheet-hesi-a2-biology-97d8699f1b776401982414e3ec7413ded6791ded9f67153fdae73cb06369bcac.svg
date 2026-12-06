@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="b-title b-desc" font-family="Arial, DejaVu Sans, sans-serif" font-size="14" fill="#17342e">
+  <title id="b-title">HESI A2 Cheat Sheet — Biology</title>
+  <desc id="b-desc">A review of water, biomolecules, organelles, transport, tonicity, metabolism, and cell division. The photosynthesis diagram traces water-derived oxygen, carbon from carbon dioxide, and energy carriers between the two stages.</desc>
+  <style>
+    .b-k{font-size:12px;font-weight:700;letter-spacing:1.5px;fill:#205e4c}
+    .b-h{font-size:20px;font-weight:700;fill:#205e4c}
+    .b-b{font-weight:700}
+    .b-s{font-size:13.6px}
+    .b-rule{fill:none;stroke:#bfd3cb;stroke-width:1}
+  </style>
+  <defs>
+    <marker id="b-arrow" viewBox="0 0 7 8" refX="6.7" refY="4" markerWidth="7" markerHeight="8" orient="auto">
+      <path d="M0 0L7 4 0 8Z" fill="#205e4c"/>
+    </marker>
+  </defs>
+  <rect width="1123" height="794" fill="#fff"/>
+  <text x="34" y="37" class="b-k">HESI A2 / QUICK REVIEW + REFERENCE</text>
+  <text x="1089" y="37" class="b-k" text-anchor="end">04 / 06</text>
+  <text x="34" y="84" font-size="43" class="b-b">Biology</text>
+  <text x="220" y="82" font-size="17">For each process, name the location, the direction, and what is made or moved.</text>
+  <path d="M34 108H1089M532 122V761" class="b-rule"/>
+
+  <text x="34" y="137" class="b-h">Water and biological molecules</text>
+  <text x="34" y="158">Water is polar (O δ−, H δ+): covalent O–H within, H bonds between.</text>
+  <text x="34" y="176">Cohesion (water–water) + adhesion (water–surface) aid capillary action.</text>
+  <text x="34" y="194">High specific heat buffers temperature; evaporation removes heat.</text>
+  <text x="34" y="212">Many ions and polar solutes dissolve in water. Less-dense ice floats.</text>
+  <rect x="34" y="222" width="488" height="144" rx="4" fill="#edf5f1"/>
+  <path d="M34 258H522M34 294H522M34 330H522M145 222V366" class="b-rule"/>
+  <g class="b-b">
+    <text x="44" y="242">Carbohydrates</text><text x="44" y="278">Lipids</text>
+    <text x="44" y="314">Proteins</text><text x="44" y="350">Nucleic acids</text>
+  </g>
+  <g>
+    <text x="155" y="237">Sugars → starch (plant) or glycogen (animal) stores.</text>
+    <text x="155" y="254">Cellulose supports plant walls; humans can’t digest it.</text>
+    <text x="155" y="273">Triglyceride stores energy (glycerol + 3 fatty acids).</text>
+    <text x="155" y="290">Saturated: no C=C. Phospholipids form membranes.</text>
+    <text x="155" y="309">Amino acids linked by peptide bonds; shape matters.</text>
+    <text x="155" y="326">Denaturation can unfold without cutting the chain.</text>
+    <text x="155" y="345">Nucleotides: sugar + phosphate + base. ATP is one.</text>
+    <text x="155" y="362">DNA: deoxyribose, thymine; RNA: ribose, uracil.</text>
+  </g>
+  <text x="34" y="386"><tspan class="b-b">Dehydration</tspan> joins with water removed; <tspan class="b-b">hydrolysis</tspan> splits using water.</text>
+
+  <text x="34" y="411" class="b-h">Cells: match the job to the structure</text>
+  <text x="34" y="432">Both cell types have membrane, cytoplasm, DNA and ribosomes.</text>
+  <text x="34" y="450">Prokaryotes: nucleoid, no nucleus. Eukaryotes: nucleus and organelles.</text>
+  <text x="34" y="468">Plant cells have wall and membrane; the central vacuole aids turgor.</text>
+  <rect x="34" y="477" width="488" height="32" rx="4" fill="#dceee5"/>
+  <text x="44" y="490" class="b-k" style="font-size:10.5px">SECRETED PROTEIN</text>
+  <text x="44" y="504" font-size="13.7" class="b-b">Rough ER → transport vesicle → Golgi → secretory vesicle → membrane</text>
+  <g class="b-s">
+    <text x="34" y="526"><tspan class="b-b">Nucleus / nucleolus</tspan><tspan x="173">DNA, transcription / ribosomal subunit assembly.</tspan></text>
+    <text x="34" y="544"><tspan class="b-b">Ribosome</tspan><tspan x="173">Reads mRNA to make a polypeptide; no membrane.</tspan></text>
+    <text x="34" y="562"><tspan class="b-b">Rough / smooth ER</tspan><tspan x="173">Secreted and membrane proteins / lipids, detox, Ca²⁺.</tspan></text>
+    <text x="34" y="580"><tspan class="b-b">Golgi / lysosome</tspan><tspan x="173">Modifies and sorts / digests and recycles.</tspan></text>
+    <text x="34" y="598"><tspan class="b-b">Mitochondrion</tspan><tspan x="173">Aerobic ATP; glycolysis starts in cytosol.</tspan></text>
+    <text x="34" y="616"><tspan class="b-b">Chloroplast</tspan><tspan x="173">Photosynthesis. Plants also respire.</tspan></text>
+    <text x="34" y="634"><tspan class="b-b">Cytoskeleton</tspan><tspan x="173">Shape, internal transport, movement, division.</tspan></text>
+    <text x="34" y="652"><tspan class="b-b">Plasma membrane</tspan><tspan x="173">Selective bilayer; polar heads out, nonpolar tails in.</tspan></text>
+  </g>
+
+  <path d="M34 664H522" class="b-rule"/>
+  <text x="34" y="684" class="b-h">Information flow and division</text>
+  <g class="b-s">
+    <text x="34" y="704"><tspan class="b-b">Replication:</tspan> DNA → DNA. S phase doubles DNA, not chromosome count.</text>
+    <text x="34" y="718"><tspan class="b-b">Transcription:</tspan> DNA → RNA. <tspan class="b-b">Translation:</tspan> mRNA → polypeptide.</text>
+    <text x="34" y="732"><tspan class="b-b">Sister chromatids</tspan> split in mitosis and meiosis II; <tspan class="b-b">homologs</tspan> in meiosis I.</text>
+    <text x="34" y="746">Meiosis I reduces chromosome sets; crossing over occurs in prophase I.</text>
+    <text x="34" y="760">Aa × Aa: 1 AA : 2 Aa : 1 aa; 3:1 phenotypes with complete dominance.</text>
+  </g>
+
+  <text x="546" y="137" class="b-h">Transport: follow the gradient or the energy</text>
+  <rect x="546" y="149" width="543" height="130" rx="4" fill="#edf5f1"/>
+  <g>
+    <text x="556" y="168"><tspan class="b-b">Simple diffusion</tspan><tspan x="717">Downhill without a transport protein (e.g., O₂).</tspan></text>
+    <text x="556" y="189"><tspan class="b-b">Facilitated diffusion</tspan><tspan x="717">Downhill via channel/carrier; no direct ATP use.</tspan></text>
+    <text x="556" y="210"><tspan class="b-b">Osmosis</tspan><tspan x="717">Water toward higher effective nonpenetrating solute.*</tspan></text>
+    <text x="556" y="231"><tspan class="b-b">Primary active</tspan><tspan x="717">Direct energy (often ATP) drives uphill transport.</tspan></text>
+    <text x="556" y="252"><tspan class="b-b">Secondary active</tspan><tspan x="717">Downhill ion drives another substance uphill.</tspan></text>
+    <text x="556" y="273"><tspan class="b-b">Endo- / exocytosis</tspan><tspan x="717">Vesicles move bulk material in / out; requires energy.</tspan></text>
+  </g>
+  <text x="546" y="298" class="b-s">*Assume no opposing pressure. Tonicity compares the solution to the cell.</text>
+  <rect x="546" y="308" width="543" height="57" rx="5" fill="#fff" stroke="#bfd3cb"/>
+  <path d="M727 308V365M908 308V365" class="b-rule"/>
+  <g text-anchor="middle">
+    <g class="b-b" fill="#205e4c">
+      <text x="636" y="326">Hypotonic · H₂O in</text>
+      <text x="817" y="326">Isotonic · no net flow</text>
+      <text x="998" y="326">Hypertonic · H₂O out</text>
+    </g>
+    <g class="b-s">
+      <text x="636" y="344">Animal swells (may lyse);</text><text x="636" y="359">plant becomes turgid.</text>
+      <text x="817" y="344">Animal volume stable;</text><text x="817" y="359">plant is less turgid.</text>
+      <text x="998" y="344">Animal shrinks; plant</text><text x="998" y="359">may plasmolyze.</text>
+    </g>
+  </g>
+
+  <text x="546" y="391" class="b-h">Metabolism and ATP</text>
+  <text x="546" y="412">Catabolism breaks down; anabolism builds. ATP hydrolysis can drive work.</text>
+  <text x="546" y="430">Enzymes lower activation energy, not the overall ΔG or equilibrium.</text>
+  <text x="546" y="448">Heat or extreme pH may denature; saturating active sites limits the rate.</text>
+  <path d="M546 459H1089" class="b-rule"/>
+  <text x="546" y="478" font-size="16" class="b-b" fill="#205e4c">Aerobic glucose oxidation</text>
+  <text x="1089" y="478" text-anchor="end" font-size="15" class="b-b">C₆H₁₂O₆ + 6 O₂ → 6 CO₂ + 6 H₂O</text>
+  <g class="b-s">
+    <text x="546" y="499"><tspan class="b-b">Cytosol:</tspan> glycolysis → 2 pyruvate, net 2 ATP and NADH; no direct O₂ use.</text>
+    <text x="546" y="517"><tspan class="b-b">Matrix:</tspan> pyruvate oxidation → acetyl-CoA, CO₂ and NADH.</text>
+    <text x="546" y="535"><tspan class="b-b">Matrix:</tspan> citric acid cycle → CO₂, reduced carriers and a little ATP or equivalent.</text>
+    <text x="546" y="553"><tspan class="b-b">Inner membrane:</tspan> electron transport builds an H⁺ gradient; O₂ is the final acceptor.</text>
+    <text x="546" y="570">O₂ contributes to H₂O formation; ATP synthase uses the gradient to make most ATP.</text>
+    <text x="546" y="588"><tspan class="b-b">Fermentation:</tspan> restores NAD⁺ for glycolysis, adding no ATP beyond glycolysis.</text>
+  </g>
+
+  <text x="546" y="616" class="b-h">Photosynthesis</text>
+  <text x="1089" y="616" class="b-b" text-anchor="end">6 CO₂ + 6 H₂O + light → C₆H₁₂O₆ + 6 O₂ (net)</text>
+  <rect x="546" y="627" width="193" height="71" rx="5" fill="#dceee5"/>
+  <rect x="896" y="627" width="193" height="71" rx="5" fill="#edf5f1" stroke="#bfd3cb"/>
+  <g text-anchor="middle">
+    <text x="642" y="647" class="b-b">Thylakoids: light reactions</text>
+    <text x="642" y="666">Light + H₂O enter.</text>
+    <text x="642" y="685">O₂ leaves from H₂O splitting.</text>
+    <text x="992" y="647" class="b-b">Stroma: Calvin cycle</text>
+    <text x="992" y="666">CO₂ supplies carbon.</text>
+    <text x="992" y="685">G3P → carbohydrate.</text>
+    <text x="817" y="647" class="b-s">ATP + NADPH</text>
+    <text x="817" y="690" class="b-s">ADP + NADP⁺</text>
+  </g>
+  <path d="M747 654H886" stroke="#205e4c" stroke-width="1.6" fill="none" marker-end="url(#b-arrow)"/>
+  <path d="M886 674H747" stroke="#205e4c" stroke-width="1.6" fill="none" marker-end="url(#b-arrow)"/>
+  <text x="546" y="721">The Calvin cycle needs products of the light reactions, not photons directly.</text>
+  <text x="546" y="741">The equation is a net balance, not a pathway. Plants photosynthesize and respire.</text>
+<text x="1089" y="783" font-size="9.5" text-anchor="end" fill="#52636a">Path to Scrubs · PathToScrubs.com · Study reference</text>
+</svg>

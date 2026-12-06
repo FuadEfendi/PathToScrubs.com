@@ -3,7 +3,7 @@ title: HESI A2 Official Resources
 description: Find Elsevier, Prometric and school sources for HESI A2 modules, testing instructions, results and admissions requirements.
 exam_id: hesi-a2
 weight: 40
-draft: true
+draft: false
 ---
 
 ## Use the source that answers your question

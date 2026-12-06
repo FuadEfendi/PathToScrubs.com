@@ -1,0 +1,127 @@
+{
+  "sampleStandard": "2026-11-21",
+  "application": "Scrubs",
+  "examId": "hesi-a2",
+  "format": "questions",
+  "selectionMode": "initial",
+  "seed": "scrubs-hesi-a2-initial-20261206",
+  "pagePath": "content/exams/hesi-a2/free-practice-exam",
+  "sourcePath": "../tokenizer-db/mastery-scrubs/elsevier/hesi-a2/questions/elsevier_hesi-a2_questions.json",
+  "sourceSha256": "29cce0a01304abe731c8bb4a417613dee180312bc2e653daff145fb20518f5f3",
+  "qaEvidence": "../tokenizer-db/mastery-scrubs/elsevier/hesi-a2/qa/growth-phase1-delivery-20261206/phase-review.md",
+  "acceptanceEvidence": "../tokenizer-db/mastery-scrubs/elsevier/hesi-a2/qa/growth-phase1-delivery-20261206/question-acceptance.json",
+  "publicationEvidence": "../tokenizer-db/mastery-scrubs/elsevier/hesi-a2/qa/growth-phase1-delivery-20261206/release/publication-readback.json",
+  "curationEvidence": "../tokenizer-db/mastery-scrubs/elsevier/hesi-a2/qa/growth-phase1-delivery-20261206/release/public-sample-curation.json",
+  "questions": [
+    {
+      "number": 1,
+      "questionId": "elsevier_hesi-a2_t1_s2_lo6_APPLY-MCQ-P",
+      "sourceHash": "82433c16a4809170977c283939aac0f4f5f3afba86db61f539f6af41c882f2a0",
+      "topicId": "t1",
+      "sectionId": "s2",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Basic Math Skills",
+      "interaction": "single-select",
+      "reason": "Regroup a whole yard into eighths before subtracting a mixed number."
+    },
+    {
+      "number": 2,
+      "questionId": "elsevier_hesi-a2_t1_s4_lo6_APPLY-MCQ-P",
+      "sourceHash": "ff272ca414c2eaa2a330df693e82216b623c573b73e629a4d78ccbc1d2720007",
+      "topicId": "t1",
+      "sectionId": "s4",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Basic Math Skills",
+      "interaction": "single-select",
+      "reason": "Convert unlike trial durations to hourly rates before comparing output."
+    },
+    {
+      "number": 3,
+      "questionId": "elsevier_hesi-a2_t2_s2_lo6_APPLY-MCQ-P",
+      "sourceHash": "6344b1fbefadf61c078bab1ea51244c34789b1a58798120fd95745602ee9d700",
+      "topicId": "t2",
+      "sectionId": "s2",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Reading Comprehension",
+      "interaction": "single-select",
+      "reason": "Identify the causal scheduling detail while excluding matching-time distractors."
+    },
+    {
+      "number": 4,
+      "questionId": "elsevier_hesi-a2_t2_s4_lo6_APPLY-MCQ-P",
+      "sourceHash": "38c48b6d15ffa67169aeb293cbdc91bc4c437f4146d0fc18bf0e004b1fba93c8",
+      "topicId": "t2",
+      "sectionId": "s4",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Reading Comprehension",
+      "interaction": "single-select",
+      "reason": "Infer the writer's proposed reader action rather than a supporting reason."
+    },
+    {
+      "number": 5,
+      "questionId": "elsevier_hesi-a2_t3_s2_lo3_APPLY-MCQ-P",
+      "sourceHash": "d96acb2b9ccb7389598636f8f90470076402fece363486731a07c823d2fa9dd7",
+      "topicId": "t3",
+      "sectionId": "s2",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Vocabulary and General Knowledge",
+      "interaction": "single-select",
+      "reason": "Use tissue-report context to distinguish noncancerous from harmless or unchanged."
+    },
+    {
+      "number": 6,
+      "questionId": "elsevier_hesi-a2_t3_s3_lo3_APPLY-MCQ-P",
+      "sourceHash": "7c78a0a8ac65296fe0e7aa4e92478b084d2ab4e91da2804f383db5199f472f07",
+      "topicId": "t3",
+      "sectionId": "s3",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Vocabulary and General Knowledge",
+      "interaction": "single-select",
+      "reason": "Apply sub- and cutaneous to location rather than tissue thickness."
+    },
+    {
+      "number": 7,
+      "questionId": "elsevier_hesi-a2_t4_s4_lo6_APPLY-MCQ-P",
+      "sourceHash": "18af0615b8da444b1f43357918af9b2f5e3f96f9712ef60e9dd4156822a8c9e8",
+      "topicId": "t4",
+      "sectionId": "s4",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Grammar",
+      "interaction": "single-select",
+      "reason": "Resolve pronoun case inside each relative clause, including an embedded reporting clause."
+    },
+    {
+      "number": 8,
+      "questionId": "elsevier_hesi-a2_t5_s2_lo3_APPLY-MCQ-P",
+      "sourceHash": "7d472ae6ff46cb80c3ac891d0e2cfa0020217ed19f5e5b2b77fbc82b6078c42d",
+      "topicId": "t5",
+      "sectionId": "s2",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Biology",
+      "interaction": "single-select",
+      "reason": "Track changing permeability and distinguish molecular motion from net diffusion."
+    },
+    {
+      "number": 9,
+      "questionId": "elsevier_hesi-a2_t6_s1_lo2_APPLY-MCQ-P",
+      "sourceHash": "fe63c0a02a1ccfedd5ee872aff55ec3986cb5f3c2734da7c33ca3b4a351f3257",
+      "topicId": "t6",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Chemistry",
+      "interaction": "single-select",
+      "reason": "Use chemical identity rather than color or condensation to classify changes."
+    },
+    {
+      "number": 10,
+      "questionId": "elsevier_hesi-a2_t7_s2_lo8_APPLY-MCQ-P",
+      "sourceHash": "af2bb71c942cecc85dd35997aec03f37c17c26aa0027ea9bb6826820f1404cde",
+      "topicId": "t7",
+      "sectionId": "s2",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Anatomy and Physiology",
+      "interaction": "single-select",
+      "reason": "Read pressure labels and apply passive one-way valve behavior to backflow."
+    }
+  ]
+}

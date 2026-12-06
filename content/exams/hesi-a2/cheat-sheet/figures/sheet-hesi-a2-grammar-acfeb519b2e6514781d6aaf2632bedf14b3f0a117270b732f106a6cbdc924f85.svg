@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="g-title g-desc" font-family="Arial, DejaVu Sans, sans-serif" font-size="14.1" fill="#302a2a">
+  <title id="g-title">HESI A2 Cheat Sheet — Grammar and Usage</title>
+  <desc id="g-desc">A portrait editing guide with parts of speech, independent and dependent clause patterns, subject–verb agreement, pronouns and tense, modifiers, possessives, and vocabulary confusables.</desc>
+  <style>
+    .g-k{font-size:12px;letter-spacing:1.5px;fill:#7e3e2c;font-weight:700}
+    .g-h{font-size:20px;font-weight:700;fill:#7e3e2c}
+    .g-b{font-weight:700}
+    .g-s{font-size:13.6px}
+    .g-rule{fill:none;stroke:#d5c5be;stroke-width:1}
+  </style>
+  <rect width="794" height="1123" fill="#fff"/>
+  <text x="36" y="38" class="g-k">HESI A2 / QUICK REVIEW + REFERENCE</text>
+  <text x="758" y="38" class="g-k" text-anchor="end">03 / 06</text>
+  <text x="36" y="85" font-size="43" class="g-b">Grammar &amp; Usage</text>
+  <text x="37" y="111" font-size="15.5">Find the main subject and verb. Make the smallest repair that preserves the meaning.</text>
+
+  <rect x="36" y="130" width="722" height="35" rx="5" fill="#f7eee8"/>
+  <g font-size="14.1" font-weight="700" fill="#7e3e2c" text-anchor="middle">
+    <text x="123" y="152">1  Clause boundaries</text><text x="304" y="152">2  Agreement</text>
+    <text x="489" y="152">3  Tense / modifiers</text><text x="670" y="152">4  Punctuation</text>
+  </g>
+  <path d="M209 147h12m-4-4 4 4-4 4M389 147h12m-4-4 4 4-4 4M575 147h12m-4-4 4 4-4 4" stroke="#7e3e2c" stroke-width="1.3" fill="none"/>
+  <text x="36" y="194" class="g-h">Sentence jobs</text>
+  <text x="308" y="194" class="g-h">Clause boundaries</text>
+  <path d="M296 179V427" class="g-rule"/>
+  <g>
+    <text x="36" y="218"><tspan class="g-b">Noun</tspan> names; <tspan class="g-b">pronoun</tspan> stands in.</text>
+    <text x="36" y="236"><tspan class="g-b">Verb</tspan> shows action or state: has arrived.</text>
+    <text x="36" y="254"><tspan class="g-b">Adjective</tspan> describes: a warm room.</text>
+    <text x="36" y="272"><tspan class="g-b">Adverb</tspan> modifies: spoke very quietly.</text>
+    <text x="36" y="290"><tspan class="g-b">Preposition</tspan> takes an object: by us.</text>
+    <text x="36" y="308"><tspan class="g-b">Conjunction</tspan> links: and, although.</text>
+    <text x="36" y="326"><tspan class="g-b">Interjection</tspan> expresses reaction: “Oh!”</text>
+    <text x="36" y="350" class="g-b">Maya gave Leo the report.</text>
+    <text x="36" y="369">Maya: subject. Leo: indirect object.</text>
+    <text x="36" y="387">The report: direct object (what she gave).</text>
+    <text x="36" y="407">“Maya is ready”: <tspan class="g-b">ready</tspan> is a subject</text>
+    <text x="36" y="425">complement after the linking verb <tspan font-style="italic">is</tspan>.</text>
+
+    <text x="308" y="218">An <tspan class="g-b">IC</tspan> stands alone; a <tspan class="g-b">DC</tspan> has a subject and verb but can’t stand alone.</text>
+    <text x="308" y="236">“Although we called” = DC; “during lunch” = phrase.</text>
+    <text x="308" y="254"><tspan class="g-b">Simple:</tspan> 1 IC.  <tspan class="g-b">Compound:</tspan> ≥2 ICs, no DC.</text>
+    <text x="308" y="272"><tspan class="g-b">Complex:</tspan> 1 IC + ≥1 DC.  <tspan class="g-b">Compound-complex:</tspan> ≥2 ICs + ≥1 DC.</text>
+  </g>
+  <rect x="308" y="284" width="450" height="55" rx="4" fill="#f7eee8"/>
+  <text x="319" y="305" font-size="15" class="g-b">IC, FANBOYS IC   ·   IC; IC   ·   IC; however, IC</text>
+  <text x="319" y="326">FANBOYS: for, and, nor, but, or, yet, so. A period also works.</text>
+  <text x="308" y="355">Comma alone = comma splice; no boundary = fused sentence.</text>
+  <text x="308" y="373">A lone DC is a fragment. Attach it to an IC.</text>
+  <text x="308" y="391">Introductory DC → comma: “When we finish, we’ll call.”</text>
+  <text x="308" y="409">Colon after a full clause: “Bring two items: a pen and a pad.”</text>
+  <text x="308" y="427">No comma merely because two verbs share a subject.</text>
+
+  <text x="36" y="456" class="g-h">Agreement, pronouns and verb time</text>
+  <rect x="36" y="466" width="722" height="23" rx="3" fill="#f7eee8"/>
+  <path d="M36 513H758M36 537H758M36 561H758M36 585H758M36 609H758M36 633H758M36 657H758M36 681H758M36 705H758M205 466V705M523 466V705" class="g-rule"/>
+  <g class="g-b" fill="#7e3e2c">
+    <text x="47" y="482">If you see…</text><text x="217" y="482">Model</text><text x="535" y="482">Check</text>
+  </g>
+  <g class="g-b">
+    <text x="47" y="506">Intervening phrases</text><text x="47" y="530">Each / there</text>
+    <text x="47" y="554">And / or / nor</text><text x="47" y="578">Group acting as one</text>
+    <text x="47" y="602">Subject / object case</text><text x="47" y="626">Who / whom</text>
+    <text x="47" y="650">Unclear pronoun</text><text x="47" y="674">Past perfect</text>
+    <text x="47" y="698">Present perfect</text>
+  </g>
+  <g>
+    <text x="217" y="506">The <tspan class="g-b">box</tspan> of labels, along with the forms, <tspan class="g-b">is</tspan> here.</text>
+    <text x="217" y="530">Each <tspan class="g-b">is</tspan> ready. There <tspan class="g-b">are</tspan> three copies.</text>
+    <text x="217" y="554">Pen and pad <tspan class="g-b">are</tspan>; neither Jo nor the aides <tspan class="g-b">are</tspan>.</text>
+    <text x="217" y="578">The committee <tspan class="g-b">has</tspan> voted.</text>
+    <text x="217" y="602">Sam and <tspan class="g-b">I</tspan> called. They called Sam and <tspan class="g-b">me</tspan>.</text>
+    <text x="217" y="626"><tspan class="g-b">Who</tspan> called? <tspan class="g-b">Whom</tspan> did we call?</text>
+    <text x="217" y="650">When Ana told Jo, <tspan class="g-b">Jo</tspan> was surprised.</text>
+    <text x="217" y="674">They <tspan class="g-b">had left</tspan> by the time we arrived.</text>
+    <text x="217" y="698">He <tspan class="g-b">has worked</tspan> here since May.</text>
+  </g>
+  <g class="g-s">
+    <text x="535" y="506">“Box,” not “labels” or “forms.”</text>
+    <text x="535" y="530">“Each” is singular; “copies” is plural.</text>
+    <text x="535" y="554">And: usually plural; or/nor: nearer.</text>
+    <text x="535" y="578">Collective noun as one unit (U.S.).</text>
+    <text x="535" y="602">Drop Sam; “between Sam and me.”</text>
+    <text x="535" y="626">she → who; her → whom</text>
+    <text x="535" y="650">Name Jo if “she” could be either.</text>
+    <text x="535" y="674">“Had left” marks the earlier past.</text>
+    <text x="535" y="698">Past action still relevant now.</text>
+  </g>
+  <text x="36" y="727" class="g-s"><tspan class="g-b">Singular they:</tspan> “Each applicant should make sure they have a copy.” Shift tense only when the time frame changes.</text>
+
+  <text x="36" y="761" class="g-h">Modifiers and mechanics</text>
+  <text x="406" y="761" class="g-h">Word choice desk</text>
+  <path d="M394 746V1038M36 1050H758" class="g-rule"/>
+  <g>
+    <text x="36" y="785"><tspan class="g-b">Essential:</tspan> “Bikes that need repair are tagged.”</text>
+    <text x="36" y="803"><tspan class="g-b">Extra:</tspan> “The east entrance, which we painted, is open.”</text>
+    <text x="36" y="823" class="g-b">Dangling modifier: name the doer.</text>
+    <text x="36" y="841">“After checking the list, Mina noticed the error.”</text>
+    <text x="36" y="861"><tspan class="g-b">Only:</tspan> Put it next to what it limits.</text>
+    <text x="36" y="879">“The aide copied <tspan class="g-b">only three pages</tspan>.”</text>
+    <text x="36" y="899"><tspan class="g-b">Parallel:</tspan> filing, greeting, and answering;</text>
+    <text x="36" y="917">both <tspan class="g-b">in</tspan> anatomy and <tspan class="g-b">in</tspan> chemistry.</text>
+    <text x="36" y="937"><tspan class="g-b">Compare like with like:</tspan> Mia’s schedule vs. Andre’s.</text>
+    <text x="36" y="955"><tspan class="g-b">One negative:</tspan> didn’t find any / found no errors.</text>
+    <text x="36" y="975"><tspan class="g-b">Ownership:</tspan> student’s file; students’ files;</text>
+    <text x="36" y="993">children’s books. <tspan class="g-b">It’s</tspan> = it is/has; <tspan class="g-b">its</tspan> = possessive.</text>
+    <text x="36" y="1013"><tspan class="g-b">Linking verb:</tspan> “The room feels quiet” (adjective).</text>
+    <text x="36" y="1031"><tspan class="g-b">Action:</tspan> “They entered quietly” (adverb).</text>
+  </g>
+  <g>
+    <text x="406" y="785"><tspan class="g-b">Lie</tspan> (recline): lie–lay–lain. <tspan class="g-b">Lay</tspan> (place): lay–laid–laid.</text>
+    <text x="406" y="804"><tspan class="g-b">Fewer</tspan> boxes; <tspan class="g-b">less</tspan> paper; less than an hour.</text>
+    <text x="406" y="823"><tspan class="g-b">Than</tspan> compares; <tspan class="g-b">then</tspan> marks time or sequence.</text>
+    <text x="406" y="842"><tspan class="g-b">Affect</tspan> usually means influence; <tspan class="g-b">effect</tspan> is usually a result.</text>
+    <text x="406" y="861">“Effect a change” = bring it about.</text>
+    <text x="406" y="880"><tspan class="g-b">Accept</tspan> receive; <tspan class="g-b">except</tspan> exclude or other than.</text>
+    <text x="406" y="899"><tspan class="g-b">Complement</tspan> completes; <tspan class="g-b">compliment</tspan> praises.</text>
+    <text x="406" y="918"><tspan class="g-b">Principal</tspan> main or leader; <tspan class="g-b">principle</tspan> fundamental rule.</text>
+    <text x="406" y="937"><tspan class="g-b">Precede</tspan> comes before; <tspan class="g-b">proceed</tspan> goes forward.</text>
+    <text x="406" y="956"><tspan class="g-b">Discreet</tspan> tactful; <tspan class="g-b">discrete</tspan> distinct.</text>
+    <text x="406" y="975"><tspan class="g-b">Elicit</tspan> draws out; <tspan class="g-b">illicit</tspan> is unlawful.</text>
+    <text x="406" y="994"><tspan class="g-b">Assure</tspan> a person; <tspan class="g-b">ensure</tspan> a result; <tspan class="g-b">insure</tspan> against loss.</text>
+    <text x="406" y="1013"><tspan class="g-b">Mitigate</tspan> lessens; <tspan class="g-b">exacerbate</tspan> worsens.</text>
+    <text x="406" y="1032"><tspan class="g-b">Corroborate</tspan> supports; <tspan class="g-b">contradict</tspan> conflicts.</text>
+  </g>
+  <text x="36" y="1071" class="g-s"><tspan class="g-b">Program check:</tspan> Confirm required modules, module or composite minimums, retake rules, and timing with your school.</text>
+  <text x="36" y="1090" class="g-s"><tspan class="g-b">Study cycle:</tspan> Diagnose → repair → retrieve → rehearse under your route’s rules. Track accuracy by required module.</text>
+<text x="758" y="1110" font-size="9.5" text-anchor="end" fill="#52636a">Path to Scrubs · PathToScrubs.com · Study reference</text>
+</svg>

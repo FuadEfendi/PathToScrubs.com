@@ -1,0 +1,461 @@
+[
+  {
+    "questionText": "A roll holds 9 yards of ribbon. A volunteer cuts off one piece measuring \\(2\\frac{5}{8}\\) yards for a display.\n\nWhat is the exact length, in yards, of the ribbon left on the roll? Select one answer.",
+    "answers": [
+      {
+        "text": "\\(6\\frac{5}{8}\\) yards",
+        "isCorrect": false,
+        "explanation": "The \\(5/8\\) yard is the fraction cut from the regrouped yard, leaving \\(3/8\\) yard."
+      },
+      {
+        "text": "\\(7\\frac{3}{8}\\) yards",
+        "isCorrect": false,
+        "explanation": "After the 2 whole yards are removed, one of the 7 remaining yards must be regrouped, leaving 6 whole yards and \\(3/8\\) yard."
+      },
+      {
+        "text": "\\(6\\frac{3}{8}\\) yards",
+        "isCorrect": true,
+        "explanation": "Regrouping 9 yards as 8 whole yards and \\(8/8\\) yard allows you to subtract 2 whole yards and 5 eighths."
+      },
+      {
+        "text": "\\(7\\frac{5}{8}\\) yards",
+        "isCorrect": false,
+        "explanation": "After subtracting 2 whole yards, the cut removes another \\(5/8\\) yard from the 7 yards, so the remainder must be less than 7 yards."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "To subtract a mixed number from a whole number, regroup one whole using the denominator of the fraction. Here, 9 yards is 8 whole yards plus \\(8/8\\) yard. Subtract the whole yards and the eighths separately:\n\n\\[ (8-2)+\\left(\\frac{8}{8}-\\frac{5}{8}\\right)=6\\frac{3}{8} \\]\n\nThe result is the length still on the roll: 6 whole yards and 3 eighths of a yard.",
+      "relatedTerms": [
+        "Fraction subtraction",
+        "Regrouping",
+        "Mixed numbers",
+        "Equivalent fractions"
+      ]
+    },
+    "id": "elsevier_hesi-a2_t1_s2_lo6_APPLY-MCQ-P",
+    "customId": "t1_s2_lo6_APPLY-MCQ-P",
+    "version": "2026-12-06-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "elsevier",
+    "examId": "hesi-a2",
+    "topicId": "t1",
+    "sectionId": "s2",
+    "loId": "lo6",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 607877151
+  },
+  {
+    "questionText": "Two machines pack supply kits for a school open house. Their trial runs produced these results:\n\n- Cedar: 96 kits in 1 hour 20 minutes.\n- Birch: 91 kits in 70 minutes.\n\nWhich statement gives the exact difference between the machines' average completion rates in kits per hour? Select one.",
+    "answers": [
+      {
+        "text": "Cedar packs 5 more kits per hour than Birch.",
+        "isCorrect": false,
+        "explanation": "The difference of 5 comes from subtracting the kit counts for the two runs without accounting for their different lengths."
+      },
+      {
+        "text": "Birch packs 14 more kits per hour than Cedar.",
+        "isCorrect": false,
+        "explanation": "This difference comes from reducing Cedar's output by one-third, but the 20 minutes beyond an hour are one-fourth of its 80-minute run."
+      },
+      {
+        "text": "Birch packs 6 more kits per hour than Cedar.",
+        "isCorrect": true,
+        "explanation": "Birch averages 78 kits per hour and Cedar averages 72 kits per hour, so Birch's rate is 6 kits per hour higher."
+      },
+      {
+        "text": "Cedar packs 2 more kits per hour than Birch.",
+        "isCorrect": false,
+        "explanation": "This difference comes from dividing Cedar's count by 1.20 hours, even though 20 minutes is one-third of an hour, not two-tenths."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "Compare the machines over the same amount of time. Cedar's run lasted 80 minutes, and Birch's lasted 70 minutes. Scale each count to a 60-minute interval:\n\n- Cedar: \\(96\\text{ kits} \\times \\frac{60\\text{ min}}{80\\text{ min}} = 72\\text{ kits}\\) in one hour.\n- Birch: \\(91\\text{ kits} \\times \\frac{60\\text{ min}}{70\\text{ min}} = 78\\text{ kits}\\) in one hour.\n\nBirch's average rate is 6 kits per hour higher. Cedar finished more kits during its trial because it had more time, not because it packed faster.",
+      "relatedTerms": [
+        "Unit rate",
+        "Time conversion",
+        "Proportional scaling"
+      ]
+    },
+    "id": "elsevier_hesi-a2_t1_s4_lo6_APPLY-MCQ-P",
+    "customId": "t1_s4_lo6_APPLY-MCQ-P",
+    "version": "2026-12-06-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "elsevier",
+    "examId": "hesi-a2",
+    "topicId": "t1",
+    "sectionId": "s4",
+    "loId": "lo6",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 1565357151
+  },
+  {
+    "questionText": "**Saturday health fair notice**\n\nThe handwashing demonstration in the teaching kitchen will begin at 11:00 a.m. instead of 10:00 a.m. As planned, visitors will start by practicing at the kitchen sinks.\n\nThe front doors will reopen at 11:00 a.m. after a floor repair. Please use the courtyard entrance, which opens when the fair begins at 9:30 a.m. The teaching kitchen's water will be shut off from 9:45 to 10:45 a.m. while a valve is replaced.\n\nAnother box of demonstration guides is due at 10:45 a.m. There are already enough copies for the morning session. The nutrition educator will arrive at 10:30 a.m. to run the food-label booth next door.\n\nWhich detail from the notice explains why the handwashing demonstration will start later?",
+    "answers": [
+      {
+        "text": "The front doors will remain closed until 11:00 a.m.",
+        "isCorrect": false,
+        "explanation": "The courtyard entrance opens at 9:30 a.m., so visitors can enter before the original start time."
+      },
+      {
+        "text": "The next box of demonstration guides is due at 10:45 a.m.",
+        "isCorrect": false,
+        "explanation": "Enough guides are already available for the morning session, so the delivery does not determine when the demonstration can start."
+      },
+      {
+        "text": "The teaching kitchen's water will be shut off until 10:45 a.m.",
+        "isCorrect": true,
+        "explanation": "The first activity requires working sinks, and the water will be off at the original 10:00 a.m. start time."
+      },
+      {
+        "text": "The nutrition educator will arrive at 10:30 a.m.",
+        "isCorrect": false,
+        "explanation": "The nutrition educator is coming to run the food-label booth, not the handwashing demonstration."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "To find the reason for a schedule change, look for the detail that prevents the event from going ahead as originally planned. Here, visitors are supposed to begin by practicing at the kitchen sinks, and the water shutoff includes the original 10:00 a.m. start. The new start time falls after water service is scheduled to resume. A nearby detail can mention the same time without explaining the change.",
+      "relatedTerms": [
+        "Cause and effect",
+        "Supporting details",
+        "Event sequence"
+      ]
+    },
+    "id": "elsevier_hesi-a2_t2_s2_lo6_APPLY-MCQ-P",
+    "customId": "t2_s2_lo6_APPLY-MCQ-P",
+    "version": "2026-12-06-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "elsevier",
+    "examId": "hesi-a2",
+    "topicId": "t2",
+    "sectionId": "s2",
+    "loId": "lo6",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 1131968645
+  },
+  {
+    "questionText": "Read the following community proposal.\n\nThe community center opens its gym for indoor walking on weekday mornings. Sign-in sheets show that the morning sessions draw regular visitors, but several residents told the recreation board they leave for work before the gym opens. Youth programs use the gym most afternoons. On Tuesdays, the gym sits empty after 6 p.m., even though the front desk remains staffed until 8 p.m.\n\nAdding a walking hour each Tuesday evening would give more residents a place to walk indoors without displacing another program or extending the center's hours. A six-week trial would let the board use the existing sign-in sheets to see whether enough people come to justify keeping the evening session.\n\nWhich statement best describes the author's main purpose?",
+    "answers": [
+      {
+        "text": "To explain to the board why some residents cannot attend the morning sessions.",
+        "isCorrect": false,
+        "explanation": "The conflict with work schedules explains the need for a change, but reporting that barrier is not the author's main goal."
+      },
+      {
+        "text": "To urge the board to keep the morning walking sessions on the schedule.",
+        "isCorrect": false,
+        "explanation": "Regular morning attendance provides context, but the author is proposing an additional session rather than making a case for retaining the morning sessions."
+      },
+      {
+        "text": "To persuade the board to try a weekly evening walking session.",
+        "isCorrect": true,
+        "explanation": "The author points to an unused time slot and proposes a six-week trial, giving the board a specific action to take."
+      },
+      {
+        "text": "To reassure the board that evening walking would fit around existing gym programs.",
+        "isCorrect": false,
+        "explanation": "Showing that evening walking would fit the schedule is one reason to approve the trial, not the author's main purpose."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "To identify a persuasive purpose, ask what the author wants the reader to do after considering the evidence. Here, the residents' work schedules establish a need for another walking time. The vacant Tuesday slot and the already staffed front desk show that adding a session is practical. The six-week trial turns those reasons into a specific proposal: add an evening walking hour and use attendance to decide whether to keep it. The author wants the recreation board to try the change, not simply to understand how the gym is currently used.",
+      "relatedTerms": [
+        "Author's purpose",
+        "Persuasive writing",
+        "Supporting evidence"
+      ]
+    },
+    "id": "elsevier_hesi-a2_t2_s4_lo6_APPLY-MCQ-P",
+    "customId": "t2_s4_lo6_APPLY-MCQ-P",
+    "version": "2026-12-06-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "elsevier",
+    "examId": "hesi-a2",
+    "topicId": "t2",
+    "sectionId": "s4",
+    "loId": "lo6",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 2074137793
+  },
+  {
+    "questionText": "A patient education handout explains a lab result:\n\nAfter examining a tissue sample from a lump, the lab described the growth as benign. The cells showed none of the changes the lab uses to identify cancer. The clinician plans to check the lump's size again because it could still grow and press on nearby tissue.\n\nWhat does **benign** mean as used in this handout?",
+    "answers": [
+      {
+        "text": "The growth has stayed the same size over time.",
+        "isCorrect": false,
+        "explanation": "The lab's description is based on the tissue sample, not on measurements showing that the lump has stayed the same size."
+      },
+      {
+        "text": "The growth contains cancer cells that have not spread.",
+        "isCorrect": false,
+        "explanation": "The lab found no features of cancer in the sample; it did not identify a cancer that was confined to the lump."
+      },
+      {
+        "text": "The growth is made up of cells that are not cancerous.",
+        "isCorrect": true,
+        "explanation": "The handout uses the term to describe what the lab found in the tissue, not what will happen to the lump over time."
+      },
+      {
+        "text": "The growth is not causing discomfort at present.",
+        "isCorrect": false,
+        "explanation": "The tissue finding does not tell whether the lump is currently causing discomfort."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "In a tissue report, *benign* means noncancerous. The clue is that the sampled cells did not show the changes the lab uses to identify cancer. The term does not mean the growth will stay the same size or never cause symptoms. In this case, the clinician plans to recheck the lump because even a noncancerous growth can enlarge and press on nearby tissue.",
+      "relatedTerms": [
+        "Benign growth",
+        "Malignant growth",
+        "Follow-up monitoring"
+      ]
+    },
+    "id": "elsevier_hesi-a2_t3_s2_lo3_APPLY-MCQ-P",
+    "customId": "t3_s2_lo3_APPLY-MCQ-P",
+    "version": "2026-12-06-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "elsevier",
+    "examId": "hesi-a2",
+    "topicId": "t3",
+    "sectionId": "s2",
+    "loId": "lo3",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 1142083739
+  },
+  {
+    "questionText": "A cross-section of the upper arm shows the two layers of the skin: the outer epidermis and the inner dermis. A band of fatty tissue between the dermis and the muscle is labeled *subcutaneous tissue*. The fatty band is thicker than both skin layers combined.\n\nWhat does *subcutaneous* indicate about the labeled tissue?",
+    "answers": [
+      {
+        "text": "It lies within the deepest layer of the skin.",
+        "isCorrect": false,
+        "explanation": "The fatty band is separate from the dermis, which is the deepest layer of the skin."
+      },
+      {
+        "text": "It is thinner than the two skin layers combined.",
+        "isCorrect": false,
+        "explanation": "The fatty band is thicker than both skin layers combined, so a smaller thickness does not explain the label."
+      },
+      {
+        "text": "It lies just beneath the two skin layers.",
+        "isCorrect": true,
+        "explanation": "The band lies on the muscle side of the dermis, placing it beneath both layers of the skin."
+      },
+      {
+        "text": "It lies on the outer surface of the skin.",
+        "isCorrect": false,
+        "explanation": "The outer surface is on the epidermis side, while the fatty band lies on the other side of the skin."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "*Cutaneous* means “related to the skin,” and the prefix *sub-* means “beneath” in this context. The fatty band is labeled *subcutaneous* because it lies below the dermis, the inner layer of the skin. The word tells you where the tissue is, not how thick it is.",
+      "relatedTerms": [
+        "Prefix sub-",
+        "Cutaneous",
+        "Dermis",
+        "Subcutaneous tissue"
+      ]
+    },
+    "id": "elsevier_hesi-a2_t3_s3_lo3_APPLY-MCQ-P",
+    "customId": "t3_s3_lo3_APPLY-MCQ-P",
+    "version": "2026-12-06-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "elsevier",
+    "examId": "hesi-a2",
+    "topicId": "t3",
+    "sectionId": "s3",
+    "loId": "lo3",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 1188678579
+  },
+  {
+    "questionText": "Read this draft for a school newsletter:\n\n> The instructor gave a thank-you note to the student ___ the lab assistant said had restocked the supply cart.\n> The student ___ the class elected as its lab representative then gave a short report.\n\nIn formal written English, which pair of pronouns fills the blanks in order?",
+    "answers": [
+      {
+        "text": "whom, who",
+        "isCorrect": false,
+        "explanation": "This pair reverses the cases: the first blank is the subject of *had restocked*, and the second is the direct object of *elected*."
+      },
+      {
+        "text": "who, who",
+        "isCorrect": false,
+        "explanation": "The first *who* is correct, but the second blank needs *whom* because the class elected the student."
+      },
+      {
+        "text": "who, whom",
+        "isCorrect": true,
+        "explanation": "*Who* identifies the student who did the restocking, and *whom* identifies the student the class elected."
+      },
+      {
+        "text": "whom, whom",
+        "isCorrect": false,
+        "explanation": "The second *whom* is correct, but the first blank needs *who* because the student did the restocking."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "Choose *who* for a subject and *whom* for an object. To decide, look at what the pronoun does inside its relative clause, not what the noun before it does in the main clause.\n\nIn the first sentence, the lab assistant did the saying, but the student did the restocking. The pronoun is the subject of *had restocked*, so use *who*. The earlier preposition *to* goes with *the student* and does not determine the pronoun's case. In the second sentence, the class did the electing. The pronoun refers to the person the class elected, so it is the direct object of *elected* and takes the form *whom*.",
+      "relatedTerms": [
+        "Relative pronouns",
+        "Pronoun case",
+        "Clause subject",
+        "Direct object"
+      ]
+    },
+    "id": "elsevier_hesi-a2_t4_s4_lo6_APPLY-MCQ-P",
+    "customId": "t4_s4_lo6_APPLY-MCQ-P",
+    "version": "2026-12-06-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "elsevier",
+    "examId": "hesi-a2",
+    "topicId": "t4",
+    "sectionId": "s4",
+    "loId": "lo6",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 1599063928
+  },
+  {
+    "questionText": "A classroom model uses a membrane to separate two chambers of fixed volume. Each chamber contains two small dissolved tracers, P and Q. The solutions are well mixed, and any movement across the membrane occurs by passive diffusion.\n\n- **Membrane model:** P can cross whether the gate is open or closed. Q can cross only when the gate is open.\n- **Starting concentrations:** P is more concentrated in the left chamber. Q is more concentrated in the right chamber.\n- **Procedure:** The gate stays closed until P has the same concentration in both chambers. The gate is then opened.\n\nWhich pattern of net movement occurs just after the gate opens?",
+    "answers": [
+      {
+        "text": "P: net movement to the right; Q: no net movement.",
+        "isCorrect": false,
+        "explanation": "This pattern describes the start of the experiment, when P still had a concentration difference and the closed gate blocked Q."
+      },
+      {
+        "text": "P: no net movement; Q: no net movement.",
+        "isCorrect": false,
+        "explanation": "Q still has a concentration difference because it could not cross while the gate was closed."
+      },
+      {
+        "text": "P: no net movement; Q: net movement to the left.",
+        "isCorrect": true,
+        "explanation": "P is already at equal concentrations, while Q can now diffuse from the more concentrated right chamber to the left chamber."
+      },
+      {
+        "text": "P: net movement to the right; Q: net movement to the left.",
+        "isCorrect": false,
+        "explanation": "Opening the gate allows Q to diffuse leftward, but it does not restore the concentration difference that drove P rightward."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "Selective permeability means a membrane allows some substances to cross while blocking others under the same conditions. Both tracers are small, but only P can cross while the gate is closed. By the time the gate opens, P has reached equilibrium: it still crosses in both directions, but at equal rates, so there is no net movement. Q could not cross earlier and is still more concentrated in the right chamber. Once the gate opens, more Q crosses from right to left than from left to right.",
+      "relatedTerms": [
+        "Selective permeability",
+        "Passive diffusion",
+        "Concentration gradient",
+        "Dynamic equilibrium"
+      ]
+    },
+    "id": "elsevier_hesi-a2_t5_s2_lo3_APPLY-MCQ-P",
+    "customId": "t5_s2_lo3_APPLY-MCQ-P",
+    "version": "2026-12-06-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "elsevier",
+    "examId": "hesi-a2",
+    "topicId": "t5",
+    "sectionId": "s2",
+    "loId": "lo3",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 2115484043
+  },
+  {
+    "questionText": "A teacher heats two small samples in separate containers. In both trials, vapor from the container condenses on a cool surface, forming clear droplets that test as water.\n\n- **Sample P:** The container starts with liquid water. The liquid left after heating still tests as water.\n- **Sample Q:** The container starts with a dry, white powder identified as sodium bicarbonate (baking soda). The powder left after heating is still white, but it tests as sodium carbonate.\n\nHow should the change in each starting material during heating be classified?",
+    "answers": [
+      {
+        "text": "Sample P underwent a physical change, and sample Q underwent a physical change.",
+        "isCorrect": false,
+        "explanation": "The white powder in sample Q did not merely lose water; it changed from sodium bicarbonate to sodium carbonate."
+      },
+      {
+        "text": "Sample P underwent a chemical change, and sample Q underwent a physical change.",
+        "isCorrect": false,
+        "explanation": "Sample P changed state without changing identity, while sample Q formed a different solid despite keeping the same color."
+      },
+      {
+        "text": "Sample P underwent a physical change, and sample Q underwent a chemical change.",
+        "isCorrect": true,
+        "explanation": "The water in sample P retained its chemical identity, while sample Q formed a new substance, sodium carbonate."
+      },
+      {
+        "text": "Sample P underwent a chemical change, and sample Q underwent a chemical change.",
+        "isCorrect": false,
+        "explanation": "The appearance of vapor in sample P does not indicate a reaction because the vapor is water, the same substance that was heated."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "A physical change alters a substance's form or state without changing its chemical identity. A chemical change produces at least one new substance. In sample P, some liquid water becomes water vapor, so the change is physical. In sample Q, heating produces sodium carbonate, a different substance from sodium bicarbonate, so the change is chemical.\n\nCondensation on the cool surface is a physical change in both trials. The matching droplets do not mean the starting materials changed in the same way, just as the unchanged color of the white powder does not mean its composition stayed the same.",
+      "relatedTerms": [
+        "Physical change",
+        "Chemical change",
+        "Phase change",
+        "Thermal decomposition"
+      ]
+    },
+    "id": "elsevier_hesi-a2_t6_s1_lo2_APPLY-MCQ-P",
+    "customId": "t6_s1_lo2_APPLY-MCQ-P",
+    "version": "2026-12-06-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "elsevier",
+    "examId": "hesi-a2",
+    "topicId": "t6",
+    "sectionId": "s1",
+    "loId": "lo2",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 1374613576
+  },
+  {
+    "questionText": "The diagram shows blood pressures at one instant along the normal route from the left atrium through the left ventricle to the aorta. Both valves function normally. In this model, each valve opens or closes in response to the pressure difference across it.\n\n![The mitral valve connects the left atrium at 9 mmHg to the left ventricle at 5 mmHg. The aortic valve connects the left ventricle to the aorta at 80 mmHg.](diagram://puml_c0c5393689b1605413bfbe9c)\n\nWhich valve is held closed at this instant, and which pressure-driven flow does its closure prevent?",
+    "answers": [
+      {
+        "text": "The mitral valve is closed, preventing flow from the left ventricle to the left atrium.",
+        "isCorrect": false,
+        "explanation": "Left atrial pressure exceeds left ventricular pressure, so the mitral valve is pushed open rather than held closed."
+      },
+      {
+        "text": "The aortic valve is closed, preventing flow from the left ventricle to the aorta.",
+        "isCorrect": false,
+        "explanation": "Aortic pressure exceeds ventricular pressure, so the pressure difference favors flow toward the ventricle, not toward the aorta."
+      },
+      {
+        "text": "The aortic valve is closed, preventing flow from the aorta to the left ventricle.",
+        "isCorrect": true,
+        "explanation": "The higher pressure in the aorta holds the aortic valve shut, blocking backflow into the left ventricle."
+      },
+      {
+        "text": "The mitral valve is closed, preventing flow from the left atrium to the left ventricle.",
+        "isCorrect": false,
+        "explanation": "The pressure difference across the mitral valve favors forward flow, so blood can move from the left atrium into the left ventricle."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "Heart valves act as passive one-way gates. To determine whether a valve is open, compare the pressures on its two sides. The aorta is at 80 mmHg and the left ventricle is at 5 mmHg. That pressure difference would drive blood from the aorta back into the ventricle, but it also presses the aortic valve shut and prevents that backflow. Across the mitral valve, pressure is higher in the left atrium (9 mmHg) than in the left ventricle (5 mmHg). That difference opens the mitral valve and drives blood into the ventricle. The valves do not pump blood.",
+      "relatedTerms": [
+        "Pressure gradient",
+        "Aortic valve",
+        "Mitral valve"
+      ]
+    },
+    "id": "elsevier_hesi-a2_t7_s2_lo8_APPLY-MCQ-P",
+    "customId": "t7_s2_lo8_APPLY-MCQ-P",
+    "version": "2026-12-06-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "elsevier",
+    "examId": "hesi-a2",
+    "topicId": "t7",
+    "sectionId": "s2",
+    "loId": "lo8",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 884716254,
+    "diagrams": [
+      {
+        "id": "puml_c0c5393689b1605413bfbe9c",
+        "renderer": "plantuml",
+        "format": "svg",
+        "contentType": "image/svg+xml",
+        "sourceHash": "c0c5393689b1605413bfbe9ca8b9661d7a204ea3bb9e0098bd68a5816f0bcd72",
+        "rendererVersion": "1.2026.8",
+        "storagePath": "question-diagrams/v1/plantuml/puml_c0c5393689b1605413bfbe9c.svg",
+        "alt": "The mitral valve connects the left atrium at 9 mmHg to the left ventricle at 5 mmHg. The aortic valve connects the left ventricle to the aorta at 80 mmHg.",
+        "background": "#FFFFFF",
+        "storageBucket": "tokenizer-mastery-scrubs.firebasestorage.app"
+      }
+    ]
+  }
+]

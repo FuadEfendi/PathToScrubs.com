@@ -3,7 +3,7 @@ title: HESI A2 Exam Experience
 description: Understand the HESI A2 testing routes, the current HESI NG student process and the conditions to verify with your program.
 exam_id: hesi-a2
 weight: 60
-draft: true
+draft: false
 ---
 
 ## Confirm the route assigned to you
@@ -28,6 +28,6 @@ Public candidate accounts can suggest useful practice priorities, such as ratios
 
 ## Keep each program’s policy with its own intake
 
-Cizik’s applicable Pacesetter HESI route and Baylor’s listed route use different module requirements. Some programs may require an additional Critical Thinking assessment. The planned Path to Scrubs academic bank covers seven academic modules; its initial questions use single-answer selected responses. It does not represent the separate Critical Thinking assessment or every response control in an official administration.
+Cizik’s applicable Pacesetter HESI route and Baylor’s listed route use different module requirements. Some programs may require an additional Critical Thinking assessment. The Path to Scrubs academic bank covers seven academic modules with 300 four-option, single-answer questions. It does not represent the separate Critical Thinking assessment or every response control in an official administration.
 
 [Collect your program’s requirements](/getting-started/) · [Plan your study sessions](../study-plan/)

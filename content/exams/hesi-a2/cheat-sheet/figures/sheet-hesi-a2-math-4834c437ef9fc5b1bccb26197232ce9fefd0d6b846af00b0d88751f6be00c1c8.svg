@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="m-title m-desc" font-family="Arial, DejaVu Sans, sans-serif" font-size="14.3" fill="#182c3d">
+  <title id="m-title">HESI A2 Cheat Sheet — Basic Math Skills</title>
+  <desc id="m-desc">A portrait quick review of arithmetic, fractions, proportions, percents, and rates, followed by a lookup grid and a unit conversion desk.</desc>
+  <style>
+    .m-k{font-size:12px;font-weight:700;letter-spacing:1.6px;fill:#234e84}
+    .m-h{font-size:20px;font-weight:700;fill:#234e84}
+    .m-b{font-weight:700}
+    .m-s{font-size:13.5px}
+    .m-rule{stroke:#becddd;stroke-width:1;fill:none}
+  </style>
+  <rect width="794" height="1123" fill="#fff"/>
+  <path d="M36 33h34" stroke="#234e84" stroke-width="5"/>
+  <text x="82" y="38" class="m-k">HESI A2 / QUICK REVIEW + REFERENCE</text>
+  <text x="758" y="38" class="m-k" text-anchor="end">01 / 06</text>
+  <text x="36" y="85" font-size="43" font-weight="700">Basic Math Skills</text>
+  <text x="37" y="111" font-size="15.5">Name the requested unit and base. Estimate first; keep precision until the final answer.</text>
+
+  <text x="36" y="149" class="m-h">Arithmetic and fractions</text>
+  <rect x="36" y="160" width="722" height="26" rx="3" fill="#e8f0fa"/>
+  <path d="M36 214H758M36 242H758M36 270H758M36 298H758M36 326H758M36 354H758M36 382H758M36 410H758M196 160V410M463 160V410" class="m-rule"/>
+  <g class="m-b" fill="#234e84">
+    <text x="48" y="178">Task</text><text x="208" y="178">Decision rule</text><text x="475" y="178">Example</text>
+  </g>
+  <g class="m-b">
+    <text x="48" y="205">Order of operations</text>
+    <text x="48" y="233">Decimal + or −</text>
+    <text x="48" y="261">Decimal ×</text>
+    <text x="48" y="289">Decimal ÷</text>
+    <text x="48" y="317">Round</text>
+    <text x="48" y="345">Fractions + or −</text>
+    <text x="48" y="373">Fractions × or ÷</text>
+    <text x="48" y="401">Mixed numbers</text>
+  </g>
+  <g>
+    <text x="208" y="205">Groups, powers, ×/÷ L→R, +/− L→R.</text>
+    <text x="208" y="233">Align points; pad with trailing zeros.</text>
+    <text x="208" y="261">Multiply as integers; restore all places.</text>
+    <text x="208" y="289">Shift both points until divisor is whole.</text>
+    <text x="208" y="317">The next digit decides; round last.</text>
+    <text x="208" y="345">Common denominator; operate on tops.</text>
+    <text x="208" y="373">Multiply across; for ÷ flip second only.</text>
+    <text x="208" y="401">Convert to improper before × or ÷.</text>
+    <text x="475" y="205">18 ÷ 3 × 2 = 12 (not 3)</text>
+    <text x="475" y="233">6.02 − 1.78 = 4.24; 0.70 &gt; 0.68</text>
+    <text x="475" y="261">1.2 × 0.35 = 0.420 = 0.42</text>
+    <text x="475" y="289">4.5 ÷ 0.15 = 450 ÷ 15 = 30</text>
+    <text x="475" y="317">2.746 → 2.75 to the hundredth</text>
+    <text x="475" y="345">5/6 − 1/4 = 10/12 − 3/12 = 7/12</text>
+    <text x="475" y="373">5/6 ÷ 10/9 = (5/6)(9/10) = 3/4</text>
+    <text x="475" y="401">2¾ = (2 × 4 + 3)/4 = 11/4</text>
+  </g>
+  <rect x="36" y="417" width="722" height="41" rx="4" fill="#f0f5fb"/>
+  <text x="48" y="434"><tspan class="m-b">Compare fractions:</tspan> use common denominators, decimals, or cross-products (positive denominators).</text>
+  <text x="48" y="452"><tspan class="m-b">Remainders:</tspan> 23 folders at 5 per box → 5 boxes to hold them all, but only 4 full boxes.</text>
+
+  <text x="36" y="484" class="m-h">Percents: find the base</text>
+  <text x="405" y="484" class="m-h">Ratios, rates and averages</text>
+  <rect x="36" y="495" width="351" height="180" rx="5" fill="#eaf2fb"/>
+  <path d="M396 496V675" class="m-rule"/>
+  <text x="49" y="515"><tspan class="m-b">P</tspan> part  ·  <tspan class="m-b">B</tspan> whole/base  ·  <tspan class="m-b">p</tspan> decimal rate</text>
+  <text x="49" y="539" font-size="18" font-weight="700">P = pB  ·  B = P/p  ·  p = P/B</text>
+  <text x="49" y="562" class="m-b">Percent change = [(new − old)/old] × 100%</text>
+  <text x="49" y="583" class="m-b">new = old(1 + r)  ·  old = new/(1 + r)</text>
+  <text x="49" y="602" class="m-s">r is signed; percent change is undefined if old = 0.</text>
+  <text x="49" y="623">15% off leaves 68: 68 ÷ 0.85 = <tspan class="m-b">80</tspan>.</text>
+  <text x="49" y="644">20% down, then 20% up: 0.80 × 1.20 = 0.96.</text>
+  <text x="49" y="664">40% → 50%: +10 points or +25% relative.</text>
+
+  <text x="405" y="515">Blue : green = 3 : 5 → blue is 3/8 of the total.</text>
+  <text x="405" y="539"><tspan class="m-b">a/b = c/d ⇒ ad = bc</tspan> (same order; b,d ≠ 0).</text>
+  <text x="405" y="562">Unit rate = total ÷ number of units.</text>
+  <text x="405" y="583">4 notebooks for $6 → 7 × $1.50 = $10.50.</text>
+  <text x="405" y="604">Amount = rate × time (constant rate).</text>
+  <text x="405" y="624">Fixed fee? Add it once; not directly proportional.</text>
+  <text x="405" y="644">Mean = sum ÷ count (equal weights).</text>
+  <text x="405" y="664">Unequal practice sets: total correct ÷ total tries.</text>
+
+  <text x="36" y="702" class="m-h">Fraction equivalents</text>
+  <text x="758" y="701" text-anchor="end" class="m-s">n/d = n ÷ d  ·  decimal × 100% = percent</text>
+  <rect x="36" y="713" width="722" height="80" rx="4" fill="#f3f6fa"/>
+  <path d="M36 753H758M156 713V793M277 713V793M397 713V793M517 713V793M637 713V793" class="m-rule"/>
+  <g text-anchor="middle">
+    <g class="m-b" fill="#234e84">
+      <text x="96" y="729">1/10</text><text x="216" y="729">1/5</text><text x="337" y="729">1/4</text>
+      <text x="457" y="729">1/3</text><text x="577" y="729">1/2</text><text x="697" y="729">3/4</text>
+      <text x="96" y="769">1/8</text><text x="216" y="769">3/8</text><text x="337" y="769">5/8</text>
+      <text x="457" y="769">7/8</text><text x="577" y="769">2/3</text><text x="697" y="769">4/5</text>
+    </g>
+    <text x="96" y="746">0.1 · 10%</text><text x="216" y="746">0.2 · 20%</text><text x="337" y="746">0.25 · 25%</text>
+    <text x="457" y="746">0.333… · 33⅓%</text><text x="577" y="746">0.5 · 50%</text><text x="697" y="746">0.75 · 75%</text>
+    <text x="96" y="786">0.125 · 12.5%</text><text x="216" y="786">0.375 · 37.5%</text><text x="337" y="786">0.625 · 62.5%</text>
+    <text x="457" y="786">0.875 · 87.5%</text><text x="577" y="786">0.666… · 66⅔%</text><text x="697" y="786">0.8 · 80%</text>
+  </g>
+
+  <text x="36" y="820" class="m-h">Unit desk</text>
+  <text x="758" y="819" class="m-s" text-anchor="end">Use the conversion factor supplied in the question.</text>
+  <rect x="36" y="831" width="722" height="45" rx="5" fill="#e8f0fa"/>
+  <text x="49" y="851" font-size="16.8" class="m-b">2.5 pt × (2 cups / 1 pt) × (8 fl oz / 1 cup) = 40 fl oz</text>
+  <text x="49" y="869">Cancel pt and cup before calculating. The same amount in smaller units has a larger count.</text>
+  <text x="36" y="902" font-size="16" class="m-b" fill="#234e84">U.S. customary</text>
+  <text x="405" y="902" font-size="16" class="m-b" fill="#234e84">Metric, time and temperature</text>
+  <path d="M396 890V1057M36 1068H758" class="m-rule"/>
+  <g>
+    <text x="36" y="923">1 gal = 4 qt = 8 pt = 16 cups = 128 fl oz</text>
+    <text x="36" y="942">1 qt = 2 pt = 4 cups = 32 fl oz</text>
+    <text x="36" y="961">1 cup = 8 fl oz = 16 tbsp = 48 tsp</text>
+    <text x="36" y="980">1 fl oz = 2 tbsp; 1 tbsp = 3 tsp</text>
+    <text x="36" y="999">Approx. mL: tsp 5 · tbsp 15 · fl oz 30 · cup 240</text>
+    <text x="36" y="1018">U.S. cup ≈ 236.6 mL; 240 mL is rounded.</text>
+    <text x="36" y="1037">1 lb = 16 oz by weight; 1 kg ≈ 2.2 lb</text>
+    <text x="36" y="1056">1 yd = 3 ft; 1 ft = 12 in; 1 in = 2.54 cm exactly</text>
+    <text x="405" y="923">1 L = 1,000 mL; 1 km = 1,000 m</text>
+    <text x="405" y="942">1 m = 100 cm = 1,000 mm</text>
+    <text x="405" y="961">1 kg = 1,000 g; 1 g = 1,000 mg; 1 mg = 1,000 µg</text>
+    <text x="405" y="980">1 day = 24 h; 1 h = 60 min = 3,600 s</text>
+    <text x="405" y="999">2 h 15 min = 2.25 h; 120 mL/h = 2 mL/min</text>
+    <text x="405" y="1018" class="m-b">F = (9/5)C + 32  ·  C = (5/9)(F − 32)</text>
+    <text x="405" y="1037">Convert to a common unit before adding:</text>
+    <text x="405" y="1056">¾ cup + 2 tbsp = (12 + 2) tbsp = ⅞ cup.</text>
+  </g>
+  <text x="36" y="1088" font-size="13.3"><tspan class="m-b">Final check:</tspan> oz is weight, fl oz is volume. Read the result with its unit and check the base and rounding.</text>
+<text x="758" y="1110" font-size="9.5" text-anchor="end" fill="#52636a">Path to Scrubs · PathToScrubs.com · Study reference</text>
+</svg>

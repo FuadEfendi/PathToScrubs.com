@@ -1,0 +1,47 @@
+{
+  "siteModifiedSources": [
+    "layouts/home.html",
+    "data/exams.yaml",
+    "layouts/partials/hb/modules/footer/index.html",
+    "content/about/index.md",
+    "content/exams/_index.md",
+    "content/exams/hesi-a2/_index.md",
+    "content/exams/ati-teas-7/_index.md",
+    "content/exams/hesi-a2/cheat-sheet/index.md",
+    "content/exams/hesi-a2/exam-experience/index.md",
+    "content/exams/hesi-a2/scenario-guide/index.md",
+    "content/exams/hesi-a2/official-resources/index.md",
+    "content/exams/hesi-a2/study-plan/index.md",
+    "content/exams/hesi-a2/exam-blueprint/index.md",
+    "assets/hb/modules/custom/scss/_public-question-diagrams.scss",
+    "scripts/check-browser.mjs"
+  ],
+  "siteNewArtifacts": [
+    "content/exams/hesi-a2/cheat-sheet/hesi-a2-cheat-sheet.pdf",
+    "content/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-*.svg",
+    "docs/qa/2026-12-06-hesi-a2-reference-sheets/",
+    "docs/qa/2026-12-06-hesi-a2-question-diagram-presentation/",
+    "docs/qa/2026-12-06-hesi-a2-release-preparation/"
+  ],
+  "primaryOwnedRelatedFiles": [
+    "content/exams/ati-teas-7/free-practice-exam/index.md",
+    "content/exams/hesi-a2/free-practice-exam/",
+    "docs/public-samples/hesi-a2-initial-20261206.json"
+  ],
+  "dbNewCloseoutFiles": [
+    "mastery-scrubs/elsevier/hesi-a2/qa/growth-phase1-refresh-20261206/website-release-source-review.json"
+  ],
+  "dbSvgDeliveryPrefix": "docs/cheat-sheets/growth/Scrubs/hesi-a2/sheets/Scrubs/hesi-a2/delivery/batch_6b158cdbcf2481908258ba4318da150c/Scrubs/hesi-a2/",
+  "dbSvgDeliveryCloseoutFiles": [
+    "article-before-release.md",
+    "hesi-a2-cheat-sheet-full-before-release.pdf",
+    "article-release-revision-acceptance.json",
+    "sheet-release-review.json",
+    "local-release-build-validation.json"
+  ],
+  "dbUpdatedPointers": [
+    "docs/cheat-sheets/growth/Scrubs/hesi-a2/delivery/batch_6b1585d2014c8190842a410c8895f56b/Scrubs/hesi-a2/editorial.json",
+    "docs/cheat-sheets/growth/Scrubs/hesi-a2/sheets/Scrubs/hesi-a2/delivery/batch_6b158cdbcf2481908258ba4318da150c/Scrubs/hesi-a2/editorial.json"
+  ],
+  "earlierCurrentVisitDelivery": "All current terminalSVGstatus/output/accepted figures and original draft review/export files in existing run directories remain task-owned from earlier accepted handoff."
+}
