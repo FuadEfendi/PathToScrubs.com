@@ -34,3 +34,7 @@ These sources were read through the browser research tool. No PDFs or other sour
 Availability is supported by current provider material; a search finding no successor is not proof that no future change will occur. Recheck provider version/availability and any named school requirements before a bank launch, substantive content refresh, or within 90 days of this review, whichever comes first. Do not inherit another institution's admissions thresholds as product guarantees.
 
 No question submission: 0 phases, 0 questions, 0 replacements, 0 additions.
+
+## December 6 ATI TEAS 7 first release
+
+ATI still identifies Version 7, and the checked official blueprint history describes seven released blueprints. No later version or final sitting appeared in the checked ATI pages. The first bank now has 300 accepted and published four-option single-answer questions. Its ten-question sample, full 40-page Cheat Sheet PDF and six-page reference PDF are live. HESI A2 and NEX remain planned. The dated December 5 skeleton findings above retain their original scope. See [first-release verification](releases/2026-12-06-ati-teas-7/release.json).

@@ -1,0 +1,107 @@
+{
+  "checkedAtUtc": "2026-12-06T15:21:29.339499+00:00",
+  "application": "Scrubs",
+  "examId": "ati-teas-7",
+  "phase": 1,
+  "sourceCommit": "92f810fb2687fc7cd648b9ba69dee1355be5c412",
+  "sourcePushVerified": true,
+  "databaseSourceCommit": "6d4772ed943f9da78510a496e0aedc9f071d148d",
+  "worker": "pathtoscrubs-com",
+  "workerVersion": "73ac83d5-cdd6-41ca-9d4d-25026ee24916",
+  "origin": "https://pathtoscrubs.com",
+  "status": "live_verified",
+  "publishedQuestions": 300,
+  "publishedAdditions": 300,
+  "publishedReplacements": 0,
+  "questionSubmission": {
+    "requests": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  },
+  "sample": {
+    "count": 10,
+    "route": "/exams/ati-teas-7/free-practice-exam/",
+    "manifest": "docs/public-samples/ati-teas-7-initial-20261206.json",
+    "evidence": "live-sample.json",
+    "widths": [
+      1280,
+      390,
+      320
+    ],
+    "enlargedText": true,
+    "noJavaScriptAnswers": true
+  },
+  "downloads": [
+    {
+      "path": "/exams/ati-teas-7/cheat-sheet/ati-teas-7-cheat-sheet.pdf",
+      "status": 200,
+      "bytes": 1097822,
+      "sha256": "04e4996543fe58bffc941e876331c3f527e6057a11d7df1a2d0812d4e26fbee9"
+    },
+    {
+      "path": "/exams/ati-teas-7/cheat-sheet/ati-teas-7-cheat-sheet-full.pdf",
+      "status": 200,
+      "bytes": 1664550,
+      "sha256": "f30de07f9ed1fa6408bf22c2813f066a0b91609e66b8d9c12552d938d065f515"
+    },
+    {
+      "path": "/exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-exam-reading-72ba337425902bd652572573ca599a19a3c4ff8c0711f6f8b0fd33dc08443464.svg",
+      "status": 200,
+      "bytes": 10390,
+      "sha256": "72ba337425902bd652572573ca599a19a3c4ff8c0711f6f8b0fd33dc08443464"
+    },
+    {
+      "path": "/exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-numbers-algebra-c8bbe0727a534e8917142e9f578ae2a54b3cfb743dbab313e667221954417648.svg",
+      "status": 200,
+      "bytes": 10448,
+      "sha256": "c8bbe0727a534e8917142e9f578ae2a54b3cfb743dbab313e667221954417648"
+    },
+    {
+      "path": "/exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-measurement-data-032aeb22c6b7e1b8b45fc340b754d48ad83d567199aa12353c77d0d83d6de908.svg",
+      "status": 200,
+      "bytes": 9729,
+      "sha256": "032aeb22c6b7e1b8b45fc340b754d48ad83d567199aa12353c77d0d83d6de908"
+    },
+    {
+      "path": "/exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-anatomy-physiology-4efaf1080800a78ab966a875a5521278f641b346daabd7167b69b34156a92e67.svg",
+      "status": 200,
+      "bytes": 11945,
+      "sha256": "4efaf1080800a78ab966a875a5521278f641b346daabd7167b69b34156a92e67"
+    },
+    {
+      "path": "/exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-biology-chemistry-reasoning-ef94951050bfc6ad1a4f05e9060be2e40a7067fbef2c31f4838e50a83214c170.svg",
+      "status": 200,
+      "bytes": 12860,
+      "sha256": "ef94951050bfc6ad1a4f05e9060be2e40a7067fbef2c31f4838e50a83214c170"
+    },
+    {
+      "path": "/exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-english-language-usage-dd86ae83cd491879cdaa7a31747a45432f1771df5ee0db8173aa166c94c9de5b.svg",
+      "status": 200,
+      "bytes": 11790,
+      "sha256": "dd86ae83cd491879cdaa7a31747a45432f1771df5ee0db8173aa166c94c9de5b"
+    }
+  ],
+  "http": {
+    "passed": 93,
+    "total": 93,
+    "receipt": "live-http.json"
+  },
+  "app": {
+    "build": "0.1.0 (11)",
+    "bundleReused": true,
+    "newBuild": false,
+    "source": "../tokenizer-db/mastery-scrubs/ati/ati-teas-7/qa/growth-first-release-20261206/released-client.json"
+  },
+  "limits": [
+    "First bank supports four-option single-answer practice. HESI A2 and NLN NEX remain planned.",
+    "This release does not open or claim verified paid checkout or full-mock parity."
+  ],
+  "cleanup": {
+    "qaBrowsersClosed": true,
+    "qaServersClosed": true,
+    "normalChromeTaskTabClosed": true,
+    "preserved": "Owner/other-session tabs and existing staged static/app bundle",
+    "retainedBuild": "public/ is the current website release output, retained for the existing deployment/live checker."
+  }
+}
