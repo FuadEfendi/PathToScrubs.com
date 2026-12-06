@@ -10,6 +10,16 @@ This repository owns the PathToScrubs.com public website. Read [Architecture](do
 - The `teas`, `hesi`, and `nex` values are template keys, not canonical exam IDs. Website work starts no Growth loop, paid generation, QBank publication, or catalog admission. Those require a separately scoped task and the applicable shared workflow.
 - `/app/` serves the Flutter app when a release bundle is staged. Local website-only builds use the holding page. Follow [Deployment](docs/DEPLOYMENT.md) to keep the reviewed bundle mounted in site releases. Native/web application builds and uploads remain separately authorized work.
 
+## Scrubs Growth and Coverage
+
+Use the [Scrubs queue policy](../tokenizer-db/docs/SCRUBS_QUEUE_POLICY.md) and the
+[paired-site workflow](../tokenizer-db/docs/DESK_SCRUBS_LOOPS.md) for a bound
+Growth or Coverage visit. Start that lane in tokenizer-db. This checkout owns
+the exam hubs, resource leaves, curated public samples and exact `/app/` handoffs.
+Review the selected hub and leaves before submission. At delivery, check actual
+timed practice and item-format claims, HESI module counts, and the website's
+bank link against released inventory and behavior.
+
 ## Implementation and validation
 
 - Reuse the pinned Hugo/HBStack/HugoMods pipeline. Keep scripts, fonts, and other required assets local. Apply the shared [Analytics rule](../MasteryExamPrep.com/docs/ANALYTICS_CONSENT.md) if a real measurement ID is later configured; do not invent an ID or add a custom Analytics consent gate.
