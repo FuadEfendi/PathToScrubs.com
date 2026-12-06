@@ -14,18 +14,20 @@
   {{- /* Palette changes affect this embed only. The download remains the exact
         validated SVG copied from the reviewed question's renderer output. */ -}}
   {{- $svg = replace $svg `id="` (printf `id="%s-` $prefix) -}}
-  {{- $svg = replace $svg "#FFFFFF" "transparent" -}}
-  {{- $svg = replace $svg "#F1F1F1" "var(--mastery-diagram-fill)" -}}
-  {{- /* The neutral renderer uses these fills for sequence participants and notes. */ -}}
-  {{- $svg = replace $svg "#E3E3E3" "var(--mastery-diagram-fill)" -}}
-  {{- $svg = replace $svg "#FAFAFA" "var(--mastery-diagram-fill)" -}}
-  {{- $svg = replace $svg "#181818" "var(--mastery-diagram-stroke)" -}}
-  {{- /* PlantUML package outlines can retain its short black stroke default. */ -}}
-  {{- $svg = replaceRE `(?i)stroke:\s*(#000000|#000|black)\s*;` "stroke:var(--mastery-diagram-stroke);" $svg -}}
-  {{- /* Neutral state/activity markers need the same contrast as their outlines. */ -}}
-  {{- $svg = replaceRE `(?i)(\s(?:fill|stroke)\s*=\s*")#(?:222222|222)(")` `${1}var(--mastery-diagram-stroke)${2}` $svg -}}
-  {{- $svg = replaceRE `(?i)(fill|stroke):\s*#(?:222222|222)\s*;` `${1}:var(--mastery-diagram-stroke);` $svg -}}
-  {{- $svg = replace $svg "#111827" "var(--mastery-diagram-text)" -}}
+  {{- if not (findRE `\A<svg\b[^>]*\bdata-diagram-type="TYPED"` $svg) -}}
+    {{- $svg = replace $svg "#FFFFFF" "transparent" -}}
+    {{- $svg = replace $svg "#F1F1F1" "var(--mastery-diagram-fill)" -}}
+    {{- /* The neutral renderer uses these fills for sequence participants and notes. */ -}}
+    {{- $svg = replace $svg "#E3E3E3" "var(--mastery-diagram-fill)" -}}
+    {{- $svg = replace $svg "#FAFAFA" "var(--mastery-diagram-fill)" -}}
+    {{- $svg = replace $svg "#181818" "var(--mastery-diagram-stroke)" -}}
+    {{- /* PlantUML package outlines can retain its short black stroke default. */ -}}
+    {{- $svg = replaceRE `(?i)stroke:\s*(#000000|#000|black)\s*;` "stroke:var(--mastery-diagram-stroke);" $svg -}}
+    {{- /* Neutral state/activity markers need the same contrast as their outlines. */ -}}
+    {{- $svg = replaceRE `(?i)(\s(?:fill|stroke)\s*=\s*")#(?:222222|222)(")` `${1}var(--mastery-diagram-stroke)${2}` $svg -}}
+    {{- $svg = replaceRE `(?i)(fill|stroke):\s*#(?:222222|222)\s*;` `${1}:var(--mastery-diagram-stroke);` $svg -}}
+    {{- $svg = replace $svg "#111827" "var(--mastery-diagram-text)" -}}
+  {{- end -}}
   {{- $svg = replace $svg `<svg ` `<svg aria-hidden="true" focusable="false" ` -}}
   <figure class="mastery-public-question-diagram">
     <div class="mastery-public-question-diagram__viewport" tabindex="0" role="img" aria-label="{{ .alt }}"{{ with .scrollStart }} data-scroll-start="{{ . }}"{{ end }}>
