@@ -1,0 +1,39 @@
+{
+  "examId": "hesi-a2",
+  "application": "Scrubs",
+  "workflow": "Growth",
+  "stage": "prelaunch_source_review",
+  "existingHubTitlePreserved": "HESI Admission Assessment (A2)",
+  "newDraftRoles": [
+    "exam-blueprint",
+    "study-plan",
+    "official-resources",
+    "scenario-guide",
+    "exam-experience"
+  ],
+  "pendingRoles": [
+    "cheat-sheet article/fullPDF and laterSVG/compactPDF",
+    "bank-backed public sample"
+  ],
+  "browserQa": "draft-review.json",
+  "manualVisualReview": [
+    "390-scenario.png:250mL calculation displays as proper math, text and headings remain readable.",
+    "390-study-plan.png:module/error/next-exercise table remains readable within the narrow layout."
+  ],
+  "builds": {
+    "draft": "PASS, six roles at1280px and390px",
+    "production": "PASS, five draft leaves absent",
+    "appBundle": "Existing bundle reused without an application build."
+  },
+  "release": "Source-only preparation. No HESI bank or new live website release.",
+  "questionSubmission": {
+    "phase": 1,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  },
+  "cleanup": {
+    "browserClosed": true,
+    "serverStopped": true
+  }
+}

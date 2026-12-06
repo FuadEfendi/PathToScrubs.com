@@ -26,7 +26,9 @@ That list describes the guide's coverage. It does not mean every school requires
 
 Check your program's admissions page for required modules, minimum or recommended scores, permitted attempts, score validity, and testing instructions. If a requirement is unclear, ask the admissions office before booking.
 
-For example, UTHealth Houston's Pacesetter program lists seven required HESI sections and says they must be taken together. These are that program's rules, not a universal HESI policy. [Read the UTHealth example](https://nursing.uth.edu/programs/bsn/pacesetter/hesi).
+For example, UTHealth Houston's Pacesetter page lists seven HESI sections, taken together, for its applicable HESI route. The page also describes an alternative TEAS route and an exemption for qualifying pre-nursing applicants. These are that program's rules. [Read the UTHealth example](https://nursing.uth.edu/programs/bsn/pacesetter/hesi).
+
+Baylor's listed route requires Math and the English composite and does not require science. These school examples were checked December 6, 2026. [Read the Baylor example](https://nursing.baylor.edu/admissions/undergraduate-admissions/hesi-a2-information).
 
 Keep your own list of required modules. For each one, note a topic you can already explain and a topic you need to revisit. This gives you a useful starting point without assuming that equal study time belongs to every subject.
 

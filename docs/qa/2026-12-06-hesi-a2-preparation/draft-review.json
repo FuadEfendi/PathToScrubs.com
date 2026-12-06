@@ -1,0 +1,45 @@
+{
+  "checkedAtUtc": "2026-12-06T15:56:07.629Z",
+  "mode": "local prelaunch source; no live release",
+  "viewports": [
+    {
+      "width": 1280,
+      "roles": [
+        "hub",
+        "exam-blueprint/",
+        "study-plan/",
+        "official-resources/",
+        "scenario-guide/",
+        "exam-experience/"
+      ],
+      "overflow": false,
+      "scenarioMath": true
+    },
+    {
+      "width": 390,
+      "roles": [
+        "hub",
+        "exam-blueprint/",
+        "study-plan/",
+        "official-resources/",
+        "scenario-guide/",
+        "exam-experience/"
+      ],
+      "overflow": false,
+      "scenarioMath": true
+    }
+  ],
+  "draftOmission": [
+    "exam-blueprint/",
+    "study-plan/",
+    "official-resources/",
+    "scenario-guide/",
+    "exam-experience/"
+  ],
+  "analyticsRequestsStubbed": 12,
+  "cleanup": {
+    "browserClosed": true,
+    "serverClosed": true
+  },
+  "status": "PASS"
+}
