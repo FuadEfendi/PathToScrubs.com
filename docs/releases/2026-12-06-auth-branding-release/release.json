@@ -1,0 +1,65 @@
+{
+  "owner": "auth-method-release-20261206-7c1d",
+  "brand": "scrubs",
+  "url": "https://pathtoscrubs.com/app/",
+  "siteSourceCommit": "0a20ab964da72c18d5bf17f08443cefb1da9a235",
+  "siteSourceRemote": "0a20ab964da72c18d5bf17f08443cefb1da9a235",
+  "appSourceCommit": "1e60cfa9cf648376687998b14ab32c1fa127f2fb",
+  "sharedSourceCommit": "c2683afb2406e7f7a7eb3db6544da70790a5d7ef",
+  "version": {
+    "app_name": "mastery_scrubs",
+    "version": "0.1.0",
+    "build_number": "20",
+    "package_name": "mastery_scrubs"
+  },
+  "mainDartJsSha256": "b5684e6a3c7845a9bb0a5b94803eac2190a624f8dea132d4231ba855f7ae5069",
+  "startedAt": "2026-12-06T22:25:57.343671+00:00",
+  "status": "verified",
+  "deployedAt": "2026-12-06T22:26:05.934604+00:00",
+  "httpVerification": {
+    "status": "pass",
+    "checks": 93,
+    "report": "live-review.json"
+  },
+  "verifiedAt": "2026-12-06T22:29:34.513290+00:00",
+  "workerVersionId": "d31b0990-6fca-418e-93bb-784196752f84",
+  "appVersion": "0.1.0+20",
+  "billingMode": "production",
+  "appCheckEnabled": false,
+  "browserVerification": {
+    "surface": "Native Chrome CUA in task-created Incognito window; browser connector unavailable",
+    "url": "https://pathtoscrubs.com/app/?_app_build=0.1.0%2B20#/login",
+    "checks": [
+      "Released app booted to branded login",
+      "Forgot password opened without sending mail",
+      "Original Google/Apple method and support recovery guidance visible",
+      "Choose sign-in method returned to Login",
+      "Actual Continue with Google button focused without invocation"
+    ],
+    "credentialFailurePaths": "Verified with mocked local regression tests; no real failed credential submissions or reset sends",
+    "registeredAccountMutation": false,
+    "purchaseOrAccessGrant": false,
+    "scrubsPaywall": "Branded plum surface and lilac CTA; no Current practice library panel"
+  },
+  "browserCleanup": {
+    "createdWindows": 1,
+    "createdTabs": 1,
+    "retainedWindows": 1,
+    "reason": "User changed the task-created Incognito window (theme toggled); native control reported user change. Preserved the adopted window and all preexisting user windows.",
+    "retainedUrl": "https://pathtoscrubs.com/app/?_app_build=0.1.0%2B20#/paywall",
+    "qaServers": 0
+  },
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  },
+  "logNormalization": {
+    "action": "Trailing whitespace removed for version-controlled text logs; substantive output preserved",
+    "rawSha256": {
+      "build.log": "d1d8a8f0e7cbd2f984a74856c007150291c0c905aa8e679c1e1bf9072ea14a3e",
+      "deploy.log": "8971a159813ac536071ecc8118fd54978148f41cb2e5587192503753b6024c42"
+    }
+  }
+}
