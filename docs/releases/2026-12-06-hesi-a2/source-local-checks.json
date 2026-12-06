@@ -1,0 +1,89 @@
+{
+  "checkedAtUtc": "2026-12-06T19:16:59.930898+00:00",
+  "sourceCommit": "b9f049fdf4bc104919ea25f1b6634407d2c6574d",
+  "attempt": "correction01",
+  "source": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-public-sample-release-20261206/542cbc02-d728-4717-867d-76518cc69b34/release-source-correction01",
+  "build": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-public-sample-release-20261206/542cbc02-d728-4717-867d-76518cc69b34/release-source-correction01/public",
+  "archiveManifest": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-public-sample-release-20261206/542cbc02-d728-4717-867d-76518cc69b34/release-source-correction01.json",
+  "archiveSha256": "4bf7c5eb6fea3b6d527b648702a1c8947f06c0764c4b1631b5b6a6e03ca8d4f2",
+  "verifiedCommittedFiles": 245,
+  "localBuild": {
+    "command": [
+      "npm",
+      "run",
+      "build",
+      "--",
+      "--require-app"
+    ],
+    "exitCode": 0,
+    "dependencyFetchSettings": {
+      "GOPROXY": "off",
+      "GOSUMDB": "off",
+      "HUGO_MODULE_PROXY": "off"
+    },
+    "pages": 26,
+    "staticFiles": 94,
+    "warnings": "Existing Dart Sass deprecations; no build failure"
+  },
+  "localTests": {
+    "command": [
+      "npm",
+      "test"
+    ],
+    "exitCode": 0,
+    "tests": 2,
+    "passed": 2
+  },
+  "committedSourceComparisons": [
+    {
+      "path": "content/app/index.md",
+      "archivedSha256": "f18ab7fdd6608b8d3b92bea887cc98c504ce9f0893cf374236fdfd6b52120331",
+      "commitSha256": "f18ab7fdd6608b8d3b92bea887cc98c504ce9f0893cf374236fdfd6b52120331",
+      "currentWorkingTreeSha256": "e6e83b04bed4bff140c9804e76cf320f705329c1179b4a5292a08d1df97bef73",
+      "workingTreeMatchesArchive": false,
+      "archiveMatchesCommit": true
+    },
+    {
+      "path": "layouts/_default/app.html",
+      "archivedSha256": "da844d5635c07d9db3183caa1609c1b394d9a402a090a4f08623ee2130a97507",
+      "commitSha256": "da844d5635c07d9db3183caa1609c1b394d9a402a090a4f08623ee2130a97507",
+      "currentWorkingTreeSha256": "df34f9c1a583fb40e5af449b3809eadea266daac1190cfecaae47750665282b4",
+      "workingTreeMatchesArchive": false,
+      "archiveMatchesCommit": true
+    },
+    {
+      "path": "layouts/partials/hb/modules/footer/index.html",
+      "archivedSha256": "aa50c6ee5796b73677296d24c3fa8bce9fbb2eaabb853b195e84b2e7211a4bdb",
+      "commitSha256": "aa50c6ee5796b73677296d24c3fa8bce9fbb2eaabb853b195e84b2e7211a4bdb",
+      "currentWorkingTreeSha256": "3bc3b23dfd24e63d81fae44de8ceee8a1a9aca50366055f8aa4dfdfa3d747de3",
+      "workingTreeMatchesArchive": false,
+      "archiveMatchesCommit": true
+    }
+  ],
+  "wrangler": {
+    "name": "pathtoscrubs-com",
+    "routes": [
+      {
+        "pattern": "pathtoscrubs.com",
+        "custom_domain": true
+      }
+    ],
+    "configurationSha256": "4bfd6bafc2d02b9ae5cc6a35d328cc55eecb7129a41c494a4be38f0e76d840c7",
+    "matchesOriginalCheckout": true
+  },
+  "sharedDeploymentLock": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-state/website-deploy.lock",
+  "passthroughLinks": {
+    "node_modules": "/Users/fe/Projects/flutter/PathToScrubs.com/node_modules",
+    "static/app": "/Users/fe/Projects/flutter/PathToScrubs.com/static/app",
+    ".local-state": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-state"
+  },
+  "mountedAppBundle": {
+    "verifiedFiles": 91,
+    "allBytesMatchExistingIgnoredBundle": true,
+    "existingBundleModified": false
+  },
+  "privateWranglerConfigurationReadOrChanged": false,
+  "deploymentInvoked": false,
+  "browserStarted": false,
+  "firstAttemptRetained": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-public-sample-release-20261206/542cbc02-d728-4717-867d-76518cc69b34/release-source"
+}

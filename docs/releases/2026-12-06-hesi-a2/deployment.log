@@ -1,0 +1,127 @@
+
+> deploy:site
+> bash scripts/deploy_site.sh
+
+Start building sites … 
+hugo v0.158.0-f41be7959a44108641f1e081adf5c4be7fc1bb63+extended darwin/arm64 BuildDate=2026-03-16T17:42:04Z VendorInfo=gohugoio
+
+WARN  Dart Sass: DEPRECATED [import]: /Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/hbstack/hb@v0.14.0/assets/hb/scss/index.tmpl.scss:3:8: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [import]: /Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/hbstack/hb@v0.14.0/assets/hb/scss/index.tmpl.scss:6:8: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [import]: /Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/hbstack/hb@v0.14.0/assets/hb/scss/index.tmpl.scss:17:8: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [import]: /Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/hbstack/hb@v0.14.0/assets/hb/scss/index.tmpl.scss:18:8: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [import]: /Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/hbstack/hb@v0.14.0/assets/hb/scss/index.tmpl.scss:19:8: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [global-builtin]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:206:10: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use color.mix instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [global-builtin]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:211:10: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use color.mix instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [global-builtin]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_variables.scss:341:26: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use color.mix instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [global-builtin]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:10:29: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use math.unit instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [global-builtin]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:10:50: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use math.unit instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [color-functions]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:184:9: red() is deprecated. Suggestion:
+
+color.channel($color, "red", $space: rgb)
+
+More info: https://sass-lang.com/d/color-functions
+WARN  Dart Sass: DEPRECATED [color-functions]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:185:9: green() is deprecated. Suggestion:
+
+color.channel($color, "green", $space: rgb)
+
+More info: https://sass-lang.com/d/color-functions
+WARN  Dart Sass: DEPRECATED [color-functions]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:186:9: blue() is deprecated. Suggestion:
+
+color.channel($color, "blue", $space: rgb)
+
+More info: https://sass-lang.com/d/color-functions
+WARN  Dart Sass: DEPRECATED [color-functions]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:36:10: red() is deprecated. Suggestion:
+
+color.channel($color, "red", $space: rgb)
+
+More info: https://sass-lang.com/d/color-functions
+WARN  Dart Sass: DEPRECATED [color-functions]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:36:23: green() is deprecated. Suggestion:
+
+color.channel($color, "green", $space: rgb)
+
+More info: https://sass-lang.com/d/color-functions
+WARN  Dart Sass: 255 repetitive deprecation warnings omitted.
+Run in verbose mode to see all warnings.
+
+                  │ EN 
+──────────────────┼────
+ Pages            │ 26 
+ Paginator pages  │  0 
+ Non-page files   │ 36 
+ Static files     │ 94 
+ Processed images │  0 
+ Aliases          │  0 
+ Cleaned          │  0 
+
+Total in 1029 ms
+Mounted the Flutter web release at /app/.
+
+ ⛅️ wrangler 4.171.0
+────────────────────
+🌀 Building list of assets...
+✨ Read 295 files from the assets directory /Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-public-sample-release-20261206/542cbc02-d728-4717-867d-76518cc69b34/release-source-correction01/public
+🌀 Starting asset upload...
+🌀 Found 24 new or modified static assets to upload. Proceeding with upload...
++ /404.html
++ /exams/ati-teas-7/scenario-guide/index.html
++ /exams/ati-teas-7/exam-blueprint/index.html
++ /exams/hesi-a2/official-resources/index.html
++ /exams/hesi-a2/scenario-guide/index.html
++ /exams/ati-teas-7/index.html
++ /getting-started/index.html
++ /css/hb.css.map
++ /exams/ati-teas-7/official-resources/index.html
++ /exams/ati-teas-7/study-plan/index.html
++ /exams/ati-teas-7/exam-experience/index.html
++ /exams/hesi-a2/exam-blueprint/index.html
++ /exams/hesi-a2/study-plan/index.html
++ /index.html
++ /exams/hesi-a2/free-practice-exam/index.html
++ /exams/hesi-a2/cheat-sheet/index.html
++ /about/index.html
++ /exams/index.html
++ /exams/hesi-a2/exam-experience/index.html
++ /exams/nln-nex/index.html
++ /privacy/index.html
++ /exams/hesi-a2/index.html
++ /exams/ati-teas-7/free-practice-exam/index.html
++ /exams/ati-teas-7/cheat-sheet/index.html
+Uploaded 8 of 24 assets
+Uploaded 16 of 24 assets
+Uploaded 24 of 24 assets
+✨ Success! Uploaded 24 files (209 already uploaded) (0.88 sec)
+
+Total Upload: 0.34 KiB / gzip: 0.23 KiB
+Your Worker has access to the following bindings:
+Binding            Resource      
+env.ASSETS         Assets        
+
+Uploaded pathtoscrubs-com (3.66 sec)
+Deployed pathtoscrubs-com triggers (0.96 sec)
+  pathtoscrubs.com (custom domain)
+Current Version ID: 9cb612ae-681e-4047-a9fe-e5023de06463

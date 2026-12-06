@@ -1,0 +1,2198 @@
+{
+  "kind": "local-committed-source-archive-preparation",
+  "preparedAtUtc": "2026-12-06T19:16:23.644976+00:00",
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "attempt": "correction01",
+  "sourceRepository": "/Users/fe/Projects/flutter/PathToScrubs.com",
+  "sourceCommit": "b9f049fdf4bc104919ea25f1b6634407d2c6574d",
+  "sourceTree": "85e52a49f5d79860d42fafdfcf977d936145118e",
+  "archive": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-public-sample-release-20261206/542cbc02-d728-4717-867d-76518cc69b34/release-source-correction01.tar",
+  "archiveSha256": "4bf7c5eb6fea3b6d527b648702a1c8947f06c0764c4b1631b5b6a6e03ca8d4f2",
+  "source": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-public-sample-release-20261206/542cbc02-d728-4717-867d-76518cc69b34/release-source-correction01",
+  "sourceFiles": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "gitBlob": "90cd1cc9a7f7da340511e81935de5b17ef101df6",
+      "bytes": 155,
+      "sha256": "a6c8c2203445921865f82520ee48a3958a1bc4a809337921f46fcfc99c8f689a"
+    },
+    {
+      "path": "AGENTS.md",
+      "mode": "100644",
+      "gitBlob": "52e96ba4a4fcc28340bebf9a0581a3e78171e968",
+      "bytes": 5286,
+      "sha256": "88f97491d6f31b862890654cc92b609b309440bb458938885f8a05afbd061d6a"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "gitBlob": "1613525f99917f476b40406d4afe8bb5bdada465",
+      "bytes": 3394,
+      "sha256": "4f361f15a8f730278c40bbd97434787f8be54bf8bce48c0bd1864b0de0485073"
+    },
+    {
+      "path": "assets/hb/modules/custom/scss/_public-question-diagrams.scss",
+      "mode": "100644",
+      "gitBlob": "151d82651a48e83fd2c36593e5bbce85868a49b0",
+      "bytes": 2118,
+      "sha256": "babaac52904bc1c2c0534b4e705263e15eab076ff391d19031d53dcc4cdd76d5"
+    },
+    {
+      "path": "assets/hb/modules/custom/scss/index.scss",
+      "mode": "100644",
+      "gitBlob": "4ee27be535e568812a53d430df4963514f1d5e0d",
+      "bytes": 19125,
+      "sha256": "5f61181ddf9b8e77e36121ee9e65d6d0dd8fb236e7fc488c389de558d264db11"
+    },
+    {
+      "path": "assets/hb/modules/header/js/index.ts",
+      "mode": "100644",
+      "gitBlob": "d599261ab38610d8d236c25ef4592aec3b8676e9",
+      "bytes": 167,
+      "sha256": "8bfc61187dbc9de6a0bec1ffc569bd2da613b80a45a4227c6abfdf7ecf48a3bd"
+    },
+    {
+      "path": "assets/js/math.js",
+      "mode": "100644",
+      "gitBlob": "18038d9997569edf7fe8b769b79e48d0a64fce62",
+      "bytes": 1547,
+      "sha256": "11375c984c2577f5d7fae7733a7849d1f4f49ced4705ed10e2e8951842583c35"
+    },
+    {
+      "path": "assets/js/site.js",
+      "mode": "100644",
+      "gitBlob": "fb9c04ec38371620ba1ebc3ae62348cbdda316ea",
+      "bytes": 2488,
+      "sha256": "e2d52f795fccbf5b893a04e66d25224578e5807bbf65c1392e2f9606dedb822c"
+    },
+    {
+      "path": "content/_index.md",
+      "mode": "100644",
+      "gitBlob": "507fad8f00e012af58240f915b4f299bc5d07a20",
+      "bytes": 209,
+      "sha256": "2b3f616cc547b94b91d6f308473a95919726d176ba483bdaa8d00578722b59f7"
+    },
+    {
+      "path": "content/about/index.md",
+      "mode": "100644",
+      "gitBlob": "04dc575eda71bcd2a54bfdb8bd976386fab33b7e",
+      "bytes": 1948,
+      "sha256": "b0673ebde82f2344518492963aa3cce02bae10ebb8d75faf10b16512adee836c"
+    },
+    {
+      "path": "content/app/index.md",
+      "mode": "100644",
+      "gitBlob": "7aef0cf4986e1bdcafaaa3adff5985abf9d7912e",
+      "bytes": 208,
+      "sha256": "f18ab7fdd6608b8d3b92bea887cc98c504ce9f0893cf374236fdfd6b52120331"
+    },
+    {
+      "path": "content/exams/_index.md",
+      "mode": "100644",
+      "gitBlob": "5fd25b5a120cfcd1b434d1e301c16cee76f5f735",
+      "bytes": 225,
+      "sha256": "020dfa5f3af5710d1301838747d0f8c996cd5f05e73af5ad04f5ceb0990430ee"
+    },
+    {
+      "path": "content/exams/ati-teas-7/_index.md",
+      "mode": "100644",
+      "gitBlob": "d09a6fb2443a3998b67102f6af43ac33b84abbdc",
+      "bytes": 3120,
+      "sha256": "6288e223a7d83337eafb6d77825d97b8cde943cd4f0b2b130a7eaececb6e7805"
+    },
+    {
+      "path": "content/exams/ati-teas-7/cheat-sheet/ati-teas-7-cheat-sheet-full.pdf",
+      "mode": "100644",
+      "gitBlob": "70854043025afca2c13e9c518fdc7f52e727d6dd",
+      "bytes": 1664550,
+      "sha256": "f30de07f9ed1fa6408bf22c2813f066a0b91609e66b8d9c12552d938d065f515"
+    },
+    {
+      "path": "content/exams/ati-teas-7/cheat-sheet/ati-teas-7-cheat-sheet.pdf",
+      "mode": "100644",
+      "gitBlob": "25a42ec528c1cb683e04dc9362cbf59d301e3fe9",
+      "bytes": 1097822,
+      "sha256": "04e4996543fe58bffc941e876331c3f527e6057a11d7df1a2d0812d4e26fbee9"
+    },
+    {
+      "path": "content/exams/ati-teas-7/cheat-sheet/figures/fig-blood-loop-4b8c9bde0906d1e4af5575234c70f63e56edb3b7f343f28145b4529e9152cb53.svg",
+      "mode": "100644",
+      "gitBlob": "0a16bf0ad4f8e8872e06c186493f9dff0b6ffb7e",
+      "bytes": 4733,
+      "sha256": "4b8c9bde0906d1e4af5575234c70f63e56edb3b7f343f28145b4529e9152cb53"
+    },
+    {
+      "path": "content/exams/ati-teas-7/cheat-sheet/figures/fig-blood-loop.puml",
+      "mode": "100644",
+      "gitBlob": "9a171a47ee3f427199b77b20d697587a8a12d8b5",
+      "bytes": 581,
+      "sha256": "e239c9b6639b403203110d3380b6a0c573a21dcbe5aca5e6c28389b3656348c1"
+    },
+    {
+      "path": "content/exams/ati-teas-7/cheat-sheet/figures/fig-clause-join-0f7919928f6585d6900ae79f09af5c33cf46242b4d75e11ced8970e826410d3a.svg",
+      "mode": "100644",
+      "gitBlob": "b656fa0b7d379b072551d6ee9326ca3c6f8e77d7",
+      "bytes": 2621,
+      "sha256": "0f7919928f6585d6900ae79f09af5c33cf46242b4d75e11ced8970e826410d3a"
+    },
+    {
+      "path": "content/exams/ati-teas-7/cheat-sheet/figures/fig-clause-join.puml",
+      "mode": "100644",
+      "gitBlob": "6a754fbdf7a470a769f8ac93ce4dc46d2698a635",
+      "bytes": 587,
+      "sha256": "4632dbbd1a33be245423896e91cc30183cd7b5da682d98d852d4963a374d0505"
+    },
+    {
+      "path": "content/exams/ati-teas-7/cheat-sheet/figures/fig-composite-area-60a13676a4b47326a74f4e49924749b137dfee57904d30cf3cfec5daabe8cdb4.svg",
+      "mode": "100644",
+      "gitBlob": "ce7c5fc2b120a284e93a524e7b8e43001ef71fc1",
+      "bytes": 1040,
+      "sha256": "60a13676a4b47326a74f4e49924749b137dfee57904d30cf3cfec5daabe8cdb4"
+    },
+    {
+      "path": "content/exams/ati-teas-7/cheat-sheet/figures/fig-reading-evidence-f2eae3ad687a7a2fcaada5b345210d6693ef7228f62be7750685a1ea480ff0bd.svg",
+      "mode": "100644",
+      "gitBlob": "0ba2951b4bba70fb4505d7ee5fe5028149352c73",
+      "bytes": 2687,
+      "sha256": "f2eae3ad687a7a2fcaada5b345210d6693ef7228f62be7750685a1ea480ff0bd"
+    },
+    {
+      "path": "content/exams/ati-teas-7/cheat-sheet/figures/fig-reading-evidence.puml",
+      "mode": "100644",
+      "gitBlob": "619815ed91be5894b335db29d5ffd156a7dce70d",
+      "bytes": 617,
+      "sha256": "7381921136d71bd4f46f1a33ce1358c3859433d5c1656a6b1932b69682840814"
+    },
+    {
+      "path": "content/exams/ati-teas-7/cheat-sheet/figures/fig-spring-data-cb11e2aa625765977c01115bdf12e2889a26099d4be1e87f8b3b5fa6cdc85d7e.svg",
+      "mode": "100644",
+      "gitBlob": "007629037e05dc933100789155d12cab21dba7f4",
+      "bytes": 1374,
+      "sha256": "cb11e2aa625765977c01115bdf12e2889a26099d4be1e87f8b3b5fa6cdc85d7e"
+    },
+    {
+      "path": "content/exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-anatomy-physiology-4efaf1080800a78ab966a875a5521278f641b346daabd7167b69b34156a92e67.svg",
+      "mode": "100644",
+      "gitBlob": "a7cd6ab0d1184748c6f78059f9142524beed7353",
+      "bytes": 11945,
+      "sha256": "4efaf1080800a78ab966a875a5521278f641b346daabd7167b69b34156a92e67"
+    },
+    {
+      "path": "content/exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-biology-chemistry-reasoning-ef94951050bfc6ad1a4f05e9060be2e40a7067fbef2c31f4838e50a83214c170.svg",
+      "mode": "100644",
+      "gitBlob": "e069a64273c2fbd048012da64a263b1c8f7e294f",
+      "bytes": 12860,
+      "sha256": "ef94951050bfc6ad1a4f05e9060be2e40a7067fbef2c31f4838e50a83214c170"
+    },
+    {
+      "path": "content/exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-english-language-usage-dd86ae83cd491879cdaa7a31747a45432f1771df5ee0db8173aa166c94c9de5b.svg",
+      "mode": "100644",
+      "gitBlob": "8ed07b2898a2b7d83173e42fc960a6f4b30991d7",
+      "bytes": 11790,
+      "sha256": "dd86ae83cd491879cdaa7a31747a45432f1771df5ee0db8173aa166c94c9de5b"
+    },
+    {
+      "path": "content/exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-exam-reading-72ba337425902bd652572573ca599a19a3c4ff8c0711f6f8b0fd33dc08443464.svg",
+      "mode": "100644",
+      "gitBlob": "faa43d29d3638a94b39be51c6c200f1ca0451863",
+      "bytes": 10390,
+      "sha256": "72ba337425902bd652572573ca599a19a3c4ff8c0711f6f8b0fd33dc08443464"
+    },
+    {
+      "path": "content/exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-measurement-data-032aeb22c6b7e1b8b45fc340b754d48ad83d567199aa12353c77d0d83d6de908.svg",
+      "mode": "100644",
+      "gitBlob": "6327b91cc1942142ccaec194acaae88d57997ae2",
+      "bytes": 9729,
+      "sha256": "032aeb22c6b7e1b8b45fc340b754d48ad83d567199aa12353c77d0d83d6de908"
+    },
+    {
+      "path": "content/exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-numbers-algebra-c8bbe0727a534e8917142e9f578ae2a54b3cfb743dbab313e667221954417648.svg",
+      "mode": "100644",
+      "gitBlob": "a21511d58f3b4f59766baf62ef46b83480d6b27f",
+      "bytes": 10448,
+      "sha256": "c8bbe0727a534e8917142e9f578ae2a54b3cfb743dbab313e667221954417648"
+    },
+    {
+      "path": "content/exams/ati-teas-7/cheat-sheet/index.md",
+      "mode": "100644",
+      "gitBlob": "d5259394dbf71866ac26ae4e3980339c342f503b",
+      "bytes": 105304,
+      "sha256": "a9a8b7a0f513e1a9d4de0ae58089b372a663ac81f7aaf506d2568c1d9f03b84b"
+    },
+    {
+      "path": "content/exams/ati-teas-7/exam-blueprint/index.md",
+      "mode": "100644",
+      "gitBlob": "8d54d0ce94da7c1b1e185dfc611f404dc7446116",
+      "bytes": 1908,
+      "sha256": "a34cf8c22f476808d93648fffc2e6878ac44945c744b9160d34b0444831700ce"
+    },
+    {
+      "path": "content/exams/ati-teas-7/exam-experience/index.md",
+      "mode": "100644",
+      "gitBlob": "5b5933428074110d828eeccae17d81e14dbdcd69",
+      "bytes": 1804,
+      "sha256": "51d4021109e04577b5ad7b20e9522ce2752cd97c992e8176333dc9c7254b05b6"
+    },
+    {
+      "path": "content/exams/ati-teas-7/free-practice-exam/diagrams/question-diagram-f20762f5d7d99416ecac2ddd9187f1f1d5311e69a265a06b1cd535997eed4461.svg",
+      "mode": "100644",
+      "gitBlob": "09b39f4bd5e068a2b94c48b20eb8d5e1038a041e",
+      "bytes": 2070,
+      "sha256": "f20762f5d7d99416ecac2ddd9187f1f1d5311e69a265a06b1cd535997eed4461"
+    },
+    {
+      "path": "content/exams/ati-teas-7/free-practice-exam/diagrams/question-diagram-fcc628f18c01e1c9c23864104b490c0072cb56bc09ebd813e5fa1977a4cb7541.svg",
+      "mode": "100644",
+      "gitBlob": "98064e6cb639d8ffe5c525dfe319deb7dafc692f",
+      "bytes": 5772,
+      "sha256": "fcc628f18c01e1c9c23864104b490c0072cb56bc09ebd813e5fa1977a4cb7541"
+    },
+    {
+      "path": "content/exams/ati-teas-7/free-practice-exam/index.md",
+      "mode": "100644",
+      "gitBlob": "dd8462340d9acf48ac5279bf0b610c3eb96edc58",
+      "bytes": 22505,
+      "sha256": "4c8cbb83c56f0657dbc621bbf46c549faefba043ff55a089ec683a5f6496b858"
+    },
+    {
+      "path": "content/exams/ati-teas-7/free-practice-exam/questions.json",
+      "mode": "100644",
+      "gitBlob": "3157da9be6275d2d2eeea1b6e8bcb051e9fc7386",
+      "bytes": 28661,
+      "sha256": "8489438916eead5e36aca7a59414daacb94a10421aa96dab30c80f09da15b085"
+    },
+    {
+      "path": "content/exams/ati-teas-7/official-resources/index.md",
+      "mode": "100644",
+      "gitBlob": "5f0e3a134042d42d2bc244d5ddfb690b212a77f7",
+      "bytes": 1509,
+      "sha256": "7410ee68e7226fedb4ff082c63debd45a8cc617443229f55db6a5b657c473556"
+    },
+    {
+      "path": "content/exams/ati-teas-7/scenario-guide/index.md",
+      "mode": "100644",
+      "gitBlob": "adc22f37a581ad7f366158fcb1dd938c3a5a02fa",
+      "bytes": 1754,
+      "sha256": "11c306e2b8c43ba1e597f3ca6d0bbc5b265096bc85375bc7a519d27cc87b5a16"
+    },
+    {
+      "path": "content/exams/ati-teas-7/study-plan/index.md",
+      "mode": "100644",
+      "gitBlob": "29c73b97930a5ca47740ed962136b515c1a2838d",
+      "bytes": 2091,
+      "sha256": "5aaa02ab2f78787436cbfe2fe65e473774af3751d3026c3275865a023f7461ce"
+    },
+    {
+      "path": "content/exams/hesi-a2/_index.md",
+      "mode": "100644",
+      "gitBlob": "48c482357c2c1ce7afdf8ab428e4f84d47277523",
+      "bytes": 3421,
+      "sha256": "b613042293208fa7826166ad5e0aa616e36212c5fc897c3e8597aecb725d7015"
+    },
+    {
+      "path": "content/exams/hesi-a2/cheat-sheet/figures/fig-activation-energy-858fdbed75d07ba36ad5ea2c42e92dd8fef1d33d2083fb0d7ca1a91d26e2da0f.svg",
+      "mode": "100644",
+      "gitBlob": "189735b55c61ddc79f9aed3048184f2c010dfcb3",
+      "bytes": 1547,
+      "sha256": "858fdbed75d07ba36ad5ea2c42e92dd8fef1d33d2083fb0d7ca1a91d26e2da0f"
+    },
+    {
+      "path": "content/exams/hesi-a2/cheat-sheet/figures/fig-circulation-d1bf422ecb61a8ce0e4a882e5352eea3f40cf2ed62f09f1ed01845e8caf1d93e.svg",
+      "mode": "100644",
+      "gitBlob": "0b3e4a3d0c32f1b4734d6916148497a89e1e8177",
+      "bytes": 1974,
+      "sha256": "d1bf422ecb61a8ce0e4a882e5352eea3f40cf2ed62f09f1ed01845e8caf1d93e"
+    },
+    {
+      "path": "content/exams/hesi-a2/cheat-sheet/figures/fig-nephron-directions-27491e32a8819faf946786767226c22a3e09e1fed4f5d2c3dc4fc2c8b2da7e3e.svg",
+      "mode": "100644",
+      "gitBlob": "d4553d056fe725d871b306d02fc9d9a92eef3583",
+      "bytes": 1415,
+      "sha256": "27491e32a8819faf946786767226c22a3e09e1fed4f5d2c3dc4fc2c8b2da7e3e"
+    },
+    {
+      "path": "content/exams/hesi-a2/cheat-sheet/figures/fig-photosynthesis-flow-cf3f1d31c22916a008469d19c49e6211f0e5d235554fd7bb9ffc363d6f64d96a.svg",
+      "mode": "100644",
+      "gitBlob": "bfb0a7ec23ee9558a7ffe9e6a00c3f00c09377cb",
+      "bytes": 1864,
+      "sha256": "cf3f1d31c22916a008469d19c49e6211f0e5d235554fd7bb9ffc363d6f64d96a"
+    },
+    {
+      "path": "content/exams/hesi-a2/cheat-sheet/figures/fig-reading-evidence-d8204ebb179f5a6d7ebafb5b47dac64b1d67047a4c927ef36027b097f3d1f4fc.svg",
+      "mode": "100644",
+      "gitBlob": "d5b836e4dd7c9e1a79ee2aa590ed0ec87a000eb6",
+      "bytes": 7327,
+      "sha256": "d8204ebb179f5a6d7ebafb5b47dac64b1d67047a4c927ef36027b097f3d1f4fc"
+    },
+    {
+      "path": "content/exams/hesi-a2/cheat-sheet/figures/fig-reading-evidence.puml",
+      "mode": "100644",
+      "gitBlob": "62bd353d9ee9c7bec6ac5cfb63c84fd73a45aa0c",
+      "bytes": 400,
+      "sha256": "2f5ff5b9cfb7165df932883cc42088fdbfe501b0ff1ed9bb88e61107926db1e6"
+    },
+    {
+      "path": "content/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-anatomy-a7bb8d221c1802d698b176a9896b77f157cb32b5866f15878e9474903afcf7cb.svg",
+      "mode": "100644",
+      "gitBlob": "fe2d3cc643867c8e610c149e0db1e7f5e1653333",
+      "bytes": 12841,
+      "sha256": "a7bb8d221c1802d698b176a9896b77f157cb32b5866f15878e9474903afcf7cb"
+    },
+    {
+      "path": "content/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-biology-97d8699f1b776401982414e3ec7413ded6791ded9f67153fdae73cb06369bcac.svg",
+      "mode": "100644",
+      "gitBlob": "6a396fd0c1de7aa8dc9352b2f4c7389a4b90bd01",
+      "bytes": 10512,
+      "sha256": "97d8699f1b776401982414e3ec7413ded6791ded9f67153fdae73cb06369bcac"
+    },
+    {
+      "path": "content/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-chemistry-0443cd51d4801362f8f689d3bce2cf1c1bc4076c116e93dc75905067b881ab19.svg",
+      "mode": "100644",
+      "gitBlob": "4ff6f92b7e0f19e740aa4105a42994051cb591c4",
+      "bytes": 11326,
+      "sha256": "0443cd51d4801362f8f689d3bce2cf1c1bc4076c116e93dc75905067b881ab19"
+    },
+    {
+      "path": "content/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-grammar-acfeb519b2e6514781d6aaf2632bedf14b3f0a117270b732f106a6cbdc924f85.svg",
+      "mode": "100644",
+      "gitBlob": "790c8a8b0f0dfaf8358ecf69d0e629dc1a1df207",
+      "bytes": 11013,
+      "sha256": "acfeb519b2e6514781d6aaf2632bedf14b3f0a117270b732f106a6cbdc924f85"
+    },
+    {
+      "path": "content/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-math-4834c437ef9fc5b1bccb26197232ce9fefd0d6b846af00b0d88751f6be00c1c8.svg",
+      "mode": "100644",
+      "gitBlob": "5ec665bba2b325f50ba58e84ce5fff34a9bc29c6",
+      "bytes": 8699,
+      "sha256": "4834c437ef9fc5b1bccb26197232ce9fefd0d6b846af00b0d88751f6be00c1c8"
+    },
+    {
+      "path": "content/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-reading-vocab-78790916c5a87340afcefc289855c02f359d10e8c301c10b9747bb68f25eb510.svg",
+      "mode": "100644",
+      "gitBlob": "7b703b71e1dd41d9f12b8c9014c9cc72f2569753",
+      "bytes": 11315,
+      "sha256": "78790916c5a87340afcefc289855c02f359d10e8c301c10b9747bb68f25eb510"
+    },
+    {
+      "path": "content/exams/hesi-a2/cheat-sheet/hesi-a2-cheat-sheet-full.pdf",
+      "mode": "100644",
+      "gitBlob": "ca1a5093e2f03834f622ee4f48e3a2dfdaf9b22d",
+      "bytes": 1667663,
+      "sha256": "213681a4f08cfe4a499e3600c53d1791aff06d8b0f232cab036b42d31e14b150"
+    },
+    {
+      "path": "content/exams/hesi-a2/cheat-sheet/hesi-a2-cheat-sheet.pdf",
+      "mode": "100644",
+      "gitBlob": "7e6a3abcc759af6447c7bf34af54218772620ec4",
+      "bytes": 1405691,
+      "sha256": "85e51bc059a45d00cf31219482b05454919535d42b5815e7c7944126111a935b"
+    },
+    {
+      "path": "content/exams/hesi-a2/cheat-sheet/index.md",
+      "mode": "100644",
+      "gitBlob": "2ce1cb80e81fa4ecfd143cce89f27e61889433a5",
+      "bytes": 102116,
+      "sha256": "0db1a3397c61103b5d0e938e0eeadf4f74e00aa8eddef75ff23d1871d51ac314"
+    },
+    {
+      "path": "content/exams/hesi-a2/exam-blueprint/index.md",
+      "mode": "100644",
+      "gitBlob": "7fc05744ac50311b48264b936bc21ac265368cfb",
+      "bytes": 3100,
+      "sha256": "e094a78bd7c892af413344ff53024963fced81a44a15063575b07c80e4a770e5"
+    },
+    {
+      "path": "content/exams/hesi-a2/exam-experience/index.md",
+      "mode": "100644",
+      "gitBlob": "fdcfff9fd5c7ed8c2d25007931f3f3661e90e812",
+      "bytes": 2851,
+      "sha256": "02e2d4ca02f52db1081fcfea74271d9fed22e3d19d19564adc3580ea6fbc2c14"
+    },
+    {
+      "path": "content/exams/hesi-a2/free-practice-exam/diagrams/question-diagram-926f1ff15f3b55620fe6b2008c2cca2692cdad680aa435f58c623460e48be419.svg",
+      "mode": "100644",
+      "gitBlob": "3fb7ea6018e51ab33cfc167210efecdbfa0267c5",
+      "bytes": 2354,
+      "sha256": "926f1ff15f3b55620fe6b2008c2cca2692cdad680aa435f58c623460e48be419"
+    },
+    {
+      "path": "content/exams/hesi-a2/free-practice-exam/index.md",
+      "mode": "100644",
+      "gitBlob": "469a758aad530a6f7ea3f5d2c11ae0f8af18517a",
+      "bytes": 20607,
+      "sha256": "4d9ecce4f9054218974acb085466faec08b17c0c6959de8fbb6c4119fcee511c"
+    },
+    {
+      "path": "content/exams/hesi-a2/free-practice-exam/questions.json",
+      "mode": "100644",
+      "gitBlob": "f0161ca4c2c0f580ef0ba788aed1930af3df6bb8",
+      "bytes": 26269,
+      "sha256": "eb69ee521ba728dc9d0dbece9cb40208f577db4a0a3edff0a19e9e4ff6ebad0b"
+    },
+    {
+      "path": "content/exams/hesi-a2/official-resources/index.md",
+      "mode": "100644",
+      "gitBlob": "d7fcb39d9ee676320a2e48c2a18e28f9a09c8e7c",
+      "bytes": 2721,
+      "sha256": "39bb4e15961870b88188b40b7a548a27819cb1f119931149480cbe57c060f3bf"
+    },
+    {
+      "path": "content/exams/hesi-a2/scenario-guide/index.md",
+      "mode": "100644",
+      "gitBlob": "7d7a762583fbd8262d59c3d6d6dfe260497759fa",
+      "bytes": 2988,
+      "sha256": "9dae6b2a5e12dedb158b2580d013b63293e62cb5103bccaca9855b43adda75af"
+    },
+    {
+      "path": "content/exams/hesi-a2/study-plan/index.md",
+      "mode": "100644",
+      "gitBlob": "a4469ea29ae1f39311f84df4d695181a954fb5bd",
+      "bytes": 3644,
+      "sha256": "98d0e772c0a43201c60b4206dee131cbdbac76fa46088654202d30d18df55ef0"
+    },
+    {
+      "path": "content/exams/nln-nex/_index.md",
+      "mode": "100644",
+      "gitBlob": "fda0f530cbb2a12570105bea7c854a4cce063673",
+      "bytes": 2599,
+      "sha256": "853022502b454bb4162e0f177053eac128c753054f17327bc22577b7eed0ee1e"
+    },
+    {
+      "path": "content/getting-started/diagrams/question-diagram-cb37e1ed6e9f656dd82a45ecae6a6774303ff438e358ada0f1d7f1d16723f18e.svg",
+      "mode": "100644",
+      "gitBlob": "fbb4729934fae6be477885a80127df4821a4d4c2",
+      "bytes": 847,
+      "sha256": "cb37e1ed6e9f656dd82a45ecae6a6774303ff438e358ada0f1d7f1d16723f18e"
+    },
+    {
+      "path": "content/getting-started/index.md",
+      "mode": "100644",
+      "gitBlob": "2d4553aa411c9b2c010a662e4ceed12aae323c27",
+      "bytes": 360,
+      "sha256": "c8f9bda1e2a11eae9ba8dde81b0ef981ffe9560c85b29d707b669f0ee4f3a0f0"
+    },
+    {
+      "path": "content/privacy/index.md",
+      "mode": "100644",
+      "gitBlob": "32b38b5ead5da3be354c56f30b85d56dfe92b200",
+      "bytes": 4705,
+      "sha256": "17ad7cbbe3f5422a5db974b4ed9a855820ea66a88a19b8f5f1cba741a095aecd"
+    },
+    {
+      "path": "data/exams.yaml",
+      "mode": "100644",
+      "gitBlob": "deaf38347dc76932923de8e1c53511d5ac5cfc2e",
+      "bytes": 1890,
+      "sha256": "1e4e9d6d1b8cfe79ae0a758c3b3913836a4c766e8b115c4c925167687d1a838f"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "mode": "100644",
+      "gitBlob": "3a5aa644ece8dfc87b086c535cde5b2f1aeb8b80",
+      "bytes": 7455,
+      "sha256": "2c84a5643d47a986428dedd2a9d6919e04752d983a0e0242993171133ccd28d0"
+    },
+    {
+      "path": "docs/DEPLOYMENT.md",
+      "mode": "100644",
+      "gitBlob": "7c9e0170c29e5809b0c68cce0a26a4ee141f1a4e",
+      "bytes": 4065,
+      "sha256": "10fea9cf6f32341d938c6f7b39049beb72be7760cf0665e05c4a788ea396317e"
+    },
+    {
+      "path": "docs/SOURCE_REVIEW.md",
+      "mode": "100644",
+      "gitBlob": "815887664a4cdf826d62c5ffded1bc57ac9b7596",
+      "bytes": 5020,
+      "sha256": "d70624786bf47fee4433937305d019e7447156b1b182a20e04ad624683a827e7"
+    },
+    {
+      "path": "docs/public-samples/ati-teas-7-initial-20261206.json",
+      "mode": "100644",
+      "gitBlob": "1e8513aaba7cf1584ee847bae761965b9747c1bb",
+      "bytes": 5508,
+      "sha256": "4527372714d4766807c88df65056e7afa14266c94ba9cb25594401e0ab9f82cd"
+    },
+    {
+      "path": "docs/public-samples/hesi-a2-initial-20261206.json",
+      "mode": "100644",
+      "gitBlob": "e14fafcf0610b2ab869d299014f73d02d0d329d5",
+      "bytes": 5378,
+      "sha256": "03e79a4c92a892199124cab11afc5ddff9c4958c28af1ee0224d35bd32a5f986"
+    },
+    {
+      "path": "docs/qa/2026-12-05-app-mount.md",
+      "mode": "100644",
+      "gitBlob": "4ad8a53a23b70e11e3a77ddeef5174b69408e24d",
+      "bytes": 1322,
+      "sha256": "3c99a67c7464711f01db56b894ccc1ef9ea02d510ae98dc69357ff15e3482d4e"
+    },
+    {
+      "path": "docs/qa/2026-12-05-exam-availability.md",
+      "mode": "100644",
+      "gitBlob": "d6cf7d2115095efb2459ecc23ab9fdf2c60eaf6a",
+      "bytes": 739,
+      "sha256": "e937d97c43552353254a7f07196262f5e35afafd590521da84f16e792a35dc90"
+    },
+    {
+      "path": "docs/qa/2026-12-05-exam-resource-hubs.md",
+      "mode": "100644",
+      "gitBlob": "b6da2374a1680c6c3adfa6cafdabc47fc2533203",
+      "bytes": 1279,
+      "sha256": "582b78624d161106642407b8ff46f2923eef0c518ceb3ea8d40f095b0fbc05e6"
+    },
+    {
+      "path": "docs/qa/2026-12-05-foundation/README.md",
+      "mode": "100644",
+      "gitBlob": "82643607bb13f3014644bf2332d9ee179639860e",
+      "bytes": 3468,
+      "sha256": "444f1010a1d2e4476b882c321829caafae01a2436e4f78587e010172d6c77eb3"
+    },
+    {
+      "path": "docs/qa/2026-12-05-foundation/browser-review.json",
+      "mode": "100644",
+      "gitBlob": "904168e0f60d5d1f9bd881965040207c5428c59d",
+      "bytes": 6853,
+      "sha256": "b6f8444833492a2b1a413b3ea2c9de85c81431a810ee470da19f5e408ed41183"
+    },
+    {
+      "path": "docs/qa/2026-12-05-foundation/review.json",
+      "mode": "100644",
+      "gitBlob": "f4ee30393ee32176f3ce997618dc7b7a53e8d8d9",
+      "bytes": 5054,
+      "sha256": "067f964bc7f774e0723c6171f6c8fedddcdae19bd4123f5893d90383ec358bb2"
+    },
+    {
+      "path": "docs/qa/2026-12-05-foundation/screenshots/1280-home.png",
+      "mode": "100644",
+      "gitBlob": "b6af9804bd8c70c852fa20fc516f93a73ecf3df5",
+      "bytes": 438472,
+      "sha256": "18d1eb2035a560cb90f6d23deeb19ae4c17d5da4f80e87a5051481143aecb3ec"
+    },
+    {
+      "path": "docs/qa/2026-12-05-foundation/screenshots/390-home.png",
+      "mode": "100644",
+      "gitBlob": "f202ba1218b8589fe0bf42218bc6ffaa576c840b",
+      "bytes": 352372,
+      "sha256": "2c2698e9976437c3a4d6c4f3e5db3c0b048d559d4e6da2336d2a30204e01ad73"
+    },
+    {
+      "path": "docs/qa/2026-12-05-foundation/screenshots/390-teas.png",
+      "mode": "100644",
+      "gitBlob": "93054b07114fc15dd5ab3bf21612228c4c41d2b6",
+      "bytes": 288255,
+      "sha256": "f9ca520d56ab36f54125e948a180158d598e7654f4208841151b4f394a1a6f67"
+    },
+    {
+      "path": "docs/qa/2026-12-05-foundation/screenshots/390-text-200-home.png",
+      "mode": "100644",
+      "gitBlob": "60f6c87a5664834d1bc57f32886f8d3a36cf19ab",
+      "bytes": 799615,
+      "sha256": "7521d39c9094672dfd5cef2317a952a4da11579e53d5c786ae9a83557e86b01c"
+    },
+    {
+      "path": "docs/qa/2026-12-05-foundation/screenshots/390-worked-example.png",
+      "mode": "100644",
+      "gitBlob": "0cb1d8338771c3396a48abd72e216b10305c8f45",
+      "bytes": 321501,
+      "sha256": "0210f53a9fce042a9ce25c0b5d8b2ba16a60107168ef085efa24e2189009d419"
+    },
+    {
+      "path": "docs/qa/2026-12-05-foundation/screenshots/worked-example-raw-svg.png",
+      "mode": "100644",
+      "gitBlob": "bd9565996d39cf723524d71f4c1498c2a6c6f5be",
+      "bytes": 7028,
+      "sha256": "fb94347ca53958b601bfd46db029f2301f2cc699a9b184b7ff09893bcfd37367"
+    },
+    {
+      "path": "docs/qa/2026-12-05-shared-app-handoff.md",
+      "mode": "100644",
+      "gitBlob": "c276f49a29f1bba8fda268d41785092d9b12dab3",
+      "bytes": 1069,
+      "sha256": "b2bac0c8f5fc4b925f6404a3e6beaf508842a6d62d710d56757b9add28573a71"
+    },
+    {
+      "path": "docs/qa/2026-12-05-website-analytics.md",
+      "mode": "100644",
+      "gitBlob": "8631d2a1866fc94678bcd1db5d79e4451d78f8d4",
+      "bytes": 2170,
+      "sha256": "736adaf056a76073d8fbae4f1d77a35e06a2ce6a12162113ff88689ab592f90b"
+    },
+    {
+      "path": "docs/qa/2026-12-06-ati-teas-7-cheat-sheet.json",
+      "mode": "100644",
+      "gitBlob": "46994f0c86e8c01aedd49571028f28005811ffd4",
+      "bytes": 5943,
+      "sha256": "6c3277f3ff500643eb334ca41517564aa38a5a522c3c63aa7e3af6bdb7be741d"
+    },
+    {
+      "path": "docs/qa/2026-12-06-ati-teas-7-first-release/390-reading-flowchart.png",
+      "mode": "100644",
+      "gitBlob": "a277bdce7b299c1bf2bc35e7dac11ec5cb6b5dbd",
+      "bytes": 63969,
+      "sha256": "bc9744af75ea60f6b2f47a732e7d5fd0214e8194ef268032b8a9543e552e046e"
+    },
+    {
+      "path": "docs/qa/2026-12-06-ati-teas-7-first-release/390-science-circulation.png",
+      "mode": "100644",
+      "gitBlob": "09ea621ab64a417e6a604db0347a9c2c10e1342d",
+      "bytes": 70754,
+      "sha256": "e79e8247ed7c19491f76b7aca71e4fd45422c537d58082614009d1d1fafada35"
+    },
+    {
+      "path": "docs/qa/2026-12-06-ati-teas-7-first-release/browser-review.json",
+      "mode": "100644",
+      "gitBlob": "3493e7c353049e73f9c2de6d7a9e378cbcc2fda2",
+      "bytes": 7361,
+      "sha256": "f6f61adb00c5e17d61fdd45184b627bf3d006c62904a9679fcdf87eccca340e7"
+    },
+    {
+      "path": "docs/qa/2026-12-06-ati-teas-7-first-release/receipt.json",
+      "mode": "100644",
+      "gitBlob": "ca5c1fb02818eef34d413b58277f513ad060581b",
+      "bytes": 1628,
+      "sha256": "7fdc5a721c5a2ca2c3862a39547f761626bda603d8da465c91b7083c5856f436"
+    },
+    {
+      "path": "docs/qa/2026-12-06-ati-teas-7-first-release/sample-review.json",
+      "mode": "100644",
+      "gitBlob": "41749f0ed7f68aab0b3890e41c920043dc6a46c5",
+      "bytes": 9712,
+      "sha256": "27a0e97d3fe68a3b4406ceec0dd8f30e9d9c617e5b1ecaf926ba047df1c0f0fb"
+    },
+    {
+      "path": "docs/qa/2026-12-06-ati-teas-7-prelaunch.json",
+      "mode": "100644",
+      "gitBlob": "abf36f9b5eba9167651bcf716d62c7d5048f6e59",
+      "bytes": 3959,
+      "sha256": "21e92861f6724f5b66e1e1b42a6569d13bad342019d566a2b14d1f2b1f445d81"
+    },
+    {
+      "path": "docs/qa/2026-12-06-ati-teas-7-printable-reference-sheets.json",
+      "mode": "100644",
+      "gitBlob": "efb56bb4ff4e999be52ee22820042a5410a8379c",
+      "bytes": 3676,
+      "sha256": "b5e25075dbc105786a380cf97809779d54fcd6ece15970cd03e00b5ae71b1df9"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-article/390-article-200percent.png",
+      "mode": "100644",
+      "gitBlob": "a1f29d5df7e0e69145e20fc6461bdc71aabb8125",
+      "bytes": 81537,
+      "sha256": "a5c1686471b5ddcd60b484658a7c877617363f1c45fdceac7a794d5523c23740"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-article/390-figure-1.png",
+      "mode": "100644",
+      "gitBlob": "ca8c8f61ce5a0e8b311657315be20298290b2d5d",
+      "bytes": 19335,
+      "sha256": "48c5a3c481561a0f18333221564c994e97590fa92588b97d759fcde71249fd5d"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-article/390-figure-4.png",
+      "mode": "100644",
+      "gitBlob": "d662d298b1d23bb53ced5817a0fc4bb2f84422fe",
+      "bytes": 11981,
+      "sha256": "7bfa1ae3efd3b780dc59e290262b9f46bba205e7fa5158a1e9bc4b634dffd44d"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-article/browser-review.json",
+      "mode": "100644",
+      "gitBlob": "9a3f94660a27b47267f63c86f75083e472520009",
+      "bytes": 2935,
+      "sha256": "ee5305533f261503529a6c4f9f98047747989e4672f9e0d1ee189de2fe2e24f4"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-article/final-pages-01.png",
+      "mode": "100644",
+      "gitBlob": "03ca6ec248761af5c35fed3b85e503714e276f11",
+      "bytes": 833768,
+      "sha256": "ff77a9d47fcb1b1d38017e99c5fcae8217ff560a5dc17fc3a9b9bfeb4e5b374c"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-article/final-pages-19.png",
+      "mode": "100644",
+      "gitBlob": "db04e1e9fbe9e84a24eb719cf2fbe50757661d12",
+      "bytes": 810752,
+      "sha256": "212221a78c699b38471c8c93963a14008ede7c13ca7088c8cef1e025ed95681e"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-article/final-pages-31.png",
+      "mode": "100644",
+      "gitBlob": "b2f4f833a2a6de824c87618c6f8a09ab95c39c16",
+      "bytes": 734622,
+      "sha256": "8aad15fc25bab62e865118b071002675926d270144dd1af81aac47ceff9eb4e3"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-article/pdf-review.json",
+      "mode": "100644",
+      "gitBlob": "b70403eaf790d27322e1885870571090c3e388b8",
+      "bytes": 672,
+      "sha256": "74e5a66fba52a1bd94d78a0416df84a00c936fa10972693e8e40e2a8b1b46c00"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-article/print-limitation.json",
+      "mode": "100644",
+      "gitBlob": "863a57e6f250a87b3d6788af21f44f5de44a63a5",
+      "bytes": 637,
+      "sha256": "183e7fe10c7246934fb3bb0108538a9d46bcd0ac1ebe6220bfa5b22b28a682eb"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-article/receipt.json",
+      "mode": "100644",
+      "gitBlob": "9329c3a42fa94cd97fc686c939520967a3fdc3e1",
+      "bytes": 6880,
+      "sha256": "77f4c9a99889c656569637115af180b5631432ad6195a84ffca1839bf1c85155"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-preparation/390-scenario.png",
+      "mode": "100644",
+      "gitBlob": "264ce1835e04fd3fd70692774c6cac3d77e524ff",
+      "bytes": 87202,
+      "sha256": "327d76ba5edecbbdeff583a1eccf76782838cf61a74077a9544f369dd664bb0d"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-preparation/390-study-plan.png",
+      "mode": "100644",
+      "gitBlob": "1cc612444fa2a1e95c3c567cf6bdc26173366de2",
+      "bytes": 58891,
+      "sha256": "adf3816861e6d83dd4343d992f65df7349ebe0159b77aa921411f66ff9ceffbf"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-preparation/draft-review.json",
+      "mode": "100644",
+      "gitBlob": "889e41964aa9376aec8137a71c700b00e65f7ccf",
+      "bytes": 913,
+      "sha256": "ebc998038d338049e10cb6b4669a002cebcf250e9cc961f2795ccb6c536852ce"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-preparation/receipt.json",
+      "mode": "100644",
+      "gitBlob": "124262c4cf32b28610b96d63b5364f67812ef491",
+      "bytes": 1160,
+      "sha256": "f21740db01cb594134bbd94ca529ae44270175e8a39d5984825baf9624a8f0e5"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-public-sample/1280-valve-dark.png",
+      "mode": "100644",
+      "gitBlob": "f49d5092007643f1abcb270795b102c183b7a237",
+      "bytes": 116915,
+      "sha256": "441cb5748b0f07fc2ec34a0f48d3fae87de386c15302439ad5537c0d69c7818d"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-public-sample/1280-valve-light.png",
+      "mode": "100644",
+      "gitBlob": "649e1174b9d39bbadd87674193815057743f3a73",
+      "bytes": 116621,
+      "sha256": "6c86635a487751cb035b4904d85b8b6327453e57cc9a1d2e870bafcd9ee55b8d"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-public-sample/320-large-text.png",
+      "mode": "100644",
+      "gitBlob": "3d0b330244e7c819d83c25c1a6e8dffcd18d2d18",
+      "bytes": 29304,
+      "sha256": "db785aa7a546751a3ad6af831c73537db509cf0c3e14c63ba71dea893d2ff88a"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-public-sample/320-mixed-number.png",
+      "mode": "100644",
+      "gitBlob": "19c9d9d6eb9b8ff46436a4388c19fb1223ddd5df",
+      "bytes": 48554,
+      "sha256": "1e1fd8b7185697f69ecdb508ae3853b6b4fc0665a27c40a5c7e1467b0d188305"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-public-sample/320-valve-dark.png",
+      "mode": "100644",
+      "gitBlob": "7818a7fc3dafd68cffbbde806cd68cdcce45ee2a",
+      "bytes": 32272,
+      "sha256": "2ed2284ff4f8cf15613929d69ec11e353975b42a5c07a14a8c7373cbeb0a8692"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-public-sample/320-valve-light.png",
+      "mode": "100644",
+      "gitBlob": "dbc5be7aa4b8b03fa2114356f24dbff187ba2a28",
+      "bytes": 31875,
+      "sha256": "585630a4f37ad199c88679120d57b8fd27c973fe3683aaea9bdeda5d062618b1"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-public-sample/390-mixed-number.png",
+      "mode": "100644",
+      "gitBlob": "e976439024fc0b9e16e1f0633fa858667c040cca",
+      "bytes": 78769,
+      "sha256": "a527bd940e472bd6ea8292213f6db3bc0513a8c53547ce590c946111749b4171"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-public-sample/390-valve-dark.png",
+      "mode": "100644",
+      "gitBlob": "6b8e9ecd8ba0a4c6df018275c48699874aa57b6c",
+      "bytes": 62847,
+      "sha256": "69ffb8674ef4daf8b0a451fe65a20e77fb4875791a2ab94ec579ee60c4b96666"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-public-sample/390-valve-light.png",
+      "mode": "100644",
+      "gitBlob": "ff057df78e2c846cdd070ed6bcbfed14eb9f2d28",
+      "bytes": 62423,
+      "sha256": "8555f5dff5f425bc93fba03e8281eefc84c37b0d93e6bb9b2fc48275118d2319"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-public-sample/acceptance.json",
+      "mode": "100644",
+      "gitBlob": "1e6ad21970643c4411aaf7bd6a45a625a6f19bc0",
+      "bytes": 951,
+      "sha256": "669a9a55142b05740eab4ab75676952dd14e636ff2fe5d12f53854bf5938d472"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-public-sample/sample-review-before-download-count-fix.json",
+      "mode": "100644",
+      "gitBlob": "8124d1ade722b2d5626461a11b684d45fdf0fa38",
+      "bytes": 8067,
+      "sha256": "24444075a42fb561518cb562b4a8cac2043e76edff1fdbdc7730a25338b9409a"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-public-sample/sample-review.json",
+      "mode": "100644",
+      "gitBlob": "9284c6ad7360b4874ae6078b40a13e33224a15b4",
+      "bytes": 7774,
+      "sha256": "1dc52225371b87534103c60d42db8b518073fe9b69d7a75158ff7f9483000fd1"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-public-sample/scratch-relocation.json",
+      "mode": "100644",
+      "gitBlob": "62c27ba07bae72a4ce651347d473df8cfabb9c4a",
+      "bytes": 685,
+      "sha256": "879102a18dc645b4175c6fc9672ec8de1098dd82a754a60dd3b9f907ef3bf671"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-question-diagram-presentation/320-dark-worked-example.png",
+      "mode": "100644",
+      "gitBlob": "d2687248eca0cbc5a741c66cb5680fe2a217b496",
+      "bytes": 324385,
+      "sha256": "6009e40c60eae8f38bcedde9c5df64effd74d87e2758061439bdc5b5e367950c"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-question-diagram-presentation/capture-first-dark.json",
+      "mode": "100644",
+      "gitBlob": "197e58903832bb735f89d7236f233b08aef33555",
+      "bytes": 4389,
+      "sha256": "88bb11194b6da82722e741ad640beca8868ffa79d850fc978a6d4b6a8050c2f0"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-question-diagram-presentation/capture-manifest.json",
+      "mode": "100644",
+      "gitBlob": "0693df347a7bc312cba5b15ee941c889bd0a5f6b",
+      "bytes": 151540,
+      "sha256": "4a1e32ffcd2b6da730fd6a7c7b173761e2b2a01d12490378ad986970c51e6c0b"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-question-diagram-presentation/color-contrast-regression.json",
+      "mode": "100644",
+      "gitBlob": "695ecb4cc11925b731b570b7c07583d5fdb0664d",
+      "bytes": 2216,
+      "sha256": "b543f01aaf9ee06c8d0e00d33b18f3fd6117d91197ab273dc0a6077f9819f988"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-question-diagram-presentation/contacts/diagram-ends-1280-dark.png",
+      "mode": "100644",
+      "gitBlob": "09b55a30202b47cc04e5e9dc87f624e4b2faee78",
+      "bytes": 559057,
+      "sha256": "4e234a08412365b891499a420c8839339ff7bf4df8e4df344710768eee73c397"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-question-diagram-presentation/contacts/diagram-ends-1280-light.png",
+      "mode": "100644",
+      "gitBlob": "d23d095d3e9572278ab0402584b2723d2515dcad",
+      "bytes": 557166,
+      "sha256": "c34688b07b02df2cca61507cd52fc3c91b55e9b91b8421421d297640ea17331d"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-question-diagram-presentation/contacts/diagram-ends-320-dark.png",
+      "mode": "100644",
+      "gitBlob": "dbc2fe2f54bff5de7ba54b5a0a3712c688383ef4",
+      "bytes": 253364,
+      "sha256": "7c603578cb757bfe48613a2fad78686315c1e3ef65b6f197b7ecf1217af9ef55"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-question-diagram-presentation/contacts/diagram-ends-320-light.png",
+      "mode": "100644",
+      "gitBlob": "c4347c5ebd5e1627bf953c256c7969cd7ec1aaa6",
+      "bytes": 245418,
+      "sha256": "35176f51f8a64fd0235f42fcbde5bb74ca533b9812ab5702d2c508213831c5e7"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-question-diagram-presentation/contacts/diagram-ends-390-dark.png",
+      "mode": "100644",
+      "gitBlob": "b620deafabca3069568b9bd8e996f1087537b639",
+      "bytes": 439879,
+      "sha256": "63c3d979d189485967f98679172a4796e754bf58b35adfb227d1bdd586b14a34"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-question-diagram-presentation/contacts/diagram-ends-390-light.png",
+      "mode": "100644",
+      "gitBlob": "aba2775e173381cfe2e68142d29207a1549bcf1e",
+      "bytes": 437814,
+      "sha256": "7c80706548b01f6d276d03bb0f05b7e8e568942f958fcb9973e03b3c94decde7"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-question-diagram-presentation/contacts/diagram-viewports-1280-dark.png",
+      "mode": "100644",
+      "gitBlob": "09b55a30202b47cc04e5e9dc87f624e4b2faee78",
+      "bytes": 559057,
+      "sha256": "4e234a08412365b891499a420c8839339ff7bf4df8e4df344710768eee73c397"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-question-diagram-presentation/contacts/diagram-viewports-1280-light.png",
+      "mode": "100644",
+      "gitBlob": "d23d095d3e9572278ab0402584b2723d2515dcad",
+      "bytes": 557166,
+      "sha256": "c34688b07b02df2cca61507cd52fc3c91b55e9b91b8421421d297640ea17331d"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-question-diagram-presentation/contacts/diagram-viewports-320-dark.png",
+      "mode": "100644",
+      "gitBlob": "25361c70f1a3bad94d89fdc0c35f4a0aa841441c",
+      "bytes": 253358,
+      "sha256": "7c6b2444bb9bd9fcf260d4a7cecd42e294a2439379d5bd11b986bd2fc32871a0"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-question-diagram-presentation/contacts/diagram-viewports-320-light.png",
+      "mode": "100644",
+      "gitBlob": "7200f20b4c748992e2a812c37972386f61c7e2a8",
+      "bytes": 245412,
+      "sha256": "0a235c0ef6f7d31739112208de53f2e792b452d84e4e219c9316baa0abbad456"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-question-diagram-presentation/contacts/diagram-viewports-390-dark.png",
+      "mode": "100644",
+      "gitBlob": "b620deafabca3069568b9bd8e996f1087537b639",
+      "bytes": 439879,
+      "sha256": "63c3d979d189485967f98679172a4796e754bf58b35adfb227d1bdd586b14a34"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-question-diagram-presentation/contacts/diagram-viewports-390-light.png",
+      "mode": "100644",
+      "gitBlob": "aba2775e173381cfe2e68142d29207a1549bcf1e",
+      "bytes": 437814,
+      "sha256": "7c80706548b01f6d276d03bb0f05b7e8e568942f958fcb9973e03b3c94decde7"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-question-diagram-presentation/contacts/raw-fullsize-all8.png",
+      "mode": "100644",
+      "gitBlob": "d2ea6159bc54c2864f2b5dacafabf8c802e7469d",
+      "bytes": 112028,
+      "sha256": "4e0f73118a20d6a479b10622fb50c532c33b94451fd8780fadc905171fbd753f"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-question-diagram-presentation/failed-attempt02-observations.json",
+      "mode": "100644",
+      "gitBlob": "fb9953033acaeda72afeae85bd297f6fe0f2bd46",
+      "bytes": 6525,
+      "sha256": "07a112946b7c3d326fdded37a9a04e8a45d89213fe8ad5910b9f61f275bfa3ea"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-question-diagram-presentation/manifest.json",
+      "mode": "100644",
+      "gitBlob": "1bc0533da68ae355dfcadd604059ffe68c4056a4",
+      "bytes": 8467,
+      "sha256": "453019c199a949d9e5787c35da9a54087ced8859d8d7166b52eb559aa429ec12"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-question-diagram-presentation/receipt.json",
+      "mode": "100644",
+      "gitBlob": "e889ac89cf8196f2a8fc34df7cf511f2d5abbaaf",
+      "bytes": 3320,
+      "sha256": "f900db31857eeb345d952f2ddf7ac69487cf63e4bcb71d2e6d05a8c1a09e1fef"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/article-320-light.png",
+      "mode": "100644",
+      "gitBlob": "121e6812178fb7ad86fa4a4f750e20cb526f1534",
+      "bytes": 45292,
+      "sha256": "bb7f6ba4217fb8dbeadce0895880721e02f3353fcde60fe480c3b9669ff38838"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/article-390-light.png",
+      "mode": "100644",
+      "gitBlob": "d43d89babbabcd493b98094ab4b24eea86f16cef",
+      "bytes": 81648,
+      "sha256": "cb77420cca4ca7dc82774204e739a500a3fdaf11a7bba33675c681724976ca63"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/article390-text200.png",
+      "mode": "100644",
+      "gitBlob": "2c2e4539bbe3ea6e16557813ece60f23121e9ba0",
+      "bytes": 76882,
+      "sha256": "d843f62adbf8da27c25130aebcf5d53a2640c0077df6c8bb122b65fc092a7594"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/browser-print-expanded-example.png",
+      "mode": "100644",
+      "gitBlob": "0516f8ceba668a5e642356b4498e75121364cfd1",
+      "bytes": 103694,
+      "sha256": "488c1c9206b9c045c3eb9f5bfb5dd9908fa7c8d799acdc0b2f814154ca5a6ecb"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/browser-print-proof.json",
+      "mode": "100644",
+      "gitBlob": "e35c5cfd3066be8f5c80cce96389ca61a9e5ca01",
+      "bytes": 156,
+      "sha256": "2a926facbb2de40cdbfc65adc641adff4199d8275722ecadbbe90b4ea7157861"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/browser-review.json",
+      "mode": "100644",
+      "gitBlob": "2cc496935c34e96766f757e7c3ab0f9a1d6b8bf2",
+      "bytes": 16726,
+      "sha256": "f9946693e5bd35a43cc150be2a9a551b6c1529dd27505f572bc14446767c1578"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/compact-final-reuse.json",
+      "mode": "100644",
+      "gitBlob": "39c063b0cfa6141b416f7a48867713b1dd600cdd",
+      "bytes": 283,
+      "sha256": "79b49542c0f887e3117685365e8bd8068f54a7d76ad750bdd21079c02740ebee"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/compact-pdf-diagnostic.json",
+      "mode": "100644",
+      "gitBlob": "1541adb51f93ff3a77beb31499cf8db3a4daa058",
+      "bytes": 1367,
+      "sha256": "af1b0ab6cf3ef14aafcdfd392188c68064b4dd7208c0fc399d5e9a851b7d8eb9"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/contact-320-light.png",
+      "mode": "100644",
+      "gitBlob": "817ca4832624fc7e377fd8071072f186000567d3",
+      "bytes": 1123985,
+      "sha256": "45d7b5d2e2ef6b49b2bdf4f9a2e005bd0830270dd9fd26a3212dda3b9efd863d"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/contact-390-light.png",
+      "mode": "100644",
+      "gitBlob": "93cf36a8eb54cf1f0b7837d5e9f858c4dbca7c93",
+      "bytes": 1716839,
+      "sha256": "0ae6aa2a8a69dc35ed6a990019769b5cce1f9eacd0fa5f90f3450a002eba0496"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/fixed-paper-theme-pixel-check.json",
+      "mode": "100644",
+      "gitBlob": "8c512202884c22e79e25db3ec79f409692c4b3f8",
+      "bytes": 2595,
+      "sha256": "27cf74b35c222329bace78d7551e5c532291faa31ccf1bd8e0f332cb2d8e30eb"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/full-pages-01.png",
+      "mode": "100644",
+      "gitBlob": "f0efca12799f3e3610237f09c0ee2fb092a3c618",
+      "bytes": 832696,
+      "sha256": "0b13aa43fd97558ab5d46e1ee8e6470042f0bd25c96ed29a5fdbe7e73ef28817"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/full-pages-19.png",
+      "mode": "100644",
+      "gitBlob": "db04e1e9fbe9e84a24eb719cf2fbe50757661d12",
+      "bytes": 810752,
+      "sha256": "212221a78c699b38471c8c93963a14008ede7c13ca7088c8cef1e025ed95681e"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/full-pages-31.png",
+      "mode": "100644",
+      "gitBlob": "b2f4f833a2a6de824c87618c6f8a09ab95c39c16",
+      "bytes": 734622,
+      "sha256": "8aad15fc25bab62e865118b071002675926d270144dd1af81aac47ceff9eb4e3"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/full-pdf-review.json",
+      "mode": "100644",
+      "gitBlob": "f5b826f7be4b97cb038fb0bdbc3eeb1aef86cdc7",
+      "bytes": 648,
+      "sha256": "4d012481d080dfdc05e6b5bfe5320d0e7a44ba243bda443bb22b75022b88b12a"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/local-build-validation.json",
+      "mode": "100644",
+      "gitBlob": "bd76cd63307eae11d79461c3f2f2c1470003a2c4",
+      "bytes": 540,
+      "sha256": "f97213a85b773233dbc0cb0f2b4168d41fe10a2f5e6c0c9d7b53f9b417d7dac8"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/receipt.json",
+      "mode": "100644",
+      "gitBlob": "759d5521c48f7fec05fffe56f65fa89fb44fa122",
+      "bytes": 8476,
+      "sha256": "c24a67548da0277b37306c84751658c70afcdff14574ceb38f7e92fb41cadc6c"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/sheet-1-color.png",
+      "mode": "100644",
+      "gitBlob": "33448c33157313e192c12be2f51879dcf130a656",
+      "bytes": 330638,
+      "sha256": "c66da013363791d1fcd30e9ad3f628abfa533d5e66c01bd739c81f139b31b2c6"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/sheet-1-grayscale.png",
+      "mode": "100644",
+      "gitBlob": "f896e16aebdb8cade2a9f11231818cb25a65a12f",
+      "bytes": 133997,
+      "sha256": "2b3245aeb2053cc5fce9f06d4287ffb71a2a9437900a976406ebdbdf4f06e3b9"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/sheet-2-color.png",
+      "mode": "100644",
+      "gitBlob": "be839853df979d66c72422bb1b81473b279dfde6",
+      "bytes": 425802,
+      "sha256": "e8784c93776897f00d4d72244e0b18ec002c21331336e14e7d6e2fa4c176f26c"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/sheet-2-grayscale.png",
+      "mode": "100644",
+      "gitBlob": "a2f49d37160e657bdcacaac4c454bd0b3346cf5d",
+      "bytes": 175830,
+      "sha256": "6886933678f68de3b3493995b2f12640b39b2eb977bf702161aca88446ea4adc"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/sheet-3-color.png",
+      "mode": "100644",
+      "gitBlob": "99cb01ff85a9deceb2d020fe50e2f193d56b7e3f",
+      "bytes": 406519,
+      "sha256": "46c28b5c00924d6983e088f4954892f3da498e8ea0c3d71940b4603dc67f5b05"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/sheet-3-grayscale.png",
+      "mode": "100644",
+      "gitBlob": "5f5130f4c774a2d44ca3cb1dd200b0102e0c711d",
+      "bytes": 163491,
+      "sha256": "b462d550170329f4aa30c47cf0df55a542972bc3404312b5b3e68a61e01f5099"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/sheet-4-color.png",
+      "mode": "100644",
+      "gitBlob": "7b6644dfc149a916006d8f817115e54b966d7748",
+      "bytes": 444046,
+      "sha256": "0aa64cf2ac08bc4a7b728315c9cea99890db285ec38ef2c5b1e2747d2073f0a5"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/sheet-4-grayscale.png",
+      "mode": "100644",
+      "gitBlob": "a371d18598ed532350820302a45e3cb08170553f",
+      "bytes": 174253,
+      "sha256": "cf5fa6337c0d0f6819cff7ee289516ffe3af85888e196a6f863bdfee40763cf4"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/sheet-5-color.png",
+      "mode": "100644",
+      "gitBlob": "88b4c5c96bfd85e34dd9bdc44f89fe63c718911f",
+      "bytes": 423521,
+      "sha256": "331b819522153ba5254c9b4f46a004939a1a351f641a0850a3114112cad79cdd"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/sheet-5-grayscale.png",
+      "mode": "100644",
+      "gitBlob": "42c3819c223006f8b8e2c24dad5fc9e123640810",
+      "bytes": 172048,
+      "sha256": "99a26848255ed055e8d3bdbd551eb25b79aa94ccf6bcfd04839a9d9557e3ea56"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/sheet-6-color.png",
+      "mode": "100644",
+      "gitBlob": "18c5b8df0b692a8accd4dc766092f11fd3baa508",
+      "bytes": 471155,
+      "sha256": "1408c750e43711f8fa28790ee0fae594414fc78f9d13287c48e948a9c21f4466"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-reference-sheets/sheet-6-grayscale.png",
+      "mode": "100644",
+      "gitBlob": "f7358da270bf8f06b61a0c9958d84c53aa1a1fa5",
+      "bytes": 183399,
+      "sha256": "74acaa5a305fdaf8250657d231cb77a9d1963df646d87da78109617c44426516"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-release-preparation/1280-hub.png",
+      "mode": "100644",
+      "gitBlob": "5d89a3e07cb6b48c807af180cd147ba954abb7a2",
+      "bytes": 444548,
+      "sha256": "30778490368eae4c8213f77586ad3e6f2719d0ade547c11fb14f2a48770acd6f"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-release-preparation/320-cheat-sheet.png",
+      "mode": "100644",
+      "gitBlob": "121e6812178fb7ad86fa4a4f750e20cb526f1534",
+      "bytes": 45292,
+      "sha256": "bb7f6ba4217fb8dbeadce0895880721e02f3353fcde60fe480c3b9669ff38838"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-release-preparation/320-home.png",
+      "mode": "100644",
+      "gitBlob": "bbc127a4a793645b2cb80d20533d26fdc981418e",
+      "bytes": 357238,
+      "sha256": "895690739c94d986b9e3c57d21ffd5c1051795657fdec524efc8920d6c50f4a5"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-release-preparation/320-hub.png",
+      "mode": "100644",
+      "gitBlob": "3ca9806ffabe3b354be05c23b8547af1f6688fc5",
+      "bytes": 398802,
+      "sha256": "2d4e89f56dd6ffe4d7d741f5cffccaedd9f808cb4ca3fbb17b7f619e2c0114f9"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-release-preparation/390-requested-dark-cheat-sheet.png",
+      "mode": "100644",
+      "gitBlob": "c8bd15c5e0b1aa1251a11bd3016cfbea9e93eb76",
+      "bytes": 85099,
+      "sha256": "a0466296eeb7ef82d659024ed07ce89c6ab77512d550f10e99a206836392e542"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-release-preparation/article-acceptance.json",
+      "mode": "100644",
+      "gitBlob": "0354e9acc5ee33ee87532c8fb197c01e888fc08c",
+      "bytes": 2371,
+      "sha256": "1f55ed675dc9c58fadff70066db0071ffd718ef22548c8b132496097c37e717e"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-release-preparation/browser-review.json",
+      "mode": "100644",
+      "gitBlob": "4c6d25a0392cf8dbe755bb9f188775983912cb71",
+      "bytes": 10314,
+      "sha256": "42521ff2206a2a63d2f2c759a50d86d249b52d1716fddd8a531c8faa49776747"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-release-preparation/changed-paths.json",
+      "mode": "100644",
+      "gitBlob": "f7e5929f32dad2ceb366c922d0c20a14a108840d",
+      "bytes": 2275,
+      "sha256": "f1fbd0bc335f071131abb198cbfc2562f80eda47b922138d98726c4eaf27c436"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-release-preparation/download-build-validation.json",
+      "mode": "100644",
+      "gitBlob": "69ccb014bd865912cc63e40cb45acdf98877125b",
+      "bytes": 380,
+      "sha256": "c72814dde3f0f8363cb3c13434706baba0e4b9f6b5d3816ce7429af78d10c88b"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-release-preparation/full-pdf-page-01.png",
+      "mode": "100644",
+      "gitBlob": "48e57febb84403ec8e7c9437d253d6fac3e16aaf",
+      "bytes": 138864,
+      "sha256": "4cd29ad59e11d876322b8ea08fabd5fde9edc70258f509b764dfb4b7255584d4"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-release-preparation/full-pdf-review.json",
+      "mode": "100644",
+      "gitBlob": "8de50c807bb39f7c0f3ee5570d6ff25ba278f269",
+      "bytes": 4186,
+      "sha256": "a26b5bbe539f0771f23215c89b0cd8fa05410a84b76f2af4287c7e12a67d4e39"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-release-preparation/leaf-browser-review.json",
+      "mode": "100644",
+      "gitBlob": "4668f757870b56443e31a2faeeacac81e8b42bdc",
+      "bytes": 21672,
+      "sha256": "3338a1fe88ce06c110eeb643047de6572c0137a0baede118ab482edf32048191"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-release-preparation/overlap-correction.json",
+      "mode": "100644",
+      "gitBlob": "712c0da7f8042feb1e090c1fc518d33a17c5e99e",
+      "bytes": 922,
+      "sha256": "0c1f140a3d959aed39f7e119c715818d865c16c3c4f23de3b6408cb61819c90e"
+    },
+    {
+      "path": "docs/qa/2026-12-06-hesi-a2-release-preparation/receipt.json",
+      "mode": "100644",
+      "gitBlob": "7389a2638fb80b6fcc04f178cfb3b08c72af7503",
+      "bytes": 15547,
+      "sha256": "9d077f58e50b077782bd4564fc5d1d5b363491ade992d75ef02aa739c90f5089"
+    },
+    {
+      "path": "docs/releases/2026-12-05-cloudflare/README.md",
+      "mode": "100644",
+      "gitBlob": "6b64913402cb66ebafa11078016655ccc889e46f",
+      "bytes": 3752,
+      "sha256": "7ed0984917ddc1821565197940ad2d86c17550d71ab5af21434d5d810f2a2be1"
+    },
+    {
+      "path": "docs/releases/2026-12-05-cloudflare/deploy.log",
+      "mode": "100644",
+      "gitBlob": "43b53c35eb1753ddc032c4156c258bdfd80ea2c9",
+      "bytes": 9776,
+      "sha256": "44fd5179594a199d3b85a6e4dce73384beb9ee8090928e1696ecde7f377efaa0"
+    },
+    {
+      "path": "docs/releases/2026-12-05-cloudflare/live-browser.json",
+      "mode": "100644",
+      "gitBlob": "dd236c757da1d19a1f0e83af2d57fb6c5cde2aea",
+      "bytes": 6805,
+      "sha256": "da18267de03b079b399df9787b5d47ad29284fe9301d209008f753ae87d0d9b7"
+    },
+    {
+      "path": "docs/releases/2026-12-05-cloudflare/live-http.json",
+      "mode": "100644",
+      "gitBlob": "87843f39cd1fe8e2f433d009674cc21fde599180",
+      "bytes": 26479,
+      "sha256": "1679e7b32c9e0e8c03a9662b7d0f13f26b4f9b5ae00e3156361ae57d9fe6b5bc"
+    },
+    {
+      "path": "docs/releases/2026-12-05-cloudflare/release.json",
+      "mode": "100644",
+      "gitBlob": "368fea29b59ba04267be64043460bd0c2a5a1409",
+      "bytes": 1722,
+      "sha256": "c6d0af04992618bc5ddeeea4acb328c0fd45a650004c257203d715785bf6fcd6"
+    },
+    {
+      "path": "docs/releases/2026-12-05-cloudflare/screenshots/1280-home.png",
+      "mode": "100644",
+      "gitBlob": "b6af9804bd8c70c852fa20fc516f93a73ecf3df5",
+      "bytes": 438472,
+      "sha256": "18d1eb2035a560cb90f6d23deeb19ae4c17d5da4f80e87a5051481143aecb3ec"
+    },
+    {
+      "path": "docs/releases/2026-12-05-cloudflare/screenshots/390-app.png",
+      "mode": "100644",
+      "gitBlob": "33723aa08745f629aba594498a788ac789d438d5",
+      "bytes": 86484,
+      "sha256": "281d3568ec67e786f1500ea98064d2a64b386fca144c473561be925dddea4500"
+    },
+    {
+      "path": "docs/releases/2026-12-05-cloudflare/screenshots/390-home.png",
+      "mode": "100644",
+      "gitBlob": "f202ba1218b8589fe0bf42218bc6ffaa576c840b",
+      "bytes": 352372,
+      "sha256": "2c2698e9976437c3a4d6c4f3e5db3c0b048d559d4e6da2336d2a30204e01ad73"
+    },
+    {
+      "path": "docs/releases/2026-12-05-cloudflare/screenshots/390-worked-example.png",
+      "mode": "100644",
+      "gitBlob": "8c6b0ee55b03b24d47c5ef5147b96fb56c74c024",
+      "bytes": 321636,
+      "sha256": "61a0c709edc8a65d0cf6759796a893d44f9b587932476d5db92b6366e74c3430"
+    },
+    {
+      "path": "docs/releases/2026-12-05-flutter-preview/README.md",
+      "mode": "100644",
+      "gitBlob": "b9091dcd8f9dda99979fdced6578ffb90d84a7b0",
+      "bytes": 2533,
+      "sha256": "1d2019e39f23309639789a26429eb832a9c82dea3c4d6b978ed1482cb7484c38"
+    },
+    {
+      "path": "docs/releases/2026-12-05-flutter-preview/live-browser.json",
+      "mode": "100644",
+      "gitBlob": "ad8e5f2f0c2949a8b658b65248c303b6c9fc4fca",
+      "bytes": 6907,
+      "sha256": "b39dbc718701881069b7364dc08d0c1c893a24ec48f521269afe52d6ea5b8c39"
+    },
+    {
+      "path": "docs/releases/2026-12-05-flutter-preview/live-http.json",
+      "mode": "100644",
+      "gitBlob": "8353555cd5ba102357f21c9fdadf23632fef6b8e",
+      "bytes": 28467,
+      "sha256": "23209b5ca20f23b225086402e4e3c68c4f41a2b068386d85dcdaf4f953b756d5"
+    },
+    {
+      "path": "docs/releases/2026-12-05-flutter-preview/scrubs-app-desktop.png",
+      "mode": "100644",
+      "gitBlob": "54a8685b7e0d175ae8b660c3eee11d8a18284c49",
+      "bytes": 584533,
+      "sha256": "9b6c30c2170c24c4495c769e04c46a11e18972fc3d35a68e9767d48e8d975050"
+    },
+    {
+      "path": "docs/releases/2026-12-05-flutter-preview/scrubs-app-splash-360.png",
+      "mode": "100644",
+      "gitBlob": "10f451aed8f390b76fb6909a8df44acc864811e6",
+      "bytes": 142919,
+      "sha256": "8b2007d312cbeefba61d4587c03c45dbc680c8bf1f81a5b725d05cd402c1df7a"
+    },
+    {
+      "path": "docs/releases/2026-12-05-shared-mastery-app/README.md",
+      "mode": "100644",
+      "gitBlob": "b654851d12fa25d049104ae7afce6c53eb3303fe",
+      "bytes": 2935,
+      "sha256": "27b8b51cebf65f340683f4e8cbc88c96599df12a1e91042a63c9bf53a9a24dec"
+    },
+    {
+      "path": "docs/releases/2026-12-05-shared-mastery-app/desktop-library.png",
+      "mode": "100644",
+      "gitBlob": "dce2d184c9740c166b36c3e7d874bccc9f55477a",
+      "bytes": 286008,
+      "sha256": "fcb28e627d3a6157a01c03f9e654595af347a2efed79ca4391b83460b3108363"
+    },
+    {
+      "path": "docs/releases/2026-12-05-shared-mastery-app/live-browser.json",
+      "mode": "100644",
+      "gitBlob": "fb001b9b76de3d0f868463d77169a13d30805cd2",
+      "bytes": 6968,
+      "sha256": "be355d1e99ec7f88bd87fbfbdf1d35f1451cb3f13ba6a527cd60c4046d6c715c"
+    },
+    {
+      "path": "docs/releases/2026-12-05-shared-mastery-app/live-flutter.json",
+      "mode": "100644",
+      "gitBlob": "e8e4c8a39b7dc3846cbb43dfd9c1631b24b20768",
+      "bytes": 917,
+      "sha256": "603536060b9eede0e41457b87b5e0127d155fe755ff64cf97f218495262dd2f9"
+    },
+    {
+      "path": "docs/releases/2026-12-05-shared-mastery-app/live-http.json",
+      "mode": "100644",
+      "gitBlob": "f101a7e6896c450ae3fc6e0e0152beb90ee037f3",
+      "bytes": 29021,
+      "sha256": "9f0a1d02ff68703a498d6b0bae05c4aaa4bd5504e05da2e47b90a3a23f879f68"
+    },
+    {
+      "path": "docs/releases/2026-12-05-shared-mastery-app/mobile-library.png",
+      "mode": "100644",
+      "gitBlob": "06497c75f5224cecfd1fd624eb517217cec4a473",
+      "bytes": 84546,
+      "sha256": "a4db8a9742fd452dc18f5e72da7815d871c97b442ece615bcf6bd2f681142f71"
+    },
+    {
+      "path": "docs/releases/2026-12-05-shared-mastery-app/mobile-splash.png",
+      "mode": "100644",
+      "gitBlob": "0ca26e65181157c4d1ed46ea2c109fec6e3a242d",
+      "bytes": 118714,
+      "sha256": "54c4ee373462ddb8ce0efe6ad631889a07cad146cfa69a4cb09084018375dcb0"
+    },
+    {
+      "path": "docs/releases/2026-12-05-website-analytics.md",
+      "mode": "100644",
+      "gitBlob": "5fec7d598be080c4ddb3975dd700bfac86281608",
+      "bytes": 1812,
+      "sha256": "f9099a3032d179bb697799b769ee337937aefbda9f8d9c3518db4a0270bff657"
+    },
+    {
+      "path": "docs/releases/2026-12-06-ati-teas-7/deployment.log",
+      "mode": "100644",
+      "gitBlob": "da3acd854283520a20dfcb619edee6412f049ba3",
+      "bytes": 9339,
+      "sha256": "170edb9554aa5b0e499f687b048add9dc842692246dcc0f6c115e705daae186e"
+    },
+    {
+      "path": "docs/releases/2026-12-06-ati-teas-7/live-http.json",
+      "mode": "100644",
+      "gitBlob": "4b67310be3a8398cd2161ce1e9339ffa91cc3388",
+      "bytes": 29735,
+      "sha256": "9434735ea85a2eb420afb10e4001863c632207449666a4217b971b417dad0fb5"
+    },
+    {
+      "path": "docs/releases/2026-12-06-ati-teas-7/live-mobile-heart-valves.png",
+      "mode": "100644",
+      "gitBlob": "09ea621ab64a417e6a604db0347a9c2c10e1342d",
+      "bytes": 70754,
+      "sha256": "e79e8247ed7c19491f76b7aca71e4fd45422c537d58082614009d1d1fafada35"
+    },
+    {
+      "path": "docs/releases/2026-12-06-ati-teas-7/live-mobile-shuttle-map.png",
+      "mode": "100644",
+      "gitBlob": "a277bdce7b299c1bf2bc35e7dac11ec5cb6b5dbd",
+      "bytes": 63969,
+      "sha256": "bc9744af75ea60f6b2f47a732e7d5fd0214e8194ef268032b8a9543e552e046e"
+    },
+    {
+      "path": "docs/releases/2026-12-06-ati-teas-7/live-sample.json",
+      "mode": "100644",
+      "gitBlob": "a9ea316f0d411f6c67e027063e5d476656a4942a",
+      "bytes": 9714,
+      "sha256": "9b9ce6c3d2f56fe7162cddcc4f4761941e96d0c7eb96280af1e00d1975eed7f1"
+    },
+    {
+      "path": "docs/releases/2026-12-06-ati-teas-7/release.json",
+      "mode": "100644",
+      "gitBlob": "ffe5adfc061c8669cac79f7c1cadbdb8c32afd57",
+      "bytes": 4027,
+      "sha256": "08cf8bed1af85758cc45436f68b27a61ff25d8a735f226e7ce64ff06b2a41fd8"
+    },
+    {
+      "path": "go.mod",
+      "mode": "100644",
+      "gitBlob": "313dd50444aaae7c4e6fb0b8b8987b050b20d84e",
+      "bytes": 276,
+      "sha256": "ea8d67ec251d820b9f6ca82dd7c4e9874c3dcf557b9a2167d88e79da45166bc4"
+    },
+    {
+      "path": "go.sum",
+      "mode": "100644",
+      "gitBlob": "2c3250e555db65456ab520d3e410d4b24c93866a",
+      "bytes": 877,
+      "sha256": "92055267b878e07a8cfa31b22da152e175367ed05e61e5aa8b0a84c2e31a7f91"
+    },
+    {
+      "path": "hugo.yaml",
+      "mode": "100644",
+      "gitBlob": "56a9567e5631192de309479be198a5ac3d0b198d",
+      "bytes": 1320,
+      "sha256": "3312b564c818e296ab8a786f6f64de2a653358cf4373d9fa6d25de7e4de1985a"
+    },
+    {
+      "path": "layouts/404.html",
+      "mode": "100644",
+      "gitBlob": "8b9c3840eb53e65c03de3d2020dd4c16b7d76e76",
+      "bytes": 404,
+      "sha256": "4bbd36db28fc893b074f923dffeea3b6bf8c73eacefcf963cb7ab835de06c452"
+    },
+    {
+      "path": "layouts/_default/_markup/render-image.html",
+      "mode": "100644",
+      "gitBlob": "1f82dfee58562527c128f5d0b2ffa69338858c28",
+      "bytes": 391,
+      "sha256": "b23c991bc390def6c56e780c2ace8759cfde125cac380334635021c4babeb55b"
+    },
+    {
+      "path": "layouts/_default/app.html",
+      "mode": "100644",
+      "gitBlob": "bf8fe1ffbd646eeeb8455fee3392e6543a7a1976",
+      "bytes": 503,
+      "sha256": "da844d5635c07d9db3183caa1609c1b394d9a402a090a4f08623ee2130a97507"
+    },
+    {
+      "path": "layouts/_default/exam.html",
+      "mode": "100644",
+      "gitBlob": "ea8f2c82172b7734b12c0128915db5e24c353137",
+      "bytes": 1462,
+      "sha256": "1ff8714b43fff647c1b127fa0f3e97381d9a086f3a0d4814a501fe96d9238f41"
+    },
+    {
+      "path": "layouts/_default/exams.html",
+      "mode": "100644",
+      "gitBlob": "5eb10e2e253614756aaab082be95dd7ed50e4664",
+      "bytes": 1665,
+      "sha256": "6e81695223dfb7e2514c94aa888ec7f35a038039f4755d4320d7ce18275af64a"
+    },
+    {
+      "path": "layouts/_default/getting-started.html",
+      "mode": "100644",
+      "gitBlob": "e94cdddb79f3bda4eb28bd77d2ecc3ce7526501e",
+      "bytes": 4672,
+      "sha256": "2bbc4181dba1d91e7a568d77abcf549a0f03c657d47349c79832f6e2b26408f1"
+    },
+    {
+      "path": "layouts/_default/list.html",
+      "mode": "100644",
+      "gitBlob": "21ebbf9377a84a6904f39685dad0026b5dd392df",
+      "bytes": 267,
+      "sha256": "5bd5aa24007981633dbf52e9c494e03fea84c387b44a6b8237a04c1c4472e08c"
+    },
+    {
+      "path": "layouts/_default/single.html",
+      "mode": "100644",
+      "gitBlob": "7aaacb5c5e1436a4b969f74490cd913eb624e72c",
+      "bytes": 387,
+      "sha256": "6e756df1ad930ee46f502db14ee35d1b5eb01d2bfc89f2e13692bd5888be4657"
+    },
+    {
+      "path": "layouts/home.html",
+      "mode": "100644",
+      "gitBlob": "9731d738f4a207c4491db9c2d928a870428f52bb",
+      "bytes": 4877,
+      "sha256": "3ae2ff5ced69441e2a59032995c593b3f7d91afa306aeef2ed7b464a0c3a73b4"
+    },
+    {
+      "path": "layouts/partials/components/public_question_diagram.html",
+      "mode": "100644",
+      "gitBlob": "5ff467c58a824fedbaedd2977c8c7afa6b81345c",
+      "bytes": 4148,
+      "sha256": "aa31eea3570144d6fa722c72a28ad2bf913b467c5839c2d89f7941ca45eb3ab0"
+    },
+    {
+      "path": "layouts/partials/components/website_ga4.html",
+      "mode": "100644",
+      "gitBlob": "965fd4d4b57104e24442bc6e75adb5a1b519b7a1",
+      "bytes": 1155,
+      "sha256": "c123f34dd4dbead0432e74219046450ea082e23dc3a70598ebe5382befcbc694"
+    },
+    {
+      "path": "layouts/partials/hb/modules/footer/index.html",
+      "mode": "100644",
+      "gitBlob": "8fb276ee223d647c1fe75aa74aa78fc435b9d9ec",
+      "bytes": 1236,
+      "sha256": "aa50c6ee5796b73677296d24c3fa8bce9fbb2eaabb853b195e84b2e7211a4bdb"
+    },
+    {
+      "path": "layouts/partials/hb/modules/header/index.html",
+      "mode": "100644",
+      "gitBlob": "49fd05e6605d679957ddb12c05dcd19605ad6b3b",
+      "bytes": 1452,
+      "sha256": "24be88d2427360fa42ef51a058bc66dc13b2a2c3541aa8d65a8c10b49bbf0dca"
+    },
+    {
+      "path": "layouts/partials/hugopress/modules/scrubs/hooks/head-end.html",
+      "mode": "100644",
+      "gitBlob": "e4234988ee38ffdd6d26a52755de309c12ba13e3",
+      "bytes": 1286,
+      "sha256": "b9a5beb2b5d23ff6cea1c03becf66c987c8b9d42937c86a7e883b84ff4578f8f"
+    },
+    {
+      "path": "layouts/partials/scrubs/brand-mark.html",
+      "mode": "100644",
+      "gitBlob": "277986b25848efa97e5dd7586f654dd7d4919daf",
+      "bytes": 345,
+      "sha256": "a2381001db18652bc4fdd29282bff0e5548138ffe5a3ec42896c681f2c770666"
+    },
+    {
+      "path": "package-lock.json",
+      "mode": "100644",
+      "gitBlob": "945d492de6f1638da555403c7d7b5cf11df4b0be",
+      "bytes": 99883,
+      "sha256": "d4ee945b0ff1b170c7314adea707cd3d168613dadcb754ff764f004cb2e219e8"
+    },
+    {
+      "path": "package.json",
+      "mode": "100644",
+      "gitBlob": "d7ed97cbd4455bbc8494bc3a24bf6a5c53f1499e",
+      "bytes": 481,
+      "sha256": "500ce54bbc972adb4eeadf3967deddfebcd458a80eb131114d6b27e2d1bb914f"
+    },
+    {
+      "path": "postcss.config.js",
+      "mode": "100644",
+      "gitBlob": "01a201ec3f80da89580ba8f280fb6e97f3d87b81",
+      "bytes": 165,
+      "sha256": "80fb2e11d3ebf5be189a70e18bcee9827d97a31e4d026e45b72feea45220d830"
+    },
+    {
+      "path": "scripts/build_site.sh",
+      "mode": "100644",
+      "gitBlob": "39f6610f6202a69ab3df5056cfc37cff51e894bd",
+      "bytes": 1305,
+      "sha256": "dbd7760024b3d3bd0e042cfa7d9fd99c0005e95f464bd53264f1a3319b498f82"
+    },
+    {
+      "path": "scripts/check-browser.mjs",
+      "mode": "100644",
+      "gitBlob": "87b595851fa49db66e7b9816c533206c82b24ff4",
+      "bytes": 33880,
+      "sha256": "9c308adaa856ff57fc60270d5d55118728c4ea3bd87b41262323879c0cd6d952"
+    },
+    {
+      "path": "scripts/check-live.mjs",
+      "mode": "100644",
+      "gitBlob": "cfdbc56de60d3d60bc76fff308f166f1ecd853ea",
+      "bytes": 10870,
+      "sha256": "a5017830ec416bc2c8f56f98addf2bf61af1f0ad3d93fdf5356e6c36634c41a5"
+    },
+    {
+      "path": "scripts/deploy_site.sh",
+      "mode": "100755",
+      "gitBlob": "a34c0beeba7bb5f6032ea9bd23785ee49f4accf6",
+      "bytes": 665,
+      "sha256": "8c82d6abbbb4e165e3f2599955e034a76c2cc9b5923a1e00a028919844aa95cf"
+    },
+    {
+      "path": "scripts/website-analytics.mjs",
+      "mode": "100644",
+      "gitBlob": "2b4241241b55e7de834369dc73035565ce4148fb",
+      "bytes": 345,
+      "sha256": "badb955ea63889e7c1a89938a14486f73f4241e165e7bda27ef87ab5e657526d"
+    },
+    {
+      "path": "static/_headers",
+      "mode": "100644",
+      "gitBlob": "4baa859cff48fd27ab6c0fe283e31da6bfb4d809",
+      "bytes": 154,
+      "sha256": "ff1402ec023b21bd6866b84ab50c5659e3e63751a8ea9b11e7c8acac57c598a2"
+    },
+    {
+      "path": "static/favicon.svg",
+      "mode": "100644",
+      "gitBlob": "24a0891b980cebbf05c8271fb86340831596fdcb",
+      "bytes": 427,
+      "sha256": "0fb5579e86c5fcd282c6f13ef0b0fab7865e303a522349ab530b484dc94bcfac"
+    },
+    {
+      "path": "static/images/next-chapter.svg",
+      "mode": "100644",
+      "gitBlob": "413fda0f86fc672ec36be97b90d7a939e2c82028",
+      "bytes": 3623,
+      "sha256": "f9bfab4edfc22f8055dcd49458f6406c8e17404b906fc928ecbf6a125635b4df"
+    },
+    {
+      "path": "tests/hosting.test.mjs",
+      "mode": "100644",
+      "gitBlob": "66c2d1b30f46f018f4440893250ba96c0adf2763",
+      "bytes": 1089,
+      "sha256": "2c460b31f51aee67a8cca9bf7fa883266a5b7ac55ce352e12a845537b1e88c04"
+    },
+    {
+      "path": "worker/index.mjs",
+      "mode": "100644",
+      "gitBlob": "c1799beb5d407742e9a7ad769811b2e4a4d89f02",
+      "bytes": 251,
+      "sha256": "23db7d8911e5c393a6b2dd359bb1223692b62702b7b09e3d6b193fb001484d6d"
+    },
+    {
+      "path": "wrangler.jsonc",
+      "mode": "100644",
+      "gitBlob": "970e4042c1730cc2ab034d6284635fe88622d6f0",
+      "bytes": 515,
+      "sha256": "4bfd6bafc2d02b9ae5cc6a35d328cc55eecb7129a41c494a4be38f0e76d840c7"
+    }
+  ],
+  "passthroughLinks": {
+    "node_modules": "/Users/fe/Projects/flutter/PathToScrubs.com/node_modules",
+    "static/app": "/Users/fe/Projects/flutter/PathToScrubs.com/static/app",
+    ".local-state": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-state"
+  },
+  "sharedDeploymentLock": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-state/website-deploy.lock",
+  "packageLockSha256": "d4ee945b0ff1b170c7314adea707cd3d168613dadcb754ff764f004cb2e219e8",
+  "installedDependencyLockSha256": "350ef559dd6ec3363726bf302d17d287c3e541963f3d08f9f1a0ee2bf1f0fb50",
+  "existingAppBundleFiles": [
+    {
+      "path": ".last_build_id",
+      "bytes": 32,
+      "sha256": "c70236384cd2083643f09b1b773f0a7d2f3d903befc79472f5479cd956f5ba59"
+    },
+    {
+      "path": "app-install.css",
+      "bytes": 1300,
+      "sha256": "f0a1e3af016e583f87e31b8cb948bd992682d5bf2221ffc23d386569912dfcff"
+    },
+    {
+      "path": "app-install.js",
+      "bytes": 10343,
+      "sha256": "3542988da3fb52d19f5f4350d09761c612aed180458824949cc8a714c666dbd7"
+    },
+    {
+      "path": "assets/AssetManifest.bin",
+      "bytes": 6975,
+      "sha256": "009ed4f904917cecd08d4f444c74b9992d53db2294a1d85dae9f422ede64fdb9"
+    },
+    {
+      "path": "assets/AssetManifest.bin.json",
+      "bytes": 9302,
+      "sha256": "29dc03f4c1a27a7b2325ebb0c41eecf8955850e74862d26927b767dccdb776e4"
+    },
+    {
+      "path": "assets/FontManifest.json",
+      "bytes": 3519,
+      "sha256": "ae49b4a72a7ae8a14302104d9b07c5a36ff57ccfbdc41074eee8fda9cf2c598d"
+    },
+    {
+      "path": "assets/NOTICES",
+      "bytes": 1483318,
+      "sha256": "a13be536232b695883be5637350e6d2258c4d9390080dfdd23d97d460dfa0b21"
+    },
+    {
+      "path": "assets/assets/branding/launch-art.webp",
+      "bytes": 73340,
+      "sha256": "aa5e9318e5b37fdd44af055f2c0abff706d94e3d0768376a7717c89f0e25cb6b"
+    },
+    {
+      "path": "assets/assets/icon_1024_transparent.png",
+      "bytes": 26227,
+      "sha256": "996e01798783d8b9c144eb6771d34775950df2a088db3324e6ef498ad73ceb77"
+    },
+    {
+      "path": "assets/assets/icons/AppIcons.ttf",
+      "bytes": 1140,
+      "sha256": "febedf1661ffaa93aee98e7edc65e3d5992a229a5b3cdee145cf1e33fa6f7586"
+    },
+    {
+      "path": "assets/assets/icons/google.svg",
+      "bytes": 28036,
+      "sha256": "a16f47de284070c964b616d4578d27de108849d62a05a2b1f6532a469c96859e"
+    },
+    {
+      "path": "assets/fonts/MaterialIcons-Regular.otf",
+      "bytes": 13812,
+      "sha256": "06e65c5105ce3b3fa26f63e1c1002d939cf2b06c227632090c251d50c568ef7e"
+    },
+    {
+      "path": "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf",
+      "bytes": 844,
+      "sha256": "9d8d1c5ec8089b5396386bd145d98f128749144ed62bccd1d111464bdda59fd0"
+    },
+    {
+      "path": "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_AMS-Regular.ttf",
+      "bytes": 70936,
+      "sha256": "85f9f2224f9d30491039423bd936340739c6a4fdcf6f313bfdd9a23731785c6c"
+    },
+    {
+      "path": "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Caligraphic-Bold.ttf",
+      "bytes": 18208,
+      "sha256": "ed6f3b5e041d169286db66d08b4887959d12affa1b39428be03cff3df0b00e0c"
+    },
+    {
+      "path": "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Caligraphic-Regular.ttf",
+      "bytes": 17564,
+      "sha256": "0ea93868466abdda9d8a7ade5429c333d72604cb8027f45a89109fad56f37db2"
+    },
+    {
+      "path": "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Fraktur-Bold.ttf",
+      "bytes": 24400,
+      "sha256": "1c74228270fff6b69c11207af193ba4a9df3205679d2b5a59ea4c6afa47d5330"
+    },
+    {
+      "path": "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Fraktur-Regular.ttf",
+      "bytes": 23904,
+      "sha256": "7fb43e3bc460c918cc1bc285ba333d918aa94ffd785c61746f04217d2a07c561"
+    },
+    {
+      "path": "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-Bold.ttf",
+      "bytes": 59704,
+      "sha256": "afba779276abb90d01d7dd4fb5690842738900749074106ab2d95efde4f35863"
+    },
+    {
+      "path": "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-BoldItalic.ttf",
+      "bytes": 43364,
+      "sha256": "8f7ded0679aabf079c651e003d7bd02b749d62b06feb67cb7a089584bc8b74d9"
+    },
+    {
+      "path": "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-Italic.ttf",
+      "bytes": 46536,
+      "sha256": "5d1f693d3abbfe380ec17587d0127a14389d5d9ad63265575efd692b97c7b046"
+    },
+    {
+      "path": "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-Regular.ttf",
+      "bytes": 68376,
+      "sha256": "334f933a72d058b6c48afffacbdbc26d876a5836caab3ad9a3053e65ab00cd90"
+    },
+    {
+      "path": "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Math-BoldItalic.ttf",
+      "bytes": 38184,
+      "sha256": "30a340e7be0633c46ab02e8c785b70a0c2af9535b20731eef46edab2cb8e9ab9"
+    },
+    {
+      "path": "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Math-Italic.ttf",
+      "bytes": 39912,
+      "sha256": "d8864703a46f8f8480ce559f0b45e427ea45dc896c83b69650b8d6996b192261"
+    },
+    {
+      "path": "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_SansSerif-Bold.ttf",
+      "bytes": 32588,
+      "sha256": "2e16724cc46345311b9bba1df70305cbdd5a7d7c02fadb8012388e3b86a805a1"
+    },
+    {
+      "path": "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_SansSerif-Italic.ttf",
+      "bytes": 29860,
+      "sha256": "181f761261a61c2aca909519f10a1650e5d5c457bf8ab272d9218bb4f68fcb3b"
+    },
+    {
+      "path": "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_SansSerif-Regular.ttf",
+      "bytes": 28708,
+      "sha256": "b43cecc782fea7c1f765e3cd434c724230f3d427d8c8fd8c32112d82920f519d"
+    },
+    {
+      "path": "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Script-Regular.ttf",
+      "bytes": 23520,
+      "sha256": "076ecacccedc95379909bcb77ae8321b3c84e246ac585d7ad48b0d2dd4ce7ea7"
+    },
+    {
+      "path": "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size1-Regular.ttf",
+      "bytes": 11932,
+      "sha256": "55d56f5a9989b75015060e0780a67d077a3e384dc53eeac750f45b1fc3bf80d0"
+    },
+    {
+      "path": "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size2-Regular.ttf",
+      "bytes": 11080,
+      "sha256": "7a9f51ca341ba9367d7dd6897a80c7fa371694b0fa97ffd4444256cf8b000c68"
+    },
+    {
+      "path": "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size3-Regular.ttf",
+      "bytes": 7028,
+      "sha256": "82af052b616478aa46a690a1f6337f23b529ee6fd7f6a58fa8939fee31c772e4"
+    },
+    {
+      "path": "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size4-Regular.ttf",
+      "bytes": 10008,
+      "sha256": "bb58709dd6babc8831cbcd714db69a90ed60da20f4e37bf7b06e680ee007a180"
+    },
+    {
+      "path": "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Typewriter-Regular.ttf",
+      "bytes": 34560,
+      "sha256": "ef8bbd91d323fef1ec40bc046fe1e90dfc6c332619c59d912a893eb9a9fcea1d"
+    },
+    {
+      "path": "assets/packages/material_ui/shaders/ink_sparkle.frag",
+      "bytes": 8890,
+      "sha256": "2dca5ab93d4ec29e963f996f3916320ba60825e9537dfb149a68008c7a16b026"
+    },
+    {
+      "path": "assets/packages/purchases_flutter/assets/web/purchases_js_hybrid_mappings.js",
+      "bytes": 1055114,
+      "sha256": "95e9c8a67093a39f293267b2fc3467f612f2852ed7119f9501c50fee7017aa6d"
+    },
+    {
+      "path": "assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-Bold.ttf",
+      "bytes": 298048,
+      "sha256": "331215ec6445f41e98d8971251bb6237e722907f4101faae990583accfe79545"
+    },
+    {
+      "path": "assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-BoldItalic.ttf",
+      "bytes": 308292,
+      "sha256": "7f804549c941ceaac0a9635389ed09c4bbc86e4bfe37589191dacd1b5b0e26a5"
+    },
+    {
+      "path": "assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-Italic.ttf",
+      "bytes": 306880,
+      "sha256": "afb869eee8643d09915c3286edb61dad66278ceb1511c79b474ce21548421bcd"
+    },
+    {
+      "path": "assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-Regular.ttf",
+      "bytes": 296856,
+      "sha256": "5a57f0184000371cb22fe3fcea4c500354cab1a69efaf7beaf3e6eca6ecfefea"
+    },
+    {
+      "path": "assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/OFL.txt",
+      "bytes": 4387,
+      "sha256": "b81c4d4dc0a9f72c9155e78187316e016e2012a8102468804173dc61468b906d"
+    },
+    {
+      "path": "assets/packages/tokenizer_prep_firebase/assets/icons/AppIcons.ttf",
+      "bytes": 4316,
+      "sha256": "341976af0b9b11dca7530bd14e2166183f64401c4738b3fbe9ab74dbcde548f9"
+    },
+    {
+      "path": "assets/packages/tokenizer_prep_firebase/assets/icons/code.svg",
+      "bytes": 322,
+      "sha256": "4d99b9cef641a8d3b8855b7d63a0d189876e749c7e48fb68a145d514a6d1ca9a"
+    },
+    {
+      "path": "assets/packages/tokenizer_prep_firebase/assets/icons/contact.svg",
+      "bytes": 614,
+      "sha256": "226dfc9faac5660dff9e5b39a54f3bf29e1dc98cf44fcf0617168bf51a9b58fa"
+    },
+    {
+      "path": "assets/packages/tokenizer_prep_firebase/assets/icons/email.svg",
+      "bytes": 638,
+      "sha256": "e7675494b8621456ce9b4e0789562391f868190b442267502e4c080844289a08"
+    },
+    {
+      "path": "assets/packages/tokenizer_prep_firebase/assets/icons/github.svg",
+      "bytes": 1000,
+      "sha256": "28c651ec7766701e2bb2fa7e840b3d8492b0111c3899e65fa89722a2a49409f8"
+    },
+    {
+      "path": "assets/packages/tokenizer_prep_firebase/assets/icons/google.svg",
+      "bytes": 28036,
+      "sha256": "a16f47de284070c964b616d4578d27de108849d62a05a2b1f6532a469c96859e"
+    },
+    {
+      "path": "assets/packages/tokenizer_prep_firebase/assets/icons/logout.svg",
+      "bytes": 397,
+      "sha256": "c388a8d2e11d9b7a6353f57428b6866801a141047ff0ca42572a2b7090e588e3"
+    },
+    {
+      "path": "assets/packages/tokenizer_prep_firebase/assets/icons/menu.svg",
+      "bytes": 1413,
+      "sha256": "ad954b0a215040928b6294002a32cf74a5902eb873927a9c1808b3a0894f5f8c"
+    },
+    {
+      "path": "assets/packages/tokenizer_prep_firebase/assets/icons/menuleft.svg",
+      "bytes": 653,
+      "sha256": "23bc338756e5ccd25d5878c424ee4cd301078c013d60697983d129944faebde3"
+    },
+    {
+      "path": "assets/packages/tokenizer_prep_firebase/assets/icons/peace.svg",
+      "bytes": 1096,
+      "sha256": "e013d74d0a9234505b7f4a32736fb8de26f9655540c42dfe806266131ba363b0"
+    },
+    {
+      "path": "assets/packages/tokenizer_prep_firebase/assets/icons/quiz_finished_mark.svg",
+      "bytes": 429,
+      "sha256": "43898b95a7aface983b07c015e605e7ee61977c1d01c3c0e27e42ec2564ad7d6"
+    },
+    {
+      "path": "assets/packages/tokenizer_prep_firebase/assets/icons/rate.svg",
+      "bytes": 498,
+      "sha256": "7e24ac797eb85ef07d717bb5a242575dfd2361b5c02c5af53ec7a9f22e351227"
+    },
+    {
+      "path": "assets/packages/tokenizer_prep_firebase/assets/icons/trophyoutline.svg",
+      "bytes": 1350,
+      "sha256": "efe77ab1211ed64ae624ee67cfb7f88310904bb96ce9f6aedc8eb694be0fa7a6"
+    },
+    {
+      "path": "assets/packages/tokenizer_prep_firebase/assets/icons/web.svg",
+      "bytes": 802,
+      "sha256": "9b93ef2b05e7fe25451d3a783e1960ea4339defdee827395320918198de00b3f"
+    },
+    {
+      "path": "assets/packages/tokenizer_prep_firebase/assets/images/translation/README.md",
+      "bytes": 614,
+      "sha256": "527e760144710d6911c8b3c44987517bc0f4f58dc3afbfe809a7a1bc77885c5b"
+    },
+    {
+      "path": "assets/packages/tokenizer_prep_firebase/assets/images/translation/google-translate-color.png",
+      "bytes": 8322,
+      "sha256": "13ba2624dd65b0bd00b41cf775df73f5a1d6c898c78ea7675485dc8b10715380"
+    },
+    {
+      "path": "assets/packages/tokenizer_prep_firebase/assets/images/translation/google-translate-white.png",
+      "bytes": 6123,
+      "sha256": "1fdfd41d1528f726e6a3198dfaf49c2be19f770d4e3da9ed83bb8c50652602fc"
+    },
+    {
+      "path": "assets/shaders/ink_sparkle.frag",
+      "bytes": 8890,
+      "sha256": "2dca5ab93d4ec29e963f996f3916320ba60825e9537dfb149a68008c7a16b026"
+    },
+    {
+      "path": "assets/shaders/stretch_effect.frag",
+      "bytes": 6737,
+      "sha256": "ab412f07a5b9b50b67a885b24dbe16929738ae28630407d6490c924caf0a3220"
+    },
+    {
+      "path": "canvaskit/canvaskit.js",
+      "bytes": 87031,
+      "sha256": "4719b51c8e2a4e2371c3b35286db039efdf76dcf7459fb810bf5fccaa22ee36c"
+    },
+    {
+      "path": "canvaskit/canvaskit.js.symbols",
+      "bytes": 1363368,
+      "sha256": "d92e5bc59f105c86e22bdfded2a5382ee57429c86baa844d276bf6556afef722"
+    },
+    {
+      "path": "canvaskit/canvaskit.wasm",
+      "bytes": 7315452,
+      "sha256": "f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c"
+    },
+    {
+      "path": "canvaskit/chromium/canvaskit.js",
+      "bytes": 86270,
+      "sha256": "b836e30a284ba783ffc91cc6adbedaa54efe95d1816e42781bb7234a7f0d3160"
+    },
+    {
+      "path": "canvaskit/chromium/canvaskit.js.symbols",
+      "bytes": 1242746,
+      "sha256": "9673748931b829c2aa06964e578a2db47263579ab156b32670fb08f83ae6f372"
+    },
+    {
+      "path": "canvaskit/chromium/canvaskit.wasm",
+      "bytes": 5463539,
+      "sha256": "e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f"
+    },
+    {
+      "path": "canvaskit/skwasm.js",
+      "bytes": 63987,
+      "sha256": "02e82120e4ebcc4517d6592ce23c3923380937ce63d00c7fd08c4db7ead30643"
+    },
+    {
+      "path": "canvaskit/skwasm.js.symbols",
+      "bytes": 1550388,
+      "sha256": "d54fc40630a92e8f06a42784e8ae8a231f52390bf6083e1daa2853626586192a"
+    },
+    {
+      "path": "canvaskit/skwasm.wasm",
+      "bytes": 3612593,
+      "sha256": "eee8d9962314004a929380cfcc44ccdec7319710647529265fb9abd3a05cc2a7"
+    },
+    {
+      "path": "canvaskit/skwasm_heavy.js",
+      "bytes": 64100,
+      "sha256": "545e678be9cdb965395a9c24593d72cfe88f90759d53b3509c4f8b1df03acb15"
+    },
+    {
+      "path": "canvaskit/skwasm_heavy.js.symbols",
+      "bytes": 1682276,
+      "sha256": "c4ab331060550d2f7bc9228c3c9983fece3b48d805ba7b8d65fa0f824d64efd3"
+    },
+    {
+      "path": "canvaskit/skwasm_heavy.wasm",
+      "bytes": 5232730,
+      "sha256": "7f038b46cf04e0237a80a506cfab62af7195d487a4a00949c99274737a88373b"
+    },
+    {
+      "path": "canvaskit/webparagraph/canvaskit.js",
+      "bytes": 76114,
+      "sha256": "6a95972eb213d410941a4b092715cab960b2572e46ca9459af6ead7dd5cac073"
+    },
+    {
+      "path": "canvaskit/webparagraph/canvaskit.js.symbols",
+      "bytes": 967481,
+      "sha256": "f4a7075d029e64cbec18b97af282636cd05b60ca23f2544c245598aa22a355e4"
+    },
+    {
+      "path": "canvaskit/webparagraph/canvaskit.wasm",
+      "bytes": 3753480,
+      "sha256": "01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e"
+    },
+    {
+      "path": "canvaskit/wimp.js",
+      "bytes": 59634,
+      "sha256": "7a8fd95fc849389c510bcb142331a5a9d7890fa0f5881401dbb32a52a63bd2f4"
+    },
+    {
+      "path": "canvaskit/wimp.js.symbols",
+      "bytes": 1810678,
+      "sha256": "2e40054b1bfc5ca8503dc251c239bb5a821181301531ba7b09b2974023143b5a"
+    },
+    {
+      "path": "canvaskit/wimp.wasm",
+      "bytes": 3604775,
+      "sha256": "01d9aac38a88f55db167d4318932f568a421a1a402b13585789bedecf5f731fd"
+    },
+    {
+      "path": "favicon.png",
+      "bytes": 2857,
+      "sha256": "cdbf8e3bb5df34da087077e86d00b97878ebc421c2ec614fb2e7d6d9ac4ef8ca"
+    },
+    {
+      "path": "flutter.js",
+      "bytes": 13169,
+      "sha256": "d2e7708f08b4a5b2a1bcd9671d2ff96f07daa0fd58e847d073d4e4ebff96f98f"
+    },
+    {
+      "path": "flutter.js.map",
+      "bytes": 58794,
+      "sha256": "c8f1de3ab2e18affff2370674be06a88240038974c8fd8ca892f1ada076a330f"
+    },
+    {
+      "path": "flutter_bootstrap.js",
+      "bytes": 16182,
+      "sha256": "ca4eac92c79cb0ae6cc9fefa4b03db7621542cfca76c7768e4681a2cc4181a27"
+    },
+    {
+      "path": "flutter_service_worker.js",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "icons/Icon-192.png",
+      "bytes": 8230,
+      "sha256": "6cdf2549383404d7f89edd33f2843061655cc29243e751a0ffa5fdd6a80298e2"
+    },
+    {
+      "path": "icons/Icon-512.png",
+      "bytes": 18893,
+      "sha256": "7b996a550654f68a82edce2b45a5276d5563963b14a181f1976b741b413e5188"
+    },
+    {
+      "path": "icons/Icon-maskable-192.png",
+      "bytes": 4665,
+      "sha256": "cd700abb290e91d542ac14f5eba36f894027f09b56bffb982758467286cd910b"
+    },
+    {
+      "path": "icons/Icon-maskable-512.png",
+      "bytes": 14393,
+      "sha256": "8ec422b9dabeb479cfcd3357eac74f6606d5e1cf61d5de41fc94ad1975772963"
+    },
+    {
+      "path": "index.html",
+      "bytes": 4966,
+      "sha256": "b57ebbc0318e39da687ae9ebcdd6b59f53a1a85337faa4a063baab728219bbba"
+    },
+    {
+      "path": "main.dart.js",
+      "bytes": 7120609,
+      "sha256": "1895f114400215c533fe39191f474699c83d9ecf1e29a339217ecd5e9b5264b7"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 680,
+      "sha256": "a85ac1a9ed074762a04966dff5db18bc671950883282d1cde48ec2491a20fe97"
+    },
+    {
+      "path": "startup.js",
+      "bytes": 925,
+      "sha256": "725a06012e5117156074324dc32dcaea89e84ba4b8280af040854bc7505cecc8"
+    },
+    {
+      "path": "version.json",
+      "bytes": 99,
+      "sha256": "ab57f1dbdb8a5a897024ce74ee99201ce3bd9ff25710e07bed9fa71438d59d7f"
+    }
+  ],
+  "appBundleCopiedOrBuilt": false,
+  "privateWranglerConfiguration": "Inherited unchanged by the existing deploy script; not read, copied or modified",
+  "sourcePushVerification": "Owned by primary; this local helper performs no remote request",
+  "qaOrDeploymentPerformed": false
+}

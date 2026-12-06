@@ -1,0 +1,392 @@
+{
+  "generatedAt": "2026-12-06T19:18:02.479Z",
+  "build": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/hesi-a2-public-sample-release-20261206/542cbc02-d728-4717-867d-76518cc69b34/release-source-correction01/public",
+  "target": "https://pathtoscrubs.com",
+  "browser": "isolated Playwright Chromium",
+  "scope": "Public website, checklist, and handoff to the Flutter app document. App runtime is checked separately.",
+  "checks": [
+    {
+      "name": "All website routes at 1280px",
+      "status": "pass",
+      "details": {
+        "width": 1280,
+        "routes": [
+          "/",
+          "/exams/",
+          "/exams/ati-teas-7/",
+          "/exams/hesi-a2/",
+          "/exams/nln-nex/",
+          "/getting-started/",
+          "/about/",
+          "/privacy/"
+        ]
+      }
+    },
+    {
+      "name": "All website routes at 768px",
+      "status": "pass",
+      "details": {
+        "width": 768,
+        "routes": [
+          "/",
+          "/exams/",
+          "/exams/ati-teas-7/",
+          "/exams/hesi-a2/",
+          "/exams/nln-nex/",
+          "/getting-started/",
+          "/about/",
+          "/privacy/"
+        ]
+      }
+    },
+    {
+      "name": "All website routes at 390px",
+      "status": "pass",
+      "details": {
+        "width": 390,
+        "routes": [
+          "/",
+          "/exams/",
+          "/exams/ati-teas-7/",
+          "/exams/hesi-a2/",
+          "/exams/nln-nex/",
+          "/getting-started/",
+          "/about/",
+          "/privacy/"
+        ]
+      }
+    },
+    {
+      "name": "All website routes at 320px",
+      "status": "pass",
+      "details": {
+        "width": 320,
+        "routes": [
+          "/",
+          "/exams/",
+          "/exams/ati-teas-7/",
+          "/exams/hesi-a2/",
+          "/exams/nln-nex/",
+          "/getting-started/",
+          "/about/",
+          "/privacy/"
+        ]
+      }
+    },
+    {
+      "name": "Keyboard navigation and FAQ at 1280px",
+      "status": "pass",
+      "details": {
+        "width": 1280,
+        "mobileMenuChecked": false,
+        "skipLink": true,
+        "mainAction": true,
+        "faq": true
+      }
+    },
+    {
+      "name": "Keyboard navigation and FAQ at 390px",
+      "status": "pass",
+      "details": {
+        "width": 390,
+        "mobileMenuChecked": true,
+        "skipLink": true,
+        "mainAction": true,
+        "faq": true
+      }
+    },
+    {
+      "name": "School checklist works with keyboard and resets on refresh",
+      "status": "pass",
+      "details": {
+        "items": 5,
+        "keyboard": true,
+        "reset": true,
+        "refreshReset": true,
+        "math": {
+          "checked": true,
+          "equations": 1
+        }
+      }
+    },
+    {
+      "name": "Worked example and neutral SVG are readable and keyboard-scrollable",
+      "status": "pass",
+      "details": {
+        "mathResult": "75 minutes",
+        "rawSVG": "/getting-started/diagrams/question-diagram-cb37e1ed6e9f656dd82a45ecae6a6774303ff438e358ada0f1d7f1d16723f18e.svg",
+        "keyboardScroll": true,
+        "metrics": {
+          "width": 324,
+          "scrollWidth": 560,
+          "svgWidth": 560,
+          "intrinsicWidth": 560,
+          "labels": [
+            {
+              "text": "1.25 hours",
+              "size": 22,
+              "inside": true
+            },
+            {
+              "text": "75 minutes",
+              "size": 22,
+              "inside": true
+            },
+            {
+              "text": "Multiply by 60",
+              "size": 19,
+              "inside": true
+            },
+            {
+              "text": "1 hour = 60 minutes",
+              "size": 18,
+              "inside": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Dark diagram labels contrast with opaque nodes and the transparent canvas surface",
+      "status": "pass",
+      "details": {
+        "paints": {
+          "bodyBackground": "rgb(255, 255, 255)",
+          "surface": "rgb(20, 35, 56)",
+          "svgBackground": "rgba(0, 0, 0, 0)",
+          "canvasFill": "rgba(0, 0, 0, 0)",
+          "nodeFills": [
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)"
+          ],
+          "labels": [
+            {
+              "text": "1.25 hours",
+              "fill": "rgb(238, 245, 255)"
+            },
+            {
+              "text": "75 minutes",
+              "fill": "rgb(238, 245, 255)"
+            },
+            {
+              "text": "Multiply by 60",
+              "fill": "rgb(238, 245, 255)"
+            },
+            {
+              "text": "1 hour = 60 minutes",
+              "fill": "rgb(238, 245, 255)"
+            }
+          ],
+          "supportingText": [
+            {
+              "text": "Scroll sideways if needed. Open full-size diagram in a new tab",
+              "color": "rgb(196, 212, 231)"
+            },
+            {
+              "text": "Open full-size diagram in a new tab",
+              "color": "rgb(170, 209, 255)"
+            },
+            {
+              "text": "Text description",
+              "color": "rgb(170, 209, 255)"
+            },
+            {
+              "text": "To convert hours to minutes, multiply the number of hours by 60. Example: 1.25 hours multiplied by 60 equals 75 minutes.",
+              "color": "rgb(196, 212, 231)"
+            }
+          ]
+        },
+        "labelContrasts": [
+          {
+            "text": "1.25 hours",
+            "surface": 14.420960139768916,
+            "nodes": [
+              11.175618213806164,
+              11.175618213806164
+            ]
+          },
+          {
+            "text": "75 minutes",
+            "surface": 14.420960139768916,
+            "nodes": [
+              11.175618213806164,
+              11.175618213806164
+            ]
+          },
+          {
+            "text": "Multiply by 60",
+            "surface": 14.420960139768916,
+            "nodes": [
+              11.175618213806164,
+              11.175618213806164
+            ]
+          },
+          {
+            "text": "1 hour = 60 minutes",
+            "surface": 14.420960139768916,
+            "nodes": [
+              11.175618213806164,
+              11.175618213806164
+            ]
+          }
+        ],
+        "minimumTextContrast": 4.5,
+        "pageThemeUnchanged": true
+      }
+    },
+    {
+      "name": "Practice app link at 1280px",
+      "status": "pass",
+      "details": {
+        "width": 1280,
+        "appPreview": true,
+        "keyboard": true
+      }
+    },
+    {
+      "name": "Practice app link at 390px",
+      "status": "pass",
+      "details": {
+        "width": 390,
+        "appPreview": true,
+        "keyboard": true
+      }
+    },
+    {
+      "name": "Missing pages use the authored recovery response",
+      "status": "pass",
+      "details": {
+        "missingPageStatus": 404,
+        "robots": "noindex"
+      }
+    },
+    {
+      "name": "Mobile pages support 200% text resize",
+      "status": "pass",
+      "details": {
+        "viewport": 390,
+        "textScale": 2,
+        "routes": 8
+      }
+    },
+    {
+      "name": "No-JavaScript navigation, checklist and content remain usable",
+      "status": "pass",
+      "details": {
+        "visibleNavigation": true,
+        "nativeFAQ": true,
+        "usableChecklist": true
+      }
+    },
+    {
+      "name": "Every internal link and fragment resolves",
+      "status": "pass",
+      "details": {
+        "links": [
+          "/",
+          "/#main-content",
+          "/about/",
+          "/about/#main-content",
+          "/app/",
+          "/app/#/quiz-setup/ati-teas-7",
+          "/app/#/quiz-setup/hesi-a2",
+          "/exams/",
+          "/exams/#main-content",
+          "/exams/ati-teas-7/",
+          "/exams/ati-teas-7/#main-content",
+          "/exams/ati-teas-7/cheat-sheet/",
+          "/exams/ati-teas-7/exam-blueprint/",
+          "/exams/ati-teas-7/exam-experience/",
+          "/exams/ati-teas-7/free-practice-exam/",
+          "/exams/ati-teas-7/official-resources/",
+          "/exams/ati-teas-7/scenario-guide/",
+          "/exams/ati-teas-7/study-plan/",
+          "/exams/hesi-a2/",
+          "/exams/hesi-a2/#main-content",
+          "/exams/hesi-a2/cheat-sheet/",
+          "/exams/hesi-a2/exam-blueprint/",
+          "/exams/hesi-a2/exam-experience/",
+          "/exams/hesi-a2/free-practice-exam/",
+          "/exams/hesi-a2/official-resources/",
+          "/exams/hesi-a2/scenario-guide/",
+          "/exams/hesi-a2/study-plan/",
+          "/exams/nln-nex/",
+          "/exams/nln-nex/#main-content",
+          "/getting-started/",
+          "/getting-started/#main-content",
+          "/getting-started/diagrams/question-diagram-cb37e1ed6e9f656dd82a45ecae6a6774303ff438e358ada0f1d7f1d16723f18e.svg",
+          "/privacy/",
+          "/privacy/#main-content"
+        ],
+        "pages": 24
+      }
+    },
+    {
+      "name": "Assets stay local with no browser or network errors",
+      "status": "pass",
+      "details": {
+        "localFontFiles": 1,
+        "externalRequests": 0,
+        "browserErrors": 0
+      }
+    }
+  ],
+  "screenshots": [
+    "1280-home.png",
+    "1280-exams.png",
+    "1280-teas.png",
+    "1280-hesi.png",
+    "1280-nex.png",
+    "1280-getting-started.png",
+    "1280-about.png",
+    "1280-privacy.png",
+    "768-home.png",
+    "768-exams.png",
+    "768-teas.png",
+    "768-hesi.png",
+    "768-nex.png",
+    "768-getting-started.png",
+    "768-about.png",
+    "768-privacy.png",
+    "390-home.png",
+    "390-exams.png",
+    "390-teas.png",
+    "390-hesi.png",
+    "390-nex.png",
+    "390-getting-started.png",
+    "390-about.png",
+    "390-privacy.png",
+    "320-home.png",
+    "320-exams.png",
+    "320-teas.png",
+    "320-hesi.png",
+    "320-nex.png",
+    "320-getting-started.png",
+    "320-about.png",
+    "320-privacy.png",
+    "390-checklist-complete.png",
+    "390-worked-example.png",
+    "worked-example-raw-svg.png",
+    "320-dark-worked-example.png",
+    "1280-app-entry.png",
+    "390-app-entry.png",
+    "390-text-200-home.png",
+    "390-text-200-teas.png",
+    "390-text-200-getting-started.png",
+    "390-no-javascript-home.png",
+    "390-no-javascript-checklist.png"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "failedRequests": [],
+  "httpFailures": [],
+  "stubbedAnalyticsRequests": 63,
+  "cleanup": {
+    "contextsClosed": 15,
+    "browserClosed": true,
+    "serverStarted": false,
+    "serverClosed": true
+  },
+  "browserVersion": "145.0.7632.6",
+  "status": "pass"
+}

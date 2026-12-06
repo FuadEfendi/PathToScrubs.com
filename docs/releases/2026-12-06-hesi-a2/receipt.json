@@ -1,0 +1,45 @@
+{
+  "examId": "hesi-a2",
+  "verifiedAtUtc": "2026-12-06T19:19:37.412104+00:00",
+  "result": "PASS",
+  "sourceRepository": "/Users/fe/Projects/flutter/PathToScrubs.com",
+  "sourceCommit": "b9f049fdf4bc104919ea25f1b6634407d2c6574d",
+  "sourcePushedAndRemoteVerified": true,
+  "initialSourceCommit": "43f9d1d0b028e45da2869aef4ccd51296514b16a",
+  "deployment": {
+    "method": "Existing npm run deploy:site from isolated exact committed source; existing original shared deploylock reused.",
+    "worker": "pathtoscrubs-com",
+    "domain": "https://pathtoscrubs.com",
+    "version": "9cb612ae-681e-4047-a9fe-e5023de06463",
+    "sourceIsolated": true,
+    "concurrentWorkingChangesPreserved": true,
+    "appBuild": false,
+    "existingAppBundleFilesUnchanged": 91
+  },
+  "verification": {
+    "http": "93/93 PASS",
+    "publicWebsiteBrowser": "16/16 PASS including every internal link and dark diagram contrast",
+    "HesiSample": "10 questions /40rationales /3viewportstates /13exactdownloads PASS",
+    "actualReleasedApp": "ConnectednormalChrome: Library300, issuer/official-name search, Math10questionfreepractice, correctchoice/fourrationales/math explanation. Saved1of10answered.",
+    "initialFailure": "Initial livebrowser found concurrentTermslink with missingpage; cached-onlysourcecorrection preservedotherownerworkingfiles andfinalfullchecksPASS."
+  },
+  "offering": {
+    "questions": 300,
+    "additions": 300,
+    "replacements": 0,
+    "modules": 7,
+    "publicSample": 10,
+    "fullPdfPages": 37,
+    "svgSheets": 6,
+    "compactPdfPages": 6
+  },
+  "linkedResources": [
+    "/exams/hesi-a2/",
+    "/exams/hesi-a2/free-practice-exam/",
+    "/exams/hesi-a2/cheat-sheet/",
+    "/exams/hesi-a2/cheat-sheet/hesi-a2-cheat-sheet-full.pdf",
+    "/exams/hesi-a2/cheat-sheet/hesi-a2-cheat-sheet.pdf"
+  ],
+  "infrastructureChanges": 0,
+  "questionRequestsThisVisit": 0
+}

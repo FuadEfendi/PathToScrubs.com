@@ -1,0 +1,14 @@
+[
+  {
+    "path": "docs/releases/2026-12-06-hesi-a2/deployment.log",
+    "sha256": "537f909269dee62663c46435ae00693b33b47330c3ef1ece4f99a2137885de72",
+    "bytes": 7478,
+    "retention": "Exact CLI stdout/stderr, including intentional table padding/trailing spaces."
+  },
+  {
+    "path": "docs/releases/2026-12-06-hesi-a2/initial-deployment.log",
+    "sha256": "2254bde2ad86b12778959dfc2f52b22102f46b919c7b0083822c710a2340ec32",
+    "bytes": 9490,
+    "retention": "Exact CLI stdout/stderr, including intentional table padding/trailing spaces."
+  }
+]
