@@ -1,6 +1,6 @@
 ---
 title: NLN Nursing Entrance Exam (NEX)
-description: Learn the NLN NEX subject structure and why school requirements matter. Path to Scrubs plans dedicated NEX preparation; no question bank is available yet.
+description: Understand the National League for Nursing's Nursing Entrance Exam (NEX), its Verbal, Mathematics and Science tests, and the program requirements to confirm before preparing. Dedicated Path to Scrubs practice is being prepared; no NEX question bank is available yet.
 layout: exam
 exam_id: nln-nex
 exam_key: nex
@@ -12,11 +12,13 @@ The National League for Nursing's Nursing Entrance Exam, or NEX, assesses founda
 
 The official NEX uses four-option multiple-choice questions. Each subject has a 60-minute limit. There are 163 questions overall: 145 scored questions and 18 unscored pilot questions. [Read the NLN technical brief](https://www.nln.org/docs/default-source/assessment-services/nex_technical-brief_2025_v2-final.pdf).
 
+Keep those numbers separate from a preparation product's question inventory. The official subject totals are 58 Verbal questions, 45 Mathematics questions and 60 Science questions, including their unscored questions. A short practice session does not reproduce a complete official subject test.
+
 ## Three areas to organize your preparation
 
-- **Verbal:** word knowledge and reading comprehension.
-- **Mathematics:** numbers and operations, measurement, algebra, and interpreting data.
-- **Science:** biology, human anatomy, human physiology, chemistry, and health.
+- **Verbal:** interpret words and word parts, retrieve information from original passages, apply what a text says and make supported inferences.
+- **Mathematics:** choose and carry out useful calculations across numbers and operations, measurement, algebra, and data and information.
+- **Science:** connect biology, human anatomy, human physiology, chemistry and health concepts to supplied observations, charts and diagrams.
 
 Begin by identifying where you need a refresher. When reviewing a calculation, explain each step rather than only checking the result. When reading a passage, distinguish what it states from what you can reasonably infer. Keep a short list of concepts you want to revisit.
 

@@ -1,0 +1,390 @@
+{
+  "checkedAtUtc": "2026-12-06T22:01:27.591Z",
+  "mode": "local draft source; no app runtime or live release",
+  "build": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/nln-nex-preparation-20261206/scrubs-growth-nln-website-20261206-e393ae9b/draft-public",
+  "production": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/nln-nex-preparation-20261206/scrubs-growth-nln-website-20261206-e393ae9b/production-public",
+  "cases": [
+    {
+      "route": "/exams/nln-nex/",
+      "width": 1280,
+      "textScale": 1,
+      "title": "NLN Nursing Entrance Exam (NEX)",
+      "description": "Understand the National League for Nursing's Nursing Entrance Exam (NEX), its Verbal, Mathematics and Science tests, and the program requirements to confirm before preparing. Dedicated Path to Scrubs practice is being prepared; no NEX question bank is available yet.",
+      "pageOverflow": false,
+      "equations": 0,
+      "scrollableTables": 0
+    },
+    {
+      "route": "/exams/nln-nex/exam-blueprint/",
+      "width": 1280,
+      "textScale": 1,
+      "title": "NLN NEX Exam Blueprint",
+      "description": "Map NLN NEX Verbal, Mathematics and Science content to the official scored blueprint, subject timing and the academic tasks to practise.",
+      "pageOverflow": false,
+      "equations": 0,
+      "scrollableTables": 0
+    },
+    {
+      "route": "/exams/nln-nex/study-plan/",
+      "width": 1280,
+      "textScale": 1,
+      "title": "NLN NEX Study Plan",
+      "description": "Build an NLN NEX study plan from specific errors in word analysis, passage evidence, quantitative setup and science figures, then test each correction on fresh work.",
+      "pageOverflow": false,
+      "equations": 3,
+      "scrollableTables": 0
+    },
+    {
+      "route": "/exams/nln-nex/official-resources/",
+      "width": 1280,
+      "textScale": 1,
+      "title": "NLN NEX Official Resources",
+      "description": "Find official NLN sources for the NEX blueprint, student account, allowed materials, virtual testing and score-report meaning, then check your program's admissions conditions.",
+      "pageOverflow": false,
+      "equations": 0,
+      "scrollableTables": 0
+    },
+    {
+      "route": "/exams/nln-nex/exam-experience/",
+      "width": 1280,
+      "textScale": 1,
+      "title": "NLN NEX Exam Experience",
+      "description": "Prepare for NLN NEX's three subject timers, single-answer format and score-report limits, while keeping your program's appointment and admissions policies separate.",
+      "pageOverflow": false,
+      "equations": 0,
+      "scrollableTables": 0
+    },
+    {
+      "route": "/exams/nln-nex/",
+      "width": 390,
+      "textScale": 1,
+      "title": "NLN Nursing Entrance Exam (NEX)",
+      "description": "Understand the National League for Nursing's Nursing Entrance Exam (NEX), its Verbal, Mathematics and Science tests, and the program requirements to confirm before preparing. Dedicated Path to Scrubs practice is being prepared; no NEX question bank is available yet.",
+      "pageOverflow": false,
+      "equations": 0,
+      "scrollableTables": 0
+    },
+    {
+      "route": "/exams/nln-nex/exam-blueprint/",
+      "width": 390,
+      "textScale": 1,
+      "title": "NLN NEX Exam Blueprint",
+      "description": "Map NLN NEX Verbal, Mathematics and Science content to the official scored blueprint, subject timing and the academic tasks to practise.",
+      "pageOverflow": false,
+      "equations": 0,
+      "scrollableTables": 1
+    },
+    {
+      "route": "/exams/nln-nex/study-plan/",
+      "width": 390,
+      "textScale": 1,
+      "title": "NLN NEX Study Plan",
+      "description": "Build an NLN NEX study plan from specific errors in word analysis, passage evidence, quantitative setup and science figures, then test each correction on fresh work.",
+      "pageOverflow": false,
+      "equations": 3,
+      "scrollableTables": 0
+    },
+    {
+      "route": "/exams/nln-nex/official-resources/",
+      "width": 390,
+      "textScale": 1,
+      "title": "NLN NEX Official Resources",
+      "description": "Find official NLN sources for the NEX blueprint, student account, allowed materials, virtual testing and score-report meaning, then check your program's admissions conditions.",
+      "pageOverflow": false,
+      "equations": 0,
+      "scrollableTables": 0
+    },
+    {
+      "route": "/exams/nln-nex/exam-experience/",
+      "width": 390,
+      "textScale": 1,
+      "title": "NLN NEX Exam Experience",
+      "description": "Prepare for NLN NEX's three subject timers, single-answer format and score-report limits, while keeping your program's appointment and admissions policies separate.",
+      "pageOverflow": false,
+      "equations": 0,
+      "scrollableTables": 0
+    },
+    {
+      "route": "/exams/nln-nex/",
+      "width": 320,
+      "textScale": 1,
+      "title": "NLN Nursing Entrance Exam (NEX)",
+      "description": "Understand the National League for Nursing's Nursing Entrance Exam (NEX), its Verbal, Mathematics and Science tests, and the program requirements to confirm before preparing. Dedicated Path to Scrubs practice is being prepared; no NEX question bank is available yet.",
+      "pageOverflow": false,
+      "equations": 0,
+      "scrollableTables": 0
+    },
+    {
+      "route": "/exams/nln-nex/exam-blueprint/",
+      "width": 320,
+      "textScale": 1,
+      "title": "NLN NEX Exam Blueprint",
+      "description": "Map NLN NEX Verbal, Mathematics and Science content to the official scored blueprint, subject timing and the academic tasks to practise.",
+      "pageOverflow": false,
+      "equations": 0,
+      "scrollableTables": 4
+    },
+    {
+      "route": "/exams/nln-nex/study-plan/",
+      "width": 320,
+      "textScale": 1,
+      "title": "NLN NEX Study Plan",
+      "description": "Build an NLN NEX study plan from specific errors in word analysis, passage evidence, quantitative setup and science figures, then test each correction on fresh work.",
+      "pageOverflow": false,
+      "equations": 3,
+      "scrollableTables": 1
+    },
+    {
+      "route": "/exams/nln-nex/official-resources/",
+      "width": 320,
+      "textScale": 1,
+      "title": "NLN NEX Official Resources",
+      "description": "Find official NLN sources for the NEX blueprint, student account, allowed materials, virtual testing and score-report meaning, then check your program's admissions conditions.",
+      "pageOverflow": false,
+      "equations": 0,
+      "scrollableTables": 0
+    },
+    {
+      "route": "/exams/nln-nex/exam-experience/",
+      "width": 320,
+      "textScale": 1,
+      "title": "NLN NEX Exam Experience",
+      "description": "Prepare for NLN NEX's three subject timers, single-answer format and score-report limits, while keeping your program's appointment and admissions policies separate.",
+      "pageOverflow": false,
+      "equations": 0,
+      "scrollableTables": 0
+    },
+    {
+      "route": "/exams/nln-nex/",
+      "width": 390,
+      "textScale": 2,
+      "title": "NLN Nursing Entrance Exam (NEX)",
+      "description": "Understand the National League for Nursing's Nursing Entrance Exam (NEX), its Verbal, Mathematics and Science tests, and the program requirements to confirm before preparing. Dedicated Path to Scrubs practice is being prepared; no NEX question bank is available yet.",
+      "pageOverflow": false,
+      "equations": 0,
+      "scrollableTables": 0
+    },
+    {
+      "route": "/exams/nln-nex/exam-blueprint/",
+      "width": 390,
+      "textScale": 2,
+      "title": "NLN NEX Exam Blueprint",
+      "description": "Map NLN NEX Verbal, Mathematics and Science content to the official scored blueprint, subject timing and the academic tasks to practise.",
+      "pageOverflow": false,
+      "equations": 0,
+      "scrollableTables": 4
+    },
+    {
+      "route": "/exams/nln-nex/study-plan/",
+      "width": 390,
+      "textScale": 2,
+      "title": "NLN NEX Study Plan",
+      "description": "Build an NLN NEX study plan from specific errors in word analysis, passage evidence, quantitative setup and science figures, then test each correction on fresh work.",
+      "pageOverflow": false,
+      "equations": 3,
+      "scrollableTables": 2
+    },
+    {
+      "route": "/exams/nln-nex/official-resources/",
+      "width": 390,
+      "textScale": 2,
+      "title": "NLN NEX Official Resources",
+      "description": "Find official NLN sources for the NEX blueprint, student account, allowed materials, virtual testing and score-report meaning, then check your program's admissions conditions.",
+      "pageOverflow": false,
+      "equations": 0,
+      "scrollableTables": 1
+    },
+    {
+      "route": "/exams/nln-nex/exam-experience/",
+      "width": 390,
+      "textScale": 2,
+      "title": "NLN NEX Exam Experience",
+      "description": "Prepare for NLN NEX's three subject timers, single-answer format and score-report limits, while keeping your program's appointment and admissions policies separate.",
+      "pageOverflow": false,
+      "equations": 0,
+      "scrollableTables": 0
+    }
+  ],
+  "links": [
+    {
+      "from": "/exams/nln-nex/",
+      "path": "/exams/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/",
+      "path": "/exams/nln-nex/exam-blueprint/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/",
+      "path": "/exams/nln-nex/study-plan/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/",
+      "path": "/exams/nln-nex/official-resources/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/",
+      "path": "/exams/nln-nex/exam-experience/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/",
+      "path": "/getting-started/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/",
+      "path": "/getting-started/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/exam-blueprint/",
+      "path": "/exams/nln-nex/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/exam-blueprint/",
+      "path": "/exams/nln-nex/study-plan/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/exam-blueprint/",
+      "path": "/exams/nln-nex/exam-experience/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/exam-blueprint/",
+      "path": "/exams/nln-nex/official-resources/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/exam-blueprint/",
+      "path": "/exams/nln-nex/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/study-plan/",
+      "path": "/exams/nln-nex/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/study-plan/",
+      "path": "/getting-started/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/study-plan/",
+      "path": "/exams/nln-nex/exam-blueprint/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/study-plan/",
+      "path": "/exams/nln-nex/exam-experience/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/study-plan/",
+      "path": "/exams/nln-nex/official-resources/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/study-plan/",
+      "path": "/exams/nln-nex/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/official-resources/",
+      "path": "/exams/nln-nex/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/official-resources/",
+      "path": "/exams/nln-nex/exam-blueprint/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/official-resources/",
+      "path": "/exams/nln-nex/exam-experience/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/official-resources/",
+      "path": "/getting-started/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/official-resources/",
+      "path": "/exams/nln-nex/study-plan/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/official-resources/",
+      "path": "/exams/nln-nex/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/exam-experience/",
+      "path": "/exams/nln-nex/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/exam-experience/",
+      "path": "/exams/nln-nex/exam-blueprint/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/exam-experience/",
+      "path": "/exams/nln-nex/study-plan/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/exam-experience/",
+      "path": "/exams/nln-nex/official-resources/",
+      "status": 200
+    },
+    {
+      "from": "/exams/nln-nex/exam-experience/",
+      "path": "/exams/nln-nex/",
+      "status": 200
+    }
+  ],
+  "draftOmission": [
+    "exam-blueprint/",
+    "study-plan/",
+    "official-resources/",
+    "exam-experience/"
+  ],
+  "screenshots": [
+    "1280-text1-hub.png",
+    "1280-text1-exam-blueprint.png",
+    "1280-text1-study-plan.png",
+    "1280-text1-official-resources.png",
+    "1280-text1-exam-experience.png",
+    "390-text1-hub.png",
+    "390-text1-exam-blueprint.png",
+    "390-text1-study-plan.png",
+    "390-text1-official-resources.png",
+    "390-text1-exam-experience.png",
+    "320-text1-hub.png",
+    "320-text1-exam-blueprint.png",
+    "320-text1-study-plan.png",
+    "320-text1-official-resources.png",
+    "320-text1-exam-experience.png",
+    "390-text2-hub.png",
+    "390-text2-exam-blueprint.png",
+    "390-text2-study-plan.png",
+    "390-text2-study-method.png",
+    "390-text2-official-resources.png",
+    "390-text2-exam-experience.png"
+  ],
+  "analyticsRequestsStubbed": 20,
+  "cleanup": {
+    "browserClosed": true,
+    "serverClosed": true
+  },
+  "status": "PASS"
+}

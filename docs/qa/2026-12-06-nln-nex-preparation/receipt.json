@@ -1,0 +1,108 @@
+{
+  "examId": "nln-nex",
+  "application": "Scrubs",
+  "workflow": "Growth",
+  "checkedAtUtc": "2026-12-06T22:03:06.046192+00:00",
+  "stage": "prelaunch_source_review",
+  "existingHubTitlePreserved": "NLN Nursing Entrance Exam (NEX)",
+  "sourcePreparationOnly": true,
+  "release": "Uncommitted local preparation; no push, deployment, app build or QBank publication.",
+  "newDraftRoles": [
+    "exam-blueprint",
+    "study-plan",
+    "official-resources",
+    "exam-experience"
+  ],
+  "pendingRoles": [
+    "accepted/published bank public sample and exact app entry",
+    "primary Cheat Sheet article receipt; accepted article/full PDF; later reviewed SVG set/compact PDF"
+  ],
+  "browserQa": "draft-review.json",
+  "manualVisualReview": [
+    {
+      "file": "1280-text1-hub.png",
+      "finding": "Exact existing title, planned badge, source-only resource navigation, academic scope, and right checklist card render without overlap. Draft resource navigation appears only in this draft preview."
+    },
+    {
+      "file": "320-text1-exam-blueprint.png",
+      "finding": "Reading order, headings and body text fit at 320 px. Wide official count/content tables use their existing keyboard-scrollable containers; scrolling was exercised and reset to the first column before capture."
+    },
+    {
+      "file": "390-text1-study-plan.png",
+      "finding": "Six diagnostic rows and four original methods render in order. The three KaTeX expressions show the 0.375 L to 375 mL conversion, 2.5 scale factor and 15 gram result. The gas comparison table preserves its time and unit labels."
+    },
+    {
+      "file": "390-text1-official-resources.png",
+      "finding": "The five-source decision table remains readable on mobile; official, appointment and program decisions remain distinct, with visible follow-up links."
+    },
+    {
+      "file": "390-text1-exam-experience.png",
+      "finding": "Separate timers, allowed materials, four different report measures and institution-owned conditions remain legible in one mobile reading flow."
+    },
+    {
+      "file": "390-text2-study-method.png",
+      "finding": "At 200% text, the study-method heading and surrounding paragraph wrap within the viewport. Automated checks separately verify no page overflow, keyboard access to wide tables, and the three MathML-backed equations."
+    }
+  ],
+  "files": {
+    "content/exams/nln-nex/_index.md": "47f04c295e80d2da72cff5bf0bb954fa1dec61bfe2df42a4b92e9891bddd5eb9",
+    "content/exams/nln-nex/exam-blueprint/index.md": "1aaab9f6aafcce46d217744db493d842672e4e9197c5dbf143fee096bd964b83",
+    "content/exams/nln-nex/study-plan/index.md": "bbb59d13f048c711f597dc9b80fb85d8b592352dd42c5166169bb7507e9cc8da",
+    "content/exams/nln-nex/official-resources/index.md": "70fcd132d88ea94ac40c8a803c209312f3f435bc113159d160829585fc01471e",
+    "content/exams/nln-nex/exam-experience/index.md": "b1175215695f331b2dd05c2f391dc5e2667b529ffa13929c2a4c7eb7402c6dcd"
+  },
+  "screenshots": {
+    "1280-text1-hub.png": "9e4fa7e3e41f39ea96cfe0481f4bb6bd3b880304654cb0cf1cb487cfc0f9228f",
+    "320-text1-exam-blueprint.png": "4a3032227323fa34fb6cb38b4bc125ea805d1aa9760db3aebddf4cda2827e5fe",
+    "390-text1-study-plan.png": "77c90c47c156415388754c321d993f026b38fee4681c5ed824360b2468259fb4",
+    "390-text1-official-resources.png": "0196dc110a56465c3ebc6d0742846550e33b3eb5ca128d494b628967af2e824a",
+    "390-text1-exam-experience.png": "0a4521c2610ca57e7a35d164cd758219fe2f5770b9fc2c1220d914664231e76f",
+    "390-text2-study-method.png": "b874e2bb118ef2e7fdab549971dad357c6695bf59a1ae412b13d4c594545d425"
+  },
+  "builds": {
+    "draft": "PASS: Hugo --buildDrafts, 31 pages, 5 reviewed routes.",
+    "production": "PASS: 27 pages; all four draft leaves absent.",
+    "standardSiteBuild": "PASS: HUGO_PUBLISHDIR points to owned production-public; npm run build reused the existing staged app bundle. No app source/build/counter changes.",
+    "warnings": "Existing upstream Sass deprecation warnings only."
+  },
+  "productionOmission": {
+    "exam-blueprint": {
+      "fileAbsent": true,
+      "hubLinkAbsent": true
+    },
+    "study-plan": {
+      "fileAbsent": true,
+      "hubLinkAbsent": true
+    },
+    "official-resources": {
+      "fileAbsent": true,
+      "hubLinkAbsent": true
+    },
+    "exam-experience": {
+      "fileAbsent": true,
+      "hubLinkAbsent": true
+    }
+  },
+  "preservedCatalogSha256": "1e4e9d6d1b8cfe79ae0a758c3b3913836a4c766e8b115c4c925167687d1a838f",
+  "questionSubmission": {
+    "phase": null,
+    "phaseContext": 1,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  },
+  "cleanup": {
+    "browserClosed": true,
+    "serverClosed": true
+  },
+  "workspace": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/nln-nex-preparation-20261206/scrubs-growth-nln-website-20261206-e393ae9b",
+    "retained": true,
+    "reason": "Await parent source/evidence commit checkpoint; this child was explicitly instructed not to commit. Browsers and QA servers are closed. Parent may clean this exact owned workspace after durable evidence is committed."
+  },
+  "limitations": [
+    "Local headless Chromium source checks; no released app, native device or live-domain verification.",
+    "Exact run receipt binding is pending primary curriculum/run preparation.",
+    "Production release and public hub navigation to the new leaves remain pending first-release delivery."
+  ]
+}
