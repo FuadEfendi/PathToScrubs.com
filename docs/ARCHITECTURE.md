@@ -38,6 +38,8 @@ The main public routes are:
 
 `content/` owns the routes and page copy. `data/exams.yaml` owns planned offering order, titles, links, subject lists, and status labels. `layout: exam` pages select that data through `exam_key`. Values `teas`, `hesi`, and `nex` are local template selectors only; they are not QBank IDs, catalog admission, or live app routing contracts.
 
+At a verified practice launch, set `practice_available: true` on that exam in `data/exams.yaml`, update its public `status` and `focus`, and revise the exam’s own Markdown with its verified access details. The hub and comparison page use that flag independently for each bank. Check site-wide launch copy, including the homepage and app holding page, when the first bank becomes available. A published study resource alone does not change bank availability.
+
 Each exam hub uses `content/exams/<slug>/_index.md`. Its `exam_id` identifies the bank in the Scrubs queue. Create each applicable resource as a child page, such as `cheat-sheet/index.md`, and place its downloadable files in that page bundle. Link the reviewed full article PDF and printable reference-sheet PDF from the Cheat Sheet itself. The hub lists published child pages by Hugo weight under **Study resources**. Each child links back to the exam. Leave resources in draft until their content and promised downloads are ready.
 
 `layouts/home.html` builds the homepage. The exam and comparison templates read the shared offering data. General content uses the single/list templates. Page metadata includes canonicals and Open Graph fields; the 404 page is marked `noindex`.

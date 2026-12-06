@@ -1,7 +1,7 @@
 {{ define "main" }}
 {{ $exam := index (where site.Data.exams "key" .Params.exam_key) 0 }}
 <main id="main-content" tabindex="-1">
-<section class="pts-page-hero"><div class="pts-container"><a class="pts-breadcrumb" href="/exams/">All entrance exams</a><p class="pts-eyebrow">{{ $exam.full_name }}</p><h1>{{ .Title }}</h1><p class="pts-lead">{{ $exam.short }}</p><p class="pts-availability"><span class="pts-tag">{{ $exam.status }}</span> Our practice bank is not available yet.</p></div></section>
+<section class="pts-page-hero"><div class="pts-container"><a class="pts-breadcrumb" href="/exams/">All entrance exams</a><p class="pts-eyebrow">{{ $exam.full_name }}</p><h1>{{ .Title }}</h1><p class="pts-lead">{{ $exam.short }}</p><p class="pts-availability"><span class="pts-tag">{{ $exam.status }}</span>{{ if not $exam.practice_available }} Our practice bank is not available yet.{{ end }}</p></div></section>
 <div class="pts-container pts-article-grid">
   <article class="pts-prose">
     {{ with where .Pages.ByWeight "RelPermalink" "ne" "" }}
@@ -14,7 +14,7 @@
     {{ end }}
     {{ .Content }}
   </article>
-  <aside class="pts-exam-aside"><h2>Start with your program</h2><p>{{ $exam.guidance }}</p><a class="pts-button" href="/getting-started/">Make your checklist</a><hr><h2>What we're planning</h2><p>{{ $exam.focus }}.</p><p>No prices, release date, or question inventory have been announced.</p><a href="{{ $exam.official }}">Read the official exam information</a></aside>
+  <aside class="pts-exam-aside"><h2>Start with your program</h2><p>{{ $exam.guidance }}</p><a class="pts-button" href="/getting-started/">Make your checklist</a><hr><h2>{{ if $exam.practice_available }}Practice focus{{ else }}What we're planning{{ end }}</h2><p>{{ $exam.focus }}.</p>{{ if not $exam.practice_available }}<p>No prices, release date, or question inventory have been announced.</p>{{ end }}<a href="{{ $exam.official }}">Read the official exam information</a></aside>
 </div>
 </main>
 {{ end }}

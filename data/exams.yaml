@@ -3,6 +3,7 @@
   full_name: Test of Essential Academic Skills
   url: /exams/ati-teas-7/
   status: Planned first
+  practice_available: false
   short: Four subjects. One focused starting point.
   description: Build the reading, math, science, and language foundations that nursing school starts with.
   subjects: [Reading, Math, Science, English and Language Usage]
@@ -14,6 +15,7 @@
   full_name: HESI Admission Assessment
   url: /exams/hesi-a2/
   status: Planned next
+  practice_available: false
   short: Start with the modules your school needs.
   description: Schools select different combinations. Match your preparation to your program's required subjects.
   subjects: [Math, Reading Comprehension, Vocabulary, Grammar, Biology, Chemistry, Anatomy & Physiology]
@@ -25,6 +27,7 @@
   full_name: NLN Nursing Entrance Exam
   url: /exams/nln-nex/
   status: Planned later
+  practice_available: false
   short: A distinct exam deserves its own preparation.
   description: A separate route covering verbal skills, mathematics, and science for programs that require NEX.
   subjects: [Verbal, Mathematics, Science]
