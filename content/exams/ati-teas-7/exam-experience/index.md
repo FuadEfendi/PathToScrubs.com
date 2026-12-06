@@ -2,7 +2,7 @@
 title: ATI TEAS 7 Exam Experience
 description: Learn the ATI TEAS 7 section order, timing, calculator and break rules, and how the official response types are scored.
 weight: 50
-draft: true
+draft: false
 ---
 
 ATI lists four timed sections in this order. The optional 10-minute break comes after Math. ATI lists a built-in calculator for the test and prohibits personal calculators. Follow the exam-day instructions for the administration your program accepts. [ATI exam details](https://www.atitesting.com/teas/exam-details)

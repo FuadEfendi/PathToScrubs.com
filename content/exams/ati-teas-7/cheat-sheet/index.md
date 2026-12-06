@@ -6,7 +6,7 @@ exam_id: ati-teas-7
 date: 2026-12-06
 weight: 70
 math: true
-draft: true
+draft: false
 ---
 
 [Download the compact Printable reference sheets PDF](ati-teas-7-cheat-sheet.pdf) (6 A4 pages, 1.1 MB) · [Download the full Cheat Sheet PDF](ati-teas-7-cheat-sheet-full.pdf) (40 pages, 1.7 MB)

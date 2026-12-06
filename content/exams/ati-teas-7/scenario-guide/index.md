@@ -2,7 +2,7 @@
 title: ATI TEAS 7 Passage and Exhibit Practice
 description: Work through original ATI TEAS 7 study examples that show how to draw inferences, read a data display, and evaluate scientific evidence.
 weight: 60
-draft: true
+draft: false
 ---
 
 ## A passage inference needs a specific clue

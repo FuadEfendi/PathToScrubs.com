@@ -2,7 +2,7 @@
 title: ATI TEAS 7 Exam Blueprint
 description: See how ATI TEAS 7 distributes 150 scored questions across its four sections and what each group of skills asks you to do.
 weight: 10
-draft: true
+draft: false
 ---
 
 The ATI TEAS 7 blueprint allocates 150 scored questions across four sections. Another 20 unscored items are included in the 170-question test. Use the scored counts to plan coverage and the total counts to work on pacing. [ATI exam details](https://www.atitesting.com/teas/exam-details)

@@ -1,0 +1,40 @@
+{
+  "checkedOn": "2026-12-06",
+  "application": "Scrubs",
+  "examId": "ati-teas-7",
+  "phase": 1,
+  "publishedQuestions": 300,
+  "publishedAdditions": 300,
+  "publishedReplacements": 0,
+  "questionSubmission": {
+    "requests": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  },
+  "qa": {
+    "general": "browser-review.json",
+    "sample": "sample-review.json",
+    "manualVisualReview": [
+      "390-reading-flowchart.png",
+      "390-science-circulation.png"
+    ],
+    "findings": [
+      "Shuttle stop labels, route letters, arrows and Market transfer remain readable at390px.",
+      "Heart-valve X/Y labels and left atrium/ventricle/aorta connections remain readable at390px.",
+      "Complete answer objects were shuffled with the shared public renderer. Each displayed best-answer letter matches its own correct rationale.",
+      "Ten distinct sample items span all four topics. No-JavaScript answer disclosures work.",
+      "Both PDFs and six SVG downloads match the accepted bytes."
+    ],
+    "resourceReview": "../tokenizer-db/mastery-scrubs/ati/ati-teas-7/qa/growth-first-release-20261206/website-release-review.json",
+    "releasedApp": "../tokenizer-db/mastery-scrubs/ati/ati-teas-7/qa/growth-first-release-20261206/released-client.json"
+  },
+  "appBundle": "Reused existing0.1.0(11) bundle. No application build, counter or upload.",
+  "websiteDeployment": "Pending source commit/push and authorized deploy:site",
+  "cleanup": {
+    "localBrowserContextsClosed": true,
+    "localServersStopped": true,
+    "normalChromeTaskTabClosed": true,
+    "otherBrowserResourcesPreserved": true
+  }
+}

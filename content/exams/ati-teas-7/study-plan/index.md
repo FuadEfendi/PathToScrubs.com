@@ -2,7 +2,7 @@
 title: ATI TEAS 7 Study Plan
 description: Use a diagnostic and a weekly practice routine to prepare for Reading, Math, Science, and English and Language Usage on ATI TEAS 7.
 weight: 30
-draft: true
+draft: false
 ---
 
 Start with your application deadline and the dates your school will accept. Leave time for score reporting and any retake your school permits. [School requirements checklist](/getting-started/)

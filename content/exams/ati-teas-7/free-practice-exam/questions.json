@@ -1,0 +1,473 @@
+[
+  {
+    "questionText": "The city reports the number of open appointments for two services at four centers on an upcoming Friday and Saturday.\n\n| Center and day | Bus pass help | Utility bill help |\n|---|---:|---:|\n| Hill, Friday | 19 | 12 |\n| Hill, Saturday | 10 | 9 |\n| Lake, Friday | 12 | 8 |\n| Lake, Saturday | 14 | 10 |\n| Maple, Friday | 8 | 13 |\n| Maple, Saturday | 11 | 17 |\n| Park, Friday | 11 | 9 |\n| Park, Saturday | 13 | 16 |\n\nA resident needs help applying for a reduced-fare bus pass and can visit only on Saturday. Which center has the most open appointments that meet the resident's needs?",
+    "answers": [
+      {
+        "text": "Hill Center",
+        "isCorrect": false,
+        "explanation": "Hill has 19 openings for bus pass help on Friday, but only 10 for that service on Saturday."
+      },
+      {
+        "text": "Lake Center",
+        "isCorrect": true,
+        "explanation": "Lake has 14 Saturday openings for bus pass help, the highest count for that service on that day."
+      },
+      {
+        "text": "Maple Center",
+        "isCorrect": false,
+        "explanation": "Maple's 17 Saturday openings are for utility bill help; it has 11 Saturday openings for bus pass help."
+      },
+      {
+        "text": "Park Center",
+        "isCorrect": false,
+        "explanation": "Park has 29 Saturday openings across both services, but only 13 are for bus pass help."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "Use both the column heading and the row labels before comparing counts. The resident needs the Bus pass help column and can use only the Saturday rows. Those rows show 10 openings at Hill, 14 at Lake, 11 at Maple, and 13 at Park. Of the appointments that match both the service and the day, Lake has the most.",
+      "relatedTerms": [
+        "Data series",
+        "Column headings",
+        "Row labels"
+      ]
+    },
+    "id": "ati_ati-teas-7_t1_s1_lo20_APPLY-MCQ-P",
+    "customId": "t1_s1_lo20_APPLY-MCQ-P",
+    "version": "2026-12-06-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "ati",
+    "examId": "ati-teas-7",
+    "topicId": "t1",
+    "sectionId": "s1",
+    "loId": "lo20",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 605030657
+  },
+  {
+    "questionText": "Read the following review of a walking-tour booklet.\n\nA self-guided tour should get me to the right place and show me something I might otherwise miss. At the old pump house, a sketch in *Canal Street on Foot* points out marks on the brickwork that show how high the canal once rose. At the warehouse, a close-up helped me make out the faded lettering above the door.\n\nGetting from one stop to the next was harder. The booklet told me to turn \"after the footbridge,\" but there were two footbridges along that stretch of the path. The booklet's map marked the warehouse entrance without naming the street it faced. For the rest of the walk, I used a separate map between stops and took out the booklet again whenever I reached a landmark.\n\nWhich statement best describes the purpose of the review?",
+    "answers": [
+      {
+        "text": "To present the booklet as a useful preview of the sights that is less helpful once visitors reach them.",
+        "isCorrect": false,
+        "explanation": "The reviewer uses the booklet at the landmarks themselves, where details such as the warehouse lettering are easier to notice with its help."
+      },
+      {
+        "text": "To present the booklet as a stand-alone guide whose detailed illustrations make up for its unclear directions.",
+        "isCorrect": false,
+        "explanation": "The illustrations draw attention to features at the stops, but they do not resolve the route problems that lead the reviewer to use another map."
+      },
+      {
+        "text": "To present the booklet as a useful companion at the landmarks that needs a separate map for navigation.",
+        "isCorrect": true,
+        "explanation": "The reviewer keeps using the booklet to examine the landmarks and switches to a separate map to travel between them."
+      },
+      {
+        "text": "To present the booklet as a useful route guide that needs more detail about what to see at each stop.",
+        "isCorrect": false,
+        "explanation": "The reviewer points to specific details the booklet helps visitors notice and identifies the route directions, not the landmark descriptions, as the weakness."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "A critique uses criteria and examples to guide readers toward a judgment. Here, the opening sentence sets two criteria: a self-guided tour should help visitors find the stops and show them what to notice once they arrive. The sketch at the pump house and the photo at the warehouse show that the booklet succeeds at the second job. The ambiguous turn and the unnamed street show where it falls short at the first. The reviewer's use of two resources shows how readers can get value from the booklet without relying on it for directions.",
+      "relatedTerms": [
+        "Author's purpose",
+        "Critical review",
+        "Evaluative criteria",
+        "Supporting evidence"
+      ]
+    },
+    "id": "ati_ati-teas-7_t1_s2_lo13_APPLY-MCQ-P",
+    "customId": "t1_s2_lo13_APPLY-MCQ-P",
+    "version": "2026-12-06-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "ati",
+    "examId": "ati-teas-7",
+    "topicId": "t1",
+    "sectionId": "s2",
+    "loId": "lo13",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 816456967
+  },
+  {
+    "questionText": "**Shuttle map**\n\n![Pine travels from Elm Park through Art Center, Library, and Market to Bridge. Cedar travels from Elm Park through Library, Market, and Pool to Bridge.](diagram://puml_9ff61c878d66abfc8e78409d)\n\n**Map key:** `P` = Pine shuttle; `C` = Cedar shuttle. Boxes mark stops, and arrows show the direction of travel. Both shuttles use the segment labeled `P, C` and end their runs at Bridge.\n\n**Service notice:**\n\n> During work at Library, the Cedar shuttle will stop there only to let passengers off. All other service is unchanged.\n\nWhile the notice is in effect, a rider boards the Pine shuttle at Art Center and plans to transfer once to the Cedar shuttle to reach Pool. At which stop can the rider make the transfer?",
+    "answers": [
+      {
+        "text": "Elm Park",
+        "isCorrect": false,
+        "explanation": "The Pine shuttle serves Elm Park before Art Center, so the rider cannot reach Elm Park after boarding."
+      },
+      {
+        "text": "Library",
+        "isCorrect": false,
+        "explanation": "The Pine shuttle reaches Library, but the notice says passengers can only get off the Cedar shuttle there."
+      },
+      {
+        "text": "Market",
+        "isCorrect": true,
+        "explanation": "The Pine shuttle reaches Market after Art Center, and the Cedar shuttle still picks up riders there before continuing to Pool."
+      },
+      {
+        "text": "Bridge",
+        "isCorrect": false,
+        "explanation": "Both shuttles serve Bridge, but the Cedar shuttle stops at Pool before it reaches Bridge."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "A transfer stop must be reachable on the first shuttle and allow the rider to board the second shuttle before it reaches the destination. The map shows two stops that fit the travel directions: Library and Market. Both are after Art Center on the Pine route and before Pool on the Cedar route. The notice rules out Library because the rider needs to get **on** the Cedar shuttle there, not off. Boarding at Market is unchanged, and Pool is the next stop on the Cedar route.",
+      "relatedTerms": [
+        "Map legend",
+        "One-way route",
+        "Transfer stop",
+        "Drop-off only"
+      ]
+    },
+    "id": "ati_ati-teas-7_t1_s3_lo27_APPLY-MCQ-P",
+    "customId": "t1_s3_lo27_APPLY-MCQ-P",
+    "version": "2026-12-06-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "ati",
+    "examId": "ati-teas-7",
+    "topicId": "t1",
+    "sectionId": "s3",
+    "loId": "lo27",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 1009182733,
+    "diagrams": [
+      {
+        "id": "puml_9ff61c878d66abfc8e78409d",
+        "renderer": "plantuml",
+        "format": "svg",
+        "contentType": "image/svg+xml",
+        "sourceHash": "9ff61c878d66abfc8e78409deacabde8d40eb62f2b4ed9851cacdc1a77b29737",
+        "rendererVersion": "1.2026.8",
+        "storagePath": "question-diagrams/v1/plantuml/puml_9ff61c878d66abfc8e78409d.svg",
+        "alt": "Pine travels from Elm Park through Art Center, Library, and Market to Bridge. Cedar travels from Elm Park through Library, Market, and Pool to Bridge.",
+        "background": "#FFFFFF"
+      }
+    ]
+  },
+  {
+    "questionText": "A park volunteer wants to identify the shorter of two walking routes. Treat the recorded segment lengths as exact for this comparison.\n\n| Route | First segment (mi) | Second segment (mi) |\n| --- | --- | --- |\n| Cedar | 1.351 | 0.761 |\n| Maple | 1.129 | 0.984 |\n\nThe volunteer considers two shortcuts: round each segment to the nearest tenth of a mile before adding, or round each segment to the nearest hundredth before adding.\n\nCompared with adding the recorded lengths without rounding, how does each shortcut affect the comparison?",
+    "answers": [
+      {
+        "text": "Rounding to tenths gives a tie; rounding to hundredths gives a tie.",
+        "isCorrect": false,
+        "explanation": "Rounding the final totals to tenths would give a tie, but rounding the segments first gives 2.2 mi for Cedar and 2.1 mi for Maple."
+      },
+      {
+        "text": "Rounding to tenths preserves the order; rounding to hundredths gives a tie.",
+        "isCorrect": false,
+        "explanation": "Rounding the segments to tenths makes Maple appear shorter, even though Cedar is shorter when the recorded lengths are added."
+      },
+      {
+        "text": "Rounding to tenths reverses the order; rounding to hundredths gives a tie.",
+        "isCorrect": true,
+        "explanation": "Cedar is shorter before rounding, but the tenths shortcut favors Maple and the hundredths shortcut makes both totals 2.11 mi."
+      },
+      {
+        "text": "Rounding to tenths reverses the order; rounding to hundredths preserves the order.",
+        "isCorrect": false,
+        "explanation": "The hundredths shortcut gives 2.11 mi for each route, so it does not preserve Cedar's 0.001 mi advantage."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "Rounding before adding can change which total is smaller. Using the recorded lengths, Cedar totals \\(1.351 + 0.761 = 2.112\\) mi and Maple totals \\(1.129 + 0.984 = 2.113\\) mi. Cedar is shorter by 0.001 mi.\n\n- **Round each segment to tenths:** Cedar totals \\(1.4 + 0.8 = 2.2\\) mi, and Maple totals \\(1.1 + 1.0 = 2.1\\) mi. Maple appears shorter.\n- **Round each segment to hundredths:** Cedar totals \\(1.35 + 0.76 = 2.11\\) mi, and Maple totals \\(1.13 + 0.98 = 2.11\\) mi. The routes appear equal.\n\nNeither shortcut identifies the shorter route. Use the unrounded lengths to make the comparison, even if the totals will be displayed with fewer decimal places.",
+      "relatedTerms": [
+        "Decimal place value",
+        "Intermediate rounding",
+        "Comparing decimals"
+      ]
+    },
+    "id": "ati_ati-teas-7_t2_s1_lo25_APPLY-MCQ-P",
+    "customId": "t2_s1_lo25_APPLY-MCQ-P",
+    "version": "2026-12-06-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "ati",
+    "examId": "ati-teas-7",
+    "topicId": "t2",
+    "sectionId": "s1",
+    "loId": "lo25",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 1903458250
+  },
+  {
+    "questionText": "A school plans to pave a rectangular courtyard that measures 18 m east to west and 12 m north to south. A rectangular planting bed occupies the northeast corner and will not be paved.\n\n- Along the north edge, 7 m of the courtyard will be paved.\n- Along the east edge, 8 m of the courtyard will be paved.\n\nHow many square meters of the courtyard will be paved?",
+    "answers": [
+      {
+        "text": "128 square meters",
+        "isCorrect": false,
+        "explanation": "This subtracts \\(7 \\times 8\\) square meters, using the paved length along each edge instead of the planting bed's dimensions."
+      },
+      {
+        "text": "160 square meters",
+        "isCorrect": false,
+        "explanation": "This subtracts \\(11 \\times 8\\) square meters, using the paved length along the east edge instead of the bed's 4 m length there."
+      },
+      {
+        "text": "172 square meters",
+        "isCorrect": true,
+        "explanation": "The planting bed covers \\(11 \\times 4 = 44\\) square meters, leaving \\(216 - 44 = 172\\) square meters to pave."
+      },
+      {
+        "text": "188 square meters",
+        "isCorrect": false,
+        "explanation": "This subtracts \\(7 \\times 4\\) square meters, using the paved length along the north edge instead of the bed's 11 m length there."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "To find the area of the L-shaped paved region, subtract the planting bed's area from the full rectangle's area. The bed occupies the unpaved part of each edge, so it spans \\(18 - 7 = 11\\) m along the north edge and \\(12 - 8 = 4\\) m along the east edge. The courtyard covers \\(18 \\times 12 = 216\\) square meters, and the bed covers \\(11 \\times 4 = 44\\) square meters. The area to be paved is \\(216 - 44 = 172\\) square meters.",
+      "relatedTerms": [
+        "Area of a rectangle",
+        "Composite figures",
+        "Square units"
+      ]
+    },
+    "id": "ati_ati-teas-7_t2_s2_lo21_APPLY-MCQ-P",
+    "customId": "t2_s2_lo21_APPLY-MCQ-P",
+    "version": "2026-12-06-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "ati",
+    "examId": "ati-teas-7",
+    "topicId": "t2",
+    "sectionId": "s2",
+    "loId": "lo21",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 28524086
+  },
+  {
+    "questionText": "The diagram shows two valves on the left side of the heart.\n\n![Valve X is between the left atrium and left ventricle. Valve Y is between the left ventricle and aorta.](diagram://puml_1614df2bd39ae677108c2257)\n\nJust after the left ventricle begins to contract, the pressures are:\n\n- Left atrium: 8 mmHg\n- Left ventricle: 25 mmHg\n- Aorta: 80 mmHg\n\nWhich pressure-driven movement of blood does valve X prevent at this moment?",
+    "answers": [
+      {
+        "text": "From the left atrium into the left ventricle",
+        "isCorrect": false,
+        "explanation": "The pressure difference would drive blood into the ventricle through valve X only if atrial pressure were higher than ventricular pressure."
+      },
+      {
+        "text": "From the aorta into the left ventricle",
+        "isCorrect": false,
+        "explanation": "Aortic pressure is higher than ventricular pressure, but valve Y, not valve X, blocks backflow along this route."
+      },
+      {
+        "text": "From the left ventricle into the left atrium",
+        "isCorrect": true,
+        "explanation": "Ventricular pressure exceeds atrial pressure, so valve X closes to keep blood from being pushed back into the left atrium."
+      },
+      {
+        "text": "From the left ventricle into the aorta",
+        "isCorrect": false,
+        "explanation": "Blood flows into the aorta through valve Y once ventricular pressure exceeds aortic pressure."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "Heart valves open and close in response to pressure differences, keeping blood moving in one direction. Valve X is the mitral valve. It opens when left atrial pressure is higher than left ventricular pressure, allowing the ventricle to fill. When the ventricle begins to contract, the pressure difference reverses: ventricular pressure rises to 25 mmHg while atrial pressure is 8 mmHg. This difference closes the mitral valve, preventing blood from flowing backward into the left atrium.",
+      "relatedTerms": [
+        "Mitral valve",
+        "Aortic valve",
+        "Ventricular systole",
+        "Pressure gradient"
+      ]
+    },
+    "id": "ati_ati-teas-7_t3_s1_lo8_APPLY-MCQ-P",
+    "customId": "t3_s1_lo8_APPLY-MCQ-P",
+    "version": "2026-12-06-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "ati",
+    "examId": "ati-teas-7",
+    "topicId": "t3",
+    "sectionId": "s1",
+    "loId": "lo8",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 2121544752,
+    "diagrams": [
+      {
+        "id": "puml_1614df2bd39ae677108c2257",
+        "renderer": "plantuml",
+        "format": "svg",
+        "contentType": "image/svg+xml",
+        "sourceHash": "1614df2bd39ae677108c22575783585e26c7552034a41cb9e1e426749ebbc67e",
+        "rendererVersion": "1.2026.8",
+        "storagePath": "question-diagrams/v1/plantuml/puml_1614df2bd39ae677108c2257.svg",
+        "alt": "Valve X is between the left atrium and left ventricle. Valve Y is between the left ventricle and aorta.",
+        "background": "#FFFFFF"
+      }
+    ]
+  },
+  {
+    "questionText": "In a classroom model, a membrane separates two chambers. The membrane lets water pass but blocks dissolved sucrose. The liquid pressure is initially the same on both sides of the membrane.\n\n- Left chamber: 8 g of sucrose per 100 mL of solution\n- Right chamber: 3 g of sucrose per 100 mL of solution\n\nWhich statement describes the initial net movement of water and its effect on the sucrose concentration in the left chamber?",
+    "answers": [
+      {
+        "text": "Net water movement is from left to right, and the sucrose concentration on the left increases.",
+        "isCorrect": false,
+        "explanation": "Losing water would concentrate the left solution, but net water movement is toward the higher sucrose concentration, not away from it."
+      },
+      {
+        "text": "Net water movement is from right to left, and the sucrose concentration on the left decreases.",
+        "isCorrect": true,
+        "explanation": "The more concentrated left chamber gains water without gaining sucrose, so its solution becomes more dilute."
+      },
+      {
+        "text": "There is no net water movement, and the sucrose concentration on the left stays the same.",
+        "isCorrect": false,
+        "explanation": "Equal starting liquid pressures do not prevent net water movement when the sucrose concentrations on the two sides differ."
+      },
+      {
+        "text": "Net water movement is from right to left, and the sucrose concentration on the left increases.",
+        "isCorrect": false,
+        "explanation": "The water entering the left chamber increases the volume of solution without increasing the amount of sucrose, so the concentration falls."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "Osmosis is the net movement of water across a selectively permeable membrane. Water molecules can cross in both directions. When liquid pressures are equal and the solute cannot cross, more water moves from the less concentrated solution to the more concentrated solution than in the reverse direction. The right chamber has 3 g of sucrose per 100 mL, compared with 8 g per 100 mL in the left chamber, so the net movement is from right to left. The added water dilutes the sucrose already in the left chamber.",
+      "relatedTerms": [
+        "Osmosis",
+        "Selective permeability",
+        "Solute concentration",
+        "Dilution"
+      ]
+    },
+    "id": "ati_ati-teas-7_t3_s2_lo2_APPLY-MCQ-P",
+    "customId": "t3_s2_lo2_APPLY-MCQ-P",
+    "version": "2026-12-06-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "ati",
+    "examId": "ati-teas-7",
+    "topicId": "t3",
+    "sectionId": "s2",
+    "loId": "lo2",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 632061816
+  },
+  {
+    "questionText": "A class tests whether light color affects how much bean seedlings grow in height over two weeks. The seedlings receive the same soil, watering schedule, and light intensity.\n\n| Trial detail | Blue light | White light |\n|---|---:|---:|\n| Total seedlings | 6 | 12 |\n| Given fertilizer (vs. none) | 4 | 4 |\n| In large pots (vs. small pots) | 2 | 4 |\n| Lit 12 hours/day (vs. 8) | 3 | 6 |\n| Bush beans (vs. pole beans) | 3 | 6 |\n\nThe seedlings under blue light gained more height per seedling on average. Which feature of the setup makes it difficult to attribute this result to light color alone?",
+    "answers": [
+      {
+        "text": "The proportion of seedlings grown in large pots.",
+        "isCorrect": false,
+        "explanation": "One-third of the seedlings in each light group grew in large pots, so that proportion did not differ between groups."
+      },
+      {
+        "text": "The proportion of seedlings exposed to 12 hours of light per day.",
+        "isCorrect": false,
+        "explanation": "Half of the seedlings in each group received 12 hours of light per day, so the groups had the same mix of exposure times."
+      },
+      {
+        "text": "The proportion of seedlings that received fertilizer.",
+        "isCorrect": true,
+        "explanation": "A larger share of the blue-light group received fertilizer, which could have contributed to its greater average height gain."
+      },
+      {
+        "text": "The proportion of seedlings that were bush beans.",
+        "isCorrect": false,
+        "explanation": "Bush beans made up half of each group, so the groups did not differ in their proportions of the two bean types."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "A confounding variable differs between the groups and can affect the outcome, making it harder to isolate the effect of the variable being tested. Here, four seedlings in each group received fertilizer, but the groups were different sizes. Those four seedlings made up two-thirds of the blue-light group and only one-third of the white-light group. Because fertilizer can promote growth, the greater average height gain under blue light could reflect light color, fertilizer, or both. Comparing proportions rather than counts reveals the imbalance.",
+      "relatedTerms": [
+        "Confounding variable",
+        "Independent variable",
+        "Control variable",
+        "Causal inference"
+      ]
+    },
+    "id": "ati_ati-teas-7_t3_s4_lo8_APPLY-MCQ-P",
+    "customId": "t3_s4_lo8_APPLY-MCQ-P",
+    "version": "2026-12-06-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "ati",
+    "examId": "ati-teas-7",
+    "topicId": "t3",
+    "sectionId": "s4",
+    "loId": "lo8",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 434525225
+  },
+  {
+    "questionText": "A museum's only education coordinator joined the staff last spring. Some event volunteers have completed the safety briefing, and others have not. In a notice to all event volunteers, the museum wants to make clear that the coordinator will supervise only the group that completed the briefing.\n\n**Draft:** The education coordinator who joined the museum last spring will supervise the volunteers who completed the safety briefing.\n\nWhich version uses commas to convey the intended meaning?",
+    "answers": [
+      {
+        "text": "The education coordinator who joined the museum last spring will supervise the volunteers who completed the safety briefing.",
+        "isCorrect": false,
+        "explanation": "Leaving out the first pair of commas treats the hiring detail as necessary to identify the coordinator, even though the museum has only one."
+      },
+      {
+        "text": "The education coordinator, who joined the museum last spring, will supervise the volunteers, who completed the safety briefing.",
+        "isCorrect": false,
+        "explanation": "The comma after `volunteers` makes briefing completion an added fact about the whole group rather than a condition that limits who will be supervised."
+      },
+      {
+        "text": "The education coordinator, who joined the museum last spring, will supervise the volunteers who completed the safety briefing.",
+        "isCorrect": true,
+        "explanation": "The paired commas mark extra information about the sole coordinator, while the final clause identifies which volunteers will be supervised."
+      },
+      {
+        "text": "The education coordinator who joined the museum last spring will supervise the volunteers, who completed the safety briefing.",
+        "isCorrect": false,
+        "explanation": "The punctuation reverses the roles of the clauses: it treats the hiring detail as identifying information and briefing completion as extra information."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "A nonessential modifier adds information about someone or something the reader can already identify. Because the museum has only one education coordinator, `who joined the museum last spring` provides background. The clause falls between the subject and the main verb, so a comma is needed on each side.\n\nAn essential modifier limits who or what the sentence refers to. Here, `who completed the safety briefing` narrows `the volunteers` to the group the coordinator will supervise. Do not set off that clause with a comma.",
+      "relatedTerms": [
+        "Nonrestrictive relative clause",
+        "Restrictive relative clause",
+        "Paired commas"
+      ]
+    },
+    "id": "ati_ati-teas-7_t4_s1_lo10_APPLY-MCQ-P",
+    "customId": "t4_s1_lo10_APPLY-MCQ-P",
+    "version": "2026-12-06-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "ati",
+    "examId": "ati-teas-7",
+    "topicId": "t4",
+    "sectionId": "s1",
+    "loId": "lo10",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 1954841066
+  },
+  {
+    "questionText": "**Draft:**\n\nIn a campus food pantry pilot, 20 students received pickup instructions by email only. For another 20 students, the same instructions also appeared on the appointment confirmation page. The results suggest that posting instructions in both places helps students find the pickup room.\n\n**Peer feedback:**\n\n> You explain how the pilot worked, but readers need a result that supports your conclusion.\n\nEach proposed addition reports an accurate result from the pilot. Which sentence should the writer add to address the feedback before copyediting?",
+    "answers": [
+      {
+        "text": "In the group with instructions in both places, 16 students reported reading them before the visit, compared with 10 in the email-only group.",
+        "isCorrect": false,
+        "explanation": "Reading the instructions shows that students saw the information, not whether they were able to find the room."
+      },
+      {
+        "text": "In the group with instructions in both places, 18 students arrived within their appointment window, compared with 13 in the email-only group.",
+        "isCorrect": false,
+        "explanation": "Arriving on time does not show whether students took a wrong turn or needed help finding the room."
+      },
+      {
+        "text": "In the group with instructions in both places, 17 students found the pickup room on their first try, compared with 11 in the email-only group.",
+        "isCorrect": true,
+        "explanation": "The first-try results directly compare how successfully students in each group found the pickup room."
+      },
+      {
+        "text": "In the group with instructions in both places, 19 students collected their orders that day, compared with 14 in the email-only group.",
+        "isCorrect": false,
+        "explanation": "Students could collect their orders even if they initially went to the wrong room or needed directions."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "A substantive revision addresses what the draft says or how it is organized. Here, the peer is asking for evidence that supports the last sentence. The claim is about finding the pickup room, so the most relevant result is how many students in each group found it on their first try. That number was higher when the instructions appeared in both places: 17 of 20 students, compared with 11 of 20 in the email-only group. Copyediting could make the paragraph smoother, but it would not fill this evidence gap.",
+      "relatedTerms": [
+        "Substantive revision",
+        "Supporting evidence",
+        "Copyediting"
+      ]
+    },
+    "id": "ati_ati-teas-7_t4_s3_lo4_APPLY-MCQ-P",
+    "customId": "t4_s3_lo4_APPLY-MCQ-P",
+    "version": "2026-12-06-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "ati",
+    "examId": "ati-teas-7",
+    "topicId": "t4",
+    "sectionId": "s3",
+    "loId": "lo4",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 1788213463
+  }
+]

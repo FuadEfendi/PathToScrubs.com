@@ -1,0 +1,127 @@
+{
+  "sampleStandard": "2026-11-21",
+  "application": "Scrubs",
+  "examId": "ati-teas-7",
+  "format": "questions",
+  "selectionMode": "initial",
+  "seed": "scrubs-ati-teas-7-initial-20261206",
+  "pagePath": "content/exams/ati-teas-7/free-practice-exam",
+  "sourcePath": "../tokenizer-db/mastery-scrubs/ati/ati-teas-7/questions/ati_ati-teas-7_questions.json",
+  "sourceSha256": "6d6b037f36cb66fca0d43f01789d27813561a15cc46973acefea9384adb4941a",
+  "qaEvidence": "../tokenizer-db/mastery-scrubs/ati/ati-teas-7/qa/growth-phase1-delivery-20261206/phase-review.md",
+  "acceptanceEvidence": "../tokenizer-db/mastery-scrubs/ati/ati-teas-7/qa/growth-phase1-delivery-20261206/question-acceptance.json",
+  "publicationEvidence": "../tokenizer-db/mastery-scrubs/ati/ati-teas-7/qa/growth-first-release-20261206/publication-readback.json",
+  "curationEvidence": "../tokenizer-db/mastery-scrubs/ati/ati-teas-7/qa/growth-first-release-20261206/public-sample-curation.json",
+  "questions": [
+    {
+      "number": 1,
+      "questionId": "ati_ati-teas-7_t1_s1_lo20_APPLY-MCQ-P",
+      "sourceHash": "06ef79f2bc5a9bdf7e2c279217f165b67b81cfc22634ac26814de04197385a9e",
+      "topicId": "t1",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Reading",
+      "interaction": "single-select",
+      "reason": "Filter appointment-table entries by both service and Saturday availability, then compare the eligible counts."
+    },
+    {
+      "number": 2,
+      "questionId": "ati_ati-teas-7_t1_s2_lo13_APPLY-MCQ-P",
+      "sourceHash": "0d277a06c42177004aa35f0776a8da21fdab7e38a58364f28b4531e1d9aa0cca",
+      "topicId": "t1",
+      "sectionId": "s2",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Reading",
+      "interaction": "single-select",
+      "reason": "Infer the walking-tour review's qualified purpose from its evidence about landmark detail and navigation."
+    },
+    {
+      "number": 3,
+      "questionId": "ati_ati-teas-7_t1_s3_lo27_APPLY-MCQ-P",
+      "sourceHash": "62d91a0c36e8be1e8fce8c294206cf62755fb27c28b9c13ad6e64eb41c578ca9",
+      "topicId": "t1",
+      "sectionId": "s3",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Reading",
+      "interaction": "single-select",
+      "reason": "Combine the directed shuttle map and the Library drop-off restriction to find a valid transfer at Market."
+    },
+    {
+      "number": 4,
+      "questionId": "ati_ati-teas-7_t2_s1_lo25_APPLY-MCQ-P",
+      "sourceHash": "55d0bfa1d324210890a738fb891e32f38859dc079e40f0946213eb08c780420c",
+      "topicId": "t2",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Math",
+      "interaction": "single-select",
+      "reason": "Compare exact route sums with separately rounded segment sums to identify reversed ranking and a false tie."
+    },
+    {
+      "number": 5,
+      "questionId": "ati_ati-teas-7_t2_s2_lo21_APPLY-MCQ-P",
+      "sourceHash": "a47287ee31d25d99c2bd0494d12dcde71d7054050b483aeb193a9aaee68d3adc",
+      "topicId": "t2",
+      "sectionId": "s2",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Math",
+      "interaction": "single-select",
+      "reason": "Infer the corner planting-bed dimensions from the complementary paved edges before subtracting its area."
+    },
+    {
+      "number": 6,
+      "questionId": "ati_ati-teas-7_t3_s1_lo8_APPLY-MCQ-P",
+      "sourceHash": "4a2f19763a0071a8701f1512f3bdc427b5f709b397e5e3c5ba8599b0b7548780",
+      "topicId": "t3",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Science",
+      "interaction": "single-select",
+      "reason": "Use the valve labels and the pressure gradient to identify the backflow prevented by valve X."
+    },
+    {
+      "number": 7,
+      "questionId": "ati_ati-teas-7_t3_s2_lo2_APPLY-MCQ-P",
+      "sourceHash": "ba614f68cc0f299f2cb5962d946e4505933392221786528805ded34a68a34924",
+      "topicId": "t3",
+      "sectionId": "s2",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Science",
+      "interaction": "single-select",
+      "reason": "Apply selective permeability and concentration differences to predict net osmosis and dilution."
+    },
+    {
+      "number": 8,
+      "questionId": "ati_ati-teas-7_t3_s4_lo8_APPLY-MCQ-P",
+      "sourceHash": "66632e760acf24d5384652046f8303c452df881cb692657b2939a08f42e9d403",
+      "topicId": "t3",
+      "sectionId": "s4",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Science",
+      "interaction": "single-select",
+      "reason": "Compare proportions rather than equal counts to identify fertilizer as a confounding variable."
+    },
+    {
+      "number": 9,
+      "questionId": "ati_ati-teas-7_t4_s1_lo10_APPLY-MCQ-P",
+      "sourceHash": "51145a451b98621da589ce749ea6ac724efccbe9f1e21b24f01ea46dc5190fae",
+      "topicId": "t4",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "English and Language Usage",
+      "interaction": "single-select",
+      "reason": "Distinguish the coordinator's nonrestrictive description from the restrictive safety-briefing group."
+    },
+    {
+      "number": 10,
+      "questionId": "ati_ati-teas-7_t4_s3_lo4_APPLY-MCQ-P",
+      "sourceHash": "2ec89ca81bf0002c4533fc29fd46d90a59be6388c7dd24b8131fb030008a5f51",
+      "topicId": "t4",
+      "sectionId": "s3",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "English and Language Usage",
+      "interaction": "single-select",
+      "reason": "Add comparative pilot results that directly support the conclusion before sentence-level editing."
+    }
+  ]
+}

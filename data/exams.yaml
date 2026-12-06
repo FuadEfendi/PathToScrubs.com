@@ -2,12 +2,12 @@
   title: ATI TEAS 7
   full_name: Test of Essential Academic Skills
   url: /exams/ati-teas-7/
-  status: Planned first
-  practice_available: false
+  status: Practice available
+  practice_available: true
   short: Four subjects. One focused starting point.
   description: Build the reading, math, science, and language foundations that nursing school starts with.
   subjects: [Reading, Math, Science, English and Language Usage]
-  focus: Topic practice and timed sets
+  focus: 300 single-answer questions across four subjects
   guidance: Confirm that your program accepts ATI TEAS 7, then check its score and attempt requirements.
   official: https://help.atitesting.com/what-is-on-the-ati-teas-version-7/
 - key: hesi

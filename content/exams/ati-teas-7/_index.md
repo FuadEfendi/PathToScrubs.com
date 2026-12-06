@@ -1,6 +1,6 @@
 ---
 title: ATI TEAS 7
-description: See what ATI TEAS 7 covers, how its four sections are timed, and what to confirm with your nursing program. Path to Scrubs practice is in development.
+description: See what ATI TEAS 7 covers, how its four sections are timed, and what to confirm with your nursing program. Practice with 300 reviewed questions and worked explanations in Path to Scrubs.
 layout: exam
 exam_id: ati-teas-7
 exam_key: teas
@@ -19,13 +19,22 @@ The ATI Test of Essential Academic Skills assesses academic preparation for nurs
 
 [ATI's section breakdown](https://www.atitesting.com/teas/exam-details) includes both scored and unscored questions in each section total. When planning study time, use the scored blueprint to understand the relative emphasis and your practice results to decide where you need more work.
 
-## What we're planning
+## Practice available now
 
-ATI TEAS 7 is our first development priority. We're planning focused topic practice and timed sets, with explanations that help you understand the reasoning behind an answer. Math needs readable working; science needs clear diagrams; reading needs passages worth reading closely.
+The released bank has **300 original four-option, single-answer questions** with worked explanations. Start with one free practice session of up to ten questions in a topic you want to strengthen.
 
-The official exam also uses multiple select, fill-in-the-blank, ordered response, and hot spot questions. We'll identify the formats our practice supports when it launches. [Read ATI's question-format guide](https://help.atitesting.com/what-type-of-questions-are-on-the-ati-teas-version-7/).
+| Practice topic | Released questions |
+| --- | ---: |
+| Reading | 78 |
+| Math | 68 |
+| Science | 88 |
+| English and Language Usage | 66 |
 
-**No practice questions or timed sets are available here yet.** We have not announced a launch date, question count, or full-length mock package.
+[Open ATI TEAS 7 in the practice app](/app/#/quiz-setup/ati-teas-7) or try the [ten sample questions with answers and explanations](free-practice-exam/) on this website.
+
+The official exam also uses multiple select, fill-in-the-blank, ordered response, and hot spot questions. This first bank uses single-answer practice. Its topic sets do not reproduce every official interaction or predict an official score. [ATI's question-format guide](https://help.atitesting.com/what-type-of-questions-are-on-the-ati-teas-version-7/).
+
+Use the [Cheat Sheet](cheat-sheet/) for worked examples, the full 40-page PDF, and six printable reference sheets. The [study plan](study-plan/) shows how to choose the next exercise from your errors. HESI A2 and NLN NEX remain planned. The bank launch does not open the three-exam paid pass.
 
 ## Before you build your study plan
 

@@ -459,7 +459,8 @@ try {
         const response = await fetch(resource); assert(response.ok, `Broken internal link: ${href} (${response.status})`);
         checkedPages.set(resource, response.headers.get('content-type') ?? '');
       }
-      if (url.hash && checkedPages.get(resource).includes('text/html')) {
+      // Flutter fragment routes are checked in the running app, not as HTML IDs.
+      if (url.hash && !(url.pathname === '/app/' && url.hash.startsWith('#/')) && checkedPages.get(resource).includes('text/html')) {
         await ready(page, `${url.pathname}${url.search}`);
         const id = decodeURIComponent(url.hash.slice(1));
         assert(await page.evaluate((value) => !!document.getElementById(value) || [...document.getElementsByName(value)].some((node) => node.tagName === 'A'), id), `Missing fragment: ${href}`);

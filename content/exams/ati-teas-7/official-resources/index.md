@@ -2,7 +2,7 @@
 title: Official ATI TEAS 7 Resources
 description: Find ATI’s current exam details, registration paths, sample assessment, and candidate guidance. Check how your school uses TEAS scores.
 weight: 40
-draft: true
+draft: false
 ---
 
 | If you need to | Start here |
