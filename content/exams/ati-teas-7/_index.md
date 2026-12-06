@@ -1,6 +1,6 @@
 ---
 title: ATI TEAS 7
-description: Explore the four ATI TEAS 7 subjects, official exam timing, and Path to Scrubs' planned topic practice and timed sets. Practice is not available yet.
+description: See what ATI TEAS 7 covers, how its four sections are timed, and what to confirm with your nursing program. Path to Scrubs practice is in development.
 layout: exam
 exam_id: ati-teas-7
 exam_key: teas
@@ -8,7 +8,7 @@ exam_key: teas
 
 ## Four subjects. A practical place to begin.
 
-The ATI Test of Essential Academic Skills assesses academic preparation for nursing and allied health programs. Version 7 covers Reading, Math, Science, and English and Language Usage. The official exam has **170 questions in 209 minutes**, including 150 scored questions and 20 unscored questions. These figures describe the official exam, not a Path to Scrubs question bank. [See ATI's exam structure](https://help.atitesting.com/what-is-on-the-ati-teas-version-7/).
+The ATI Test of Essential Academic Skills assesses academic preparation for nursing and allied health programs. Version 7 covers Reading, Math, Science, and English and Language Usage. The official exam has **170 questions in 209 minutes**, including 150 scored questions and 20 unscored questions. The section counts below describe the official exam. [See ATI's exam structure](https://help.atitesting.com/what-is-on-the-ati-teas-version-7/).
 
 | Official section | Questions | Time |
 | --- | ---: | ---: |
@@ -17,7 +17,7 @@ The ATI Test of Essential Academic Skills assesses academic preparation for nurs
 | Science | 50 | 60 minutes |
 | English and Language Usage | 37 | 37 minutes |
 
-[ATI's section breakdown](https://www.atitesting.com/teas/exam-details) includes both scored and unscored questions in each section total.
+[ATI's section breakdown](https://www.atitesting.com/teas/exam-details) includes both scored and unscored questions in each section total. When planning study time, use the scored blueprint to understand the relative emphasis and your practice results to decide where you need more work.
 
 ## What we're planning
 

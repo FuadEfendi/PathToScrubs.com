@@ -1,0 +1,112 @@
+{
+  "examId": "ati-teas-7",
+  "checkedOn": "2026-12-06",
+  "timezone": "America/Toronto",
+  "stage": "prelaunch",
+  "siteSourceSha256": {
+    "content/exams/ati-teas-7/_index.md": "4ce12727710d994337ebf1d28f4843dcb30ff64b995172ec9ed2090b0885a47b",
+    "content/exams/ati-teas-7/exam-blueprint/index.md": "c996aa8c51f3dd25d564d5538e62c680f3e8ce83ecf67c3084bab1e1352672cb",
+    "content/exams/ati-teas-7/exam-experience/index.md": "3cfa7598e8d577629c70c8c5a48f114bb4caf89a35a37416004986053895b846",
+    "content/exams/ati-teas-7/official-resources/index.md": "258ae2d62d9ba4f811cb21437cb73d991ee1b3965fd9303dad177cb43dca0936",
+    "content/exams/ati-teas-7/scenario-guide/index.md": "9ce724259175d8a7297c31636519fd0eeffd2949f7e8b1641a9d80159c205b40",
+    "content/exams/ati-teas-7/study-plan/index.md": "938a6b25a39a18036eb88cb6f8e3168b4e6e94a9f48bbc8c21266b82ca315e8a"
+  },
+  "localTests": {
+    "npmTestsPassed": 2,
+    "hugoProductionBuild": "PASS",
+    "hugoDraftBuild": "PASS",
+    "qualification": "Existing Sass dependency deprecation notices appeared. Both Hugo builds succeeded."
+  },
+  "browserRuns": {
+    "production": {
+      "checksPassed": 17,
+      "scope": "Local Hugo, isolated Chromium. Includes exact ATI TEAS 7 hub and five resource routes at wide and narrow widths.",
+      "browserVersion": "145.0.7632.6",
+      "reportSha256": "df923f82bdf9b2a1fcbcf79a06890a113b44d2ca8eb8c5d7a7d0bed932e3bd49",
+      "browserCleanup": {
+        "contextsClosed": 16,
+        "browserClosed": true,
+        "serverStarted": true,
+        "serverClosed": true
+      },
+      "specificChecks": [
+        {
+          "name": "TEAS resource routes at 1280px",
+          "status": "pass",
+          "details": {
+            "width": 1280,
+            "drafts": false,
+            "roles": [
+              "exam-blueprint",
+              "study-plan",
+              "official-resources",
+              "exam-experience",
+              "scenario-guide"
+            ]
+          }
+        },
+        {
+          "name": "TEAS resource routes at 320px",
+          "status": "pass",
+          "details": {
+            "width": 320,
+            "drafts": false,
+            "roles": [
+              "exam-blueprint",
+              "study-plan",
+              "official-resources",
+              "exam-experience",
+              "scenario-guide"
+            ]
+          }
+        }
+      ]
+    },
+    "draft": {
+      "checksPassed": 17,
+      "scope": "Local Hugo, isolated Chromium. Includes exact ATI TEAS 7 hub and five resource routes at wide and narrow widths.",
+      "browserVersion": "145.0.7632.6",
+      "reportSha256": "942ce9a91151ba9613fd93d82dae71849b7fb263cebf4d187f8a6f438709c60e",
+      "browserCleanup": {
+        "contextsClosed": 16,
+        "browserClosed": true,
+        "serverStarted": true,
+        "serverClosed": true
+      },
+      "specificChecks": [
+        {
+          "name": "TEAS resource routes at 1280px",
+          "status": "pass",
+          "details": {
+            "width": 1280,
+            "drafts": true,
+            "roles": [
+              "exam-blueprint",
+              "study-plan",
+              "official-resources",
+              "exam-experience",
+              "scenario-guide"
+            ]
+          }
+        },
+        {
+          "name": "TEAS resource routes at 320px",
+          "status": "pass",
+          "details": {
+            "width": 320,
+            "drafts": true,
+            "roles": [
+              "exam-blueprint",
+              "study-plan",
+              "official-resources",
+              "exam-experience",
+              "scenario-guide"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "availability": "Prelaunch hub only in the production build. Five resources are draft and the practice bank is unavailable. Local build used the app holding page.",
+  "releaseReadback": "No deployment performed for this visit. Exact bank and learner access follow approved first release."
+}
