@@ -22,7 +22,7 @@ Hugo is an installed tool rather than a repository-managed binary. Go module ver
 
 ## Content and routes
 
-There are nine public page routes, plus an authored 404 page:
+The main public routes are:
 
 | Route | Purpose |
 | --- | --- |
@@ -37,6 +37,8 @@ There are nine public page routes, plus an authored 404 page:
 | `/app/` | Flutter app, with a holding page in local builds without a bundle |
 
 `content/` owns the routes and page copy. `data/exams.yaml` owns planned offering order, titles, links, subject lists, and status labels. `layout: exam` pages select that data through `exam_key`. Values `teas`, `hesi`, and `nex` are local template selectors only; they are not QBank IDs, catalog admission, or live app routing contracts.
+
+Each exam hub uses `content/exams/<slug>/_index.md`. Its `exam_id` identifies the bank in the Scrubs queue. Create each applicable resource as a child page, such as `cheat-sheet/index.md`, and place its downloadable files in that page bundle. Link the reviewed full article PDF and printable reference-sheet PDF from the Cheat Sheet itself. The hub lists published child pages by Hugo weight under **Study resources**. Each child links back to the exam. Leave resources in draft until their content and promised downloads are ready.
 
 `layouts/home.html` builds the homepage. The exam and comparison templates read the shared offering data. General content uses the single/list templates. Page metadata includes canonicals and Open Graph fields; the 404 page is marked `noindex`.
 

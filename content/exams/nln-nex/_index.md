@@ -2,6 +2,7 @@
 title: NLN Nursing Entrance Exam (NEX)
 description: Learn the NLN NEX subject structure and why school requirements matter. Path to Scrubs plans dedicated NEX preparation; no question bank is available yet.
 layout: exam
+exam_id: nln-nex
 exam_key: nex
 ---
 

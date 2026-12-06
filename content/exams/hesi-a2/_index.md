@@ -2,6 +2,7 @@
 title: HESI Admission Assessment (A2)
 description: Understand HESI A2 subjects and school-specific requirements, plus our plan to show practice coverage by module. The question bank is not available yet.
 layout: exam
+exam_id: hesi-a2
 exam_key: hesi
 ---
 

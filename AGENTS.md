@@ -19,6 +19,11 @@ the exam hubs, resource leaves, curated public samples and exact `/app/` handoff
 Review the selected hub and leaves before submission. At delivery, check actual
 timed practice and item-format claims, HESI module counts, and the website's
 bank link against released inventory and behavior.
+Keep each exam hub at `/exams/<slug>/` as a Hugo branch bundle. Follow the
+[resource roles and delivery checks](../tokenizer-db/docs/DESK_SCRUBS_LOOPS.md#website-review-for-a-selected-run)
+and the [site's content structure](docs/ARCHITECTURE.md#content-and-routes).
+Check the published hub-to-page navigation and open both Cheat Sheet downloads
+from the built page when delivering that resource.
 
 ## Implementation and validation
 

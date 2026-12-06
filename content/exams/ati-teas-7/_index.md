@@ -2,6 +2,7 @@
 title: ATI TEAS 7
 description: Explore the four ATI TEAS 7 subjects, official exam timing, and Path to Scrubs' planned topic practice and timed sets. Practice is not available yet.
 layout: exam
+exam_id: ati-teas-7
 exam_key: teas
 ---
 
