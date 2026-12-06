@@ -1,0 +1,13 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontSize 19
+skinparam defaultFontColor #17365D
+skinparam shadowing false
+skinparam rectangleBackgroundColor #E9F3F5
+skinparam rectangleBorderColor #17365D
+rectangle "Two independent clauses\nPeriod, semicolon, or comma\nplus a coordinating conjunction" as Independent
+rectangle "Dependent clause first\nUsually put a comma after it" as Dependent
+rectangle "One subject with two verbs\nUsually skip the comma\nbefore the conjunction" as Predicate
+Independent -[hidden]down-> Dependent
+Dependent -[hidden]down-> Predicate
+@enduml

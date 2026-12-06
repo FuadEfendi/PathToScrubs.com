@@ -1,0 +1,14 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontSize 19
+skinparam defaultFontColor #17365D
+skinparam shadowing false
+skinparam ArrowColor #17365D
+skinparam rectangleBackgroundColor #E9F3F5
+skinparam rectangleBorderColor #17365D
+rectangle "Stated detail\nFind the exact line, label, or cell.\nCheck qualifiers and units." as Detail
+rectangle "Main idea\nFind the point that covers\nthe passage as a whole." as MainIdea
+rectangle "Inference\nConnect the textual clues.\nCheck that the text supports the conclusion." as Inference
+Detail -[hidden]down-> MainIdea
+MainIdea -[hidden]down-> Inference
+@enduml

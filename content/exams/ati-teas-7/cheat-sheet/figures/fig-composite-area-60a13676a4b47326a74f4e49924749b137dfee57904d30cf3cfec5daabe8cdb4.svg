@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="343" height="254" viewBox="30 11 343 254">
+  <title>Composite floor plan</title>
+  <desc>A 10-foot by 8-foot rectangle with a 4-foot by 3-foot cutout at the upper right. Solid lines mark the remaining floor boundary; dashed lines mark the missing corner.</desc>
+  <rect width="410" height="275" fill="#ffffff"/>
+  <path d="M224 40 H320 V112" fill="none" stroke="#607588" stroke-width="2" stroke-dasharray="6 5"/>
+  <path d="M80 40 H224 V112 H320 V232 H80 Z" fill="#d9eff1" stroke="#17365d" stroke-width="3" stroke-linejoin="round"/>
+  <g font-family="sans-serif" font-size="16" fill="#17365d">
+    <text x="152" y="29" text-anchor="middle">6 ft</text>
+    <text x="214" y="81" text-anchor="end">3 ft</text>
+    <text x="272" y="132" text-anchor="middle">4 ft</text>
+    <text x="330" y="177">5 ft</text>
+    <text x="200" y="255" text-anchor="middle">10 ft</text>
+    <text x="70" y="141" text-anchor="end">8 ft</text>
+    <text x="272" y="80" text-anchor="middle">Cutout</text>
+  </g>
+</svg>

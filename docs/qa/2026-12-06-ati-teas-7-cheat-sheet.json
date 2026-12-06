@@ -1,0 +1,103 @@
+{
+  "examId": "ati-teas-7",
+  "stage": "locally_accepted_prelaunch",
+  "checkedOn": "2026-12-06",
+  "route": "/exams/ati-teas-7/cheat-sheet/",
+  "articleSha256": "0e49caef89115fc43845b33354ca402f89a31cedbce7dc78f6dbbc98301dab3a",
+  "fileHashes": {
+    "ati-teas-7-cheat-sheet-full.pdf": "895e30dfe4a5bdbe8a2cf53653bc9801599cbe9d7982c12653bb2f0a408078e4",
+    "figures/fig-blood-loop-4b8c9bde0906d1e4af5575234c70f63e56edb3b7f343f28145b4529e9152cb53.svg": "4b8c9bde0906d1e4af5575234c70f63e56edb3b7f343f28145b4529e9152cb53",
+    "figures/fig-blood-loop.puml": "e239c9b6639b403203110d3380b6a0c573a21dcbe5aca5e6c28389b3656348c1",
+    "figures/fig-clause-join-0f7919928f6585d6900ae79f09af5c33cf46242b4d75e11ced8970e826410d3a.svg": "0f7919928f6585d6900ae79f09af5c33cf46242b4d75e11ced8970e826410d3a",
+    "figures/fig-clause-join.puml": "4632dbbd1a33be245423896e91cc30183cd7b5da682d98d852d4963a374d0505",
+    "figures/fig-composite-area-60a13676a4b47326a74f4e49924749b137dfee57904d30cf3cfec5daabe8cdb4.svg": "60a13676a4b47326a74f4e49924749b137dfee57904d30cf3cfec5daabe8cdb4",
+    "figures/fig-reading-evidence-f2eae3ad687a7a2fcaada5b345210d6693ef7228f62be7750685a1ea480ff0bd.svg": "f2eae3ad687a7a2fcaada5b345210d6693ef7228f62be7750685a1ea480ff0bd",
+    "figures/fig-reading-evidence.puml": "7381921136d71bd4f46f1a33ce1358c3859433d5c1656a6b1932b69682840814",
+    "figures/fig-spring-data-cb11e2aa625765977c01115bdf12e2889a26099d4be1e87f8b3b5fa6cdc85d7e.svg": "cb11e2aa625765977c01115bdf12e2889a26099d4be1e87f8b3b5fa6cdc85d7e",
+    "index.md": "0e49caef89115fc43845b33354ca402f89a31cedbce7dc78f6dbbc98301dab3a"
+  },
+  "builds": {
+    "production": "PASS; draft bundle absent",
+    "draft": "PASS; canonical hub-to-article navigation and actual PDF bytes verified"
+  },
+  "browser": {
+    "widths": [
+      1280,
+      390,
+      320
+    ],
+    "engine": "Playwright Chromium",
+    "formulaCount": 315,
+    "expandableNotes": 6,
+    "responsiveTables": "Narrow tables scroll with a keyboard. No page-level horizontal overflow.",
+    "graphics": "Five embedded figures and their source SVG hashes checked. The site uses its configured light theme. Opaque light SVG backings retain their own contrast.",
+    "download": "Full PDF responses at all three viewports matched the reviewed bytes.",
+    "rawReportSha256": "d66608a5fa6e70b9dd931b41c63a7cb5f7aa1b9b07bf62d91fb5705a575a2f1e",
+    "browserClosed": true,
+    "serverClosed": true
+  },
+  "fullPdf": {
+    "pages": 40,
+    "wordCountExtracted": 14953,
+    "outlineEntries": 44,
+    "noTextOutsidePage": true,
+    "internalDestinationsOneBased": [
+      1,
+      2,
+      6,
+      10,
+      25,
+      30
+    ],
+    "officialLinksOnLastPage": 6,
+    "printBodySha256": "1957e8112f4afd674a23c3f486d277af2f85ca433574c5cf6b5d27cdcbb7d695",
+    "finalFileSha256": "895e30dfe4a5bdbe8a2cf53653bc9801599cbe9d7982c12653bb2f0a408078e4",
+    "bytes": 1653338,
+    "changedRasterPages": [
+      17
+    ],
+    "changedRasterPagesFinal": [
+      10
+    ],
+    "initialVisualReview": "40 raster pages reviewed, with focused review of changed pages, vector figures, tables, formulas and PDF navigation.",
+    "pdfPath": "content/exams/ati-teas-7/cheat-sheet/ati-teas-7-cheat-sheet-full.pdf"
+  },
+  "figures": [
+    {
+      "figure": "fig-reading-evidence",
+      "asset": "figures/fig-reading-evidence-f2eae3ad687a7a2fcaada5b345210d6693ef7228f62be7750685a1ea480ff0bd.svg",
+      "sha256": "f2eae3ad687a7a2fcaada5b345210d6693ef7228f62be7750685a1ea480ff0bd",
+      "source": "figures/fig-reading-evidence.puml",
+      "editorialCheck": "Compared the evidence tests for a stated detail, an overall main idea and an inference. Kept the side-by-side distinction readable in a vertical layout."
+    },
+    {
+      "figure": "fig-composite-area",
+      "asset": "figures/fig-composite-area-60a13676a4b47326a74f4e49924749b137dfee57904d30cf3cfec5daabe8cdb4.svg",
+      "sha256": "60a13676a4b47326a74f4e49924749b137dfee57904d30cf3cfec5daabe8cdb4",
+      "source": "figures/fig-composite-area-60a13676a4b47326a74f4e49924749b137dfee57904d30cf3cfec5daabe8cdb4.svg",
+      "editorialCheck": "Checked all six edges and the 10 by 8 outer rectangle. The 4 by 3 cutout gives 68 square feet; the remaining boundary totals 36 feet. Revised the viewport to preserve the left label on phones."
+    },
+    {
+      "figure": "fig-blood-loop",
+      "asset": "figures/fig-blood-loop-4b8c9bde0906d1e4af5575234c70f63e56edb3b7f343f28145b4529e9152cb53.svg",
+      "sha256": "4b8c9bde0906d1e4af5575234c70f63e56edb3b7f343f28145b4529e9152cb53",
+      "source": "figures/fig-blood-loop.puml",
+      "editorialCheck": "Traced body tissues to the venae cavae, right heart, pulmonary arteries, lungs, pulmonary veins, left heart and aorta. The article supplies the complete valve sequence separately."
+    },
+    {
+      "figure": "fig-spring-data",
+      "asset": "figures/fig-spring-data-cb11e2aa625765977c01115bdf12e2889a26099d4be1e87f8b3b5fa6cdc85d7e.svg",
+      "sha256": "cb11e2aa625765977c01115bdf12e2889a26099d4be1e87f8b3b5fa6cdc85d7e",
+      "source": "figures/fig-spring-data-cb11e2aa625765977c01115bdf12e2889a26099d4be1e87f8b3b5fa6cdc85d7e.svg",
+      "editorialCheck": "Replotted the four exact sampled values. At 125 g, linear interpolation between its two neighbors gives 2.55 cm. The text distinguishes the estimate from a recorded point."
+    },
+    {
+      "figure": "fig-clause-join",
+      "asset": "figures/fig-clause-join-0f7919928f6585d6900ae79f09af5c33cf46242b4d75e11ced8970e826410d3a.svg",
+      "sha256": "0f7919928f6585d6900ae79f09af5c33cf46242b4d75e11ced8970e826410d3a",
+      "source": "figures/fig-clause-join.puml",
+      "editorialCheck": "Checked that the first case names three legitimate joins and the other two distinguish a leading dependent clause from a compound predicate."
+    }
+  ],
+  "deployment": "Prelaunch source only. Keep the resource in draft through pending printable SVGs and the paired release gates."
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="250" viewBox="0 0 340 250">
+  <title>Spring extension versus hanging mass</title>
+  <desc>Mass in grams is on the horizontal axis. Extension in centimeters is on the vertical axis. The four points are 0 grams and 0 centimeters, 50 and 1.1, 100 and 2.0, and 150 and 3.1.</desc>
+  <rect width="340" height="250" fill="#fff"/>
+  <g fill="#17365d" font-family="sans-serif" font-size="15">
+    <text x="14" y="22">Extension (cm)</text>
+    <text x="175" y="232" text-anchor="middle">Hanging mass (g)</text>
+    <g text-anchor="end">
+      <text x="37" y="51">3</text><text x="37" y="101">2</text>
+      <text x="37" y="151">1</text><text x="37" y="201">0</text>
+    </g>
+    <g text-anchor="middle">
+      <text x="46" y="216">0</text><text x="131" y="216">50</text>
+      <text x="216" y="216">100</text><text x="301" y="216">150</text>
+    </g>
+  </g>
+  <path d="M46 46 H319 M46 96 H319 M46 146 H319" stroke="#d2dce4" fill="none"/>
+  <path d="M46 34 V196 H319 M41 46 H46 M41 96 H46 M41 146 H46 M41 196 H46 M46 196 V201 M131 196 V201 M216 196 V201 M301 196 V201" stroke="#17365d" stroke-width="2" fill="none"/>
+  <g fill="#00777d" stroke="#fff" stroke-width="1.5">
+    <circle cx="46" cy="196" r="5"/><circle cx="131" cy="141" r="5"/>
+    <circle cx="216" cy="96" r="5"/><circle cx="301" cy="41" r="5"/>
+  </g>
+</svg>

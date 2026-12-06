@@ -1,0 +1,17 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontSize 20
+skinparam defaultFontColor #17365D
+skinparam shadowing false
+skinparam ArrowColor #17365D
+skinparam rectangleBackgroundColor #E9F3F5
+skinparam rectangleBorderColor #17365D
+rectangle "Body tissues" as Body
+rectangle "Right atrium → right ventricle" as RightHeart
+rectangle "Lungs" as Lungs
+rectangle "Left atrium → left ventricle" as LeftHeart
+Body -down-> RightHeart : Venae cavae
+RightHeart -down-> Lungs : Pulmonary arteries
+Lungs -down-> LeftHeart : Pulmonary veins
+LeftHeart -up-> Body : Aorta
+@enduml
