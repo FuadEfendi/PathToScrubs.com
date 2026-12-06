@@ -2,7 +2,7 @@
 
 ## Scope and build
 
-Path to Scrubs is a static public website for nursing entrance preparation. It has exam overviews, a school-requirements checklist, and a Flutter preview in releases containing the app bundle. Practice banks, accounts, payments, and Analytics are unavailable. The main homepage action is **Explore ATI TEAS 7**.
+Path to Scrubs is a public website for nursing entrance preparation. It has exam overviews and a school-requirements checklist. Releases that include the Flutter bundle also serve the Mastery Library at `/app/`, where the app starts a Firebase guest session. Practice banks are in development. The main homepage action is **Explore ATI TEAS 7**.
 
 The site uses the same dependency baseline as Save Me a Desk:
 
@@ -34,7 +34,7 @@ There are nine public page routes, plus an authored 404 page:
 | `/getting-started/` | School-requirements checklist and worked study example |
 | `/about/` | Purpose and ownership |
 | `/privacy/` | Current handling of visits and the checklist |
-| `/app/` | Flutter preview, with a holding page in local builds without a bundle |
+| `/app/` | Flutter app, with a holding page in local builds without a bundle |
 
 `content/` owns the routes and page copy. `data/exams.yaml` owns planned offering order, titles, links, subject lists, and status labels. `layout: exam` pages select that data through `exam_key`. Values `teas`, `hesi`, and `nex` are local template selectors only; they are not QBank IDs, catalog admission, or live app routing contracts.
 
@@ -64,7 +64,7 @@ Study diagrams are page-bundle resources with SHA-256 filenames. The inherited p
 
 A future offering needs reviewed official scope, truthful availability, a content page, and consistent display data. This expands the website only. Bank configuration, generation, QA, catalog publication, and app integration remain separate authorized tasks.
 
-The Flutter preview belongs under `/app/`. `scripts/build_site.sh` checks the generated Flutter bootstrap and base path in `static/app/`, lets Hugo copy its static assets, and replaces the generated holding page with the exact Flutter entry file. The build sets the app link label according to bundle presence. Flutter uses fragment routing under the `/app/` prefix. Generated Flutter bundles are excluded from Git.
+The Flutter app belongs under `/app/`. `scripts/build_site.sh` checks the generated Flutter bootstrap and base path in `static/app/`, lets Hugo copy its static assets, and replaces the generated holding page with the exact Flutter entry file. Releases containing a bundle link to **Open web app** in the header and footer. Flutter uses fragment routing under the `/app/` prefix. Generated Flutter bundles are excluded from Git.
 
 ## Verification and hosting
 

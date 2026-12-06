@@ -35,7 +35,7 @@ node scripts/check-live.mjs --base https://pathtoscrubs.com --build public --out
 node scripts/check-browser.mjs --base https://pathtoscrubs.com --build public --output .local-qa/tasks/release/manual/owner/browser
 ```
 
-Use a registered, task-owned workspace in real release work. The HTTP checker compares exact live/build bytes, including the Flutter entry, bootstrap and application JavaScript. It checks canonical URLs, MIME types, local fonts and SVGs, 404s, and redirects. The browser runner verifies desktop and mobile layouts, keyboard use, the checklist, enlarged text, no-JavaScript access, math/diagram rendering, and navigation to the Flutter entry with its bootstrap paused. Verify the real Flutter preview separately in a browser.
+Use a registered, task-owned workspace in real release work. The HTTP checker compares exact live/build bytes, including the Flutter entry, bootstrap and application JavaScript. It checks canonical URLs, MIME types, local fonts and SVGs, 404s, and redirects. The browser runner verifies desktop and mobile layouts, keyboard use, the checklist, enlarged text, no-JavaScript access, math/diagram rendering, and navigation to the Flutter entry with its bootstrap paused. Verify the running Flutter app separately in a browser.
 
 Record the deployed source SHA, Cloudflare deployment/version and domain binding, DNS/HTTPS results, and browser evidence under `docs/releases/`. Source push alone is not live publication. Keep the exact generated build until readback is complete, then retain durable evidence before cleaning task-owned temporary files.
 
@@ -43,4 +43,4 @@ Record the deployed source SHA, Cloudflare deployment/version and domain binding
 
 Both the release build and the deployment require a complete Flutter bundle, since deploying a site-only build would overwrite the live app route. A local `npm run build` without a staged bundle still renders the holding page. The mounted Flutter app uses its `/app/` base path and fragment routing. The public website continues to use its authored 404 for unknown paths.
 
-App builds and practice bank releases have their own authorization. The preview sends learners to the exam overviews and checklist while the banks are in development.
+App builds and practice bank releases have their own authorization. The shared Library reads the Path to Scrubs catalog while the practice banks are in development.

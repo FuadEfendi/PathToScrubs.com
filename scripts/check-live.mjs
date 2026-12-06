@@ -94,7 +94,7 @@ try {
     }
     assert(!/\bdata-flutter-handoff\b/.test(text), 'Exam-specific links require a published bank.');
     if (route === '/') {
-      assert(text.includes(appPreview ? 'App preview' : 'Practice app status'), 'Expected app link is missing.');
+      assert(text.includes(appPreview ? 'Open web app' : 'Practice app status'), 'Expected app link is missing.');
     }
     if (route === '/getting-started/') {
       assert(/data-checklist(?:\s|>|=)/.test(text), 'Expected school-requirements checklist is missing.');

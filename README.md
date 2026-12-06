@@ -1,10 +1,10 @@
 # Path to Scrubs
 
-Live website: **[pathtoscrubs.com](https://pathtoscrubs.com/)**. The [Flutter preview release](docs/releases/2026-12-05-flutter-preview/README.md) records the current app mount and live checks. The [first Cloudflare release](docs/releases/2026-12-05-cloudflare/README.md) records the initial site deployment.
+Live website at **[pathtoscrubs.com](https://pathtoscrubs.com/)**. See the [release archive](docs/releases/) for the deployment history and live checks.
 
 An initial Hugo/HBStack website for people preparing to apply to nursing programs. The homepage action is **Explore ATI TEAS 7**. HESI A2 and NLN NEX follow as planned offerings, with useful exam overviews and a school-requirements checklist available now.
 
-The Flutter app preview shares the domain at `/app/` and points to the exam overviews and checklist. Its source lives in the sibling `mastery-scrubs` repository. Exam banks, learner accounts, payments, and Analytics are unavailable in the preview. [Deployment notes](docs/DEPLOYMENT.md) describe the Cloudflare configuration and release verification.
+The Flutter app shares the domain at `/app/` and opens the Mastery Library. Its source lives in the sibling `mastery-scrubs` repository. The website provides exam overviews and an admissions checklist while the practice banks are in development. [Deployment notes](docs/DEPLOYMENT.md) describe the Cloudflare configuration and release verification.
 
 ## Local development
 

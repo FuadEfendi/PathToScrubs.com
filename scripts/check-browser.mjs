@@ -81,7 +81,7 @@ const report = {
   generatedAt: new Date().toISOString(), build, target: options.base ?? 'local build',
   browser: 'isolated Playwright Chromium',
   scope: appPreview
-    ? 'Public website, checklist, and handoff to the Flutter preview document. App runtime is checked separately.'
+    ? 'Public website, checklist, and handoff to the Flutter app document. App runtime is checked separately.'
     : 'Public website, checklist, and /app/ holding page.',
   checks: [], screenshots: [], errors: [], externalRequests: [], failedRequests: [], httpFailures: [],
   cleanup: { contextsClosed: 0, browserClosed: false, serverStarted: !options.base, serverClosed: false },
@@ -348,9 +348,19 @@ try {
 
   for (const width of [1280, 390]) await check(`Practice app link at ${width}px`, () => usePage(width, async (page) => {
     await ready(page, '/');
-    const appLink = page.locator('footer a[href="/app/"]');
-    assert.match(await appLink.innerText(), appPreview ? /^App preview$/ : /^Practice app status$/);
-    await activate(appLink);
+    const footerLink = page.locator('footer a[href="/app/"]');
+    assert.match(await footerLink.innerText(), appPreview ? /^Open web app$/ : /^Practice app status$/);
+    if (appPreview) {
+      const menu = page.locator('[data-menu-toggle]');
+      if (await menu.isVisible()) await activate(menu);
+      const headerLink = page.locator('#primary-navigation a[href="/app/"]');
+      assert(await headerLink.isVisible(), 'Header app link is visible');
+      assert.equal(await headerLink.innerText(), 'Open web app');
+      await activate(headerLink);
+      await page.waitForURL('**/app/');
+      await ready(page, '/');
+    }
+    await activate(footerLink);
     await page.waitForURL('**/app/');
     if (appPreview) {
       assert.equal(await page.locator('base').getAttribute('href'), '/app/');

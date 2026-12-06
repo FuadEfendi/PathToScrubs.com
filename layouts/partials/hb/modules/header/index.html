@@ -8,7 +8,7 @@
       <a href="/exams/" {{ if hasPrefix .Page.RelPermalink "/exams/" }}aria-current="true"{{ end }}>Entrance exams</a>
       <a href="/getting-started/" {{ if eq .Page.RelPermalink "/getting-started/" }}aria-current="page"{{ end }}>Getting started</a>
       <a href="/about/" {{ if eq .Page.RelPermalink "/about/" }}aria-current="page"{{ end }}>Our approach</a>
-      <a class="pts-nav__cta" href="/exams/ati-teas-7/">Explore TEAS 7</a>
+      {{ if site.Params.flutterpreview }}<a class="pts-nav__cta" href="/app/">Open web app</a>{{ else }}<a class="pts-nav__cta" href="/exams/ati-teas-7/">Explore TEAS 7</a>{{ end }}
     </nav>
   </div>
 </header>
