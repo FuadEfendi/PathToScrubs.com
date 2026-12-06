@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="r-title r-desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="r-title">ATI TEAS 7: Exam pacing and Reading</title>
+  <desc id="r-desc">A timing table in test order, checks for five item formats, and a guide to choosing evidence. A library trial illustrates the difference between a stated finding and a possible explanation.</desc>
+  <style>
+    text{fill:#19282e}
+    .ey{font-size:12px;font-weight:700;letter-spacing:1.35px;fill:#155766}
+    .h{font-size:18px;font-weight:700;fill:#155766}
+    .b{font-size:13.5px}
+    .t{font-size:13px}
+    .th{font-size:12px;font-weight:700;fill:#155766}
+    .n{text-anchor:middle}
+    .shade{fill:#edf5f6}
+    .rule{fill:none;stroke:#b7cbd0;stroke-width:1}
+  </style>
+  <rect width="794" height="1123" fill="#fff"/>
+  <path d="M36 32H758" stroke="#155766" stroke-width="2.5"/>
+  <text x="36" y="53" class="ey">ATI TEAS 7 / 01</text>
+  <text x="758" y="53" text-anchor="end" class="ey">TEST STRATEGY + READING</text>
+  <text x="36" y="91" font-size="38" font-weight="700">Exam pacing &amp; Reading</text>
+
+  <rect x="36" y="109" width="722" height="35" rx="5" class="shade"/>
+  <text x="49" y="132" font-size="16" font-weight="700">170 questions<tspan x="254">150 scored · 20 unscored</tspan><tspan x="561">209 testing minutes</tspan></text>
+
+  <g class="th">
+    <text x="48" y="165">Section in test order<tspan x="273" class="n">Total</tspan><tspan x="327" class="n">Scored</tspan><tspan x="387" class="n">Unscored</tspan><tspan x="450" class="n">Share</tspan><tspan x="502" class="n">Min</tspan><tspan x="560" class="n">Pace per item</tspan><tspan x="682" class="n">Halfway (item @ min)</tspan></text>
+  </g>
+  <path d="M36 172H758M36 260H758" class="rule"/>
+  <path d="M36 194h722v22H36zM36 238h722v22H36z" fill="#f3f7f8"/>
+  <g class="t">
+    <text x="48" y="188">1  Reading<tspan x="273" class="n">45</tspan><tspan x="327" class="n">39</tspan><tspan x="387" class="n">6</tspan><tspan x="450" class="n">26%</tspan><tspan x="502" class="n">55</tspan><tspan x="560" class="n">1:13</tspan><tspan x="682" class="n">23 @ 27–28</tspan></text>
+    <text x="48" y="210">2  Math<tspan x="273" class="n">38</tspan><tspan x="327" class="n">34</tspan><tspan x="387" class="n">4</tspan><tspan x="450" class="n">≈23%</tspan><tspan x="502" class="n">57</tspan><tspan x="560" class="n">1:30</tspan><tspan x="682" class="n">19 @ 28–29</tspan></text>
+    <text x="48" y="232">3  Science<tspan x="273" class="n">50</tspan><tspan x="327" class="n">44</tspan><tspan x="387" class="n">6</tspan><tspan x="450" class="n">≈29%</tspan><tspan x="502" class="n">60</tspan><tspan x="560" class="n">1:12</tspan><tspan x="682" class="n">25 @ 30</tspan></text>
+    <text x="48" y="254">4  English and Language Usage<tspan x="273" class="n">37</tspan><tspan x="327" class="n">33</tspan><tspan x="387" class="n">4</tspan><tspan x="450" class="n">22%</tspan><tspan x="502" class="n">37</tspan><tspan x="560" class="n">1:00</tspan><tspan x="682" class="n">18–19 @ 18–19</tspan></text>
+  </g>
+  <text x="36" y="279" class="b">Optional 10-minute break after Math, outside the 209 minutes. Pace is per item and includes passage time.</text>
+  <text x="36" y="297" class="b">Revisit only in the active section. Flag if possible, save time to scan, and treat every item as scored.</text>
+
+  <rect x="36" y="309" width="722" height="87" rx="5" fill="#f3f7f8"/>
+  <text x="48" y="329" class="h">Before moving on</text>
+  <g class="t">
+    <text x="48" y="350"><tspan font-weight="700">Single answer:</tspan> Match the stem; check NOT or EXCEPT.</text>
+    <text x="48" y="367"><tspan font-weight="700">Multiple select:</tspan> Judge each option independently.</text>
+    <text x="48" y="384"><tspan font-weight="700">Numeric fill-in:</tspan> Check units, sign, rounding, and format.</text>
+    <text x="407" y="350"><tspan font-weight="700">Ordered:</tspan> Find the rule: time, route, procedure, or logic.</text>
+    <text x="407" y="367"><tspan font-weight="700">Hot spot:</tspan> Orient to axes, legend, or viewpoint first.</text>
+    <text x="407" y="384"><tspan font-weight="700">Calculator:</tspan> Use the one provided; group denominators.</text>
+  </g>
+
+  <text x="36" y="425" class="h" style="font-size:22px">Reading: choose evidence by stem</text>
+  <text x="758" y="424" text-anchor="end" class="th">39 SCORED / 55 MINUTES</text>
+  <text x="36" y="447" class="th">KEY IDEAS &amp; DETAILS · 15<tspan x="265">CRAFT &amp; STRUCTURE · 9</tspan><tspan x="475">INTEGRATION OF KNOWLEDGE &amp; IDEAS · 15</tspan></text>
+
+  <path d="M36 458h722v24H36zM36 504h722v22H36zM36 548h722v22H36zM36 592h722v22H36zM36 636h722v22H36z" class="shade"/>
+  <path d="M36 482H758M36 680H758M215 458V680M518 458V680" class="rule"/>
+  <text x="48" y="475" class="th">If asked for…<tspan x="228">Do this</tspan><tspan x="530">Reject this</tspan></text>
+  <g class="t">
+    <text x="48" y="498"><tspan font-weight="700">Stated detail</tspan><tspan x="228">Verify the line or cell and its qualifiers.</tspan><tspan x="530">Keyword match with a changed fact.</tspan></text>
+    <text x="48" y="520"><tspan font-weight="700">Topic or main idea</tspan><tspan x="228">Topic = subject; main idea = central point.</tspan><tspan x="530">For main idea: topic alone or one detail.</tspan></text>
+    <text x="48" y="542"><tspan font-weight="700">Summary</tspan><tspan x="228">Keep the central point and essential support.</tspan><tspan x="530">Added judgment or lost qualification.</tspan></text>
+    <text x="48" y="564"><tspan font-weight="700">Paraphrase</tspan><tspan x="228">Keep scope, certainty, time, order, and cause.</tspan><tspan x="530">“May” → “will”; “after” → “because.”</tspan></text>
+    <text x="48" y="586"><tspan font-weight="700">Inference or prediction</tspan><tspan x="228">Link clues; keep conditions and limits.</tspan><tspan x="530">New premise or unwarranted certainty.</tspan></text>
+    <text x="48" y="608"><tspan font-weight="700">Directions or sequence</tspan><tspan x="228">Check exceptions; put events in actual order.</tspan><tspan x="530">Default rule or the order of mention.</tspan></text>
+    <text x="48" y="630"><tspan font-weight="700">Word in context</tspan><tspan x="228">Substitute the meaning; reread nearby lines.</tspan><tspan x="530">A common meaning that does not fit.</tspan></text>
+    <text x="48" y="652"><tspan font-weight="700">Function of a feature</tspan><tspan x="228">Say what it does: define, illustrate, qualify.</tspan><tspan x="530">Repeating what the feature says.</tspan></text>
+    <text x="48" y="674"><tspan font-weight="700">Graph or table</tspan><tspan x="228">Title → group and time → units/scale → value.</tspan><tspan x="530">Counts vs. rates; ignoring the scale.</tspan></text>
+  </g>
+
+  <path d="M395 697V866" class="rule"/>
+  <text x="36" y="708" class="h">Craft: read the author’s choices</text>
+  <text x="411" y="708" class="h">Integration: test the argument</text>
+  <text class="b">
+    <tspan x="36" y="731">Fact claim: checkable, even if it turns out false.</tspan>
+    <tspan x="36" dy="17">Opinion: a judgment, even when evidence-based.</tspan>
+    <tspan x="36" dy="17">Bias: look for loaded words or selective evidence.</tspan>
+    <tspan x="36" dy="17">Purpose = desired effect; perspective = viewpoint.</tspan>
+    <tspan x="36" dy="17">Tone = the writer’s attitude, not the reader’s mood.</tspan>
+    <tspan x="36" dy="17">Patterns: chronology, procedure, cause/effect, compare,</tspan>
+    <tspan x="36" dy="17">problem/solution, description, classification, importance.</tspan>
+    <tspan x="36" dy="17">Use the pattern that fits most text, not one signal word.</tspan>
+    <tspan x="36" dy="17">Connotation: <tspan font-style="italic">thrifty</tspan> praises; <tspan font-style="italic">stingy</tspan> criticizes.</tspan>
+  </text>
+  <text class="b">
+    <tspan x="411" y="731">Claim = position; reason = why to accept it.</tspan>
+    <tspan x="411" dy="17">Evidence: relevant, credible, sufficient for the scope.</tspan>
+    <tspan x="411" dy="17">Assumption = unstated link the reasoning needs.</tspan>
+    <tspan x="411" dy="17">Counterclaim challenges; rebuttal answers it.</tspan>
+    <tspan x="411" dy="17">Find what both sources say about the same question.</tspan>
+    <tspan x="411" dy="17">Choose sources by expertise, method, date, and purpose.</tspan>
+    <tspan x="411" dy="17">Theme = general insight backed by choices or outcomes.</tspan>
+    <tspan x="411" dy="17">Interviews show experiences, not population frequency.</tspan>
+    <tspan x="411" dy="17">A survey may estimate frequency without explaining why.</tspan>
+  </text>
+
+  <rect x="36" y="883" width="722" height="114" rx="5" class="shade"/>
+  <path d="M36 891V989" stroke="#155766" stroke-width="3"/>
+  <text x="49" y="906" class="h">Worked example · The library trial</text>
+  <g class="b">
+    <text x="49" y="928">A shelf moved near the entrance. Location questions fell, pickup counts stayed flat, and the branch plans to keep it.</text>
+    <text x="49" y="947"><tspan font-weight="700">Main idea:</tspan> The branch plans to keep the trial location after logging fewer questions.</text>
+    <text x="49" y="966"><tspan font-weight="700">Detail:</tspan> Pickups stayed about the same.  <tspan font-weight="700">Inference:</tspan> Visitors may have found the shelf more easily.</text>
+    <text x="49" y="985">A second source notes a greeter: both agree questions fell. The greeter is an alternative explanation, not proof.</text>
+  </g>
+
+  <text x="36" y="1021" class="th">APPLY THE EXCEPTION BEFORE THE DEADLINE</text>
+  <text x="410" y="1021" class="th">CHECK THE DENOMINATOR AND SCALE</text>
+  <g class="b">
+    <text x="36" y="1040">No ID → return. Otherwise, by noon → same-day list.</text>
+    <text x="36" y="1058">Noon with ID qualifies; 11 a.m. without ID does not.</text>
+    <text x="410" y="1040">18/60 = 30% beats 20/100 = 20%, though 18 &lt; 20.</text>
+    <text x="410" y="1058">Read labeled values; a nonzero axis can exaggerate gaps.</text>
+  </g>
+  <path d="M36 1070H758" class="rule"/>
+  <text x="36" y="1087" class="t">Log concept gaps, misreads, setup errors, and timing. Check your program’s score and retake policies.</text>
+</svg>

@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="na-title na-desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="na-title">ATI TEAS 7 Math: Numbers and algebra</title>
+  <desc id="na-desc">A reference for signed arithmetic, fraction conversions, percent bases, rates, and algebra. Worked examples show how to recover an original price and why dividing an inequality by a negative reverses its direction.</desc>
+  <style>
+    text{fill:#192922}
+    .ey{font-size:12px;font-weight:700;letter-spacing:1.15px;fill:#24644d}
+    .h{font-size:19px;font-weight:700;fill:#24644d}
+    .b{font-size:13.5px}
+    .t{font-size:13px}
+    .th{font-size:12px;font-weight:700;fill:#24644d}
+    .shade{fill:#edf5ef}
+    .rule{fill:none;stroke:#b6cbbd;stroke-width:1}
+  </style>
+  <rect width="794" height="1123" fill="#fff"/>
+  <path d="M36 32H758" stroke="#24644d" stroke-width="2.5"/>
+  <text x="36" y="53" class="ey">ATI TEAS 7 / MATH / 02</text>
+  <text x="758" y="53" text-anchor="end" class="ey">18 OF 34 SCORED MATH ITEMS</text>
+  <text x="36" y="92" font-size="39" font-weight="700">Numbers &amp; algebra</text>
+  <text x="36" y="115" font-size="14">Write the setup first. Keep signs, bases, and units attached to their quantities.</text>
+
+  <text x="36" y="146" class="h">Signed numbers &amp; fractions</text>
+  <text class="b">
+    <tspan x="36" y="169">Position vs. distance: −0.8 &lt; −0.25, but |−0.8| &gt; |−0.25|.</tspan>
+    <tspan x="36" dy="18">Subtract a negative → add. For × or ÷, unlike signs give −.</tspan>
+    <tspan x="36" dy="18">For addition with unlike signs, subtract magnitudes; keep</tspan>
+    <tspan x="36" dy="17">the sign of the term farther from zero.</tspan>
+    <tspan x="36" dy="18">−2⅓ = −(2 × 3 + 1)/3 = −7/3. The sign applies to the whole.</tspan>
+    <tspan x="36" dy="18">a/b ± c/d = (ad ± bc)/bd; for example, 5/6 − 1/4 = 7/12.</tspan>
+    <tspan x="36" dy="18">Multiply: ac/bd. Divide: ad/bc (use the divisor’s reciprocal).</tspan>
+    <tspan x="36" dy="18">Cancel factors, not terms in a sum. Divisors cannot be zero.</tspan>
+    <tspan x="36" dy="18">Decimals: align points for + or −. For ×, count decimal places;</tspan>
+    <tspan x="36" dy="17">for ÷, shift both points equally: 4.2 ÷ 0.07 = 420 ÷ 7 = 60.</tspan>
+  </text>
+
+  <rect x="453" y="126" width="305" height="216" rx="5" class="shade"/>
+  <text x="466" y="146" class="h" style="font-size:16px">Fraction ↔ decimal ↔ percent</text>
+  <path d="M463 172H748M606 155V314" class="rule"/>
+  <text y="166" class="th" text-anchor="middle">
+    <tspan x="478">Frac.</tspan><tspan x="524">Dec.</tspan><tspan x="574">%</tspan><tspan x="629">Frac.</tspan><tspan x="675">Dec.</tspan><tspan x="726">%</tspan>
+  </text>
+  <g class="t" text-anchor="middle">
+    <text y="187"><tspan x="478">1/2</tspan><tspan x="524">0.5</tspan><tspan x="574">50%</tspan><tspan x="629">1/5</tspan><tspan x="675">0.2</tspan><tspan x="726">20%</tspan></text>
+    <text y="204"><tspan x="478">1/3</tspan><tspan x="524">0.333…</tspan><tspan x="574">33⅓%</tspan><tspan x="629">2/5</tspan><tspan x="675">0.4</tspan><tspan x="726">40%</tspan></text>
+    <text y="221"><tspan x="478">2/3</tspan><tspan x="524">0.666…</tspan><tspan x="574">66⅔%</tspan><tspan x="629">3/5</tspan><tspan x="675">0.6</tspan><tspan x="726">60%</tspan></text>
+    <text y="238"><tspan x="478">1/4</tspan><tspan x="524">0.25</tspan><tspan x="574">25%</tspan><tspan x="629">4/5</tspan><tspan x="675">0.8</tspan><tspan x="726">80%</tspan></text>
+    <text y="255"><tspan x="478">3/4</tspan><tspan x="524">0.75</tspan><tspan x="574">75%</tspan><tspan x="629">1/8</tspan><tspan x="675">0.125</tspan><tspan x="726">12.5%</tspan></text>
+    <text y="272"><tspan x="478">1/10</tspan><tspan x="524">0.1</tspan><tspan x="574">10%</tspan><tspan x="629">3/8</tspan><tspan x="675">0.375</tspan><tspan x="726">37.5%</tspan></text>
+    <text y="289"><tspan x="478">1/20</tspan><tspan x="524">0.05</tspan><tspan x="574">5%</tspan><tspan x="629">5/8</tspan><tspan x="675">0.625</tspan><tspan x="726">62.5%</tspan></text>
+    <text y="306"><tspan x="478">1/100</tspan><tspan x="524">0.01</tspan><tspan x="574">1%</tspan><tspan x="629">7/8</tspan><tspan x="675">0.875</tspan><tspan x="726">87.5%</tspan></text>
+  </g>
+  <text x="466" y="330" class="t">Divide to decimal; ×100 to percent; ÷100 back.</text>
+
+  <path d="M36 354H758M36 402H758" class="rule"/>
+  <text x="36" y="374" class="b"><tspan font-weight="700">Operation order:</tspan> Grouping → exponents → × and ÷ left to right → + and − left to right.</text>
+  <text x="36" y="393" class="b">18 ÷ 3 × 2 = 12.  −3² = −9, but (−3)² = 9.  Estimate to check: 19.8% of 52 ≈ 20% of 50 = 10.</text>
+
+  <text x="36" y="430" class="h" style="font-size:22px">Percents: identify the base</text>
+  <text x="36" y="451" class="b"><tspan font-weight="700">Part = rate × whole</tspan> (rate as a decimal)<tspan x="377" font-weight="700">% change = (new − original) ÷ original × 100%</tspan></text>
+  <path d="M36 461h722v22H36zM36 504h722v21H36zM36 546h722v21H36zM36 588h722v21H36z" class="shade"/>
+  <path d="M36 483H758M36 609H758M270 461V609M501 461V609" class="rule"/>
+  <text x="48" y="476" class="th">Question<tspan x="283">Setup</tspan><tspan x="513">What to check</tspan></text>
+  <g class="b">
+    <text x="48" y="498">15% of 80?<tspan x="283">0.15 × 80 = 12</tspan><tspan x="513">“Of” identifies the base here.</tspan></text>
+    <text x="48" y="519">18 is what percent of 60?<tspan x="283">18 ÷ 60 = 0.30 = 30%</tspan><tspan x="513">Part over whole.</tspan></text>
+    <text x="48" y="540">$48 after 20% off: original price?<tspan x="283">48 ÷ 0.80 = $60</tspan><tspan x="513">Divide by 0.80; don’t add 20%.</tspan></text>
+    <text x="48" y="561">A value falls from 80 to 60.<tspan x="283">(60 − 80) ÷ 80 = −25%</tspan><tspan x="513">The return uses base 60: +33⅓%.</tspan></text>
+    <text x="48" y="582">A rate rises from 45% to 54%.<tspan x="283">+9 percentage points</tspan><tspan x="513">Relative change: 9 ÷ 45 = +20%.</tspan></text>
+    <text x="48" y="603">$75: 20% off, then 5% tax.<tspan x="283">75(0.80)(1.05) = $63</tspan><tspan x="513">Each multiplier uses the current base.</tspan></text>
+  </g>
+  <text x="36" y="632" class="b"><tspan font-weight="700">Final = original × (1 ± r).</tspan> A 10% rise then a 10% fall leaves 1.10 × 0.90 = 0.99 of the original.</text>
+
+  <path d="M391 649V851" class="rule"/>
+  <text x="36" y="672" class="h">Ratios, rates &amp; proportions</text>
+  <text class="b">
+    <tspan x="36" y="695">2 blue : 3 green → blue:green = 2:3; blue:total = 2:5.</tspan>
+    <tspan x="36" dy="17">Unit price: $12/3 lb = $4/lb; $18/5 lb = $3.60/lb.</tspan>
+    <tspan x="36" dy="17">The second offer has lower unit price, not lower total.</tspan>
+    <tspan x="36" dy="17">Match units and order: a/b = c/d → ad = bc.</tspan>
+    <tspan x="36" dy="17">Keep map:actual in that order on both sides.</tspan>
+    <tspan x="36" dy="17">d = rt; average speed = total distance ÷ total time.</tspan>
+    <tspan x="36" dy="17">1.25 h = 1 h 15 min; 1 h 25 min = (1 + 25/60) h.</tspan>
+    <tspan x="36" dy="17">Flat fee + rate × use is not a direct proportion.</tspan>
+    <tspan x="36" dy="17">Simple interest: I = Prt; total = P + I. Match r and t.</tspan>
+  </text>
+  <text x="409" y="672" class="h">Translate before solving</text>
+  <path d="M409 703H758M409 724H758M409 745H758M409 766H758M409 787H758M409 808H758" class="rule"/>
+  <g class="b">
+    <text x="409" y="697">Seven less than a number<tspan x="743" text-anchor="end" font-weight="700">x − 7</tspan></text>
+    <text x="409" y="718">Twice the sum of x and seven<tspan x="743" text-anchor="end" font-weight="700">2(x + 7)</tspan></text>
+    <text x="409" y="739">Seven more than twice x<tspan x="743" text-anchor="end" font-weight="700">2x + 7</tspan></text>
+    <text x="409" y="760">A number divided by seven<tspan x="743" text-anchor="end" font-weight="700">x/7</tspan></text>
+    <text x="409" y="781">At least / at most seven<tspan x="743" text-anchor="end" font-weight="700">x ≥ 7 / x ≤ 7</tspan></text>
+    <text x="409" y="802">Fewer than / more than seven<tspan x="743" text-anchor="end" font-weight="700">x &lt; 7 / x &gt; 7</tspan></text>
+    <text x="409" y="831">Direct proportion y = kx must pass through (0, 0).</text>
+  </g>
+
+  <text x="36" y="876" class="h">Solve → check</text>
+  <rect x="36" y="888" width="722" height="155" rx="5" class="shade"/>
+  <g class="b">
+    <text x="49" y="910">Distribute to <tspan font-weight="700">every</tspan> term → combine like terms → isolate x using both sides → substitute.</text>
+    <text x="49" y="932" font-size="14.5" font-weight="700">2(3x − 1) = 4x + 10 → 6x − 2 = 4x + 10 → 2x = 12 → x = 6.  Check: 34 on both sides.</text>
+    <text x="49" y="952">If x cancels: a true statement gives all values in the original domain; a false one gives no solutions.</text>
+    <text x="49" y="980" font-weight="700">−3x + 5 ≤ 14 → −3x ≤ 9 → x ≥ −3</text>
+    <text x="49" y="1000">Flip only when multiplying or dividing both sides by a negative.</text>
+    <text x="49" y="1020">Closed dot includes the endpoint; open dot excludes it.</text>
+  </g>
+  <g aria-label="Number line with a closed dot at negative three and shading to the right">
+    <text x="609" y="980" text-anchor="middle" class="th">SOLUTION: x ≥ −3</text>
+    <path d="M482 1002H741M491 997v10m38-10v10m38-10v10m38-10v10m38-10v10m38-10v10m38-10v10" fill="none" stroke="#657a70" stroke-width="1.1"/>
+    <path d="M567 1002H735" stroke="#24644d" stroke-width="3.5"/>
+    <path d="M743 1002l-10-5v10z" fill="#24644d"/>
+    <circle cx="567" cy="1002" r="5.5" fill="#24644d"/>
+    <text y="1026" text-anchor="middle" class="t"><tspan x="491">−5</tspan><tspan x="529">−4</tspan><tspan x="567" font-weight="700">−3</tspan><tspan x="605">−2</tspan><tspan x="643">−1</tspan><tspan x="681">0</tspan><tspan x="719">1</tspan></text>
+  </g>
+  <text x="36" y="1064" class="b"><tspan font-weight="700">Whole-number constraint:</tspan> 33 people at 8 per vehicle means 5 vehicles, not 4.125 or 4.</text>
+  <text x="36" y="1084" class="b">Check sign and magnitude; round at the end. If the field asks for a number only, omit the unit label or %.</text>
+</svg>

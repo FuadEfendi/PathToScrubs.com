@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="md-title md-desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="md-title">ATI TEAS 7 Math: Measurement and data</title>
+  <desc id="md-desc">Choose perimeter, area, surface area, or volume from the situation. A labeled L-shaped floor demonstrates subtraction for area and tracing for perimeter. Tables cover conversions, graph selection, statistics, and rate of change.</desc>
+  <style>
+    text{fill:#192922}
+    .ey{font-size:12px;font-weight:700;letter-spacing:1.2px;fill:#24644d}
+    .h{font-size:19px;font-weight:700;fill:#24644d}
+    .th{font-size:12px;font-weight:700;fill:#24644d}
+    .b{font-size:13.4px}
+    .t{font-size:13px}
+    .shade{fill:#edf5ef}
+    .rule{fill:none;stroke:#b6cbbd;stroke-width:1}
+  </style>
+  <rect width="1123" height="794" fill="#fff"/>
+  <path d="M36 32H1087" stroke="#24644d" stroke-width="2.5"/>
+  <text x="36" y="53" class="ey">ATI TEAS 7 / MATH / 03</text>
+  <text x="1087" y="53" text-anchor="end" class="ey">16 OF 34 SCORED MATH ITEMS</text>
+  <text x="36" y="91" font-size="38" font-weight="700">Measurement &amp; data</text>
+  <text x="493" y="90" font-size="15">Identify what is measured before choosing a formula or comparing values.</text>
+  <path d="M558 116V754" class="rule"/>
+
+  <text x="36" y="133" class="h">Geometry: boundary, cover, or fill?</text>
+  <text x="36" y="155" class="b">Border → P or C (units)  •  Cover → A or SA (units²)  •  Fill → V (units³)</text>
+  <path d="M36 166h508v23H36zM36 207h508v18H36zM36 243h508v18H36zM36 279h508v18H36zM36 315h508v18H36zM36 351h508v18H36z" class="shade"/>
+  <path d="M36 189H544M36 369H544M165 166V369M388 166V369" class="rule"/>
+  <text x="46" y="182" class="th">Shape<tspan x="177">Formula</tspan><tspan x="400">Check</tspan></text>
+  <g class="t">
+    <text x="46" y="203">Square, side s<tspan x="177">P = 4s; A = s²</tspan><tspan x="400">Perimeter is linear.</tspan></text>
+    <text x="46" y="221">Rectangle<tspan x="177">P = 2(l + w); A = lw</tspan><tspan x="400">l + w is half of P.</tspan></text>
+    <text x="46" y="239">Triangle<tspan x="177">A = ½bh; a² + b² = c² (right only)</tspan><tspan x="400">c is the hypotenuse.</tspan></text>
+    <text x="46" y="257">Parallelogram<tspan x="177">A = bh</tspan><tspan x="400">h is perpendicular.</tspan></text>
+    <text x="46" y="275">Trapezoid<tspan x="177">A = ½(b₁ + b₂)h</tspan><tspan x="400">b₁ and b₂ are parallel.</tspan></text>
+    <text x="46" y="293">Circle<tspan x="177">C = 2πr = πd; A = πr²</tspan><tspan x="400">Radius r = d/2.</tspan></text>
+    <text x="46" y="311">Rectangular box<tspan x="177">V = lwh; SA = 2(lw + lh + wh)</tspan><tspan x="400">SA counts all 6 faces.</tspan></text>
+    <text x="46" y="329">Cube<tspan x="177">V = s³; SA = 6s²</tspan><tspan x="400">SA counts all 6 faces.</tspan></text>
+    <text x="46" y="347">Right prism<tspan x="177">V = Bh</tspan><tspan x="400">B is the base area.</tspan></text>
+    <text x="46" y="365">Right cylinder<tspan x="177">V = πr²h; SA = 2πrh + 2πr²</tspan><tspan x="400">Curved side + 2 ends.</tspan></text>
+  </g>
+  <text x="36" y="391" class="b">Scale factor k: lengths × k, areas × k², volumes × k³.</text>
+  <text x="36" y="409" class="b">For a covering problem, count only exposed faces; subtract openings.</text>
+  <text x="36" y="427" class="b">Angles: complementary = 90°; supplementary and triangle total = 180°.</text>
+
+  <text x="36" y="456" class="h">Convert by canceling units</text>
+  <path d="M36 465H544M124 465V652M36 652H544" class="rule"/>
+  <g class="t">
+    <text x="36" y="480" font-weight="700">Length<tspan x="136" font-weight="400">1 km = 1000 m; 1 m = 100 cm = 1000 mm</tspan></text>
+    <text x="36" y="496" font-weight="700">Mass<tspan x="136" font-weight="400">1 kg = 1000 g; 1 g = 1000 mg; 1 mg = 1000 μg</tspan></text>
+    <text x="36" y="512" font-weight="700">Volume<tspan x="136" font-weight="400">1 L = 1000 mL; 1 mL = 1 cm³</tspan></text>
+    <text x="36" y="528" font-weight="700">Prefixes<tspan x="136" font-weight="400">kilo 10³; centi 10⁻²; milli 10⁻³; micro 10⁻⁶</tspan></text>
+    <text x="36" y="544" font-weight="700">U.S. length<tspan x="136" font-weight="400">12 in = 1 ft; 3 ft = 1 yd; 5280 ft = 1 mi</tspan></text>
+    <text x="36" y="560" font-weight="700">U.S. weight<tspan x="136" font-weight="400">16 oz = 1 lb; 2000 lb = 1 U.S. short ton</tspan></text>
+    <text x="36" y="576" font-weight="700">U.S. liquid<tspan x="136" font-weight="400">3 tsp = 1 tbsp; 2 tbsp = 1 fl oz; 8 fl oz = 1 cup</tspan></text>
+    <text x="136" y="592">2 cups = 1 pt; 2 pt = 1 qt; 4 qt = 1 gal</text>
+    <text x="36" y="608" font-weight="700">Time<tspan x="136" font-weight="400">60 s = 1 min; 60 min = 1 h; 24 h = 1 day</tspan></text>
+    <text x="36" y="624" font-weight="700">Cross-system<tspan x="136" font-weight="400">1 in = 2.54 cm; 1 kg ≈ 2.2 lb; 1 mi ≈ 1.61 km</tspan></text>
+    <text x="136" y="640">1 U.S. fl oz ≈ 29.57 mL. Use supplied factors if given.</text>
+  </g>
+  <text class="b">
+    <tspan x="36" y="672"><tspan font-weight="700">Temperature:</tspan> F = (9/5)C + 32; C = (5/9)(F − 32). 68 °F = 20 °C.</tspan>
+    <tspan x="36" dy="19">Fluid oz measures volume, not weight. Mass → volume needs density.</tspan>
+    <tspan x="36" dy="19">1 ft² = 144 in²; 1 ft³ = 1728 in³; 1 m² = 10,000 cm².</tspan>
+    <tspan x="36" dy="19">3.5 ft² × (12 in/1 ft)² = 504 in². Square or cube the length factor.</tspan>
+    <tspan x="36" dy="19">90 cm/min × (1 m/100 cm) × (1 min/60 s) = 0.015 m/s.</tspan>
+  </text>
+
+  <text x="575" y="133" class="h">Composite figures: trace the actual edges</text>
+  <rect x="575" y="144" width="512" height="176" rx="5" class="shade"/>
+  <g aria-label="L-shaped floor with solid edges 6, 3, 4, 5, 10, and 8 feet, and a dashed corner showing the removed rectangle">
+    <path d="M611 168H707V216H771V296H611Z" fill="#cce5d4" stroke="#24644d" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M707 168H771V216" fill="none" stroke="#5d7064" stroke-width="1.4" stroke-dasharray="5 4"/>
+    <g font-size="12.8" font-weight="700">
+      <text x="659" y="164" text-anchor="middle">6 ft</text>
+      <text x="713" y="196">3 ft</text>
+      <text x="739" y="232" text-anchor="middle">4 ft</text>
+      <text x="779" y="262">5 ft</text>
+      <text x="691" y="312" text-anchor="middle">10 ft</text>
+      <text x="605" y="237" text-anchor="end">8 ft</text>
+    </g>
+  </g>
+  <g class="b">
+    <text x="830" y="174" font-weight="700">Area: subtract the cutout.</text>
+    <text x="830" y="197" font-size="16">10(8) − 4(3) = <tspan font-weight="700">68 ft²</tspan></text>
+    <text x="830" y="226" font-weight="700">Perimeter: trace six solid edges.</text>
+    <text x="830" y="249" font-size="16">6 + 3 + 4 + 5 + 10 + 8 = <tspan font-weight="700">36 ft</tspan></text>
+    <text x="830" y="279">Dashed edges complete the rectangle;</text>
+    <text x="830" y="297">they are not part of the actual boundary.</text>
+  </g>
+
+  <text x="575" y="347" class="h">Data displays: check scale and group</text>
+  <path d="M575 358h512v22H575zM575 399h512v19H575zM575 437h512v19H575zM575 475h512v19H575z" class="shade"/>
+  <path d="M575 380H1087M575 513H1087M677 358V513" class="rule"/>
+  <text x="585" y="374" class="th">Display<tspan x="690">Best use and exam check</tspan></text>
+  <g class="b">
+    <text x="585" y="394">Table<tspan x="690">Exact cells: check headings and footnotes; totals ≠ subgroups.</tspan></text>
+    <text x="585" y="413">Bar graph<tspan x="690">Separate categories: compare labeled values, not impressions.</tspan></text>
+    <text x="585" y="432">Histogram<tspan x="690">Counts in numeric intervals: read bin boundaries.</tspan></text>
+    <text x="585" y="451">Line graph<tspan x="690">Change over ordered values: check spacing and units.</tspan></text>
+    <text x="585" y="470">Scatterplot<tspan x="690">Paired numbers: check direction, form, strength, outliers.</tspan></text>
+    <text x="585" y="489">Pie chart<tspan x="690">Shares of one whole: fraction × 100% or × 360°.</tspan></text>
+    <text x="585" y="508">Box plot<tspan x="690">Box: Q₁ to Q₃; inner line: median. Check the whisker rule.</tspan></text>
+  </g>
+
+  <text x="575" y="541" class="h">Center, spread &amp; change</text>
+  <text class="b">
+    <tspan x="575" y="563"><tspan font-weight="700">Mean:</tspan> Σx/n. From frequencies: Σ(fx)/Σf. Extremes pull the mean.</tspan>
+    <tspan x="575" dy="18"><tspan font-weight="700">Median:</tspan> sort; take the middle value or average the middle two.</tspan>
+    <tspan x="575" dy="18"><tspan font-weight="700">Mode:</tspan> most frequent (can tie). <tspan font-weight="700">Range:</tspan> max − min. <tspan font-weight="700">IQR:</tspan> Q₃ − Q₁.</tspan>
+    <tspan x="575" dy="18">2, 3, 3, 4, 18 → mean 6; median and mode 3; range 16.</tspan>
+    <tspan x="575" dy="18">Values 0, 1, 2, 3 with counts 2, 4, 3, 1: mean = 13/10 = 1.3;</tspan>
+    <tspan x="575" dy="18">median = 1 (the fifth and sixth entries are both 1).</tspan>
+    <tspan x="575" dy="23"><tspan font-weight="700">Change</tspan> = new − old. <tspan font-weight="700">Slope</tspan> m = (y₂ − y₁)/(x₂ − x₁); vertical is undefined.</tspan>
+    <tspan x="575" dy="18">Subtract in the same order. Read slope as vertical units per horizontal unit.</tspan>
+    <tspan x="575" dy="18">Direct proportion y = kx goes through the origin; y = mx + b need not.</tspan>
+    <tspan x="575" dy="18">Negative association ≠ inverse proportion. Association ≠ proof of cause.</tspan>
+  </text>
+</svg>

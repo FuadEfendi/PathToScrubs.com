@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="el-title el-desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="el-title">ATI TEAS 7 English and Language Usage</title>
+  <desc id="el-desc">Identify the clauses before editing punctuation. Reference tables cover agreement, spelling, formal usage, process and revision choices, easily confused words, and common prefixes, roots, and suffixes.</desc>
+  <style>
+    text{fill:#20263a}
+    .ey{font-size:12px;font-weight:700;letter-spacing:1.1px;fill:#424d82}
+    .h{font-size:18px;font-weight:700;fill:#424d82}
+    .th{font-size:12px;font-weight:700;fill:#424d82}
+    .b{font-size:13.2px}
+    .t{font-size:13px}
+    .shade{fill:#eff1f8}
+    .rule{fill:none;stroke:#bec4da;stroke-width:1}
+  </style>
+  <rect width="794" height="1123" fill="#fff"/>
+  <path d="M36 32H758" stroke="#424d82" stroke-width="2.5"/>
+  <text x="36" y="53" class="ey">ATI TEAS 7 / 06</text>
+  <text x="758" y="53" text-anchor="end" class="ey">33 SCORED / 37 MINUTES</text>
+  <text x="36" y="91" font-size="38" font-weight="700">English &amp; language usage</text>
+  <text x="36" y="114" font-size="14">Check structure first. Preserve the writer’s meaning when you revise.</text>
+
+  <text x="36" y="143" class="h" style="font-size:21px">Punctuate the clause boundary</text>
+  <text x="758" y="142" text-anchor="end" class="th">CONVENTIONS OF STANDARD ENGLISH · 12 SCORED</text>
+  <text x="36" y="165" class="b">Independent (IC) can stand alone. Dependent (DC) has a subject and verb but cannot stand alone here.</text>
+  <text x="36" y="182" class="b">A phrase lacks a subject–verb pair: <tspan font-style="italic">after the workshop</tspan>. A command can have an implied subject, <tspan font-style="italic">you</tspan>.</text>
+
+  <path d="M36 193h722v24H36zM36 236h722v19H36zM36 274h722v19H36zM36 312h722v19H36zM36 350h722v19H36z" class="shade"/>
+  <path d="M36 217H758M36 369H758M266 193V369M487 193V369" class="rule"/>
+  <text x="48" y="210" class="th">What is at the boundary?<tspan x="279">Use</tspan><tspan x="500">Example</tspan></text>
+  <g class="b">
+    <text x="48" y="231">Two ICs: full break<tspan x="279" font-weight="700">IC. IC.</tspan><tspan x="500">The session ended. The group left.</tspan></text>
+    <text x="48" y="250">Two ICs: close link<tspan x="279" font-weight="700">IC; IC.</tspan><tspan x="500">The session ended; the group left.</tspan></text>
+    <text x="48" y="269">Two ICs + coordinating conjunction<tspan x="279" font-weight="700">IC, FANBOYS IC.</tspan><tspan x="500">The session ended, so the group left.</tspan></text>
+    <text x="48" y="288">Two ICs + transition adverb<tspan x="279" font-weight="700">IC; however, IC.</tspan><tspan> (or use a period)</tspan><tspan x="500">It ended; however, the group stayed.</tspan></text>
+    <text x="48" y="307">Opening dependent clause<tspan x="279" font-weight="700">DC, IC.</tspan><tspan x="500">When the session ended, we left.</tspan></text>
+    <text x="48" y="326">Integral dependent clause last<tspan x="279" font-weight="700">IC DC.</tspan><tspan> (no comma)</tspan><tspan x="500">We left when the session ended.</tspan></text>
+    <text x="48" y="345">One subject with two verbs<tspan x="279">Usually no comma before “and.”</tspan><tspan x="500">The group packed up and left.</tspan></text>
+    <text x="48" y="364">Complete clause before a list<tspan x="279" font-weight="700">IC: list or explanation.</tspan><tspan x="500">We need two supplies: tape and paper.</tspan></text>
+  </g>
+  <text class="b">
+    <tspan x="36" y="388"><tspan font-weight="700">FANBOYS:</tspan> for, and, nor, but, or, yet, so. Two ICs + comma alone = splice; no joining mark = fused sentence.</tspan>
+    <tspan x="36" dy="18"><tspan font-weight="700">Fragment:</tspan> “Because the group left.” Attach it to an IC or remove “because” if the meaning still fits.</tspan>
+    <tspan x="36" dy="18"><tspan font-weight="700">Types:</tspan> simple = 1 IC; compound = 2+ ICs; complex = 1 IC + at least 1 DC; compound-complex = 2+ ICs + at least 1 DC.</tspan>
+  </text>
+
+  <path d="M395 440V953" class="rule"/>
+  <text x="36" y="453" class="h">Punctuation beyond clauses</text>
+  <text class="b">
+    <tspan x="36" y="474">Essential: “Forms that arrived late were returned.”</tspan>
+    <tspan x="36" dy="16">Extra: “The forms, which arrived late, were returned.”</tspan>
+    <tspan x="36" dy="16">Use commas in lists, with coordinate adjectives (the <tspan font-style="italic">and</tspan></tspan>
+    <tspan x="36" dy="16">test), and in direct address (“Lina, please confirm”).</tspan>
+    <tspan x="36" dy="16">Possession: one student’s; two students’; children’s.</tspan>
+    <tspan x="36" dy="16">U.S. quotes: commas and periods inside; semicolons and</tspan>
+    <tspan x="36" dy="16">colons outside. Ask what the question mark applies to.</tspan>
+    <tspan x="36" dy="16">Semicolons can split complex lists. Hyphen: well-known</tspan>
+    <tspan x="36" dy="16">author. Dash: break or aside. Capitalize proper names.</tspan>
+  </text>
+  <text x="36" y="630" class="h">Agreement &amp; clear sentences</text>
+  <text class="b">
+    <tspan x="36" y="651">Find the head noun: “The list of supplies is complete.”</tspan>
+    <tspan x="36" dy="16">Each/every → singular; <tspan font-style="italic">and</tspan> usually → plural; <tspan font-style="italic">or/nor</tspan> →</tspan>
+    <tspan x="36" dy="16">agree with the nearer subject. “There are three reasons.”</tspan>
+    <tspan x="36" dy="16">Committee as one unit → singular. Singular <tspan font-style="italic">they</tspan> → “are.”</tspan>
+    <tspan x="36" dy="16">Case: remove the other name (“spoke to Lee and me”).</tspan>
+    <tspan x="36" dy="16"><tspan font-style="italic">Who</tspan> = subject; <tspan font-style="italic">whom</tspan> = object in its own clause.</tspan>
+    <tspan x="36" dy="16">Clarify pronouns; keep verb tense unless the time shifts.</tspan>
+    <tspan x="36" dy="16">Opening modifier: “After reading the form, Jo noticed an</tspan>
+    <tspan x="36" dy="16">error.” Jo, not the error, does the reading.</tspan>
+    <tspan x="36" dy="16">Parallel: “sorting, labeling, and filing.” Match forms.</tspan>
+    <tspan x="36" dy="16">Linking verb: “felt cold”; action verb: “worked quickly.”</tspan>
+  </text>
+  <text x="36" y="841" class="h">Spelling patterns</text>
+  <text class="b">
+    <tspan x="36" y="861">Silent e often drops before a vowel suffix: make → making.</tspan>
+    <tspan x="36" dy="16">It often stays before a consonant suffix: hope → hopeful.</tspan>
+    <tspan x="36" dy="16">Consonant + y: study → studies/studied, but studying.</tspan>
+    <tspan x="36" dy="16">Double after a short stressed vowel: begin → beginning;</tspan>
+    <tspan x="36" dy="16">not open → opening. Plurals: boxes, children, analyses.</tspan>
+    <tspan x="36" dy="16">Check: separate, definitely, necessary, accommodate,</tspan>
+    <tspan x="36" dy="16">occurred, independent, receive. No apostrophe for a plural.</tspan>
+  </text>
+
+  <text x="409" y="453" class="h">Knowledge of language · 11 scored</text>
+  <text class="b">
+    <tspan x="409" y="474">Write for the reader and purpose; avoid jargon and filler.</tspan>
+    <tspan x="409" dy="16">Cut repetition, not limits (<tspan font-style="italic">may, unless, about</tspan>, deadlines).</tspan>
+    <tspan x="409" dy="16">Active emphasizes the actor; passive can stress the result.</tspan>
+    <tspan x="409" dy="16">Keep details tied to the controlling idea. Order by time,</tspan>
+    <tspan x="409" dy="16">space, criterion, issue–response, or general → specific.</tspan>
+    <tspan x="409" dy="16">Put “this change” after the change it refers to.</tspan>
+  </text>
+  <text x="409" y="574" class="th">PICK THE TRANSITION BY LOGIC</text>
+  <text x="409" y="592" class="b">Addition: <tspan font-style="italic">moreover</tspan> • contrast/concession: <tspan font-style="italic">however</tspan></text>
+  <text x="409" y="608" class="b">Result: <tspan font-style="italic">therefore</tspan> • example: <tspan font-style="italic">for instance</tspan></text>
+  <text x="409" y="624" class="b">Sequence: <tspan font-style="italic">then</tspan> • similarity: <tspan font-style="italic">likewise</tspan></text>
+  <rect x="402" y="636" width="356" height="44" rx="4" class="shade"/>
+  <text x="411" y="654" class="b"><tspan font-weight="700">Revision:</tspan> “Submit your form <tspan font-weight="700">before</tspan> 4 p.m.”</text>
+  <text x="411" y="671" class="b">Don’t substitute <tspan font-style="italic">by</tspan> for <tspan font-style="italic">before</tspan> if the exact cutoff matters.</text>
+
+  <text x="409" y="705" class="h">Writing &amp; vocabulary · 10 scored</text>
+  <text class="b">
+    <tspan x="409" y="725"><tspan font-weight="700">Plan:</tspan> purpose, audience, evidence, outline.</tspan>
+    <tspan x="409" dy="16"><tspan font-weight="700">Draft:</tspan> develop the first version in sentences and paragraphs.</tspan>
+    <tspan x="409" dy="16"><tspan font-weight="700">Revise:</tspan> add, cut, or move content; improve organization.</tspan>
+    <tspan x="409" dy="16"><tspan font-weight="700">Edit:</tspan> fix sentence-level issues, including grammar.</tspan>
+    <tspan x="409" dy="16"><tspan font-weight="700">Proofread:</tspan> catch remaining typos and formatting slips.</tspan>
+  </text>
+  <text x="409" y="815" class="h">Look-alikes: substitute meaning</text>
+  <text class="t">
+    <tspan x="409" y="834">Its/whose: possessive. It’s = it is/has; who’s = who is/has.</tspan>
+    <tspan x="409" dy="15">Your: possessive. You’re = you are. They’re = they are.</tspan>
+    <tspan x="409" dy="15">Their: possessive. There: place or sentence opener.</tspan>
+    <tspan x="409" dy="15">Affect: usually influence. Effect: usually result.</tspan>
+    <tspan x="409" dy="15">Advise: verb; advice: noun. Then: time; than: comparison.</tspan>
+    <tspan x="409" dy="15">Principal: main/person in charge. Principle: rule.</tspan>
+    <tspan x="409" dy="15">Accept: receive. Except: exclude. Fewer: count; less: amount.</tspan>
+    <tspan x="409" dy="15">Complement: completes. Compliment: praise.</tspan>
+    <tspan x="409" dy="15">Lose: misplace. Loose: not tight. Led: past tense of lead.</tspan>
+  </text>
+
+  <rect x="36" y="975" width="722" height="112" rx="5" class="shade"/>
+  <text x="48" y="998" class="h">Word parts: infer, then verify in context</text>
+  <text x="746" y="997" text-anchor="end" class="th">UN- + PREDICT + -ABLE → NOT ABLE TO BE PREDICTED</text>
+  <path d="M48 1005H746M265 1012V1077M500 1012V1077" class="rule"/>
+  <g class="t">
+    <text x="48" y="1020">pre-/post-: before/after</text>
+    <text x="48" y="1035">inter-/intra-: between/within</text>
+    <text x="48" y="1050">hypo-/hyper-: low/high</text>
+    <text x="48" y="1065">sub-/super-: below/above</text>
+    <text x="48" y="1080">a-/an-: without; re-: again</text>
+    <text x="279" y="1020">endo-/exo-: within/outside</text>
+    <text x="279" y="1035">mono-/poly-: one/many</text>
+    <text x="279" y="1050">micro-/macro-: small/large</text>
+    <text x="279" y="1065">derm-/oste-/hepat-: skin/bone/liver</text>
+    <text x="279" y="1080">cardi-/neur-/nephr-: heart/nerve/kidney</text>
+    <text x="514" y="1020">-itis: inflammation (not proof of infection)</text>
+    <text x="514" y="1035">-emia: blood condition; -logy: study/field</text>
+    <text x="514" y="1050">-able/-ible: capable/suitable</text>
+    <text x="514" y="1065">-tion/-ment/-ness: often form nouns</text>
+    <text x="514" y="1080">-ous/-al: often adjectives; -ly: often adverbs</text>
+  </g>
+</svg>

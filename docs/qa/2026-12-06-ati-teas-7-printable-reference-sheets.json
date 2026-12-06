@@ -1,0 +1,90 @@
+{
+  "draft": true,
+  "route": "/exams/ati-teas-7/cheat-sheet/",
+  "canonical": "https://pathtoscrubs.com/exams/ati-teas-7/cheat-sheet/",
+  "assets": {
+    "figures/sheet-ati-teas-7-exam-reading-72ba337425902bd652572573ca599a19a3c4ff8c0711f6f8b0fd33dc08443464.svg": {
+      "status": 200,
+      "mime": "image/svg+xml",
+      "sha256": "72ba337425902bd652572573ca599a19a3c4ff8c0711f6f8b0fd33dc08443464"
+    },
+    "figures/sheet-ati-teas-7-numbers-algebra-c8bbe0727a534e8917142e9f578ae2a54b3cfb743dbab313e667221954417648.svg": {
+      "status": 200,
+      "mime": "image/svg+xml",
+      "sha256": "c8bbe0727a534e8917142e9f578ae2a54b3cfb743dbab313e667221954417648"
+    },
+    "figures/sheet-ati-teas-7-measurement-data-032aeb22c6b7e1b8b45fc340b754d48ad83d567199aa12353c77d0d83d6de908.svg": {
+      "status": 200,
+      "mime": "image/svg+xml",
+      "sha256": "032aeb22c6b7e1b8b45fc340b754d48ad83d567199aa12353c77d0d83d6de908"
+    },
+    "figures/sheet-ati-teas-7-anatomy-physiology-4efaf1080800a78ab966a875a5521278f641b346daabd7167b69b34156a92e67.svg": {
+      "status": 200,
+      "mime": "image/svg+xml",
+      "sha256": "4efaf1080800a78ab966a875a5521278f641b346daabd7167b69b34156a92e67"
+    },
+    "figures/sheet-ati-teas-7-biology-chemistry-reasoning-ef94951050bfc6ad1a4f05e9060be2e40a7067fbef2c31f4838e50a83214c170.svg": {
+      "status": 200,
+      "mime": "image/svg+xml",
+      "sha256": "ef94951050bfc6ad1a4f05e9060be2e40a7067fbef2c31f4838e50a83214c170"
+    },
+    "figures/sheet-ati-teas-7-english-language-usage-dd86ae83cd491879cdaa7a31747a45432f1771df5ee0db8173aa166c94c9de5b.svg": {
+      "status": 200,
+      "mime": "image/svg+xml",
+      "sha256": "dd86ae83cd491879cdaa7a31747a45432f1771df5ee0db8173aa166c94c9de5b"
+    },
+    "ati-teas-7-cheat-sheet.pdf": {
+      "status": 200,
+      "mime": "application/pdf",
+      "sha256": "04e4996543fe58bffc941e876331c3f527e6057a11d7df1a2d0812d4e26fbee9"
+    },
+    "ati-teas-7-cheat-sheet-full.pdf": {
+      "status": 200,
+      "mime": "application/pdf",
+      "sha256": "f30de07f9ed1fa6408bf22c2813f066a0b91609e66b8d9c12552d938d065f515"
+    }
+  },
+  "screens": {
+    "desktop": {
+      "viewport": {
+        "width": 1440,
+        "height": 960
+      },
+      "canonicalWork": true,
+      "overflow": false,
+      "bothDownloadsAndIndividualSheets": true
+    },
+    "mobile": {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "canonicalWork": true,
+      "overflow": false,
+      "bothDownloadsAndIndividualSheets": true
+    }
+  },
+  "productionBuildStatus": 404,
+  "browserCleanup": "Owned Playwright tabs and Chromium closed; both isolated localhost servers shut down.",
+  "examId": "ati-teas-7",
+  "title": "ATI TEAS 7 Cheat Sheet",
+  "checkedOn": "2026-12-06",
+  "source": "content/exams/ati-teas-7/cheat-sheet/index.md",
+  "articleSha256": "58f0ff21762ffeca78c650c095c9a355651dede73777f15a57a350f08c00e944",
+  "fullPdf": {
+    "pages": 40,
+    "changedRasterPages": [
+      40
+    ],
+    "linkedUrisOnLastPage": 13,
+    "verifiedPreservation": "First 39 PDF pages pixel-identical; inspected changed page 40 and its reference links."
+  },
+  "compactPdf": {
+    "pages": 6,
+    "size": "A4, mixed portrait and landscape",
+    "vectorTextAndDrawingsEachPage": true,
+    "notes": "All six pages inspected in color and grayscale. Checked the one-way heart circuit arrows and the 68 ft² and 36 ft composite-area diagram, inequality endpoint and 125 g interpolation."
+  },
+  "verification": "Isolated local Hugo draft and production builds; site worker unit tests 2/2; no Cloudflare deployment.",
+  "notYetAvailable": "Public sample and first client launch await verified app serving."
+}

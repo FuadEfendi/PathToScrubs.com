@@ -9,7 +9,7 @@ math: true
 draft: true
 ---
 
-[Download the full Cheat Sheet PDF](ati-teas-7-cheat-sheet-full.pdf) (40 pages, 1.7 MB)
+[Download the compact Printable reference sheets PDF](ati-teas-7-cheat-sheet.pdf) (6 A4 pages, 1.1 MB) · [Download the full Cheat Sheet PDF](ati-teas-7-cheat-sheet-full.pdf) (40 pages, 1.7 MB)
 
 Review the four ATI TEAS 7 sections with worked examples, then use the reference tables to check formulas, body systems, and writing rules while you study.
 
@@ -963,3 +963,14 @@ These are original review examples, not ATI test items. For each, name the rule 
 | [ATI question types](https://help.atitesting.com/what-type-of-questions-are-on-the-ati-teas-version-7/) | Official descriptions of item formats. |
 | [ATI sections and navigation](https://help.atitesting.com/what-are-the-ati-teas-sections-and-can-i-go-back-and-answer-a-question/) | Section order and rules for returning to questions. |
 | [ATI TEAS 7 content outline (PDF)](https://www.atitesting.com/docs/default-source/teas-resources/prior-teas-versions-%28old%29/assessments---ati-teas/ati_teas7_content_outline.pdf) | The Version 7 objectives to use as a final coverage checklist. |
+
+## Printable reference sheets
+
+Open one sheet as a scalable SVG, or [download all six A4 sheets as a PDF](ati-teas-7-cheat-sheet.pdf).
+
+- [Exam pacing and Reading (SVG)](figures/sheet-ati-teas-7-exam-reading-72ba337425902bd652572573ca599a19a3c4ff8c0711f6f8b0fd33dc08443464.svg)
+- [Numbers and algebra (SVG)](figures/sheet-ati-teas-7-numbers-algebra-c8bbe0727a534e8917142e9f578ae2a54b3cfb743dbab313e667221954417648.svg)
+- [Measurement and data (SVG)](figures/sheet-ati-teas-7-measurement-data-032aeb22c6b7e1b8b45fc340b754d48ad83d567199aa12353c77d0d83d6de908.svg)
+- [Human anatomy and physiology (SVG)](figures/sheet-ati-teas-7-anatomy-physiology-4efaf1080800a78ab966a875a5521278f641b346daabd7167b69b34156a92e67.svg)
+- [Biology, chemistry, and scientific reasoning (SVG)](figures/sheet-ati-teas-7-biology-chemistry-reasoning-ef94951050bfc6ad1a4f05e9060be2e40a7067fbef2c31f4838e50a83214c170.svg)
+- [English and Language Usage (SVG)](figures/sheet-ati-teas-7-english-language-usage-dd86ae83cd491879cdaa7a31747a45432f1771df5ee0db8173aa166c94c9de5b.svg)

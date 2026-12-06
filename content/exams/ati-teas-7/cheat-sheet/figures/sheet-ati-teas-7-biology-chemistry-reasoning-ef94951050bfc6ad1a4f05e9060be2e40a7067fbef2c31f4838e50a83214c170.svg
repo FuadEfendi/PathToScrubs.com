@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="bc-title bc-desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="bc-title">ATI TEAS 7 Science: Biology, chemistry, and scientific reasoning</title>
+  <desc id="bc-desc">Compare cells and inheritance patterns, look up chemical formulas and distinctions, and test what an investigation supports. The spring graph marks a 125-gram interpolation separately from the four measurements.</desc>
+  <style>
+    text{fill:#28212a}
+    .ey{font-size:12px;font-weight:700;letter-spacing:1.2px;fill:#75394c}
+    .cat{font-size:20px;font-weight:700;fill:#75394c}
+    .h{font-size:15.5px;font-weight:700;fill:#75394c}
+    .b{font-size:12.5px}
+    .k{font-size:11.8px;font-weight:700;fill:#75394c;letter-spacing:.6px}
+    .t{font-size:12px}
+    .rule{fill:none;stroke:#cdbbc2;stroke-width:1}
+    .shade{fill:#f8f0f3}
+  </style>
+  <rect width="1123" height="794" fill="#fff"/>
+  <path d="M36 32H1087" stroke="#75394c" stroke-width="2.5"/>
+  <text x="36" y="53" class="ey">ATI TEAS 7 / SCIENCE / 05</text>
+  <text x="1087" y="53" text-anchor="end" class="ey">26 OF 44 SCORED SCIENCE ITEMS</text>
+  <text x="36" y="90" font-size="37" font-weight="700">Biology, chemistry &amp; scientific reasoning</text>
+  <text x="36" y="111" font-size="14">Track what moves, what changes, and what the evidence actually measures.</text>
+
+  <path d="M36 123h332v27H36zM395 123h333v27H395zM754 123h333v27H754z" class="shade"/>
+  <text x="46" y="143" class="cat">Biology</text>
+  <text x="358" y="142" text-anchor="end" class="k">9 SCORED</text>
+  <text x="405" y="143" class="cat">Chemistry</text>
+  <text x="718" y="142" text-anchor="end" class="k">8 SCORED</text>
+  <text x="764" y="143" class="cat">Scientific reasoning</text>
+  <text x="1077" y="142" text-anchor="end" class="k">9 SCORED</text>
+  <path d="M382 156V758M741 156V758" class="rule"/>
+
+  <text x="36" y="170" class="h">Cells &amp; organelles</text>
+  <text class="b">
+    <tspan x="36" y="190">Prokaryotes lack a nucleus; most eukaryotic cells have one.</tspan>
+    <tspan x="36" dy="15">Membrane: selective phospholipid bilayer. Nucleus: DNA.</tspan>
+    <tspan x="36" dy="15">Nucleolus assembles subunits; ribosomes build proteins.</tspan>
+    <tspan x="36" dy="15">Rough ER: secreted/membrane proteins; smooth ER: lipids.</tspan>
+    <tspan x="36" dy="15">Golgi sorts and packages; lysosomes digest and recycle.</tspan>
+    <tspan x="36" dy="15">Mitochondria make ATP; chloroplasts photosynthesize.</tspan>
+    <tspan x="36" dy="15">Plant wall supports; central vacuole maintains turgor.</tspan>
+  </text>
+  <text x="36" y="301" class="h">Membrane movement</text>
+  <text class="b">
+    <tspan x="36" y="320">Diffusion: down a gradient. Facilitated: via a protein.</tspan>
+    <tspan x="36" dy="15">Active: energy can move solute against a gradient.</tspan>
+    <tspan x="36" dy="15">Endo- and exocytosis: vesicles plus cellular energy.</tspan>
+    <tspan x="36" dy="15">Osmosis: water moves toward more nonpenetrating solute.</tspan>
+    <tspan x="36" dy="15">Animal cell: hypertonic shrinks; hypotonic swells; isotonic</tspan>
+    <tspan x="36" dy="15">gives no net change in cell volume.</tspan>
+  </text>
+  <text x="36" y="418" class="h">Division &amp; gene expression</text>
+  <text class="b">
+    <tspan x="36" y="437">S phase doubles DNA, not chromosome count.</tspan>
+    <tspan x="36" dy="15">PMAT: condense → align → separate → nuclei re-form.</tspan>
+    <tspan x="36" dy="15">Mitosis: 1 division, sisters split, same chromosome count.</tspan>
+    <tspan x="36" dy="15">Meiosis I: homologs split; crossing over in prophase I.</tspan>
+    <tspan x="36" dy="15">Meiosis II: sisters split with no second S phase.</tspan>
+    <tspan x="36" dy="15">Humans: 46 → 23. Transcribe DNA (T) to RNA (U).</tspan>
+    <tspan x="36" dy="15">Ribosomes read mRNA. tRNA delivers amino acids.</tspan>
+  </text>
+  <text x="36" y="550" class="h">Inheritance: Aa × Aa</text>
+  <text class="b">
+    <tspan x="36" y="568">One allele per gamete at this locus.</tspan>
+    <tspan x="36" dy="15">Genotypes: ¼ AA, ½ Aa, ¼ aa.</tspan>
+    <tspan x="36" dy="15">Complete dominance: ¾ dominant.</tspan>
+    <tspan x="36" dy="15">Incomplete: intermediate phenotype.</tspan>
+    <tspan x="36" dy="15">Codominance: both expressed.</tspan>
+  </text>
+  <g aria-label="Punnett square: A and a from each parent yield AA, Aa, Aa, and aa">
+    <rect x="256" y="548" width="111" height="69" rx="3" fill="#fff" stroke="#b894a3"/>
+    <path d="M256 548h111v23H256zM256 571h37v46h-37z" class="shade"/>
+    <path d="M293 548v69M330 548v69M256 571h111M256 594h111" class="rule"/>
+    <g class="b" text-anchor="middle" font-weight="700">
+      <text y="564"><tspan x="274.5">×</tspan><tspan x="311.5">A</tspan><tspan x="348.5">a</tspan></text>
+      <text y="587"><tspan x="274.5">A</tspan><tspan x="311.5">AA</tspan><tspan x="348.5">Aa</tspan></text>
+      <text y="610"><tspan x="274.5">a</tspan><tspan x="311.5">Aa</tspan><tspan x="348.5">aa</tspan></text>
+    </g>
+  </g>
+  <text x="36" y="643" class="b">Odds apply to each offspring. Dominant ≠ more common.</text>
+  <text x="36" y="663" class="h">Molecules, enzymes &amp; microbes</text>
+  <text class="b">
+    <tspan x="36" y="682">Sugars → carbs; fatty acids + glycerol → triglyceride.</tspan>
+    <tspan x="36" dy="15">Amino acids → proteins; nucleotides → DNA or RNA.</tspan>
+    <tspan x="36" dy="15">Hydrolysis uses water; dehydration synthesis releases it.</tspan>
+    <tspan x="36" dy="15">Enzymes lower activation energy; pH/heat can alter shape.</tspan>
+    <tspan x="36" dy="15">Bacteria: prokaryotes. Fungi/protozoa: eukaryotes.</tspan>
+    <tspan x="36" dy="15">Viruses need host cells; antibiotics don’t treat viral infection.</tspan>
+  </text>
+
+  <text x="395" y="170" class="h">Atoms, bonds &amp; matter</text>
+  <text class="b">
+    <tspan x="395" y="190">Atomic no. Z = p; mass no. A = p + n; n = A − Z; q = p − e.</tspan>
+    <tspan x="395" dy="15">A = 23, Z = 11, +1 ion → 11 p, 12 n, 10 e.</tspan>
+    <tspan x="395" dy="15">Isotopes differ in neutrons. Cations lose e⁻; anions gain e⁻.</tspan>
+    <tspan x="395" dy="15">Group = column; period = row. Atomic radius generally</tspan>
+    <tspan x="395" dy="15">shrinks across and grows down; electronegativity rises across.</tspan>
+    <tspan x="395" dy="15">Ionic: ion attraction; covalent: shared pairs (polar if unequal).</tspan>
+    <tspan x="395" dy="15">H bonds between water molecules ≠ covalent O–H bonds.</tspan>
+    <tspan x="395" dy="15">Element: one atom type. Compound: fixed ratio. Mixture:</tspan>
+    <tspan x="395" dy="15">variable ratio (a solution is a homogeneous mixture).</tspan>
+  </text>
+  <text x="395" y="333" class="h">Reactions &amp; rates</text>
+  <text class="b">
+    <tspan x="395" y="352">Physical: same substance; chemical: new substances.</tspan>
+    <tspan x="395" dy="15">Use coefficients. In a closed system, mass is conserved.</tspan>
+    <tspan x="395" dy="15">4Fe + 3O₂ → 2Fe₂O₃ (4 Fe and 6 O on each side).</tspan>
+    <tspan x="395" dy="15">Combine: many → one. Decompose: one → many.</tspan>
+    <tspan x="395" dy="15">Single replacement swaps one element; double swaps ions.</tspan>
+    <tspan x="395" dy="15">Exothermic: heat out. Endothermic: heat in.</tspan>
+    <tspan x="395" dy="15">Higher temperature, concentration, or area can raise rate.</tspan>
+    <tspan x="395" dy="15">Catalyst lowers activation energy, not equilibrium position.</tspan>
+  </text>
+  <text x="395" y="480" class="h">Solutions &amp; pH</text>
+  <text class="b">
+    <tspan x="395" y="499">Solute dissolves in solvent. Concentration is amount present</tspan>
+    <tspan x="395" dy="15">relative to solution size; solubility is the equilibrium limit.</tspan>
+    <tspan x="395" dy="15">Saturated = at that limit. Stirring can speed dissolution</tspan>
+    <tspan x="395" dy="15">without raising the limit. Dilution adds solvent, not solute.</tspan>
+    <tspan x="395" dy="15">Acid donates H⁺; base accepts it. At 25 °C: acidic &lt; 7,</tspan>
+    <tspan x="395" dy="15">neutral ≈ 7, basic &gt; 7. Lower pH means higher [H₃O⁺].</tspan>
+    <tspan x="395" dy="15">pH 4 vs. pH 6: 100× the hydronium concentration at pH 4.</tspan>
+    <tspan x="395" dy="15">Strength is extent of ionization, not concentration.</tspan>
+    <tspan x="395" dy="15">Acid + hydroxide can form salt + water. Buffers limit pH shifts.</tspan>
+  </text>
+  <rect x="395" y="634" width="333" height="126" rx="5" class="shade"/>
+  <text x="405" y="654" class="h">Calculation shelf</text>
+  <text class="b">
+    <tspan x="405" y="674">Density ρ = m/V; 1 g/mL = 1 g/cm³.</tspan>
+    <tspan x="405" dy="18">Mass concentration = solute mass / solution volume.</tspan>
+    <tspan x="405" dy="18">Molarity M = n/V (moles / liters of solution).</tspan>
+    <tspan x="405" dy="18">Dilution: C₁V₁ = C₂V₂ (same solute; V₂ is final volume).</tspan>
+    <tspan x="405" dy="18">pH ≈ −log₁₀[H₃O⁺] (dilute; concentration in mol/L).</tspan>
+  </text>
+
+  <text x="754" y="170" class="h">Design: protect the comparison</text>
+  <text class="b">
+    <tspan x="754" y="190">Independent variable: changed by the experimenter.</tspan>
+    <tspan x="754" dy="15">Dependent variable: measured outcome (check units).</tspan>
+    <tspan x="754" dy="15">Controlled variables stay the same. A control group</tspan>
+    <tspan x="754" dy="15">provides a baseline. A confounder varies with the</tspan>
+    <tspan x="754" dy="15">explanatory variable and could affect the outcome.</tspan>
+    <tspan x="754" dy="15">Random assignment helps balance groups; random sampling</tspan>
+    <tspan x="754" dy="15">helps represent a population. Blinding limits expectation bias.</tspan>
+    <tspan x="754" dy="15">Towel test: if A is larger or soaks longer, either difference</tspan>
+    <tspan x="754" dy="15">could explain more liquid absorbed. Hold both fixed;</tspan>
+    <tspan x="754" dy="15">measure mass absorbed per same-size piece and repeat.</tspan>
+  </text>
+  <text x="754" y="348" class="h">Measurement: choose the tool</text>
+  <text class="b">
+    <tspan x="754" y="367">Accuracy = near true value; precision = readings agree;</tspan>
+    <tspan x="754" dy="15">resolution = smallest increment. Repeat for consistency;</tspan>
+    <tspan x="754" dy="15">calibrate for bias (repeating a +4 g error won’t fix it).</tspan>
+    <tspan x="754" dy="15">Balance + tare: mass. Cylinder: liquid volume; read the</tspan>
+    <tspan x="754" dy="15">bottom of a concave water meniscus at eye level.</tspan>
+    <tspan x="754" dy="15">Pipette: precise transfer. Ruler/caliper: length.</tspan>
+    <tspan x="754" dy="15">Thermometer: temperature. Stopwatch: elapsed time.</tspan>
+    <tspan x="754" dy="15">pH meter: quantitative pH. Indicator paper: rough range.</tspan>
+    <tspan x="754" dy="15">Displacement: 62 − 45 = 17 mL = 17 cm³. Fully</tspan>
+    <tspan x="754" dy="15">submerge; avoid absorption, dissolution, or trapped air.</tspan>
+  </text>
+  <text x="754" y="526" class="h">Spring extension: interpolate within the data</text>
+  <g aria-label="Scatterplot: 0 grams gives 0 centimeters, 50 gives 1.1, 100 gives 2.0, and 150 gives 3.1. An open point at 125 grams marks an estimate of 2.55 centimeters.">
+    <text x="754" y="548" class="t">Extension (cm)</text>
+    <circle cx="962" cy="544" r="3.3" fill="#75394c"/>
+    <text x="970" y="548" class="t">Measured points</text>
+    <path d="M800 574H1054M800 608H1054M800 642H1054" stroke="#e0d1d7" fill="none"/>
+    <path d="M800 556V676H1058M882 676v5M964 676v5M1046 676v5M795 574h5M795 608h5M795 642h5" stroke="#63535b" stroke-width="1.25" fill="none"/>
+    <path d="M964 608L1046 570.6M1005 589.3V676" stroke="#9b7383" stroke-dasharray="4 4" fill="none"/>
+    <g fill="#75394c">
+      <circle cx="800" cy="676" r="4"/>
+      <circle cx="882" cy="638.6" r="4"/>
+      <circle cx="964" cy="608" r="4"/>
+      <circle cx="1046" cy="570.6" r="4"/>
+    </g>
+    <circle cx="1005" cy="589.3" r="4.5" fill="#fff" stroke="#75394c" stroke-width="1.7"/>
+    <g class="t" text-anchor="end">
+      <text x="790" y="680">0</text><text x="790" y="646">1</text><text x="790" y="612">2</text><text x="790" y="578">3</text>
+    </g>
+    <text y="697" class="t" text-anchor="middle"><tspan x="800">0</tspan><tspan x="882">50</tspan><tspan x="964">100</tspan><tspan x="1046">150</tspan></text>
+    <text x="924" y="716" class="t" text-anchor="middle">Hanging mass (g)</text>
+  </g>
+  <text x="754" y="737" class="b"><tspan font-weight="700">125 g → about 2.5–2.6 cm</tspan> (open point = estimate).</text>
+  <text x="754" y="755" class="b">Trend is positive, nearly linear here; 500 g is untested.</text>
+</svg>

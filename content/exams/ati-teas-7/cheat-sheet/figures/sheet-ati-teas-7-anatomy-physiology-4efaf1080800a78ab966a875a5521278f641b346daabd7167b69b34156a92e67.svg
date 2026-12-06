@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="ap-title ap-desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="ap-title">ATI TEAS 7 Science: Human anatomy and physiology</title>
+  <desc id="ap-desc">Follow blood through the body, right heart, lungs, left heart, and aorta. Trace the other major organ-system routes and distinguish structures, their functions, and the direction of feedback.</desc>
+  <defs>
+    <marker id="ap-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L8 4L0 8Z" fill="#75394c"/>
+    </marker>
+  </defs>
+  <style>
+    text{fill:#292028}
+    .ey{font-size:12px;font-weight:700;letter-spacing:1.15px;fill:#75394c}
+    .h{font-size:17px;font-weight:700;fill:#75394c}
+    .b{font-size:12.9px}
+    .label{font-size:12px;font-weight:700;fill:#75394c}
+    .rule{fill:none;stroke:#cfbdc4;stroke-width:1}
+    .box{fill:#fff;stroke:#b98d9e;stroke-width:1}
+    .flow{fill:none;stroke:#75394c;stroke-width:1.6;marker-end:url(#ap-arrow)}
+  </style>
+  <rect width="1123" height="794" fill="#fff"/>
+  <path d="M36 32H1087" stroke="#75394c" stroke-width="2.5"/>
+  <text x="36" y="53" class="ey">ATI TEAS 7 / SCIENCE / 04</text>
+  <text x="1087" y="53" class="ey" text-anchor="end">18 OF 44 SCORED SCIENCE ITEMS</text>
+  <text x="36" y="88" font-size="37" font-weight="700">Human anatomy &amp; physiology</text>
+  <text x="36" y="109" font-size="14">Anatomy is structure; physiology is function. When a stem asks what happens next, name the immediate effect first.</text>
+
+  <rect x="36" y="121" width="682" height="166" rx="6" fill="#f8f0f3"/>
+  <rect x="736" y="121" width="351" height="166" rx="6" fill="#f8f0f3"/>
+  <text x="49" y="143" class="h">Heart–lung circuit</text>
+  <text x="705" y="143" class="label" text-anchor="end">ARTERIES LEAD AWAY • VEINS RETURN</text>
+  <g aria-label="Body to venae cavae to right heart to pulmonary arteries to lungs to pulmonary veins to left heart to aorta to body">
+    <rect x="52" y="168" width="83" height="25" rx="4" class="box"/>
+    <rect x="224" y="168" width="114" height="25" rx="4" class="box"/>
+    <rect x="448" y="168" width="78" height="25" rx="4" class="box"/>
+    <rect x="625" y="168" width="79" height="25" rx="4" class="box"/>
+    <path d="M135 180.5H219" class="flow"/>
+    <path d="M338 180.5H443" class="flow"/>
+    <path d="M526 180.5H620" class="flow"/>
+    <path d="M665 194V216H93V196" class="flow"/>
+    <text y="185" text-anchor="middle" font-size="13.4" font-weight="700"><tspan x="93">Body</tspan><tspan x="281">Right heart</tspan><tspan x="487">Lungs</tspan><tspan x="665">Left heart</tspan></text>
+    <text y="166" text-anchor="middle" font-size="12.2"><tspan x="178">venae cavae</tspan><tspan x="393">pulm. arteries</tspan><tspan x="575">pulm. veins</tspan></text>
+    <text x="376" y="210" text-anchor="middle" font-size="12.2">Aorta returns blood to systemic tissues</text>
+  </g>
+  <text class="b">
+    <tspan x="49" y="238"><tspan font-weight="700">Right:</tspan> atrium → tricuspid valve → ventricle → pulmonary valve → pulmonary arteries (O₂-poor).</tspan>
+    <tspan x="49" dy="18"><tspan font-weight="700">Left:</tspan> pulmonary veins (O₂-rich) → atrium → mitral valve → ventricle → aortic valve → aorta.</tspan>
+    <tspan x="49" dy="18">Left ventricle has a thicker wall for systemic pressure. Coronary vessels supply the heart muscle.</tspan>
+  </text>
+  <text x="748" y="143" class="h">Airflow &amp; gas exchange</text>
+  <text class="b">
+    <tspan x="748" y="164">Nose/mouth → pharynx → larynx → trachea</tspan>
+    <tspan x="748" dy="16">→ bronchi → bronchioles → alveoli.</tspan>
+    <tspan x="748" dy="17">Inhale: diaphragm flattens → lung volume ↑;</tspan>
+    <tspan x="748" dy="16">pressure falls below atmosphere → air enters.</tspan>
+    <tspan x="748" dy="16">Quiet exhale: diaphragm relaxes; recoil expels air.</tspan>
+    <tspan x="748" dy="16">At alveoli: O₂ → blood (mostly carried by hemoglobin);</tspan>
+    <tspan x="748" dy="16">CO₂ → air. Most blood CO₂ travels as bicarbonate.</tspan>
+    <tspan x="748" dy="16">Ventilation ≠ gas diffusion ≠ cellular ATP production.</tspan>
+  </text>
+
+  <g class="b">
+    <text x="36" y="306"><tspan font-weight="700">Cardiac impulse:</tspan> SA node → atrial conduction → AV node (delay) → bundle of His → bundle branches → Purkinje fibers.</text>
+    <text x="1087" y="306" text-anchor="end"><tspan font-weight="700">Cardiac output:</tspan> HR × SV (beats/min × mL/beat)</text>
+    <text x="36" y="325"><tspan font-weight="700">Pressure:</tspan> systolic = ventricular contraction; diastolic = relaxation. Capillaries exchange; red cells carry gases; white cells defend; platelets help clot; plasma carries cells and solutes.</text>
+    <text x="36" y="344"><tspan font-weight="700">Organization:</tspan> cells → tissues → organs → systems. Epithelial covers/lines; connective supports/transports (blood); muscle contracts; nervous tissue signals.</text>
+  </g>
+  <path d="M36 353H1087M381 365V758M740 365V758" class="rule"/>
+
+  <text x="36" y="374" class="h">Orient the body</text>
+  <text class="b">
+    <tspan x="36" y="393">Patient’s right/left; upright, facing front, palms forward.</tspan>
+    <tspan x="36" dy="15">Superior/inferior: head/feet. Anterior/posterior: front/back.</tspan>
+    <tspan x="36" dy="15">Medial/lateral: toward/away from midline.</tspan>
+    <tspan x="36" dy="15">Proximal/distal: near/far from attachment or origin.</tspan>
+    <tspan x="36" dy="15">Superficial/deep: nearer/farther from the surface.</tspan>
+    <tspan x="36" dy="15">Sagittal: L/R; coronal: front/back; transverse: top/bottom.</tspan>
+    <tspan x="36" dy="15">Dorsal: cranial and spinal cavities. In the ventral cavity,</tspan>
+    <tspan x="36" dy="15">the diaphragm separates thorax from abdomen.</tspan>
+  </text>
+  <text x="36" y="522" class="h">Nerves: input → output</text>
+  <text class="b">
+    <tspan x="36" y="541">CNS = brain + cord; PNS connects CNS to the body.</tspan>
+    <tspan x="36" dy="15">Reflex: receptor → sensory (afferent in) → CNS →</tspan>
+    <tspan x="36" dy="15">motor (efferent out) → effector. Dendrites in, axon out.</tspan>
+    <tspan x="36" dy="15">Somatic: skeletal. Autonomic: smooth, cardiac, glands.</tspan>
+    <tspan x="36" dy="15">Sympathetic: action; parasympathetic: rest/digestion.</tspan>
+    <tspan x="36" dy="15">Cerebrum: thought; cerebellum: balance; brainstem:</tspan>
+    <tspan x="36" dy="15">breathing/heart control. Hypothalamus regulates pituitary.</tspan>
+  </text>
+  <text x="36" y="650" class="h">Muscle &amp; bone</text>
+  <text class="b">
+    <tspan x="36" y="669">Skeletal: striated, usually voluntary. Cardiac: striated,</tspan>
+    <tspan x="36" dy="15">involuntary. Smooth: involuntary, not striated.</tspan>
+    <tspan x="36" dy="15">Ca²⁺ permits binding; ATP powers actin–myosin cycling.</tspan>
+    <tspan x="36" dy="15">Tendon links muscle to bone; ligament links bones.</tspan>
+    <tspan x="36" dy="15">Axial: skull, spine, rib cage; appendicular: limbs/girdles.</tspan>
+    <tspan x="36" dy="15">Osteoblasts build; osteoclasts resorb; osteocytes maintain.</tspan>
+    <tspan x="36" dy="15">Red marrow makes blood cells; yellow marrow stores fat.</tspan>
+  </text>
+
+  <text x="394" y="374" class="h">Digestion: route &amp; function</text>
+  <text class="b">
+    <tspan x="394" y="393">Mouth → pharynx → esophagus → stomach → small</tspan>
+    <tspan x="394" dy="15">intestine → colon → rectum → anus. Peristalsis moves it.</tspan>
+    <tspan x="394" dy="15">Salivary amylase starts starch digestion; pepsin begins</tspan>
+    <tspan x="394" dy="15">protein digestion in the acidic stomach. Most digestion</tspan>
+    <tspan x="394" dy="15">and absorption: small intestine (villi ↑ absorptive area).</tspan>
+    <tspan x="394" dy="15">Pancreas adds enzymes and HCO₃⁻. Liver makes bile;</tspan>
+    <tspan x="394" dy="15">gallbladder stores it. Bile emulsifies fat in the duodenum.</tspan>
+    <tspan x="394" dy="15">Sugars → blood; many long-chain fats → lymph (lacteals).</tspan>
+  </text>
+  <text x="394" y="522" class="h">Urinary: track direction</text>
+  <text class="b">
+    <tspan x="394" y="541">Filter: blood → glomerular capsule (cells, most large</tspan>
+    <tspan x="394" dy="15">proteins stay in blood). Capsule → proximal tubule →</tspan>
+    <tspan x="394" dy="15">loop of Henle → distal tubule → collecting duct.</tspan>
+    <tspan x="394" dy="15">Reabsorb: tubule → blood. Secrete: blood → tubule.</tspan>
+    <tspan x="394" dy="15">Urine: duct → calyces → renal pelvis → ureter → bladder</tspan>
+    <tspan x="394" dy="15">→ urethra. ADH ↑ water uptake → less, concentrated urine.</tspan>
+    <tspan x="394" dy="15">Kidneys regulate water, ions, and pH; EPO promotes RBCs.</tspan>
+  </text>
+  <text x="394" y="650" class="h">Reproduction: route &amp; timing</text>
+  <text class="b">
+    <tspan x="394" y="669">Testis → epididymis → vas deferens → ejaculatory duct</tspan>
+    <tspan x="394" dy="15">→ urethra. Ovary → uterine tube (usual fertilization site);</tspan>
+    <tspan x="394" dy="15">implantation is in the endometrium. FSH supports</tspan>
+    <tspan x="394" dy="15">follicles; the LH surge triggers ovulation. Corpus luteum</tspan>
+    <tspan x="394" dy="15">progesterone supports the lining; its fall → menses.</tspan>
+    <tspan x="394" dy="15">Placenta exchanges gases, nutrients, and wastes;</tspan>
+    <tspan x="394" dy="15">maternal and fetal blood normally remain separate.</tspan>
+  </text>
+
+  <text x="753" y="374" class="h">Endocrine: signal → response</text>
+  <text class="b">
+    <tspan x="753" y="393">Hormones act on target cells that have their receptors.</tspan>
+    <tspan x="753" dy="15">Anterior pituitary: GH, TSH, FSH, LH, and prolactin</tspan>
+    <tspan x="753" dy="15">(milk production). Posterior releases hypothalamic ADH</tspan>
+    <tspan x="753" dy="15">and oxytocin (milk ejection, uterine contractions).</tspan>
+    <tspan x="753" dy="15">Thyroid: metabolism. PTH raises blood calcium.</tspan>
+    <tspan x="753" dy="15">Adrenal cortex: cortisol (stress); aldosterone ↑ sodium</tspan>
+    <tspan x="753" dy="15">reabsorption and K⁺ secretion. Medulla: epinephrine.</tspan>
+    <tspan x="753" dy="15">Islets: insulin lowers glucose; glucagon raises it via liver.</tspan>
+    <tspan x="753" dy="15">Pineal: melatonin. Ovaries/testes: sex hormones.</tspan>
+  </text>
+  <text x="753" y="537" class="h">Skin &amp; feedback</text>
+  <text class="b">
+    <tspan x="753" y="556">Epidermis = avascular barrier; dermis = vessels, nerves,</tspan>
+    <tspan x="753" dy="15">and glands; hypodermis = cushioning fat beneath skin.</tspan>
+    <tspan x="753" dy="15">Negative feedback opposes change: sweat evaporation</tspan>
+    <tspan x="753" dy="15">and vasodilation cool; shivering warms. Positive feedback</tspan>
+    <tspan x="753" dy="15">amplifies change until an endpoint (oxytocin in labor).</tspan>
+  </text>
+  <text x="753" y="643" class="h">Immune &amp; lymphatic</text>
+  <text class="b">
+    <tspan x="753" y="663">Barriers first. Innate: rapid, broad (e.g., phagocytes).</tspan>
+    <tspan x="753" dy="15">Adaptive: specific + memory. B cells → plasma cells</tspan>
+    <tspan x="753" dy="15">→ antibodies. Helper T cells coordinate; cytotoxic T cells</tspan>
+    <tspan x="753" dy="15">kill recognized target cells. Active: your response (vaccine).</tspan>
+    <tspan x="753" dy="15">Passive: ready-made antibodies, usually temporary.</tspan>
+    <tspan x="753" dy="15">Nodes filter lymph; spleen filters blood. Lymphatic</tspan>
+    <tspan x="753" dy="15">vessels return excess tissue fluid to circulation.</tspan>
+  </text>
+</svg>
