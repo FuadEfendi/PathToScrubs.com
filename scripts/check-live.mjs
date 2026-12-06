@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import { readFile, realpath, mkdir, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
+import { websiteAnalyticsLoader } from './website-analytics.mjs';
 
 const args = process.argv.slice(2), options = {};
 for (let i = 0; i < args.length; i += 2) {
@@ -16,6 +17,7 @@ const base = new URL(options.base);
 assert(base.protocol === 'https:' && !base.username && !base.password && base.pathname === '/' && !base.search && !base.hash,
   'Use an HTTPS origin without credentials, path, query or fragment.');
 const build = await realpath(path.resolve(options.build)), output = path.resolve(options.output);
+const analyticsLoader = websiteAnalyticsLoader(await readFile(path.join(build, 'index.html'), 'utf8'));
 await mkdir(output, { recursive: true });
 const report = { checkedAt: new Date().toISOString(), base: base.origin, checks: [], errors: [], status: 'pending' };
 const assets = new Set(), visited = new Set();
@@ -39,7 +41,7 @@ function asset(reference, context) {
 function collectHtml(text, route) {
   for (const match of text.matchAll(/<(?:script|link|img|a)\b[^>]*>/gi)) {
     const tag = match[0], a = attributes(tag);
-    if (/^<script/i.test(tag) && a.src) asset(a.src, route);
+    if (/^<script/i.test(tag) && a.src && a.src !== analyticsLoader) asset(a.src, route);
     if (/^<link/i.test(tag) && /^(?:stylesheet|icon|apple-touch-icon|manifest)$/.test(a.rel) && a.href) asset(a.href, route);
     if (/^<img/i.test(tag) && a.src) asset(a.src, route);
     if (/^<a/i.test(tag) && /question-diagram-[a-f0-9]{64}\.svg(?:[?#]|$)/.test(a.href ?? '')) asset(a.href, route);
@@ -88,6 +90,8 @@ try {
   await Promise.all(pages.map((route) => check(`Page ${route}`, async () => {
     const authored = (await fileFor(route)).toString('utf8'); collectHtml(authored, route);
     const result = await compare(route), { text, ...summary } = result;
+    const expectedAnalyticsLoader = route === '/app/' ? null : analyticsLoader;
+    assert.equal(websiteAnalyticsLoader(text), expectedAnalyticsLoader, `${route}: website Analytics loader mismatch`);
     const canonical = [...text.matchAll(/<link\b[^>]*>/gi)].map((match) => attributes(match[0])).find((a) => a.rel === 'canonical');
     if (!appPreview || route !== '/app/' || canonical) {
       assert.equal(canonical?.href, new URL(route, base).href, `${route}: incorrect canonical URL`);
@@ -106,7 +110,7 @@ try {
       assert(/nothing to purchase today/i.test(copy), 'The app holding page must preserve its no-purchase message.');
       assert(!/<form\b/i.test(text), 'The holding page must not collect account or payment details.');
     }
-    return { ...summary, canonical: canonical?.href ?? null };
+    return { ...summary, canonical: canonical?.href ?? null, analyticsLoader: expectedAnalyticsLoader };
   })));
   await Promise.all(['/robots.txt', '/sitemap.xml'].map((route) => check(`Discovery ${route}`, async () => {
     const { text, ...summary } = await compare(route); return summary;
@@ -130,6 +134,7 @@ try {
   });
   await check('Missing path returns authored 404', async () => {
     const { text, ...summary } = await compare('/__path-to-scrubs-live-check-missing__/', { expectedStatus: 404, source: '/404.html' });
+    assert.equal(websiteAnalyticsLoader(text), null, 'The missing-page response must not load Analytics.');
     assert(/noindex/.test(text), 'Missing-page response must be noindex.'); return summary;
   });
   await check('HTTP redirects to HTTPS preserving path and query', async () => {

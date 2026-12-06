@@ -7,7 +7,7 @@ This notice describes the initial Path to Scrubs website, operated by Tokenizer 
 
 ## The website today
 
-The public exam pages and checklist are available without an account. The public website uses local fonts, scripts, and illustrations and has no advertising tags or configured Analytics measurement ID.
+The public exam pages and checklist are available without an account. Google Analytics runs by default on public website pages and may use cookies to help us understand visits and improve the site. We send the page URL without its query or fragment and use the referring site's origin for traffic reporting. We do not use the tag for advertising personalization. [How Google uses information from sites that use its services](https://policies.google.com/technologies/partner-sites).
 
 ## Your checklist
 

@@ -1,0 +1,29 @@
+{{- $measurementID := site.Params.website_ga4 | default "" -}}
+{{- if and hugo.IsProduction $measurementID (ne .Page.Kind "404") (ne .Page.RelPermalink "/app/") -}}
+<script>
+  (function () {
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+    window.gtag('consent', 'default', {
+      analytics_storage: 'granted',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied'
+    });
+    window.gtag('set', 'ads_data_redaction', true);
+    window.gtag('js', new Date());
+    let referrer = '';
+    if (document.referrer) {
+      const url = new URL(document.referrer);
+      if (url.protocol === 'http:' || url.protocol === 'https:') referrer = url.origin;
+    }
+    window.gtag('config', {{ $measurementID | jsonify | safeJS }}, {
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+      page_location: {{ .Page.Permalink | jsonify | safeJS }},
+      page_referrer: referrer
+    });
+  })();
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ $measurementID }}"></script>
+{{- end -}}

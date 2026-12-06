@@ -6,6 +6,7 @@ import { createServer } from 'node:http';
 import { readFile, realpath, stat, mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
+import { websiteAnalyticsLoader } from './website-analytics.mjs';
 
 const options = {};
 const args = process.argv.slice(2);
@@ -28,6 +29,7 @@ if (options.base) {
 const build = await realpath(path.resolve(options.build));
 assert((await stat(path.join(build, 'index.html'))).isFile(), 'Build Hugo before running browser checks.');
 const appPreview = (await readFile(path.join(build, 'app', 'index.html'), 'utf8')).includes('<base href="/app/">');
+const analyticsLoader = websiteAnalyticsLoader(await readFile(path.join(build, 'index.html'), 'utf8'));
 const output = path.resolve(options.output);
 await mkdir(output, { recursive: true });
 let playwright;
@@ -84,6 +86,7 @@ const report = {
     ? 'Public website, checklist, and handoff to the Flutter app document. App runtime is checked separately.'
     : 'Public website, checklist, and /app/ holding page.',
   checks: [], screenshots: [], errors: [], externalRequests: [], failedRequests: [], httpFailures: [],
+  stubbedAnalyticsRequests: 0,
   cleanup: { contextsClosed: 0, browserClosed: false, serverStarted: !options.base, serverClosed: false },
 };
 let browser;
@@ -118,6 +121,11 @@ async function makeContext(width, { javaScriptEnabled = true } = {}) {
   contexts.add(context);
   await context.route('**/*', async (route) => {
     const url = new URL(route.request().url());
+    if (url.href === analyticsLoader && route.request().resourceType() === 'script') {
+      report.stubbedAnalyticsRequests += 1;
+      await route.fulfill({ contentType: 'text/javascript', body: '' });
+      return;
+    }
     if (appPreview && url.origin === baseURL && url.pathname === '/app/flutter_bootstrap.js') {
       // Check the navigation and splash without starting the app runtime.
       await route.fulfill({ contentType: 'text/javascript', body: '' });
@@ -468,6 +476,7 @@ try {
     assert.equal(report.externalRequests.length, 0, 'Unexpected external asset requests');
     assert.equal(report.errors.length, 0, 'Console or JavaScript errors');
     assert.equal(report.failedRequests.length, 0, 'Failed resource requests');
+    if (analyticsLoader) assert(report.stubbedAnalyticsRequests > 0, 'Expected the configured website Analytics loader');
     assert.equal(report.httpFailures.length, 0, 'HTTP resource failures');
     return { localFontFiles: fonts.size, externalRequests: 0, browserErrors: 0 };
   });
