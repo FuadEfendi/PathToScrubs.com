@@ -1,0 +1,54 @@
+{
+  "verifiedAt": "2026-12-06T23:25:46.476Z",
+  "checks": [
+    {
+      "role": "app",
+      "url": "https://pathtoscrubs.com/app/assets/assets/branding/scrubs-logo-web.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "sha256": "fe26a2196cc2b599a42b49ce0a40602751aacd2ec9ac8892c590460e7676340c",
+      "matchesSource": true
+    },
+    {
+      "role": "icon192",
+      "url": "https://pathtoscrubs.com/app/icons/scrubs-teal-icon192-e4d30e56eb76.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "sha256": "e4d30e56eb762f0cbde5329ba40800cc4cc58467f6f7a2958f70265c8c8acab0",
+      "matchesSource": true
+    },
+    {
+      "role": "icon512",
+      "url": "https://pathtoscrubs.com/app/icons/scrubs-teal-icon512-670c9c101e42.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "sha256": "670c9c101e421c4be618c410f65053d87ec7ccbb923af7708f0d2bb19d45d70f",
+      "matchesSource": true
+    },
+    {
+      "role": "mask192",
+      "url": "https://pathtoscrubs.com/app/icons/scrubs-teal-mask192-d09fa9dea8ae.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "sha256": "d09fa9dea8ae01ff54f1c2793bc20a5b773366a0384bb483ba630c8097a8d130",
+      "matchesSource": true
+    },
+    {
+      "role": "mask512",
+      "url": "https://pathtoscrubs.com/app/icons/scrubs-teal-mask512-f4ee1969ba54.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "sha256": "f4ee1969ba548307071a1cccfd01865e416deecf1689d72a201465b629272288",
+      "matchesSource": true
+    },
+    {
+      "role": "favicon",
+      "url": "https://pathtoscrubs.com/app/favicon-teal-3ec3a1838727.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "sha256": "3ec3a183872792103fa3146c5443155a2b6f38a2cbf7904f0d0815c9fe1855ec",
+      "matchesSource": true
+    }
+  ],
+  "priorClient": "Python urllib request was rejected with HTTP 403; Node fetch and normal Chrome succeeded."
+}

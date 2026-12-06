@@ -1,0 +1,19 @@
+Shared repository tokenizer-prep-firebase:
+flutter test --no-pub --reporter expanded test/screens/widgets/brand_logo_test.dart test/screens/widgets/branded_app_bar_title_test.dart test/screens/widgets/welcome_artwork_header_test.dart test/core/theme/professional_theme_branding_test.dart
+Result: 41 passed.
+flutter analyze --no-pub --no-fatal-infos lib/app_branding.dart lib/core/theme/brand_assets.dart lib/core/theme/professional_theme.dart lib/screens/widgets/branded_app_bar_title.dart lib/screens/splash/splash_screen.dart lib/screens/widgets/welcome_dialog.dart test/screens/widgets/brand_logo_test.dart
+Result: exit 0; 7 informational Material import deprecations, no warnings/errors.
+
+Host repository mastery-scrubs:
+flutter test --reporter expanded
+Result: 17 passed.
+flutter analyze --no-fatal-infos lib/main.dart test/brand_theme_test.dart
+Result: no issues found.
+python3 tools/generate_web_branding.py
+Result: deterministic logo outputs validated against recorded hashes and dimensions.
+
+Website repository PathToScrubs.com:
+npm test
+Result: 2 passed.
+node scripts/check-live.mjs --base https://pathtoscrubs.com --build public --output TASK_QA/http
+Result: 93 of 93 passed.

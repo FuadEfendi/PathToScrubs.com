@@ -1,0 +1,48 @@
+{
+  "outputs": [
+    {
+      "role": "app",
+      "file": "assets/branding/scrubs-logo-web.png",
+      "sha256": "fe26a2196cc2b599a42b49ce0a40602751aacd2ec9ac8892c590460e7676340c",
+      "size": 1024,
+      "verified": true
+    },
+    {
+      "role": "icon192",
+      "file": "web/icons/scrubs-teal-icon192-e4d30e56eb76.png",
+      "sha256": "e4d30e56eb762f0cbde5329ba40800cc4cc58467f6f7a2958f70265c8c8acab0",
+      "size": 192,
+      "verified": true
+    },
+    {
+      "role": "icon512",
+      "file": "web/icons/scrubs-teal-icon512-670c9c101e42.png",
+      "sha256": "670c9c101e421c4be618c410f65053d87ec7ccbb923af7708f0d2bb19d45d70f",
+      "size": 512,
+      "verified": true
+    },
+    {
+      "role": "mask192",
+      "file": "web/icons/scrubs-teal-mask192-d09fa9dea8ae.png",
+      "sha256": "d09fa9dea8ae01ff54f1c2793bc20a5b773366a0384bb483ba630c8097a8d130",
+      "size": 192,
+      "verified": true
+    },
+    {
+      "role": "mask512",
+      "file": "web/icons/scrubs-teal-mask512-f4ee1969ba54.png",
+      "sha256": "f4ee1969ba548307071a1cccfd01865e416deecf1689d72a201465b629272288",
+      "size": 512,
+      "verified": true
+    },
+    {
+      "role": "favicon",
+      "file": "web/favicon-teal-3ec3a1838727.png",
+      "sha256": "3ec3a183872792103fa3146c5443155a2b6f38a2cbf7904f0d0815c9fe1855ec",
+      "size": 32,
+      "verified": true
+    }
+  ],
+  "manifestIdentityPreserved": true,
+  "nativeAssetsPreserved": true
+}
