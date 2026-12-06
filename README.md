@@ -1,6 +1,6 @@
 # Path to Scrubs
 
-Live website: **[pathtoscrubs.com](https://pathtoscrubs.com/)**. The [December 5 Cloudflare release](docs/releases/2026-12-05-cloudflare/README.md) records the deployment and live verification.
+Live website: **[pathtoscrubs.com](https://pathtoscrubs.com/)**. The [Flutter preview release](docs/releases/2026-12-05-flutter-preview/README.md) records the current app mount and live checks. The [first Cloudflare release](docs/releases/2026-12-05-cloudflare/README.md) records the initial site deployment.
 
 An initial Hugo/HBStack website for people preparing to apply to nursing programs. The homepage action is **Explore ATI TEAS 7**. HESI A2 and NLN NEX follow as planned offerings, with useful exam overviews and a school-requirements checklist available now.
 
