@@ -1,0 +1,91 @@
+{
+  "generatedAt": "2026-12-06T19:05:51.273Z",
+  "scope": "Public website, checklist, and handoff to the Flutter app document. App runtime is checked separately.",
+  "checks": [
+    {
+      "name": "All website routes at 1280px",
+      "status": "pass"
+    },
+    {
+      "name": "All website routes at 768px",
+      "status": "pass"
+    },
+    {
+      "name": "All website routes at 390px",
+      "status": "pass"
+    },
+    {
+      "name": "All website routes at 320px",
+      "status": "pass"
+    },
+    {
+      "name": "Keyboard navigation and FAQ at 1280px",
+      "status": "pass"
+    },
+    {
+      "name": "Keyboard navigation and FAQ at 390px",
+      "status": "pass"
+    },
+    {
+      "name": "School checklist works with keyboard and resets on refresh",
+      "status": "pass"
+    },
+    {
+      "name": "Worked example and neutral SVG are readable and keyboard-scrollable",
+      "status": "pass"
+    },
+    {
+      "name": "Dark diagram labels contrast with opaque nodes and the transparent canvas surface",
+      "status": "pass"
+    },
+    {
+      "name": "Practice app link at 1280px",
+      "status": "pass"
+    },
+    {
+      "name": "Practice app link at 390px",
+      "status": "pass"
+    },
+    {
+      "name": "Missing pages use the authored recovery response",
+      "status": "pass"
+    },
+    {
+      "name": "Mobile pages support 200% text resize",
+      "status": "pass"
+    },
+    {
+      "name": "No-JavaScript navigation, checklist and content remain usable",
+      "status": "pass"
+    },
+    {
+      "name": "Every internal link and fragment resolves",
+      "status": "pass"
+    },
+    {
+      "name": "Assets stay local with no browser or network errors",
+      "status": "pass"
+    }
+  ],
+  "cleanup": {
+    "contextsClosed": 15,
+    "browserClosed": true,
+    "serverStarted": true,
+    "serverClosed": true
+  },
+  "errors": [],
+  "failedRequests": [],
+  "httpFailures": [],
+  "evidence": "Local website build; does not verify the released Flutter client or represent new QBank content QA.",
+  "launchPolicy": "One purchase covers all published exams and future exams published during active access.",
+  "sourceChanges": "Branded terms and support, current app copy and full-library access statements.",
+  "browserReportSha256": "d28e9ce4dd65dfd2c62c7912d25e0c0063f0980bc4e08e3e81eeba05bdc53a22",
+  "visualReview": "Mobile footer links and article/homepage layout reviewed; no clipping or horizontal overflow observed.",
+  "releaseStatus": "Source QA only; owner authorized rebuild and live launch in the current session.",
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  }
+}

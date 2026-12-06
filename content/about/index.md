@@ -15,7 +15,7 @@ Explore the three exam overviews, compare their subjects, and use the [getting-s
 
 ATI TEAS 7 now has 300 reviewed single-answer questions with explanations, readable equations, and diagrams where they help explain a concept. Try the [ten-question sample](/exams/ati-teas-7/free-practice-exam/) or open the [practice app](/app/#/quiz-setup/ati-teas-7). For HESI A2, [see the seven supported modules and their question counts](/exams/hesi-a2/). Each bank has its own reviewed content.
 
-ATI TEAS 7 and HESI A2 banks are available for free topic practice. NLN NEX remains in development, and the planned three-exam paid pass remains separate. This website does not take payments or enroll you in a nursing program.
+ATI TEAS 7 and HESI A2 banks are available for free topic practice. NLN NEX remains in development, and one web purchase covers the full published library during your active access, including new exams added in that period. [See the access terms](/terms/). We do not enroll you in a nursing program.
 
 ## Get in touch
 

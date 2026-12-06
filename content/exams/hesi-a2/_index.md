@@ -50,6 +50,6 @@ The released HESI A2 bank has **300 original four-option, single-answer question
 
 This first bank supports academic module practice. It does not cover the separate Critical Thinking assessment or personal assessments, reproduce every official response control, or predict an admissions score. Follow your school's module and testing requirements.
 
-Use the [Cheat Sheet](cheat-sheet/) for worked examples, the full 37-page PDF and six printable reference sheets. The [study plan](study-plan/) helps turn an error into your next exercise. NLN NEX remains planned. The three-exam paid pass is not open.
+Use the [Cheat Sheet](cheat-sheet/) for worked examples, the full 37-page PDF and six printable reference sheets. The [study plan](study-plan/) helps turn an error into your next exercise. NLN NEX remains planned. One web purchase covers every published exam bank, including new exams added during your active access. [See the 90-day access terms](/terms/).
 
 Use the [school requirements checklist](/getting-started/) to organize the details for your application.
