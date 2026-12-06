@@ -1,0 +1,12 @@
+{
+  "recordedAtUtc": "2026-12-06T19:15:58.579621+00:00",
+  "cause": "Concurrent readiness work added a Termsfooterlink to the shared footer; first HESI commit accidentally staged that hunk whileits page remained other-owner untracked. Liveinternal-linkcheckfound/terms/404.",
+  "correction": "Cached/index-only removal of exactlytheTermslink for thisboundedrelease. Entireworkingfooterbytes remainunchanged, retainingotherownerTermspart for their laterrelease. No termsdocument edited/published/deleted.",
+  "previousCommit": "43f9d1d0b028e45da2869aef4ccd51296514b16a",
+  "workingFileSha256BeforeAndAfter": "3bc3b23dfd24e63d81fae44de8ceee8a1a9aca50366055f8aa4dfdfa3d747de3",
+  "sourceChange": {
+    "path": "layouts/partials/hb/modules/footer/index.html",
+    "onlyRemoved": "<a href=\"/terms/\">Terms</a>"
+  },
+  "nextGate": "Buildandreleaseexactcorrectedcommitinnewisolatedarchive;rerunliveHTTP/browser/samplechecks."
+}
