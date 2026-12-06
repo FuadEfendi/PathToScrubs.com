@@ -1,0 +1,9 @@
+# Path to Scrubs web launch — December 6, 2026
+
+Live at https://pathtoscrubs.com/app/ with version **0.1.0+17**. One **US$24.99** payment opens the whole Library for **90 days**, including new exams released during that period. No automatic renewal. ATI TEAS 7 and HESI A2 each currently have 300 questions. HESI module counts are visible before purchase; NLN NEX remains planned. Applicable tax is calculated at checkout.
+
+Source was committed and pushed before the Cloudflare release. Exact production route/asset readback passed **93/93** checks. Desktop/mobile, keyboard, math, SVG, enlarged-text and no-JavaScript website checks passed. Normal Chrome verified the signed-in current catalog/paywall, HESI module breakdown and actual production card form. After the saved billing update, the Canadian checkout example was USD24.99 + USD3.25 HST = USD28.24. No real payment or payment details were submitted.
+
+RevenueCat uses the existing shared Stripe account, USD, branded support and terms, and the established Stripe Tax setup. Existing sandbox purchase/refund records verify the exact pass duration and revoked access after refund. See [release.json](release.json), [exact live readback](http-readback.json) and the [website QA](../../qa/2026-12-06-web-launch/website-validation.json). The portfolio backend audit is in tokenizer-db/docs/reviews/web-launch-readiness-20261206/backend.json.
+
+The footer Terms link received a final website-only release; the application bundle is unchanged from the verified checkout. The QA tabs/windows and local browser/server processes were closed. A window adopted by the owner was preserved. Native submissions and advertising spend were not part of this launch. No QBank submission: 0 phases, 0 questions, 0 replacements, 0 additions and 0 glossary cards.

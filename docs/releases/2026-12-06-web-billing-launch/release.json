@@ -1,0 +1,133 @@
+{
+  "recordedAt": "2026-12-06T19:43:01.399627+00:00",
+  "status": "launched_and_verified",
+  "authorization": "Owner instructed launch now, standard full-library access, including future exams released during active access.",
+  "domain": "https://pathtoscrubs.com",
+  "appUrl": "https://pathtoscrubs.com/app/",
+  "access": {
+    "productId": "scrubs_90d_v1",
+    "currency": "USD",
+    "price": "24.99",
+    "durationDays": 90,
+    "automaticRenewal": false,
+    "scope": "All published exams and new exams published during active access; no fixed future delivery date or minimum future exam count promised."
+  },
+  "currentLibrary": {
+    "source": "Released client Library/paywall readback",
+    "exams": [
+      {
+        "examId": "ati-teas-7",
+        "questions": 300
+      },
+      {
+        "examId": "hesi-a2",
+        "questions": 300,
+        "modules": {
+          "Mathematics": 55,
+          "Reading Comprehension": 55,
+          "Vocabulary and General Knowledge": 55,
+          "Grammar": 54,
+          "Biology": 27,
+          "Chemistry": 27,
+          "Anatomy and Physiology": 27
+        }
+      }
+    ],
+    "futureSubjects": "NLN NEX remains planned."
+  },
+  "source": {
+    "websiteCommit": "2130ea619b03be594ae4a883687b453512e18bd9",
+    "applicationCommit": "21fb337e4aaa4c5d5d2c3ce2b8ab10a8dfcc00e5",
+    "sharedUiCommit": "16937a7eff57247cc5c266329fb168cc11f383a7",
+    "sourcePushVerified": true
+  },
+  "deployment": {
+    "applicationVersion": "0.1.0+17",
+    "worker": "pathtoscrubs-com",
+    "workerVersionId": "5032dec7-5d6e-4b0c-97b3-400016996722",
+    "mainDartJsSha256": "60aa619f36496ca0dd27a7f6c4b2da98693bcb3fd7b7350ef54d7b19a54bf810",
+    "deploymentLogSha256": "e9f610738f38794fc05a52bb13e88baa341ed51c132b0bd53e933b8f862ac61e",
+    "priorSameDayWorkerVersionId": "1ced3ecc-0530-46a7-8b4c-4adce9acc9a5",
+    "followup": "Website-only footer Terms link added; reused the exact verified0.1.0+17 application bundle."
+  },
+  "verification": {
+    "websiteUnitTests": 2,
+    "localWebsiteBrowserChecks": 16,
+    "localWebsiteBrowserReceipt": "../../qa/2026-12-06-web-launch/website-validation.json",
+    "liveHttpChecks": 93,
+    "liveHttpFailures": 0,
+    "liveHttpReceipt": "http-readback.json",
+    "normalChrome": {
+      "googleSignIn": "Existing designated QA account session verified",
+      "publishedLibraryAndPaywall": "Passed",
+      "checkoutAfterTaxUpdate": "Passed",
+      "productionCardFrameLiveMode": true,
+      "realPaymentSubmitted": false,
+      "checkoutEmailEntered": false,
+      "cardDataEntered": false
+    },
+    "billing": {
+      "reportedBy": "root",
+      "verificationDate": "2026-12-06",
+      "recordedAt": "2026-12-06T19:39:28.089788+00:00",
+      "persistedBillingSettings": {
+        "defaultCurrency": "USD",
+        "stripeConnection": "Existing shared Stripe account",
+        "termsUrl": "https://pathtoscrubs.com/terms/",
+        "invoiceFooter": "Tokenizer Inc. operates PathToScrubs.com. Access support: support@pathtoscrubs.com",
+        "automaticTaxCollection": {
+          "enabled": true,
+          "provider": "Stripe",
+          "taxCode": "txcd_10000000",
+          "taxCodeLabel": "General - Electronically Supplied Services"
+        },
+        "addressCollection": "Only when required",
+        "requiredTermsAcceptance": false,
+        "savedSuccessfully": true,
+        "reloadReadbackVerified": true
+      },
+      "productionCheckout": {
+        "production": true,
+        "refreshedAfterTaxSettings": true,
+        "secureCardFrames": true,
+        "cardFrameMode": "live",
+        "currency": "USD",
+        "passPrice": "24.99",
+        "taxScenario": "Canada 13% HST",
+        "taxRatePercent": 13,
+        "taxAmount": "3.25",
+        "total": "28.24",
+        "paymentButtonDisabledWithEmptyInputs": true,
+        "realPaymentSubmitted": false,
+        "checkoutEmailEntered": false,
+        "cardDataEntered": false
+      }
+    },
+    "sandboxAccess": "Previously created sandbox purchase and refund inspected: exact90day duration, refund inactive and history preserved."
+  },
+  "cleanup": {
+    "localBrowserContextsClosed": 15,
+    "localBrowserClosed": true,
+    "localQaServerClosed": true,
+    "finalNormalChromeTaskTabsClosed": 3,
+    "finalNormalChromeTaskWindowClosed": true,
+    "earlierQaWindowsClosed": 2,
+    "earlierQaTabsClosed": 5,
+    "userAdoptedNewTabWindow": "Retained after owner began using it; no longer owned for cleanup."
+  },
+  "separateScope": {
+    "nativeRelease": false,
+    "advertisingCampaignCreated": false,
+    "advertisingSpend": 0,
+    "realChargeOrRefund": false,
+    "backendDeployment": false,
+    "authSupportManifest": "Branded source correction committed; no live OAuth consent contact claim."
+  },
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0,
+    "glossaryCards": 0
+  }
+}
