@@ -1,0 +1,96 @@
+Preparing shared Riverpod code (waiting for any other generation)...
+Resolving dependencies...
+Downloading packages...
+  build 4.0.11 (5.0.0 available)
+  build_config 1.3.3 (1.4.0 available)
+  build_runner 2.16.2 (2.17.1 available)
+  built_collection 5.1.2 (6.0.0 available)
+  built_value 8.13.0 (8.13.1 available)
+  firebase_ui_localizations 2.1.0 (3.0.0 available)
+  fl_chart 1.3.1 (1.3.2 available)
+  flutter_branch_sdk 9.3.8 (9.4.0 available)
+  go_router 18.1.4 (18.1.5 available)
+  google_sign_in_android 7.2.19 (7.2.20 available)
+! google_sign_in_ios 6.3.8 from path vendor/google_sign_in_ios (overridden)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  material_ui 1.11.1 (1.12.0 available)
+  petitparser 7.1.0 (7.3.0 available)
+  purchases_flutter 11.0.6 (12.1.0 available)
+  test_api 0.7.14 (0.7.15 available)
+  upgrader 13.8.0 (14.0.0 available)
+  url_launcher_windows 3.1.6 (3.1.7 available)
+  vector_graphics 1.3.1 (1.3.2 available)
+  vector_graphics_compiler 1.3.4 (1.3.8 available)
+  xml 7.0.1 (7.2.0 available)
+Got dependencies!
+20 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+  0s riverpod_generator on 478 inputs; lib/app_branding.dart
+  0s riverpod_generator on 478 inputs: 1 skipped; lib/config.dart
+  0s riverpod_generator on 478 inputs: 478 skipped
+  0s source_gen:combining_builder on 478 inputs; lib/app_branding.dart
+  0s source_gen:combining_builder on 478 inputs: 478 skipped
+  Built with build_runner/aot in 1s; wrote 0 outputs.
+Building Path to Scrubs web release 0.1.0+22 (previously 0.1.0+20)
+Resolving dependencies...
+Downloading packages...
+  firebase_ui_localizations 2.1.0 (3.0.0 available)
+  fl_chart 1.3.1 (1.3.2 available)
+  flutter_branch_sdk 9.3.8 (9.4.0 available)
+  go_router 18.1.4 (18.1.5 available)
+  google_sign_in_android 7.2.19 (7.2.20 available)
+! google_sign_in_ios 6.3.8 from path ../tokenizer-prep-firebase/vendor/google_sign_in_ios (overridden)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  material_ui 1.11.1 (1.12.0 available)
+  petitparser 7.1.0 (7.3.0 available)
+  purchases_flutter 11.0.6 (12.1.0 available)
+  test_api 0.7.14 (0.7.15 available)
+  upgrader 13.8.0 (14.0.0 available)
+  url_launcher_windows 3.1.6 (3.1.7 available)
+  vector_graphics 1.3.1 (1.3.2 available)
+  vector_graphics_compiler 1.3.4 (1.3.8 available)
+  xml 7.0.1 (7.2.0 available)
+Got dependencies!
+15 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Upgrading analysis_options.yaml to exclude build and platform directories.
+The --pwa-strategy option is deprecated and will be removed in a future Flutter release.
+For more information, see: https://github.com/flutter/flutter/issues/156910
+Compiling lib/main.dart for the Web...
+Font asset "AppIcons.ttf" was tree-shaken, reducing it from 4316 to 1140 bytes (73.6% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+Font asset "CupertinoIcons.ttf" was tree-shaken, reducing it from 257628 to 844 bytes (99.7% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+Font asset "MaterialIcons-Regular.otf" was tree-shaken, reducing it from 1645184 to 13812 bytes (99.2% reduction). Tree-shaking can be disabled by providing the --no-tree-shake-icons flag when building your app.
+Compiling lib/main.dart for the Web...                             32.3s
+✓ Built ../PathToScrubs.com/.scrubs-web-build.oy3ojQ/app
+{
+  "status": "ok",
+  "result": {
+    "resource": "git:repo-fbd9c008f0c1912db79c84f8c87f537e",
+    "owner": "scrubs-palette-20261206-f8a2",
+    "claimedAtUtc": "2026-12-06T22:37:48.324505+00:00",
+    "note": "Authorized Scrubs web palette release version commit",
+    "cooldownOverrideReason": null,
+    "repositoryRoot": "/Users/fe/Projects/flutter/mastery-scrubs",
+    "gitDirectory": "/Users/fe/Projects/flutter/mastery-scrubs/.git"
+  }
+}
+[main c280408] release 0.1.0+22 web
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+To github.com:FuadEfendi/mastery-scrubs.git
+   4fa7689..c280408  main -> main
+{"repo": "/Users/fe/Projects/flutter/mastery-scrubs", "commit": "c280408c70aba4ea80fbf610acf89c73088c7750", "remote": "c280408c70aba4ea80fbf610acf89c73088c7750", "pushed": true}
+{
+  "status": "ok",
+  "result": {
+    "resource": "git:repo-fbd9c008f0c1912db79c84f8c87f537e",
+    "owner": "scrubs-palette-20261206-f8a2",
+    "claimedAtUtc": "2026-12-06T22:37:48.324505+00:00",
+    "note": "Authorized Scrubs web palette release version commit",
+    "cooldownOverrideReason": null,
+    "repositoryRoot": "/Users/fe/Projects/flutter/mastery-scrubs",
+    "gitDirectory": "/Users/fe/Projects/flutter/mastery-scrubs/.git",
+    "releasedAtUtc": "2026-12-06T22:37:50.574806+00:00"
+  }
+}
+Committed Path to Scrubs web version: 0.1.0+22
+Built Path to Scrubs web app: /Users/fe/Projects/flutter/mastery-scrubs/../PathToScrubs.com/static/app (/app/)

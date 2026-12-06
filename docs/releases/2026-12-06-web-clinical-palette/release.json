@@ -1,0 +1,72 @@
+{
+  "owner": "scrubs-palette-20261206-f8a2",
+  "brand": "scrubs",
+  "url": "https://pathtoscrubs.com/app/",
+  "siteSourceCommit": "452587e0941de92a12b77e1c68ce68e51a591c88",
+  "siteSourceRemote": "452587e0941de92a12b77e1c68ce68e51a591c88",
+  "appSourceCommit": "c280408c70aba4ea80fbf610acf89c73088c7750",
+  "sharedSourceCommit": "c2683afb2406e7f7a7eb3db6544da70790a5d7ef",
+  "version": {
+    "app_name": "mastery_scrubs",
+    "version": "0.1.0",
+    "build_number": "22",
+    "package_name": "mastery_scrubs"
+  },
+  "mainDartJsSha256": "46696c8da1a7c16e6434f621cceeec63651985e2e539fb8f57558bb36e69ba50",
+  "startedAt": "2026-12-06T22:38:00.456012+00:00",
+  "status": "verified",
+  "deployedAt": "2026-12-06T22:38:11.059759+00:00",
+  "httpVerification": {
+    "status": "pass",
+    "checks": 93,
+    "report": "live-review.json"
+  },
+  "verifiedAt": "2026-12-06T22:38:12.602253+00:00",
+  "workerVersionId": "0c1a7a09-c62a-47d4-91e3-c66691f4fa14",
+  "appVersion": "0.1.0+22",
+  "paletteSourceCommit": "4fa7689a2e98f96ef53fc50e20973caa21884960",
+  "scope": "Scrubs Web only: host branding, startup shell, installation dialog, artwork treatment",
+  "browserVerification": {
+    "surface": "Native Chrome through CUA; connector unavailable",
+    "url": "https://pathtoscrubs.com/app/?_app_build=0.1.0%2B22#/paywall",
+    "observed": [
+      "New teal decorative background",
+      "Muted mint Continue action on deep green panel",
+      "Light and dark theme switch checked",
+      "Original light-mode preference restored"
+    ],
+    "screenshots": [
+      "live-light.jpg",
+      "live-dark.jpg"
+    ],
+    "scopeLimit": "Observed active-access panel only; no purchase, provider sign-in or registered-account changes. Library/dialog behavior covered by host/theme tests rather than new live checks."
+  },
+  "browserCleanup": {
+    "createdWindows": 1,
+    "createdTabs": 1,
+    "closedByAgent": 0,
+    "closureVerified": false,
+    "retainedResource": "Task-created Chrome normal window initially one tab at https://pathtoscrubs.com/app/?_app_build=0.1.0%2B22#/paywall; current title/location not safely rebound after user interaction",
+    "reason": "Active Chrome switched to the user Finance window while the agent checked Scrubs. Window-menu reconciliation showed two Path to Scrubs entries but user activity prevented identifying the task window reliably. Preserved user/other-session resources instead of closing an ambiguous window.",
+    "qaServers": 0
+  },
+  "tests": {
+    "hostPassed": 17,
+    "websitePassed": 2,
+    "analysis": "No issues found",
+    "contrast": "At least4.5:1 for tested foreground/background pairs, including white decorative-background text with geometry overlay"
+  },
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  },
+  "logNormalization": {
+    "action": "Trailing whitespace removed; substantive output preserved",
+    "rawSha256": {
+      "build.log": "e4f57b4d42f158dbbfd16cf81360ffe1de225fef833fa58bb9cc75fd7bad1c66",
+      "deploy.log": "dec25e6ca24b0aed3d2a3488ed9fec77c76b05ce5ad6547cac66a401e6350098"
+    }
+  }
+}
