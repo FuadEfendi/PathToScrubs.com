@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="214" viewBox="0 0 760 214">
+  <title>Flow between the light reactions and Calvin cycle</title>
+  <desc>Light and water enter the light reactions, which release oxygen and supply ATP and NADPH to carbon fixation. ADP and NADP plus return. Carbon dioxide enters the Calvin cycle, which can yield G3P.</desc>
+  <defs>
+    <marker id="photo-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#234563"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="758" height="212" rx="12" fill="#ffffff" stroke="#b8c7d4"/>
+  <rect x="24" y="56" width="232" height="108" rx="10" fill="#e9f2ff" stroke="#234563" stroke-width="2"/>
+  <rect x="504" y="56" width="232" height="108" rx="10" fill="#eaf6ea" stroke="#234563" stroke-width="2"/>
+  <g font-family="sans-serif" text-anchor="middle" fill="#152e45">
+    <text x="140" y="34" font-size="17">Light + H₂O enter</text>
+    <text x="620" y="34" font-size="17">CO₂ enters</text>
+    <text x="140" y="103" font-size="21" font-weight="bold">Light reactions</text>
+    <text x="140" y="132" font-size="16">Thylakoid membrane</text>
+    <text x="620" y="103" font-size="21" font-weight="bold">Calvin cycle</text>
+    <text x="620" y="132" font-size="16">Stroma</text>
+    <text x="380" y="83" font-size="17">ATP + NADPH</text>
+    <text x="380" y="153" font-size="16">ADP + NADP⁺ return</text>
+    <text x="140" y="193" font-size="17">O₂ released from water</text>
+    <text x="620" y="193" font-size="17">G3P can leave the cycle</text>
+  </g>
+  <path d="M260 96 H500" fill="none" stroke="#234563" stroke-width="2" marker-end="url(#photo-arrow)"/>
+  <path d="M500 127 H260" fill="none" stroke="#234563" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#photo-arrow)"/>
+</svg>

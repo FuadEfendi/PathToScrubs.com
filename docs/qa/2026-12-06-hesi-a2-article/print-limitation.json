@@ -1,0 +1,9 @@
+{
+  "finding": "A deliberately collapsed details example is omitted from the actual browser-generated printPDF. A layout-box DOM check did not establish printed-content presence. The37-page downloadable fullPDF includes every example.",
+  "browserPrintCollapsedExampleIncluded": false,
+  "browserPrintRestoredCollapsedState": true,
+  "fullDownloadIncludesAllExamples": true,
+  "releaseHandling": "Keep accurate browser-print distinction. Shared runtime left unchanged under this article assignment.",
+  "articleAcceptance": "article-acceptance.json",
+  "preparedSvgRun": "docs/cheat-sheets/growth/Scrubs/hesi-a2/sheets/Scrubs/hesi-a2"
+}

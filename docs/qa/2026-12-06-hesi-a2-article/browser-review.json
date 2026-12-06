@@ -1,0 +1,160 @@
+{
+  "checkedAtUtc": "2026-12-06T16:19:00.791Z",
+  "localOnly": true,
+  "viewports": [
+    {
+      "width": 1280,
+      "theme": "light",
+      "overflow": false,
+      "math": 249,
+      "mathErrors": 0,
+      "details": 6,
+      "openDetails": 6,
+      "figures": 5
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "overflow": false,
+      "math": 249,
+      "mathErrors": 0,
+      "details": 6,
+      "openDetails": 6,
+      "figures": 5
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "overflow": false,
+      "math": 249,
+      "mathErrors": 0,
+      "details": 6,
+      "openDetails": 6,
+      "figures": 5
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "overflow": false,
+      "math": 249,
+      "mathErrors": 0,
+      "details": 6,
+      "openDetails": 6,
+      "figures": 5
+    }
+  ],
+  "figures": [
+    {
+      "i": 0,
+      "theme": "light",
+      "width": 350,
+      "scrollWidth": 650,
+      "imgWidth": 650
+    },
+    {
+      "i": 1,
+      "theme": "light",
+      "width": 350,
+      "scrollWidth": 650,
+      "imgWidth": 650
+    },
+    {
+      "i": 2,
+      "theme": "light",
+      "width": 350,
+      "scrollWidth": 650,
+      "imgWidth": 650
+    },
+    {
+      "i": 3,
+      "theme": "light",
+      "width": 350,
+      "scrollWidth": 650,
+      "imgWidth": 650
+    },
+    {
+      "i": 4,
+      "theme": "light",
+      "width": 350,
+      "scrollWidth": 650,
+      "imgWidth": 650
+    },
+    {
+      "i": 0,
+      "theme": "dark",
+      "width": 350,
+      "scrollWidth": 650,
+      "imgWidth": 650
+    },
+    {
+      "i": 1,
+      "theme": "dark",
+      "width": 350,
+      "scrollWidth": 650,
+      "imgWidth": 650
+    },
+    {
+      "i": 2,
+      "theme": "dark",
+      "width": 350,
+      "scrollWidth": 650,
+      "imgWidth": 650
+    },
+    {
+      "i": 3,
+      "theme": "dark",
+      "width": 350,
+      "scrollWidth": 650,
+      "imgWidth": 650
+    },
+    {
+      "i": 4,
+      "theme": "dark",
+      "width": 350,
+      "scrollWidth": 650,
+      "imgWidth": 650
+    }
+  ],
+  "notes": [
+    {
+      "width": 1280,
+      "theme": "light",
+      "mouseAndKeyboard": true
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "mouseAndKeyboard": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "mouseAndKeyboard": true
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "mouseAndKeyboard": true
+    }
+  ],
+  "cleanup": {
+    "browserClosed": true,
+    "serverStopped": true
+  },
+  "fullPdfReadback": {
+    "status": 200,
+    "mime": "application/pdf",
+    "bytes": 1660157,
+    "sha256": "e8c85b37ffafd76af95bed168e64c6ca9cf2e14da79aac3fd879410dfa6b2f29"
+  },
+  "browserPrintRestoredCollapsedState": true,
+  "enlargedText": {
+    "overflow": false
+  },
+  "noJavascript": {
+    "openExamples": 6,
+    "hasContents": true
+  },
+  "browserPrintCollapsedNoteHasLayoutBox": true,
+  "browserPrintActualCollapsedExampleIncluded": false
+}

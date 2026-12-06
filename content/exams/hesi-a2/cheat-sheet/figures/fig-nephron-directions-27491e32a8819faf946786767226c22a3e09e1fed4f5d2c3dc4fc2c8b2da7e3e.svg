@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="228" viewBox="0 0 760 228">
+  <title>Directions of exchange in kidney processing</title>
+  <desc>Three labeled arrows connect a blood lane and a fluid lane. Filtration and secretion point toward the fluid, and reabsorption points back toward the blood.</desc>
+  <defs>
+    <marker id="kidney-arrow-tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#234563"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="758" height="226" rx="10" fill="#ffffff" stroke="#bcc8d3"/>
+  <rect x="24" y="23" width="712" height="46" rx="8" fill="#fae9e5" stroke="#67433b"/>
+  <rect x="24" y="159" width="712" height="46" rx="8" fill="#e9f2ff" stroke="#234563"/>
+  <g fill="none" stroke="#234563" stroke-width="2.4" marker-end="url(#kidney-arrow-tip)">
+    <path d="M100 72 V155"/>
+    <path d="M337 155 V72"/>
+    <path d="M572 72 V155"/>
+  </g>
+  <g font-family="sans-serif" fill="#172f46">
+    <text x="380" y="52" text-anchor="middle" font-size="18" font-weight="bold">Blood</text>
+    <text x="380" y="188" text-anchor="middle" font-size="18" font-weight="bold">Capsule or tubular fluid</text>
+    <text x="112" y="119" font-size="17">Filtration</text>
+    <text x="349" y="119" font-size="17">Reabsorption</text>
+    <text x="584" y="119" font-size="17">Secretion</text>
+  </g>
+</svg>

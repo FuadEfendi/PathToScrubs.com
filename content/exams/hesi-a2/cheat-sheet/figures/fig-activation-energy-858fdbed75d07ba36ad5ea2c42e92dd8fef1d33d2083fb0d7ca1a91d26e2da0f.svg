@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="315" viewBox="0 0 660 315">
+  <title>Reaction energy with and without a catalyst</title>
+  <desc>Both pathways begin at the reactant energy and finish at the same lower product energy. The dashed catalyzed pathway peaks below the solid uncatalyzed pathway.</desc>
+  <defs>
+    <marker id="energy-axis-tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#273c51"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="658" height="313" rx="10" fill="#ffffff" stroke="#bcc8d3"/>
+  <path d="M70 253 H624 M70 253 V25" fill="none" stroke="#273c51" stroke-width="2" marker-end="url(#energy-axis-tip)"/>
+  <path d="M600 253 H624" fill="none" stroke="#273c51" stroke-width="2" marker-end="url(#energy-axis-tip)"/>
+  <path d="M103 146 H166 C224 146 250 45 320 45 C393 45 407 198 473 198 H569" fill="none" stroke="#203e69" stroke-width="3"/>
+  <path d="M103 146 H166 C224 146 257 104 320 104 C390 104 421 198 473 198 H569" fill="none" stroke="#8a400d" stroke-width="3" stroke-dasharray="8 6"/>
+  <g font-family="sans-serif" font-size="17" fill="#172f46">
+    <text x="103" y="132">Reactants</text>
+    <text x="360" y="38">Uncatalyzed</text>
+    <text x="244" y="132" fill="#713807">Catalyzed</text>
+    <text x="492" y="225">Products</text>
+    <text x="344" y="292" text-anchor="middle">Reaction progress</text>
+    <text x="25" y="145" text-anchor="middle" transform="rotate(-90 25 145)">Energy</text>
+  </g>
+</svg>

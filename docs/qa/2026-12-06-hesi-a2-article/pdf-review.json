@@ -1,0 +1,20 @@
+{
+  "pages": 37,
+  "bytes": 1660157,
+  "outlineEntries": 46,
+  "exampleText": {
+    "Worked passage: reminders": true,
+    "Worked passage: finding": true,
+    "Worked vocabulary check": true,
+    "Worked isotope and weighted": true,
+    "Worked inheritance check": true,
+    "Mixed retrieval check with explanations": true,
+    "5.25 L/min": true,
+    "cardiac_output_example": true
+  },
+  "siteImprint": true,
+  "nonemptyPages": true,
+  "badBounds": [],
+  "extractionNote": "The PDF text extractor inserts a space after the thousands separator in5,250. Actual page37 math visually checked:75x70=5,250mL/min=5.25L/min.",
+  "browserPrintIncludesCollapsedExample": false
+}

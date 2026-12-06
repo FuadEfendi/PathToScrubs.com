@@ -1,0 +1,13 @@
+@startuml
+start
+:Identify what the stem asks;
+if (Passage-wide question?) then (yes)
+  :Check the opening, conclusion,\nand repeated ideas;
+elseif (Detail, word, or reference?) then (yes)
+  :Read the relevant sentence\nand its neighbors;
+else (inference)
+  :Combine the clues and make\nthe smallest supported inference;
+endif
+:Reject choices that change the\nscope, certainty, or cause;
+stop
+@enduml
