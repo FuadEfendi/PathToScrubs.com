@@ -15,7 +15,7 @@ Explore the three exam overviews, compare their subjects, and use the [getting-s
 
 We plan to offer focused topic practice, useful explanations, readable equations, and diagrams where they help explain a concept. HESI coverage will identify the supported modules and their question counts before purchase. Each exam will have its own reviewed content.
 
-Practice banks and the app are not available yet. We have not announced prices or a launch date. This website does not take payments or enroll you in a nursing program.
+Practice banks are still in development. Visit the [practice app page](/app/) to see where the app stands. This website does not take payments or enroll you in a nursing program.
 
 ## Get in touch
 

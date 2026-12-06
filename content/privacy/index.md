@@ -21,4 +21,4 @@ Cloudflare hosts this website and may process ordinary request information, such
 
 If you choose to email us, your email address and message are processed to respond to your enquiry. Avoid including sensitive health, financial, or school records. Contact [support@masteryexamprep.com](mailto:support@masteryexamprep.com?subject=Path%20to%20Scrubs%20privacy) with questions about this notice.
 
-We will update this notice when the practice app or other data-collecting features are introduced.
+The app preview, when available, does not ask you to create an account or enter payment details. We will update this notice before adding those features.

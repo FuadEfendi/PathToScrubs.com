@@ -27,6 +27,7 @@ if (options.base) {
 }
 const build = await realpath(path.resolve(options.build));
 assert((await stat(path.join(build, 'index.html'))).isFile(), 'Build Hugo before running browser checks.');
+const appPreview = (await readFile(path.join(build, 'app', 'index.html'), 'utf8')).includes('<base href="/app/">');
 const output = path.resolve(options.output);
 await mkdir(output, { recursive: true });
 let playwright;
@@ -73,12 +74,15 @@ const server = createServer(async (request, response) => {
 const routes = [
   ['home', '/'], ['exams', '/exams/'], ['teas', '/exams/ati-teas-7/'],
   ['hesi', '/exams/hesi-a2/'], ['nex', '/exams/nln-nex/'],
-  ['getting-started', '/getting-started/'], ['about', '/about/'], ['privacy', '/privacy/'], ['app', '/app/'],
+  ['getting-started', '/getting-started/'], ['about', '/about/'], ['privacy', '/privacy/'],
+  ...(!appPreview ? [['app', '/app/']] : []),
 ];
 const report = {
   generatedAt: new Date().toISOString(), build, target: options.base ?? 'local build',
   browser: 'isolated Playwright Chromium',
-  scope: 'Public website, school-requirements checklist, and future app holding page; no exams or Flutter app released.',
+  scope: appPreview
+    ? 'Public website, checklist, and handoff to the Flutter preview document. App runtime is checked separately.'
+    : 'Public website, checklist, and /app/ holding page.',
   checks: [], screenshots: [], errors: [], externalRequests: [], failedRequests: [], httpFailures: [],
   cleanup: { contextsClosed: 0, browserClosed: false, serverStarted: !options.base, serverClosed: false },
 };
@@ -114,6 +118,11 @@ async function makeContext(width, { javaScriptEnabled = true } = {}) {
   contexts.add(context);
   await context.route('**/*', async (route) => {
     const url = new URL(route.request().url());
+    if (appPreview && url.origin === baseURL && url.pathname === '/app/flutter_bootstrap.js') {
+      // Check the navigation and splash without starting the app runtime.
+      await route.fulfill({ contentType: 'text/javascript', body: '' });
+      return;
+    }
     if (['http:', 'https:'].includes(url.protocol) && url.origin !== baseURL) {
       report.externalRequests.push({ url: url.href, resourceType: route.request().resourceType() });
       await route.abort('blockedbyclient');
@@ -337,14 +346,28 @@ try {
     return { mathResult: '75 minutes', rawSVG: href, keyboardScroll: true, metrics };
   }));
 
-  await check('App status and missing-page responses are honest', () => usePage(1280, async (page) => {
-    await ready(page, '/app/');
-    const content = await page.locator('main').innerText();
-    assert.match(content, /practice app and question banks aren.t available yet/i);
-    assert.match(content, /nothing to purchase today/i);
-    assert.equal(await page.locator('main form, main input[type="email"], main input[type="password"]').count(), 0, 'The holding page collects no account or purchase details');
-    assert.equal(await page.getByRole('button', { name: /buy|purchase|checkout|subscribe|start trial/i }).count(), 0, 'No active checkout button');
-    assert.equal(await page.getByRole('link', { name: /buy now|purchase|checkout|subscribe|start trial/i }).count(), 0, 'No active checkout link');
+  for (const width of [1280, 390]) await check(`Practice app link at ${width}px`, () => usePage(width, async (page) => {
+    await ready(page, '/');
+    const appLink = page.locator('footer a[href="/app/"]');
+    assert.match(await appLink.innerText(), appPreview ? /^App preview$/ : /^Practice app status$/);
+    await activate(appLink);
+    await page.waitForURL('**/app/');
+    if (appPreview) {
+      assert.equal(await page.locator('base').getAttribute('href'), '/app/');
+      assert.equal(await page.locator('script[src="flutter_bootstrap.js"]').count(), 1);
+      await screenshot(page, `${width}-app-entry`);
+    } else {
+      const content = await page.locator('main').innerText();
+      assert.match(content, /practice app and question banks aren.t available yet/i);
+      assert.match(content, /nothing to purchase today/i);
+      assert.equal(await page.locator('main form, main input[type="email"], main input[type="password"]').count(), 0, 'The holding page collects no account or purchase details');
+      assert.equal(await page.getByRole('button', { name: /buy|purchase|checkout|subscribe|start trial/i }).count(), 0, 'No active checkout button');
+      assert.equal(await page.getByRole('link', { name: /buy now|purchase|checkout|subscribe|start trial/i }).count(), 0, 'No active checkout link');
+    }
+    return { width, appPreview, keyboard: true };
+  }));
+
+  await check('Missing pages use the authored recovery response', () => usePage(1280, async (page) => {
     const missingPath = '/qa-this-page-does-not-exist/';
     const response = await fetch(new URL(missingPath, baseURL));
     assert.equal(response.status, 404, 'An unknown route must return HTTP 404');
@@ -355,7 +378,7 @@ try {
     }, html);
     assert.match(missing.robots, /\bnoindex\b/i, 'The 404 page is marked noindex');
     assert(missing.heading.trim() && missing.home, 'The 404 response contains the authored recovery page');
-    return { appAvailable: false, activeCheckout: false, missingPageStatus: response.status, robots: missing.robots };
+    return { missingPageStatus: response.status, robots: missing.robots };
   }));
 
   await check('Mobile pages support 200% text resize', () => usePage(390, async (page) => {

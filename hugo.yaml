@@ -31,6 +31,7 @@ module:
     - source: node_modules/katex/dist
       target: assets/mods/katex
 params:
+  flutterpreview: false
   description: Find your starting point for nursing entrance prep. Explore ATI TEAS 7, HESI A2, and NLN NEX, and make a plan around your school's requirements.
   title_separator: '|'
   title_sections: false

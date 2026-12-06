@@ -4,7 +4,7 @@ Live website: **[pathtoscrubs.com](https://pathtoscrubs.com/)**. The [December 5
 
 An initial Hugo/HBStack website for people preparing to apply to nursing programs. The homepage action is **Explore ATI TEAS 7**. HESI A2 and NLN NEX follow as planned offerings, with useful exam overviews and a school-requirements checklist available now.
 
-**This version has no exam banks, learner accounts, payments, configured Analytics, or Flutter app.** The future app route `/app/` is an honest holding page. [Deployment notes](docs/DEPLOYMENT.md) describe the site's Cloudflare configuration and release verification.
+The Flutter app preview shares the domain at `/app/` and points to the exam overviews and checklist. Its source lives in the sibling `mastery-scrubs` repository. Exam banks, learner accounts, payments, and Analytics are unavailable in the preview. [Deployment notes](docs/DEPLOYMENT.md) describe the Cloudflare configuration and release verification.
 
 ## Local development
 
@@ -21,7 +21,7 @@ The development server binds to `127.0.0.1`; follow its printed URL and stop it 
 npm run build
 ```
 
-Hugo writes to `public/`. Building does not publish the site. Module and npm dependencies are pinned in `go.mod`, `go.sum`, and `package-lock.json`; review upgrades deliberately.
+The build writes to `public/` and includes any complete Flutter bundle staged under `static/app/`. Without a bundle, the local site renders its holding page at `/app/`. Building does not publish the site. Module and npm dependencies are pinned in `go.mod`, `go.sum`, and `package-lock.json`; review upgrades deliberately.
 
 ## Browser verification
 
@@ -33,7 +33,7 @@ npm run check:browser -- --build public --output .local-qa/tasks/website/foundat
 
 Use a named, task-owned QA workspace for concurrent work. The runner requires Playwright and its Chromium browser. It supports either a resolvable `playwright` installation or the existing local installation at `/opt/homebrew/lib/node_modules/playwright`.
 
-The script starts its own isolated localhost server and browser, checks the public routes and interactions, saves screenshots and a JSON report, and closes its resources. Checks cover responsive layouts, keyboard use, the checklist, math and SVG rendering, no-JavaScript fallback, and internal links. Review screenshots as well as the report. Initial release QA is recorded separately; commands in this README are not a claim that a particular revision passed.
+The script starts its own isolated localhost server and browser, checks the public routes and interactions, saves screenshots and a JSON report, and closes its resources. Checks cover responsive layouts, keyboard use, the checklist, math and SVG rendering, no-JavaScript fallback, internal links, and navigation to `/app/`. For an assembled release, it verifies the Flutter entry document with the bootstrap paused. Review screenshots and the report.
 
 The [December 5 foundation review](docs/qa/2026-12-05-foundation/README.md) records 13 passing browser suites, source hashes, and desktop/mobile screenshots.
 
@@ -44,7 +44,7 @@ The [December 5 foundation review](docs/qa/2026-12-05-foundation/README.md) reco
 - `layouts/`: homepage, exam pages, checklist, holding page, header, and footer.
 - `assets/`: responsive styling, mobile navigation, checklist enhancement, and local KaTeX initialization.
 - `static/images/next-chapter.svg`: original homepage illustration.
-- [Architecture](docs/ARCHITECTURE.md): rendering, interaction, and future app boundaries.
+- [Architecture](docs/ARCHITECTURE.md): rendering, interaction, and app mounting.
 - [Source review](docs/SOURCE_REVIEW.md): verified provider references and school-specific evidence.
 
 The worked 1.25-hour conversion on the getting-started page is a study example, not an exam question or score assessment. Future question banks require their own authorized creation and release work.

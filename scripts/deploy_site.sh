@@ -15,5 +15,5 @@ trap 'exit 130' INT
 trap 'exit 143' TERM
 printf 'pid=%s started=%s\n' "$$" "$(date -u +%FT%TZ)" > "$release_lock/owner"
 
-hugo --minify --gc --cleanDestinationDir
+bash scripts/build_site.sh --require-app
 wrangler deploy

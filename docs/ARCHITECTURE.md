@@ -2,7 +2,7 @@
 
 ## Scope and build
 
-Path to Scrubs is a static public website for future nursing entrance preparation. It has exam overviews and a school-requirements checklist, but no available practice banks, accounts, payments, configured Analytics, or Flutter app. The main homepage action is **Explore ATI TEAS 7**.
+Path to Scrubs is a static public website for nursing entrance preparation. It has exam overviews, a school-requirements checklist, and a Flutter preview in releases containing the app bundle. Practice banks, accounts, payments, and Analytics are unavailable. The main homepage action is **Explore ATI TEAS 7**.
 
 The site uses the same dependency baseline as Save Me a Desk:
 
@@ -34,7 +34,7 @@ There are nine public page routes, plus an authored 404 page:
 | `/getting-started/` | School-requirements checklist and worked study example |
 | `/about/` | Purpose and ownership |
 | `/privacy/` | Current handling of visits and the checklist |
-| `/app/` | Future practice-app holding page |
+| `/app/` | Flutter preview, with a holding page in local builds without a bundle |
 
 `content/` owns the routes and page copy. `data/exams.yaml` owns planned offering order, titles, links, subject lists, and status labels. `layout: exam` pages select that data through `exam_key`. Values `teas`, `hesi`, and `nex` are local template selectors only; they are not QBank IDs, catalog admission, or live app routing contracts.
 
@@ -60,11 +60,11 @@ Study diagrams are page-bundle resources with SHA-256 filenames. The inherited p
 
 `static/images/next-chapter.svg` and the brand mark are original decorative/brand illustrations, separate from the study-diagram contract.
 
-## Future expansion and app
+## Expansion and app
 
 A future offering needs reviewed official scope, truthful availability, a content page, and consistent display data. This expands the website only. Bank configuration, generation, QA, catalog publication, and app integration remain separate authorized tasks.
 
-The intended single Flutter app belongs under `/app/`. Today Hugo generates `app/index.html`. A future hosting assembly must explicitly replace or exclude that holding page when mounting a real Flutter bundle, set the correct base path and asset routing, and scope any service worker to the app prefix. Confirm the real canonical exam IDs and released route contract then. There is no Flutter bundle or active handoff implementation in this repository.
+The Flutter preview belongs under `/app/`. `scripts/build_site.sh` checks the generated Flutter bootstrap and base path in `static/app/`, lets Hugo copy its static assets, and replaces the generated holding page with the exact Flutter entry file. The build sets the app link label according to bundle presence. Flutter uses fragment routing under the `/app/` prefix. Generated Flutter bundles are excluded from Git.
 
 ## Verification and hosting
 

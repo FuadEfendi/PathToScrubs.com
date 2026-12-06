@@ -8,12 +8,12 @@ The December 5 preflight verified the owner's active `pathtoscrubs.com` zone and
 
 ## Repeatable release
 
-From this repository, install the pinned dependencies and run the focused checks:
+For an app release, run the app repository's authorized `../mastery-scrubs/build_web.sh` first. It stages the app under this site's ignored `static/app/` directory. For a website-only release, reuse the already reviewed bundle in that directory. From this repository, install the pinned dependencies and run the focused checks:
 
 ```sh
 npm ci
 npm test
-npm run build
+npm run build -- --require-app
 ```
 
 Review relevant website changes through the documented browser runner. Complete source QA, acquire this checkout's short Git claim, commit only task-owned changes on `main`, push normally, verify the remote SHA, and release the Git claim before uploading.
@@ -22,7 +22,7 @@ Review relevant website changes through the documented browser runner. Complete 
 npm run deploy:site
 ```
 
-The script holds its own `.local-state/website-deploy.lock`, rebuilds `public/` with Hugo, then invokes the pinned Wrangler CLI. It releases that lock on exit. Reconcile an existing lock with its owner before retrying. The deployment uploads `public/` as assets and `worker/index.mjs` as the Worker; it does not publish the repository root, QA scratch, or private state.
+The script holds its own `.local-state/website-deploy.lock`, rebuilds `public/` with Hugo, mounts the Flutter bundle, then invokes the pinned Wrangler CLI. It releases that lock on exit. Reconcile an existing lock with its owner before retrying. The deployment uploads `public/` as assets and `worker/index.mjs` as the Worker.
 
 The Worker preserves path/query strings when redirecting HTTP to HTTPS and delegates HTTPS requests to the assets binding. Static Assets uses directory-index URLs and the authored `404.html`. `static/_headers` provides cache and content-type protections; verify the actual responses after release.
 
@@ -35,12 +35,12 @@ node scripts/check-live.mjs --base https://pathtoscrubs.com --build public --out
 node scripts/check-browser.mjs --base https://pathtoscrubs.com --build public --output .local-qa/tasks/release/manual/owner/browser
 ```
 
-Use a registered, task-owned workspace in real release work. The HTTP checker compares exact live/build bytes, canonical URLs, MIME types, local assets/fonts/SVGs, the app holding page, 404, and redirects. The browser runner verifies desktop/mobile layouts, keyboard use, checklist state, enlarged text, no-JavaScript access, and math/diagram rendering. It closes its own contexts and browser; live mode starts no local server.
+Use a registered, task-owned workspace in real release work. The HTTP checker compares exact live/build bytes, including the Flutter entry, bootstrap and application JavaScript. It checks canonical URLs, MIME types, local fonts and SVGs, 404s, and redirects. The browser runner verifies desktop and mobile layouts, keyboard use, the checklist, enlarged text, no-JavaScript access, math/diagram rendering, and navigation to the Flutter entry with its bootstrap paused. Verify the real Flutter preview separately in a browser.
 
 Record the deployed source SHA, Cloudflare deployment/version and domain binding, DNS/HTTPS results, and browser evidence under `docs/releases/`. Source push alone is not live publication. Keep the exact generated build until readback is complete, then retain durable evidence before cleaning task-owned temporary files.
 
-## Future Flutter app
+## Flutter bundle
 
-The website and future single app share the domain, with Flutter intended under `/app/`. Hugo currently owns that path with a holding page. A separately authorized app release must replace or exclude the holding output, mount actual Flutter assets with the correct base path, and verify routing and service-worker scope.
+Both the release build and the deployment require a complete Flutter bundle, since deploying a site-only build would overwrite the live app route. A local `npm run build` without a staged bundle still renders the holding page. The mounted Flutter app uses its `/app/` base path and fragment routing. The public website continues to use its authored 404 for unknown paths.
 
-Website deployment creates no app build, question bank, exam ID, account collection, payment integration, or Analytics property. The initial public offering remains planned.
+App builds and practice bank releases have their own authorization. The preview sends learners to the exam overviews and checklist while the banks are in development.

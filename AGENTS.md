@@ -8,7 +8,7 @@ This repository owns the PathToScrubs.com public website. Read [Architecture](do
 - Distinguish official exam facts, institution-specific requirements, and this product's actual availability. Link provider sources for factual exam claims and recheck current version/availability before substantive changes or launch. Store any downloaded official documents complete in `docs/sources/<exam>/official/`; do not create shortened substitutes.
 - Publish counts, supported modules, question formats, prices, launch dates, testimonials, and app capabilities only when supported by actual reviewed delivery. Planned offerings remain visibly planned. Schools own their admissions policies; one school's scores or deadlines are not universal exam rules.
 - The `teas`, `hesi`, and `nex` values are template keys, not canonical exam IDs. Website work starts no Growth loop, paid generation, QBank publication, or catalog admission. Those require a separately scoped task and the applicable shared workflow.
-- `/app/` currently contains a holding page. Do not imply that a Flutter app exists or add a fake app handoff. Native/web application builds and uploads remain separately authorized work.
+- `/app/` serves the Flutter preview when a release bundle is staged. Local website-only builds use the holding page. Follow [Deployment](docs/DEPLOYMENT.md) to keep the reviewed bundle mounted in site releases. Native/web application builds and uploads remain separately authorized work.
 
 ## Implementation and validation
 

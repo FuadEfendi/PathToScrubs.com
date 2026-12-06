@@ -40,7 +40,7 @@ function collectHtml(text, route) {
   for (const match of text.matchAll(/<(?:script|link|img|a)\b[^>]*>/gi)) {
     const tag = match[0], a = attributes(tag);
     if (/^<script/i.test(tag) && a.src) asset(a.src, route);
-    if (/^<link/i.test(tag) && /^(?:stylesheet|icon)$/.test(a.rel) && a.href) asset(a.href, route);
+    if (/^<link/i.test(tag) && /^(?:stylesheet|icon|apple-touch-icon|manifest)$/.test(a.rel) && a.href) asset(a.href, route);
     if (/^<img/i.test(tag) && a.src) asset(a.src, route);
     if (/^<a/i.test(tag) && /question-diagram-[a-f0-9]{64}\.svg(?:[?#]|$)/.test(a.href ?? '')) asset(a.href, route);
   }
@@ -68,7 +68,10 @@ function mimeFor(route) {
   const ext = path.extname(new URL(route, base).pathname);
   return { '.css': ['text/css'], '.js': ['text/javascript', 'application/javascript'], '.svg': ['image/svg+xml'],
     '.woff2': ['font/woff2'], '.woff': ['font/woff', 'application/font-woff'], '.ttf': ['font/ttf', 'application/x-font-ttf'],
-    '.xml': ['application/xml', 'text/xml'], '.txt': ['text/plain'], '.png': ['image/png'] }[ext] ?? ['text/html'];
+    '.xml': ['application/xml', 'text/xml'], '.txt': ['text/plain'], '.png': ['image/png'],
+    '.json': ['application/json', 'application/manifest+json'], '.webmanifest': ['application/manifest+json', 'application/json'],
+    '.ico': ['image/x-icon', 'image/vnd.microsoft.icon'], '.webp': ['image/webp'], '.jpg': ['image/jpeg'],
+    '.jpeg': ['image/jpeg'] }[ext] ?? ['text/html'];
 }
 async function compare(route, { expectedStatus = 200, source = route } = {}) {
   const authored = await fileFor(source), { response, bytes } = await request(route, expectedStatus);
@@ -79,24 +82,31 @@ async function compare(route, { expectedStatus = 200, source = route } = {}) {
   return { path: route, httpStatus: response.status, mime, sha256: actualHash, bytes: bytes.length, text: bytes.toString('utf8') };
 }
 try {
+  const appPreview = (await fileFor('/app/')).toString('utf8').includes('<base href="/app/">');
+  if (appPreview) for (const route of ['/app/flutter_bootstrap.js', '/app/main.dart.js']) asset(route, '/app/');
   const pages = ['/', '/exams/', '/exams/ati-teas-7/', '/exams/hesi-a2/', '/exams/nln-nex/', '/getting-started/', '/about/', '/privacy/', '/app/'];
   await Promise.all(pages.map((route) => check(`Page ${route}`, async () => {
     const authored = (await fileFor(route)).toString('utf8'); collectHtml(authored, route);
     const result = await compare(route), { text, ...summary } = result;
     const canonical = [...text.matchAll(/<link\b[^>]*>/gi)].map((match) => attributes(match[0])).find((a) => a.rel === 'canonical');
-    assert.equal(canonical?.href, new URL(route, base).href, `${route}: incorrect canonical URL`);
-    assert(!/\bdata-flutter-handoff\b/.test(text), 'No active Flutter handoff exists in this initial website.');
+    if (!appPreview || route !== '/app/' || canonical) {
+      assert.equal(canonical?.href, new URL(route, base).href, `${route}: incorrect canonical URL`);
+    }
+    assert(!/\bdata-flutter-handoff\b/.test(text), 'Exam-specific links require a published bank.');
+    if (route === '/') {
+      assert(text.includes(appPreview ? 'App preview' : 'Practice app status'), 'Expected app link is missing.');
+    }
     if (route === '/getting-started/') {
       assert(/data-checklist(?:\s|>|=)/.test(text), 'Expected school-requirements checklist is missing.');
       assert(/75.*minutes/.test(plainText(text)), 'Expected worked conversion is missing.');
     }
-    if (route === '/app/') {
+    if (route === '/app/' && !appPreview) {
       const copy = plainText(text);
       assert(/practice app and question banks aren['’]t available yet/i.test(copy), 'The app holding page must state that practice is unavailable.');
       assert(/nothing to purchase today/i.test(copy), 'The app holding page must preserve its no-purchase message.');
       assert(!/<form\b/i.test(text), 'The holding page must not collect account or payment details.');
     }
-    return { ...summary, canonical: canonical.href };
+    return { ...summary, canonical: canonical?.href ?? null };
   })));
   await Promise.all(['/robots.txt', '/sitemap.xml'].map((route) => check(`Discovery ${route}`, async () => {
     const { text, ...summary } = await compare(route); return summary;
