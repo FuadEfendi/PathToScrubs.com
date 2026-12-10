@@ -1,0 +1,74 @@
+{
+  "checkedAtUtc": "2026-12-10T16:06:01.718667+00:00",
+  "status": "PASS",
+  "consumer": "layouts/partials/components/public_question_diagram.html",
+  "consumerSha256": "920bff3b35c1e100442e9599ff699960fdb2da50b8c8c60cf50c2d90ebf52e21",
+  "results": [
+    {
+      "case": "local_path_glyphs_repeated",
+      "exitCode": 0,
+      "expectedBuildPass": true,
+      "status": "PASS",
+      "sameSvgEmbeddedTwice": true,
+      "resolvedRefsPerEmbed": [
+        14,
+        14
+      ],
+      "noCrossInstanceIdCollision": true
+    },
+    {
+      "case": "external_reference",
+      "exitCode": 1,
+      "expectedBuildPass": false,
+      "status": "PASS",
+      "diagnostic": [
+        "ERROR Scientific glyph references must belong to use elements on /qa-svg-contract/",
+        "ERROR Scientific use requires one local glyph reference on /qa-svg-contract/"
+      ]
+    },
+    {
+      "case": "missing_reference",
+      "exitCode": 1,
+      "expectedBuildPass": false,
+      "status": "PASS",
+      "diagnostic": [
+        "ERROR Missing local scientific glyph missingGlyph on /qa-svg-contract/",
+        "ERROR error building site: logged 1 error(s)"
+      ]
+    },
+    {
+      "case": "nonpath_reference",
+      "exitCode": 1,
+      "expectedBuildPass": false,
+      "status": "PASS",
+      "diagnostic": [
+        "ERROR Missing local scientific glyph notAPath on /qa-svg-contract/",
+        "ERROR error building site: logged 1 error(s)"
+      ]
+    },
+    {
+      "case": "wrong_contract",
+      "exitCode": 1,
+      "expectedBuildPass": false,
+      "status": "PASS",
+      "diagnostic": [
+        "ERROR Unsupported public question SVG on /qa-svg-contract/",
+        "ERROR error building site: logged 1 error(s)"
+      ]
+    },
+    {
+      "case": "script",
+      "exitCode": 1,
+      "expectedBuildPass": false,
+      "status": "PASS",
+      "diagnostic": [
+        "ERROR Unsupported public question SVG on /qa-svg-contract/",
+        "ERROR error building site: logged 1 error(s)"
+      ]
+    }
+  ],
+  "canonicalSvgBytesUnchanged": true,
+  "testsOnlyInOwnedBuildCopy": true,
+  "finalProductionRebuildExitCode": 0,
+  "originalFailure": "Old consumer blanket-rejected local use/href glyph references from both accepted scientific SVGs."
+}

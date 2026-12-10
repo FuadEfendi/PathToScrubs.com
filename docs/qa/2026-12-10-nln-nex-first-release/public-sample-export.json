@@ -1,0 +1,370 @@
+{
+  "checkedAtUtc": "2026-12-10T15:59:21.746Z",
+  "examId": "nln-nex",
+  "selectionOwner": "Primary Codex session542cbc02-d728-4717-867d-76518cc69b34",
+  "mechanicalOnly": true,
+  "count": 10,
+  "sourceSha256": "7d40d8b7829eae2c5b23d7792d65564f33b98f42f079949d11442b3c0635a03d",
+  "publishedEducationalFieldsMatch": true,
+  "topicMix": {
+    "Verbal": 3,
+    "Mathematics": 3,
+    "Science": 4
+  },
+  "diagramCount": 2,
+  "assets": [
+    {
+      "questionId": "nln_nln-nex_t2_s2_lo22_APPLY-MCQ-P",
+      "sourceId": "visual_fd49a009d5e49aed1ce7efe4",
+      "file": "diagrams/question-diagram-d8d365d728b029ce86be604a63692786c904fd98067f084d986c4dcb31e28d9b.svg",
+      "sha256": "d8d365d728b029ce86be604a63692786c904fd98067f084d986c4dcb31e28d9b",
+      "bytes": 11364
+    },
+    {
+      "questionId": "nln_nln-nex_t3_s2_lo22_APPLY-MCQ-P",
+      "sourceId": "visual_084594e32fb01d3439385bf5",
+      "file": "diagrams/question-diagram-14b7607b8505949678d7f13dd3035aebcf3579b8cda13b1740b94abbf602805a.svg",
+      "sha256": "14b7607b8505949678d7f13dd3035aebcf3579b8cda13b1740b94abbf602805a",
+      "bytes": 17481
+    }
+  ],
+  "manifest": "docs/public-samples/nln-nex-initial-20261210.json",
+  "manifestSha256": "1244e348e6a4f0dddc4efd9b2d6e31fcd519f705b49460f45efeafdc4b57fc6e",
+  "samplePage": "content/exams/nln-nex/free-practice-exam/index.md",
+  "samplePageSha256": "fbd6ab09fe89834bb83a0c541f798ef9e7d2cd0d5f489125b4c7e4dca8d8d0af",
+  "exportSha256": "8774141640f1796dcd9c86133e448c859abebf93e472b783edc13bb782d02af7",
+  "completeChoiceObjectsShuffledOnlyForRendering": true,
+  "canonicalArrayUnchanged": true,
+  "displayed": [
+    {
+      "number": 1,
+      "questionId": "nln_nln-nex_t1_s1_lo4_APPLY-MCQ-P",
+      "sourceHash": "bdda107332ed338a57185708f9bbc5f0e00527eeeed7925f38d3896a17e0af03",
+      "key": "C",
+      "answers": [
+        {
+          "label": "A",
+          "text": "No less than 30 meters",
+          "isCorrect": false,
+          "explanation": "This reading treats 30 meters as a lower limit, even though the plan allows a gap of 29 meters."
+        },
+        {
+          "label": "B",
+          "text": "No more than 30 meters",
+          "isCorrect": false,
+          "explanation": "This reading treats 30 meters as an upper limit, even though the plan allows a gap of 31 meters."
+        },
+        {
+          "label": "C",
+          "text": "About 30 meters",
+          "isCorrect": true,
+          "explanation": "The plan allows gaps slightly below and slightly above 30 meters."
+        },
+        {
+          "label": "D",
+          "text": "Exactly 30 meters",
+          "isCorrect": false,
+          "explanation": "An exact distance of 30 meters would rule out both of the other gaps the plan allows."
+        }
+      ],
+      "canonicalAnswerOrderPreserved": true
+    },
+    {
+      "number": 2,
+      "questionId": "nln_nln-nex_t1_s3_lo9_APPLY-MCQ-P",
+      "sourceHash": "3f83343332ec9c9663fc0279321b141e30dfeab999c0a0181585b7d1b1c4365f",
+      "key": "D",
+      "answers": [
+        {
+          "label": "A",
+          "text": "Taking readings at matching times can keep timing differences from skewing a comparison.",
+          "isCorrect": false,
+          "explanation": "The volunteers measured both courtyards at matching times throughout, so the new finding did not result from bringing the two schedules into sync."
+        },
+        {
+          "label": "B",
+          "text": "Taking readings on more days can reveal a difference that a shorter survey misses.",
+          "isCorrect": false,
+          "explanation": "The afternoon readings came from days already included in the survey, so the volunteers did not need to extend the survey to see the difference."
+        },
+        {
+          "label": "C",
+          "text": "Taking readings directly from surfaces can reveal differences that air temperature readings miss.",
+          "isCorrect": false,
+          "explanation": "The volunteers measured surface temperature throughout, so the example does not show what a comparison of air temperatures would have missed."
+        },
+        {
+          "label": "D",
+          "text": "Taking readings at different hours can reveal differences missed at a single daily reading time.",
+          "isCorrect": true,
+          "explanation": "The 8 a.m. readings showed little difference between the courtyards, while the added 2 p.m. readings revealed a consistent contrast."
+        }
+      ],
+      "canonicalAnswerOrderPreserved": true
+    },
+    {
+      "number": 3,
+      "questionId": "nln_nln-nex_t1_s5_lo1_APPLY-MCQ-P",
+      "sourceHash": "20b4fa6cb2738fc0de0272c6e20876d98196745eece98ef3f50c150781c0e123",
+      "key": "D",
+      "answers": [
+        {
+          "label": "A",
+          "text": "More of the birds in the north cove were gathering closer to the deck.",
+          "isCorrect": false,
+          "explanation": "The hillside team still saw the largest groups along the bank opposite the deck, so its notes do not indicate a shift toward the deck."
+        },
+        {
+          "label": "B",
+          "text": "More birds were using the pond, with the increase concentrated in the north cove.",
+          "isCorrect": false,
+          "explanation": "The hillside team could see both coves throughout the study and did not record an increase in either one."
+        },
+        {
+          "label": "C",
+          "text": "More of the pond's birds were using the north cove instead of the south cove.",
+          "isCorrect": false,
+          "explanation": "A shift between coves would tend to raise counts in one cove and lower them in the other, but the hillside counts stayed about the same in both."
+        },
+        {
+          "label": "D",
+          "text": "More of the birds using the north cove were visible from the deck.",
+          "isCorrect": true,
+          "explanation": "The deck team's count rose after reeds were cut along its line of sight, while the hillside team saw no comparable increase from its already clear viewpoint."
+        }
+      ],
+      "canonicalAnswerOrderPreserved": true
+    },
+    {
+      "number": 4,
+      "questionId": "nln_nln-nex_t2_s1_lo15_APPLY-MCQ-P",
+      "sourceHash": "575466aaca5ec81734a45bb39bdf5b4f82286a85f5134e269d85f4e668a7eeac",
+      "key": "B",
+      "answers": [
+        {
+          "label": "A",
+          "text": "3.645 m",
+          "isCorrect": false,
+          "explanation": "This result comes from subtracting 1.375 from 5.020, which puts the 2 in the hundredths place instead of the tenths place."
+        },
+        {
+          "label": "B",
+          "text": "3.825 m",
+          "isCorrect": true,
+          "explanation": "Writing 5.2 as 5.200 preserves its value and aligns the decimal places, so subtracting 1.375 leaves 3.825 m."
+        },
+        {
+          "label": "C",
+          "text": "4.175 m",
+          "isCorrect": false,
+          "explanation": "Taking the larger digit minus the smaller digit in each column gives this result, but it skips the regrouping required for subtraction."
+        },
+        {
+          "label": "D",
+          "text": "3.830 m",
+          "isCorrect": false,
+          "explanation": "This result comes from subtracting 1.370 m instead of 1.375 m, leaving out 5 thousandths of a meter from the cut length."
+        }
+      ],
+      "canonicalAnswerOrderPreserved": true
+    },
+    {
+      "number": 5,
+      "questionId": "nln_nln-nex_t2_s2_lo22_APPLY-MCQ-P",
+      "sourceHash": "ca31224d7feab3e3e10f855b95bb145bf9826f04a31becec4ebca872bd65c874",
+      "key": "B",
+      "answers": [
+        {
+          "label": "A",
+          "text": "88 m²",
+          "isCorrect": false,
+          "explanation": "This includes the 6 m extension in the base, but the triangle's base is AB alone."
+        },
+        {
+          "label": "B",
+          "text": "64 m²",
+          "isCorrect": true,
+          "explanation": "Half the product of the 16 m base and the 8 m perpendicular height is 64 m²."
+        },
+        {
+          "label": "C",
+          "text": "80 m²",
+          "isCorrect": false,
+          "explanation": "This uses the 10 m sloping side as the height, even though it is not perpendicular to the base."
+        },
+        {
+          "label": "D",
+          "text": "128 m²",
+          "isCorrect": false,
+          "explanation": "This multiplies the base by the perpendicular height without taking half for the triangle."
+        }
+      ],
+      "canonicalAnswerOrderPreserved": true
+    },
+    {
+      "number": 6,
+      "questionId": "nln_nln-nex_t2_s4_lo14_APPLY-MCQ-P",
+      "sourceHash": "b47daf75bd6854be3bd41eeecb8dd8f372c3cb81c125f5f66279a742f6c1fcb1",
+      "key": "A",
+      "answers": [
+        {
+          "label": "A",
+          "text": "From September 1 through 14, 30% of equipment loans to students were for laptops.",
+          "isCorrect": true,
+          "explanation": "The table shows 48 laptop loans out of 160 equipment loans during the two weeks, which is 30%."
+        },
+        {
+          "label": "B",
+          "text": "Over the full month of September, 30% of equipment loans to students were for laptops.",
+          "isCorrect": false,
+          "explanation": "The table ends on September 14, so the observed percentage cannot be extended to the full month."
+        },
+        {
+          "label": "C",
+          "text": "From September 1 through 14, 30% of students who borrowed equipment checked out a laptop.",
+          "isCorrect": false,
+          "explanation": "The table counts loans rather than individual borrowers, so it does not show what percentage of borrowers checked out a laptop."
+        },
+        {
+          "label": "D",
+          "text": "From September 1 through 14, 35% of equipment loans to students were for laptops.",
+          "isCorrect": false,
+          "explanation": "The 35% figure gives both weeks equal weight, even though the second week had three times as many loans as the first."
+        }
+      ],
+      "canonicalAnswerOrderPreserved": true
+    },
+    {
+      "number": 7,
+      "questionId": "nln_nln-nex_t3_s1_lo7_APPLY-MCQ-P",
+      "sourceHash": "f958c9a59e9991b01f3d902f4cb621d9e650686c668270040f4c9969c856fac7",
+      "key": "D",
+      "answers": [
+        {
+          "label": "A",
+          "text": "Transport through carrier R is passive, and transport through carrier S is passive.",
+          "isCorrect": false,
+          "explanation": "Carrier S moves the solute from lower to higher concentration, and that net inward movement stops when ATP is omitted."
+        },
+        {
+          "label": "B",
+          "text": "Transport through carrier R is active, and transport through carrier S is active.",
+          "isCorrect": false,
+          "explanation": "Carrier R moves the solute from higher to lower concentration even without ATP, so its use of a carrier does not make the movement active."
+        },
+        {
+          "label": "C",
+          "text": "Transport through carrier R is active, and transport through carrier S is passive.",
+          "isCorrect": false,
+          "explanation": "Inward movement is down the concentration gradient with carrier R and against it with carrier S, not the reverse."
+        },
+        {
+          "label": "D",
+          "text": "Transport through carrier R is passive, and transport through carrier S is active.",
+          "isCorrect": true,
+          "explanation": "Carrier R moves the solute down its gradient without requiring ATP, while carrier S requires ATP to move the solute against its gradient."
+        }
+      ],
+      "canonicalAnswerOrderPreserved": true
+    },
+    {
+      "number": 8,
+      "questionId": "nln_nln-nex_t3_s2_lo22_APPLY-MCQ-P",
+      "sourceHash": "202c9c941c57c42760e3831b99a47af1b5013dea7a3330e0b2d3b66e8be7c40e",
+      "key": "C",
+      "answers": [
+        {
+          "label": "A",
+          "text": "Cornea → lens → pupil → retina",
+          "isCorrect": false,
+          "explanation": "The lens lies behind the iris, so incoming light passes through the pupil before reaching the lens."
+        },
+        {
+          "label": "B",
+          "text": "Cornea → pupil → lens → optic nerve",
+          "isCorrect": false,
+          "explanation": "The optic nerve carries signals from the retina to the brain; it is not the structure that detects light."
+        },
+        {
+          "label": "C",
+          "text": "Cornea → pupil → lens → retina",
+          "isCorrect": true,
+          "explanation": "The central opening is the pupil, which light passes through before the lens focuses it onto the light-sensitive retina."
+        },
+        {
+          "label": "D",
+          "text": "Cornea → iris tissue → lens → retina",
+          "isCorrect": false,
+          "explanation": "Light entering at the center passes through the opening in the iris, not through the iris tissue around it."
+        }
+      ],
+      "canonicalAnswerOrderPreserved": true
+    },
+    {
+      "number": 9,
+      "questionId": "nln_nln-nex_t3_s3_lo5_APPLY-MCQ-P",
+      "sourceHash": "7a8f53096dcf675d395d02429ffbbcedb98d78042f8a5da4e5e0e420d98582c1",
+      "key": "A",
+      "answers": [
+        {
+          "label": "A",
+          "text": "The anterior pituitary releases less TSH, and the thyroid releases less thyroid hormone.",
+          "isCorrect": true,
+          "explanation": "The added thyroid hormone suppresses TSH release, so the thyroid receives less stimulation and releases less thyroid hormone."
+        },
+        {
+          "label": "B",
+          "text": "The anterior pituitary releases less TSH, and the thyroid releases more thyroid hormone.",
+          "isCorrect": false,
+          "explanation": "TSH release falls, but that leaves the thyroid with less stimulation, so the thyroid releases less hormone even though its circulating level was raised."
+        },
+        {
+          "label": "C",
+          "text": "The anterior pituitary releases more TSH, and the thyroid releases more thyroid hormone.",
+          "isCorrect": false,
+          "explanation": "Higher circulating thyroid hormone acts on anterior pituitary receptors to reduce TSH release, so it does not trigger an increase in both secretions."
+        },
+        {
+          "label": "D",
+          "text": "The anterior pituitary releases more TSH, and the thyroid releases less thyroid hormone.",
+          "isCorrect": false,
+          "explanation": "An increase in TSH would stimulate the thyroid to release more hormone, not less."
+        }
+      ],
+      "canonicalAnswerOrderPreserved": true
+    },
+    {
+      "number": 10,
+      "questionId": "nln_nln-nex_t3_s5_lo14_APPLY-MCQ-P",
+      "sourceHash": "1ff7b17a7e3f40597c4ef38f102bc31fd14ca1c97ae2afc80b02c5515920f490",
+      "key": "A",
+      "answers": [
+        {
+          "label": "A",
+          "text": "Call 911 to request emergency medical help.",
+          "isCorrect": true,
+          "explanation": "The participant appears confused about where they are after being in the heat, which triggers an immediate 911 call."
+        },
+        {
+          "label": "B",
+          "text": "Arrange a ride to the nearest emergency department.",
+          "isCorrect": false,
+          "explanation": "The card directs volunteers to call 911 when confusion occurs, rather than arranging a ride themselves."
+        },
+        {
+          "label": "C",
+          "text": "Check whether the participant's answers improve during cooling.",
+          "isCorrect": false,
+          "explanation": "Once the participant shows confusion, the card calls for immediate help rather than waiting to see whether cooling improves their answers."
+        },
+        {
+          "label": "D",
+          "text": "Bring water for the participant to drink in small sips.",
+          "isCorrect": false,
+          "explanation": "The card recommends sips for someone who is thinking clearly; the participant's repeated question shows confusion."
+        }
+      ],
+      "canonicalAnswerOrderPreserved": true
+    }
+  ]
+}

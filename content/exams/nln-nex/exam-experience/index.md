@@ -3,7 +3,7 @@ title: NLN NEX Exam Experience
 description: Prepare for NLN NEX's three subject timers, single-answer format and score-report limits, while keeping your program's appointment and admissions policies separate.
 exam_id: nln-nex
 weight: 60
-draft: true
+draft: false
 ---
 
 ## Rehearse three subject tests
@@ -49,6 +49,6 @@ For example, Carroll Community College's November 2026 nursing briefing identifi
 
 ## What is available here
 
-Dedicated Path to Scrubs NEX practice is being prepared. The resources here explain academic study methods and help you identify the official requirements to confirm. Use NLN's current instructions for your appointment and your program's requirements for admissions decisions.
+The [NEX practice bank](/app/#/quiz-setup/nln-nex) contains 300 original single-answer questions across Verbal, Mathematics and Science. Try the [ten sample questions](../free-practice-exam/) to see their answers and explanations. These study resources and short practice sets remain separate from an official NEX administration. Use NLN's current instructions for your appointment and your program's requirements for admissions decisions.
 
 [Build your study plan](../study-plan/) · [Find official resources](../official-resources/) · [Return to the NEX overview](../)

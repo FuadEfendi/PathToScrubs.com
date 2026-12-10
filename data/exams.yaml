@@ -26,11 +26,11 @@
   title: NLN NEX
   full_name: NLN Nursing Entrance Exam
   url: /exams/nln-nex/
-  status: Planned later
-  practice_available: false
+  status: Practice available
+  practice_available: true
   short: A distinct exam deserves its own preparation.
   description: A separate route covering verbal skills, mathematics, and science for programs that require NEX.
   subjects: [Verbal, Mathematics, Science]
-  focus: Practice built to the NEX blueprint
+  focus: 300 single-answer questions across three subjects
   guidance: Check your program's current admissions cycle and confirm it requires NEX.
   official: https://www.nln.org/docs/default-source/assessment-services/nex_technical-brief_2025_v2-final.pdf

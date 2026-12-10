@@ -3,7 +3,7 @@ title: NLN NEX Study Plan
 description: Build an NLN NEX study plan from specific errors in word analysis, passage evidence, quantitative setup and science figures, then test each correction on fresh work.
 exam_id: nln-nex
 weight: 30
-draft: true
+draft: false
 math: true
 ---
 
@@ -11,7 +11,7 @@ math: true
 
 Record the exam named by your nursing program for your particular intake. Add the accepted testing route, score rules, deadline, score-validity period and attempt policy, with an official link beside each entry. Use the [school requirements checklist](/getting-started/) to keep the instructions together.
 
-NEX has Verbal, Mathematics and Science subject tests, each with its own 60-minute limit. That structure should guide later rehearsal, but an initial study session is more useful when it reveals a particular skill to improve. Dedicated Path to Scrubs NEX practice is still being prepared; this plan does not imply that a bank or official-length simulator is available here.
+NEX has Verbal, Mathematics and Science subject tests, each with its own 60-minute limit. That structure should guide later rehearsal, but an initial study session is more useful when it reveals a particular skill to improve. Use [NEX practice](/app/#/quiz-setup/nln-nex) or the [ten bank-derived sample questions](../free-practice-exam/) to identify a missed skill. A short practice set remains separate from a complete official subject test.
 
 ## Diagnose an error you can act on
 

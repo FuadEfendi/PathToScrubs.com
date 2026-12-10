@@ -1,6 +1,6 @@
 ---
 title: NLN Nursing Entrance Exam (NEX)
-description: Understand the National League for Nursing's Nursing Entrance Exam (NEX), its Verbal, Mathematics and Science tests, and the program requirements to confirm before preparing. Dedicated Path to Scrubs practice is being prepared; no NEX question bank is available yet.
+description: Prepare for the National League for Nursing's Nursing Entrance Exam (NEX) with 300 original single-answer questions across Verbal, Mathematics and Science, worked explanations, ten free sample questions and printable review resources.
 layout: exam
 exam_id: nln-nex
 exam_key: nex
@@ -28,10 +28,20 @@ Confirm that your program requires NEX, including its testing location rules, ap
 
 For example, Carroll Community College's November 2026 briefing names NEX for its 2027 nursing admissions. Its specific deadline, score threshold, and on-campus testing requirement belong to Carroll's process. [See the college's briefing, page 4](https://www.carrollcc.edu/wp-content/uploads/STUDENT_Carroll-Community-College-Nursing-Program-Information-Session_Nov-2026.pdf#page=4).
 
-## What we're planning
+## Practice across the three subjects
 
-NEX is our third planned entrance-exam offering, following ATI TEAS 7 and HESI A2. We intend to build practice around the NEX blueprint, with explanations that make the reasoning visible across all three subjects.
+The NEX bank has **300 original four-option, single-answer questions** with worked explanations across Verbal, Mathematics and Science.
 
-**No NEX question bank is available here yet.** We have not announced a launch date or question count. This overview helps you understand the exam while our preparation product is being developed.
+| Practice subject | Questions |
+| --- | ---: |
+| Verbal | 103 |
+| Mathematics | 83 |
+| Science | 114 |
+
+[Open NEX in the practice app](/app/#/quiz-setup/nln-nex) or try the [ten sample questions with answers and explanations](free-practice-exam/) on this website. One free practice session includes up to ten questions. Choose a subject and use the explanation for a missed skill to plan your next exercise.
+
+These are academic practice questions, not an official NEX administration or a prediction of your admissions score. A short set does not reproduce a complete official subject test.
+
+Use the [Cheat Sheet](cheat-sheet/) for worked examples, the full 39-page PDF and six printable reference sheets. The [study plan](study-plan/) turns errors into a next exercise. ATI TEAS 7 and HESI A2 have their own reviewed banks. One web purchase covers every published exam bank, including new exams added during your active access. [See the 90-day access terms](/terms/).
 
 Use the [school requirements checklist](/getting-started/) to collect the details you need before registering.

@@ -1,0 +1,73 @@
+{
+  "checkedAtUtc": "2026-12-10T16:13:54.506669+00:00",
+  "status": "LOCAL_RELEASE_QA_PASS",
+  "examId": "nln-nex",
+  "phaseContext": 1,
+  "primaryBankPublished": 300,
+  "websiteSample": 10,
+  "figures": 2,
+  "existingTitlesPreserved": true,
+  "academicCoreUnchanged": true,
+  "fullPdf": {
+    "pages": 39,
+    "bytes": 1521158,
+    "sha256": "e07a2846a035b8fd7b63a8eb3895e9f58256f71ca2faca980446960dcb60bf4c",
+    "changedPage1PrimaryAccepted": true,
+    "pages2Through39PixelIdenticalAcceptedReuse": true
+  },
+  "compactPdf": {
+    "pages": 6,
+    "sha256": "9715d2504ebd8586eec456036475a1a5c0799afa017fd0c3f8bf6d5ac0a4687f",
+    "allSixSvgHashesUnchanged": true
+  },
+  "sourceBuild": {
+    "command": "npm run build -- --require-app",
+    "workingDirectory": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/nln-nex-phase1-delivery-20261210/nln-site-delivery-20261210-a218d554/build-source",
+    "exitCode": 0,
+    "pages": 33,
+    "applicationBuildPerformed": false,
+    "ownerAppFilesUnchanged": 97,
+    "currentOwnerLiveVersion": "0.1.0(24)",
+    "appEntryBootstrapMainJsVersionExactLivePreflight": "app-bundle-live-preflight.json"
+  },
+  "browser": {
+    "cases": 20,
+    "all7RoutesDesktopAndPhone": true,
+    "all40RationalesAndTenExpectedKeys": true,
+    "noGlobalOverflow": true,
+    "enlargedWidths": [
+      320,
+      390
+    ],
+    "articleMathExpressions": 221,
+    "ownedDownloadsExactBytesAndMime": 15,
+    "scientificCanvas": "Accepted white background and paints retained under light/dark theme settings.",
+    "eyeScroller": "Explicit320normal and390at200%keyboard/rightleft endpoints/raw-fullsize popup PASS; diagram-scroll-review.json.",
+    "normalChrome": "Owned tab2094045966 mouse+keyboard disclosure and geometry-label visual review PASS; closed and freshly verified absent.",
+    "automatedBrowsersClosed": true
+  },
+  "fixtures": "Scientific local glyph references/repeated embeds PASS; external/missing/non-path/wrong-contract/script negative fixtures rejected. See scientific-consumer-fixtures.json.",
+  "releaseValidation": "resource-release-validation.json",
+  "sourcePublicationStatus": "Prepared and approved locally; source commit/push/website-only deployment authorized next. No website release claimed yet.",
+  "resources": {
+    "ownedServer": "Session63404 exited0 after Ctrl-C; port57199 freshly checked closed.",
+    "workspace": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/nln-nex-phase1-delivery-20261210/nln-site-delivery-20261210-a218d554",
+    "retainedUntilCommittedCheckpoint": true,
+    "normalBrowserTabsClosed": 1,
+    "automatedBrowsersClosed": true,
+    "serverClosedVerified": true
+  },
+  "questionSubmission": {
+    "performedByChild": false,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  },
+  "parentQuestionPublication": {
+    "phase": 1,
+    "questions": 300,
+    "additions": 300,
+    "replacements": 0,
+    "deletions": 0
+  }
+}

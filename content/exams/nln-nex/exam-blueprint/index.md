@@ -3,7 +3,7 @@ title: NLN NEX Exam Blueprint
 description: Map NLN NEX Verbal, Mathematics and Science content to the official scored blueprint, subject timing and the academic tasks to practise.
 exam_id: nln-nex
 weight: 20
-draft: true
+draft: false
 ---
 
 ## Start with the three subject tests
@@ -17,7 +17,7 @@ The National League for Nursing's January 2026 technical guide describes NEX as 
 | Science | 55 | 5 | 60 | 60 minutes |
 | All three subjects | 145 | 18 | 163 | Three 60-minute limits |
 
-Use scored counts to understand content emphasis. Use total counts when thinking about the amount of work in a complete subject test. Neither number is the size of a Path to Scrubs practice bank. Our NEX bank is still being prepared.
+Use scored counts to understand content emphasis. Use total counts when thinking about the amount of work in a complete subject test. Neither number is the size of a Path to Scrubs practice bank. The [NEX practice bank](../) contains 300 original single-answer questions across the three subjects; its short practice sets are separate from the official subject tests.
 
 [NLN technical guide, January 2026](https://www.nln.org/docs/default-source/assessment-services/nex_technical-brief_2025_v2-final.pdf)
 

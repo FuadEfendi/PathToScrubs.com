@@ -1,0 +1,160 @@
+{
+  "checkedAtUtc": "2026-12-10T16:08:16.794937+00:00",
+  "application": "Scrubs",
+  "owner": "nln-site-delivery-20261210-a218d554",
+  "resourceReview": {
+    "examId": "nln-nex",
+    "workflow": "Growth",
+    "visit": "83a760f8-45cb-42a4-a8b2-f6c05a379a80",
+    "phase": 1,
+    "route": "/exams/nln-nex/",
+    "stage": "release",
+    "roles": {
+      "hub": {
+        "disposition": "updated",
+        "source": "content/exams/nln-nex/_index.md",
+        "sha256": "50b54b3a6d70ff1cc9ca365b50b72f40cfb327b37924bf82bdc9289159f1841f",
+        "title": "NLN Nursing Entrance Exam (NEX)",
+        "draft": false,
+        "finding": "Exact existing title and exam_id preserved. Current source links the verified300-question NEX bank and separate ten-question sample, lists actual Verbal103/Mathematics83/Science114 inventory, and qualifies official counts/timing and Carroll admissions conditions. Production hub navigation includes all six available leaves. Source and actual bank publication are verified; website live publication remains separately evidenced."
+      },
+      "exam-blueprint": {
+        "disposition": "updated",
+        "source": "content/exams/nln-nex/exam-blueprint/index.md",
+        "sha256": "26e781b6cfe062bc3fe97e251193265391b78d968ee1342a3ff08d8e1d7f3df3",
+        "title": "NLN NEX Exam Blueprint",
+        "draft": false,
+        "finding": "Publish the reviewed blueprint with its existing title and academic tables intact. Official scored/pilot workloads and separate60minute limits remain distinct from actual practice inventory. The availability sentence now links the300question bank while explaining that short practice sets are separate from official subject tests. Root current-official check reports no material scope change; no QBank semantic review was performed by this helper."
+      },
+      "study-plan": {
+        "disposition": "updated",
+        "source": "content/exams/nln-nex/study-plan/index.md",
+        "sha256": "ef9df83ec1618a6f7da29b123ab604df88cc5cde4e5a59a716d0e13964333c46",
+        "title": "NLN NEX Study Plan",
+        "draft": false,
+        "finding": "Publish the existing six-error diagnostic plan and four original methods: inter-/intra-word analysis, planned-versus-measured library evidence,375mL/2.5scale/15g setup and equal20second gas comparison. A correction is followed by a fresh check and then mixed/timed work. Only availability/entry links and draft state changed; original demonstrations remain distinct from the bank-derived sample."
+      },
+      "official-resources": {
+        "disposition": "updated",
+        "source": "content/exams/nln-nex/official-resources/index.md",
+        "sha256": "89168ac2849667d09a2b063a98cb23b427b85ad47ef7bd209b1504742a9e81bb",
+        "title": "NLN NEX Official Resources",
+        "draft": false,
+        "finding": "Publish the existing separate source/decision page: technical guide, issuer Student Resources/FAQ, allowed materials, virtual route and student account each answer a distinct learner task. Carroll remains a named school/intake example and the school checklist remains linked. Existing academic/source content and honest December6 page-check date are unchanged; the separate December10 official recheck is linked in this receipt."
+      },
+      "exam-experience": {
+        "disposition": "updated",
+        "source": "content/exams/nln-nex/exam-experience/index.md",
+        "sha256": "95222fa19dbf70307eb5cd8fccc99de5a920c6aff5f868256e60de14c91dbadc",
+        "title": "NLN NEX Exam Experience",
+        "draft": false,
+        "finding": "Publish the reviewed separate experience page because subject clocks, permitted materials, virtual-versus-school acceptance and report measures change rehearsal decisions. Keep percent correct, subject percentile, composite and composite percentile distinct and retain school-owned admissions conditions. Only final availability/short-practice handoff and draft state changed; the verified300question bank and ten-question sample are now linked."
+      },
+      "cheat-sheet": {
+        "disposition": "updated",
+        "source": "content/exams/nln-nex/cheat-sheet/index.md",
+        "sha256": "a049f95e7e974ff6ecb35f7cdbde377b07b181afdeeaed0e7ca70374dd819b25",
+        "title": "NLN NEX Quick Review and Quick Reference",
+        "draft": false,
+        "finding": "The primary accepted this exact release article and changed fullPDF page1; pages2–39 are pixel-identical accepted reuse. The academic core, all11notes/23original demonstrations/five inline figures remain unchanged. Both PDFs and all six named sheet downloads are ready; compact6A4pages and SVG source bytes retain their accepted hashes. Final source hash is bound to current article/SVG acceptance, with prior current receipts preserved in this delivery history.",
+        "fullPdf": {
+          "file": "nln-nex-cheat-sheet-full.pdf",
+          "sha256": "e07a2846a035b8fd7b63a8eb3895e9f58256f71ca2faca980446960dcb60bf4c",
+          "pages": 39,
+          "bytes": 1521158
+        },
+        "compactPdf": "nln-nex-cheat-sheet.pdf",
+        "compactPdfSha256": "9715d2504ebd8586eec456036475a1a5c0799afa017fd0c3f8bf6d5ac0a4687f",
+        "compactPdfPages": 6,
+        "sheetExport": "mastery-scrubs/nln/nln-nex/qa/growth-svg-delivery-20261206-2330z/website/compact-export.json",
+        "sheetReview": "mastery-scrubs/nln/nln-nex/qa/growth-svg-delivery-20261206-2330z/svg-acceptance.json",
+        "articleReview": "mastery-scrubs/nln/nln-nex/qa/growth-svg-delivery-20261206-2330z/article-current-acceptance.json",
+        "sheets": [
+          {
+            "order": 1,
+            "file": "figures/sheet-nex-exam-map-adc20b8b728de105c42fa3ccef2b29664181918361ac5ad6c67946f81d9cfa98.svg",
+            "sha256": "adc20b8b728de105c42fa3ccef2b29664181918361ac5ad6c67946f81d9cfa98",
+            "bytes": 9576
+          },
+          {
+            "order": 2,
+            "file": "figures/sheet-nex-verbal-3a4322ed62d5bfa9ed3988149b4dbb15cc847bc55703cfa48b912a3f3335b864.svg",
+            "sha256": "3a4322ed62d5bfa9ed3988149b4dbb15cc847bc55703cfa48b912a3f3335b864",
+            "bytes": 8837
+          },
+          {
+            "order": 3,
+            "file": "figures/sheet-nex-math-0bb0e25625727c596afda64e45cfbcc963135110b04c4604dcffe5132d085d44.svg",
+            "sha256": "0bb0e25625727c596afda64e45cfbcc963135110b04c4604dcffe5132d085d44",
+            "bytes": 9805
+          },
+          {
+            "order": 4,
+            "file": "figures/sheet-nex-biology-e8ad326de2ff8dafa27170e5285e5bcdc254cf02c5fa0d719d3b1453c2a47144.svg",
+            "sha256": "e8ad326de2ff8dafa27170e5285e5bcdc254cf02c5fa0d719d3b1453c2a47144",
+            "bytes": 10511
+          },
+          {
+            "order": 5,
+            "file": "figures/sheet-nex-anatomy-physiology-91738208b3387048cfd3bccddf5d29bb0d7a788d06ed05fce175899bce853506.svg",
+            "sha256": "91738208b3387048cfd3bccddf5d29bb0d7a788d06ed05fce175899bce853506",
+            "bytes": 10535
+          },
+          {
+            "order": 6,
+            "file": "figures/sheet-nex-chemistry-health-bbffc79ef315cfed3538515cacf05a4013c2bb3d0d732e5350fcc3188fcec8f9.svg",
+            "sha256": "bbffc79ef315cfed3538515cacf05a4013c2bb3d0d732e5350fcc3188fcec8f9",
+            "bytes": 9394
+          }
+        ]
+      },
+      "free-practice-exam": {
+        "disposition": "created",
+        "source": "content/exams/nln-nex/free-practice-exam/index.md",
+        "sha256": "fbd6ab09fe89834bb83a0c541f798ef9e7d2cd0d5f489125b4c7e4dca8d8d0af",
+        "title": "NLN NEX Sample Questions",
+        "draft": false,
+        "finding": "Ten primary-selected accepted/published questions teach3Verbal,3Mathematics and4Science decisions. Root replaced provisional204 with249 for eye anatomy and accepted all final content/keys/rationales. Two accepted raw scientific SVGs are exact released bytes; the site consumer now supports same-SVG glyph paths with isolated IDs. Complete choice objects are shuffled only in the HTML export, displayed keys/rationales checked against their final positions, canonical source order preserved. Separate manifest/export/source/acceptance/publication evidence bind the final IDs and hashes. This remains a short teaching sample, with no official-length or score-prediction claim.",
+        "questions": 10,
+        "manifest": "docs/public-samples/nln-nex-initial-20261210.json",
+        "manifestSha256": "1244e348e6a4f0dddc4efd9b2d6e31fcd519f705b49460f45efeafdc4b57fc6e",
+        "questionExport": "content/exams/nln-nex/free-practice-exam/questions.json",
+        "questionExportSha256": "8774141640f1796dcd9c86133e448c859abebf93e472b783edc13bb782d02af7",
+        "primaryCuration": "mastery-scrubs/nln/nln-nex/qa/growth-phase1-delivery-20261210/website/public-sample-primary-selection.json",
+        "exportReceipt": "mastery-scrubs/nln/nln-nex/qa/growth-phase1-delivery-20261210/website/public-sample-export.json"
+      },
+      "scenario-guide": {
+        "disposition": "not_applicable",
+        "finding": "A separate URL would duplicate the repeatable methods already taught by the study plan's word analysis, passage evidence, quantitative setup and science comparison exercises and by the accepted Cheat Sheet's 23 original examples. The current single-answer academic entrance scope adds no distinct clinical scenario or case-bank skill requiring a separate guide. Revisit only if released content introduces a method not taught there."
+      }
+    }
+  },
+  "stageQualification": "Exact production-source review; current file is not itself a claim of website live deployment.",
+  "questionBankPublication": "mastery-scrubs/nln/nln-nex/qa/growth-phase1-delivery-20261210/release/publication-readback.json",
+  "semanticAcceptanceOwner": "Primary root; child performed website mechanics and explicitly authorized availability copy.",
+  "originalOfficialRecheck": {
+    "file": "mastery-scrubs/nln/nln-nex/qa/growth-phase1-submission-20261210/official-recheck/finding.json",
+    "sha256": "5906d73ee3cbee841c40aeb2fb900f311217a6e4b6c28cc18e56553e04b3b7a1",
+    "decision": "NO_MATERIAL_CHANGE_FOUND",
+    "owner": "Primary/source-research agent; reused without duplicating official semantic research."
+  },
+  "reusedAcademicAndPdfAcceptance": true,
+  "localBrowserReview": "browser-review.json",
+  "fullPdfReview": "full-pdf-review.json",
+  "scientificConsumerFixtures": "scientific-consumer-fixtures.json",
+  "questionSubmission": {
+    "performed": false,
+    "phase": null,
+    "phaseContext": 1,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  },
+  "actualParentPublicationContext": {
+    "phase": 1,
+    "questions": 300,
+    "additions": 300,
+    "replacements": 0,
+    "deletions": 0
+  }
+}

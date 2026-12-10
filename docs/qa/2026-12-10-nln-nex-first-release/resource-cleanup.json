@@ -1,0 +1,14 @@
+{
+  "checkedAtUtc": "2026-12-10T16:14:12.222360+00:00",
+  "status": "PASS",
+  "normalChromeOwnedTab": "2094045966",
+  "normalChromeTabClosedAndFreshAbsenceVerified": true,
+  "ownedPreviewServerSession": 63404,
+  "ownedPreviewPort": 57199,
+  "serverExitObserved": true,
+  "freshPortConnectionRefused": true,
+  "automatedBrowsersAndRawPopupTabsClosed": true,
+  "retainedWorkspace": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/nln-nex-phase1-delivery-20261210/nln-site-delivery-20261210-a218d554",
+  "retentionReason": "Preserve exact source/build for authorized commit and live byte readback; cleanup after final committed evidence.",
+  "otherResourcesUntouched": true
+}

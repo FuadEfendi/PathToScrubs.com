@@ -7,14 +7,40 @@
   {{- if ne .src (printf "diagrams/question-diagram-%s.svg" $hash) -}}
     {{- errorf "Public question diagram content hash mismatch on %s" .Page.RelPermalink -}}
   {{- end -}}
-  {{- if or (not (findRE `data-diagram-style="neutral-white-v1"` $svg)) (findRE `(?i)<[!?]|<\s*(script|style|foreignObject|image|use|a)\b|\s(on[a-z]+|[a-z]+:href|href)\s*=|url\s*\(` $svg) -}}
+  {{- $scientific := and (findRE `\A<svg\b[^>]*\bdata-diagram-type="SCIENTIFIC"` $svg) (findRE `\A<svg\b[^>]*\bdata-scientific-contract="scientific-svg-v1"` $svg) -}}
+  {{- $checked := $svg -}}
+  {{- if $scientific -}}
+    {{- /* Compiler glyph uses may refer only to path definitions in this SVG. */ -}}
+    {{- $uses := findRE `<use\b[^>]*>` $svg -}}
+    {{- $references := findRE `\s(?:xlink:)?href="#[A-Za-z][A-Za-z0-9_-]*"` $svg -}}
+    {{- if ne (len $uses) (len $references) -}}
+      {{- errorf "Scientific glyph references must belong to use elements on %s" .Page.RelPermalink -}}
+    {{- end -}}
+    {{- range $uses -}}
+      {{- if ne (len (findRE `\s(?:xlink:)?href="#[A-Za-z][A-Za-z0-9_-]*"` .)) 1 -}}
+        {{- errorf "Scientific use requires one local glyph reference on %s" $.Page.RelPermalink -}}
+      {{- end -}}
+    {{- end -}}
+    {{- range findRE `\s(?:xlink:)?href="#[A-Za-z][A-Za-z0-9_-]*"` $svg -}}
+      {{- $target := replaceRE `.*="#([^"]+)"` `${1}` . -}}
+      {{- if not (findRE (printf `<path\b[^>]*\bid="%s"` $target) $svg) -}}
+        {{- errorf "Missing local scientific glyph %s on %s" $target $.Page.RelPermalink -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $checked = replaceRE `\s(?:xlink:)?href="#[A-Za-z][A-Za-z0-9_-]*"` "" $checked -}}
+    {{- $checked = replaceRE `<use\b` "<g" $checked -}}
+  {{- end -}}
+  {{- if or (not (findRE `data-diagram-style="neutral-white-v1"` $svg)) (findRE `(?i)<[!?]|<\s*(script|style|foreignObject|image|use|a|animate|animateMotion|animateTransform|set)\b|\s(on[a-z]+|[a-z]+:href|href)\s*=|url\s*\(` $checked) -}}
     {{- errorf "Unsupported public question SVG on %s" .Page.RelPermalink -}}
   {{- end -}}
   {{- $prefix := printf "practice-diagram-%s-%s-%v" (substr (md5 .Page.RelPermalink) 0 8) (substr $hash 0 12) .instance -}}
   {{- /* Palette changes affect this embed only. The download remains the exact
         validated SVG copied from the reviewed question's renderer output. */ -}}
   {{- $svg = replace $svg `id="` (printf `id="%s-` $prefix) -}}
-  {{- if not (findRE `\A<svg\b[^>]*\bdata-diagram-type="TYPED"` $svg) -}}
+  {{- if $scientific -}}
+    {{- $svg = replace $svg `href="#` (printf `href="#%s-` $prefix) -}}
+  {{- end -}}
+  {{- if not (or $scientific (findRE `\A<svg\b[^>]*\bdata-diagram-type="TYPED"` $svg)) -}}
     {{- $svg = replace $svg "#FFFFFF" "transparent" -}}
     {{- $svg = replace $svg "#F1F1F1" "var(--mastery-diagram-fill)" -}}
     {{- /* The neutral renderer uses these fills for sequence participants and notes. */ -}}

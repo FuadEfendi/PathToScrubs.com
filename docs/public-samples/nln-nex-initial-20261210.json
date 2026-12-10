@@ -1,0 +1,127 @@
+{
+  "sampleStandard": "2026-11-21",
+  "application": "Scrubs",
+  "examId": "nln-nex",
+  "format": "questions",
+  "selectionMode": "initial",
+  "seed": "scrubs-nln-nex-initial-20261210",
+  "pagePath": "content/exams/nln-nex/free-practice-exam",
+  "sourcePath": "../tokenizer-db/mastery-scrubs/nln/nln-nex/questions/nln_nln-nex_questions.json",
+  "sourceSha256": "7d40d8b7829eae2c5b23d7792d65564f33b98f42f079949d11442b3c0635a03d",
+  "qaEvidence": "../tokenizer-db/mastery-scrubs/nln/nln-nex/qa/growth-phase1-delivery-20261210/primary-question-review.json",
+  "acceptanceEvidence": "../tokenizer-db/mastery-scrubs/nln/nln-nex/qa/growth-phase1-delivery-20261210/question-acceptance.json",
+  "publicationEvidence": "../tokenizer-db/mastery-scrubs/nln/nln-nex/qa/growth-phase1-delivery-20261210/release/publication-readback.json",
+  "curationEvidence": "../tokenizer-db/mastery-scrubs/nln/nln-nex/qa/growth-phase1-delivery-20261210/website/public-sample-primary-selection.json",
+  "questions": [
+    {
+      "number": 1,
+      "questionId": "nln_nln-nex_t1_s1_lo4_APPLY-MCQ-P",
+      "sourceHash": "bdda107332ed338a57185708f9bbc5f0e00527eeeed7925f38d3896a17e0af03",
+      "topicId": "t1",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Verbal",
+      "interaction": "single-select",
+      "reason": "Apply the contextual limit of approximate to stated29/31acceptable measurements, testing qualifiedwordmeaning."
+    },
+    {
+      "number": 2,
+      "questionId": "nln_nln-nex_t1_s3_lo9_APPLY-MCQ-P",
+      "sourceHash": "3f83343332ec9c9663fc0279321b141e30dfeab999c0a0181585b7d1b1c4365f",
+      "topicId": "t1",
+      "sectionId": "s3",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Verbal",
+      "interaction": "single-select",
+      "reason": "Use the courtyardexample to distinguish a limited morningobservation from differences revealedat anotherhour."
+    },
+    {
+      "number": 3,
+      "questionId": "nln_nln-nex_t1_s5_lo1_APPLY-MCQ-P",
+      "sourceHash": "20b4fa6cb2738fc0de0272c6e20876d98196745eece98ef3f50c150781c0e123",
+      "topicId": "t1",
+      "sectionId": "s5",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Verbal",
+      "interaction": "single-select",
+      "reason": "Combine stableclear-view counts withchangedreedsightline to inferdetectionvisibility, withoutinventingbirdmigration."
+    },
+    {
+      "number": 4,
+      "questionId": "nln_nln-nex_t2_s1_lo15_APPLY-MCQ-P",
+      "sourceHash": "575466aaca5ec81734a45bb39bdf5b4f82286a85f5134e269d85f4e668a7eeac",
+      "topicId": "t2",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Mathematics",
+      "interaction": "single-select",
+      "reason": "Regroup unequaldecimal places andpreserve measuredlength unit and allgivendigits."
+    },
+    {
+      "number": 5,
+      "questionId": "nln_nln-nex_t2_s2_lo22_APPLY-MCQ-P",
+      "sourceHash": "ca31224d7feab3e3e10f855b95bb145bf9826f04a31becec4ebca872bd65c874",
+      "topicId": "t2",
+      "sectionId": "s2",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Mathematics",
+      "interaction": "single-select",
+      "reason": "Read the external perpendicularheight ratherthan slopingside; allnecessarygeometriclabel relationships arein thefigure."
+    },
+    {
+      "number": 6,
+      "questionId": "nln_nln-nex_t2_s4_lo14_APPLY-MCQ-P",
+      "sourceHash": "b47daf75bd6854be3bd41eeecb8dd8f372c3cb81c125f5f66279a742f6c1fcb1",
+      "topicId": "t2",
+      "sectionId": "s4",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Mathematics",
+      "interaction": "single-select",
+      "reason": "Combine unequalweeklycounts using the correctloan denominator andretain the two-week observationwindow."
+    },
+    {
+      "number": 7,
+      "questionId": "nln_nln-nex_t3_s1_lo7_APPLY-MCQ-P",
+      "sourceHash": "f958c9a59e9991b01f3d902f4cb621d9e650686c668270040f4c9969c856fac7",
+      "topicId": "t3",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Science",
+      "interaction": "single-select",
+      "reason": "Distinguish passivecarrier transport fromATP-dependent movement against aconcentrationgradient."
+    },
+    {
+      "number": 8,
+      "questionId": "nln_nln-nex_t3_s2_lo22_APPLY-MCQ-P",
+      "sourceHash": "202c9c941c57c42760e3831b99a47af1b5013dea7a3330e0b2d3b66e8be7c40e",
+      "topicId": "t3",
+      "sectionId": "s2",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Science",
+      "interaction": "single-select",
+      "reason": "Trace the lightpath through irisopening beforelens to retina; distinguish detection from later opticnerve signals."
+    },
+    {
+      "number": 9,
+      "questionId": "nln_nln-nex_t3_s3_lo5_APPLY-MCQ-P",
+      "sourceHash": "7a8f53096dcf675d395d02429ffbbcedb98d78042f8a5da4e5e0e420d98582c1",
+      "topicId": "t3",
+      "sectionId": "s3",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Science",
+      "interaction": "single-select",
+      "reason": "Apply two-linked negativefeedback relationship anddistinguish circulatinghormonelevel fromendogenoussecretion."
+    },
+    {
+      "number": 10,
+      "questionId": "nln_nln-nex_t3_s5_lo14_APPLY-MCQ-P",
+      "sourceHash": "1ff7b17a7e3f40597c4ef38f102bc31fd14ca1c97ae2afc80b02c5515920f490",
+      "topicId": "t3",
+      "sectionId": "s5",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Science",
+      "interaction": "single-select",
+      "reason": "Apply supplied heatillnesscard toconfusion andprioritize emergencyhelp whilecoolingcontinues."
+    }
+  ]
+}

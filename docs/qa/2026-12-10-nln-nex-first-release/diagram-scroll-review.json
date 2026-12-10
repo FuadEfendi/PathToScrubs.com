@@ -1,0 +1,47 @@
+{
+  "checkedAtUtc": "2026-12-10T16:12:46.299Z",
+  "status": "PASS",
+  "target": "http://127.0.0.1:57199",
+  "rows": [
+    {
+      "width": 320,
+      "textScale": 1,
+      "theme": "dark",
+      "initial": {
+        "left": 0,
+        "range": 41,
+        "tabIndex": 0
+      },
+      "afterKeyboardArrowRight": 1,
+      "leftAndRightExtentsExercised": true,
+      "textDescriptionMouseDisclosure": true,
+      "namedFullSizeLinkOpensRawSvg": true,
+      "rawGlyphUses": 30,
+      "rawPopupClosed": true,
+      "noGlobalOverflow": true
+    },
+    {
+      "width": 390,
+      "textScale": 2,
+      "theme": "dark",
+      "initial": {
+        "left": 0,
+        "range": 35,
+        "tabIndex": 0
+      },
+      "afterKeyboardArrowRight": 1,
+      "leftAndRightExtentsExercised": true,
+      "textDescriptionMouseDisclosure": true,
+      "namedFullSizeLinkOpensRawSvg": true,
+      "rawGlyphUses": 30,
+      "rawPopupClosed": true,
+      "noGlobalOverflow": true
+    }
+  ],
+  "scientificCanvas": "Accepted white palette preserved; diagram may scroll within its designated focusable viewport.",
+  "cleanup": {
+    "contextsClosed": 2,
+    "rawPopupsClosed": 2,
+    "automatedBrowserClosed": true
+  }
+}

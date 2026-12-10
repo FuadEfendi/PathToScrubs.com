@@ -34,7 +34,7 @@ The released bank has **300 original four-option, single-answer questions** with
 
 The official exam also uses multiple select, fill-in-the-blank, ordered response, and hot spot questions. This first bank uses single-answer practice. Its topic sets do not reproduce every official interaction or predict an official score. [ATI's question-format guide](https://help.atitesting.com/what-type-of-questions-are-on-the-ati-teas-version-7/).
 
-Use the [Cheat Sheet](cheat-sheet/) for worked examples, the full 40-page PDF, and six printable reference sheets. The [study plan](study-plan/) shows how to choose the next exercise from your errors. HESI A2 practice is also available; NLN NEX remains planned. One web purchase covers every published exam bank, including new exams added during your active access. [See the 90-day access terms](/terms/).
+Use the [Cheat Sheet](cheat-sheet/) for worked examples, the full 40-page PDF, and six printable reference sheets. The [study plan](study-plan/) shows how to choose the next exercise from your errors. HESI A2 and [NLN NEX](/exams/nln-nex/) practice are also available. One web purchase covers every published exam bank, including new exams added during your active access. [See the 90-day access terms](/terms/).
 
 ## Before you build your study plan
 

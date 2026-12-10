@@ -3,7 +3,7 @@ title: NLN NEX Official Resources
 description: Find official NLN sources for the NEX blueprint, student account, allowed materials, virtual testing and score-report meaning, then check your program's admissions conditions.
 exam_id: nln-nex
 weight: 40
-draft: true
+draft: false
 ---
 
 ## Choose the source for the decision you need to make

@@ -1,0 +1,15 @@
+{
+  "workflow": "Growth",
+  "examId": "nln-nex",
+  "phase": 1,
+  "visit": "83a760f8-45cb-42a4-a8b2-f6c05a379a80",
+  "route": "/exams/nln-nex/",
+  "stage": "release",
+  "receipt": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nln/nln-nex/qa/growth-phase1-delivery-20261210/website/resource-review.json",
+  "receiptSha256": "698f7ba421e18386794db679cb2bdc1bf06697c60dab3080c8b56cf76c6b2959",
+  "status": "PASS",
+  "downloads": {
+    "articlePages": 39,
+    "referenceSheetPages": 6
+  }
+}

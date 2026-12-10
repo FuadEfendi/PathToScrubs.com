@@ -6,12 +6,12 @@ exam_id: nln-nex
 date: 2026-12-06
 weight: 70
 math: true
-draft: true
+draft: false
 ---
 
 [Download the compact Printable reference sheets PDF](nln-nex-cheat-sheet.pdf) (6 A4 pages, 1.1 MB) · [Download the full Cheat Sheet PDF](nln-nex-cheat-sheet-full.pdf) (39 pages, 1.5 MB)
 
-Dedicated Path to Scrubs NEX question practice is being prepared. The original study demonstrations in this article are separate from a released bank-backed public sample. [Return to the NEX overview](../).
+[Open NEX practice](/app/#/quiz-setup/nln-nex) or try [ten sample questions](../free-practice-exam/) from the 300-question bank. The original study demonstrations below are separate from that bank-derived sample. [Return to the NEX overview](../).
 
 <style>
 .nex-article-figure { overflow-x: auto; margin: 1rem 0; background: #fff; }

@@ -1,4 +1,4 @@
 ---
 title: Path to Scrubs
-description: A new starting point for nursing entrance prep. Try ATI TEAS 7 questions, explore planned HESI A2 and NLN NEX practice and prepare around your school's requirements.
+description: Prepare for ATI TEAS 7, HESI A2 and NLN NEX with reviewed questions, worked explanations, free samples and printable resources, guided by your school's requirements.
 ---
