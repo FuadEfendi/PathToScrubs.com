@@ -1,0 +1,66 @@
+{
+  "checkedAtUtc": "2026-12-10T16:17:56.290547+00:00",
+  "status": "PASS",
+  "application": "Scrubs",
+  "examId": "nln-nex",
+  "sourceCommit": "67d4aa6e8739a16385d6e54491183362ec4309a9",
+  "sourcePushedAndRemoteVerified": true,
+  "deployment": {
+    "command": "npm run deploy:site",
+    "worker": "pathtoscrubs-com",
+    "customDomain": "https://pathtoscrubs.com",
+    "version": "ab8669d1-547f-4313-a5c8-b44464490fb9",
+    "exitCode": 0,
+    "deployLockReleased": true,
+    "exactBuild": "/Users/fe/Projects/flutter/PathToScrubs.com/public",
+    "ownerAppVersionPreserved": "0.1.0(24)",
+    "appBuildPerformed": false,
+    "appEntryBootstrapMainJsVersionUnchanged": true,
+    "noFirebaseSecurityOrBucketChange": true
+  },
+  "offering": {
+    "parentPublishedQuestions": 300,
+    "parentAdditions": 300,
+    "parentReplacements": 0,
+    "parentDeletions": 0,
+    "subjects": {
+      "Verbal": 103,
+      "Mathematics": 83,
+      "Science": 114
+    },
+    "publicSample": 10,
+    "fullPdfPages": 39,
+    "compactPdfPages": 6,
+    "svgSheets": 6
+  },
+  "verification": {
+    "http": "93/93PASS exact primary pages/assets, app entry/bootstrap/mainJS, canonicals, MIME, fonts, redirect and404.",
+    "exactNexPages": "All7NEXpages, sample10-onlyquestionsJSON and app/version.json exact deployed byte matches; live-exact-pages.json.",
+    "focusedBrowser": "20casesPASS: all7routes desktop/phone,320/390enlargedtext, all10keys/40rationales, math/figures, no global overflow, native no-JS disclosure.",
+    "downloads": "15owned resources exact bytes/MIME: both PDFs, six SVG sheets, five processed inline figures and two sample SVGs.",
+    "eyeScroller": "Live320normal and390at200%: keyboard ArrowRight moves focused designated scroller; left/right endpoints reveal labels; named full-size control opens exact rawSVG; all raw popups closed.",
+    "editorialPublicationVerifiers": "Primary root reports article/fullPDF and SVG/compact pure publication verifiers PASS against exact /public and live domain; root owns their publication.json receipts.",
+    "releasedApplication": "Primary root separately verified actual current Chrome app0.1.0(24), named NEX discovery/count300, verified QA account and Science10practice/figure/answer rationale. This child preserved exact app bundle bytes."
+  },
+  "sourceHashes": {
+    "article": "a049f95e7e974ff6ecb35f7cdbde377b07b181afdeeaed0e7ca70374dd819b25",
+    "fullPdf": "e07a2846a035b8fd7b63a8eb3895e9f58256f71ca2faca980446960dcb60bf4c",
+    "compactPdf": "9715d2504ebd8586eec456036475a1a5c0799afa017fd0c3f8bf6d5ac0a4687f",
+    "samplePage": "fbd6ab09fe89834bb83a0c541f798ef9e7d2cd0d5f489125b4c7e4dca8d8d0af",
+    "sampleManifest": "1244e348e6a4f0dddc4efd9b2d6e31fcd519f705b49460f45efeafdc4b57fc6e"
+  },
+  "resources": {
+    "normalBrowserTabClosedAndVerifiedAbsent": "2094045966",
+    "automatedBrowsersAndRawPopupsClosed": true,
+    "previewServerExitedAndPortClosed": 57199,
+    "retainedWorkspace": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/nln-nex-phase1-delivery-20261210/nln-site-delivery-20261210-a218d554",
+    "cleanupPendingOnlyCommittedEvidenceCheckpoint": true
+  },
+  "questionSubmission": {
+    "performedByWebsiteChild": false,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  },
+  "scope": "Website-only delivery. Root retains DB commits, queue transfer, glossary submission/stop and app/backend release evidence."
+}

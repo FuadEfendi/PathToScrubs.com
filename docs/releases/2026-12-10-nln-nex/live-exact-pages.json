@@ -1,0 +1,70 @@
+{
+  "checkedAtUtc": "2026-12-10T16:17:55.927Z",
+  "status": "PASS",
+  "sourceCommit": "67d4aa6e8739a16385d6e54491183362ec4309a9",
+  "checks": [
+    {
+      "route": "/exams/nln-nex/",
+      "sha256": "bf63c0a4b38516800a8cee43518adf745428c06c121354649f69aea2f36b31f4",
+      "bytes": 11121,
+      "mime": "text/html",
+      "exactDeployedBuild": true
+    },
+    {
+      "route": "/exams/nln-nex/exam-blueprint/",
+      "sha256": "aecdfd0e152f2d17c6ebce4037b68a359fb110ffda29ef128ee94d98e38b4090",
+      "bytes": 12731,
+      "mime": "text/html",
+      "exactDeployedBuild": true
+    },
+    {
+      "route": "/exams/nln-nex/free-practice-exam/",
+      "sha256": "0f6fb7eb54f73a2d6fb2fbf35315353edf9fa4847d8e26e3bc09aa2d83ed041f",
+      "bytes": 61661,
+      "mime": "text/html",
+      "exactDeployedBuild": true
+    },
+    {
+      "route": "/exams/nln-nex/study-plan/",
+      "sha256": "476439df5492868438af3944e94a3f488b4a03a955dae91fa9d157cc105d5102",
+      "bytes": 14150,
+      "mime": "text/html",
+      "exactDeployedBuild": true
+    },
+    {
+      "route": "/exams/nln-nex/official-resources/",
+      "sha256": "9cf0eaa201a72e274b008cfbbd9aa71cee06d339f4ea66e8511c7c1285e7fbc7",
+      "bytes": 10515,
+      "mime": "text/html",
+      "exactDeployedBuild": true
+    },
+    {
+      "route": "/exams/nln-nex/exam-experience/",
+      "sha256": "af3823ab466439934d050629645bc4b1967f6f96c0a1b519a23eb301602e9489",
+      "bytes": 11600,
+      "mime": "text/html",
+      "exactDeployedBuild": true
+    },
+    {
+      "route": "/exams/nln-nex/cheat-sheet/",
+      "sha256": "74b3c1ae762f57d0b7a0728e510d5d281581390687ddcf854e28a5eba35c6bcf",
+      "bytes": 137861,
+      "mime": "text/html",
+      "exactDeployedBuild": true
+    },
+    {
+      "route": "/exams/nln-nex/free-practice-exam/questions.json",
+      "sha256": "8774141640f1796dcd9c86133e448c859abebf93e472b783edc13bb782d02af7",
+      "bytes": 27814,
+      "mime": "application/json",
+      "exactDeployedBuild": true
+    },
+    {
+      "route": "/app/version.json",
+      "sha256": "b2e92f5b58d7ef76a5c23c267013649d14002ca2e90758baf87a79a7e5433f0c",
+      "bytes": 99,
+      "mime": "application/json",
+      "exactDeployedBuild": true
+    }
+  ]
+}

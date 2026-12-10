@@ -1,0 +1,134 @@
+
+> deploy:site
+> bash scripts/deploy_site.sh
+
+Start building sites …
+hugo v0.158.0-f41be7959a44108641f1e081adf5c4be7fc1bb63+extended darwin/arm64 BuildDate=2026-03-16T17:42:04Z VendorInfo=gohugoio
+
+WARN  Dart Sass: DEPRECATED [import]: /Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/hbstack/hb@v0.14.0/assets/hb/scss/index.tmpl.scss:3:8: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [import]: /Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/hbstack/hb@v0.14.0/assets/hb/scss/index.tmpl.scss:6:8: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [import]: /Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/hbstack/hb@v0.14.0/assets/hb/scss/index.tmpl.scss:17:8: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [import]: /Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/hbstack/hb@v0.14.0/assets/hb/scss/index.tmpl.scss:18:8: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [import]: /Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/hbstack/hb@v0.14.0/assets/hb/scss/index.tmpl.scss:19:8: Sass @import rules are deprecated and will be removed in Dart Sass 3.0.0.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [global-builtin]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:206:10: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use color.mix instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [global-builtin]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:211:10: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use color.mix instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [global-builtin]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_variables.scss:341:26: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use color.mix instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [global-builtin]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:10:29: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use math.unit instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [global-builtin]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:10:50: Global built-in functions are deprecated and will be removed in Dart Sass 3.0.0.
+Use math.unit instead.
+
+More info and automated migrator: https://sass-lang.com/d/import
+WARN  Dart Sass: DEPRECATED [color-functions]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:184:9: red() is deprecated. Suggestion:
+
+color.channel($color, "red", $space: rgb)
+
+More info: https://sass-lang.com/d/color-functions
+WARN  Dart Sass: DEPRECATED [color-functions]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:185:9: green() is deprecated. Suggestion:
+
+color.channel($color, "green", $space: rgb)
+
+More info: https://sass-lang.com/d/color-functions
+WARN  Dart Sass: DEPRECATED [color-functions]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:186:9: blue() is deprecated. Suggestion:
+
+color.channel($color, "blue", $space: rgb)
+
+More info: https://sass-lang.com/d/color-functions
+WARN  Dart Sass: DEPRECATED [color-functions]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:36:10: red() is deprecated. Suggestion:
+
+color.channel($color, "red", $space: rgb)
+
+More info: https://sass-lang.com/d/color-functions
+WARN  Dart Sass: DEPRECATED [color-functions]: file:///Users/fe/Library/Caches/hugo_cache/modules/filecache/modules/pkg/mod/github.com/twbs/bootstrap@v5.3.9 incompatible/scss/_functions.scss:36:23: green() is deprecated. Suggestion:
+
+color.channel($color, "green", $space: rgb)
+
+More info: https://sass-lang.com/d/color-functions
+WARN  Dart Sass: 255 repetitive deprecation warnings omitted.
+Run in verbose mode to see all warnings.
+
+                  │ EN
+──────────────────┼─────
+ Pages            │  33
+ Paginator pages  │   0
+ Non-page files   │  52
+ Static files     │ 100
+ Processed images │   0
+ Aliases          │   0
+ Cleaned          │   0
+
+Total in 970 ms
+Mounted the Flutter web release at /app/.
+
+ ⛅️ wrangler 4.171.0 (update available 4.173.0)
+───────────────────────────────────────────────
+🌀 Building list of assets...
+✨ Read 338 files from the assets directory /Users/fe/Projects/flutter/PathToScrubs.com/public
+🌀 Starting asset upload...
+🌀 Found 31 new or modified static assets to upload. Proceeding with upload...
++ /exams/nln-nex/cheat-sheet/figures/fig-unit-cancellation-58456c4149e863775fbcc4394a79e105d58c582bc99df53d0ff95900d548584f.fccef6e14dcd6f6b87e12118be7c93d2.svg
++ /sitemap.xml
++ /about/index.html
++ /exams/nln-nex/cheat-sheet/figures/sheet-nex-chemistry-health-bbffc79ef315cfed3538515cacf05a4013c2bb3d0d732e5350fcc3188fcec8f9.svg
++ /exams/nln-nex/cheat-sheet/figures/sheet-nex-biology-e8ad326de2ff8dafa27170e5285e5bcdc254cf02c5fa0d719d3b1453c2a47144.svg
++ /index.html
++ /exams/nln-nex/index.html
++ /exams/nln-nex/exam-blueprint/index.html
++ /exams/nln-nex/free-practice-exam/questions.json
++ /css/hb.css.map
++ /exams/nln-nex/cheat-sheet/nln-nex-cheat-sheet-full.pdf
++ /exams/nln-nex/cheat-sheet/figures/fig-osmosis-direction-590473a39bbb61dd3718d4e1e9e8dd8d2274cf544af4a51d393fd75b054dddb0.090df7d18ecba2af90d15f5b6fa9cbfd.svg
++ /exams/nln-nex/cheat-sheet/figures/fig-prevention-purpose-d0080eb39d72aeb681a9ed0da60fa706ae88957857598f5dab6e35b1a8ea2c0f.9a294f29dc1b398323efc071a51fec00.svg
++ /exams/index.html
++ /exams/nln-nex/cheat-sheet/figures/sheet-nex-exam-map-adc20b8b728de105c42fa3ccef2b29664181918361ac5ad6c67946f81d9cfa98.svg
++ /exams/nln-nex/official-resources/index.html
++ /exams/ati-teas-7/index.html
++ /exams/nln-nex/free-practice-exam/diagrams/question-diagram-d8d365d728b029ce86be604a63692786c904fd98067f084d986c4dcb31e28d9b.svg
++ /exams/nln-nex/study-plan/index.html
++ /exams/ati-teas-7/free-practice-exam/index.html
++ /exams/nln-nex/cheat-sheet/index.html
++ /exams/nln-nex/cheat-sheet/figures/fig-blood-circuit-bc01a70acc0f0f25ff2c7ad4bbab7cc99051be688315dedcbb4ee24ed8e9f295.ac81616d1f528fbcbfaeaaec5617be9e.svg
++ /exams/nln-nex/cheat-sheet/figures/fig-reading-evidence-1ae7ebe4f03b302d2ca61afda4fbb6b097bb2d1bcfd74413672e1c1bfaf1d3c9.caa7217a9c15a368ce27ff0c2d3360c9.svg
++ /exams/nln-nex/cheat-sheet/figures/sheet-nex-verbal-3a4322ed62d5bfa9ed3988149b4dbb15cc847bc55703cfa48b912a3f3335b864.svg
++ /exams/nln-nex/cheat-sheet/figures/sheet-nex-math-0bb0e25625727c596afda64e45cfbcc963135110b04c4604dcffe5132d085d44.svg
++ /exams/nln-nex/cheat-sheet/figures/sheet-nex-anatomy-physiology-91738208b3387048cfd3bccddf5d29bb0d7a788d06ed05fce175899bce853506.svg
++ /exams/hesi-a2/index.html
++ /exams/nln-nex/exam-experience/index.html
++ /exams/nln-nex/free-practice-exam/diagrams/question-diagram-14b7607b8505949678d7f13dd3035aebcf3579b8cda13b1740b94abbf602805a.svg
++ /exams/nln-nex/free-practice-exam/index.html
++ /exams/nln-nex/cheat-sheet/nln-nex-cheat-sheet.pdf
+Uploaded 10 of 31 assets
+Uploaded 20 of 31 assets
+Uploaded 31 of 31 assets
+✨ Success! Uploaded 31 files (236 already uploaded) (1.49 sec)
+
+Total Upload: 0.34 KiB / gzip: 0.23 KiB
+Your Worker has access to the following bindings:
+Binding            Resource
+env.ASSETS         Assets
+
+Uploaded pathtoscrubs-com (5.15 sec)
+Deployed pathtoscrubs-com triggers (2.51 sec)
+  pathtoscrubs.com (custom domain)
+Current Version ID: ab8669d1-547f-4313-a5c8-b44464490fb9

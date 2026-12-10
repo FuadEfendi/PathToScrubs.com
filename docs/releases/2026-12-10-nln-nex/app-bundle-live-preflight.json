@@ -1,0 +1,38 @@
+{
+  "checkedAtUtc": "2026-12-10T16:13:17.493Z",
+  "status": "PASS",
+  "files": [
+    {
+      "file": "index.html",
+      "bytes": 5435,
+      "sha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "stagedEqualsReviewedBuildEqualsCurrentLive": true
+    },
+    {
+      "file": "flutter_bootstrap.js",
+      "bytes": 16182,
+      "sha256": "ca4eac92c79cb0ae6cc9fefa4b03db7621542cfca76c7768e4681a2cc4181a27",
+      "stagedEqualsReviewedBuildEqualsCurrentLive": true
+    },
+    {
+      "file": "main.dart.js",
+      "bytes": 7156829,
+      "sha256": "bb96381909d720bd204ed8d6b99bec9ca16f7806d8074ce4f3f2c46811cec365",
+      "stagedEqualsReviewedBuildEqualsCurrentLive": true
+    },
+    {
+      "file": "version.json",
+      "bytes": 99,
+      "sha256": "b2e92f5b58d7ef76a5c23c267013649d14002ca2e90758baf87a79a7e5433f0c",
+      "stagedEqualsReviewedBuildEqualsCurrentLive": true,
+      "metadata": {
+        "app_name": "mastery_scrubs",
+        "version": "0.1.0",
+        "build_number": "24",
+        "package_name": "mastery_scrubs"
+      }
+    }
+  ],
+  "applicationBuildPerformed": false,
+  "guard": "Existing owner live0.1.0(24) entry/bootstrap/mainJS/version exactly match staged and reviewed build; preserve these bytes during website-only deploy."
+}

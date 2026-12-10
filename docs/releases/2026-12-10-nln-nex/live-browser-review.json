@@ -1,0 +1,526 @@
+{
+  "checkedAtUtc": "2026-12-10T16:15:41.673Z",
+  "cases": [
+    {
+      "width": 1280,
+      "route": "/exams/nln-nex/",
+      "math": 0,
+      "overflow": {
+        "viewport": 1280,
+        "document": 1280
+      }
+    },
+    {
+      "width": 1280,
+      "route": "/exams/nln-nex/exam-blueprint/",
+      "math": 0,
+      "overflow": {
+        "viewport": 1280,
+        "document": 1280
+      }
+    },
+    {
+      "width": 1280,
+      "route": "/exams/nln-nex/free-practice-exam/",
+      "math": 2,
+      "overflow": {
+        "viewport": 1280,
+        "document": 1280
+      },
+      "sample": {
+        "keys": [
+          "C",
+          "D",
+          "D",
+          "B",
+          "B",
+          "A",
+          "D",
+          "C",
+          "A",
+          "A"
+        ],
+        "glyphs": [
+          {
+            "refs": 14,
+            "resolved": true,
+            "ink": "rgb(17, 24, 39)",
+            "background": "rgb(255, 255, 255)",
+            "width": 263.140625,
+            "height": 126.015625
+          },
+          {
+            "refs": 30,
+            "resolved": true,
+            "ink": "rgb(17, 24, 39)",
+            "background": "rgb(255, 255, 255)",
+            "width": 294.859375,
+            "height": 190.40625
+          }
+        ],
+        "all40Rationales": true,
+        "mouseAndKeyboardDisclosure": true
+      }
+    },
+    {
+      "width": 1280,
+      "route": "/exams/nln-nex/study-plan/",
+      "math": 3,
+      "overflow": {
+        "viewport": 1280,
+        "document": 1280
+      }
+    },
+    {
+      "width": 1280,
+      "route": "/exams/nln-nex/official-resources/",
+      "math": 0,
+      "overflow": {
+        "viewport": 1280,
+        "document": 1280
+      }
+    },
+    {
+      "width": 1280,
+      "route": "/exams/nln-nex/exam-experience/",
+      "math": 0,
+      "overflow": {
+        "viewport": 1280,
+        "document": 1280
+      }
+    },
+    {
+      "width": 1280,
+      "route": "/exams/nln-nex/cheat-sheet/",
+      "math": 221,
+      "overflow": {
+        "viewport": 1280,
+        "document": 1280
+      }
+    },
+    {
+      "width": 390,
+      "route": "/exams/nln-nex/",
+      "math": 0,
+      "overflow": {
+        "viewport": 390,
+        "document": 390
+      }
+    },
+    {
+      "width": 390,
+      "route": "/exams/nln-nex/exam-blueprint/",
+      "math": 0,
+      "overflow": {
+        "viewport": 390,
+        "document": 390
+      }
+    },
+    {
+      "width": 390,
+      "route": "/exams/nln-nex/free-practice-exam/",
+      "math": 2,
+      "overflow": {
+        "viewport": 390,
+        "document": 390
+      },
+      "sample": {
+        "keys": [
+          "C",
+          "D",
+          "D",
+          "B",
+          "B",
+          "A",
+          "D",
+          "C",
+          "A",
+          "A"
+        ],
+        "glyphs": [
+          {
+            "refs": 14,
+            "resolved": true,
+            "ink": "rgb(17, 24, 39)",
+            "background": "rgb(255, 255, 255)",
+            "width": 263.140625,
+            "height": 126.015625
+          },
+          {
+            "refs": 30,
+            "resolved": true,
+            "ink": "rgb(17, 24, 39)",
+            "background": "rgb(255, 255, 255)",
+            "width": 294.859375,
+            "height": 190.40625
+          }
+        ],
+        "all40Rationales": true,
+        "mouseAndKeyboardDisclosure": true
+      }
+    },
+    {
+      "width": 390,
+      "route": "/exams/nln-nex/study-plan/",
+      "math": 3,
+      "overflow": {
+        "viewport": 390,
+        "document": 390
+      }
+    },
+    {
+      "width": 390,
+      "route": "/exams/nln-nex/official-resources/",
+      "math": 0,
+      "overflow": {
+        "viewport": 390,
+        "document": 390
+      }
+    },
+    {
+      "width": 390,
+      "route": "/exams/nln-nex/exam-experience/",
+      "math": 0,
+      "overflow": {
+        "viewport": 390,
+        "document": 390
+      }
+    },
+    {
+      "width": 390,
+      "route": "/exams/nln-nex/cheat-sheet/",
+      "math": 221,
+      "overflow": {
+        "viewport": 390,
+        "document": 390
+      }
+    },
+    {
+      "width": 320,
+      "textScale": 1,
+      "theme": "light",
+      "route": "/exams/nln-nex/free-practice-exam/",
+      "sample": {
+        "keys": [
+          "C",
+          "D",
+          "D",
+          "B",
+          "B",
+          "A",
+          "D",
+          "C",
+          "A",
+          "A"
+        ],
+        "glyphs": [
+          {
+            "refs": 14,
+            "resolved": true,
+            "ink": "rgb(17, 24, 39)",
+            "background": "rgb(255, 255, 255)",
+            "width": 263.140625,
+            "height": 126.015625
+          },
+          {
+            "refs": 30,
+            "resolved": true,
+            "ink": "rgb(17, 24, 39)",
+            "background": "rgb(255, 255, 255)",
+            "width": 294.859375,
+            "height": 190.40625
+          }
+        ],
+        "all40Rationales": true,
+        "mouseAndKeyboardDisclosure": true
+      },
+      "overflow": {
+        "viewport": 320,
+        "document": 320
+      }
+    },
+    {
+      "width": 320,
+      "textScale": 1,
+      "theme": "dark",
+      "route": "/exams/nln-nex/free-practice-exam/",
+      "sample": {
+        "keys": [
+          "C",
+          "D",
+          "D",
+          "B",
+          "B",
+          "A",
+          "D",
+          "C",
+          "A",
+          "A"
+        ],
+        "glyphs": [
+          {
+            "refs": 14,
+            "resolved": true,
+            "ink": "rgb(17, 24, 39)",
+            "background": "rgb(255, 255, 255)",
+            "width": 263.140625,
+            "height": 126.015625
+          },
+          {
+            "refs": 30,
+            "resolved": true,
+            "ink": "rgb(17, 24, 39)",
+            "background": "rgb(255, 255, 255)",
+            "width": 294.859375,
+            "height": 190.40625
+          }
+        ],
+        "all40Rationales": true,
+        "mouseAndKeyboardDisclosure": true
+      },
+      "overflow": {
+        "viewport": 320,
+        "document": 320
+      }
+    },
+    {
+      "width": 320,
+      "textScale": 2,
+      "theme": "light",
+      "route": "/exams/nln-nex/free-practice-exam/",
+      "sample": {
+        "keys": [
+          "C",
+          "D",
+          "D",
+          "B",
+          "B",
+          "A",
+          "D",
+          "C",
+          "A",
+          "A"
+        ],
+        "glyphs": [
+          {
+            "refs": 14,
+            "resolved": true,
+            "ink": "rgb(17, 24, 39)",
+            "background": "rgb(255, 255, 255)",
+            "width": 263.140625,
+            "height": 126.015625
+          },
+          {
+            "refs": 30,
+            "resolved": true,
+            "ink": "rgb(17, 24, 39)",
+            "background": "rgb(255, 255, 255)",
+            "width": 294.859375,
+            "height": 190.40625
+          }
+        ],
+        "all40Rationales": true,
+        "mouseAndKeyboardDisclosure": true
+      },
+      "overflow": {
+        "viewport": 320,
+        "document": 320
+      }
+    },
+    {
+      "width": 390,
+      "textScale": 2,
+      "theme": "light",
+      "route": "/exams/nln-nex/free-practice-exam/",
+      "sample": {
+        "keys": [
+          "C",
+          "D",
+          "D",
+          "B",
+          "B",
+          "A",
+          "D",
+          "C",
+          "A",
+          "A"
+        ],
+        "glyphs": [
+          {
+            "refs": 14,
+            "resolved": true,
+            "ink": "rgb(17, 24, 39)",
+            "background": "rgb(255, 255, 255)",
+            "width": 263.140625,
+            "height": 126.015625
+          },
+          {
+            "refs": 30,
+            "resolved": true,
+            "ink": "rgb(17, 24, 39)",
+            "background": "rgb(255, 255, 255)",
+            "width": 294.859375,
+            "height": 190.40625
+          }
+        ],
+        "all40Rationales": true,
+        "mouseAndKeyboardDisclosure": true
+      },
+      "overflow": {
+        "viewport": 390,
+        "document": 390
+      }
+    },
+    {
+      "width": 320,
+      "textScale": 2,
+      "route": "/exams/nln-nex/cheat-sheet/",
+      "math": 221,
+      "overflow": {
+        "viewport": 320,
+        "document": 320
+      }
+    },
+    {
+      "width": 390,
+      "textScale": 2,
+      "route": "/exams/nln-nex/cheat-sheet/",
+      "math": 221,
+      "overflow": {
+        "viewport": 390,
+        "document": 390
+      }
+    }
+  ],
+  "downloads": [
+    {
+      "path": "/exams/nln-nex/cheat-sheet/nln-nex-cheat-sheet.pdf",
+      "bytes": 1117833,
+      "sha256": "9715d2504ebd8586eec456036475a1a5c0799afa017fd0c3f8bf6d5ac0a4687f",
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/exams/nln-nex/cheat-sheet/nln-nex-cheat-sheet-full.pdf",
+      "bytes": 1521158,
+      "sha256": "e07a2846a035b8fd7b63a8eb3895e9f58256f71ca2faca980446960dcb60bf4c",
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/exams/nln-nex/cheat-sheet/figures/sheet-nex-exam-map-adc20b8b728de105c42fa3ccef2b29664181918361ac5ad6c67946f81d9cfa98.svg",
+      "bytes": 9576,
+      "sha256": "adc20b8b728de105c42fa3ccef2b29664181918361ac5ad6c67946f81d9cfa98",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "/exams/nln-nex/cheat-sheet/figures/sheet-nex-verbal-3a4322ed62d5bfa9ed3988149b4dbb15cc847bc55703cfa48b912a3f3335b864.svg",
+      "bytes": 8837,
+      "sha256": "3a4322ed62d5bfa9ed3988149b4dbb15cc847bc55703cfa48b912a3f3335b864",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "/exams/nln-nex/cheat-sheet/figures/sheet-nex-math-0bb0e25625727c596afda64e45cfbcc963135110b04c4604dcffe5132d085d44.svg",
+      "bytes": 9805,
+      "sha256": "0bb0e25625727c596afda64e45cfbcc963135110b04c4604dcffe5132d085d44",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "/exams/nln-nex/cheat-sheet/figures/sheet-nex-biology-e8ad326de2ff8dafa27170e5285e5bcdc254cf02c5fa0d719d3b1453c2a47144.svg",
+      "bytes": 10511,
+      "sha256": "e8ad326de2ff8dafa27170e5285e5bcdc254cf02c5fa0d719d3b1453c2a47144",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "/exams/nln-nex/cheat-sheet/figures/sheet-nex-anatomy-physiology-91738208b3387048cfd3bccddf5d29bb0d7a788d06ed05fce175899bce853506.svg",
+      "bytes": 10535,
+      "sha256": "91738208b3387048cfd3bccddf5d29bb0d7a788d06ed05fce175899bce853506",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "/exams/nln-nex/cheat-sheet/figures/sheet-nex-chemistry-health-bbffc79ef315cfed3538515cacf05a4013c2bb3d0d732e5350fcc3188fcec8f9.svg",
+      "bytes": 9394,
+      "sha256": "bbffc79ef315cfed3538515cacf05a4013c2bb3d0d732e5350fcc3188fcec8f9",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "/exams/nln-nex/cheat-sheet/figures/fig-reading-evidence-1ae7ebe4f03b302d2ca61afda4fbb6b097bb2d1bcfd74413672e1c1bfaf1d3c9.caa7217a9c15a368ce27ff0c2d3360c9.svg",
+      "bytes": 3646,
+      "sha256": "1ae7ebe4f03b302d2ca61afda4fbb6b097bb2d1bcfd74413672e1c1bfaf1d3c9",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "/exams/nln-nex/cheat-sheet/figures/fig-unit-cancellation-58456c4149e863775fbcc4394a79e105d58c582bc99df53d0ff95900d548584f.fccef6e14dcd6f6b87e12118be7c93d2.svg",
+      "bytes": 1410,
+      "sha256": "58456c4149e863775fbcc4394a79e105d58c582bc99df53d0ff95900d548584f",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "/exams/nln-nex/cheat-sheet/figures/fig-osmosis-direction-590473a39bbb61dd3718d4e1e9e8dd8d2274cf544af4a51d393fd75b054dddb0.090df7d18ecba2af90d15f5b6fa9cbfd.svg",
+      "bytes": 1670,
+      "sha256": "590473a39bbb61dd3718d4e1e9e8dd8d2274cf544af4a51d393fd75b054dddb0",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "/exams/nln-nex/cheat-sheet/figures/fig-blood-circuit-bc01a70acc0f0f25ff2c7ad4bbab7cc99051be688315dedcbb4ee24ed8e9f295.ac81616d1f528fbcbfaeaaec5617be9e.svg",
+      "bytes": 1848,
+      "sha256": "bc01a70acc0f0f25ff2c7ad4bbab7cc99051be688315dedcbb4ee24ed8e9f295",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "/exams/nln-nex/cheat-sheet/figures/fig-prevention-purpose-d0080eb39d72aeb681a9ed0da60fa706ae88957857598f5dab6e35b1a8ea2c0f.9a294f29dc1b398323efc071a51fec00.svg",
+      "bytes": 3020,
+      "sha256": "d0080eb39d72aeb681a9ed0da60fa706ae88957857598f5dab6e35b1a8ea2c0f",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "/exams/nln-nex/free-practice-exam/diagrams/question-diagram-d8d365d728b029ce86be604a63692786c904fd98067f084d986c4dcb31e28d9b.svg",
+      "bytes": 11364,
+      "sha256": "d8d365d728b029ce86be604a63692786c904fd98067f084d986c4dcb31e28d9b",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "/exams/nln-nex/free-practice-exam/diagrams/question-diagram-14b7607b8505949678d7f13dd3035aebcf3579b8cda13b1740b94abbf602805a.svg",
+      "bytes": 17481,
+      "sha256": "14b7607b8505949678d7f13dd3035aebcf3579b8cda13b1740b94abbf602805a",
+      "mime": "image/svg+xml"
+    }
+  ],
+  "internalLinks": [
+    "/exams/",
+    "/exams/nln-nex/exam-blueprint/",
+    "/exams/nln-nex/free-practice-exam/",
+    "/exams/nln-nex/study-plan/",
+    "/exams/nln-nex/official-resources/",
+    "/exams/nln-nex/exam-experience/",
+    "/exams/nln-nex/cheat-sheet/",
+    "/app/#/quiz-setup/nln-nex",
+    "/terms/",
+    "/getting-started/",
+    "/exams/nln-nex/",
+    "/exams/nln-nex/free-practice-exam/diagrams/question-diagram-d8d365d728b029ce86be604a63692786c904fd98067f084d986c4dcb31e28d9b.svg",
+    "/exams/nln-nex/free-practice-exam/diagrams/question-diagram-14b7607b8505949678d7f13dd3035aebcf3579b8cda13b1740b94abbf602805a.svg",
+    "/exams/nln-nex/cheat-sheet/nln-nex-cheat-sheet.pdf",
+    "/exams/nln-nex/cheat-sheet/nln-nex-cheat-sheet-full.pdf",
+    "/exams/nln-nex/cheat-sheet/figures/sheet-nex-exam-map-adc20b8b728de105c42fa3ccef2b29664181918361ac5ad6c67946f81d9cfa98.svg",
+    "/exams/nln-nex/cheat-sheet/figures/sheet-nex-verbal-3a4322ed62d5bfa9ed3988149b4dbb15cc847bc55703cfa48b912a3f3335b864.svg",
+    "/exams/nln-nex/cheat-sheet/figures/sheet-nex-math-0bb0e25625727c596afda64e45cfbcc963135110b04c4604dcffe5132d085d44.svg",
+    "/exams/nln-nex/cheat-sheet/figures/sheet-nex-biology-e8ad326de2ff8dafa27170e5285e5bcdc254cf02c5fa0d719d3b1453c2a47144.svg",
+    "/exams/nln-nex/cheat-sheet/figures/sheet-nex-anatomy-physiology-91738208b3387048cfd3bccddf5d29bb0d7a788d06ed05fce175899bce853506.svg",
+    "/exams/nln-nex/cheat-sheet/figures/sheet-nex-chemistry-health-bbffc79ef315cfed3538515cacf05a4013c2bb3d0d732e5350fcc3188fcec8f9.svg"
+  ],
+  "screenshots": [
+    "320-text1-light-triangle.png",
+    "320-text1-light-eye.png",
+    "320-text1-dark-triangle.png",
+    "320-text1-dark-eye.png",
+    "320-text2-light-triangle.png",
+    "320-text2-light-eye.png",
+    "390-text2-light-triangle.png",
+    "390-text2-light-eye.png"
+  ],
+  "cleanup": {
+    "automatedBrowserClosed": true
+  },
+  "sourceAcceptance": "Primary root; this script checks mechanical rendering only.",
+  "noJavaScriptAnswerDisclosure": true,
+  "status": "PASS"
+}
