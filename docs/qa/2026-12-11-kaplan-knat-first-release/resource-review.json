@@ -166,7 +166,14 @@
     "replacements": 0,
     "deleted": 0
   },
-  "livePublication": "Pending authorized site deployment and exact domain readback; this source receipt does not itself establish live publication.",
+  "livePublication": {
+    "receipt": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/website-live-release.json",
+    "sha256": "a24ff1fe10d94c70b6c7a6acc42405afcfa22377b144a2c8e46bc5618550b408",
+    "sourceCommit": "0ce025d8d013f32e80b6774abe33215cad9430ba",
+    "deploymentVersion": "eb4d62c7-ed2f-449a-bc2b-d0152cc57a39",
+    "httpChecks": 49,
+    "standardBrowserChecks": 16
+  },
   "discoveryReview": {
     "examId": "kaplan-knat",
     "application": "Scrubs",
@@ -213,12 +220,30 @@
       "appBootstrapPaused": true,
       "httpReuse": "All43content/PDF/SVG/sample source files unchanged; finalv3 differs only by screen-only inlineKaTeX nowrap and corresponding CSS fingerprint. Currentv3actualbrowser/navigation and release resource validator cover the final built pages; live readback will compare finalv3exactbytes."
     },
-    "liveReadback": "Pending source commit/push and authorized paired-site deployment, then exact home/directory/hub domain comparison.",
+    "liveReadback": {
+      "status": "PASS",
+      "routes": [
+        "/",
+        "/exams/",
+        "/exams/kaplan-knat/"
+      ],
+      "labelsAndAvailabilityAndCountsEqualReviewedBuild": true,
+      "receipt": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/live-preparation/live-readback-20261211.json",
+      "sha256": "74b73c59e36a60a4e55de4c6d57d983e09d6082721ecaa338d7e83c46478f547"
+    },
     "appLibrarySeparate": "release/released-client-qa.json",
     "noQbankWritesForDiscoveryCopy": true,
     "search": {
       "disposition": "not_applicable",
       "finding": "Custom public header exposes the exam directory/menu; there is no provider/family or search interface to update."
+    },
+    "sourceCommitPush": {
+      "commit": "0ce025d8d013f32e80b6774abe33215cad9430ba",
+      "pushVerified": true
+    },
+    "deployment": {
+      "version": "eb4d62c7-ed2f-449a-bc2b-d0152cc57a39",
+      "domain": "https://pathtoscrubs.com"
     }
   },
   "primaryReleaseAcceptance": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/primary-release-acceptance.json"

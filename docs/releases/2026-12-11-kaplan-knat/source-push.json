@@ -1,0 +1,24 @@
+{
+  "verifiedAtUtc": "2026-12-11T19:55:35.586564+00:00",
+  "repository": "/Users/fe/Projects/flutter/PathToScrubs.com",
+  "branch": "main",
+  "sourceCommit": "0ce025d8d013f32e80b6774abe33215cad9430ba",
+  "normalPush": true,
+  "remote": "origin",
+  "remoteRef": "refs/heads/main",
+  "remoteSha": "0ce025d8d013f32e80b6774abe33215cad9430ba",
+  "pushVerified": true,
+  "focusedTests": {
+    "tests": 8,
+    "passed": 8,
+    "failed": 0
+  },
+  "localResourceValidation": "resource-release-validation.json",
+  "primaryAcceptance": "primary-release-acceptance.json",
+  "stagedHygiene": {
+    "privateKeyMaterial": 0,
+    "diffCheck": "All other34files clean; exact generated sampleMarkdown retains its exporter final blank line, without content normalization."
+  },
+  "newQuestionSubmissions": 0,
+  "appBuildOrUpload": false
+}

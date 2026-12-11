@@ -1,0 +1,52 @@
+{
+  "checkedAtUtc": "2026-12-11T20:02:40.279922+00:00",
+  "status": "LIVE_VERIFIED",
+  "application": "Scrubs",
+  "examId": "kaplan-knat",
+  "sourceCommit": "0ce025d8d013f32e80b6774abe33215cad9430ba",
+  "normalSourcePushVerified": true,
+  "deployedVersion": "eb4d62c7-ed2f-449a-bc2b-d0152cc57a39",
+  "worker": "pathtoscrubs-com",
+  "domain": "https://pathtoscrubs.com",
+  "deploymentLog": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/deployment.log",
+  "http": {
+    "path": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/live-preparation/live-readback-20261211.json",
+    "sha256": "74b73c59e36a60a4e55de4c6d57d983e09d6082721ecaa338d7e83c46478f547",
+    "checks": 49,
+    "errors": 0,
+    "allSevenRoutes": true,
+    "pdfs": 2,
+    "svgSheets": 6,
+    "articleDiagrams": 5,
+    "sampleDiagrams": 2,
+    "retainedBuildUnchanged": true
+  },
+  "standardBrowser": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/browser-review.json",
+    "sha256": "720cd54d88600f81de3334fc850f62da6f3c2fe22dc521aa9f9a9263d42a36ff",
+    "checks": 16,
+    "status": "PASS"
+  },
+  "selectedBankLocalBrowser": {
+    "path": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/final-build-qa/v3/browser-results.json",
+    "sha256": "fcaf34251243a800d32031a3e7e5872b8a7a6acc12aaa91ce020dd922f67cd2b",
+    "configurations": 10,
+    "expressionsPerCase": 38,
+    "globalOverflowErrors": 0
+  },
+  "discoveryClickthrough": {
+    "path": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/final-build-qa/v3/navigation-trace.json",
+    "sha256": "1a7830ccb7ad948e3330d11584485b7847f83bdfbfbbf020512b274b8bf73ffd",
+    "desktopPhoneNoJavaScript": true
+  },
+  "ownerAppBundle": {
+    "version": "0.1.0 (24)",
+    "all97StagedBuildFilesUnchanged": true,
+    "fourLiveEntryHashesExact": true,
+    "receipt": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/app-bundle-preservation.json"
+  },
+  "titlesPreserved": true,
+  "appBuildOrUpload": false,
+  "firebaseInfrastructureChanged": false,
+  "newQuestionSubmissions": 0
+}

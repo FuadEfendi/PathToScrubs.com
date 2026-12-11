@@ -1,0 +1,664 @@
+{
+  "startedAtUtc": "2026-12-11T19:55:48.284667+00:00",
+  "kind": "KNAT exact post-deployment HTTP readback",
+  "base": "https://pathtoscrubs.com",
+  "build": "/Users/fe/Projects/flutter/PathToScrubs.com/public",
+  "checks": [
+    {
+      "name": "Page/canonical/footer /",
+      "status": "PASS",
+      "result": {
+        "path": "/",
+        "httpStatus": 200,
+        "mime": "text/html",
+        "bytes": 11523,
+        "sha256": "c97d8b6da349bb79968ca2435100a02eba7201096c76cf3d4d4a70f4944c387a",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/index.html"
+      }
+    },
+    {
+      "name": "Page/canonical/footer /exams/",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/",
+        "httpStatus": 200,
+        "mime": "text/html",
+        "bytes": 8552,
+        "sha256": "13d65dd3976424d2f3807c30057e04f3462819a2e520887cc979d33cb1d7e148",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/index.html"
+      }
+    },
+    {
+      "name": "Page/canonical/footer /exams/kaplan-knat/",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/kaplan-knat/",
+        "httpStatus": 200,
+        "mime": "text/html",
+        "bytes": 13623,
+        "sha256": "f4159272572a1ee9a6657036696aa366633f37533d4375f2e043715464949deb",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/index.html"
+      }
+    },
+    {
+      "name": "Page/canonical/footer /exams/kaplan-knat/cheat-sheet/",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/kaplan-knat/cheat-sheet/",
+        "httpStatus": 200,
+        "mime": "text/html",
+        "bytes": 130755,
+        "sha256": "54fe1b8229c915085606a5db5c3fbc32d8f3b7577d07b83957111c084dc041ee",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/cheat-sheet/index.html"
+      }
+    },
+    {
+      "name": "Page/canonical/footer /exams/kaplan-knat/exam-blueprint/",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/kaplan-knat/exam-blueprint/",
+        "httpStatus": 200,
+        "mime": "text/html",
+        "bytes": 12382,
+        "sha256": "b855025975d0ffbffbfde032c57e8ea6f5d447e85ef245692623e40147fa4cd8",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/exam-blueprint/index.html"
+      }
+    },
+    {
+      "name": "Page/canonical/footer /exams/kaplan-knat/exam-experience/",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/kaplan-knat/exam-experience/",
+        "httpStatus": 200,
+        "mime": "text/html",
+        "bytes": 10810,
+        "sha256": "5ba30efa0d2f43b6b8954b0304d6cf29cd26dded3bd54a3cf8963186e1a58c27",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/exam-experience/index.html"
+      }
+    },
+    {
+      "name": "Page/canonical/footer /exams/kaplan-knat/free-practice-exam/",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/kaplan-knat/free-practice-exam/",
+        "httpStatus": 200,
+        "mime": "text/html",
+        "bytes": 35192,
+        "sha256": "948345d02c3ea5750e00580aff1e7d229bfb6c53b0afe515707aca5d36ce0494",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/free-practice-exam/index.html"
+      }
+    },
+    {
+      "name": "Page/canonical/footer /exams/kaplan-knat/official-resources/",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/kaplan-knat/official-resources/",
+        "httpStatus": 200,
+        "mime": "text/html",
+        "bytes": 11666,
+        "sha256": "aeca796d461c08876fc03e263ec2349c2566e17b47ace1f01fcf879d286aaa5e",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/official-resources/index.html"
+      }
+    },
+    {
+      "name": "Page/canonical/footer /exams/kaplan-knat/study-plan/",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/kaplan-knat/study-plan/",
+        "httpStatus": 200,
+        "mime": "text/html",
+        "bytes": 13526,
+        "sha256": "e26603bd22be530586cafa929867088681678b723667c4cc3eaf472265b2a381",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/study-plan/index.html"
+      }
+    },
+    {
+      "name": "Footer target /",
+      "status": "PASS",
+      "result": {
+        "path": "/",
+        "httpStatus": 200,
+        "mime": "text/html",
+        "bytes": 11523,
+        "sha256": "c97d8b6da349bb79968ca2435100a02eba7201096c76cf3d4d4a70f4944c387a",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/index.html"
+      }
+    },
+    {
+      "name": "Footer target /about/",
+      "status": "PASS",
+      "result": {
+        "path": "/about/",
+        "httpStatus": 200,
+        "mime": "text/html",
+        "bytes": 7617,
+        "sha256": "4e93dc26f0b1eb3b5b1439cdc663eb0622c6fba57c65641887a343750655589a",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/about/index.html"
+      }
+    },
+    {
+      "name": "Footer target /exams/ati-teas-7/",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/ati-teas-7/",
+        "httpStatus": 200,
+        "mime": "text/html",
+        "bytes": 10846,
+        "sha256": "925bda5a7ed3742a97fdfcccdbac31d119487777cc29029c23512b25a548243b",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/ati-teas-7/index.html"
+      }
+    },
+    {
+      "name": "Footer target /exams/hesi-a2/",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/hesi-a2/",
+        "httpStatus": 200,
+        "mime": "text/html",
+        "bytes": 10992,
+        "sha256": "17d4c311e4225c88b4b26951401a31aeb4b1708efb7720c8a64cfa281e806bcf",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/hesi-a2/index.html"
+      }
+    },
+    {
+      "name": "Footer target /exams/kaplan-knat/",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/kaplan-knat/",
+        "httpStatus": 200,
+        "mime": "text/html",
+        "bytes": 13623,
+        "sha256": "f4159272572a1ee9a6657036696aa366633f37533d4375f2e043715464949deb",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/index.html"
+      }
+    },
+    {
+      "name": "Footer target /exams/nln-nex/",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/nln-nex/",
+        "httpStatus": 200,
+        "mime": "text/html",
+        "bytes": 11172,
+        "sha256": "70c5e5a81b19a8b1b362a051193ce0f7eb0c6d9e3a83148fb2256cbe9434a938",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nln-nex/index.html"
+      }
+    },
+    {
+      "name": "Footer target /getting-started/",
+      "status": "PASS",
+      "result": {
+        "path": "/getting-started/",
+        "httpStatus": 200,
+        "mime": "text/html",
+        "bytes": 12325,
+        "sha256": "a584c969eeafb5413276f654b580d53002854163ad0ce359a2bba3cbe1024884",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/getting-started/index.html"
+      }
+    },
+    {
+      "name": "Footer target /privacy/",
+      "status": "PASS",
+      "result": {
+        "path": "/privacy/",
+        "httpStatus": 200,
+        "mime": "text/html",
+        "bytes": 10159,
+        "sha256": "d63d9419d44dd796885a207b76a43793f15f38eb9df7ad688bbb7ab79860268c",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/privacy/index.html"
+      }
+    },
+    {
+      "name": "Footer target /terms/",
+      "status": "PASS",
+      "result": {
+        "path": "/terms/",
+        "httpStatus": 200,
+        "mime": "text/html",
+        "bytes": 10811,
+        "sha256": "eb8c7032bf6f7fe8d214c2a579f4e4b4fc08e9bb1e5ec099b411e2b89099834a",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/terms/index.html"
+      }
+    },
+    {
+      "name": "Exact file /exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet-full.pdf",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet-full.pdf",
+        "httpStatus": 200,
+        "mime": "application/pdf",
+        "bytes": 1271281,
+        "sha256": "3827105a2b5169689c794707dd3f339ab9839714b858348700ca73c41fc0957a",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet-full.pdf"
+      }
+    },
+    {
+      "name": "Exact file /exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet.pdf",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet.pdf",
+        "httpStatus": 200,
+        "mime": "application/pdf",
+        "bytes": 1129334,
+        "sha256": "6ebdf2a09be7ad211f939306e8d17ec1c08627214dcc1b50ee03bf23d2cf41e7",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet.pdf"
+      }
+    },
+    {
+      "name": "Exact file /exams/kaplan-knat/cheat-sheet/figures/sheet-knat-digestion-defense-senses.svg",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-digestion-defense-senses.svg",
+        "httpStatus": 200,
+        "mime": "image/svg+xml",
+        "bytes": 11298,
+        "sha256": "56971031c25c21c73d99d7b5b7a159544e0e28a78c78a072ffd42eb84f94b21b",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-digestion-defense-senses.svg"
+      }
+    },
+    {
+      "name": "Exact file /exams/kaplan-knat/cheat-sheet/figures/sheet-knat-heart-lungs-blood.svg",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-heart-lungs-blood.svg",
+        "httpStatus": 200,
+        "mime": "image/svg+xml",
+        "bytes": 10477,
+        "sha256": "e6096262ed11b0f26d81f530a26e976a145349eca930fb3e8fd8f6ab390b8511",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-heart-lungs-blood.svg"
+      }
+    },
+    {
+      "name": "Exact file /exams/kaplan-knat/cheat-sheet/figures/sheet-knat-mathematics.svg",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-mathematics.svg",
+        "httpStatus": 200,
+        "mime": "image/svg+xml",
+        "bytes": 10742,
+        "sha256": "81209e68cba1beaa2e27c8f1c5bcc2d282aa1a2f03f4eba31350a2d2ae83c22b",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-mathematics.svg"
+      }
+    },
+    {
+      "name": "Exact file /exams/kaplan-knat/cheat-sheet/figures/sheet-knat-reading.svg",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-reading.svg",
+        "httpStatus": 200,
+        "mime": "image/svg+xml",
+        "bytes": 10013,
+        "sha256": "50964a4884726894bc93e8ad66763c6a1d8dc149748acf58d96e87a8000913ef",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-reading.svg"
+      }
+    },
+    {
+      "name": "Exact file /exams/kaplan-knat/cheat-sheet/figures/sheet-knat-renal-feedback.svg",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-renal-feedback.svg",
+        "httpStatus": 200,
+        "mime": "image/svg+xml",
+        "bytes": 10782,
+        "sha256": "154308bbeae76d1e7841752744a670d8273a132f57aead3d6dfdb118f40e2a17",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-renal-feedback.svg"
+      }
+    },
+    {
+      "name": "Exact file /exams/kaplan-knat/cheat-sheet/figures/sheet-knat-writing.svg",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-writing.svg",
+        "httpStatus": 200,
+        "mime": "image/svg+xml",
+        "bytes": 10235,
+        "sha256": "1d145925f3ef0245124fb457d7573fa6c410ea19dcf732febe89838c4f22dc10",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-writing.svg"
+      }
+    },
+    {
+      "name": "Exact file /exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-3e6a92674e857dceacb9e5b3542195f81198d9bf64f1c2c2327241433fbf19df.svg",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-3e6a92674e857dceacb9e5b3542195f81198d9bf64f1c2c2327241433fbf19df.svg",
+        "httpStatus": 200,
+        "mime": "image/svg+xml",
+        "bytes": 3392,
+        "sha256": "3e6a92674e857dceacb9e5b3542195f81198d9bf64f1c2c2327241433fbf19df",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-3e6a92674e857dceacb9e5b3542195f81198d9bf64f1c2c2327241433fbf19df.svg"
+      }
+    },
+    {
+      "name": "Exact file /exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-466f4bf549d9df5be92a980e8a75a4b12265685ebb5b1f984c07ec084d90ae90.svg",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-466f4bf549d9df5be92a980e8a75a4b12265685ebb5b1f984c07ec084d90ae90.svg",
+        "httpStatus": 200,
+        "mime": "image/svg+xml",
+        "bytes": 1565,
+        "sha256": "466f4bf549d9df5be92a980e8a75a4b12265685ebb5b1f984c07ec084d90ae90",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-466f4bf549d9df5be92a980e8a75a4b12265685ebb5b1f984c07ec084d90ae90.svg"
+      }
+    },
+    {
+      "name": "Exact file /exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-4a9c459497ea59912058f049b282fc8c03fcefa322a141ab97ad4e59060bad45.svg",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-4a9c459497ea59912058f049b282fc8c03fcefa322a141ab97ad4e59060bad45.svg",
+        "httpStatus": 200,
+        "mime": "image/svg+xml",
+        "bytes": 2951,
+        "sha256": "4a9c459497ea59912058f049b282fc8c03fcefa322a141ab97ad4e59060bad45",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-4a9c459497ea59912058f049b282fc8c03fcefa322a141ab97ad4e59060bad45.svg"
+      }
+    },
+    {
+      "name": "Exact file /exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-9dd6e2a9eb8e5b5e0b4f8ba3fef630c470d5a7bf65de2cd097e292832e1f8fb8.svg",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-9dd6e2a9eb8e5b5e0b4f8ba3fef630c470d5a7bf65de2cd097e292832e1f8fb8.svg",
+        "httpStatus": 200,
+        "mime": "image/svg+xml",
+        "bytes": 2222,
+        "sha256": "9dd6e2a9eb8e5b5e0b4f8ba3fef630c470d5a7bf65de2cd097e292832e1f8fb8",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-9dd6e2a9eb8e5b5e0b4f8ba3fef630c470d5a7bf65de2cd097e292832e1f8fb8.svg"
+      }
+    },
+    {
+      "name": "Exact file /exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-db353d608737f42cca79ef0c46a20e092fb69132827975630f6a38d0b8e07821.svg",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-db353d608737f42cca79ef0c46a20e092fb69132827975630f6a38d0b8e07821.svg",
+        "httpStatus": 200,
+        "mime": "image/svg+xml",
+        "bytes": 2219,
+        "sha256": "db353d608737f42cca79ef0c46a20e092fb69132827975630f6a38d0b8e07821",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-db353d608737f42cca79ef0c46a20e092fb69132827975630f6a38d0b8e07821.svg"
+      }
+    },
+    {
+      "name": "Exact file /exams/kaplan-knat/free-practice-exam/diagrams/question-diagram-6ccc2c2cdbc23383adaedb990344a4849ee84475c14f350af5d645ed554ad4fb.svg",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/kaplan-knat/free-practice-exam/diagrams/question-diagram-6ccc2c2cdbc23383adaedb990344a4849ee84475c14f350af5d645ed554ad4fb.svg",
+        "httpStatus": 200,
+        "mime": "image/svg+xml",
+        "bytes": 2349,
+        "sha256": "6ccc2c2cdbc23383adaedb990344a4849ee84475c14f350af5d645ed554ad4fb",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/free-practice-exam/diagrams/question-diagram-6ccc2c2cdbc23383adaedb990344a4849ee84475c14f350af5d645ed554ad4fb.svg"
+      }
+    },
+    {
+      "name": "Exact file /exams/kaplan-knat/free-practice-exam/diagrams/question-diagram-87fd35074e6ad08c7fa206c9a05b4c7d063e2d607f7ddddda6ce96d7421749c8.svg",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/kaplan-knat/free-practice-exam/diagrams/question-diagram-87fd35074e6ad08c7fa206c9a05b4c7d063e2d607f7ddddda6ce96d7421749c8.svg",
+        "httpStatus": 200,
+        "mime": "image/svg+xml",
+        "bytes": 704,
+        "sha256": "87fd35074e6ad08c7fa206c9a05b4c7d063e2d607f7ddddda6ce96d7421749c8",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/free-practice-exam/diagrams/question-diagram-87fd35074e6ad08c7fa206c9a05b4c7d063e2d607f7ddddda6ce96d7421749c8.svg"
+      }
+    },
+    {
+      "name": "Exact file /exams/kaplan-knat/free-practice-exam/questions.json",
+      "status": "PASS",
+      "result": {
+        "path": "/exams/kaplan-knat/free-practice-exam/questions.json",
+        "httpStatus": 200,
+        "mime": "application/json",
+        "bytes": 28914,
+        "sha256": "cc45c697bcaa47b3a35dad38dabf15cbd3f01311f54788fcdbdcca54b91eb8f9",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/free-practice-exam/questions.json"
+      }
+    },
+    {
+      "name": "Linked website asset /css/hb.a70b062f744c15e1badbf9509a1e52d276b356c6fc4bcbf16aff965437781d53.css",
+      "status": "PASS",
+      "result": {
+        "path": "/css/hb.a70b062f744c15e1badbf9509a1e52d276b356c6fc4bcbf16aff965437781d53.css",
+        "httpStatus": 200,
+        "mime": "text/css",
+        "bytes": 261580,
+        "sha256": "a70b062f744c15e1badbf9509a1e52d276b356c6fc4bcbf16aff965437781d53",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/css/hb.a70b062f744c15e1badbf9509a1e52d276b356c6fc4bcbf16aff965437781d53.css"
+      }
+    },
+    {
+      "name": "Linked website asset /css/katex.min.5d83b25788f60202e7d48c66963a28fc746a3ccb783b2b3e6b7880932d020d17.css",
+      "status": "PASS",
+      "result": {
+        "path": "/css/katex.min.5d83b25788f60202e7d48c66963a28fc746a3ccb783b2b3e6b7880932d020d17.css",
+        "httpStatus": 200,
+        "mime": "text/css",
+        "bytes": 24740,
+        "sha256": "5d83b25788f60202e7d48c66963a28fc746a3ccb783b2b3e6b7880932d020d17",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/css/katex.min.5d83b25788f60202e7d48c66963a28fc746a3ccb783b2b3e6b7880932d020d17.css"
+      }
+    },
+    {
+      "name": "Linked website asset /favicon.svg",
+      "status": "PASS",
+      "result": {
+        "path": "/favicon.svg",
+        "httpStatus": 200,
+        "mime": "image/svg+xml",
+        "bytes": 427,
+        "sha256": "0fb5579e86c5fcd282c6f13ef0b0fab7865e303a522349ab530b484dc94bcfac",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/favicon.svg"
+      }
+    },
+    {
+      "name": "Linked website asset /images/next-chapter.svg",
+      "status": "PASS",
+      "result": {
+        "path": "/images/next-chapter.svg",
+        "httpStatus": 200,
+        "mime": "image/svg+xml",
+        "bytes": 3623,
+        "sha256": "f9bfab4edfc22f8055dcd49458f6406c8e17404b906fc928ecbf6a125635b4df",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/images/next-chapter.svg"
+      }
+    },
+    {
+      "name": "Linked website asset /js/hb.97e6620140dc7253a0d9696f481ec5943d49b32850d1d0c88ba03b3f68e567e6.js",
+      "status": "PASS",
+      "result": {
+        "path": "/js/hb.97e6620140dc7253a0d9696f481ec5943d49b32850d1d0c88ba03b3f68e567e6.js",
+        "httpStatus": 200,
+        "mime": "text/javascript",
+        "bytes": 16225,
+        "sha256": "97e6620140dc7253a0d9696f481ec5943d49b32850d1d0c88ba03b3f68e567e6",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/js/hb.97e6620140dc7253a0d9696f481ec5943d49b32850d1d0c88ba03b3f68e567e6.js"
+      }
+    },
+    {
+      "name": "Linked website asset /js/init.8669f048a0e9a5d47dc657306109ab437da6683ad925fbd6a451aef72542a787.js",
+      "status": "PASS",
+      "result": {
+        "path": "/js/init.8669f048a0e9a5d47dc657306109ab437da6683ad925fbd6a451aef72542a787.js",
+        "httpStatus": 200,
+        "mime": "text/javascript",
+        "bytes": 25,
+        "sha256": "8669f048a0e9a5d47dc657306109ab437da6683ad925fbd6a451aef72542a787",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/js/init.8669f048a0e9a5d47dc657306109ab437da6683ad925fbd6a451aef72542a787.js"
+      }
+    },
+    {
+      "name": "Linked website asset /js/katex.3bb9ac93322bf93bc6b72dc761d7845e4501ba8200aa27eb68cb8f650731e93b.js",
+      "status": "PASS",
+      "result": {
+        "path": "/js/katex.3bb9ac93322bf93bc6b72dc761d7845e4501ba8200aa27eb68cb8f650731e93b.js",
+        "httpStatus": 200,
+        "mime": "text/javascript",
+        "bytes": 276570,
+        "sha256": "3bb9ac93322bf93bc6b72dc761d7845e4501ba8200aa27eb68cb8f650731e93b",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/js/katex.3bb9ac93322bf93bc6b72dc761d7845e4501ba8200aa27eb68cb8f650731e93b.js"
+      }
+    },
+    {
+      "name": "Linked website asset /js/math.min.643ebbc21b20dafea93ce42f23cbd23534cb301d4184582c7182d2fffa775d5d.js",
+      "status": "PASS",
+      "result": {
+        "path": "/js/math.min.643ebbc21b20dafea93ce42f23cbd23534cb301d4184582c7182d2fffa775d5d.js",
+        "httpStatus": 200,
+        "mime": "text/javascript",
+        "bytes": 928,
+        "sha256": "643ebbc21b20dafea93ce42f23cbd23534cb301d4184582c7182d2fffa775d5d",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/js/math.min.643ebbc21b20dafea93ce42f23cbd23534cb301d4184582c7182d2fffa775d5d.js"
+      }
+    },
+    {
+      "name": "Linked website asset /js/site.min.6d93bc83d2571ed4eb1806df098a287301b8718744fbc427b5730add000362f0.js",
+      "status": "PASS",
+      "result": {
+        "path": "/js/site.min.6d93bc83d2571ed4eb1806df098a287301b8718744fbc427b5730add000362f0.js",
+        "httpStatus": 200,
+        "mime": "text/javascript",
+        "bytes": 1596,
+        "sha256": "6d93bc83d2571ed4eb1806df098a287301b8718744fbc427b5730add000362f0",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/js/site.min.6d93bc83d2571ed4eb1806df098a287301b8718744fbc427b5730add000362f0.js"
+      }
+    },
+    {
+      "name": "Preserved app bytes /app/",
+      "status": "PASS",
+      "result": {
+        "path": "/app/",
+        "httpStatus": 200,
+        "mime": "text/html",
+        "bytes": 5435,
+        "sha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/app/index.html"
+      }
+    },
+    {
+      "name": "Preserved app bytes /app/flutter_bootstrap.js",
+      "status": "PASS",
+      "result": {
+        "path": "/app/flutter_bootstrap.js",
+        "httpStatus": 200,
+        "mime": "text/javascript",
+        "bytes": 16182,
+        "sha256": "ca4eac92c79cb0ae6cc9fefa4b03db7621542cfca76c7768e4681a2cc4181a27",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/app/flutter_bootstrap.js"
+      }
+    },
+    {
+      "name": "Preserved app bytes /app/main.dart.js",
+      "status": "PASS",
+      "result": {
+        "path": "/app/main.dart.js",
+        "httpStatus": 200,
+        "mime": "text/javascript",
+        "bytes": 7156829,
+        "sha256": "bb96381909d720bd204ed8d6b99bec9ca16f7806d8074ce4f3f2c46811cec365",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/app/main.dart.js"
+      }
+    },
+    {
+      "name": "Preserved app bytes /app/version.json",
+      "status": "PASS",
+      "result": {
+        "path": "/app/version.json",
+        "httpStatus": 200,
+        "mime": "application/json",
+        "bytes": 99,
+        "sha256": "b2e92f5b58d7ef76a5c23c267013649d14002ca2e90758baf87a79a7e5433f0c",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/app/version.json"
+      }
+    },
+    {
+      "name": "Authored 404",
+      "status": "PASS",
+      "result": {
+        "path": "/__knat-release-readback-missing__/",
+        "httpStatus": 404,
+        "mime": "text/html",
+        "bytes": 4199,
+        "sha256": "799c1ac9bdcc907aceb061d9d4cbceca894e20840e34a9b295adb2d773f96f0b",
+        "buildFile": "/Users/fe/Projects/flutter/PathToScrubs.com/public/404.html"
+      }
+    },
+    {
+      "name": "HTTP to HTTPS path/query preservation",
+      "status": "PASS",
+      "result": {
+        "httpStatus": 308,
+        "location": "https://pathtoscrubs.com/exams/kaplan-knat/?qa=transport&return=%2Fapp%2F"
+      }
+    }
+  ],
+  "errors": [],
+  "appExecution": false,
+  "browserCalls": 0,
+  "serverCreated": false,
+  "sourceEdits": 0,
+  "status": "PASS",
+  "retainedBuildManifest": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/final-build-qa/v3/build-manifest.json",
+    "sha256": "3521ad3038619f6878c23caa1eda3491d45ae0f4aa364b3377b1e18d63856c1b",
+    "filesVerified": 194,
+    "declaredSnapshotSha256": "a159529519935d98a57e456dbb6735b9b21d93d99c563c7bf0d19753e159f160"
+  },
+  "appPreservationReceipt": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/app-bundle-preservation.json",
+    "sha256": "6f40f92dd2076128cfefdb564ad7e73bd42e25f43c7ffe5146e5c5d62319d8e1",
+    "version": {
+      "app_name": "mastery_scrubs",
+      "version": "0.1.0",
+      "build_number": "24",
+      "package_name": "mastery_scrubs"
+    }
+  },
+  "exactKnatAppFragmentLinks": [
+    {
+      "page": "/exams/kaplan-knat/",
+      "href": "/app/#/quiz-setup/kaplan-knat",
+      "httpFragmentSent": false
+    },
+    {
+      "page": "/exams/kaplan-knat/free-practice-exam/",
+      "href": "/app/#/quiz-setup/kaplan-knat",
+      "httpFragmentSent": false
+    },
+    {
+      "page": "/exams/kaplan-knat/study-plan/",
+      "href": "/app/#/quiz-setup/kaplan-knat",
+      "httpFragmentSent": false
+    }
+  ],
+  "requiredAssetGroups": {
+    "pdfs": [
+      "/exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet-full.pdf",
+      "/exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet.pdf"
+    ],
+    "sheets": [
+      "/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-digestion-defense-senses.svg",
+      "/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-heart-lungs-blood.svg",
+      "/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-mathematics.svg",
+      "/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-reading.svg",
+      "/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-renal-feedback.svg",
+      "/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-writing.svg"
+    ],
+    "articleDiagrams": [
+      "/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-3e6a92674e857dceacb9e5b3542195f81198d9bf64f1c2c2327241433fbf19df.svg",
+      "/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-466f4bf549d9df5be92a980e8a75a4b12265685ebb5b1f984c07ec084d90ae90.svg",
+      "/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-4a9c459497ea59912058f049b282fc8c03fcefa322a141ab97ad4e59060bad45.svg",
+      "/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-9dd6e2a9eb8e5b5e0b4f8ba3fef630c470d5a7bf65de2cd097e292832e1f8fb8.svg",
+      "/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-db353d608737f42cca79ef0c46a20e092fb69132827975630f6a38d0b8e07821.svg"
+    ],
+    "sampleDiagrams": [
+      "/exams/kaplan-knat/free-practice-exam/diagrams/question-diagram-6ccc2c2cdbc23383adaedb990344a4849ee84475c14f350af5d645ed554ad4fb.svg",
+      "/exams/kaplan-knat/free-practice-exam/diagrams/question-diagram-87fd35074e6ad08c7fa206c9a05b4c7d063e2d607f7ddddda6ce96d7421749c8.svg"
+    ]
+  },
+  "retainedBuildUnchanged": true,
+  "finishedAtUtc": "2026-12-11T19:55:55.327829+00:00",
+  "questionSubmission": {
+    "phase": 1,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  }
+}

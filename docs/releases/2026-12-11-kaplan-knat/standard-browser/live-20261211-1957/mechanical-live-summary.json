@@ -1,0 +1,258 @@
+{
+  "status": "PASS",
+  "command": "node scripts/check-browser.mjs --base https://pathtoscrubs.com --build public --output /Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/kaplan-knat-standard-live-browser-20261211/knat-standard-live-mechanical-20261211/browser",
+  "invocations": 1,
+  "runnerSource": "/Users/fe/Projects/flutter/PathToScrubs.com/scripts/check-browser.mjs",
+  "runnerSha256": "9c308adaa856ff57fc60270d5d55118728c4ea3bd87b41262323879c0cd6d952",
+  "sourceCommit": "0ce025d8d013f32e80b6774abe33215cad9430ba",
+  "cloudflareVersion": "eb4d62c7-ed2f-449a-bc2b-d0152cc57a39",
+  "target": "https://pathtoscrubs.com",
+  "checkCount": 16,
+  "allChecksPassed": true,
+  "exitCode": 0,
+  "structuredCleanup": {
+    "contextsClosed": 15,
+    "browserClosed": true,
+    "serverStarted": false,
+    "serverClosed": true
+  },
+  "freshProcessCheck": {
+    "runnerAbsent": true,
+    "note": "Runner completed before PID tracking; standard runner awaited all context/browser cleanup. No unknown process was touched."
+  },
+  "evidenceDirectory": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957",
+  "report": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/browser-review.json",
+  "files": [
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/1280-about.png",
+      "bytes": 267446,
+      "sha256": "dd753cf072f1db59ab8f837daec04c11b9ed0a6cc27c5c152d953f00eece7210"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/1280-app-entry.png",
+      "bytes": 308927,
+      "sha256": "816aaaf1c4278b146006cbf6c6cfb24d2e628428fcbea110a3d18edc6f24ecc8"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/1280-exams.png",
+      "bytes": 303944,
+      "sha256": "4784a9495b4e92609ce98efc98b9db13d8f041cd64320235254e6c6a865ccff9"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/1280-getting-started.png",
+      "bytes": 365295,
+      "sha256": "d3bad069b6f5b2c920e1bfc4142ac866222950fc050d51073332fe5bbbc3e8bc"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/1280-hesi.png",
+      "bytes": 459623,
+      "sha256": "275a761f985b11817675d2e4306d654718c05dc73ee37aeb0d3d92b848865f83"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/1280-home.png",
+      "bytes": 501399,
+      "sha256": "5413576d67b8d4095d151d5108054dfa01d50d03cc8e2db664ed4e7c3f516fe9"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/1280-nex.png",
+      "bytes": 476773,
+      "sha256": "18fb6262dd3665c6c738b92014ce8317e999c8f1956f4fa922b669a387eccde4"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/1280-privacy.png",
+      "bytes": 475920,
+      "sha256": "dc4b2500cba0adc63cc600aeb16724b74a7f061a91a94cc8c1b9ad5f1e98774e"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/1280-teas.png",
+      "bytes": 413128,
+      "sha256": "ead3e3d5912301ab3235c959088cb6e6925830ac7e5db687a76267ccad4c1814"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/320-about.png",
+      "bytes": 240599,
+      "sha256": "51b5b49e3f7332aef8b0ff2561c2fddbb66c4a5c7132f02252453d24f7c3c1d5"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/320-dark-worked-example.png",
+      "bytes": 329066,
+      "sha256": "6a013f8bf211da3d1acdb8460e88333aa774d24017ca08d94047856241c27be0"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/320-exams.png",
+      "bytes": 272082,
+      "sha256": "ab1a6d48ae5cad6d8d62e30fb1c6e950b493064f0bf2ddbc3e6918fba6640842"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/320-getting-started.png",
+      "bytes": 318590,
+      "sha256": "c446e2d0cbe5cd8a94f79af83d67a5888585f39bcc7dcda0be48f827423f3fac"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/320-hesi.png",
+      "bytes": 414220,
+      "sha256": "d3169dc61e611f09497e9918d078546210a5bcff1b319d42a6aef2333d9d93c5"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/320-home.png",
+      "bytes": 391447,
+      "sha256": "6a5acacfda7cc02c3c6a35d262739df16ad108ec5296feaf186c83dda8722190"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/320-nex.png",
+      "bytes": 437152,
+      "sha256": "f8fd450547cb0b3d66371421740760bef517f28211d4d014b9c25f9e030d7a84"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/320-privacy.png",
+      "bytes": 444942,
+      "sha256": "30e7f6ca5bbcb7f3a62cc1b3c9babfacac261eaf12970729c86fd61e83442049"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/320-teas.png",
+      "bytes": 370795,
+      "sha256": "d5b8e7484e8c5c0184371f09e32cb5ba0d22aa626bef9662f7a536477ce32bf6"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/390-about.png",
+      "bytes": 231715,
+      "sha256": "2bc14a8db9b40124dbb839df71a2ec2a3a744b31472eae1c93d96068a07ec28c"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/390-app-entry.png",
+      "bytes": 132739,
+      "sha256": "8a1e6f724716564306acc876b54d31084ad11267df90aa8ade853dea455d29f7"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/390-checklist-complete.png",
+      "bytes": 323553,
+      "sha256": "e35f1df45652f3bb779a9a7376722011faecfdfe571b6328e6f6976e75d2899d"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/390-exams.png",
+      "bytes": 273791,
+      "sha256": "96a48819529a4f6eee0826303b56e7d726fb3cb60d66775e0ab193431af70bb5"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/390-getting-started.png",
+      "bytes": 316070,
+      "sha256": "737061016b4717e626d86df31ed1c927ab18d613e018e7341ad146f32aa3d80e"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/390-hesi.png",
+      "bytes": 405360,
+      "sha256": "1655fba2fd683c06682b1065c4b4b0885a486c501595112ba6b6383068df9190"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/390-home.png",
+      "bytes": 396212,
+      "sha256": "7954792aee1ac2333aa88e69685437616ead0bdadfd39f62cad67a5284c1fa98"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/390-nex.png",
+      "bytes": 422569,
+      "sha256": "ff53f915ad7871582296b8a5f8d9942d2585b68832fa6e9b2e1e40d19889e0fb"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/390-no-javascript-checklist.png",
+      "bytes": 334193,
+      "sha256": "2e9872eff86c2536123972489e0d8dd90bc07114a720f8410259c5241b74c928"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/390-no-javascript-home.png",
+      "bytes": 429438,
+      "sha256": "ac69551a5c5c10e328ad702e574a2911bb29cf3fc6db908105d1fa4d8d553a36"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/390-privacy.png",
+      "bytes": 413077,
+      "sha256": "39c546293bb8c1706e64b177e7f9648f1ed8c9e33337b1db202736ea06fa6b5f"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/390-teas.png",
+      "bytes": 361647,
+      "sha256": "f54f4ae7075f072d6e8689150d26010a010397364a5431c41e5e8c7f8b33ee5c"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/390-text-200-getting-started.png",
+      "bytes": 793266,
+      "sha256": "fe0294660a0434cb24ec28ddcce630e8443628662e29ac2d39c5edf8af0db01b"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/390-text-200-home.png",
+      "bytes": 908029,
+      "sha256": "c77db4104d95891627706fbd2a2715c946168ad6c1824614b3570cfebb0d6a9d"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/390-text-200-teas.png",
+      "bytes": 930335,
+      "sha256": "b02151a5341269a54c985883dbb3679f1b32e2f9d190cf05a4865b226d8deb5a"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/390-worked-example.png",
+      "bytes": 326457,
+      "sha256": "5fc6ed1fe7a556c3d9a20f8d6e18ae5052fd5b2a5f9c49a9429b624ef6f34ac2"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/768-about.png",
+      "bytes": 246180,
+      "sha256": "21e84ffed449c3dfb7ebc03d9f50bc9504e6ff1997fe7772d6bf9536c7e3c242"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/768-exams.png",
+      "bytes": 288886,
+      "sha256": "11a01313b77793d0fb87448c727d480fd95a14b7ef5a17880efb972c0d7a4834"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/768-getting-started.png",
+      "bytes": 338785,
+      "sha256": "3c8b2bfd238ad957bb23b0ee52a3ff02aee7c840a49ba3d9e6ae097f1cabfdc6"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/768-hesi.png",
+      "bytes": 425092,
+      "sha256": "cfd77a1ea785653712c73dac1b64046f4191026afd5212a0871ea478e1658b45"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/768-home.png",
+      "bytes": 462992,
+      "sha256": "5befbe29921bc946ce138a663dfaf065f11556a034856eafaf654fdd3f78500c"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/768-nex.png",
+      "bytes": 445759,
+      "sha256": "0f9944fbba54f3dd15421a8624e7abc24029308a2108a491dcd49d149d573180"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/768-privacy.png",
+      "bytes": 456369,
+      "sha256": "501ea2bf619c44b682ddb503f7724adf8bb730e00ec6d46584c50e3ec0c96080"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/768-teas.png",
+      "bytes": 389968,
+      "sha256": "c5e7f139a2abb5f8360d2c853fd118dd2749f2b00bffea9c2af2ff1357fddb85"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/browser-review.json",
+      "bytes": 10739,
+      "sha256": "720cd54d88600f81de3334fc850f62da6f3c2fe22dc521aa9f9a9263d42a36ff"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-11-kaplan-knat/standard-browser/live-20261211-1957/worked-example-raw-svg.png",
+      "bytes": 7028,
+      "sha256": "fb94347ca53958b601bfd46db029f2301f2cc699a9b184b7ff09893bcfd37367"
+    }
+  ],
+  "ownedWorkspace": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/kaplan-knat-standard-live-browser-20261211/knat-standard-live-mechanical-20261211",
+  "workspaceRetainedReason": "Awaiting committed durable checkpoint before exact-owner cleanup",
+  "appRuntimeNotStarted": "Existing standard runner stubs flutter_bootstrap.js; primary verified released app independently",
+  "sourceEdits": 0,
+  "gitMutations": 0,
+  "paidCalls": 0,
+  "questionSubmission": {
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  }
+}
