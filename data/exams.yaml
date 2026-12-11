@@ -34,3 +34,15 @@
   focus: 300 single-answer questions across three subjects
   guidance: Check your program's current admissions cycle and confirm it requires NEX.
   official: https://www.nln.org/docs/default-source/assessment-services/nex_technical-brief_2025_v2-final.pdf
+- key: knat
+  title: Kaplan KNAT
+  full_name: Kaplan Nursing Admission Test (KNAT)
+  url: /exams/kaplan-knat/
+  status: Practice available
+  practice_available: true
+  short: A focused plan for the four-section assessment.
+  description: Original Reading, Mathematics, Writing and physiology practice for the common four-section Kaplan Nursing Admission Test (KNAT). Confirm the sections and conditions required by your nursing program.
+  subjects: [Reading, Mathematics, Writing, Science (physiology)]
+  focus: 300 single-answer questions across four academic sections
+  guidance: Confirm your required sections, calculator arrangement and current admissions conditions with your program.
+  official: https://kaplan.com/institutions-educators/higher-education/nursing-schools/nursing-admissions-test

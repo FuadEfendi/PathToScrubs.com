@@ -3,17 +3,19 @@ title: Kaplan KNAT Study Plan
 description: Turn KNAT errors into targeted reading, mathematics, writing and physiology exercises, then check the correction before adding the timing your program requires.
 exam_id: kaplan-knat
 weight: 30
-draft: true
+draft: false
 math: true
 ---
 
-> **Editorial draft.** The demonstrations below are original teaching examples. They are not official KNAT items or accepted Path to Scrubs QBank questions. KNAT practice is not available yet.
+The demonstrations below are original teaching examples, separate from the bank-derived sample questions. They are not official KNAT items.
 
 ## Begin with your program and a specific skill
 
 Confirm the exam name, sections and intake first. Keep your school's current instructions beside your plan, including its testing route, permitted calculator, score and attempt rules. Use the [shared requirements checklist](/getting-started/) to collect those details.
 
 For the four-section KNAT documented by Clayton and Mayland, organize your work under Reading, Mathematics, Writing and Science physiology. The [blueprint](../exam-blueprint/) explains the documented 22/28/21/20 question totals and 45/45/45/30 minute limits. Those conditions guide later rehearsal; an initial learning session should expose a particular skill to improve.
+
+Use [Kaplan KNAT practice](/app/#/quiz-setup/kaplan-knat) or the [ten bank-derived sample questions](../free-practice-exam/) to identify a missed skill. Keep the explanation beside your error log, then test the correction on fresh work.
 
 ## Record an error that suggests a next action
 

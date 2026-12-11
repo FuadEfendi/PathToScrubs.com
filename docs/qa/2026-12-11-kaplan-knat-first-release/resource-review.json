@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "application": "Scrubs",
+  "checkedAtUtc": "2026-12-11T19:16:43.615227+00:00",
+  "reviewedBy": "primary Codex session542cbc02-d728-4717-867d-76518cc69b34",
+  "scope": "First Phase1 production source release, preserving reviewed academic content and existing titles; actual live deployment is separately recorded.",
+  "resourceReview": {
+    "examId": "kaplan-knat",
+    "workflow": "Growth",
+    "visit": "3478d145-7900-4a3f-9f14-42287aea0c0d",
+    "phase": 1,
+    "route": "/exams/kaplan-knat/",
+    "stage": "release",
+    "roles": {
+      "hub": {
+        "source": "content/exams/kaplan-knat/_index.md",
+        "sha256": "3af61458343d2f7e114cf8c339b8b0aa1be142a65842e03bc23d339b471e8d11",
+        "disposition": "updated",
+        "draft": false,
+        "finding": "Publish the reviewed four-section overview with its exact existing title. Availability now truthfully links the accepted/published 300-question bank, ten-question sample, complete31-page article PDF, six-page reference PDF and six printableSVGs. School-specific calculator/timing/score requirements and unknown scored split remain qualified. Actual released Library and practice verified separately.",
+        "title": "Kaplan Nursing Admission Test (KNAT) Practice Tests"
+      },
+      "exam-blueprint": {
+        "source": "content/exams/kaplan-knat/exam-blueprint/index.md",
+        "sha256": "a4f884145648942b4e3fc3bf9fdaedb066043aa44349ae40e44792fa7fc1911c",
+        "disposition": "updated",
+        "draft": false,
+        "finding": "Publish the retained institutional four-section map:22/28/21/20total items and45/45/45/30minute limits, distinct from scored weights and practice inventory. Ten normal-physiology headings and all useful scope tables remain unchanged; fresh official recheck found no material change.",
+        "title": "Kaplan KNAT Exam Blueprint"
+      },
+      "free-practice-exam": {
+        "source": "content/exams/kaplan-knat/free-practice-exam/index.md",
+        "sha256": "4fe883404d83fe5119ddfd0f137effd895293f61f2e126b93eed6d8663d6d6de",
+        "disposition": "updated",
+        "draft": false,
+        "finding": "Publish ten primary-selected, fully accepted and published source questions:3Reading,3Mathematics,2Writing,2Science. Reading teaches source/time/group control, causal organization and independent corroboration; mathematics signed inverse change, scale figure and negative inequality; writing supporting examples and relative-clause scope; science cardiac-output table and nephron route. Complete answer objects are shuffled only for HTML; keys/rationales checked against final positions. Two immutable released SVG bytes and canonical authored answer arrays are preserved. This is a short teaching sample with no official-length or score prediction claim.",
+        "title": "Kaplan KNAT Free Practice Questions",
+        "questions": 10,
+        "manifest": "docs/public-samples/kaplan-knat-initial-20261211.json",
+        "questionExport": "content/exams/kaplan-knat/free-practice-exam/questions.json",
+        "primaryCuration": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/public-sample-primary-selection.json",
+        "exportReceipt": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/public-sample-export.json",
+        "manifestSha256": "282d102a21d85ad4e4adedf9f1509bba54ad6899381b5866b2dd1f79a633568c",
+        "questionExportSha256": "cc45c697bcaa47b3a35dad38dabf15cbd3f01311f54788fcdbdcca54b91eb8f9"
+      },
+      "study-plan": {
+        "source": "content/exams/kaplan-knat/study-plan/index.md",
+        "sha256": "900528b1a1f7ea6eb8e2db82fe7a0ebc468e92a304f8363c156e61ef7be74fa7",
+        "disposition": "updated",
+        "draft": false,
+        "finding": "Publish the retained four original demonstrations: planned-versus-observed reading evidence,3meters per2panels plus unit conversion, sentence placement by reference, and normal circulation route. Its error log links each correction to fresh work and delayed/mixed rehearsal. The only substantive availability addition links the actual bank and separate sample; original demonstrations remain distinct from bank-derived questions.",
+        "title": "Kaplan KNAT Study Plan"
+      },
+      "official-resources": {
+        "source": "content/exams/kaplan-knat/official-resources/index.md",
+        "sha256": "96ebf0f865604d93bff0b884acc203d6561f896a7b93c8cbc20affad6e78b894",
+        "disposition": "updated",
+        "draft": false,
+        "finding": "Publish the retained separate decision guide: Kaplan provider identity, Clayton/Mayland four-section and timing evidence, dated platform guidance and conflicting institution-specific conditions answer distinct learner tasks. Reuse the12tracked originals and current official/successor check. No universal detailed vendor blueprint, retirement or successor is invented.",
+        "title": "Kaplan KNAT Official Resources"
+      },
+      "cheat-sheet": {
+        "source": "content/exams/kaplan-knat/cheat-sheet/index.md",
+        "sha256": "0d98eebf95d3870c7628a671eca474da40a4b5d265cbfde4a5cd037182c6e518",
+        "disposition": "updated",
+        "draft": false,
+        "finding": "Publish the accepted complete article,24original exercises, five inline figures,31-page full PDF, six reviewed SVG sheets and distinct six-page vectorA4 compact PDF. Only draft frontmatter changed at release; the entire accepted teaching body and all PDF/SVG bytes are preserved. Primary re-read built fullPDF page21 rate conversion180mL/min to10.8L/h through explanation and compact mathematics page3 with its fraction-percent table, units, models and keypad strip. Existing complete31page/sixsheet/color/grayscale acceptance is reused by exact hashes.",
+        "title": "Kaplan KNAT Quick Review and Quick Reference",
+        "fullPdf": {
+          "file": "kaplan-knat-cheat-sheet-full.pdf",
+          "sha256": "3827105a2b5169689c794707dd3f339ab9839714b858348700ca73c41fc0957a",
+          "pages": 31,
+          "bytes": 1271281
+        },
+        "compactPdf": "kaplan-knat-cheat-sheet.pdf",
+        "compactPdfSha256": "6ebdf2a09be7ad211f939306e8d17ec1c08627214dcc1b50ee03bf23d2cf41e7",
+        "compactPdfPages": 6,
+        "sheetExport": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/compact-export-current.json",
+        "sheetReview": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/svg-current-acceptance.json",
+        "articleReview": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/article-current-acceptance.json",
+        "sheets": [
+          {
+            "order": 1,
+            "file": "figures/sheet-knat-reading.svg",
+            "sha256": "50964a4884726894bc93e8ad66763c6a1d8dc149748acf58d96e87a8000913ef"
+          },
+          {
+            "order": 2,
+            "file": "figures/sheet-knat-writing.svg",
+            "sha256": "1d145925f3ef0245124fb457d7573fa6c410ea19dcf732febe89838c4f22dc10"
+          },
+          {
+            "order": 3,
+            "file": "figures/sheet-knat-mathematics.svg",
+            "sha256": "81209e68cba1beaa2e27c8f1c5bcc2d282aa1a2f03f4eba31350a2d2ae83c22b"
+          },
+          {
+            "order": 4,
+            "file": "figures/sheet-knat-heart-lungs-blood.svg",
+            "sha256": "e6096262ed11b0f26d81f530a26e976a145349eca930fb3e8fd8f6ab390b8511"
+          },
+          {
+            "order": 5,
+            "file": "figures/sheet-knat-renal-feedback.svg",
+            "sha256": "154308bbeae76d1e7841752744a670d8273a132f57aead3d6dfdb118f40e2a17"
+          },
+          {
+            "order": 6,
+            "file": "figures/sheet-knat-digestion-defense-senses.svg",
+            "sha256": "56971031c25c21c73d99d7b5b7a159544e0e28a78c78a072ffd42eb84f94b21b"
+          }
+        ]
+      },
+      "exam-experience": {
+        "source": "content/exams/kaplan-knat/exam-experience/index.md",
+        "sha256": "856f93bd382d55d8d1e9f3308300be8d7b6cd30040fe384bf68380e23da35217",
+        "disposition": "updated",
+        "draft": false,
+        "finding": "Publish the retained separate rehearsal guide because section limits, calculator differences, navigation, dated platform instructions and school score/attempt policies change practice decisions. Replace obsolete unavailable notice with a direct school-instruction reminder; useful source conditions remain unchanged.",
+        "title": "Kaplan KNAT Exam Experience"
+      },
+      "scenario-guide": {
+        "disposition": "not_applicable",
+        "finding": "A separate guide would duplicate the study plan’s four repeatable methods and the accepted article’s24original worked exercises. The curated sample now adds complete worked academic decisions without introducing clinical case-bank skills. No distinct learner task justifies another URL."
+      }
+    }
+  },
+  "runReceipt": {
+    "file": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-preparation-20261211/frozen/kaplan_kaplan-knat_request_phase1.jsonl.run.json",
+    "sha256": "15a005d7328640fb34b05e78251043fd6e6a30da452fc0407cb3117f7ea33e69"
+  },
+  "officialRecheck": {
+    "file": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/official-recheck/20261211T172720Z.json",
+    "sha256": "e55de0504bb44aef0043b5254cbaca8f13edbdd311fe3d8b09dc59d62e7575da",
+    "decision": "NO_MATERIAL_CHANGE_FOUND"
+  },
+  "allMarkdownLeaves": [
+    "content/exams/kaplan-knat/_index.md",
+    "content/exams/kaplan-knat/exam-blueprint/index.md",
+    "content/exams/kaplan-knat/free-practice-exam/index.md",
+    "content/exams/kaplan-knat/study-plan/index.md",
+    "content/exams/kaplan-knat/official-resources/index.md",
+    "content/exams/kaplan-knat/cheat-sheet/index.md",
+    "content/exams/kaplan-knat/exam-experience/index.md"
+  ],
+  "priorPrimaryReview": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-entry-20261211/configuration-review.md",
+  "priorArticleSvgPrimaryAcceptance": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-svg-delivery-20261211/svg-acceptance.json",
+  "questionSubmission": {
+    "phase": 1,
+    "submitted": 0,
+    "additions": 0,
+    "replacements": 0
+  },
+  "questionBankPublication": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/release/publication-readback.json",
+  "releasedClientReview": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/release/released-client-qa.json",
+  "localBuildReview": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/final-build-qa/v3/browser-results.json",
+  "fullPdfReview": "pdf-review/primary-pdf-review.json",
+  "practiceDirectory": {
+    "pairedDirectory": "Home, /exams/ and footer updated for verified fourth bank and exact hub; both PDF editions and sixSVGs linked from accepted article.",
+    "otherNineDirectories": "N/A: established directory integrations target Finance/IT/PM; no Scrubs destination exists."
+  },
+  "actualPublication": {
+    "phase": 1,
+    "questions": 300,
+    "additions": 300,
+    "replacements": 0,
+    "deleted": 0
+  },
+  "livePublication": "Pending authorized site deployment and exact domain readback; this source receipt does not itself establish live publication.",
+  "discoveryReview": {
+    "examId": "kaplan-knat",
+    "application": "Scrubs",
+    "boundWebsite": "/Users/fe/Projects/flutter/PathToScrubs.com",
+    "reason": "First verified300-question offering, ten accepted samples and both printable editions are newly available.",
+    "affectedRoutes": [
+      "/",
+      "/exams/",
+      "/exams/kaplan-knat/"
+    ],
+    "sourceHashes": {
+      "content/exams/_index.md": "c1037144f509d0e0becd75f4686520ceaee52299380d3763d68d5797c1f7d4c6",
+      "data/exams.yaml": "792449f5c244e18fc0c6382ebfafbe3a9202c31b37ff7ff5b2f9f0f49a3cdc99",
+      "hugo.yaml": "ebb82b09e68ea06db500eff6970b99eacf64b12f8bae1c8c5561c8dcaf4ff182",
+      "layouts/_default/exams.html": "4333febd6d3f46e3de1d3a7dfadf0b47a5d17588f9fe51c2f0a75cd30d7d0244",
+      "layouts/home.html": "34ff723ff7e27e0254999ceabc62cb02f7820b3da426b876c97af3f7b2709554",
+      "layouts/partials/hb/modules/footer/index.html": "a61d0c7fd8013e2bb82cce0c0f02c37ec0be49a5100bd427031cbb38f51730d9",
+      "layouts/partials/hb/modules/header/index.html": "24be88d2427360fa42ef51a058bc66dc13b2a2c3541aa8d65a8c10b49bbf0dca"
+    },
+    "expected": {
+      "displayName": "Kaplan KNAT",
+      "fullName": "Kaplan Nursing Admission Test (KNAT)",
+      "availability": "Practice available",
+      "questionCount": 300,
+      "hub": "/exams/kaplan-knat/",
+      "sample": "/exams/kaplan-knat/free-practice-exam/",
+      "app": "/app/#/quiz-setup/kaplan-knat"
+    },
+    "providerFamilyLanding": {
+      "disposition": "not_applicable",
+      "finding": "This paired site uses a flat/exams/<exam>/ structure. Inventory has no vendor/provider/family landing, provider index or search surface. Kaplan appears on its directory/home card and the canonical KNAT hub; existing architecture needs no duplicate provider URL for this one offering."
+    },
+    "existingOtherExamNavigation": {
+      "disposition": "preserved",
+      "finding": "ATI,HESI,NEX cards and routes remain present. Only the accepted KNAT fourth offering is added; all later queue reservations remain unpublished."
+    },
+    "localEvidence": {
+      "http": "final-build-qa/v2/http-static/summary.json",
+      "browser": "final-build-qa/v3/browser-results.json",
+      "actualClickthrough": "final-build-qa/v3/navigation-trace.json",
+      "desktop1280": true,
+      "phone390": true,
+      "noJavaScript390": true,
+      "appBootstrapPaused": true,
+      "httpReuse": "All43content/PDF/SVG/sample source files unchanged; finalv3 differs only by screen-only inlineKaTeX nowrap and corresponding CSS fingerprint. Currentv3actualbrowser/navigation and release resource validator cover the final built pages; live readback will compare finalv3exactbytes."
+    },
+    "liveReadback": "Pending source commit/push and authorized paired-site deployment, then exact home/directory/hub domain comparison.",
+    "appLibrarySeparate": "release/released-client-qa.json",
+    "noQbankWritesForDiscoveryCopy": true,
+    "search": {
+      "disposition": "not_applicable",
+      "finding": "Custom public header exposes the exam directory/menu; there is no provider/family or search interface to update."
+    }
+  },
+  "primaryReleaseAcceptance": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/primary-release-acceptance.json"
+}

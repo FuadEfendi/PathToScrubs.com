@@ -56,6 +56,26 @@
     }
 }
 
+// Fit plain authored exhibits only in the normal question/content consumer.
+// This screen rule leaves raw downloads and printed intrinsic geometry intact.
+@media screen and (max-width: 700px) {
+    .pts-prose .mastery-public-question-diagram--contain {
+        margin-inline: -.75rem;
+        max-width: calc(100% + 1.5rem);
+        padding-inline: .125rem;
+
+        .mastery-public-question-diagram__viewport > svg {
+            max-width: 100%;
+            height: auto;
+        }
+
+        figcaption {
+            padding-inline: .625rem;
+        }
+    }
+}
+
+@media screen {
 [data-bs-theme="dark"] .mastery-public-question-diagram {
     --mastery-diagram-fill: #24364e;
     --mastery-diagram-stroke: #8ab7ff;
@@ -82,5 +102,92 @@
     a:focus-visible,
     .mastery-public-question-diagram__description summary:focus-visible {
         outline-color: #aad1ff;
+    }
+}
+}
+
+// Screen-only neutral and semantic paints; white inverse labels stay white.
+@media screen {
+    .mastery-public-question-diagram:has(svg[data-question-diagram-theme]) {
+        --question-diagram-ink: #1f2937;
+        --question-diagram-outline: #355b48;
+        --question-diagram-grid: #748093;
+        --question-diagram-region: #e4e9e4;
+        --question-diagram-surface: #fff;
+        --question-diagram-series: #205982;
+        --question-diagram-worked: #7c2d12;
+        --question-diagram-worked-region: #fed7aa;
+    }
+
+    [data-bs-theme="dark"] .mastery-public-question-diagram:has(svg[data-question-diagram-theme]) {
+        --question-diagram-ink: #f1f5f9;
+        --question-diagram-outline: #b6dfc1;
+        --question-diagram-grid: #71859f;
+        --question-diagram-region: #334753;
+        --question-diagram-surface: #18232f;
+        --question-diagram-series: #84bae1;
+        --question-diagram-worked: #eea48b;
+        --question-diagram-worked-region: #805c32;
+        background-color: var(--question-diagram-surface);
+    }
+
+    .mastery-public-question-diagram svg[data-question-diagram-theme] {
+        [data-question-diagram-canvas] {
+            display: none;
+        }
+
+        &:not([fill]) {
+            fill: var(--question-diagram-ink);
+        }
+    }
+
+    // Match the SVG root and its children so authored groups keep passing
+    // their paint to descendants. Explicit 'none' and other colors stay intact.
+    .mastery-public-question-diagram :is(svg[data-question-diagram-theme], svg[data-question-diagram-theme] *) {
+        &[fill]:where(:not([fill="inherit" i])) {
+            --question-diagram-inverse-ink: initial;
+        }
+
+        &:is(
+            [fill="black" i], [fill="#000" i], [fill="#000000" i],
+            [fill="#111827" i], [fill="#17232e" i], [fill="#181818" i], [fill="#1f2937" i],
+            [fill="#202020" i], [fill="#222222" i], [fill="#262626" i]
+        ) {
+            fill: var(--question-diagram-ink);
+        }
+
+        &:is(
+            [stroke="black" i], [stroke="#000" i], [stroke="#000000" i],
+            [stroke="#111827" i], [stroke="#181818" i], [stroke="#1f2937" i],
+            [stroke="#202020" i], [stroke="#222222" i], [stroke="#262626" i], [stroke="#273746" i]
+        ) {
+            stroke: var(--question-diagram-outline);
+        }
+
+        &:is([stroke="#cbd5e1" i], [stroke="#d8dde2" i], [stroke="#888" i], [stroke="#888888" i]) {
+            stroke: var(--question-diagram-grid);
+        }
+
+        &:is([fill="#e2e8f0" i], [fill="#e5e7eb" i], [fill="#f1f1f1" i]) {
+            fill: var(--question-diagram-region);
+        }
+
+        &:is([fill="white" i], [fill="#fff" i], [fill="#ffffff" i]) {
+            --question-diagram-inverse-ink: #fff;
+            fill: var(--question-diagram-surface);
+        }
+
+        // White text can be authored on a colored shape, even when a group
+        // supplies its fill. Keep that text white while adapting white shapes.
+        &:is(text, tspan):is(:not([fill]), [fill="inherit" i], [fill="white" i], [fill="#fff" i], [fill="#ffffff" i]) {
+            fill: var(--question-diagram-inverse-ink, inherit);
+        }
+
+        // Keep the hue of the blue series and warm worked annotations.
+        &[fill="#205982" i] { fill: var(--question-diagram-series); }
+        &[stroke="#205982" i] { stroke: var(--question-diagram-series); }
+        &[fill="#7c2d12" i] { fill: var(--question-diagram-worked); }
+        &[stroke="#7c2d12" i] { stroke: var(--question-diagram-worked); }
+        &[fill="#fed7aa" i] { fill: var(--question-diagram-worked-region); }
     }
 }

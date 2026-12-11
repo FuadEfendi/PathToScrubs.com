@@ -1,0 +1,31 @@
+{
+  "checkedAtUtc": "2026-12-11T19:16:43.615227+00:00",
+  "reviewer": "Primary Codex active session",
+  "fullPdf": {
+    "file": "kaplan-knat-cheat-sheet-full.pdf",
+    "sha256": "3827105a2b5169689c794707dd3f339ab9839714b858348700ca73c41fc0957a",
+    "pages": 31,
+    "checkedExamplePage": 21,
+    "example": "180mL/min ×(1L/1000mL) ×(60min/1h)=10.8L/h. Minutes and milliliters cancel; one numerical factor shrinks and the other grows. Explanation, degreeC/F offset formulas and adjacent table/formula page breaks readable.",
+    "raster": "full-page21-rate-conversion.png",
+    "result": "PASS"
+  },
+  "compactPdf": {
+    "file": "kaplan-knat-cheat-sheet.pdf",
+    "sha256": "6ebdf2a09be7ad211f939306e8d17ec1c08627214dcc1b50ee03bf23d2cf41e7",
+    "pages": 6,
+    "checkedSheetPage": 3,
+    "sheet": "A4landscape Mathematics: set up before you calculate. Three columns, unit-cancellation diagram, percent/fraction rows, denominator/base qualifications, temperature differences, rate10.8L/h and rounding53/8 examples agree with the accepted article; units, signs and labels legible at intended sheet layout.",
+    "raster": "compact-page3-mathematics.png",
+    "result": "PASS"
+  },
+  "exactPriorCompleteVisualReuse": {
+    "primaryReview": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-svg-delivery-20261211/primary-sheet-review.md",
+    "allFullPages": 31,
+    "allCompactPages": 6,
+    "bothColorAndGrayscale": true,
+    "acceptedBytesUnchanged": true
+  },
+  "builtDownloadLinks": "Mechanically opened from built Cheat Sheet by final-build browser checker, with HTTP/disk/source byte and MIME equality; see website/final-build-qa.",
+  "method": "Built production PDF bytes opened in PyMuPDF and relevant pages rendered for direct primary image inspection. Existing normal-browser PDF extension preview was automation-blocked; no claim of that preview being successfully operated."
+}

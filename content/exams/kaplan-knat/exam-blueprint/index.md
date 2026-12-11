@@ -3,10 +3,8 @@ title: Kaplan KNAT Exam Blueprint
 description: Map the documented four-section KNAT to passage evidence, quantitative setup, paragraph revision and physiology, with clear limits on timing and scored-item claims.
 exam_id: kaplan-knat
 weight: 20
-draft: true
+draft: false
 ---
-
-> **Editorial draft.** This outline describes a documented assessment scope. Path to Scrubs KNAT practice is not available yet.
 
 ## Use the named four-section outline
 

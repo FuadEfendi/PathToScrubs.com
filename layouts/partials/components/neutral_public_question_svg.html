@@ -1,0 +1,27 @@
+{{- $svg := . -}}
+{{- $root := index (findRE `\A<svg\b[^>]*>` $svg 1) 0 -}}
+{{- $viewBox := findRESubmatch `\sviewBox="0 0 ([0-9]+(?:\.[0-9]+)?) ([0-9]+(?:\.[0-9]+)?)"` $root 1 -}}
+{{- $body := strings.TrimPrefix $root $svg -}}
+{{- if and $viewBox (findRE `\sdata-diagram-style="neutral-white-v1"` $root) (findRE `\sdata-diagram-source-hash="[a-f0-9]{64}"` $root) -}}
+  {{- $width := index (index $viewBox 0) 1 -}}
+  {{- $height := index (index $viewBox 0) 2 -}}
+  {{- $rendered := replace $root "<svg " `<svg data-question-diagram-theme="true" ` 1 -}}
+  {{- /* Only leading plain white rectangles exactly covering the canvas are
+        backgrounds. Bounded regions, white cutouts and inverse labels remain. */ -}}
+  {{- $leadingRects := findRE `\A(?:\s*<rect\s[^>]*?/\s*>)+` $body 1 -}}
+  {{- with $leadingRects -}}
+    {{- $attributes := printf `(?i)\s+(?:width="(?:100%%|%s)"|height="(?:100%%|%s)"|[xy]="0"|stroke="none"|fill="(?:#fff(?:fff)?|white)")` (replace $width "." `\.`) (replace $height "." `\.`) -}}
+    {{- range findRE `\s*<rect\s[^>]*?/\s*>` (index . 0) -}}
+      {{- $rect := . -}}
+      {{- $fullWidth := or (in $rect ` width="100%"`) (in $rect (printf ` width="%s"` $width)) -}}
+      {{- $fullHeight := or (in $rect ` height="100%"`) (in $rect (printf ` height="%s"` $height)) -}}
+      {{- if not (and $fullWidth $fullHeight (findRE `(?i)\sfill="(?:#fff(?:fff)?|white)"` $rect) (findRE `\A\s*<rect\s*/\s*>\z` (replaceRE $attributes "" $rect))) -}}
+        {{- break -}}
+      {{- end -}}
+      {{- $rendered = print $rendered (replace $rect "<rect " `<rect data-question-diagram-canvas="true" ` 1) -}}
+      {{- $body = strings.TrimPrefix $rect $body -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $svg = print $rendered $body -}}
+{{- end -}}
+{{- return $svg -}}

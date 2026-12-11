@@ -14,7 +14,8 @@ document.addEventListener('DOMContentLoaded', () => {
     ignoredTags: ['script','noscript','style','textarea','pre','code','kbd','samp'],
   });
   // Wide equations keep their type size and become keyboard-scrollable.
-  const equations = [...document.querySelectorAll('.katex-display')];
+  const equations = [...document.querySelectorAll('.katex-display, .pts-prose .katex')]
+    .filter((equation) => equation.matches('.katex-display') || !equation.closest('.katex-display'));
   const updateScrollAccess = () => equations.forEach((equation) => {
     const overflow = equation.clientWidth > 0 && equation.scrollWidth > equation.clientWidth + 1;
     if (overflow) {

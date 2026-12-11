@@ -1,0 +1,17 @@
+{
+  "timeUtc": "2026-12-11T18:34:53.271675+00:00",
+  "site": "/Users/fe/Projects/flutter/PathToScrubs.com",
+  "owner": "knat-site-release-draft-20261211-a1",
+  "sourceHashes": {
+    "layouts/partials/components/public_question_diagram.html": "ebc7eacaff638bd5ec740309e69a15a8a4a71bf20d29b0e993729497792ce3c2",
+    "layouts/partials/components/neutral_public_question_svg.html": "97f5e39a37ea018fd49b5fd3da867997440f0b6e45fbdad29109d00a314849c7",
+    "layouts/partials/components/public_question_svg_fit.html": "64897e8a529faf6a9b4972920c82b8282ebccf9d1e716995d14f81c38b175a28",
+    "assets/hb/modules/custom/scss/_public-question-diagrams.scss": "fc72e9b08d45e14c528217d19e7e65dd8407eab1f3863c883a7c1cae7adb306b",
+    "assets/hb/modules/custom/scss/index.scss": "64c04bf324301c8bd75ea06520ccf1b771b0b9d46c374bcebfc04c3cb0903dcc"
+  },
+  "tests": "npm test:8/8 PASS. Actual updated canary/print screenshots pending primary replay.",
+  "assetBytesChanged": false,
+  "editorialSourceActivated": false,
+  "scientificCompatibility": "Existing scientific white palette/canvas and glyph validation/prefixing unchanged. Validated marks-class compiled Vega chart with matching intrinsic/viewBox may contain on screen; neutral palette helper remains TYPED-only.",
+  "compactSpacing": "pts-prose screen<=700: margin-inline:-.75rem;max-width:calc(100% + 1.5rem);padding-inline:.125rem;figcaption padding-inline:.625rem"
+}

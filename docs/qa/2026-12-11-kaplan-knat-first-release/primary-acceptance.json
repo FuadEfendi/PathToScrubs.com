@@ -1,0 +1,66 @@
+{
+  "acceptedAtUtc": "2026-12-11T19:53:00.144918+00:00",
+  "reviewer": "Primary Codex active session542cbc02-d728-4717-867d-76518cc69b34",
+  "status": "PRIMARY_VISUAL_PASS",
+  "examId": "kaplan-knat",
+  "scope": "Current final built public sample, relevant site presentation repairs, discovery navigation and existing exact-byte article/PDF/SVG release.",
+  "finalBuildManifest": {
+    "path": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/final-build-qa/v3/build-manifest.json",
+    "sha256": "3521ad3038619f6878c23caa1eda3491d45ae0f4aa364b3377b1e18d63856c1b"
+  },
+  "browser": {
+    "path": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/final-build-qa/v3/browser-results.json",
+    "sha256": "fcaf34251243a800d32031a3e7e5872b8a7a6acc12aaa91ce020dd922f67cd2b",
+    "cases": 10,
+    "mathExpressionsPerCase": 38,
+    "affectedRouteChecks": 20
+  },
+  "discovery": {
+    "path": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/final-build-qa/v3/navigation-trace.json",
+    "sha256": "1a7830ccb7ad948e3330d11584485b7847f83bdfbfbbf020512b274b8bf73ffd",
+    "cases": 3,
+    "desktopPhoneAndNoJavaScript": true
+  },
+  "findings": [
+    "Both original enlarged article expressions now remain single-line. Actual start/end frames show complete left operands and complete equality/result30or0.96; visible track and focus ring provide local horizontal pan with unchanged text size and no global overflow.",
+    "Current science explanation shows complete4500/9000mL/min inline expressions with intact glyphs/baselines, keyedA and all option rationales.",
+    "Exact unchanged scale/nephron/table/header/footer rendering accepted in v2 primary images is reused: the sole v3source addition is nowrap on inlineKaTeX, with unchanged diagram/table geometry and content.",
+    "All10complete shuffled answer objects/keys/rationales exactly match accepted published source across all10configs.",
+    "Root follows fullPDF page21rate conversion and compactA4mathematics sheet3; complete previous31/6page acceptance remains exact hash reuse."
+  ],
+  "actualImages": [
+    {
+      "file": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/final-build-qa/v3/primary-visual/320-light-scale2-formula0-start.png",
+      "sha256": "e504fd3a83734e17295af13cffc71a821e1bda52541704e343883b4c8ca0914a"
+    },
+    {
+      "file": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/final-build-qa/v3/primary-visual/320-light-scale2-formula0-end.png",
+      "sha256": "c17de73783d32ce96749ef8e31ff3b00abb4f876e4544d175b51f7ea25831234"
+    },
+    {
+      "file": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/final-build-qa/v3/primary-visual/320-light-scale2-formula1-start.png",
+      "sha256": "30be9d7fe944b0194459d39767b5787987e6f0529ba480752a730630480968ec"
+    },
+    {
+      "file": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/final-build-qa/v3/primary-visual/320-light-scale2-formula1-end.png",
+      "sha256": "54fbc588123a622b53eacda58ab24122610a71031f70cd67ad18d2b07a044595"
+    },
+    {
+      "file": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/final-build-qa/v3/primary-visual/1280-light-scale1-q9-answer.png",
+      "sha256": "7da71bbbb2e8258acf944e7b69367b1eba264f395b118cd26332148d892cb4a4"
+    },
+    {
+      "file": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/final-build-qa/v3/primary-visual/390-light-scale2-q9-answer.png",
+      "sha256": "ff8f79998eaa7544a8ef1a2e0d30c0c64e5c2a00a92a40d20d13a42d478cb3e0"
+    }
+  ],
+  "priorVisualFindingsReused": "final-build-qa/v2/primary-visual-finding.json",
+  "priorCompleteNativeAndWebsiteAssetQa": "rendering/primary-visual-acceptance.json",
+  "pdfReview": "pdf-review/primary-pdf-review.json",
+  "sourceFiles": {
+    "assets/hb/modules/custom/scss/index.scss": "1bf3ee14b59776fae2cb23a7c3c941f6a9ce8102a708945b34454d494a24bffd",
+    "assets/js/math.js": "0f2eea7225d5d0fcdf903356701f5f79a082aca10238c32e50f11282b20bc778"
+  },
+  "releaseLimit": "Local built-site acceptance. Actual live deployment/readback remains separately required.",
+  "newQuestionSubmissions": 0
+}

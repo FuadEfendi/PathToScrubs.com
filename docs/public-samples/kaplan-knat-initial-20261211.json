@@ -1,0 +1,127 @@
+{
+  "sampleStandard": "2026-11-21",
+  "application": "Scrubs",
+  "examId": "kaplan-knat",
+  "format": "questions",
+  "selectionMode": "initial",
+  "seed": "scrubs-kaplan-knat-initial-20261211",
+  "pagePath": "content/exams/kaplan-knat/free-practice-exam",
+  "sourcePath": "../tokenizer-db/mastery-scrubs/kaplan/kaplan-knat/questions/kaplan_kaplan-knat_questions.json",
+  "sourceSha256": "a0ef92d5ddb52a8970ea128c096602cb80cac06771d51b2c1a2ede3a783c99b8",
+  "qaEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/review/primary-semantic.jsonl",
+  "acceptanceEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/question-acceptance.json",
+  "publicationEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/release/publication-readback.json",
+  "curationEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/website/public-sample-primary-selection.json",
+  "questions": [
+    {
+      "number": 1,
+      "questionId": "kaplan_kaplan-knat_t1_s1_lo1_APPLY-MCQ-P",
+      "sourceHash": "f19b1f8fcebdfcdd25161616073ec78fedd34fa7e62f40de7c75b573aa6194ca",
+      "topicId": "t1",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Reading",
+      "interaction": "single-select",
+      "reason": "Explicit condition and source details"
+    },
+    {
+      "number": 2,
+      "questionId": "kaplan_kaplan-knat_t1_s3_lo1_APPLY-MCQ-P",
+      "sourceHash": "bb02b20efa17c455337dba005f34c0b6d26f6c94fe2fc6737e8dad0a69bff547",
+      "topicId": "t1",
+      "sectionId": "s3",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Reading",
+      "interaction": "single-select",
+      "reason": "Causal organization versus chronology"
+    },
+    {
+      "number": 3,
+      "questionId": "kaplan_kaplan-knat_t1_s5_lo6_APPLY-MCQ-P",
+      "sourceHash": "eb0314ffafbe009534f89a6aba29a66097af38cef2d4e123a088db4f0173cbfe",
+      "topicId": "t1",
+      "sectionId": "s5",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Reading",
+      "interaction": "single-select",
+      "reason": "Independent evidence versus a repeated source"
+    },
+    {
+      "number": 4,
+      "questionId": "kaplan_kaplan-knat_t2_s1_lo15_APPLY-MCQ-P",
+      "sourceHash": "2e4921be29722bb8487b3e1ba62297e31136ab8a160938038ab422fd113bd9c4",
+      "topicId": "t2",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Mathematics",
+      "interaction": "single-select",
+      "reason": "Inverse signed-number operation"
+    },
+    {
+      "number": 5,
+      "questionId": "kaplan_kaplan-knat_t2_s3_lo14_APPLY-MCQ-P",
+      "sourceHash": "314f7f84884fa7fd24006bd1f649ef5f8f7970715856fe06d181002dfb7cf5da",
+      "topicId": "t2",
+      "sectionId": "s3",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Mathematics",
+      "interaction": "single-select",
+      "reason": "Drawing scale with the actual figure"
+    },
+    {
+      "number": 6,
+      "questionId": "kaplan_kaplan-knat_t2_s5_lo12_APPLY-MCQ-P",
+      "sourceHash": "177b8b5203cf051d371f6caf4f116214b98df640910ea6864914ad85c2de1844",
+      "topicId": "t2",
+      "sectionId": "s5",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Mathematics",
+      "interaction": "single-select",
+      "reason": "Strict inequality with negative division"
+    },
+    {
+      "number": 7,
+      "questionId": "kaplan_kaplan-knat_t3_s1_lo2_APPLY-MCQ-P",
+      "sourceHash": "97bbfb5c329f217730fc129df7db6410fce707e0b314fc547783e53c03f29ffc",
+      "topicId": "t3",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Writing",
+      "interaction": "single-select",
+      "reason": "Concrete supporting example"
+    },
+    {
+      "number": 8,
+      "questionId": "kaplan_kaplan-knat_t3_s4_lo5_APPLY-MCQ-P",
+      "sourceHash": "438e4444560149b26d2d906a147e5b476ca3e49214d27b3f4f4dda93d8762412",
+      "topicId": "t3",
+      "sectionId": "s4",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Writing",
+      "interaction": "single-select",
+      "reason": "Essential and nonessential relative clauses"
+    },
+    {
+      "number": 9,
+      "questionId": "kaplan_kaplan-knat_t4_s1_lo8_APPLY-MCQ-P",
+      "sourceHash": "f7fb3fe19b741aeb9509ec32f169bc17843ca154f608b390b2b5440381053f63",
+      "topicId": "t4",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Science (physiology)",
+      "interaction": "single-select",
+      "reason": "Cardiac output and regional-share table"
+    },
+    {
+      "number": 10,
+      "questionId": "kaplan_kaplan-knat_t4_s6_lo1_APPLY-MCQ-P",
+      "sourceHash": "403ba1fcc6144889046f6e966e53395e1a7c12e6cd353a48c5ed14dec474f083",
+      "topicId": "t4",
+      "sectionId": "s6",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Science (physiology)",
+      "interaction": "single-select",
+      "reason": "Nephron filtration-path figure"
+    }
+  ]
+}

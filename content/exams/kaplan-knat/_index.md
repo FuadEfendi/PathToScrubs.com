@@ -5,10 +5,8 @@ description: Original Reading, Mathematics, Writing and physiology practice for 
 layout: exam
 exam_id: kaplan-knat
 exam_key: knat
-draft: true
+draft: false
 ---
-
-> **Editorial draft — practice is not available.** This section is being prepared for review. No KNAT question inventory, sample test or release date is announced here.
 
 ## Match your preparation to the assessment your school names
 
@@ -42,8 +40,18 @@ Collect your program's exact exam name and sections, application and testing dea
 
 Calculator examples show why this matters: Mayland describes an embedded calculator and prohibits handheld calculators, while Clayton's current page describes a center-supplied four-function calculator. Neither arrangement should be assumed for every program. School score thresholds and retake rules also require their own current evidence.
 
-## Practice and printable resources are pending
+## Practise the four academic sections
 
-The KNAT practice bank is not available yet. No question count, paid-access offering or exact app destination is announced for this bank. The [free-practice page](free-practice-exam/) is a draft reserved for a reviewed sample from accepted, published questions. The [Cheat Sheet page](cheat-sheet/) is a draft reserved for the reviewed article and its two printable editions. These dependencies must be completed before either resource is offered publicly.
+The KNAT bank contains **300 original single-answer practice questions** across Reading, Mathematics, Writing and Science physiology, with worked explanations. Use a short set to identify a missed skill, then check the step that decides the answer.
+
+[Open Kaplan KNAT practice](/app/#/quiz-setup/kaplan-knat) or work through the [ten free sample questions](free-practice-exam/) with answers and explanations. The samples come from this bank; the original demonstrations in the study plan and Cheat Sheet teach methods separately.
+
+These academic practice sets are independent preparation, not an official KNAT administration or a prediction of your admissions score. A short set does not reproduce a complete official section.
+
+## Keep a review and reference beside your practice
+
+The [Cheat Sheet](cheat-sheet/) combines worked examples and practical reference tables. Download its **full 31-page article PDF** for the complete lessons, or its **six-page A4 reference-sheet PDF** for a compact review. The article also links all six individual printable SVG sheets, with portrait or landscape orientation identified for printing.
+
+Use the [study plan](study-plan/) to turn an error into a fresh check. The [exam blueprint](exam-blueprint/) keeps the documented scope in view, and the [testing-conditions guide](exam-experience/) helps you rehearse with the rules that apply to your own program.
 
 [Find official resources and understand their limits](official-resources/) · [Compare the available exam overviews](/exams/)

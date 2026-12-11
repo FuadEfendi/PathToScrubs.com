@@ -1,0 +1,42 @@
+{{- /* Plain authored exhibits use intrinsic dimensions and explicit label
+      anchors/sizes. Validated compiled Vega charts use their scene viewBox.
+      Other transforms/glyph layouts retain original-size scrolling. Actual
+      legibility remains visual QA, not a numeric font acceptance gate. */ -}}
+{{- $svg := . -}}
+{{- $result := dict "eligible" false -}}
+{{- $root := index (findRE `\A<svg\b[^>]*>` $svg 1) 0 -}}
+{{- $typed := and (findRE `\sdata-diagram-type="TYPED"` $root) (not (findRE `(?i)<(?:tspan|use)\b|\s(?:transform|style)="|preserveAspectRatio="none"` $svg)) -}}
+{{- $chart := and (findRE `\sdata-diagram-type="SCIENTIFIC"` $root) (findRE `\sdata-scientific-contract="scientific-svg-v1"` $root) (findRE `\sclass="(?:[^" ]+ )*marks(?: [^" ]+)*"` $root) -}}
+{{- if and (or $typed $chart) (eq (len (findRE `<svg\b` $svg)) 1) -}}
+  {{- $size := findRESubmatch `\sviewBox="0 0 ([0-9]+(?:\.[0-9]+)?) ([0-9]+(?:\.[0-9]+)?)"` $root 1 -}}
+  {{- $native := findRESubmatch `\swidth="([0-9]+(?:\.[0-9]+)?)(?:px)?"` $root 1 -}}
+  {{- $height := findRESubmatch `\sheight="([0-9]+(?:\.[0-9]+)?)(?:px)?"` $root 1 -}}
+  {{- $labels := findRE `<text\b[^>]*>` $svg -}}
+  {{- if and $size $native $height $labels -}}
+    {{- $width := float (index $size 0 1) -}}
+    {{- $high := float (index $size 0 2) -}}
+    {{- $fit := and (gt $width 0) (gt $high 0) (eq $width (float (index $native 0 1))) (eq $high (float (index $height 0 1))) -}}
+    {{- $minimumFont := 0.0 -}}
+    {{- range $labels -}}
+      {{- $font := findRESubmatch `\sfont-size="([0-9]+(?:\.[0-9]+)?)(?:px)?"` . 1 -}}
+      {{- if not $font -}}
+        {{- $fit = false -}}
+      {{- else -}}
+        {{- $fontSize := float (index $font 0 1) -}}
+        {{- if le $fontSize 0 -}}{{- $fit = false -}}{{- end -}}
+        {{- if or (eq $minimumFont 0.0) (lt $fontSize $minimumFont) -}}{{- $minimumFont = $fontSize -}}{{- end -}}
+      {{- end -}}
+      {{- if $typed -}}
+        {{- $x := findRESubmatch `\sx="([0-9]+(?:\.[0-9]+)?)"` . 1 -}}
+        {{- $y := findRESubmatch `\sy="([0-9]+(?:\.[0-9]+)?)"` . 1 -}}
+        {{- if not (and $x $y) -}}
+          {{- $fit = false -}}
+        {{- else if or (gt (float (index $x 0 1)) $width) (gt (float (index $y 0 1)) $high) -}}
+          {{- $fit = false -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if $fit -}}{{- $result = dict "eligible" true "width" $width "height" $high "minimumFont" $minimumFont -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $result -}}

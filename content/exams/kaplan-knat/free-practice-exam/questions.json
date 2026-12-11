@@ -1,0 +1,473 @@
+[
+  {
+    "questionText": "At a city museum, volunteers watched how people looking for the map gallery chose between two hallways. The museum first placed its lobby directory beside the entrance, then moved it to the spot where the lobby opened onto the two hallways. The wall arrows and the information desk stayed in place. The volunteers grouped visitors by whether they had been to the gallery before, not by whether they had been to the museum.\n\nBefore the trial, information desk staff predicted that most people new to the gallery would ask for directions once the directory was moved. The volunteers recorded that while the directory stood by the entrance, most visitors new to the gallery consulted it. Once the directory stood at the hallway junction, most visitors in that group followed the arrows on the lobby wall. Visitors who had been to the gallery before generally went straight to the hallway beside the coatroom in both setups.\n\nAccording to the volunteers, what did most visitors who had never been to the map gallery do to choose a hallway after the directory was moved?",
+    "answers": [
+      {
+        "text": "They consulted the lobby directory before choosing a hallway.",
+        "isCorrect": false,
+        "explanation": "Most visitors new to the gallery consulted the directory when it stood beside the entrance, before it was moved."
+      },
+      {
+        "text": "They asked for directions at the information desk.",
+        "isCorrect": false,
+        "explanation": "Asking for directions was what the information desk staff predicted, not what the volunteers observed most visitors in this group doing."
+      },
+      {
+        "text": "They followed the arrows posted on the lobby wall.",
+        "isCorrect": true,
+        "explanation": "The volunteers observed that most visitors new to the gallery followed the wall arrows when the directory stood at the hallway junction."
+      },
+      {
+        "text": "They went straight to the hallway beside the coatroom.",
+        "isCorrect": false,
+        "explanation": "Going directly to the hallway beside the coatroom was typical of visitors who had already been to the gallery."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "Match the finding to its source, visitor group, and directory location. The question asks for what the volunteers observed, not what the information desk staff expected. In the sentence about the directory at the hallway junction, “that group” refers to the visitors new to the gallery mentioned in the preceding sentence. These visitors could have been to the museum before; what mattered was whether they had visited the gallery. Most of them followed the lobby wall arrows after the directory was moved.",
+      "relatedTerms": [
+        "Explicit details",
+        "Source attribution",
+        "Observation conditions"
+      ]
+    },
+    "id": "kaplan_kaplan-knat_t1_s1_lo1_APPLY-MCQ-P",
+    "customId": "t1_s1_lo1_APPLY-MCQ-P",
+    "version": "2026-12-11-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "kaplan",
+    "examId": "kaplan-knat",
+    "topicId": "t1",
+    "sectionId": "s1",
+    "loId": "lo1",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 1809327697
+  },
+  {
+    "questionText": "After a shower, a fan-shaped patch of sand often lies on the flat landing at the foot of a sloped garden path. As rainwater gathers on the slope, it runs downhill fast enough to carry loose grains of sand. At the landing, the water spreads out and slows. The slower flow can no longer keep some of the grains moving, so they settle across the area where the water spreads. The remaining water runs off the edge of the landing, leaving the fan behind. A nearby level path also gets wet during a shower, but no such patch forms there.\n\nWhich statement best describes how the passage organizes its ideas?",
+    "answers": [
+      {
+        "text": "It recounts the events on the sloped path in the order they happen during and after a shower.",
+        "isCorrect": false,
+        "explanation": "The passage opens with the sand patch already in place, then looks back at what happened during the shower to account for it."
+      },
+      {
+        "text": "It compares what rain leaves behind on the sloped path and on the nearby level path.",
+        "isCorrect": false,
+        "explanation": "The level path provides a brief contrast at the end rather than a second case developed alongside the sloped path."
+      },
+      {
+        "text": "It explains how runoff leaves a fan-shaped patch of sand at the foot of the sloped path.",
+        "isCorrect": true,
+        "explanation": "The passage connects the spreading and slowing of the runoff to the settling of the sand that forms the patch."
+      },
+      {
+        "text": "It describes the layout of the path and landing by following the route the rainwater takes.",
+        "isCorrect": false,
+        "explanation": "The route establishes where the water slows and leaves sand, rather than serving mainly to describe the layout."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "A cause-and-effect passage shows how one event or condition produces another. Here, the sand patch is the outcome to be explained. The runoff moves fast enough to carry sand down the slope. When it spreads out on the landing, it slows and some grains settle. The grains are left across the area where the water spread, forming the fan-shaped patch. The sequence matters not just because one event follows another, but because each step helps explain the next. The nearby level path supplies a contrast, but the passage remains focused on how the patch forms.",
+      "relatedTerms": [
+        "Cause-and-effect structure",
+        "Chronological order",
+        "Comparison and contrast",
+        "Spatial organization"
+      ]
+    },
+    "id": "kaplan_kaplan-knat_t1_s3_lo1_APPLY-MCQ-P",
+    "customId": "t1_s3_lo1_APPLY-MCQ-P",
+    "version": "2026-12-11-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "kaplan",
+    "examId": "kaplan-knat",
+    "topicId": "t1",
+    "sectionId": "s3",
+    "loId": "lo1",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 2095465378
+  },
+  {
+    "questionText": "Two local publications report on flooding at the Briar Road underpass.\n\n**Briar Ledger:** Our reporter saw water covering both lanes of the underpass on Tuesday morning. The county road crew's incident summary lists the reopening time as 3:20 p.m. that day.\n\n**County Weekly:** A photograph taken by our staff photographer on Tuesday morning shows water covering both lanes of the underpass. The town clerk's bulletin lists the reopening time as 3:20 p.m. in an excerpt from the road crew's incident summary.\n\nWhat does the agreement between the two reports add to the evidence about the flooding and the reopening time?",
+    "answers": [
+      {
+        "text": "The reports offer independent evidence for both the flooding and the reopening time.",
+        "isCorrect": false,
+        "explanation": "The clerk's bulletin republishes the road crew's entry, so it does not independently verify the reopening time."
+      },
+      {
+        "text": "The reports share a source for the flooding and offer independent evidence for the reopening time.",
+        "isCorrect": false,
+        "explanation": "The two publications document the flooding separately, but both get the reopening time from the road crew's summary."
+      },
+      {
+        "text": "The reports offer independent evidence for the flooding and share a source for the reopening time.",
+        "isCorrect": true,
+        "explanation": "The reporter's observation and the staff photograph separately document the flooded lanes, while both reports rely on the same incident summary for the time."
+      },
+      {
+        "text": "The reports share a source for each detail: the flooding and the reopening time.",
+        "isCorrect": false,
+        "explanation": "The Weekly's staff photograph provides evidence of the flooded lanes that does not depend on the Ledger reporter's account."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "To decide whether agreement counts as independent corroboration, trace each claim back to the evidence behind it. The Ledger reporter saw water covering both lanes, and the Weekly photographer documented the same condition separately. Their agreement gives readers a second piece of evidence that the lanes were flooded. For the reopening time, the clerk's bulletin is a different document, but its 3:20 p.m. entry comes from the same road crew summary the Ledger used. If that entry were wrong, both publications could repeat the same error.",
+      "relatedTerms": [
+        "Independent corroboration",
+        "Firsthand observation",
+        "Source attribution"
+      ]
+    },
+    "id": "kaplan_kaplan-knat_t1_s5_lo6_APPLY-MCQ-P",
+    "customId": "t1_s5_lo6_APPLY-MCQ-P",
+    "version": "2026-12-11-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "kaplan",
+    "examId": "kaplan-knat",
+    "topicId": "t1",
+    "sectionId": "s5",
+    "loId": "lo6",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 845458425
+  },
+  {
+    "questionText": "An outdoor thermometer reads \\(-3^\\circ\\text{C}\\) at 8 a.m. and \\(-8^\\circ\\text{C}\\) at noon. A student subtracts the 8 a.m. reading from the noon reading and reports the signed change as \\((-8) - (-3) = -5\\).\n\nWhich inverse calculation checks the reported temperature change?",
+    "answers": [
+      {
+        "text": "Add \\(-5\\) to \\(-8\\) and compare the sum with \\(-3\\).",
+        "isCorrect": false,
+        "explanation": "Adding the reported drop to the noon reading applies the drop a second time rather than recovering the earlier reading."
+      },
+      {
+        "text": "Add \\(5\\) to \\(-3\\) and compare the sum with \\(-8\\).",
+        "isCorrect": false,
+        "explanation": "Adding \\(5\\) to the earlier reading checks a rise of 5 degrees, not the reported drop."
+      },
+      {
+        "text": "Add \\(-5\\) to \\(-3\\) and compare the sum with \\(-8\\).",
+        "isCorrect": true,
+        "explanation": "Adding the reported drop to the 8 a.m. reading gives \\(-8\\), which matches the noon reading."
+      },
+      {
+        "text": "Add \\(-8\\) to \\(-3\\) and compare the sum with \\(-5\\).",
+        "isCorrect": false,
+        "explanation": "Adding the two readings replaces subtraction with addition but does not use the proposed difference to recover either reading."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "To check a subtraction, add the proposed difference to the number that was subtracted. The sum should equal the number you subtracted from. Here, the student subtracted the 8 a.m. reading from the noon reading, so the check starts with the 8 a.m. reading and adds the signed change: \\((-3) + (-5) = -8\\). This recovers the noon reading and confirms the reported change.",
+      "relatedTerms": [
+        "Inverse operations",
+        "Subtraction of signed numbers",
+        "Signed change"
+      ]
+    },
+    "id": "kaplan_kaplan-knat_t2_s1_lo15_APPLY-MCQ-P",
+    "customId": "t2_s1_lo15_APPLY-MCQ-P",
+    "version": "2026-12-11-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "kaplan",
+    "examId": "kaplan-knat",
+    "topicId": "t2",
+    "sectionId": "s1",
+    "loId": "lo15",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 820174585
+  },
+  {
+    "questionText": "On the courtyard plan below, **2 cm on the drawing represents 3 m on the ground**. Use the labeled length rather than measuring the image.\n\n![Rectangular courtyard plan with the top side labeled 6 cm.](diagram://visual_c9671e75d7ecf1b2551109a5)\n\nWhat is the actual length of the marked side, in meters?",
+    "answers": [
+      {
+        "text": "4 m",
+        "isCorrect": false,
+        "explanation": "Multiplying by \\(2/3\\) reverses the scale ratio; each centimeter on the drawing represents \\(3/2\\) meters on the ground."
+      },
+      {
+        "text": "7 m",
+        "isCorrect": false,
+        "explanation": "Adding the numerical difference between 3 and 2 treats the scale as a fixed offset rather than a proportional relationship."
+      },
+      {
+        "text": "9 m",
+        "isCorrect": true,
+        "explanation": "The labeled 6 cm contains three 2 cm intervals, each representing 3 m on the ground."
+      },
+      {
+        "text": "18 m",
+        "isCorrect": false,
+        "explanation": "Multiplying 6 by 3 treats every centimeter as 3 m, but the scale assigns 3 m to every 2 cm."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "A drawing scale pairs a length on the plan with its corresponding actual length. The marked side is 6 cm on the plan, which is \\(6 \\div 2 = 3\\) times the 2 cm drawing length in the scale. Multiply the corresponding ground length by the same factor: \\(3 \\times 3\\) m gives **9 m**. The result is already in meters because the scale gives the ground length in meters.",
+      "relatedTerms": [
+        "Drawing scale",
+        "Proportional relationships",
+        "Unit conversion"
+      ]
+    },
+    "id": "kaplan_kaplan-knat_t2_s3_lo14_APPLY-MCQ-P",
+    "customId": "t2_s3_lo14_APPLY-MCQ-P",
+    "version": "2026-12-11-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "kaplan",
+    "examId": "kaplan-knat",
+    "topicId": "t2",
+    "sectionId": "s3",
+    "loId": "lo14",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 1750305236,
+    "diagrams": [
+      {
+        "id": "visual_c9671e75d7ecf1b2551109a5",
+        "renderer": "visual",
+        "format": "svg",
+        "contentType": "image/svg+xml",
+        "sourceHash": "c9671e75d7ecf1b2551109a50b1d272e716080799938039668df3cbed6827803",
+        "rendererVersion": "typed-visual-v1",
+        "storagePath": "question-diagrams/v1/visual/visual_c9671e75d7ecf1b2551109a5.svg",
+        "alt": "Rectangular courtyard plan with the top side labeled 6 cm.",
+        "background": "#FFFFFF",
+        "storageBucket": "tokenizer-mastery-scrubs.firebasestorage.app"
+      }
+    ]
+  },
+  {
+    "questionText": "During a 12-minute test, the water depth in a draining tank is \\(50-3t\\) centimeters, where \\(t\\) is the number of minutes since the test began. An indicator light is on when the depth is strictly below 26 centimeters, so it is on when \\(50-3t<26\\).\n\nWhich bound on \\(t\\) describes when the light is on during the test?",
+    "answers": [
+      {
+        "text": "\\(t\\le 8\\)",
+        "isCorrect": false,
+        "explanation": "This bound puts the light on before 8 minutes, when the water is too deep, and includes 8 minutes, when the depth is exactly 26 centimeters."
+      },
+      {
+        "text": "\\(t\\ge 8\\)",
+        "isCorrect": false,
+        "explanation": "This bound includes exactly 8 minutes, when the water depth equals 26 centimeters rather than being below it."
+      },
+      {
+        "text": "\\(t>8\\)",
+        "isCorrect": true,
+        "explanation": "Dividing \\(-3t<-24\\) by \\(-3\\) reverses the comparison while keeping it strict."
+      },
+      {
+        "text": "\\(t<8\\)",
+        "isCorrect": false,
+        "explanation": "This bound keeps the original comparison direction even though isolating \\(t\\) requires dividing by a negative number."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "Dividing both sides of an inequality by a negative number reverses the comparison without changing whether equality is allowed. Subtracting 50 from both sides gives \\(-3t<-24\\). Dividing by \\(-3\\) then gives \\(t>8\\).\n\nAt exactly 8 minutes, the water is 26 centimeters deep, so the light is off. After 8 minutes, the depth is below 26 centimeters and the light is on for the rest of the test.",
+      "relatedTerms": [
+        "Linear inequalities",
+        "Inequality reversal",
+        "Strict inequality"
+      ]
+    },
+    "id": "kaplan_kaplan-knat_t2_s5_lo12_APPLY-MCQ-P",
+    "customId": "t2_s5_lo12_APPLY-MCQ-P",
+    "version": "2026-12-11-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "kaplan",
+    "examId": "kaplan-knat",
+    "topicId": "t2",
+    "sectionId": "s5",
+    "loId": "lo12",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 987424750
+  },
+  {
+    "questionText": "You're editing a guide for volunteers who lead neighborhood history walks. You plan to end the following paragraph with an example about a footbridge.\n\nWhen you describe a change to the neighborhood, show how it reshaped a routine that residents already had. Visitors can see what's standing in front of them, but they may need your help to picture what people did differently once it was built.\n\nWhich sentence best illustrates the paragraph's main claim?",
+    "answers": [
+      {
+        "text": "At the footbridge, explain how the path students took to school helped planners choose where to build the crossing.",
+        "isCorrect": false,
+        "explanation": "This example shows how an existing routine influenced the bridge's location, not how the bridge changed that routine."
+      },
+      {
+        "text": "At the footbridge, explain how students began walking straight across the creek to school instead of taking the long route through town.",
+        "isCorrect": true,
+        "explanation": "The two school routes show specifically how the new crossing changed something students did regularly."
+      },
+      {
+        "text": "At the footbridge, explain how students carried a banner across the creek as neighbors watched from both banks on opening day.",
+        "isCorrect": false,
+        "explanation": "The opening ceremony is a vivid event, but it does not show how the bridge changed an established routine."
+      },
+      {
+        "text": "At the footbridge, explain how students kept following the path along the creek to the playground after the crossing opened.",
+        "isCorrect": false,
+        "explanation": "The playground trip is a routine, but the example describes it continuing unchanged after the bridge opened."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "A specific example develops a general claim by showing what it looks like in a particular case. Here, the point is not simply to tell a story about the footbridge. It is to show how the bridge changed something residents did regularly. The walk to school was already part of the students' day. Describing both the old trip through town and the new trip directly across the creek lets visitors picture what changed in that routine.",
+      "relatedTerms": [
+        "Controlling idea",
+        "Supporting details",
+        "Concrete examples"
+      ]
+    },
+    "id": "kaplan_kaplan-knat_t3_s1_lo2_APPLY-MCQ-P",
+    "customId": "t3_s1_lo2_APPLY-MCQ-P",
+    "version": "2026-12-11-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "kaplan",
+    "examId": "kaplan-knat",
+    "topicId": "t3",
+    "sectionId": "s1",
+    "loId": "lo2",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 1817520435
+  },
+  {
+    "questionText": "A neighborhood fair has one director and several volunteers. Readers can identify the director by title alone. The announcement has not yet identified any individual volunteer, and only one volunteer organized the book drive.\n\n**Draft sentence:**\n\n> The fair director who teaches art at West High will welcome guests, and the volunteer who organized the book drive will announce the raffle winners.\n\nWhich revision uses commas to preserve the intended meaning?",
+    "answers": [
+      {
+        "text": "The fair director who teaches art at West High will welcome guests, and the volunteer who organized the book drive will announce the raffle winners.",
+        "isCorrect": false,
+        "explanation": "Without commas, the teaching clause reads as if it is needed to identify the director, even though the title alone identifies that person."
+      },
+      {
+        "text": "The fair director who teaches art at West High will welcome guests, and the volunteer, who organized the book drive, will announce the raffle winners.",
+        "isCorrect": false,
+        "explanation": "This punctuation treats the teaching detail as identifying and the book-drive detail as extra, reversing their roles in the announcement."
+      },
+      {
+        "text": "The fair director, who teaches art at West High, will welcome guests, and the volunteer who organized the book drive will announce the raffle winners.",
+        "isCorrect": true,
+        "explanation": "Paired commas set off the extra detail about the director, while the clause identifying the volunteer stays attached to the noun without commas."
+      },
+      {
+        "text": "The fair director, who teaches art at West High, will welcome guests, and the volunteer, who organized the book drive, will announce the raffle winners.",
+        "isCorrect": false,
+        "explanation": "Setting off the book-drive clause treats it as extra information, even though readers need it to know which volunteer the announcement means."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "To decide whether a relative clause needs commas, ask whether readers can still identify the same person if the clause is removed. Here, *the fair director* already identifies one person, so *who teaches art at West High* adds a detail. Put one comma before the clause and another after it because the sentence continues. In contrast, *the volunteer* does not tell readers which of the several volunteers is meant. The clause *who organized the book drive* supplies that identification, so it stays attached to the noun without commas.",
+      "relatedTerms": [
+        "Nonessential relative clause",
+        "Essential relative clause",
+        "Paired commas"
+      ]
+    },
+    "id": "kaplan_kaplan-knat_t3_s4_lo5_APPLY-MCQ-P",
+    "customId": "t3_s4_lo5_APPLY-MCQ-P",
+    "version": "2026-12-11-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "kaplan",
+    "examId": "kaplan-knat",
+    "topicId": "t3",
+    "sectionId": "s4",
+    "loId": "lo5",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 1564655869
+  },
+  {
+    "questionText": "A healthy adult is observed at rest and during steady cycling. During cycling, the leg muscles use more oxygen per minute, but each liter of arterial blood carries the same amount of oxygen as it does at rest.\n\n| Measurement | At rest | During cycling |\n|---|---:|---:|\n| Heart rate (beats/min) | 60 | 100 |\n| Stroke volume (mL/beat) | 75 | 90 |\n| Blood flow to leg muscles (L/min) | 0.9 | 3.6 |\n\nWhich interpretation of these measurements explains how the circulation supports the leg muscles' higher oxygen demand?",
+    "answers": [
+      {
+        "text": "Cardiac output doubles, and the leg muscles receive the same share of it.",
+        "isCorrect": false,
+        "explanation": "If the leg muscles received the same share of twice the cardiac output, their blood flow would rise to 1.8 L/min, not 3.6 L/min."
+      },
+      {
+        "text": "Cardiac output stays the same, and the leg muscles receive a larger share of it.",
+        "isCorrect": false,
+        "explanation": "Redistribution can increase local flow, but here the heart beats faster and pumps more blood per beat, so total output also rises."
+      },
+      {
+        "text": "Cardiac output doubles, and the leg muscles receive a larger share of it.",
+        "isCorrect": true,
+        "explanation": "The heart pumps twice as much blood per minute, and leg muscle flow quadruples, so the leg muscles receive a larger fraction of the total."
+      },
+      {
+        "text": "Cardiac output quadruples, and the leg muscles receive the same share of it.",
+        "isCorrect": false,
+        "explanation": "The fourfold increase is in leg muscle blood flow; heart rate multiplied by stroke volume shows that total output only doubles."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "Cardiac output is the volume of blood the heart pumps per minute. Multiply heart rate by stroke volume: \\(60 \\times 75 = 4{,}500\\) mL/min at rest and \\(100 \\times 90 = 9{,}000\\) mL/min during cycling. The share going to the leg muscles rises from 0.9 out of 4.5 L/min (20%) to 3.6 out of 9.0 L/min (40%).\n\nThe heart pumps more blood overall, and a larger share goes to the working muscles. Because each liter of arterial blood carries the same amount of oxygen in both conditions, four times the local flow delivers four times as much oxygen per minute, helping meet the muscles' increased demand.",
+      "relatedTerms": [
+        "Cardiac output",
+        "Stroke volume",
+        "Regional blood flow",
+        "Oxygen delivery"
+      ]
+    },
+    "id": "kaplan_kaplan-knat_t4_s1_lo8_APPLY-MCQ-P",
+    "customId": "t4_s1_lo8_APPLY-MCQ-P",
+    "version": "2026-12-11-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "kaplan",
+    "examId": "kaplan-knat",
+    "topicId": "t4",
+    "sectionId": "s1",
+    "loId": "lo8",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 1137758420
+  },
+  {
+    "questionText": "In this model of a normal nephron, a dissolved tracer is filtered from the glomerular capillaries. Once filtered, it stays in the tubular fluid until the fluid leaves the collecting duct. Letters mark checkpoints, and arrows show blood flow only.\n\n![Glomerular capillaries have an incoming upper vessel and an outgoing lower vessel marked M. S is in the space inside Bowman's capsule, outside the capillaries. The capsule opens into the proximal tubule. K marks the left arm of the U-shaped loop, which connects to the proximal tubule. P marks the right arm, which connects to the distal tubule. The distal tubule joins the collecting duct, marked R.](diagram://visual_a9d212312332c635cc6d058c)\n\nIn what order does the tracer pass the checkpoints after crossing out of the glomerular capillaries?",
+    "answers": [
+      {
+        "text": "M → K → P → R",
+        "isCorrect": false,
+        "explanation": "M is on the vessel that carries blood away from the glomerulus, not in the capsular space that receives the filtered tracer."
+      },
+      {
+        "text": "S → P → K → R",
+        "isCorrect": false,
+        "explanation": "From S, tubular fluid reaches K on the descending limb before it reaches P on the ascending limb."
+      },
+      {
+        "text": "S → K → P → R",
+        "isCorrect": true,
+        "explanation": "The filtered tracer enters the capsular space at S, passes K and then P along the loop, and reaches the collecting duct at R."
+      },
+      {
+        "text": "M → P → K → R",
+        "isCorrect": false,
+        "explanation": "M is on the outgoing blood vessel, and the order through the loop is reversed: P is downstream of K."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "Glomerular filtration moves water and small solutes from the capillaries into the space inside Bowman's capsule. Blood remaining in the capillaries leaves through the efferent arteriole at M. The tracer has crossed into the filtrate, so it starts at S instead. From there, it flows through the proximal tubule, down the descending limb past K, around the bend, and up the ascending limb past P. The fluid then passes through the distal tubule and enters the collecting duct at R. Follow the connected tubule from the capsule; the blood-flow arrows describe a separate route.",
+      "relatedTerms": [
+        "Glomerular filtration",
+        "Bowman's capsule",
+        "Loop of Henle",
+        "Collecting duct"
+      ]
+    },
+    "id": "kaplan_kaplan-knat_t4_s6_lo1_APPLY-MCQ-P",
+    "customId": "t4_s6_lo1_APPLY-MCQ-P",
+    "version": "2026-12-11-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "kaplan",
+    "examId": "kaplan-knat",
+    "topicId": "t4",
+    "sectionId": "s6",
+    "loId": "lo1",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 844455812,
+    "diagrams": [
+      {
+        "id": "visual_a9d212312332c635cc6d058c",
+        "renderer": "visual",
+        "format": "svg",
+        "contentType": "image/svg+xml",
+        "sourceHash": "a9d212312332c635cc6d058cf844f4387492c71004dee46615a4e0d764db599a",
+        "rendererVersion": "typed-visual-v1",
+        "storagePath": "question-diagrams/v1/visual/visual_a9d212312332c635cc6d058c.svg",
+        "alt": "Glomerular capillaries have an incoming upper vessel and an outgoing lower vessel marked M. S is in the space inside Bowman's capsule, outside the capillaries. The capsule opens into the proximal tubule. K marks the left arm of the U-shaped loop, which connects to the proximal tubule. P marks the right arm, which connects to the distal tubule. The distal tubule joins the collecting duct, marked R.",
+        "background": "#FFFFFF",
+        "storageBucket": "tokenizer-mastery-scrubs.firebasestorage.app"
+      }
+    ]
+  }
+]

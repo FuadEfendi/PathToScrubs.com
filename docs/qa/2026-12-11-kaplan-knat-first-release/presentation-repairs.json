@@ -1,0 +1,36 @@
+{
+  "checkedAtUtc": "2026-12-11T19:35:41.746114+00:00",
+  "status": "PRIMARY_VISUAL_PASS",
+  "sourceFiles": {
+    "assets/hb/modules/custom/scss/index.scss": "1bf3ee14b59776fae2cb23a7c3c941f6a9ce8102a708945b34454d494a24bffd",
+    "assets/js/math.js": "0f2eea7225d5d0fcdf903356701f5f79a082aca10238c32e50f11282b20bc778"
+  },
+  "findings": [
+    {
+      "surface": "Home320px200%both themes",
+      "cause": "Rotated2195px-tall note extended to310.536px beyond305px client;48px padding also split ordinary words excessively.",
+      "repair": "At existing mobile breakpoint, remove decorative rotation and use .75rem padding; retain copy and font size."
+    },
+    {
+      "surface": "Article320px200%both themes",
+      "cause": "Atomic inlineKaTeX fragments in indented list exceeded parent width and reached323px beyond305px client.",
+      "repair": "Screen-only inlineKaTeX container retains font size and complete expression with horizontal scrolling as needed. Existing math accessibility observer also handles inline equations outside display wrappers, adding a focus stop only when overflow exists. Final primary visual finding required white-space:nowrap so the whole expression stays onone scrollable row; see v2/primary-visual-finding.json."
+    }
+  ],
+  "contentAndPdfsUnchanged": true,
+  "fullPdfSha256": "3827105a2b5169689c794707dd3f339ab9839714b858348700ca73c41fc0957a",
+  "compactPdfSha256": "6ebdf2a09be7ad211f939306e8d17ec1c08627214dcc1b50ee03bf23d2cf41e7",
+  "priorFailureEvidence": "final-build-qa/focused-failure-results.json",
+  "finalBuildLog": "build-repair-final.log",
+  "focusedTests": {
+    "file": "focused-tests.log",
+    "tests": 8,
+    "passed": 8,
+    "failed": 0
+  },
+  "appOrFirebaseChanges": false,
+  "newQuestionSubmissions": 0,
+  "primaryVisualCorrection": "final-build-qa/v2/primary-visual-finding.json",
+  "finalBrowser": "final-build-qa/v3/browser-results.json",
+  "primaryReview": "primary-release-acceptance.json"
+}

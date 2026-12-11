@@ -3,10 +3,10 @@ title: Kaplan KNAT Exam Experience
 description: Check your KNAT section limits, calculator, navigation, tutorial, score reporting and retake rules against the instructions for your own program and intake.
 exam_id: kaplan-knat
 weight: 40
-draft: true
+draft: false
 ---
 
-> **Editorial draft.** This guide separates documented examples from conditions you must confirm for your own appointment. Path to Scrubs KNAT practice is not available yet.
+Use this guide to separate documented examples from the conditions for your own appointment. Confirm your program’s current instructions before timed rehearsal.
 
 ## Rehearse the administration you will actually take
 

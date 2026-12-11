@@ -4,7 +4,7 @@ linkTitle: Cheat Sheet
 description: Review Kaplan KNAT passage evidence, quantitative relationships, paragraph revision and ten physiology areas, with worked examples and printable full notes.
 exam_id: kaplan-knat
 weight: 60
-draft: true
+draft: false
 math: true
 date: 2026-12-11
 lastmod: 2026-12-11

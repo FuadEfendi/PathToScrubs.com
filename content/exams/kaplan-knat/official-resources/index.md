@@ -3,10 +3,10 @@ title: Kaplan KNAT Official Resources
 description: Find Kaplan's testing-service information, the Clayton and Mayland four-section KNAT scope, and named school examples that explain why local conditions need checking.
 exam_id: kaplan-knat
 weight: 50
-draft: true
+draft: false
 ---
 
-> **Editorial draft.** Sources were checked December 11, 2026. Path to Scrubs KNAT practice is not available yet; these links do not establish a product release.
+Sources were checked December 11, 2026. Keep provider information, named-school assessment conditions and your own program’s current requirements separate.
 
 ## Choose the source that answers your question
 

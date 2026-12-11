@@ -33,7 +33,7 @@ module:
 params:
   flutterpreview: false
   website_ga4: G-0B4YPQ6YBM
-  description: Find your starting point for nursing entrance prep. Explore ATI TEAS 7, HESI A2, and NLN NEX, and make a plan around your school's requirements.
+  description: Find your starting point for nursing entrance prep. Explore ATI TEAS 7, HESI A2, NLN NEX and Kaplan KNAT, and make a plan around your school's requirements.
   title_separator: '|'
   title_sections: false
   hb:
