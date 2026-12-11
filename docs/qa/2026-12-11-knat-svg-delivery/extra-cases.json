@@ -1,0 +1,22 @@
+[
+  {
+    "kind": "200pct-downloads",
+    "theme": "light",
+    "screenshot": "1440-light-200pct-downloads.jpg"
+  },
+  {
+    "kind": "200pct-sheet-links",
+    "theme": "light",
+    "screenshot": "1440-light-200pct-sheet-links.jpg"
+  },
+  {
+    "kind": "200pct-downloads",
+    "theme": "dark",
+    "screenshot": "1440-dark-200pct-downloads.jpg"
+  },
+  {
+    "kind": "200pct-sheet-links",
+    "theme": "dark",
+    "screenshot": "1440-dark-200pct-sheet-links.jpg"
+  }
+]

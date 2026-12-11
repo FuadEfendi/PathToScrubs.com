@@ -1,0 +1,48 @@
+{
+  "title": "Kaplan KNAT Quick Review and Quick Reference | Path to Scrubs",
+  "canonical": "https://pathtoscrubs.com/exams/kaplan-knat/cheat-sheet/",
+  "pdfLinks": [
+    {
+      "text": "Download the compact Kaplan KNAT reference sheets PDF",
+      "href": "http://127.0.0.1:54723/exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet.pdf"
+    },
+    {
+      "text": "Download the full Kaplan KNAT Cheat Sheet PDF",
+      "href": "http://127.0.0.1:54723/exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet-full.pdf"
+    },
+    {
+      "text": "Clayton State’s linked Kaplan Admissions Test Outline",
+      "href": "https://www.clayton.edu/health/docs/Kaplan%20Admissions%20Test%20Outline.pdf"
+    }
+  ],
+  "sheetLinks": [
+    {
+      "text": "Reading and test plan",
+      "href": "http://127.0.0.1:54723/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-reading.svg"
+    },
+    {
+      "text": "Writing and revision",
+      "href": "http://127.0.0.1:54723/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-writing.svg"
+    },
+    {
+      "text": "Mathematics: formulas and setup",
+      "href": "http://127.0.0.1:54723/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-mathematics.svg"
+    },
+    {
+      "text": "Heart, lungs and blood",
+      "href": "http://127.0.0.1:54723/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-heart-lungs-blood.svg"
+    },
+    {
+      "text": "Fluids, kidneys and feedback",
+      "href": "http://127.0.0.1:54723/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-renal-feedback.svg"
+    },
+    {
+      "text": "Digestion, defense and neural signals",
+      "href": "http://127.0.0.1:54723/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-digestion-defense-senses.svg"
+    }
+  ],
+  "figures": 5,
+  "math": 170,
+  "mathml": 170,
+  "mathErrors": 0
+}

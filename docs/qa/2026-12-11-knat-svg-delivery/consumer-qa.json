@@ -1,0 +1,683 @@
+{
+  "owner": "knat-site-svg-qa-20261211-a1",
+  "checkedAtUtc": "2026-12-11T15:57:14.163017+00:00",
+  "status": "PASS_WITH_RETAINED_BROWSER_EXCEPTION",
+  "scope": "Local draft website delivery QA only. Primary owns source, semantic/A4/grayscale/PDF acceptance and Git. No app or live publication.",
+  "sourceSnapshot": {
+    "snapshotAtUtc": "2026-12-11T15:50:04.005246+00:00",
+    "files": [
+      {
+        "path": "content/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-3e6a92674e857dceacb9e5b3542195f81198d9bf64f1c2c2327241433fbf19df.svg",
+        "bytes": 3392,
+        "sha256": "3e6a92674e857dceacb9e5b3542195f81198d9bf64f1c2c2327241433fbf19df"
+      },
+      {
+        "path": "content/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-466f4bf549d9df5be92a980e8a75a4b12265685ebb5b1f984c07ec084d90ae90.svg",
+        "bytes": 1565,
+        "sha256": "466f4bf549d9df5be92a980e8a75a4b12265685ebb5b1f984c07ec084d90ae90"
+      },
+      {
+        "path": "content/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-4a9c459497ea59912058f049b282fc8c03fcefa322a141ab97ad4e59060bad45.svg",
+        "bytes": 2951,
+        "sha256": "4a9c459497ea59912058f049b282fc8c03fcefa322a141ab97ad4e59060bad45"
+      },
+      {
+        "path": "content/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-9dd6e2a9eb8e5b5e0b4f8ba3fef630c470d5a7bf65de2cd097e292832e1f8fb8.svg",
+        "bytes": 2222,
+        "sha256": "9dd6e2a9eb8e5b5e0b4f8ba3fef630c470d5a7bf65de2cd097e292832e1f8fb8"
+      },
+      {
+        "path": "content/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-db353d608737f42cca79ef0c46a20e092fb69132827975630f6a38d0b8e07821.svg",
+        "bytes": 2219,
+        "sha256": "db353d608737f42cca79ef0c46a20e092fb69132827975630f6a38d0b8e07821"
+      },
+      {
+        "path": "content/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-digestion-defense-senses.svg",
+        "bytes": 11298,
+        "sha256": "56971031c25c21c73d99d7b5b7a159544e0e28a78c78a072ffd42eb84f94b21b"
+      },
+      {
+        "path": "content/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-heart-lungs-blood.svg",
+        "bytes": 10477,
+        "sha256": "e6096262ed11b0f26d81f530a26e976a145349eca930fb3e8fd8f6ab390b8511"
+      },
+      {
+        "path": "content/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-mathematics.svg",
+        "bytes": 10742,
+        "sha256": "81209e68cba1beaa2e27c8f1c5bcc2d282aa1a2f03f4eba31350a2d2ae83c22b"
+      },
+      {
+        "path": "content/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-reading.svg",
+        "bytes": 10013,
+        "sha256": "50964a4884726894bc93e8ad66763c6a1d8dc149748acf58d96e87a8000913ef"
+      },
+      {
+        "path": "content/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-renal-feedback.svg",
+        "bytes": 10782,
+        "sha256": "154308bbeae76d1e7841752744a670d8273a132f57aead3d6dfdb118f40e2a17"
+      },
+      {
+        "path": "content/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-writing.svg",
+        "bytes": 10235,
+        "sha256": "1d145925f3ef0245124fb457d7573fa6c410ea19dcf732febe89838c4f22dc10"
+      },
+      {
+        "path": "content/exams/kaplan-knat/cheat-sheet/index.md",
+        "bytes": 87640,
+        "sha256": "d1b26b21d4ebf47ac9b37c1bbace13fd7af17696fe68c04ab9525cde1aaf7dc3"
+      },
+      {
+        "path": "content/exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet-full.pdf",
+        "bytes": 1271281,
+        "sha256": "3827105a2b5169689c794707dd3f339ab9839714b858348700ca73c41fc0957a"
+      },
+      {
+        "path": "content/exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet.pdf",
+        "bytes": 1129334,
+        "sha256": "6ebdf2a09be7ad211f939306e8d17ec1c08627214dcc1b50ee03bf23d2cf41e7"
+      }
+    ]
+  },
+  "mechanical": {
+    "sheetCount": 6,
+    "sheets": [
+      {
+        "file": "sheet-knat-digestion-defense-senses.svg",
+        "sha256": "56971031c25c21c73d99d7b5b7a159544e0e28a78c78a072ffd42eb84f94b21b",
+        "bytes": 11298,
+        "width": "210mm",
+        "height": "297mm",
+        "viewBox": "0 0 794 1123"
+      },
+      {
+        "file": "sheet-knat-heart-lungs-blood.svg",
+        "sha256": "e6096262ed11b0f26d81f530a26e976a145349eca930fb3e8fd8f6ab390b8511",
+        "bytes": 10477,
+        "width": "210mm",
+        "height": "297mm",
+        "viewBox": "0 0 794 1123"
+      },
+      {
+        "file": "sheet-knat-mathematics.svg",
+        "sha256": "81209e68cba1beaa2e27c8f1c5bcc2d282aa1a2f03f4eba31350a2d2ae83c22b",
+        "bytes": 10742,
+        "width": "297mm",
+        "height": "210mm",
+        "viewBox": "0 0 1123 794"
+      },
+      {
+        "file": "sheet-knat-reading.svg",
+        "sha256": "50964a4884726894bc93e8ad66763c6a1d8dc149748acf58d96e87a8000913ef",
+        "bytes": 10013,
+        "width": "210mm",
+        "height": "297mm",
+        "viewBox": "0 0 794 1123"
+      },
+      {
+        "file": "sheet-knat-renal-feedback.svg",
+        "sha256": "154308bbeae76d1e7841752744a670d8273a132f57aead3d6dfdb118f40e2a17",
+        "bytes": 10782,
+        "width": "297mm",
+        "height": "210mm",
+        "viewBox": "0 0 1123 794"
+      },
+      {
+        "file": "sheet-knat-writing.svg",
+        "sha256": "1d145925f3ef0245124fb457d7573fa6c410ea19dcf732febe89838c4f22dc10",
+        "bytes": 10235,
+        "width": "210mm",
+        "height": "297mm",
+        "viewBox": "0 0 794 1123"
+      }
+    ],
+    "pdfs": {
+      "kaplan-knat-cheat-sheet.pdf": {
+        "pages": 6,
+        "bytes": 1129334,
+        "sha256": "6ebdf2a09be7ad211f939306e8d17ec1c08627214dcc1b50ee03bf23d2cf41e7"
+      },
+      "kaplan-knat-cheat-sheet-full.pdf": {
+        "pages": 31,
+        "bytes": 1271281,
+        "sha256": "3827105a2b5169689c794707dd3f339ab9839714b858348700ca73c41fc0957a"
+      }
+    },
+    "downloads": [
+      {
+        "bundleFile": "figures/sheet-knat-digestion-defense-senses.svg",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "bytes": 11298,
+        "sha256": "56971031c25c21c73d99d7b5b7a159544e0e28a78c78a072ffd42eb84f94b21b",
+        "exactSourceMatch": true
+      },
+      {
+        "bundleFile": "figures/sheet-knat-heart-lungs-blood.svg",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "bytes": 10477,
+        "sha256": "e6096262ed11b0f26d81f530a26e976a145349eca930fb3e8fd8f6ab390b8511",
+        "exactSourceMatch": true
+      },
+      {
+        "bundleFile": "figures/sheet-knat-mathematics.svg",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "bytes": 10742,
+        "sha256": "81209e68cba1beaa2e27c8f1c5bcc2d282aa1a2f03f4eba31350a2d2ae83c22b",
+        "exactSourceMatch": true
+      },
+      {
+        "bundleFile": "figures/sheet-knat-reading.svg",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "bytes": 10013,
+        "sha256": "50964a4884726894bc93e8ad66763c6a1d8dc149748acf58d96e87a8000913ef",
+        "exactSourceMatch": true
+      },
+      {
+        "bundleFile": "figures/sheet-knat-renal-feedback.svg",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "bytes": 10782,
+        "sha256": "154308bbeae76d1e7841752744a670d8273a132f57aead3d6dfdb118f40e2a17",
+        "exactSourceMatch": true
+      },
+      {
+        "bundleFile": "figures/sheet-knat-writing.svg",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "bytes": 10235,
+        "sha256": "1d145925f3ef0245124fb457d7573fa6c410ea19dcf732febe89838c4f22dc10",
+        "exactSourceMatch": true
+      },
+      {
+        "bundleFile": "kaplan-knat-cheat-sheet-full.pdf",
+        "status": 200,
+        "mime": "application/pdf",
+        "bytes": 1271281,
+        "sha256": "3827105a2b5169689c794707dd3f339ab9839714b858348700ca73c41fc0957a",
+        "exactSourceMatch": true
+      },
+      {
+        "bundleFile": "kaplan-knat-cheat-sheet.pdf",
+        "status": 200,
+        "mime": "application/pdf",
+        "bytes": 1129334,
+        "sha256": "6ebdf2a09be7ad211f939306e8d17ec1c08627214dcc1b50ee03bf23d2cf41e7",
+        "exactSourceMatch": true
+      }
+    ],
+    "compactPdfAllSixPagesA4": true,
+    "fiveArticleFiguresUnchanged": true,
+    "allSevenDraftRoutesOmitted": [
+      "exams/kaplan-knat",
+      "exams/kaplan-knat/cheat-sheet",
+      "exams/kaplan-knat/exam-blueprint",
+      "exams/kaplan-knat/exam-experience",
+      "exams/kaplan-knat/free-practice-exam",
+      "exams/kaplan-knat/official-resources",
+      "exams/kaplan-knat/study-plan"
+    ],
+    "productionDataUnchanged": true
+  },
+  "canonical": "https://pathtoscrubs.com/exams/kaplan-knat/cheat-sheet/",
+  "internalLinks": {
+    "checked": 37,
+    "errors": []
+  },
+  "screenChecks": {
+    "articleFigureCases": 30,
+    "downloadAndSheetLinkCases": 12,
+    "viewports": [
+      "320x568",
+      "390x844",
+      "1440x1000"
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "geometryFindings": [],
+    "sixSheetLinksNamed": true,
+    "bothPdfEditionsNamed": true,
+    "katex": 170,
+    "mathml": 170,
+    "mathErrors": 0
+  },
+  "enlargedText": {
+    "rootText": "200%",
+    "viewport": "1440x1000",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "downloadAndSheetLinkScreenshots": 4
+  },
+  "rawSheets": {
+    "count": 6,
+    "review": "All six actual raw SVG documents opened and captured full-size with their white A4 canvas; portrait/landscape orientation preserved. These printable documents are not inline theme-mapped question diagrams."
+  },
+  "nativeAndPrint": {
+    "native": [
+      {
+        "index": 0,
+        "initial": true,
+        "mouse": false,
+        "enter": true,
+        "pass": true
+      },
+      {
+        "index": 1,
+        "initial": true,
+        "mouse": false,
+        "enter": true,
+        "pass": true
+      },
+      {
+        "index": 2,
+        "initial": true,
+        "mouse": false,
+        "enter": true,
+        "pass": true
+      },
+      {
+        "index": 3,
+        "initial": false,
+        "mouse": true,
+        "enter": false,
+        "pass": true
+      }
+    ],
+    "printBefore": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "printDuring": [
+      {
+        "open": true,
+        "visible": true
+      },
+      {
+        "open": true,
+        "visible": true
+      },
+      {
+        "open": true,
+        "visible": true
+      },
+      {
+        "open": true,
+        "visible": true
+      }
+    ],
+    "printAfter": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "actualPrintAfter": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "actualBrowserPrintProduced": true
+  },
+  "browserPdfNavigation": {
+    "compactPdfOpenedFromNamedLink": true,
+    "fullPdfBrowserNavigation": "Not completed after Chrome extension UI blocked automation. Primary accepts exact HTTP readback plus its own complete PDF visual review for this local delivery.",
+    "toolPdfExport": "Compact PDF export returned Content unavailable / Resource was not cached. No product failure inferred. Both PDFs independently returned exact source bytes and application/pdf over localhost HTTP."
+  },
+  "cleanup": {
+    "serverClosed": true,
+    "serverPortConnectionRefused": true,
+    "browserCreatedTabs": 2,
+    "rawSheetTabClosedAndVerifiedAbsent": true,
+    "retainedTab": {
+      "id": "2094047269",
+      "lastVerifiedUrl": "http://127.0.0.1:54723/exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet.pdf",
+      "reason": "Chrome blocked automation because another extension UI was open; documented browser takeover requested. Primary directs preserving pending takeover tab and no further CUA until control is returned.",
+      "state": "Manual takeover pending; current closure cannot be freshly verified.",
+      "nextOwner": "Primary/owner after browser control returns"
+    },
+    "viewportOverrideResetBeforeRawChecks": true,
+    "noOtherUserTabsTouched": true,
+    "workspaceRetainedUntilCommit": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth-website/kaplan-knat-svg-20261211/knat-site-svg-qa-20261211-a1",
+    "server": {
+      "pid": 35702,
+      "host": "127.0.0.1",
+      "port": 54723,
+      "closed": true,
+      "closedAt": "2026-12-11T15:57:13.457Z",
+      "portConnectionRefused": true
+    }
+  },
+  "productionSourceWritesByAgent": [],
+  "sourceBoundary": "No production data/templates/assets/static/app changes by this agent; only task-owned QA evidence.",
+  "primaryAcceptance": "Primary reviewed all six final compact PDF pages in color/grayscale and the full31-page PDF; owning acceptance receipt is separate.",
+  "evidenceSiteDirectory": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-11-knat-svg-delivery",
+  "screenshotManifest": [
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/1440-dark-200pct-downloads.jpg",
+      "sha256": "e60960db038701f38fb761bbba6a20f5688714e4ccb8921423c34e756aa982b7",
+      "bytes": 116561
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/1440-dark-200pct-sheet-links.jpg",
+      "sha256": "2c30d881070b4b7f981d9df47fac4721743ca657d162eb323197d378a96b073a",
+      "bytes": 130125
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/1440-dark-article-figure-1.jpg",
+      "sha256": "e401ddc5c34a041c27e1fe6c1a80303449667371cc7d0ede8d3fe0bb9f7c5c91",
+      "bytes": 121604
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/1440-dark-article-figure-2.jpg",
+      "sha256": "46a07bb6d95fb78657b14c06eb9306ccff04af0e092a4d036de3953011df329c",
+      "bytes": 114900
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/1440-dark-article-figure-3.jpg",
+      "sha256": "8b388d75d8f9f49beed6ad6a002c639299260bcf3b56ad3fb6cf645afaa5320c",
+      "bytes": 100923
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/1440-dark-article-figure-4.jpg",
+      "sha256": "5fabe1f07ae616553b65dbccba32ed41d16104cce20ab4b9803fe10f77d0c06e",
+      "bytes": 98772
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/1440-dark-article-figure-5.jpg",
+      "sha256": "65685c2550b1c1957b493950f3aa6e8982a3531bcba0179db912446fbc4da2fc",
+      "bytes": 116869
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/1440-dark-downloads.jpg",
+      "sha256": "7e40e6cbb63a5e0578f44d73753a92248b5181c8a520641735aaadea7c0b7ff9",
+      "bytes": 106731
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/1440-dark-sheet-links.jpg",
+      "sha256": "5371fdf63fb824ed7860f625d4368489a74b7bcc5b067bd767890d40dc90e4d6",
+      "bytes": 103411
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/1440-light-200pct-downloads.jpg",
+      "sha256": "c0928d471c22ce9b73c9d97333aa3bd845fbb81ea98e616ee9c6a1a91ea4f55b",
+      "bytes": 116013
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/1440-light-200pct-sheet-links.jpg",
+      "sha256": "77b15f7d44d0ffce14f1f1222a5e69fdc82ea5451970def08ff012cf71c0c6d5",
+      "bytes": 129242
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/1440-light-article-figure-1.jpg",
+      "sha256": "6943a66f2ec10f2eefa98baef24577550fb625c7e6c1d5d6b01cfab8370f62f7",
+      "bytes": 120063
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/1440-light-article-figure-2.jpg",
+      "sha256": "26e50adaeabb4fb832fe6145b7afca50761fd4b0cee07fdca44c520dc00c0072",
+      "bytes": 112672
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/1440-light-article-figure-3.jpg",
+      "sha256": "95d3b193361571e16ec77850a722070e8167b8e7427de1a86769f9c2ea2e3328",
+      "bytes": 99232
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/1440-light-article-figure-4.jpg",
+      "sha256": "3743482b8c65b4ffc2f9b058f883d554ec46ccaa9020b5a09b968af6eae1dd63",
+      "bytes": 97091
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/1440-light-article-figure-5.jpg",
+      "sha256": "d5e49f5abeb78fd6a4369addb551f86416e8f81f8d1a9f25a988e8d6541e5eaf",
+      "bytes": 115914
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/1440-light-downloads.jpg",
+      "sha256": "871d6fb9c6ffbe7b074038ee06df9ea9c7d18b5a5c979d43d67f8deca16a748b",
+      "bytes": 108845
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/1440-light-sheet-links.jpg",
+      "sha256": "0de8654d314ca84ec803f012e20f2f26f3214791bd2b74fbc0a8a4451a76b59d",
+      "bytes": 101526
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/320-dark-article-figure-1.jpg",
+      "sha256": "400ce723b98bfa7aee6410a0fb134584fe82949536596a62ac5825a88b7a67c0",
+      "bytes": 19722
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/320-dark-article-figure-2.jpg",
+      "sha256": "14d9f720b56ed8f9f872f38a8fc9b988d27a1686728e085a7e549a74e4320c7f",
+      "bytes": 24519
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/320-dark-article-figure-3.jpg",
+      "sha256": "2b3a2b44687ae196b8f4efe0b1965c677d95886073e7307791dcad99fbbe56b5",
+      "bytes": 24891
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/320-dark-article-figure-4.jpg",
+      "sha256": "de0c00689953f35f65c5684c43d160e4ef82c4c4bcc809fdefdc90adca647d44",
+      "bytes": 24248
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/320-dark-article-figure-5.jpg",
+      "sha256": "f2313e49ac7c975b14ad01d101d1c005482d1a9856df950270aab396b8533c0f",
+      "bytes": 22457
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/320-dark-downloads.jpg",
+      "sha256": "4c1678c3173d2433f5524d3bb1c116117a7d4c810f83f99dc18e3ef6216fd1af",
+      "bytes": 27055
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/320-dark-sheet-links.jpg",
+      "sha256": "84b29c8687244f872b909a6b863d1d2be11c54563e8e3031fd93246645883776",
+      "bytes": 35059
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/320-light-article-figure-1.jpg",
+      "sha256": "d6eafdf3d6a7e28b3144414f1e28ab777b23f0ddaee569493873ed3a9a8a0191",
+      "bytes": 17809
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/320-light-article-figure-2.jpg",
+      "sha256": "27a3834dc20155cb836381d58556c1c0007204680bee3e207c804856e91c6161",
+      "bytes": 23249
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/320-light-article-figure-3.jpg",
+      "sha256": "09d21993ea53e62ddcdfe59c7daa4615e82659cecb4f25c3cd193fc1dcb0d7d7",
+      "bytes": 23354
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/320-light-article-figure-4.jpg",
+      "sha256": "44ce45660e5f3aa193985dc2cd9330b7d856770cfc99c3d48e25ae3c9a1515f5",
+      "bytes": 23049
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/320-light-article-figure-5.jpg",
+      "sha256": "ac89ca0da268ee0e553ff0f6e0aa86fc91214a2ed50139b4297ba68d6e4140a0",
+      "bytes": 21091
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/320-light-downloads.jpg",
+      "sha256": "20c4858ea81913205a983aa0e93e8b5b645716971e89cf5777a36c2d1631308d",
+      "bytes": 26626
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/320-light-sheet-links.jpg",
+      "sha256": "ea861dc7cc840d760ee52d01863a3e904934525431ac02017fd3f3ec1b6a40f5",
+      "bytes": 34567
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/390-dark-article-figure-1.jpg",
+      "sha256": "ad8d89f02ce4683507ff8985bad84ddbb90ec11fbe23421243c0101267b59a1a",
+      "bytes": 43374
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/390-dark-article-figure-2.jpg",
+      "sha256": "e484007fbbfb8f4b7219d7f817b9e330ce3d4e63ae590bdb4c07788da51b86c9",
+      "bytes": 54418
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/390-dark-article-figure-3.jpg",
+      "sha256": "303acf8b50c444f9047c70319d42ee01fcc0b717cff78c521fdf961aebb0fc4d",
+      "bytes": 45860
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/390-dark-article-figure-4.jpg",
+      "sha256": "c46585b4974103512efa7e6c94512f96d134946c5665fced57ca61e21dedba8c",
+      "bytes": 50492
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/390-dark-article-figure-5.jpg",
+      "sha256": "6b6ba9a53797061fed9d5aa443f8c69df8225581335ab7e6eaaf2778a5dd0ac7",
+      "bytes": 50612
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/390-dark-downloads.jpg",
+      "sha256": "3c84ffd1b4967a69159c364651b382a46a2ab01abd8891f83d72a16af7a4ba73",
+      "bytes": 50950
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/390-dark-sheet-links.jpg",
+      "sha256": "91c9b2bd7f9b58c10b81554ad9d64d9b758af17050e0f6faa15877d2fa20a430",
+      "bytes": 57190
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/390-light-article-figure-1.jpg",
+      "sha256": "619dd954c3607e1a47f8a68747829e5f465dbe98cee9d931da80e02a1fc05615",
+      "bytes": 40995
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/390-light-article-figure-2.jpg",
+      "sha256": "833fb33e469c63596f99d2c96fd551bf94957a5b3041f7e47b5242470c5e7375",
+      "bytes": 52390
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/390-light-article-figure-3.jpg",
+      "sha256": "a40f9c0fc7228821c80f7518c266506d7707796171695d54a302f29f8e580942",
+      "bytes": 43737
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/390-light-article-figure-4.jpg",
+      "sha256": "c6b54044adf9b358f218c57d2923555c6b16f598e2345426753274095518ee4f",
+      "bytes": 48575
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/390-light-article-figure-5.jpg",
+      "sha256": "25086455952a342c488800f5bb474cd9cfe82669a187091c091a9a5c73741868",
+      "bytes": 48809
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/390-light-downloads.jpg",
+      "sha256": "a77e55246b5602ab79848697e1c87ba5fcaa55ffca148768005ba86546fabb8e",
+      "bytes": 50262
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/390-light-sheet-links.jpg",
+      "sha256": "ec89cf44aefd78dc107eb131abdf14b065b3f3364a6f68c5cfec8bf188162fab",
+      "bytes": 56395
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/816-print-sheet-links.jpg",
+      "sha256": "f4d1d6aa88ca656e1385a67d5ab87b3b8f4c402f5d10bd0cec54945c9b06b665",
+      "bytes": 106950
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/contact-1440-dark-figures.jpg",
+      "sha256": "f6c2c8fcc9a219c6666c09da7e7db46c06ae744c50542d70434b574892682150",
+      "bytes": 114196
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/contact-1440-light-figures.jpg",
+      "sha256": "781fdeafe9b8fd2b677052e631be9a19f57beee8bc3360a2ce01f1a3133efc46",
+      "bytes": 106570
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/contact-320-dark-figures.jpg",
+      "sha256": "0da824305696c15567efeca52845cabe0d26c4913b9e3696055a61f99b77efeb",
+      "bytes": 140581
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/contact-320-light-figures.jpg",
+      "sha256": "6840ddc23b7d457894ded42f61d4e6e2a6cc1b8edfd2e19ac9de06fd9df0d4fc",
+      "bytes": 134200
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/contact-390-dark-figures.jpg",
+      "sha256": "9688900388fd7f9644df1407ea4f6a184b221c93aefbbeab3a2b9632b1df0341",
+      "bytes": 120622
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/contact-390-light-figures.jpg",
+      "sha256": "26d86ddc11aeec9a3c21a701d1131ecf1b2c44f02e1262a101fd5246741d75ce",
+      "bytes": 112262
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/contact-dark-download-links.jpg",
+      "sha256": "ba415e921cc966bf70d8ef55b5cab1bf3aa31062d266f1e94a6b003dc81d7ef0",
+      "bytes": 218515
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/contact-light-download-links.jpg",
+      "sha256": "1c9d54121d7ab6ea0a200c7ff18842682125ba525b722164eb9cac810a6faf26",
+      "bytes": 212474
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/contact-raw-a4.jpg",
+      "sha256": "ee6fec60d7eb2ddfc4e4d7a5b21ecb2ad949efa927d21bf67b7796bc08b66897",
+      "bytes": 300846
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/sheet-1-raw-a4.jpg",
+      "sha256": "8164548ad9fcc4286e3c01386361ef41ae7ca660ca8c07f5030794a5c2455a8f",
+      "bytes": 209802
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/sheet-2-raw-a4.jpg",
+      "sha256": "463dec403d84dc437f221dab07ce7155f90fbed44d043dfdb06e20f0f0459d89",
+      "bytes": 222172
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/sheet-3-raw-a4.jpg",
+      "sha256": "89141abb7f49ac1cc832ad973999197571479390f04409d47b25583a6a600992",
+      "bytes": 231424
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/sheet-4-raw-a4.jpg",
+      "sha256": "f892d8da5538721a3e9895a3f5af6a7b1dacc122962a5ca742e88ee1fa5cd9db",
+      "bytes": 196950
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/sheet-5-raw-a4.jpg",
+      "sha256": "e324a624157cc2417596e6af486e291da16e6dcfecaff44bf1bcd0efdb0d9f8f",
+      "bytes": 210843
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-svg-delivery/screenshots/sheet-6-raw-a4.jpg",
+      "sha256": "5f88964655801d1884e9e79d0feab421716a5d47582106da588ec6e0e8ad4667",
+      "bytes": 252634
+    }
+  ],
+  "questionSubmission": {
+    "phases": [],
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  },
+  "paidProviderCalls": 0,
+  "gitDeployment": "No Git or deployment actions by this agent."
+}

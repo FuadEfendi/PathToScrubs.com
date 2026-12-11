@@ -10,7 +10,7 @@ date: 2026-12-11
 lastmod: 2026-12-11
 ---
 
-[Download the full Kaplan KNAT Cheat Sheet PDF](kaplan-knat-cheat-sheet-full.pdf) (31 pages, 1.26 MB).
+[Download the compact Kaplan KNAT reference sheets PDF](kaplan-knat-cheat-sheet.pdf) (6 A4 pages, 1,129 KB) · [Download the full Kaplan KNAT Cheat Sheet PDF](kaplan-knat-cheat-sheet-full.pdf) (31 pages, 1.27 MB).
 
 This cheat sheet helps you prepare for the Kaplan Nursing Admission Test by pairing a section-by-section review with formula tables, decision rules, and original practice questions.
 
@@ -711,6 +711,17 @@ For the named timings, a useful practice check is **about halfway through the it
 | Later items suffer under time pressure | Compare completed items and remaining minutes at a planned checkpoint. Practice with only the tools your program permits. |
 
 **Sources for scope and logistics:** [Kaplan Nursing Admissions Test provider page](https://kaplan.com/institutions-educators/higher-education/nursing-schools/nursing-admissions-test) · [Clayton State University Kaplan test instructions](https://www.clayton.edu/health/nursing/programs/bsn/kaplan-test.php) · [Clayton State’s linked Kaplan Admissions Test Outline](https://www.clayton.edu/health/docs/Kaplan%20Admissions%20Test%20Outline.pdf) · [Mayland Community College Kaplan testing resources](https://www.mayland.edu/kaplan-testing-resources/). Use your own program’s current instructions for the test you are assigned.
+
+## Printable reference sheets
+
+The compact PDF contains six A4 reference sheets. Print at actual size, using the portrait or landscape orientation of each page. You can also open or print an individual SVG:
+
+1. [Reading and test plan](figures/sheet-knat-reading.svg)
+2. [Writing and revision](figures/sheet-knat-writing.svg)
+3. [Mathematics: formulas and setup](figures/sheet-knat-mathematics.svg)
+4. [Heart, lungs and blood](figures/sheet-knat-heart-lungs-blood.svg)
+5. [Fluids, kidneys and feedback](figures/sheet-knat-renal-feedback.svg)
+6. [Digestion, defense and neural signals](figures/sheet-knat-digestion-defense-senses.svg)
 
 <script>
 (function () {

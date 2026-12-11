@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="kw-title kw-desc">
+  <title id="kw-title">Kaplan KNAT: Writing and revision</title>
+  <desc id="kw-desc">Choose the right scale of revision, test sentence placement, match transitions to meaning, and use clause structure to check punctuation.</desc>
+  <style>
+    .kw text{font-family:Arial,'DejaVu Sans',sans-serif;fill:#252739;font-size:14.4px}
+    .kw .hero{font-size:41px;font-weight:700;letter-spacing:-.9px}
+    .kw .section{font-size:21px;font-weight:700}
+    .kw .card{font-size:20px;font-weight:700}
+    .kw .tag{font-size:12.3px;font-weight:700;letter-spacing:1px;fill:#583f72}
+    .kw .label{font-size:12.5px;font-weight:700;letter-spacing:.55px;fill:#583f72}
+    .kw .small{font-size:13px;fill:#48425a}
+    .kw .gridtext{font-size:14px}
+    .kw .bold{font-weight:700}
+    .kw .rule{fill:none;stroke:#d3cbdc;stroke-width:1}
+  </style>
+  <rect width="794" height="1123" fill="#fff"/>
+  <g class="kw">
+    <text x="36" y="46" class="tag">KAPLAN KNAT / WRITING</text>
+    <text x="758" y="46" text-anchor="end" class="tag">21 TOTAL ITEMS / 45 MIN IN NAMED OUTLINE</text>
+    <text x="34" y="88" class="hero">Writing: fix the right level</text>
+    <text x="36" y="112">Choose a revision that serves the purpose and audience without adding unsupported meaning.</text>
+
+    <g fill="#f2edf6">
+      <rect x="36" y="133" width="230" height="100" rx="6"/>
+      <rect x="282" y="133" width="230" height="100" rx="6"/>
+      <rect x="528" y="133" width="230" height="100" rx="6"/>
+    </g>
+    <path d="M43 134H259M289 134H505M535 134H751" fill="none" stroke="#674780" stroke-width="3"/>
+    <text x="49" y="155" class="label">01 / DEVELOPMENT</text>
+    <text x="49" y="180" class="card">Whole passage</text>
+    <text x="49" y="203">Does it support the main purpose?<tspan x="49" dy="18">Read beyond marked words.</tspan></text>
+    <text x="295" y="155" class="label">02 / PARAGRAPH LOGIC</text>
+    <text x="295" y="180" class="card">Sentence order</text>
+    <text x="295" y="203">What must the reader know first?<tspan x="295" dy="18">Test both sides of an insertion.</tspan></text>
+    <text x="541" y="155" class="label">03 / MECHANICS</text>
+    <text x="541" y="180" class="card">Clause or word</text>
+    <text x="541" y="203">Find the exact structure or rule.<tspan x="541" dy="18">Check meaning after the repair.</tspan></text>
+
+    <text x="36" y="262" class="section">Revision moves</text>
+    <text x="412" y="262" class="section">Transition test</text>
+    <path d="M36 273H384M412 273H758M36 300H384M412 300H758M36 325H384M412 325H758M36 350H384M412 350H758M36 375H384M412 375H758M36 400H384M412 400H758M36 425H384M412 425H758" class="rule"/>
+    <g class="bold">
+      <text x="36" y="292">Add</text><text x="36" y="317">Delete</text><text x="36" y="342">Move</text>
+      <text x="36" y="367">Open</text><text x="36" y="392">Close</text><text x="36" y="417">Clarify</text>
+      <text x="412" y="292">Addition</text><text x="412" y="317">Contrast</text><text x="412" y="342">Concession</text>
+      <text x="412" y="367">Result</text><text x="412" y="392">Example</text><text x="412" y="417">Sequence</text>
+    </g>
+    <text x="105" y="292">Fill a gap: evidence, definition or bridge.</text>
+    <text x="105" y="317">Cut drift or repetition; preserve links.</text>
+    <text x="105" y="342">After its referent; before dependent ideas.</text>
+    <text x="105" y="367">Set an aim the body actually delivers.</text>
+    <text x="105" y="392">Draw together points already supported.</text>
+    <text x="105" y="417">Keep actor, timing, limits and meaning.</text>
+    <text x="505" y="292"><tspan font-style="italic">also</tspan> → a point in the same direction</text>
+    <text x="505" y="317"><tspan font-style="italic">however</tspan> → a shift or limit</text>
+    <text x="505" y="342"><tspan font-style="italic">although</tspan> → grant a point, then qualify</text>
+    <text x="505" y="367"><tspan font-style="italic">therefore</tspan> → a supported consequence</text>
+    <text x="505" y="392"><tspan font-style="italic">for example</tspan> → a specific instance</text>
+    <text x="505" y="417"><tspan font-style="italic">next</tspan> → the actual order of steps</text>
+
+    <text x="36" y="461" class="section">Clause boundaries &amp; commas</text>
+    <text x="758" y="460" text-anchor="end" class="small">IC = can stand alone · DC = cannot stand alone</text>
+    <rect x="36" y="474" width="722" height="231" rx="5" fill="#fff" stroke="#d3cbdc"/>
+    <path d="M41 474H753Q758 474 758 479V498H36V479Q36 474 41 474Z" fill="#e8e0ef"/>
+    <path d="M37 521H757V544H37ZM37 567H757V590H37ZM37 613H757V636H37ZM37 659H757V682H37Z" fill="#f7f4f9"/>
+    <path d="M222 498V705M493 498V705" class="rule"/>
+    <g class="label">
+      <text x="48" y="491">STRUCTURE</text><text x="234" y="491">DEFAULT CHOICE</text><text x="505" y="491">EXAMPLE</text>
+    </g>
+    <g class="gridtext">
+      <text x="48" y="514" class="bold">IC + IC</text><text x="234" y="514">Period; semicolon; comma + FANBOYS</text><text x="505" y="514">A light blinked, so staff checked.</text>
+      <text x="48" y="537" class="bold">IC + however + IC</text><text x="234" y="537">Period/semicolon before; comma after</text><text x="505" y="537">I called; however, no one answered.</text>
+      <text x="48" y="560" class="bold">Introductory DC + IC</text><text x="234" y="560">Comma after the introductory DC</text><text x="505" y="560">When the bell rang, we left.</text>
+      <text x="48" y="583" class="bold">IC + essential DC</text><text x="234" y="583">Usually no comma before the DC</text><text x="505" y="583">We left because the bell rang.</text>
+      <text x="48" y="606" class="bold">Complete clause → list</text><text x="234" y="606">Colon after the complete clause</text><text x="505" y="606">Bring two things: a pen and a folder.</text>
+      <text x="48" y="629" class="bold">Two verbs; one subject</text><text x="234" y="629">Usually no comma before the join</text><text x="505" y="629">Staff moved the sheet and left.</text>
+      <text x="48" y="652" class="bold">Essential modifier</text><text x="234" y="652">No isolating commas; identifies a subset</text><text x="505" y="652">Tutors who worked got a note.</text>
+      <text x="48" y="675" class="bold">Nonessential modifier</text><text x="234" y="675">Set off both sides; adds a detail</text><text x="505" y="675">The tutors, who worked, got a note.</text>
+      <text x="48" y="698" class="bold">Series with inner commas</text><text x="234" y="698">Semicolons may separate larger items</text><text x="505" y="698">Dover, Delaware; Albany, New York</text>
+    </g>
+    <text x="36" y="727" class="small">FANBOYS: for, and, nor, but, or, yet, so. A lone DC is a fragment; a comma alone can’t join two ICs.</text>
+
+    <text x="36" y="768" class="section">Mechanics scan</text>
+    <text x="412" y="768" class="section">Worked edit · sign-in sheet</text>
+    <text x="36" y="796"><tspan class="bold">Agreement:</tspan> Find the subject head. The list <tspan font-style="italic">is</tspan>;<tspan x="36" dy="16">the rooms <tspan font-style="italic">are</tspan>. Ignore interrupting phrases.</tspan></text>
+    <text x="36" y="827"><tspan class="bold">Tense:</tspan> Keep the timeline. Shift tense only<tspan x="36" dy="16">when time or meaning shifts.</tspan></text>
+    <text x="36" y="858"><tspan class="bold">Reference:</tspan> If “she” could be Lea or Mira,<tspan x="36" dy="16">name the person who left.</tspan></text>
+    <text x="36" y="889"><tspan class="bold">Case:</tspan> “Called Jo and me” → “called me.”<tspan x="36" dy="16">“Jo and I called” uses the subject form.</tspan></text>
+    <text x="36" y="920"><tspan class="bold">Modifier:</tspan> Who checked the labels?<tspan x="36" dy="16">“After checking, the tutor shelved the calculators.”</tspan></text>
+    <text x="36" y="951"><tspan class="bold">Parallelism:</tspan> “Labeling, sorting and storing”<tspan x="36" dy="16">uses matching forms for matching jobs.</tspan></text>
+    <text x="36" y="982"><tspan class="bold">Apostrophe:</tspan> Tutors is plural; tutors’ is possessive.<tspan x="36" dy="16">It’s = it is / it has. Its marks possession.</tspan></text>
+    <text x="36" y="1018" class="small">Affect usually means influence; effect usually means result.</text>
+
+    <rect x="406" y="779" width="352" height="237" rx="6" fill="#f5f1f7"/>
+    <text x="419" y="798">
+      <tspan x="419">(1) The music lab moved its sign-in sheet from</tspan>
+      <tspan x="419" dy="18">the back counter to the entrance. (2) A sign</tspan>
+      <tspan x="419" dy="18">pointed to the new spot. (3) The counter was</tspan>
+      <tspan x="419" dy="18">replaced six years ago. (4) Staff checked the</tspan>
+      <tspan x="419" dy="18">sheet daily. (5) Entries were easier to find,</tspan>
+      <tspan x="419" dy="18">students still forgot to sign out.</tspan>
+    </text>
+    <path d="M419 902H745" class="rule"/>
+    <text x="419" y="922"><tspan class="bold">Delete (3):</tspan> The counter’s age is irrelevant.</text>
+    <text x="419" y="942"><tspan class="bold">Insert after (2):</tspan> “It read ‘Sign in here.’”<tspan x="419" dy="16">Now “it” has a clear antecedent: the sign.</tspan></text>
+    <text x="419" y="978"><tspan class="bold">Repair (5):</tspan> “Entries were easier to find, but<tspan x="419" dy="17">students still forgot to sign out.”</tspan></text>
+
+    <rect x="36" y="1033" width="722" height="30" rx="5" fill="#e8e0ef"/>
+    <text x="48" y="1053" class="label">FINAL CHECK</text>
+    <text x="159" y="1053">Find subject, verb and clause boundaries. Give “no change” the same tests.</text>
+    <path d="M36 1075H758" class="rule"/>
+    <text x="36" y="1096" class="small">Practice: name the level of each edit and explain why the nearest alternative fails.</text>
+    <text x="758" y="1096" text-anchor="end" class="tag">02 / 06</text>
+  </g>
+  <text x="758" y="21" text-anchor="end" style="font-family:Arial,sans-serif;font-size:10px;fill:#475569">Path to Scrubs · pathtoscrubs.com</text>
+</svg>

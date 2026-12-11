@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="ks-title ks-desc">
+  <title id="ks-title">Kaplan KNAT Science: Digestion, defense and neural signals</title>
+  <desc id="ks-desc">Four normal physiology reference areas: gastrointestinal function, immune defenses, nervous-system signaling, and sensory transduction.</desc>
+  <defs>
+    <marker id="ks-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#315777"/></marker>
+  </defs>
+  <style>
+    .ks text{font-family:Arial,'DejaVu Sans',sans-serif;fill:#202b37;font-size:14.3px}
+    .ks .hero{font-size:38px;font-weight:700;letter-spacing:-.9px}
+    .ks .section{font-size:22px;font-weight:700}
+    .ks .subhead{font-size:16px;font-weight:700}
+    .ks .tag{font-size:12.3px;font-weight:700;letter-spacing:1px;fill:#6b452c}
+    .ks .label{font-size:12.4px;font-weight:700;letter-spacing:.45px;fill:#315777}
+    .ks .small{font-size:13px;fill:#414d5c}
+    .ks .bold{font-weight:700}
+    .ks .rule{fill:none;stroke:#cdd3da;stroke-width:1}
+    .ks .arrow{fill:none;stroke:#315777;stroke-width:1.7;marker-end:url(#ks-arrow)}
+  </style>
+  <rect width="794" height="1123" fill="#fff"/>
+  <g class="ks">
+    <text x="36" y="46" class="tag">KAPLAN KNAT / SCIENCE 3 OF 3</text>
+    <text x="758" y="46" text-anchor="end" class="tag">NORMAL PHYSIOLOGY</text>
+    <text x="34" y="87" class="hero">Digestion, defense &amp; neural signals</text>
+    <text x="36" y="112">Trace the route, then distinguish the organ, signal, receptor or response the question asks for.</text>
+    <path d="M397 132V1067" class="rule"/>
+
+    <text x="36" y="150" class="section">Gastrointestinal system</text>
+    <rect x="36" y="162" width="349" height="68" rx="6" fill="#f5ede3"/>
+    <text x="48" y="182">
+      <tspan x="48">Mouth → pharynx → esophagus → stomach</tspan>
+      <tspan x="48" dy="18">→ duodenum → jejunum → ileum → large</tspan>
+      <tspan x="48" dy="18">intestine → rectum → anus</tspan>
+    </text>
+    <text x="36" y="251"><tspan class="bold">Peristalsis</tspan> propels; <tspan class="bold">segmentation</tspan> mixes.<tspan x="36" dy="18">Food does not pass through accessory organs.</tspan></text>
+    <path d="M36 280H385M36 324H385M36 365H385M36 406H385M36 447H385M36 505H385M36 531H385" class="rule"/>
+    <g class="bold">
+      <text x="36" y="299">Mouth</text><text x="36" y="340">Stomach</text>
+      <text x="36" y="381">Duodenum</text><text x="36" y="422">Bile</text>
+      <text x="36" y="463" style="font-size:13px">Small bowel</text><text x="36" y="522" style="font-size:13px">Large bowel</text>
+    </g>
+    <text x="121" y="299">Chewing is mechanical. Salivary<tspan x="121" dy="17">amylase begins starch digestion.</tspan></text>
+    <text x="121" y="340">Churns. Parietal: acid + intrinsic factor.<tspan x="121" dy="17">Chief: pepsinogen → pepsin in acid.</tspan></text>
+    <text x="121" y="381">Receives acidic chyme, bile, pancreatic<tspan x="121" dy="17">enzymes and bicarbonate (buffers acid).</tspan></text>
+    <text x="121" y="422">Liver makes it; gallbladder stores it.<tspan x="121" dy="17">Bile emulsifies; lipase digests fat.</tspan></text>
+    <text x="121" y="463">Most nutrients and much water are<tspan x="121" dy="17">absorbed. Villi add area. Ileum takes up</tspan><tspan x="121" dy="17">bile salts and B₁₂ with intrinsic factor.</tspan></text>
+    <text x="121" y="522">Recovers water/salts; compacts waste.</text>
+    <rect x="36" y="540" width="349" height="112" rx="6" fill="#f5ede3"/>
+    <text x="48" y="559">
+      <tspan x="48">Sugars/amino acids → portal blood → liver.</tspan>
+      <tspan x="48" dy="17">Long-chain fats → chylomicrons → lacteals.</tspan>
+      <tspan x="48" dy="17">Duodenal acid → secretin → bicarbonate.</tspan>
+      <tspan x="48" dy="17">Fat/protein products → CCK → pancreatic</tspan>
+      <tspan x="48" dy="17">enzymes + gallbladder contraction.</tspan>
+      <tspan x="48" dy="17" class="small">CCK = cholecystokinin. Gastrin supports gastric acid.</tspan>
+    </text>
+
+    <text x="36" y="681" class="section">Immune &amp; lymphatic defense</text>
+    <text x="36" y="705"><tspan class="bold">Innate:</tspan> rapid pattern-based defense.<tspan x="36" dy="18"><tspan class="bold">Adaptive:</tspan> specific recognition and memory.</tspan></text>
+    <path d="M36 733H385M36 757H385M36 797H385M36 837H385M36 860H385M36 900H385M36 940H385M36 974H385" class="rule"/>
+    <g class="bold">
+      <text x="36" y="750">Barriers</text><text x="36" y="774">Inflammation</text>
+      <text x="36" y="814">Phagocytes</text><text x="36" y="854">Complement</text>
+      <text x="36" y="877">B cells</text><text x="36" y="917">T cells</text>
+      <text x="36" y="955">Organs</text>
+    </g>
+    <text x="132" y="750">Skin, mucus and cilia block or remove.</text>
+    <text x="132" y="774">↑ local flow, permeability and cell influx;<tspan x="132" dy="17">can occur with sterile injury.</tspan></text>
+    <text x="132" y="814">Neutrophils and macrophages ingest.<tspan x="132" dy="17">Dendritic cells present antigen to T cells.</tspan></text>
+    <text x="132" y="854">Proteins tag, inflame or damage targets.</text>
+    <text x="132" y="877">Plasma cells secrete antibodies;<tspan x="132" dy="17">activated B cells can also form memory.</tspan></text>
+    <text x="132" y="917">Helper T cells coordinate; cytotoxic T<tspan x="132" dy="17">cells kill infected or abnormal host cells.</tspan></text>
+    <text x="132" y="955">Nodes sample lymph; spleen, blood.<tspan x="132" dy="16">T cells mature in the thymus.</tspan></text>
+    <rect x="36" y="983" width="349" height="81" rx="6" fill="#f5ede3"/>
+    <text x="48" y="1002">
+      <tspan x="48"><tspan class="bold">Active:</tspan> your own response can build memory</tspan>
+      <tspan x="48" dy="17">(e.g., vaccination). <tspan class="bold">Passive:</tspan> preformed antibodies</tspan>
+      <tspan x="48" dy="17">(e.g., maternal IgG); quick, temporary protection,</tspan>
+      <tspan x="48" dy="17">no recipient memory from the transfer itself.</tspan>
+    </text>
+
+    <text x="409" y="150" class="section">Neurology</text>
+    <g fill="#eaf0f7" stroke="#cad7e4">
+      <rect x="409" y="162" width="103" height="69" rx="6"/>
+      <rect x="528" y="162" width="103" height="69" rx="6"/>
+      <rect x="647" y="162" width="111" height="69" rx="6"/>
+    </g>
+    <path d="M514 195H526" class="arrow"/>
+    <path d="M633 195H645" class="arrow"/>
+    <text x="460" y="181" text-anchor="middle" class="label">SENSING</text>
+    <text x="460" y="201" text-anchor="middle">Receptor<tspan x="460" dy="17" class="small">afferent in</tspan></text>
+    <text x="579" y="181" text-anchor="middle" class="label">INTEGRATE</text>
+    <text x="579" y="201" text-anchor="middle">CNS<tspan x="579" dy="17" class="small">brain or cord</tspan></text>
+    <text x="702" y="181" text-anchor="middle" class="label">OUTPUT</text>
+    <text x="702" y="201" text-anchor="middle">Effector<tspan x="702" dy="17" class="small">motor efferent out</tspan></text>
+    <text x="409" y="249" class="small">Spinal withdrawal can start before conscious perception.</text>
+    <text x="409" y="275">Peripheral nerves carry input and output.<tspan x="409" dy="17"><tspan class="bold">Somatic motor</tspan> → skeletal muscle; <tspan class="bold">autonomic</tspan></tspan><tspan x="409" dy="17">→ smooth/cardiac muscle and glands.</tspan><tspan x="409" dy="17">Not all motor output is voluntary.</tspan></text>
+    <text x="409" y="351">Sympathetic activity often raises heart rate and<tspan x="409" dy="17">mobilizes resources; parasympathetic often</tspan><tspan x="409" dy="17">slows the heart and supports digestion.</tspan></text>
+    <text x="409" y="410" class="subhead">Spike vs. synapse</text>
+    <text x="409" y="430">Threshold → all-or-none spike. Na⁺ entry drives<tspan x="409" dy="17">the rise; K⁺ exit helps repolarize. Myelin speeds</tspan><tspan x="409" dy="17">conduction between nodes. Depolarizing drive can</tspan><tspan x="409" dy="17">raise spike frequency, not individual spike size.</tspan></text>
+    <text x="409" y="506">Spike → presynaptic Ca²⁺ entry → transmitter<tspan x="409" dy="17">release → receptors (excitation or inhibition).</tspan></text>
+    <text x="409" y="547" class="subhead">Brain and spinal cord jobs</text>
+    <text x="409" y="567">Cortex: conscious perception, voluntary control.<tspan x="409" dy="17">Cerebellum: coordination and balance. Brainstem:</tspan><tspan x="409" dy="17">breathing and other vital functions. Hypothalamus:</tspan><tspan x="409" dy="17">homeostasis. Spinal cord: relay and reflexes.</tspan></text>
+
+    <text x="409" y="654" class="section">Sensory system</text>
+    <rect x="409" y="665" width="349" height="80" rx="6" fill="#eaf0f7"/>
+    <text x="421" y="684" class="subhead">Transduce → conduct → perceive</text>
+    <text x="421" y="703">Receptors convert; pathways carry; CNS interprets.<tspan x="421" dy="17">With adaptation, a steady stimulus can produce</tspan><tspan x="421" dy="17">less signaling without getting weaker.</tspan></text>
+    <g class="bold">
+      <text x="409" y="764">Vision</text><text x="409" y="847" style="font-size:13px">Rods/cones</text>
+      <text x="409" y="886">Hearing</text><text x="409" y="925">Balance</text>
+      <text x="409" y="981">Taste/smell</text><text x="409" y="1020" style="font-size:13px">Body senses</text>
+    </g>
+    <text x="493" y="764">Cornea + lens focus on retina. Signals<tspan x="493" dy="16">pass through retinal circuits to optic</tspan><tspan x="493" dy="16">nerve. Iris sets pupil size; lens sets focus.</tspan><tspan x="493" dy="16">Near: ciliary muscle contracts, tension</tspan><tspan x="493" dy="16">on the lens falls, and the lens rounds.</tspan></text>
+    <text x="493" y="847">Rods: dim light. Cones: color and fine<tspan x="493" dy="16">detail, especially in the fovea.</tspan></text>
+    <text x="493" y="886">Eardrum → ossicles → oval window →<tspan x="493" dy="16">fluid motion → cochlear hair cells.</tspan></text>
+    <text x="493" y="925">Semicircular canals: angular acceleration.<tspan x="493" dy="16">Utricle/saccule: linear acceleration</tspan><tspan x="493" dy="16">and head tilt relative to gravity.</tspan></text>
+    <text x="493" y="981">Taste cells: dissolved substances. Smell:<tspan x="493" dy="16">odor molecules (contributes to flavor).</tspan></text>
+    <text x="493" y="1020">Touch/pressure: mechanoreceptors.<tspan x="493" dy="16">Temperature: thermoreceptors.</tspan><tspan x="493" dy="16">Potential tissue damage: nociceptors.</tspan><tspan x="493" dy="16">Position/movement: proprioceptors.</tspan></text>
+    <path d="M409 833H758M409 872H758M409 911H758M409 967H758M409 1006H758M36 1078H758" class="rule"/>
+    <text x="36" y="1098" class="small">Practice: trace one arrow at a time. State what moves, from where, to where, and why.</text>
+    <text x="758" y="1098" text-anchor="end" class="tag">06 / 06</text>
+  </g>
+  <text x="758" y="21" text-anchor="end" style="font-family:Arial,sans-serif;font-size:10px;fill:#475569">Path to Scrubs · pathtoscrubs.com</text>
+</svg>

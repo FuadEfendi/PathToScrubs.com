@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="kh-title kh-desc">
+  <title id="kh-title">Kaplan KNAT Science: Heart, lungs and blood</title>
+  <desc id="kh-desc">Trace pulmonary and systemic circulation, distinguish airflow from gas diffusion and oxygen delivery, and review the functions of blood components in normal physiology.</desc>
+  <defs>
+    <marker id="kh-low" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5 0 9Z" fill="#165781"/></marker>
+    <marker id="kh-high" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5 0 9Z" fill="#934327"/></marker>
+  </defs>
+  <style>
+    .kh text{font-family:Arial,'DejaVu Sans',sans-serif;fill:#172b39;font-size:14.4px}
+    .kh .hero{font-size:42px;font-weight:700;letter-spacing:-.9px}
+    .kh .section{font-size:22px;font-weight:700}
+    .kh .subhead{font-size:19px;font-weight:700}
+    .kh .tag{font-size:12.3px;font-weight:700;letter-spacing:1px;fill:#165781}
+    .kh .label{font-size:12.5px;font-weight:700;letter-spacing:.6px;fill:#165781}
+    .kh .small{font-size:13px;fill:#334d5f}
+    .kh .lowtext{font-size:13.4px;fill:#165781;font-weight:700}
+    .kh .hightext{font-size:13.4px;fill:#873b23;font-weight:700}
+    .kh .bold{font-weight:700}
+    .kh .low{fill:none;stroke:#165781;stroke-width:2.35;stroke-dasharray:6 4}
+    .kh .high{fill:none;stroke:#934327;stroke-width:2.35}
+    .kh .rule{fill:none;stroke:#c3d2db;stroke-width:1}
+  </style>
+  <rect width="794" height="1123" fill="#fff"/>
+  <g class="kh">
+    <text x="36" y="46" class="tag">KAPLAN KNAT / SCIENCE 1 OF 3</text>
+    <text x="758" y="46" class="tag" text-anchor="end">NORMAL PHYSIOLOGY</text>
+    <text x="34" y="88" class="hero">Heart, lungs &amp; blood</text>
+    <text x="36" y="113">Identify what moves, what drives it, and where exchange takes place.</text>
+
+    <rect x="36" y="130" width="722" height="290" rx="8" fill="#f5f8fa" stroke="#d0dce3"/>
+    <text x="49" y="157" class="section">Two circuits, one loop</text>
+    <path d="M492 152h25" class="high"/><text x="524" y="157" class="small">Higher O₂</text>
+    <path d="M625 152h25" class="low"/><text x="657" y="157" class="small">Lower O₂</text>
+
+    <path d="M175 260V205H279" class="low" marker-end="url(#kh-low)"/>
+    <path d="M510 205H620V255" class="high" marker-end="url(#kh-high)"/>
+    <path d="M620 332V384H515" class="high" marker-end="url(#kh-high)"/>
+    <path d="M284 384H175V337" class="low" marker-end="url(#kh-low)"/>
+
+    <rect x="284" y="177" width="226" height="56" rx="7" fill="#fff" stroke="#9cb6c4"/>
+    <rect x="50" y="260" width="250" height="72" rx="7" fill="#e2eff6" stroke="#9cb6c4"/>
+    <rect x="494" y="260" width="250" height="72" rx="7" fill="#f6eae3" stroke="#c9a99b"/>
+    <rect x="284" y="356" width="226" height="56" rx="7" fill="#fff" stroke="#9cb6c4"/>
+    <text x="397" y="199" text-anchor="middle" class="label">LUNG CAPILLARIES</text>
+    <text x="397" y="220" text-anchor="middle">Blood gains O₂; loses CO₂.</text>
+    <text x="175" y="281" text-anchor="middle" class="label">RIGHT HEART</text>
+    <text x="175" y="302" text-anchor="middle">Right atrium → tricuspid valve<tspan x="175" dy="18">→ right ventricle</tspan></text>
+    <text x="619" y="281" text-anchor="middle" class="label">LEFT HEART</text>
+    <text x="619" y="302" text-anchor="middle">Left atrium → mitral valve<tspan x="619" dy="18">→ left ventricle</tspan></text>
+    <text x="397" y="378" text-anchor="middle" class="label">TISSUE CAPILLARIES</text>
+    <text x="397" y="399" text-anchor="middle">Blood loses O₂; gains CO₂.</text>
+    <text x="49" y="210" class="lowtext">Pulmonary valve<tspan x="49" dy="18">→ pulm. arteries</tspan></text>
+    <text x="632" y="214" class="hightext">Pulmonary<tspan x="632" dy="18">veins</tspan></text>
+    <text x="630" y="363" class="hightext">Aortic valve<tspan x="630" dy="18">→ aorta/arteries</tspan></text>
+    <text x="49" y="366" class="lowtext">Systemic veins<tspan x="49" dy="18">→ venae cavae</tspan></text>
+    <text x="36" y="441"><tspan class="bold">Artery = away; vein = toward.</tspan> The name specifies direction relative to the heart, not O₂ level.</text>
+
+    <path d="M397 461V753" class="rule"/>
+    <text x="36" y="471" class="subhead">The pump &amp; pressure</text>
+    <text x="409" y="471" class="subhead">Airflow, exchange &amp; pH</text>
+    <text x="36" y="493">
+      <tspan x="36"><tspan class="bold">Systole:</tspan> ventricular contraction. <tspan class="bold">Diastole:</tspan></tspan>
+      <tspan x="36" dy="17">relaxation and filling. Pressure moves valves.</tspan>
+      <tspan x="36" dy="17">Ventricle &gt; atrium at start → AV valves close</tspan>
+      <tspan x="36" dy="17">(S1). Artery &gt; ventricle after ejection →</tspan>
+      <tspan x="36" dy="17">semilunar valves close (S2).</tspan>
+    </text>
+    <text x="36" y="580">SA node → atria → AV node delay → His<tspan x="36" dy="17">bundle/branches → Purkinje → contraction.</tspan></text>
+    <text x="36" y="620">
+      <tspan x="36" class="bold">SV = EDV − ESV (before vs. after ejection)</tspan>
+      <tspan x="36" dy="17"><tspan class="bold">CO = HR × SV</tspan> (beats/min × mL/beat).</tspan>
+      <tspan x="36" dy="17">72 × 70 = 5,040 mL/min. At fixed SV, ↑ HR</tspan>
+      <tspan x="36" dy="17">raises CO; shorter filling can reduce SV.</tspan>
+    </text>
+    <text x="36" y="694"><tspan class="bold">Flow Q = ΔP/R.</tspan> At fixed ΔP, ↑ R → ↓ flow.<tspan x="36" dy="17">Arterioles adjust resistance; capillaries exchange.</tspan></text>
+    <text x="36" y="732">Arterial pressure ↓ → baroreceptor stretch ↓<tspan x="36" dy="17">→ sympathetic drive ↑ (supports pressure).</tspan></text>
+    <text x="409" y="493">
+      <tspan x="409">Nose/mouth → pharynx → larynx → trachea</tspan>
+      <tspan x="409" dy="17">→ bronchi → bronchioles → alveoli.</tspan>
+      <tspan x="409" dy="17"><tspan class="bold">Inhale:</tspan> diaphragm contracts and descends;</tspan>
+      <tspan x="409" dy="17">thoracic volume ↑ → alveolar pressure falls</tspan>
+      <tspan x="409" dy="17">below atmospheric → air in. Quiet exhale:</tspan>
+      <tspan x="409" dy="17">relaxation + recoil reverse the gradient.</tspan>
+    </text>
+    <text x="409" y="600">Gases diffuse down partial-pressure gradients.<tspan x="409" dy="17">Surfactant lowers alveolar surface tension.</tspan><tspan x="409" dy="17">Ventilation is airflow; perfusion is blood flow.</tspan></text>
+    <text x="409" y="656"><tspan class="bold">Minute ventilation</tspan> = f × tidal volume.<tspan x="409" dy="17"><tspan class="bold">Alveolar</tspan> = f × (tidal − dead-space volume).</tspan><tspan x="409" dy="17">12(500 − 150) = 4,200 mL/min (not 6,000).</tspan></text>
+    <text x="409" y="712">At steady CO₂ production: alveolar ventilation<tspan x="409" dy="17">↓ → CO₂ ↑ → H⁺ ↑ → pH ↓ acutely.</tspan></text>
+    <text x="409" y="750">O₂: mainly on Hb. CO₂: mainly bicarbonate.</text>
+
+    <rect x="36" y="766" width="722" height="41" rx="6" fill="#e7f1f6"/>
+    <text x="49" y="792" class="bold">CO₂ + H₂O ⇌ H₂CO₃ ⇌ H⁺ + HCO₃⁻</text>
+    <text x="345" y="784" class="small">Buffers limit pH shifts; lungs adjust CO₂;<tspan x="345" dy="16">kidneys adjust acid excretion and bicarbonate more slowly.</tspan></text>
+
+    <text x="36" y="837" class="subhead">Blood components &amp; jobs</text>
+    <text x="442" y="837" class="subhead">ABO: cells vs. plasma</text>
+    <path d="M36 847H423V869H36ZM36 891H423V913H36ZM36 935H423V957H36Z" fill="#edf4f8"/>
+    <g class="bold">
+      <text x="46" y="863">Red cells</text><text x="46" y="885">White cells</text>
+      <text x="46" y="907">Platelets</text><text x="46" y="929">Coagulation</text>
+      <text x="46" y="951">Plasma</text><text x="46" y="973">EPO</text>
+    </g>
+    <text x="147" y="863">Hb carries O₂ and helps handle CO₂.</text>
+    <text x="147" y="885">Defense; different cell types specialize.</text>
+    <text x="147" y="907">Adhere and aggregate → early plug.</text>
+    <text x="147" y="929">Fibrin reinforces the platelet plug.</text>
+    <text x="147" y="951">Liquid with solutes, antibodies, factors.</text>
+    <text x="147" y="973">Low O₂ → renal EPO → more marrow RBCs.</text>
+    <text x="36" y="997"><tspan class="bold">Serum</tspan> is fluid after clotting. It lacks fibrinogen<tspan x="36" dy="17">and some clotting factors, not all proteins.</tspan></text>
+
+    <rect x="442" y="847" width="316" height="111" rx="5" fill="#f4f8fa" stroke="#c3d2db"/>
+    <path d="M447 847H753Q758 847 758 852V870H442V852Q442 847 447 847Z" fill="#e2eef4"/>
+    <path d="M502 870V958M609 870V958M442 892H758M442 914H758M442 936H758" class="rule"/>
+    <g class="label"><text x="452" y="863">TYPE</text><text x="513" y="863">RBC A/B</text><text x="620" y="863">PLASMA Ab</text></g>
+    <text x="452" y="886">A<tspan x="513">A</tspan><tspan x="620">anti-B</tspan></text>
+    <text x="452" y="908">B<tspan x="513">B</tspan><tspan x="620">anti-A</tspan></text>
+    <text x="452" y="930">AB<tspan x="513">A and B</tspan><tspan x="620">neither</tspan></text>
+    <text x="452" y="952">O<tspan x="513">neither</tspan><tspan x="620">anti-A and anti-B</tspan></text>
+    <text x="442" y="978">Rh+ usually means D antigen present.<tspan x="442" dy="17">An unexposed Rh− person typically lacks anti-D.</tspan><tspan x="442" dy="17" class="small">These patterns alone are not transfusion rules.</tspan></text>
+
+    <rect x="36" y="1030" width="722" height="37" rx="5" fill="#f5ede5"/>
+    <text x="48" y="1053" class="bold">Saturation ≠ content ≠ delivery</text>
+    <text x="288" y="1046" class="small">At the same saturation, less Hb means less O₂ carried per mL.<tspan x="288" dy="16">Delivery depends on flow as well as content.</tspan></text>
+    <path d="M36 1077H758" class="rule"/>
+    <text x="36" y="1096" class="small">SV: stroke volume · EDV/ESV: end-diastolic/systolic volume · HR: heart rate · CO: cardiac output</text>
+    <text x="758" y="1096" text-anchor="end" class="tag">04 / 06</text>
+  </g>
+  <text x="758" y="21" text-anchor="end" style="font-family:Arial,sans-serif;font-size:10px;fill:#475569">Path to Scrubs · pathtoscrubs.com</text>
+</svg>

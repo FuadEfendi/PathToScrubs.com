@@ -1,0 +1,69 @@
+{
+  "native": [
+    {
+      "index": 0,
+      "initial": true,
+      "mouse": false,
+      "enter": true,
+      "pass": true
+    },
+    {
+      "index": 1,
+      "initial": true,
+      "mouse": false,
+      "enter": true,
+      "pass": true
+    },
+    {
+      "index": 2,
+      "initial": true,
+      "mouse": false,
+      "enter": true,
+      "pass": true
+    },
+    {
+      "index": 3,
+      "initial": false,
+      "mouse": true,
+      "enter": false,
+      "pass": true
+    }
+  ],
+  "printBefore": [
+    false,
+    false,
+    false,
+    false
+  ],
+  "printDuring": [
+    {
+      "open": true,
+      "visible": true
+    },
+    {
+      "open": true,
+      "visible": true
+    },
+    {
+      "open": true,
+      "visible": true
+    },
+    {
+      "open": true,
+      "visible": true
+    }
+  ],
+  "printAfter": [
+    false,
+    false,
+    false,
+    false
+  ],
+  "actualPrintAfter": [
+    false,
+    false,
+    false,
+    false
+  ],
+  "actualBrowserPrintProduced": true
+}

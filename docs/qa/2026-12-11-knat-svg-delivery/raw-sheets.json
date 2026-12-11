@@ -1,0 +1,32 @@
+[
+  {
+    "text": "Reading and test plan",
+    "href": "http://127.0.0.1:54723/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-reading.svg",
+    "screenshot": "sheet-1-raw-a4.jpg"
+  },
+  {
+    "text": "Writing and revision",
+    "href": "http://127.0.0.1:54723/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-writing.svg",
+    "screenshot": "sheet-2-raw-a4.jpg"
+  },
+  {
+    "text": "Mathematics: formulas and setup",
+    "href": "http://127.0.0.1:54723/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-mathematics.svg",
+    "screenshot": "sheet-3-raw-a4.jpg"
+  },
+  {
+    "text": "Heart, lungs and blood",
+    "href": "http://127.0.0.1:54723/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-heart-lungs-blood.svg",
+    "screenshot": "sheet-4-raw-a4.jpg"
+  },
+  {
+    "text": "Fluids, kidneys and feedback",
+    "href": "http://127.0.0.1:54723/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-renal-feedback.svg",
+    "screenshot": "sheet-5-raw-a4.jpg"
+  },
+  {
+    "text": "Digestion, defense and neural signals",
+    "href": "http://127.0.0.1:54723/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-digestion-defense-senses.svg",
+    "screenshot": "sheet-6-raw-a4.jpg"
+  }
+]

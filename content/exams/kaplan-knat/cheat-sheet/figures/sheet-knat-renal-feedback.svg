@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="kf-title kf-desc">
+  <title id="kf-title">Kaplan KNAT Science: Fluids, kidneys and feedback</title>
+  <desc id="kf-desc">Follow filtration, reabsorption, secretion and urine. Compare ADH and aldosterone, identify ion compartments, predict cell-volume changes, and trace homeostatic responses.</desc>
+  <defs>
+    <marker id="kf-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#076258"/></marker>
+  </defs>
+  <style>
+    .kf text{font-family:Arial,'DejaVu Sans',sans-serif;fill:#182e34;font-size:14.4px}
+    .kf .hero{font-size:41px;font-weight:700;letter-spacing:-.9px}
+    .kf .section{font-size:22px;font-weight:700}
+    .kf .subhead{font-size:19px;font-weight:700}
+    .kf .formula{font-size:18px;font-weight:700;fill:#075e54}
+    .kf .tag{font-size:12.4px;font-weight:700;letter-spacing:1px;fill:#075e54}
+    .kf .label{font-size:12.5px;font-weight:700;letter-spacing:.55px;fill:#075e54}
+    .kf .small{font-size:13px;fill:#315253}
+    .kf .bold{font-weight:700}
+    .kf .rule{fill:none;stroke:#c2d5d2;stroke-width:1}
+    .kf .arrow{fill:none;stroke:#076258;stroke-width:1.8;marker-end:url(#kf-arrow)}
+  </style>
+  <rect width="1123" height="794" fill="#fff"/>
+  <g class="kf">
+    <text x="34" y="41" class="tag">KAPLAN KNAT / SCIENCE 2 OF 3</text>
+    <text x="1089" y="41" class="tag" text-anchor="end">NORMAL PHYSIOLOGY</text>
+    <text x="32" y="83" class="hero">Fluids, kidneys &amp; feedback</text>
+    <text x="34" y="109">Name the compartment and the controlled variable. Separate the immediate effect from the response.</text>
+    <path d="M34 124H1089M580 135V749" class="rule"/>
+    <text x="34" y="151" class="section">Renal | follow the filtrate</text>
+    <text x="592" y="151" class="section">Electrolytes | compartment first</text>
+
+    <rect x="34" y="165" width="534" height="169" rx="7" fill="#f4f8f7" stroke="#c2d5d2"/>
+    <rect x="48" y="178" width="506" height="38" rx="5" fill="#dcefea"/>
+    <rect x="48" y="262" width="506" height="40" rx="5" fill="#e3eef6"/>
+    <text x="61" y="202" class="label">BLOOD</text>
+    <path d="M160 216V260" class="arrow"/>
+    <path d="M304 262V218" class="arrow"/>
+    <path d="M431 216V260" class="arrow"/>
+    <path d="M515 303V325" class="arrow"/>
+    <text x="171" y="236" class="bold">Filtration<tspan x="171" dy="17" class="small">at glomerulus</tspan></text>
+    <text x="315" y="236" class="bold">Reabsorption<tspan x="315" dy="17" class="small">back to blood</tspan></text>
+    <text x="442" y="236" class="bold">Secretion<tspan x="442" dy="17" class="small">into tubule</tspan></text>
+    <text x="61" y="287"><tspan class="bold">Filtrate:</tspan> Bowman’s space → proximal → loop → distal → collecting duct</text>
+    <text x="503" y="326" text-anchor="end" class="label">URINE OUT</text>
+    <text x="34" y="358" class="formula">Excreted = filtered − reabsorbed + secreted</text>
+    <text x="34" y="378">Use matching amounts or rates. Example: 100 − 85 + 5 = 20.</text>
+    <text x="34" y="396">Less urine water can raise concentration without raising solute excretion.</text>
+
+    <rect x="34" y="412" width="534" height="311" rx="5" fill="#fff" stroke="#c2d5d2"/>
+    <path d="M39 412H563Q568 412 568 417V438H34V417Q34 412 39 412Z" fill="#deede9"/>
+    <path d="M35 472H567V506H35ZM35 540H567V574H35ZM35 631H567V684H35Z" fill="#f1f7f5"/>
+    <path d="M170 438V723M34 472H568M34 506H568M34 540H568M34 574H568M34 631H568M34 684H568" class="rule"/>
+    <text x="46" y="430" class="label">WHERE / SIGNAL</text><text x="182" y="430" class="label">NORMAL ROLE OR EFFECT</text>
+    <text x="46" y="459" class="bold">Glomerulus</text>
+    <text x="182" y="452">Pressure filters water and small solutes. Cells and<tspan x="182" dy="16">most large proteins stay in blood.</tspan></text>
+    <text x="46" y="493" class="bold">Proximal tubule</text>
+    <text x="182" y="486">Reclaims much water and Na⁺, nearly all glucose<tspan x="182" dy="16">at usual loads; it also secretes some substances.</tspan></text>
+    <text x="46" y="527" class="bold">Loop of Henle</text>
+    <text x="182" y="520">Descending limb: water-permeable. Thick ascending<tspan x="182" dy="16">limb: salts out, not water; builds a medullary gradient.</tspan></text>
+    <text x="46" y="561" class="bold">Distal nephron</text>
+    <text x="182" y="554">Distal segments and collecting ducts fine-tune salt,<tspan x="182" dy="16">potassium, acid–base balance and water.</tspan></text>
+    <text x="46" y="593" class="bold">ADH</text>
+    <text x="46" y="612" class="small">Antidiuretic hormone</text>
+    <text x="182" y="591">Made in hypothalamus; released by posterior pituitary.<tspan x="182" dy="16">↑ ADH → ↑ collecting-duct water permeability →</tspan><tspan x="182" dy="16">more reabsorbed; less urine, more concentrated.</tspan></text>
+    <text x="46" y="652" class="bold">RAAS</text>
+    <text x="46" y="670" class="small">Perfusion, salt and K⁺</text>
+    <text x="182" y="647">Low renal perfusion → renin → angiotensin II →<tspan x="182" dy="16">vasoconstriction and aldosterone. Aldosterone:</tspan><tspan x="182" dy="16">distal Na⁺ reabsorption ↑; K⁺ secretion ↑.</tspan></text>
+    <text x="46" y="706" class="bold">Acid–base</text>
+    <text x="182" y="700">Reclaim bicarbonate; excrete acid and add new<tspan x="182" dy="16">bicarbonate to blood. Slower than ventilation.</tspan></text>
+    <text x="34" y="745" class="small"><tspan class="bold">Direct effects:</tspan> ADH changes water permeability; aldosterone changes Na⁺/K⁺ handling.</text>
+
+    <rect x="592" y="169" width="497" height="132" rx="5" fill="#fff" stroke="#c2d5d2"/>
+    <path d="M593 170H1088V191H593ZM593 213H1088V235H593ZM593 257H1088V279H593Z" fill="#edf5f3"/>
+    <path d="M664 169V301" class="rule"/>
+    <g class="bold">
+      <text x="604" y="185">Na⁺</text><text x="604" y="207">K⁺</text>
+      <text x="604" y="229">Cl⁻</text><text x="604" y="251">Ca²⁺</text>
+      <text x="604" y="273">HCO₃⁻</text><text x="604" y="295">Mg / P</text>
+    </g>
+    <text x="675" y="185">Main extracellular cation; osmolality, depolarization.</text>
+    <text x="675" y="207">Main intracellular cation; helps set resting voltage.</text>
+    <text x="675" y="229">Main extracellular anion; osmotic and electrical balance.</text>
+    <text x="675" y="251">Mostly in bone; ionized: contraction, synapses, clotting.</text>
+    <text x="675" y="273">Extracellular buffer; linked to CO₂ and renal handling.</text>
+    <text x="675" y="295">Mg: enzymes and ATP; phosphate: bone, energy, buffers.</text>
+    <text x="592" y="323"><tspan class="bold">ATP pump:</tspan> 3 Na⁺ out / 2 K⁺ in. <tspan class="bold">Channels:</tspan> down electrochemical gradients.</text>
+    <text x="592" y="342">The pump maintains gradients; channels drive rapid voltage changes.</text>
+
+    <text x="592" y="370" class="subhead">Tonicity: sustained cell-volume change</text>
+    <g fill="#edf5f3" stroke="#c2d5d2">
+      <rect x="592" y="382" width="158" height="86" rx="6"/>
+      <rect x="761" y="382" width="159" height="86" rx="6"/>
+      <rect x="931" y="382" width="158" height="86" rx="6"/>
+    </g>
+    <text x="671" y="401" text-anchor="middle" class="bold">Hypotonic outside</text>
+    <text x="840" y="401" text-anchor="middle" class="bold">Isotonic outside</text>
+    <text x="1010" y="401" text-anchor="middle" class="bold">Hypertonic outside</text>
+    <g stroke="#076258" stroke-width="1.6" fill="#fff">
+      <circle cx="671" cy="429" r="14"/>
+      <circle cx="840" cy="429" r="11"/>
+      <circle cx="1010" cy="429" r="8"/>
+    </g>
+    <path d="M628 429H651" class="arrow"/>
+    <path d="M714 429H691" class="arrow"/>
+    <path d="M858 424H884" class="arrow"/>
+    <path d="M884 434H858" class="arrow"/>
+    <path d="M990 429H966" class="arrow"/>
+    <path d="M1030 429H1054" class="arrow"/>
+    <text x="671" y="458" text-anchor="middle" class="small">H₂O in · cell swells</text>
+    <text x="840" y="458" text-anchor="middle" class="small">No net H₂O shift</text>
+    <text x="1010" y="458" text-anchor="middle" class="small">H₂O out · cell shrinks</text>
+    <text x="592" y="489">Effective nonpenetrating solutes set the sustained water gradient.</text>
+    <text x="592" y="508">Osmolality is concentration, not fluid volume or total body sodium.</text>
+
+    <text x="592" y="538" class="subhead">Homeostasis | oppose the change</text>
+    <g fill="#deede9" stroke="#c2d5d2">
+      <rect x="592" y="551" width="110" height="46" rx="5"/>
+      <rect x="717" y="551" width="112" height="46" rx="5"/>
+      <rect x="844" y="551" width="104" height="46" rx="5"/>
+      <rect x="963" y="551" width="126" height="46" rx="5"/>
+    </g>
+    <text x="647" y="571" text-anchor="middle" class="bold">Temp. rises<tspan x="647" dy="16" class="small">variable</tspan></text>
+    <text x="773" y="571" text-anchor="middle" class="small">Thermoreceptors<tspan x="773" dy="16">sensor</tspan></text>
+    <text x="896" y="571" text-anchor="middle" class="small">Hypothalamus<tspan x="896" dy="16">integrator</tspan></text>
+    <text x="1026" y="571" text-anchor="middle" class="small">Sweat + skin<tspan x="1026" dy="16">vasodilation</tspan></text>
+    <path d="M704 574H715" class="arrow"/>
+    <path d="M831 574H842" class="arrow"/>
+    <path d="M950 574H961" class="arrow"/>
+    <path d="M1026 598V625H647V600" class="arrow"/>
+    <text x="836" y="619" text-anchor="middle" class="small">Heat loss (including sweat evaporation) limits the rise</text>
+    <text x="592" y="649">Cold: shiver to make heat; reduce skin flow to conserve it.</text>
+    <text x="592" y="668">Negative feedback opposes the variable’s change, even if effectors<tspan x="592" dy="17">increase. Positive feedback amplifies it (e.g., platelet recruitment).</tspan></text>
+    <text x="592" y="710">Glucose ↑ → beta-cell insulin ↑ → uptake/storage ↑ in some<tspan x="592" dy="17">tissues and liver output ↓. Glucose ↓ → alpha-cell glucagon ↑</tspan><tspan x="592" dy="17">→ liver glucose output ↑. Water loss → osmolality ↑ → thirst/ADH ↑.</tspan></text>
+
+    <path d="M34 758H1089" class="rule"/>
+    <text x="34" y="777" class="small">Prediction check: hold other relevant conditions fixed, and distinguish a change in concentration from a change in amount.</text>
+    <text x="1089" y="777" text-anchor="end" class="tag">05 / 06</text>
+  </g>
+  <text x="1089" y="21" text-anchor="end" style="font-family:Arial,sans-serif;font-size:10px;fill:#475569">Path to Scrubs · pathtoscrubs.com</text>
+</svg>

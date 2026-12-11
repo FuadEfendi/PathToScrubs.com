@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="km-title km-desc">
+  <title id="km-title">Kaplan KNAT: Mathematics formulas and setup</title>
+  <desc id="km-desc">Three columns cover reliable arithmetic, metric and U.S. conversions with an annotated cancellation example, and models for ratio, rate, fee, average, and measurement problems.</desc>
+  <style>
+    .km text{font-family:Arial,'DejaVu Sans',sans-serif;fill:#1a2c34;font-size:14.4px}
+    .km .hero{font-size:40px;font-weight:700;letter-spacing:-.8px}
+    .km .section{font-size:21px;font-weight:700}
+    .km .bold{font-weight:700}
+    .km .accent{fill:#754021;font-weight:700}
+    .km .tag{font-size:12.4px;font-weight:700;letter-spacing:1px;fill:#754021}
+    .km .small{font-size:13px;fill:#4b453d}
+    .km .table{font-size:13.6px}
+    .km .calc{font-size:17px;font-weight:700}
+    .km .rule{fill:none;stroke:#d8cdc2;stroke-width:1}
+  </style>
+  <rect width="1123" height="794" fill="#fff"/>
+  <g class="km">
+    <text x="34" y="40" class="tag">KAPLAN KNAT / MATHEMATICS</text>
+    <text x="1089" y="40" class="tag" text-anchor="end">28 TOTAL ITEMS / 45 MIN IN NAMED OUTLINE</text>
+    <text x="32" y="81" class="hero">Mathematics: set up before you calculate</text>
+
+    <rect x="34" y="101" width="1055" height="38" rx="6" fill="#f4e8da"/>
+    <g class="bold">
+      <text x="48" y="125">1  Name the target and unit</text>
+      <text x="310" y="125">2  Write the relation and base</text>
+      <text x="575" y="125">3  Estimate, then calculate</text>
+      <text x="835" y="125">4  Check size, unit and rounding</text>
+    </g>
+    <path d="M280 120h15m-5-5 5 5-5 5M545 120h15m-5-5 5 5-5 5M805 120h15m-5-5 5 5-5 5" fill="none" stroke="#754021" stroke-width="1.7"/>
+    <path d="M382 153V699M740 153V699" class="rule"/>
+    <text x="34" y="170" class="section">Numbers &amp; percent</text>
+    <text x="393" y="170" class="section">Units &amp; conversions</text>
+    <text x="750" y="170" class="section">Word-problem models</text>
+    <path d="M34 180H369M393 180H729M750 180H1089" class="rule"/>
+
+    <text x="34" y="196">
+      <tspan x="34">Grouping → powers → ×/÷ → +/−. Ties go</tspan>
+      <tspan x="34" dy="17">left to right. A fraction bar groups both parts.</tspan>
+      <tspan x="34" dy="17">18 − 12 ÷ 3 × 2 = 10; −3² = −9; (−3)² = 9.</tspan>
+      <tspan x="34" dy="17">Subtract by adding the opposite. Like signs</tspan>
+      <tspan x="34" dy="17">give + for × or ÷. 0/7 = 0; 7/0 is undefined.</tspan>
+    </text>
+    <text x="34" y="287" class="accent">Fractions &amp; decimals</text>
+    <text x="34" y="307">
+      <tspan x="34">Add/subtract: use a common denominator.</tspan>
+      <tspan x="34" dy="17">Multiply: cancel factors, not terms, then multiply.</tspan>
+      <tspan x="34" dy="17">Divide: × reciprocal of divisor; ¾ ÷ ½ = 1½.</tspan>
+      <tspan x="34" dy="17">Mixed → improper: 2¼ = 9/4 before × or ÷.</tspan>
+      <tspan x="34" dy="17">Compare: use a benchmark like ½ or cross-products</tspan>
+      <tspan x="34" dy="17">for positive fractions. Align decimals for +/−.</tspan>
+      <tspan x="34" dy="17">For ÷, shift both: 3.6 ÷ 0.12 = 360 ÷ 12 = 30.</tspan>
+      <tspan x="34" dy="17">Fraction → decimal: divide. 0.45 = 45/100 = 9/20.</tspan>
+    </text>
+    <text x="34" y="450" class="accent">Percents: r is the decimal rate</text>
+    <text x="34" y="469" style="font-size:13.6px">
+      <tspan x="34">p% → p/100; decimal → percent: ×100.</tspan>
+      <tspan x="34" dy="15">Part = r × base.  r = part/base.  Base = part/r.</tspan>
+      <tspan x="34" dy="15">Use nonzero divisors and bases.</tspan>
+      <tspan x="34" dy="15">0.6% = 0.006, but 0.6 = 60%.</tspan>
+      <tspan x="34" dy="15">Change % = 100 × (new − original)/original.</tspan>
+      <tspan x="34" dy="15">New = original × (1 ± r). Reverse: new ÷ (1 ± r).</tspan>
+      <tspan x="34" dy="15">Up 20%, then down 20%: 1.20 × 0.80 = 0.96.</tspan>
+      <tspan x="34" dy="15">40% → 50%: +10 points; +25% relative.</tspan>
+    </text>
+    <text x="34" y="594" class="accent">Common fraction ⇄ decimal ⇄ percent</text>
+    <path d="M34 601H370V617H34ZM34 633H370V649H34ZM34 665H370V681H34Z" fill="#faf3eb"/>
+    <path d="M201 601V697" class="rule"/>
+    <g class="table">
+      <text x="42" y="614">1/2<tspan x="81">0.5</tspan><tspan x="140">50%</tspan></text><text x="211" y="614">1/5<tspan x="253">0.2</tspan><tspan x="314">20%</tspan></text>
+      <text x="42" y="630">1/4<tspan x="81">0.25</tspan><tspan x="140">25%</tspan></text><text x="211" y="630">2/5<tspan x="253">0.4</tspan><tspan x="314">40%</tspan></text>
+      <text x="42" y="646">3/4<tspan x="81">0.75</tspan><tspan x="140">75%</tspan></text><text x="211" y="646">1/8<tspan x="253">0.125</tspan><tspan x="314">12.5%</tspan></text>
+      <text x="42" y="662">1/3<tspan x="81">≈0.333</tspan><tspan x="140">≈33.3%</tspan></text><text x="211" y="662">3/8<tspan x="253">0.375</tspan><tspan x="314">37.5%</tspan></text>
+      <text x="42" y="678">2/3<tspan x="81">≈0.667</tspan><tspan x="140">≈66.7%</tspan></text><text x="211" y="678">5/8<tspan x="253">0.625</tspan><tspan x="314">62.5%</tspan></text>
+      <text x="42" y="694">1/10<tspan x="81">0.1</tspan><tspan x="140">10%</tspan></text><text x="211" y="694">7/8<tspan x="253">0.875</tspan><tspan x="314">87.5%</tspan></text>
+    </g>
+
+    <text x="393" y="196">Orient the factor so the old unit cancels.</text>
+    <rect x="393" y="207" width="336" height="69" rx="6" fill="#faf3eb"/>
+    <text x="409" y="242" class="calc">2.5<tspan x="438">h</tspan><tspan x="462">×</tspan></text>
+    <text x="518" y="227" class="calc" text-anchor="middle">60 min</text>
+    <path d="M484 233H552" fill="none" stroke="#1a2c34" stroke-width="1.4"/>
+    <text x="506" y="252" class="calc">1<tspan x="520">h</tspan></text>
+    <path d="M435 244l16-14M517 254l16-14" fill="none" stroke="#a04422" stroke-width="1.5"/>
+    <text x="567" y="242" class="calc">= 150 min</text>
+    <text x="409" y="270" class="small">Flip the factor to convert in the other direction.</text>
+    <g class="bold">
+      <text x="393" y="296">Length</text><text x="393" y="337">Mass</text>
+      <text x="393" y="378">Volume</text><text x="393" y="402">Time</text>
+      <text x="393" y="426">U.S.</text><text x="393" y="500">Across<tspan x="393" dy="17">systems</tspan></text>
+    </g>
+    <text x="460" y="296">1 km = 1,000 m; 1 m = 100 cm<tspan x="460" dy="17">1 m = 1,000 mm; 1 cm = 10 mm</tspan></text>
+    <text x="460" y="337">1 kg = 1,000 g; 1 g = 1,000 mg<tspan x="460" dy="17">1 mg = 1,000 μg</tspan></text>
+    <text x="460" y="378">1 L = 1,000 mL; 1 mL = 1 cm³</text>
+    <text x="460" y="402">1 h = 60 min; 1 min = 60 s; 1 d = 24 h</text>
+    <text x="460" y="426">12 in = 1 ft; 3 ft = 1 yd; 5,280 ft = 1 mi<tspan x="460" dy="17">16 oz = 1 lb (oz is not fl oz)</tspan><tspan x="460" dy="17">8 fl oz = 1 cup; 2 cups = 1 pt</tspan><tspan x="460" dy="17">2 pt = 1 qt; 4 qt = 1 gal</tspan></text>
+    <text x="460" y="500">1 in = 2.54 cm exactly<tspan x="460" dy="17">1 kg ≈ 2.205 lb; 1 U.S. fl oz ≈ 29.57 mL</tspan></text>
+    <text x="393" y="542"><tspan class="bold">Area/volume:</tspan> Square or cube the length factor.<tspan x="393" dy="17">1 m² = 10,000 cm²; 1 m³ = 1,000,000 cm³.</tspan></text>
+    <text x="393" y="583" class="bold">F = (9/5)C + 32;   C = (5/9)(F − 32)</text>
+    <text x="393" y="600">For temperature differences, omit the offset.</text>
+    <text x="393" y="624" class="accent">Rates: place factors by cancellation</text>
+    <text x="393" y="644">180 mL/min × (1 L/1,000 mL) × (60 min/h)<tspan x="393" dy="17">= 10.8 L/h. Put min on top to cancel /min.</tspan></text>
+    <text x="393" y="681">Use supplied factors. Mass ↔ volume needs<tspan x="393" dy="17">a relationship such as density.</tspan></text>
+
+    <text x="750" y="196" class="accent">Ratio a:b and combined total T</text>
+    <text x="750" y="215">Shares = Ta/(a+b) and Tb/(a+b). If one<tspan x="750" dy="17">group is given, find one part from that group.</tspan><tspan x="750" dy="17">3:5 of 64 → 8 per part → 40 in the second group.</tspan></text>
+    <text x="750" y="273" class="accent">Constant rate vs. fixed fee</text>
+    <text x="750" y="292">Amount = rate × units; direct scaling: y = kx.<tspan x="750" dy="17">Fee model: y = fee + kx; subtract the fee first.</tspan><tspan x="750" dy="17">Proportions: keep categories in the same order.</tspan><tspan x="750" dy="17">Inverse scaling: xy = k only at fixed product.</tspan></text>
+    <text x="750" y="367" class="accent">Average rate and mean</text>
+    <text x="750" y="386">Trip average = total distance / elapsed time.<tspan x="750" dy="17">1 h 45 min = 1.75 h; 84/1.75 = 48 mi/h.</tspan><tspan x="750" dy="17">Mean = sum/count. Combine group totals, not</tspan><tspan x="750" dy="17">unweighted means when group sizes differ.</tspan></text>
+    <text x="750" y="461" class="accent">Remainder, rounding and updated bases</text>
+    <text x="750" y="480">53 ÷ 8 = 6.625 → 7 boxes needed, but only<tspan x="750" dy="17">6 full boxes with 5 items left. Round for the goal.</tspan><tspan x="750" dy="17">Remaining = original × (1 − fraction used).</tspan><tspan x="750" dy="17">“Of what remains” uses the updated base.</tspan></text>
+    <text x="750" y="555" class="accent">Translate and verify</text>
+    <text x="750" y="574">“5 less than x” is x − 5. Isolate the group:<tspan x="750" dy="17">3(x − 2) + 4 = 19 → x = 7. Check in the story.</tspan><tspan x="750" dy="17">Clear denominators on every term of both sides.</tspan></text>
+    <text x="750" y="632" class="accent">Rectangular measurement</text>
+    <text x="750" y="651">P = 2(ℓ + w);  A = ℓw;  V = ℓwh.<tspan x="750" dy="17">Match length units first. Use linear, square</tspan><tspan x="750" dy="17">or cubic units to match the question.</tspan></text>
+
+    <rect x="34" y="713" width="1055" height="37" rx="6" fill="#f4e8da"/>
+    <text x="47" y="737" class="tag">KEYPAD CHECK</text>
+    <text x="171" y="737">(18 + 6)/4 ≠ 18 + 6/4.</text>
+    <text x="393" y="737">Enter 0.075 for 7.5%. Keep intermediate digits.</text>
+    <text x="750" y="737">Estimate: 19.8 × 5.1 ≈ 100, not 10 or 1,000.</text>
+    <text x="34" y="773" class="small">Measurement and mean formulas are tools for applied problems, not separately weighted outline topics.</text>
+    <text x="1089" y="773" text-anchor="end" class="tag">03 / 06</text>
+  </g>
+  <text x="1089" y="21" text-anchor="end" style="font-family:Arial,sans-serif;font-size:10px;fill:#475569">Path to Scrubs · pathtoscrubs.com</text>
+</svg>
