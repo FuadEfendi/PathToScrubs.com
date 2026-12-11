@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="238" height="282" viewBox="0 0 238 282" data-diagram-style="neutral-white-v1">
+  <title>Pulmonary and systemic blood flow</title>
+  <desc>The right heart pumps to the lungs. Blood then goes to the left heart and out to body tissues before returning to the right heart. Dashed lines mark lower oxygen and solid lines mark higher oxygen.</desc>
+  <path d="M 52.9922 96 V 32 H 67.8672" fill="none" stroke="#181818" stroke-width="2" stroke-dasharray="5 4" />
+  <path d="M 63.2188 28 L 68.7969 32 L 63.2188 36 Z" fill="#181818" stroke="#181818" />
+  <path d="M 169.2031 32 H 185.0078 V 95" fill="none" stroke="#181818" stroke-width="2" />
+  <path d="M 181.2891 90 L 185.0078 96 L 188.7266 90 Z" fill="#181818" stroke="#181818" />
+  <path d="M 185.0078 150 V 213 H 170.1328" fill="none" stroke="#181818" stroke-width="2" />
+  <path d="M 174.7812 209 L 169.2031 213 L 174.7812 217 Z" fill="#181818" stroke="#181818" />
+  <path d="M 68.7969 213 H 52.9922 V 151" fill="none" stroke="#181818" stroke-width="2" stroke-dasharray="5 4" />
+  <path d="M 49.2734 156 L 52.9922 150 L 56.7109 156 Z" fill="#181818" stroke="#181818" />
+  <rect x="68.7969" y="10" width="100.4062" height="44" rx="5.5781" fill="#F1F1F1" stroke="#181818" />
+  <text x="119" y="29" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#111827">Lungs</text>
+  <text x="119" y="45" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Blood gains O₂</text>
+  <rect x="8.3672" y="96" width="89.25" height="54" rx="5.5781" fill="#F1F1F1" stroke="#181818" />
+  <text x="52.9922" y="119" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#111827">Right heart</text>
+  <text x="52.9922" y="137" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">To lungs</text>
+  <rect x="140.3828" y="96" width="89.25" height="54" rx="5.5781" fill="#F1F1F1" stroke="#181818" />
+  <text x="185.0078" y="119" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#111827">Left heart</text>
+  <text x="185.0078" y="137" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">To tissues</text>
+  <rect x="68.7969" y="191" width="100.4062" height="44" rx="5.5781" fill="#F1F1F1" stroke="#181818" />
+  <text x="119" y="210" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#111827">Tissues</text>
+  <text x="119" y="226" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Blood loses O₂</text>
+  <line x1="20.4531" y1="253" x2="51.1328" y2="253" stroke="#181818" stroke-width="2" stroke-dasharray="5 4" />
+  <text x="59.5" y="258" font-family="sans-serif" font-size="14" fill="#111827">Lower blood O₂</text>
+  <line x1="20.4531" y1="272" x2="51.1328" y2="272" stroke="#181818" stroke-width="2" />
+  <text x="59.5" y="277" font-family="sans-serif" font-size="14" fill="#111827">Higher blood O₂</text>
+</svg>

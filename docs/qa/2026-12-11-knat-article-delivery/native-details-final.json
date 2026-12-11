@@ -1,0 +1,46 @@
+{
+  "mixedPrint": {
+    "before": [
+      true,
+      false,
+      false,
+      true
+    ],
+    "after": [
+      true,
+      false,
+      false,
+      true
+    ]
+  },
+  "native": [
+    {
+      "index": 0,
+      "initial": true,
+      "mouse": false,
+      "enter": true,
+      "pass": true
+    },
+    {
+      "index": 1,
+      "initial": false,
+      "mouse": true,
+      "enter": false,
+      "pass": true
+    },
+    {
+      "index": 2,
+      "initial": false,
+      "mouse": true,
+      "enter": false,
+      "pass": true
+    },
+    {
+      "index": 3,
+      "initial": true,
+      "mouse": false,
+      "enter": true,
+      "pass": true
+    }
+  ]
+}

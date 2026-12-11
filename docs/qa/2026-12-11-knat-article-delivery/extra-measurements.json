@@ -1,0 +1,1525 @@
+[
+  {
+    "kind": "enlarged-200pct",
+    "index": 0,
+    "theme": "light",
+    "rootFont": "32px",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "figure": {
+      "x": 122.5,
+      "y": 403.7578125,
+      "width": 637.828125,
+      "height": 352,
+      "top": 403.7578125,
+      "right": 760.328125,
+      "bottom": 755.7578125,
+      "left": 122.5
+    },
+    "componentViewport": {
+      "x": 147.5,
+      "y": 428.7578125,
+      "width": 587.828125,
+      "height": 140,
+      "top": 428.7578125,
+      "right": 735.328125,
+      "bottom": 568.7578125,
+      "left": 147.5
+    },
+    "scrollWidth": 588,
+    "clientWidth": 588,
+    "labels": [
+      {
+        "text": "1. Name",
+        "fontSize": "14px",
+        "box": {
+          "x": 179.61328125,
+          "y": 440.2578125,
+          "width": 52.9140625,
+          "height": 15.5,
+          "top": 440.2578125,
+          "right": 232.52734375,
+          "bottom": 455.7578125,
+          "left": 179.61328125
+        }
+      },
+      {
+        "text": "the task",
+        "fontSize": "14px",
+        "box": {
+          "x": 181.5546875,
+          "y": 457.2578125,
+          "width": 49.03125,
+          "height": 15.5,
+          "top": 457.2578125,
+          "right": 230.5859375,
+          "bottom": 472.7578125,
+          "left": 181.5546875
+        }
+      },
+      {
+        "text": "2. Find the",
+        "fontSize": "14px",
+        "box": {
+          "x": 293.8515625,
+          "y": 440.2578125,
+          "width": 66.15625,
+          "height": 15.5,
+          "top": 440.2578125,
+          "right": 360.0078125,
+          "bottom": 455.7578125,
+          "left": 293.8515625
+        }
+      },
+      {
+        "text": "passage clue",
+        "fontSize": "14px",
+        "box": {
+          "x": 285.6758117675781,
+          "y": 457.2578125,
+          "width": 82.5078125,
+          "height": 15.5,
+          "top": 457.2578125,
+          "right": 368.1836242675781,
+          "bottom": 472.7578125,
+          "left": 285.6758117675781
+        }
+      },
+      {
+        "text": "3. Predict",
+        "fontSize": "14px",
+        "box": {
+          "x": 297.359375,
+          "y": 505.2578125,
+          "width": 59.140625,
+          "height": 15.5,
+          "top": 505.2578125,
+          "right": 356.5,
+          "bottom": 520.7578125,
+          "left": 297.359375
+        }
+      },
+      {
+        "text": "an answer",
+        "fontSize": "14px",
+        "box": {
+          "x": 294.6328125,
+          "y": 522.2578125,
+          "width": 64.7841796875,
+          "height": 15.5,
+          "top": 522.2578125,
+          "right": 359.4169921875,
+          "bottom": 537.7578125,
+          "left": 294.6328125
+        }
+      },
+      {
+        "text": "4. Check scope",
+        "fontSize": "14px",
+        "box": {
+          "x": 157.8203125,
+          "y": 505.2578125,
+          "width": 96.5,
+          "height": 15.5,
+          "top": 505.2578125,
+          "right": 254.3203125,
+          "bottom": 520.7578125,
+          "left": 157.8203125
+        }
+      },
+      {
+        "text": "and certainty",
+        "fontSize": "14px",
+        "box": {
+          "x": 165.98828125,
+          "y": 522.2578125,
+          "width": 80.1640625,
+          "height": 15.5,
+          "top": 522.2578125,
+          "right": 246.15234375,
+          "bottom": 537.7578125,
+          "left": 165.98828125
+        }
+      }
+    ],
+    "screenshot": "1440-light-enlarged-figure-1.jpg"
+  },
+  {
+    "kind": "enlarged-200pct",
+    "index": 1,
+    "theme": "light",
+    "rootFont": "32px",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "figure": {
+      "x": 122.5,
+      "y": 405.8515625,
+      "width": 637.828125,
+      "height": 348,
+      "top": 405.8515625,
+      "right": 760.328125,
+      "bottom": 753.8515625,
+      "left": 122.5
+    },
+    "componentViewport": {
+      "x": 147.5,
+      "y": 430.8515625,
+      "width": 587.828125,
+      "height": 136,
+      "top": 430.8515625,
+      "right": 735.328125,
+      "bottom": 566.8515625,
+      "left": 147.5
+    },
+    "scrollWidth": 588,
+    "clientWidth": 588,
+    "labels": [
+      {
+        "text": "Start: 2.5 h",
+        "fontSize": "15px",
+        "box": {
+          "x": 229.8125,
+          "y": 441.8515625,
+          "width": 73.375,
+          "height": 17.5,
+          "top": 441.8515625,
+          "right": 303.1875,
+          "bottom": 459.3515625,
+          "left": 229.8125
+        }
+      },
+      {
+        "text": "×",
+        "fontSize": "17px",
+        "box": {
+          "x": 228.99606323242188,
+          "y": 487.3515625,
+          "width": 9.9296875,
+          "height": 19.5,
+          "top": 487.3515625,
+          "right": 238.92575073242188,
+          "bottom": 506.8515625,
+          "left": 228.99606323242188
+        }
+      },
+      {
+        "text": "60 min",
+        "fontSize": "14px",
+        "box": {
+          "x": 251.06639099121094,
+          "y": 479.8515625,
+          "width": 42.02345275878906,
+          "height": 16,
+          "top": 479.8515625,
+          "right": 293.08984375,
+          "bottom": 495.8515625,
+          "left": 251.06639099121094
+        }
+      },
+      {
+        "text": "1 h",
+        "fontSize": "14px",
+        "box": {
+          "x": 262.34375,
+          "y": 499.8515625,
+          "width": 19.46875,
+          "height": 16,
+          "top": 499.8515625,
+          "right": 281.8125,
+          "bottom": 515.8515625,
+          "left": 262.34375
+        }
+      },
+      {
+        "text": "Result: 150 min",
+        "fontSize": "15px",
+        "box": {
+          "x": 214.390625,
+          "y": 537.8515625,
+          "width": 104.21875,
+          "height": 17.5,
+          "top": 537.8515625,
+          "right": 318.609375,
+          "bottom": 555.3515625,
+          "left": 214.390625
+        }
+      }
+    ],
+    "screenshot": "1440-light-enlarged-figure-2.jpg"
+  },
+  {
+    "kind": "enlarged-200pct",
+    "index": 2,
+    "theme": "light",
+    "rootFont": "32px",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "figure": {
+      "x": 122.5,
+      "y": 371.4921875,
+      "width": 637.828125,
+      "height": 417,
+      "top": 371.4921875,
+      "right": 760.328125,
+      "bottom": 788.4921875,
+      "left": 122.5
+    },
+    "componentViewport": {
+      "x": 147.5,
+      "y": 396.4921875,
+      "width": 587.828125,
+      "height": 205,
+      "top": 396.4921875,
+      "right": 735.328125,
+      "bottom": 601.4921875,
+      "left": 147.5
+    },
+    "scrollWidth": 588,
+    "clientWidth": 588,
+    "labels": [
+      {
+        "text": "1. Temperature",
+        "fontSize": "14px",
+        "box": {
+          "x": 159.1171875,
+          "y": 407.9921875,
+          "width": 93.90625,
+          "height": 15.5,
+          "top": 407.9921875,
+          "right": 253.0234375,
+          "bottom": 423.4921875,
+          "left": 159.1171875
+        }
+      },
+      {
+        "text": "rises",
+        "fontSize": "14px",
+        "box": {
+          "x": 191.2890625,
+          "y": 424.9921875,
+          "width": 29.5625,
+          "height": 15.5,
+          "top": 424.9921875,
+          "right": 220.8515625,
+          "bottom": 440.4921875,
+          "left": 191.2890625
+        }
+      },
+      {
+        "text": "2. Centers",
+        "fontSize": "14px",
+        "box": {
+          "x": 294.63671875,
+          "y": 407.9921875,
+          "width": 64.5859375,
+          "height": 15.5,
+          "top": 407.9921875,
+          "right": 359.22265625,
+          "bottom": 423.4921875,
+          "left": 294.63671875
+        }
+      },
+      {
+        "text": "sense warming",
+        "fontSize": "14px",
+        "box": {
+          "x": 279.8515930175781,
+          "y": 424.9921875,
+          "width": 94.15625,
+          "height": 15.5,
+          "top": 424.9921875,
+          "right": 374.0078430175781,
+          "bottom": 440.4921875,
+          "left": 279.8515930175781
+        }
+      },
+      {
+        "text": "3. Sweating and",
+        "fontSize": "14px",
+        "box": {
+          "x": 276.7265930175781,
+          "y": 472.9921875,
+          "width": 100.40625,
+          "height": 15.5,
+          "top": 472.9921875,
+          "right": 377.1328430175781,
+          "bottom": 488.4921875,
+          "left": 276.7265930175781
+        }
+      },
+      {
+        "text": "skin flow rise",
+        "fontSize": "14px",
+        "box": {
+          "x": 286.8633117675781,
+          "y": 489.9921875,
+          "width": 80.1328125,
+          "height": 15.5,
+          "top": 489.9921875,
+          "right": 366.9961242675781,
+          "bottom": 505.4921875,
+          "left": 286.8633117675781
+        }
+      },
+      {
+        "text": "4. Heat loss",
+        "fontSize": "14px",
+        "box": {
+          "x": 169.10546875,
+          "y": 472.9921875,
+          "width": 73.9296875,
+          "height": 15.5,
+          "top": 472.9921875,
+          "right": 243.03515625,
+          "bottom": 488.4921875,
+          "left": 169.10546875
+        }
+      },
+      {
+        "text": "rises",
+        "fontSize": "14px",
+        "box": {
+          "x": 191.2890625,
+          "y": 489.9921875,
+          "width": 29.5625,
+          "height": 15.5,
+          "top": 489.9921875,
+          "right": 220.8515625,
+          "bottom": 505.4921875,
+          "left": 191.2890625
+        }
+      },
+      {
+        "text": "5. Temperature",
+        "fontSize": "14px",
+        "box": {
+          "x": 159.1171875,
+          "y": 537.9921875,
+          "width": 93.90625,
+          "height": 15.5,
+          "top": 537.9921875,
+          "right": 253.0234375,
+          "bottom": 553.4921875,
+          "left": 159.1171875
+        }
+      },
+      {
+        "text": "rise is reduced",
+        "fontSize": "14px",
+        "box": {
+          "x": 160.546875,
+          "y": 554.9921875,
+          "width": 91.046875,
+          "height": 15.5,
+          "top": 554.9921875,
+          "right": 251.59375,
+          "bottom": 570.4921875,
+          "left": 160.546875
+        }
+      },
+      {
+        "text": "6. Heat-loss",
+        "fontSize": "14px",
+        "box": {
+          "x": 289.578125,
+          "y": 537.9921875,
+          "width": 74.703125,
+          "height": 15.5,
+          "top": 537.9921875,
+          "right": 364.28125,
+          "bottom": 553.4921875,
+          "left": 289.578125
+        }
+      },
+      {
+        "text": "drive declines",
+        "fontSize": "14px",
+        "box": {
+          "x": 284.1289367675781,
+          "y": 554.9921875,
+          "width": 85.6015625,
+          "height": 15.5,
+          "top": 554.9921875,
+          "right": 369.7304992675781,
+          "bottom": 570.4921875,
+          "left": 284.1289367675781
+        }
+      }
+    ],
+    "screenshot": "1440-light-enlarged-figure-3.jpg"
+  },
+  {
+    "kind": "enlarged-200pct",
+    "index": 3,
+    "theme": "light",
+    "rootFont": "32px",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "figure": {
+      "x": 122.5,
+      "y": 332.921875,
+      "width": 637.828125,
+      "height": 494,
+      "top": 332.921875,
+      "right": 760.328125,
+      "bottom": 826.921875,
+      "left": 122.5
+    },
+    "componentViewport": {
+      "x": 147.5,
+      "y": 357.921875,
+      "width": 587.828125,
+      "height": 282,
+      "top": 357.921875,
+      "right": 735.328125,
+      "bottom": 639.921875,
+      "left": 147.5
+    },
+    "scrollWidth": 588,
+    "clientWidth": 588,
+    "labels": [
+      {
+        "text": "Lungs",
+        "fontSize": "15px",
+        "box": {
+          "x": 246.0625,
+          "y": 372.921875,
+          "width": 40.875,
+          "height": 17.5,
+          "top": 372.921875,
+          "right": 286.9375,
+          "bottom": 390.421875,
+          "left": 246.0625
+        }
+      },
+      {
+        "text": "Blood gains O₂",
+        "fontSize": "14px",
+        "box": {
+          "x": 220.58203125,
+          "y": 389.921875,
+          "width": 91.8359375,
+          "height": 17.78515625,
+          "top": 389.921875,
+          "right": 312.41796875,
+          "bottom": 407.70703125,
+          "left": 220.58203125
+        }
+      },
+      {
+        "text": "Right heart",
+        "fontSize": "15px",
+        "box": {
+          "x": 163.8046875,
+          "y": 462.921875,
+          "width": 73.375,
+          "height": 17.5,
+          "top": 462.921875,
+          "right": 237.1796875,
+          "bottom": 480.421875,
+          "left": 163.8046875
+        }
+      },
+      {
+        "text": "To lungs",
+        "fontSize": "14px",
+        "box": {
+          "x": 174.41796875,
+          "y": 481.921875,
+          "width": 52.1484375,
+          "height": 16.0966796875,
+          "top": 481.921875,
+          "right": 226.56640625,
+          "bottom": 498.0185546875,
+          "left": 174.41796875
+        }
+      },
+      {
+        "text": "Left heart",
+        "fontSize": "15px",
+        "box": {
+          "x": 300.81640625,
+          "y": 462.921875,
+          "width": 63.3828125,
+          "height": 17.5,
+          "top": 462.921875,
+          "right": 364.19921875,
+          "bottom": 480.421875,
+          "left": 300.81640625
+        }
+      },
+      {
+        "text": "To tissues",
+        "fontSize": "14px",
+        "box": {
+          "x": 301.3828125,
+          "y": 481.921875,
+          "width": 62.25,
+          "height": 16,
+          "top": 481.921875,
+          "right": 363.6328125,
+          "bottom": 497.921875,
+          "left": 301.3828125
+        }
+      },
+      {
+        "text": "Tissues",
+        "fontSize": "15px",
+        "box": {
+          "x": 240.93359375,
+          "y": 553.921875,
+          "width": 51.1328125,
+          "height": 17.5,
+          "top": 553.921875,
+          "right": 292.06640625,
+          "bottom": 571.421875,
+          "left": 240.93359375
+        }
+      },
+      {
+        "text": "Blood loses O₂",
+        "fontSize": "14px",
+        "box": {
+          "x": 220.97265625,
+          "y": 570.921875,
+          "width": 91.0546875,
+          "height": 17.78515625,
+          "top": 570.921875,
+          "right": 312.02734375,
+          "bottom": 588.70703125,
+          "left": 220.97265625
+        }
+      },
+      {
+        "text": "Lower blood O₂",
+        "fontSize": "14px",
+        "box": {
+          "x": 207,
+          "y": 602.921875,
+          "width": 94.9453125,
+          "height": 17.78515625,
+          "top": 602.921875,
+          "right": 301.9453125,
+          "bottom": 620.70703125,
+          "left": 207
+        }
+      },
+      {
+        "text": "Higher blood O₂",
+        "fontSize": "14px",
+        "box": {
+          "x": 207,
+          "y": 621.921875,
+          "width": 98.0546875,
+          "height": 17.78515625,
+          "top": 621.921875,
+          "right": 305.0546875,
+          "bottom": 639.70703125,
+          "left": 207
+        }
+      }
+    ],
+    "screenshot": "1440-light-enlarged-figure-4.jpg"
+  },
+  {
+    "kind": "enlarged-200pct",
+    "index": 4,
+    "theme": "light",
+    "rootFont": "32px",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "figure": {
+      "x": 122.5,
+      "y": 361.078125,
+      "width": 637.828125,
+      "height": 438,
+      "top": 361.078125,
+      "right": 760.328125,
+      "bottom": 799.078125,
+      "left": 122.5
+    },
+    "componentViewport": {
+      "x": 147.5,
+      "y": 386.078125,
+      "width": 587.828125,
+      "height": 226,
+      "top": 386.078125,
+      "right": 735.328125,
+      "bottom": 612.078125,
+      "left": 147.5
+    },
+    "scrollWidth": 588,
+    "clientWidth": 588,
+    "labels": [
+      {
+        "text": "Blood",
+        "fontSize": "15px",
+        "box": {
+          "x": 175.73049926757812,
+          "y": 402.078125,
+          "width": 38.3671875,
+          "height": 17.5,
+          "top": 402.078125,
+          "right": 214.09768676757812,
+          "bottom": 419.578125,
+          "left": 175.73049926757812
+        }
+      },
+      {
+        "text": "Tubule fluid",
+        "fontSize": "14px",
+        "box": {
+          "x": 299.3633117675781,
+          "y": 403.078125,
+          "width": 71.8671875,
+          "height": 16,
+          "top": 403.078125,
+          "right": 371.2304992675781,
+          "bottom": 419.078125,
+          "left": 299.3633117675781
+        }
+      },
+      {
+        "text": "Filtration",
+        "fontSize": "14px",
+        "box": {
+          "x": 238.72654724121094,
+          "y": 435.078125,
+          "width": 53.68751525878906,
+          "height": 16,
+          "top": 435.078125,
+          "right": 292.4140625,
+          "bottom": 451.078125,
+          "left": 238.72654724121094
+        }
+      },
+      {
+        "text": "Reabsorption",
+        "fontSize": "14px",
+        "box": {
+          "x": 223.92967224121094,
+          "y": 480.078125,
+          "width": 83.28126525878906,
+          "height": 16,
+          "top": 480.078125,
+          "right": 307.2109375,
+          "bottom": 496.078125,
+          "left": 223.92967224121094
+        }
+      },
+      {
+        "text": "Secretion",
+        "fontSize": "14px",
+        "box": {
+          "x": 235.99607849121094,
+          "y": 525.078125,
+          "width": 59.14845275878906,
+          "height": 16,
+          "top": 525.078125,
+          "right": 295.14453125,
+          "bottom": 541.078125,
+          "left": 235.99607849121094
+        }
+      },
+      {
+        "text": "Urine out",
+        "fontSize": "14px",
+        "box": {
+          "x": 306.8906555175781,
+          "y": 586.078125,
+          "width": 56.8125,
+          "height": 16,
+          "top": 586.078125,
+          "right": 363.7031555175781,
+          "bottom": 602.078125,
+          "left": 306.8906555175781
+        }
+      }
+    ],
+    "screenshot": "1440-light-enlarged-figure-5.jpg"
+  },
+  {
+    "kind": "enlarged-200pct",
+    "index": 0,
+    "theme": "dark",
+    "rootFont": "32px",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "figure": {
+      "x": 122.5,
+      "y": 403.7578125,
+      "width": 637.828125,
+      "height": 352,
+      "top": 403.7578125,
+      "right": 760.328125,
+      "bottom": 755.7578125,
+      "left": 122.5
+    },
+    "componentViewport": {
+      "x": 147.5,
+      "y": 428.7578125,
+      "width": 587.828125,
+      "height": 140,
+      "top": 428.7578125,
+      "right": 735.328125,
+      "bottom": 568.7578125,
+      "left": 147.5
+    },
+    "scrollWidth": 588,
+    "clientWidth": 588,
+    "labels": [
+      {
+        "text": "1. Name",
+        "fontSize": "14px",
+        "box": {
+          "x": 179.61328125,
+          "y": 440.2578125,
+          "width": 52.9140625,
+          "height": 15.5,
+          "top": 440.2578125,
+          "right": 232.52734375,
+          "bottom": 455.7578125,
+          "left": 179.61328125
+        }
+      },
+      {
+        "text": "the task",
+        "fontSize": "14px",
+        "box": {
+          "x": 181.5546875,
+          "y": 457.2578125,
+          "width": 49.03125,
+          "height": 15.5,
+          "top": 457.2578125,
+          "right": 230.5859375,
+          "bottom": 472.7578125,
+          "left": 181.5546875
+        }
+      },
+      {
+        "text": "2. Find the",
+        "fontSize": "14px",
+        "box": {
+          "x": 293.8515625,
+          "y": 440.2578125,
+          "width": 66.15625,
+          "height": 15.5,
+          "top": 440.2578125,
+          "right": 360.0078125,
+          "bottom": 455.7578125,
+          "left": 293.8515625
+        }
+      },
+      {
+        "text": "passage clue",
+        "fontSize": "14px",
+        "box": {
+          "x": 285.6758117675781,
+          "y": 457.2578125,
+          "width": 82.5078125,
+          "height": 15.5,
+          "top": 457.2578125,
+          "right": 368.1836242675781,
+          "bottom": 472.7578125,
+          "left": 285.6758117675781
+        }
+      },
+      {
+        "text": "3. Predict",
+        "fontSize": "14px",
+        "box": {
+          "x": 297.359375,
+          "y": 505.2578125,
+          "width": 59.140625,
+          "height": 15.5,
+          "top": 505.2578125,
+          "right": 356.5,
+          "bottom": 520.7578125,
+          "left": 297.359375
+        }
+      },
+      {
+        "text": "an answer",
+        "fontSize": "14px",
+        "box": {
+          "x": 294.6328125,
+          "y": 522.2578125,
+          "width": 64.7841796875,
+          "height": 15.5,
+          "top": 522.2578125,
+          "right": 359.4169921875,
+          "bottom": 537.7578125,
+          "left": 294.6328125
+        }
+      },
+      {
+        "text": "4. Check scope",
+        "fontSize": "14px",
+        "box": {
+          "x": 157.8203125,
+          "y": 505.2578125,
+          "width": 96.5,
+          "height": 15.5,
+          "top": 505.2578125,
+          "right": 254.3203125,
+          "bottom": 520.7578125,
+          "left": 157.8203125
+        }
+      },
+      {
+        "text": "and certainty",
+        "fontSize": "14px",
+        "box": {
+          "x": 165.98828125,
+          "y": 522.2578125,
+          "width": 80.1640625,
+          "height": 15.5,
+          "top": 522.2578125,
+          "right": 246.15234375,
+          "bottom": 537.7578125,
+          "left": 165.98828125
+        }
+      }
+    ],
+    "screenshot": "1440-dark-enlarged-figure-1.jpg"
+  },
+  {
+    "kind": "enlarged-200pct",
+    "index": 1,
+    "theme": "dark",
+    "rootFont": "32px",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "figure": {
+      "x": 122.5,
+      "y": 405.8515625,
+      "width": 637.828125,
+      "height": 348,
+      "top": 405.8515625,
+      "right": 760.328125,
+      "bottom": 753.8515625,
+      "left": 122.5
+    },
+    "componentViewport": {
+      "x": 147.5,
+      "y": 430.8515625,
+      "width": 587.828125,
+      "height": 136,
+      "top": 430.8515625,
+      "right": 735.328125,
+      "bottom": 566.8515625,
+      "left": 147.5
+    },
+    "scrollWidth": 588,
+    "clientWidth": 588,
+    "labels": [
+      {
+        "text": "Start: 2.5 h",
+        "fontSize": "15px",
+        "box": {
+          "x": 229.8125,
+          "y": 441.8515625,
+          "width": 73.375,
+          "height": 17.5,
+          "top": 441.8515625,
+          "right": 303.1875,
+          "bottom": 459.3515625,
+          "left": 229.8125
+        }
+      },
+      {
+        "text": "×",
+        "fontSize": "17px",
+        "box": {
+          "x": 228.99606323242188,
+          "y": 487.3515625,
+          "width": 9.9296875,
+          "height": 19.5,
+          "top": 487.3515625,
+          "right": 238.92575073242188,
+          "bottom": 506.8515625,
+          "left": 228.99606323242188
+        }
+      },
+      {
+        "text": "60 min",
+        "fontSize": "14px",
+        "box": {
+          "x": 251.06639099121094,
+          "y": 479.8515625,
+          "width": 42.02345275878906,
+          "height": 16,
+          "top": 479.8515625,
+          "right": 293.08984375,
+          "bottom": 495.8515625,
+          "left": 251.06639099121094
+        }
+      },
+      {
+        "text": "1 h",
+        "fontSize": "14px",
+        "box": {
+          "x": 262.34375,
+          "y": 499.8515625,
+          "width": 19.46875,
+          "height": 16,
+          "top": 499.8515625,
+          "right": 281.8125,
+          "bottom": 515.8515625,
+          "left": 262.34375
+        }
+      },
+      {
+        "text": "Result: 150 min",
+        "fontSize": "15px",
+        "box": {
+          "x": 214.390625,
+          "y": 537.8515625,
+          "width": 104.21875,
+          "height": 17.5,
+          "top": 537.8515625,
+          "right": 318.609375,
+          "bottom": 555.3515625,
+          "left": 214.390625
+        }
+      }
+    ],
+    "screenshot": "1440-dark-enlarged-figure-2.jpg"
+  },
+  {
+    "kind": "enlarged-200pct",
+    "index": 2,
+    "theme": "dark",
+    "rootFont": "32px",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "figure": {
+      "x": 122.5,
+      "y": 371.4921875,
+      "width": 637.828125,
+      "height": 417,
+      "top": 371.4921875,
+      "right": 760.328125,
+      "bottom": 788.4921875,
+      "left": 122.5
+    },
+    "componentViewport": {
+      "x": 147.5,
+      "y": 396.4921875,
+      "width": 587.828125,
+      "height": 205,
+      "top": 396.4921875,
+      "right": 735.328125,
+      "bottom": 601.4921875,
+      "left": 147.5
+    },
+    "scrollWidth": 588,
+    "clientWidth": 588,
+    "labels": [
+      {
+        "text": "1. Temperature",
+        "fontSize": "14px",
+        "box": {
+          "x": 159.1171875,
+          "y": 407.9921875,
+          "width": 93.90625,
+          "height": 15.5,
+          "top": 407.9921875,
+          "right": 253.0234375,
+          "bottom": 423.4921875,
+          "left": 159.1171875
+        }
+      },
+      {
+        "text": "rises",
+        "fontSize": "14px",
+        "box": {
+          "x": 191.2890625,
+          "y": 424.9921875,
+          "width": 29.5625,
+          "height": 15.5,
+          "top": 424.9921875,
+          "right": 220.8515625,
+          "bottom": 440.4921875,
+          "left": 191.2890625
+        }
+      },
+      {
+        "text": "2. Centers",
+        "fontSize": "14px",
+        "box": {
+          "x": 294.63671875,
+          "y": 407.9921875,
+          "width": 64.5859375,
+          "height": 15.5,
+          "top": 407.9921875,
+          "right": 359.22265625,
+          "bottom": 423.4921875,
+          "left": 294.63671875
+        }
+      },
+      {
+        "text": "sense warming",
+        "fontSize": "14px",
+        "box": {
+          "x": 279.8515930175781,
+          "y": 424.9921875,
+          "width": 94.15625,
+          "height": 15.5,
+          "top": 424.9921875,
+          "right": 374.0078430175781,
+          "bottom": 440.4921875,
+          "left": 279.8515930175781
+        }
+      },
+      {
+        "text": "3. Sweating and",
+        "fontSize": "14px",
+        "box": {
+          "x": 276.7265930175781,
+          "y": 472.9921875,
+          "width": 100.40625,
+          "height": 15.5,
+          "top": 472.9921875,
+          "right": 377.1328430175781,
+          "bottom": 488.4921875,
+          "left": 276.7265930175781
+        }
+      },
+      {
+        "text": "skin flow rise",
+        "fontSize": "14px",
+        "box": {
+          "x": 286.8633117675781,
+          "y": 489.9921875,
+          "width": 80.1328125,
+          "height": 15.5,
+          "top": 489.9921875,
+          "right": 366.9961242675781,
+          "bottom": 505.4921875,
+          "left": 286.8633117675781
+        }
+      },
+      {
+        "text": "4. Heat loss",
+        "fontSize": "14px",
+        "box": {
+          "x": 169.10546875,
+          "y": 472.9921875,
+          "width": 73.9296875,
+          "height": 15.5,
+          "top": 472.9921875,
+          "right": 243.03515625,
+          "bottom": 488.4921875,
+          "left": 169.10546875
+        }
+      },
+      {
+        "text": "rises",
+        "fontSize": "14px",
+        "box": {
+          "x": 191.2890625,
+          "y": 489.9921875,
+          "width": 29.5625,
+          "height": 15.5,
+          "top": 489.9921875,
+          "right": 220.8515625,
+          "bottom": 505.4921875,
+          "left": 191.2890625
+        }
+      },
+      {
+        "text": "5. Temperature",
+        "fontSize": "14px",
+        "box": {
+          "x": 159.1171875,
+          "y": 537.9921875,
+          "width": 93.90625,
+          "height": 15.5,
+          "top": 537.9921875,
+          "right": 253.0234375,
+          "bottom": 553.4921875,
+          "left": 159.1171875
+        }
+      },
+      {
+        "text": "rise is reduced",
+        "fontSize": "14px",
+        "box": {
+          "x": 160.546875,
+          "y": 554.9921875,
+          "width": 91.046875,
+          "height": 15.5,
+          "top": 554.9921875,
+          "right": 251.59375,
+          "bottom": 570.4921875,
+          "left": 160.546875
+        }
+      },
+      {
+        "text": "6. Heat-loss",
+        "fontSize": "14px",
+        "box": {
+          "x": 289.578125,
+          "y": 537.9921875,
+          "width": 74.703125,
+          "height": 15.5,
+          "top": 537.9921875,
+          "right": 364.28125,
+          "bottom": 553.4921875,
+          "left": 289.578125
+        }
+      },
+      {
+        "text": "drive declines",
+        "fontSize": "14px",
+        "box": {
+          "x": 284.1289367675781,
+          "y": 554.9921875,
+          "width": 85.6015625,
+          "height": 15.5,
+          "top": 554.9921875,
+          "right": 369.7304992675781,
+          "bottom": 570.4921875,
+          "left": 284.1289367675781
+        }
+      }
+    ],
+    "screenshot": "1440-dark-enlarged-figure-3.jpg"
+  },
+  {
+    "kind": "enlarged-200pct",
+    "index": 3,
+    "theme": "dark",
+    "rootFont": "32px",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "figure": {
+      "x": 122.5,
+      "y": 332.921875,
+      "width": 637.828125,
+      "height": 494,
+      "top": 332.921875,
+      "right": 760.328125,
+      "bottom": 826.921875,
+      "left": 122.5
+    },
+    "componentViewport": {
+      "x": 147.5,
+      "y": 357.921875,
+      "width": 587.828125,
+      "height": 282,
+      "top": 357.921875,
+      "right": 735.328125,
+      "bottom": 639.921875,
+      "left": 147.5
+    },
+    "scrollWidth": 588,
+    "clientWidth": 588,
+    "labels": [
+      {
+        "text": "Lungs",
+        "fontSize": "15px",
+        "box": {
+          "x": 246.0625,
+          "y": 372.921875,
+          "width": 40.875,
+          "height": 17.5,
+          "top": 372.921875,
+          "right": 286.9375,
+          "bottom": 390.421875,
+          "left": 246.0625
+        }
+      },
+      {
+        "text": "Blood gains O₂",
+        "fontSize": "14px",
+        "box": {
+          "x": 220.58203125,
+          "y": 389.921875,
+          "width": 91.8359375,
+          "height": 17.78515625,
+          "top": 389.921875,
+          "right": 312.41796875,
+          "bottom": 407.70703125,
+          "left": 220.58203125
+        }
+      },
+      {
+        "text": "Right heart",
+        "fontSize": "15px",
+        "box": {
+          "x": 163.8046875,
+          "y": 462.921875,
+          "width": 73.375,
+          "height": 17.5,
+          "top": 462.921875,
+          "right": 237.1796875,
+          "bottom": 480.421875,
+          "left": 163.8046875
+        }
+      },
+      {
+        "text": "To lungs",
+        "fontSize": "14px",
+        "box": {
+          "x": 174.41796875,
+          "y": 481.921875,
+          "width": 52.1484375,
+          "height": 16.0966796875,
+          "top": 481.921875,
+          "right": 226.56640625,
+          "bottom": 498.0185546875,
+          "left": 174.41796875
+        }
+      },
+      {
+        "text": "Left heart",
+        "fontSize": "15px",
+        "box": {
+          "x": 300.81640625,
+          "y": 462.921875,
+          "width": 63.3828125,
+          "height": 17.5,
+          "top": 462.921875,
+          "right": 364.19921875,
+          "bottom": 480.421875,
+          "left": 300.81640625
+        }
+      },
+      {
+        "text": "To tissues",
+        "fontSize": "14px",
+        "box": {
+          "x": 301.3828125,
+          "y": 481.921875,
+          "width": 62.25,
+          "height": 16,
+          "top": 481.921875,
+          "right": 363.6328125,
+          "bottom": 497.921875,
+          "left": 301.3828125
+        }
+      },
+      {
+        "text": "Tissues",
+        "fontSize": "15px",
+        "box": {
+          "x": 240.93359375,
+          "y": 553.921875,
+          "width": 51.1328125,
+          "height": 17.5,
+          "top": 553.921875,
+          "right": 292.06640625,
+          "bottom": 571.421875,
+          "left": 240.93359375
+        }
+      },
+      {
+        "text": "Blood loses O₂",
+        "fontSize": "14px",
+        "box": {
+          "x": 220.97265625,
+          "y": 570.921875,
+          "width": 91.0546875,
+          "height": 17.78515625,
+          "top": 570.921875,
+          "right": 312.02734375,
+          "bottom": 588.70703125,
+          "left": 220.97265625
+        }
+      },
+      {
+        "text": "Lower blood O₂",
+        "fontSize": "14px",
+        "box": {
+          "x": 207,
+          "y": 602.921875,
+          "width": 94.9453125,
+          "height": 17.78515625,
+          "top": 602.921875,
+          "right": 301.9453125,
+          "bottom": 620.70703125,
+          "left": 207
+        }
+      },
+      {
+        "text": "Higher blood O₂",
+        "fontSize": "14px",
+        "box": {
+          "x": 207,
+          "y": 621.921875,
+          "width": 98.0546875,
+          "height": 17.78515625,
+          "top": 621.921875,
+          "right": 305.0546875,
+          "bottom": 639.70703125,
+          "left": 207
+        }
+      }
+    ],
+    "screenshot": "1440-dark-enlarged-figure-4.jpg"
+  },
+  {
+    "kind": "enlarged-200pct",
+    "index": 4,
+    "theme": "dark",
+    "rootFont": "32px",
+    "viewport": {
+      "width": 1440,
+      "height": 1000
+    },
+    "figure": {
+      "x": 122.5,
+      "y": 361.078125,
+      "width": 637.828125,
+      "height": 438,
+      "top": 361.078125,
+      "right": 760.328125,
+      "bottom": 799.078125,
+      "left": 122.5
+    },
+    "componentViewport": {
+      "x": 147.5,
+      "y": 386.078125,
+      "width": 587.828125,
+      "height": 226,
+      "top": 386.078125,
+      "right": 735.328125,
+      "bottom": 612.078125,
+      "left": 147.5
+    },
+    "scrollWidth": 588,
+    "clientWidth": 588,
+    "labels": [
+      {
+        "text": "Blood",
+        "fontSize": "15px",
+        "box": {
+          "x": 175.73049926757812,
+          "y": 402.078125,
+          "width": 38.3671875,
+          "height": 17.5,
+          "top": 402.078125,
+          "right": 214.09768676757812,
+          "bottom": 419.578125,
+          "left": 175.73049926757812
+        }
+      },
+      {
+        "text": "Tubule fluid",
+        "fontSize": "14px",
+        "box": {
+          "x": 299.3633117675781,
+          "y": 403.078125,
+          "width": 71.8671875,
+          "height": 16,
+          "top": 403.078125,
+          "right": 371.2304992675781,
+          "bottom": 419.078125,
+          "left": 299.3633117675781
+        }
+      },
+      {
+        "text": "Filtration",
+        "fontSize": "14px",
+        "box": {
+          "x": 238.72654724121094,
+          "y": 435.078125,
+          "width": 53.68751525878906,
+          "height": 16,
+          "top": 435.078125,
+          "right": 292.4140625,
+          "bottom": 451.078125,
+          "left": 238.72654724121094
+        }
+      },
+      {
+        "text": "Reabsorption",
+        "fontSize": "14px",
+        "box": {
+          "x": 223.92967224121094,
+          "y": 480.078125,
+          "width": 83.28126525878906,
+          "height": 16,
+          "top": 480.078125,
+          "right": 307.2109375,
+          "bottom": 496.078125,
+          "left": 223.92967224121094
+        }
+      },
+      {
+        "text": "Secretion",
+        "fontSize": "14px",
+        "box": {
+          "x": 235.99607849121094,
+          "y": 525.078125,
+          "width": 59.14845275878906,
+          "height": 16,
+          "top": 525.078125,
+          "right": 295.14453125,
+          "bottom": 541.078125,
+          "left": 235.99607849121094
+        }
+      },
+      {
+        "text": "Urine out",
+        "fontSize": "14px",
+        "box": {
+          "x": 306.8906555175781,
+          "y": 586.078125,
+          "width": 56.8125,
+          "height": 16,
+          "top": 586.078125,
+          "right": 363.7031555175781,
+          "bottom": 602.078125,
+          "left": 306.8906555175781
+        }
+      }
+    ],
+    "screenshot": "1440-dark-enlarged-figure-5.jpg"
+  },
+  {
+    "kind": "print-media",
+    "index": 0,
+    "screenshot": "816-print-figure-1.jpg"
+  },
+  {
+    "kind": "print-media",
+    "index": 1,
+    "screenshot": "816-print-figure-2.jpg"
+  },
+  {
+    "kind": "print-media",
+    "index": 2,
+    "screenshot": "816-print-figure-3.jpg"
+  },
+  {
+    "kind": "print-media",
+    "index": 3,
+    "screenshot": "816-print-figure-4.jpg"
+  },
+  {
+    "kind": "print-media",
+    "index": 4,
+    "screenshot": "816-print-figure-5.jpg"
+  }
+]

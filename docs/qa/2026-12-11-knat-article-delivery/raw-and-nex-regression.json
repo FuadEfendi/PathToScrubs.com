@@ -1,0 +1,65 @@
+{
+  "raw": [
+    {
+      "url": "http://127.0.0.1:64546/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-9dd6e2a9eb8e5b5e0b4f8ba3fef630c470d5a7bf65de2cd097e292832e1f8fb8.svg",
+      "screenshot": "raw-figure-1.jpg"
+    },
+    {
+      "url": "http://127.0.0.1:64546/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-466f4bf549d9df5be92a980e8a75a4b12265685ebb5b1f984c07ec084d90ae90.svg",
+      "screenshot": "raw-figure-2.jpg"
+    },
+    {
+      "url": "http://127.0.0.1:64546/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-3e6a92674e857dceacb9e5b3542195f81198d9bf64f1c2c2327241433fbf19df.svg",
+      "screenshot": "raw-figure-3.jpg"
+    },
+    {
+      "url": "http://127.0.0.1:64546/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-4a9c459497ea59912058f049b282fc8c03fcefa322a141ab97ad4e59060bad45.svg",
+      "screenshot": "raw-figure-4.jpg"
+    },
+    {
+      "url": "http://127.0.0.1:64546/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-db353d608737f42cca79ef0c46a20e092fb69132827975630f6a38d0b8e07821.svg",
+      "screenshot": "raw-figure-5.jpg"
+    }
+  ],
+  "nexRegression": {
+    "before": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "during": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "after": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  }
+}

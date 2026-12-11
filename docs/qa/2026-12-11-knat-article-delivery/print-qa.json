@@ -1,0 +1,42 @@
+{
+  "initial": [
+    true,
+    true,
+    true,
+    false
+  ],
+  "closedBefore": [
+    false,
+    false,
+    false,
+    false
+  ],
+  "duringPrint": [
+    {
+      "open": true,
+      "visible": true,
+      "contentVisibility": "visible"
+    },
+    {
+      "open": true,
+      "visible": true,
+      "contentVisibility": "visible"
+    },
+    {
+      "open": true,
+      "visible": true,
+      "contentVisibility": "visible"
+    },
+    {
+      "open": true,
+      "visible": true,
+      "contentVisibility": "visible"
+    }
+  ],
+  "afterPrint": [
+    false,
+    false,
+    false,
+    false
+  ]
+}

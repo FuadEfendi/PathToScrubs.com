@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="238" height="205" viewBox="0 0 238 205" data-diagram-style="neutral-white-v1">
+<title>Temperature negative feedback</title>
+<desc>Follow the numbered sequence: temperature rises, control centers receive warm signals, sweating and skin blood flow rise, heat loss rises, the temperature rise is reduced, and the drive for heat loss declines.</desc>
+<rect x="5.5781" y="6" width="105.9844" height="47" rx="5.5781" fill="#F1F1F1" stroke="#181818" />
+<text x="58.5703" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">1. Temperature</text>
+<text x="58.5703" y="41" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">rises</text>
+<rect x="126.4375" y="6" width="105.9844" height="47" rx="5.5781" fill="#F1F1F1" stroke="#181818" />
+<text x="179.4297" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">2. Centers</text>
+<text x="179.4297" y="41" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">sense warming</text>
+<rect x="126.4375" y="71" width="105.9844" height="47" rx="5.5781" fill="#F1F1F1" stroke="#181818" />
+<text x="179.4297" y="89" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">3. Sweating and</text>
+<text x="179.4297" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">skin flow rise</text>
+<rect x="5.5781" y="71" width="105.9844" height="47" rx="5.5781" fill="#F1F1F1" stroke="#181818" />
+<text x="58.5703" y="89" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">4. Heat loss</text>
+<text x="58.5703" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">rises</text>
+<rect x="5.5781" y="136" width="105.9844" height="47" rx="5.5781" fill="#F1F1F1" stroke="#181818" />
+<text x="58.5703" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">5. Temperature</text>
+<text x="58.5703" y="171" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">rise is reduced</text>
+<rect x="126.4375" y="136" width="105.9844" height="47" rx="5.5781" fill="#F1F1F1" stroke="#181818" />
+<text x="179.4297" y="154" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">6. Heat-loss</text>
+<text x="179.4297" y="171" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">drive declines</text>
+<path d="M 111.5625 30 H 123.6484" fill="none" stroke="#181818" stroke-width="1.5" />
+<path d="M 119 26 L 124.5781 30 L 119 34 Z" fill="#181818" stroke="#181818" />
+<path d="M 179.4297 53 V 68" fill="none" stroke="#181818" stroke-width="1.5" />
+<path d="M 175.7109 63 L 179.4297 69 L 183.1484 63 Z" fill="#181818" stroke="#181818" />
+<path d="M 126.4375 95 H 114.3516" fill="none" stroke="#181818" stroke-width="1.5" />
+<path d="M 119 91 L 113.4219 95 L 119 99 Z" fill="#181818" stroke="#181818" />
+<path d="M 58.5703 118 V 133" fill="none" stroke="#181818" stroke-width="1.5" />
+<path d="M 54.8516 128 L 58.5703 134 L 62.2891 128 Z" fill="#181818" stroke="#181818" />
+<path d="M 111.5625 160 H 123.6484" fill="none" stroke="#181818" stroke-width="1.5" />
+<path d="M 119 156 L 124.5781 160 L 119 164 Z" fill="#181818" stroke="#181818" />
+</svg>

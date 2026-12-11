@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="238" height="140" viewBox="0 0 238 140" data-diagram-style="neutral-white-v1">
+<title>Reading evidence check</title>
+<desc>Follow the numbered sequence: name the task, find the passage clue, predict an answer, then check scope and certainty.</desc>
+<rect x="5.5781" y="6" width="105.9844" height="47" rx="5.5781" fill="#F1F1F1" stroke="#181818" />
+<text x="58.5703" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">1. Name</text>
+<text x="58.5703" y="41" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">the task</text>
+<rect x="126.4375" y="6" width="105.9844" height="47" rx="5.5781" fill="#F1F1F1" stroke="#181818" />
+<text x="179.4297" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">2. Find the</text>
+<text x="179.4297" y="41" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">passage clue</text>
+<rect x="126.4375" y="71" width="105.9844" height="47" rx="5.5781" fill="#F1F1F1" stroke="#181818" />
+<text x="179.4297" y="89" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">3. Predict</text>
+<text x="179.4297" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">an answer</text>
+<rect x="5.5781" y="71" width="105.9844" height="47" rx="5.5781" fill="#F1F1F1" stroke="#181818" />
+<text x="58.5703" y="89" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">4. Check scope</text>
+<text x="58.5703" y="106" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#111827">and certainty</text>
+<path d="M 111.5625 30 H 123.6484" fill="none" stroke="#181818" stroke-width="1.5" />
+<path d="M 119 26 L 124.5781 30 L 119 34 Z" fill="#181818" stroke="#181818" />
+<path d="M 179.4297 53 V 68" fill="none" stroke="#181818" stroke-width="1.5" />
+<path d="M 175.7109 63 L 179.4297 69 L 183.1484 63 Z" fill="#181818" stroke="#181818" />
+<path d="M 126.4375 95 H 114.3516" fill="none" stroke="#181818" stroke-width="1.5" />
+<path d="M 119 91 L 113.4219 95 L 119 99 Z" fill="#181818" stroke="#181818" />
+</svg>

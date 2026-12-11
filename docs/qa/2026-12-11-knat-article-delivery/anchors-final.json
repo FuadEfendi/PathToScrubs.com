@@ -1,0 +1,19 @@
+{
+  "method": "Native fragment navigation followed by AX observation and settled layout reading; immediate pre-scroll readings are not used for acceptance.",
+  "checks": [
+    {
+      "id": "worked-passage",
+      "open": true,
+      "visible": true,
+      "top": 79.8203125,
+      "viewportHeight": 906
+    },
+    {
+      "id": "answer-key-and-error-checks",
+      "open": true,
+      "visible": true,
+      "top": 79.828125,
+      "viewportHeight": 906
+    }
+  ]
+}

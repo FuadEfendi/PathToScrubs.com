@@ -1,0 +1,591 @@
+{
+  "owner": "knat-site-article-qa-20261211-a1",
+  "checkedAtUtc": "2026-12-11T15:14:03.724913+00:00",
+  "scope": "Final draft KNAT article website consumer QA. No QBank semantic review, app runtime, paid/provider call, live publication or source editing by this agent.",
+  "status": "PASS",
+  "sourceSnapshot": {
+    "snapshotAtUtc": "2026-12-11T15:06:44.299705+00:00",
+    "files": [
+      {
+        "path": "content/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-3e6a92674e857dceacb9e5b3542195f81198d9bf64f1c2c2327241433fbf19df.svg",
+        "sha256": "3e6a92674e857dceacb9e5b3542195f81198d9bf64f1c2c2327241433fbf19df",
+        "bytes": 3392
+      },
+      {
+        "path": "content/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-466f4bf549d9df5be92a980e8a75a4b12265685ebb5b1f984c07ec084d90ae90.svg",
+        "sha256": "466f4bf549d9df5be92a980e8a75a4b12265685ebb5b1f984c07ec084d90ae90",
+        "bytes": 1565
+      },
+      {
+        "path": "content/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-4a9c459497ea59912058f049b282fc8c03fcefa322a141ab97ad4e59060bad45.svg",
+        "sha256": "4a9c459497ea59912058f049b282fc8c03fcefa322a141ab97ad4e59060bad45",
+        "bytes": 2951
+      },
+      {
+        "path": "content/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-9dd6e2a9eb8e5b5e0b4f8ba3fef630c470d5a7bf65de2cd097e292832e1f8fb8.svg",
+        "sha256": "9dd6e2a9eb8e5b5e0b4f8ba3fef630c470d5a7bf65de2cd097e292832e1f8fb8",
+        "bytes": 2222
+      },
+      {
+        "path": "content/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-db353d608737f42cca79ef0c46a20e092fb69132827975630f6a38d0b8e07821.svg",
+        "sha256": "db353d608737f42cca79ef0c46a20e092fb69132827975630f6a38d0b8e07821",
+        "bytes": 2219
+      },
+      {
+        "path": "content/exams/kaplan-knat/cheat-sheet/index.md",
+        "sha256": "20a2f9f1b69d880cdbd29c095a8678347cd2650193e53651151f2d704a4d3f60",
+        "bytes": 86895
+      },
+      {
+        "path": "content/exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet-full.pdf",
+        "sha256": "3862d0d8823b39cace09f2cfbf2a4556c321ac8a9fe97542ef5addb268101947",
+        "bytes": 1263985
+      }
+    ],
+    "siteJsSha256": "e2d52f795fccbf5b893a04e66d25224578e5807bbf65c1392e2f9606dedb822c"
+  },
+  "primaryAcceptance": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-article-delivery-20261211/acceptance.json",
+  "primaryFullPdfReview": "mastery-scrubs/kaplan/kaplan-knat/qa/growth-article-delivery-20261211/pdf-release-mechanical.json",
+  "canonical": "https://pathtoscrubs.com/exams/kaplan-knat/cheat-sheet/",
+  "internalLinks": {
+    "checked": 30,
+    "errors": []
+  },
+  "builds": {
+    "isolatedPreview": "PASS",
+    "isolatedProductionDraftOmission": "PASS",
+    "staticAppExcluded": true,
+    "sharedPublicUntouched": true
+  },
+  "screenFigures": {
+    "cases": 30,
+    "viewports": [
+      "320x568",
+      "390x844",
+      "1440x1000"
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "minimumDiagramViewport": 239,
+    "svgWidth": 238,
+    "minimumEffectiveLabelSizePx": 14,
+    "geometryFindings": [],
+    "sourceCanvas": "All five root canvases unpainted; actual embedded SVG background rgba(0,0,0,0). Theme mapped labels, nodes, outlines and arrows inspected in actual consumer.",
+    "primaryVisualReview": "Primary inspected and accepted all six final contact sheets/all30 cases. Earlier256px clipping is historical failure evidence, never used for final PASS."
+  },
+  "enlargedText": {
+    "cases": 10,
+    "viewport": "1440x1000",
+    "rootFont": "32px (200%)",
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "geometryFindings": []
+  },
+  "print": {
+    "printMediaScreenshots": 5,
+    "pageLocalHandlerCount": 1,
+    "globalSiteJsHasPrintHandler": false,
+    "allClosedBefore": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "allOpenVisibleDuring": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "allClosedRestoredAfter": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "mixedStateRestored": {
+      "before": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "after": [
+        true,
+        false,
+        false,
+        true
+      ]
+    },
+    "actualBrowserPrint": {
+      "sha256": "8fa6551a0b19ae163e8ff3844339347c4bb75af03b7eac96c27209db838c9fe6",
+      "bytes": 1316740,
+      "allNotesAndAnswersFound": {
+        "Worked passage": true,
+        "Worked editing passage": true,
+        "Original practice": true,
+        "Answer key and error checks": true
+      },
+      "purpose": "Diagnostic native-browser print lifecycle; not the product full PDF"
+    },
+    "note": "Actual Page.printToPDF lifecycle also restored all four closed states; its diagnostic PDF is scratch evidence and does not replace the product PDF."
+  },
+  "nativeDetails": [
+    {
+      "index": 0,
+      "initial": true,
+      "mouse": false,
+      "enter": true,
+      "pass": true
+    },
+    {
+      "index": 1,
+      "initial": false,
+      "mouse": true,
+      "enter": false,
+      "pass": true
+    },
+    {
+      "index": 2,
+      "initial": false,
+      "mouse": true,
+      "enter": false,
+      "pass": true
+    },
+    {
+      "index": 3,
+      "initial": true,
+      "mouse": false,
+      "enter": true,
+      "pass": true
+    }
+  ],
+  "deepAnchors": {
+    "method": "Native fragment navigation followed by AX observation and settled layout reading; immediate pre-scroll readings are not used for acceptance.",
+    "checks": [
+      {
+        "id": "worked-passage",
+        "open": true,
+        "visible": true,
+        "top": 79.8203125,
+        "viewportHeight": 906
+      },
+      {
+        "id": "answer-key-and-error-checks",
+        "open": true,
+        "visible": true,
+        "top": 79.828125,
+        "viewportHeight": 906
+      }
+    ]
+  },
+  "math": {
+    "katex": 170,
+    "mathml": 170,
+    "errors": 0
+  },
+  "rawSvg": {
+    "count": 5,
+    "review": "All five raw SVGs opened in owned browser tab and inspected; neutral source labels, arrows, sequence, legend and routes readable."
+  },
+  "pdfDownload": {
+    "status": 200,
+    "mime": "application/pdf",
+    "bytes": 1263985,
+    "sha256": "3862d0d8823b39cace09f2cfbf2a4556c321ac8a9fe97542ef5addb268101947",
+    "matchesSource": true,
+    "urlKind": "Ephemeral localhost source-build request; no live-domain request",
+    "serverClosed": true
+  },
+  "regression": {
+    "before": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "during": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "after": [
+      false,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  "sourceBoundary": {
+    "productionEditsByAgent": [],
+    "siteDataTemplatesAssetsStaticUnchanged": true,
+    "existingThreeBanksUnchanged": true,
+    "noAppRunOrBundleCopy": true
+  },
+  "cleanup": {
+    "browser": {
+      "createdTabIds": [
+        "2094047232",
+        "2094047239",
+        "2094047246",
+        "2094047251"
+      ],
+      "closedTabCount": 4,
+      "remainingOwnedTabs": [],
+      "viewportOverrideReset": true,
+      "mediaOverrideCleared": true,
+      "sourceWrites": false
+    },
+    "nodeServerClosed": true,
+    "nodePortConnectionRefused": true,
+    "ephemeralPdfServerClosed": true,
+    "qaWorkspace": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth-website/kaplan-knat-article-20261211/knat-site-article-qa-20261211-a1",
+    "workspaceCleanup": "Retained until primary commits the durable site checkpoint. Then qa_workspace finish can use docs/qa/2026-12-11-knat-article-delivery/consumer-qa.json."
+  },
+  "evidenceSiteDirectory": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-11-knat-article-delivery",
+  "screenshotManifest": [
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/1440-dark-enlarged-figure-1.jpg",
+      "sha256": "ac079b0be326c12a016056a03b9129f9fea2646e977bc12e37f56052e53a7c72",
+      "bytes": 102723
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/1440-dark-enlarged-figure-2.jpg",
+      "sha256": "2d59b5ac30cbac81326f988b39d728be6525cd1e1cb712b0969da43a33c033e9",
+      "bytes": 118524
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/1440-dark-enlarged-figure-3.jpg",
+      "sha256": "7604315e2b07075270041e59ab1f39e1a7736d42cc786665b120b5a86145c2ec",
+      "bytes": 103310
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/1440-dark-enlarged-figure-4.jpg",
+      "sha256": "87f62f43b4eb8bbc0cd96cce3e36b53fc309aafced9eb7e668e3c62a3933099c",
+      "bytes": 112272
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/1440-dark-enlarged-figure-5.jpg",
+      "sha256": "33170dfd250f99301bd37c4a17f5ec2fe7e869d057361987504d69c38f36177a",
+      "bytes": 123559
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/1440-dark-figure-1.jpg",
+      "sha256": "4b513a4bb042c3d6404ab9cefd23121ffafadf63d8247eddebb152af6e619f7f",
+      "bytes": 121964
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/1440-dark-figure-2.jpg",
+      "sha256": "1e2cacce255fed6beba1cfd73911d0f4cbfcdae18de9d03da55bee98272f9ed7",
+      "bytes": 114998
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/1440-dark-figure-3.jpg",
+      "sha256": "9c34e8197dc2ca0b78e2a79c68ecfa328958a4e6e6e752ec5f443091685ea977",
+      "bytes": 100919
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/1440-dark-figure-4.jpg",
+      "sha256": "0341cd85dd42237f6026399ae68fe0ea58fecc1853ffa558e0d58c6aeb6cf433",
+      "bytes": 98340
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/1440-dark-figure-5.jpg",
+      "sha256": "eda948d61fa584b052f43566d3e68304fc150d3e6e3fc1f3420a3d12551fb480",
+      "bytes": 115968
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/1440-light-enlarged-figure-1.jpg",
+      "sha256": "75bfbf4d87cdc69c543b8854cfde5f90f772cba3c577c1cc6e85af6ff27414b3",
+      "bytes": 101558
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/1440-light-enlarged-figure-2.jpg",
+      "sha256": "93feea35f2f7fbd6d230a831f40edf14ed464dcd705b6e312833948432f367bb",
+      "bytes": 116313
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/1440-light-enlarged-figure-3.jpg",
+      "sha256": "7e416c614cb3f2f5f9c9cca927590f6d1fda886e733261ddf7ca69c7bfacdc95",
+      "bytes": 99969
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/1440-light-enlarged-figure-4.jpg",
+      "sha256": "f9fcdf8e42e9d9da73d6e45d98573d462ea0baa4f3d88418cc92256e8cb5ece1",
+      "bytes": 110179
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/1440-light-enlarged-figure-5.jpg",
+      "sha256": "4890c590d128386fe92361e70c72ede6cbfeb6bdfee718ce149d57792aaee293",
+      "bytes": 121536
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/1440-light-figure-1.jpg",
+      "sha256": "348a9efd4baa247ce7ff1f052e739215cd12066fb9ad12ea3974f0471e3e4c44",
+      "bytes": 120356
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/1440-light-figure-2.jpg",
+      "sha256": "e2979e5acd81cedeed724430748034ac0868d720a5eeeed9c17c92f34c8996f6",
+      "bytes": 112624
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/1440-light-figure-3.jpg",
+      "sha256": "872e53f78dba8541a23e5e30c660d7e04617180ea6d751d96607b25a58c8057b",
+      "bytes": 99362
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/1440-light-figure-4.jpg",
+      "sha256": "ef6531be5d7e938fa232f3abadbac9356ea526315ccd1d6ed05200f420c32335",
+      "bytes": 96722
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/1440-light-figure-5.jpg",
+      "sha256": "8b136b3ae10db84b201f4a172363f721d45a64294dcb132cc40f1d37f52103e4",
+      "bytes": 114963
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/320-dark-figure-1.jpg",
+      "sha256": "925183035f631a07e3e72c703d88789096e59987e36c1ee91c6613ca37ccb629",
+      "bytes": 19670
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/320-dark-figure-2.jpg",
+      "sha256": "30e9884b159bceacd32059b0778f9b4fcabc8483d2607a69bc82f03ab1c865c1",
+      "bytes": 24463
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/320-dark-figure-3.jpg",
+      "sha256": "638913c0ada4f8f7b2ea657c6c48a0b23aeed6a17264fb4555f5b0fe3dd97e28",
+      "bytes": 24847
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/320-dark-figure-4.jpg",
+      "sha256": "ff6638cb7fca3693d7f77a968f8398435d463fcb699be42f878c7bbf13a459dc",
+      "bytes": 24337
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/320-dark-figure-5.jpg",
+      "sha256": "40b63bed40dd02d4fdcc2d1518fae620414d2067492864fd5f4b33e01a6de77c",
+      "bytes": 22579
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/320-light-figure-1.jpg",
+      "sha256": "24015b4af1e1449ed613c665b0efd9b0ee8c29b04b08c8d1b49c96405c7bdb11",
+      "bytes": 17752
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/320-light-figure-2.jpg",
+      "sha256": "faa61d2e9c41045e3c69fc36d90dee9597d5d74a62bdfa4ef460453ed07e5c80",
+      "bytes": 23231
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/320-light-figure-3.jpg",
+      "sha256": "9fcfd6f94231cdc2ba8d12eaefff211d5dad86495b0dd580b91e7a6b04b63c6d",
+      "bytes": 23307
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/320-light-figure-4.jpg",
+      "sha256": "a8f7b5f67d50fa3b3049afe86d6974006d1e76b4e381c5a5dded5e44167eb436",
+      "bytes": 23146
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/320-light-figure-5.jpg",
+      "sha256": "48fc3152fa5bce0b0dfd3f79ae621794e87e5d8c99eb4a74230f15e1a262c81d",
+      "bytes": 21207
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/390-dark-figure-1.jpg",
+      "sha256": "ce4271609986a2e45433d27ee994c95d116ed78fe8cad1eadc097bfce1e31a20",
+      "bytes": 43560
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/390-dark-figure-2.jpg",
+      "sha256": "2c4204e1acc8322ba67f0f4a8d11a804aec16f87b3afe8e243322377045a80ca",
+      "bytes": 54503
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/390-dark-figure-3.jpg",
+      "sha256": "7597ce621c65a3ba901a1d5eb1be5c76d65290d501b3610a3986c58664d79a33",
+      "bytes": 45863
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/390-dark-figure-4.jpg",
+      "sha256": "b035c73c432602ef2bf6b30eb79ecb48d50dc29a69db7cd9126242a36bc09645",
+      "bytes": 50490
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/390-dark-figure-5.jpg",
+      "sha256": "987f2ac49bcc44f1651ff2f228a05c70f1b0d45352655d088a64e94a0f22ee77",
+      "bytes": 50733
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/390-light-figure-1.jpg",
+      "sha256": "c2fac3c377518a99605ce191eba73142e33e4652407f9584029e833ea709a340",
+      "bytes": 41089
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/390-light-figure-2.jpg",
+      "sha256": "5d04baf545831136d2c2dc2d64f57483283351a8dd840482e605d2ab4a851748",
+      "bytes": 52433
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/390-light-figure-3.jpg",
+      "sha256": "2534cca7b2b26edd3acb7d5e8b7b123c9f80df750617b03ec94c7859824c6180",
+      "bytes": 43738
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/390-light-figure-4.jpg",
+      "sha256": "a740f1a4858b820b330fea59bac73810246c91ae4a339f5f72246454438e102e",
+      "bytes": 48576
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/390-light-figure-5.jpg",
+      "sha256": "1e9e779f0ed6611752ab13c37a66453f3ef72c10b16d01a8ea7a756878ea0580",
+      "bytes": 48918
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/816-print-figure-1.jpg",
+      "sha256": "625a1c5646a2d85de5b7b929efa8726708a41a9b1fb02cad3a6c39af551acab6",
+      "bytes": 117373
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/816-print-figure-2.jpg",
+      "sha256": "ba8d296b36ecf5a4c50d13a48d1f29245d46b1dd79c71ddf011c0fc4c2414fc9",
+      "bytes": 115463
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/816-print-figure-3.jpg",
+      "sha256": "ea1451efea85134d3880b2179699b16316384463cf3f10b8c337ac92efe78361",
+      "bytes": 100803
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/816-print-figure-4.jpg",
+      "sha256": "e4191d0418cdeecf76aed750bcb4ff49403b98dcb328eb0753c5b043e56c6c9f",
+      "bytes": 104117
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/816-print-figure-5.jpg",
+      "sha256": "a5e26ade0491e99c86cb5dcb9cb1de39d2934f0f73b47b5e14a91e10fc922863",
+      "bytes": 115194
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/contact-1440-dark.jpg",
+      "sha256": "ddc77f1aa0db88d26f2a79031cffa13463a0d933acbf5dd1725ef5009e8cc91f",
+      "bytes": 114245
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/contact-1440-light.jpg",
+      "sha256": "aaeefedecc5ca7c4905a2f24ffa51743f4c4df36195ba07cbd6e820036d59977",
+      "bytes": 106621
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/contact-320-dark.jpg",
+      "sha256": "64397188689275beb0a77ad7ad66061299592d8558dbd46fce298298d404c60d",
+      "bytes": 141356
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/contact-320-light.jpg",
+      "sha256": "44559b289cb8049452262a2f28d7d798f31dc57ec638f3159d05731e9dd75fb1",
+      "bytes": 134903
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/contact-390-dark.jpg",
+      "sha256": "6a83800611ae44235a132419116cfc28e87efb50a5e5e5f6baba875304261196",
+      "bytes": 121347
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/contact-390-light.jpg",
+      "sha256": "c4edfe617bf5e6199c021e2ff096168a33d2da17c1cc262cfd58f6aad88dd659",
+      "bytes": 113307
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/contact-enlarged-dark.jpg",
+      "sha256": "97c0d6fd323a1b7a79d7f8b9258a2ce7ccd5defe6bf9bc10c08a25b6d8008158",
+      "bytes": 84792
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/contact-enlarged-light.jpg",
+      "sha256": "9b66348cf5fb62243e608a80cd4d70db5ade26f63b9eaed5067870bdd57597a6",
+      "bytes": 78292
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/contact-print.jpg",
+      "sha256": "92714e6f93a766c8c22ca52680921bdf82d82cb22b3630ea482da2205d7f489b",
+      "bytes": 197140
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/contact-raw.jpg",
+      "sha256": "d956262cdb763d1ac0860d20f523c10855f51f79f7e5839a4bd3932d5f1b4689",
+      "bytes": 93967
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/deep-anchor-answer-key-and-error-checks.jpg",
+      "sha256": "98eccceaa40b43d39be8877bb9aa924bacbed8a14408c715596635f971876b2b",
+      "bytes": 91894
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/deep-anchor-worked-passage.jpg",
+      "sha256": "dbba53186b2b964c407e5c2e1b9aaa54539114ace72a1b5ceae3fa26e6c5917b",
+      "bytes": 121271
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/raw-figure-1.jpg",
+      "sha256": "d88b18045b2a1b079a05f4df97f225da7bdb25f68caf37c358c86041e5b4b45c",
+      "bytes": 18670
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/raw-figure-2.jpg",
+      "sha256": "413c064341fb3eeb481a4ed43c36617b532931a4fc89fadca19cfc693a457fa8",
+      "bytes": 15498
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/raw-figure-3.jpg",
+      "sha256": "20698e40df06e4ff3f79c711d1af855582a3979aefc76b4a9bbeaee5c98a8e31",
+      "bytes": 23931
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/raw-figure-4.jpg",
+      "sha256": "d29206dd16c638439cf02ed6c9868ce434d510a8b969c4c42367362251843e2f",
+      "bytes": 22082
+    },
+    {
+      "source": "docs/qa/2026-12-11-knat-article-delivery/screenshots/raw-figure-5.jpg",
+      "sha256": "0974d07135bdce89c72c7ec3bad09a9467d927a32dadf2b3f0d511203f97d2c9",
+      "bytes": 16488
+    }
+  ],
+  "questionSubmission": {
+    "phases": [],
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  },
+  "gitDeployment": "No staging, commit, push or deployment by this agent; primary owns closeout."
+}
