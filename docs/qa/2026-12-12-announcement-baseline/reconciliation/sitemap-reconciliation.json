@@ -1,0 +1,55 @@
+{
+  "newUrls": [
+    "https://pathtoscrubs.com/exams/ati-teas-7/updates/",
+    "https://pathtoscrubs.com/exams/hesi-a2/updates/",
+    "https://pathtoscrubs.com/exams/kaplan-knat/updates/",
+    "https://pathtoscrubs.com/exams/nln-nex/updates/"
+  ],
+  "removedUrls": [],
+  "changedExistingRows": [
+    {
+      "url": "https://pathtoscrubs.com/exams/nln-nex/",
+      "before": {
+        "loc": "https://pathtoscrubs.com/exams/nln-nex/",
+        "lastmod": "2026-12-10T00:00:00+00:00"
+      },
+      "after": {
+        "loc": "https://pathtoscrubs.com/exams/nln-nex/",
+        "lastmod": "2026-12-12T00:00:00+00:00"
+      }
+    },
+    {
+      "url": "https://pathtoscrubs.com/exams/hesi-a2/",
+      "before": {
+        "loc": "https://pathtoscrubs.com/exams/hesi-a2/",
+        "lastmod": "2026-12-06T00:00:00+00:00"
+      },
+      "after": {
+        "loc": "https://pathtoscrubs.com/exams/hesi-a2/",
+        "lastmod": "2026-12-12T00:00:00+00:00"
+      }
+    },
+    {
+      "url": "https://pathtoscrubs.com/exams/ati-teas-7/",
+      "before": {
+        "loc": "https://pathtoscrubs.com/exams/ati-teas-7/",
+        "lastmod": "2026-12-06T00:00:00+00:00"
+      },
+      "after": {
+        "loc": "https://pathtoscrubs.com/exams/ati-teas-7/",
+        "lastmod": "2026-12-12T00:00:00+00:00"
+      }
+    },
+    {
+      "url": "https://pathtoscrubs.com/exams/kaplan-knat/",
+      "before": {
+        "loc": "https://pathtoscrubs.com/exams/kaplan-knat/",
+        "lastmod": "2026-12-11T00:00:00+00:00"
+      },
+      "after": {
+        "loc": "https://pathtoscrubs.com/exams/kaplan-knat/",
+        "lastmod": "2026-12-12T00:00:00+00:00"
+      }
+    }
+  ]
+}

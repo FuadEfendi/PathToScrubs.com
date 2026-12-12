@@ -27,8 +27,21 @@ count text and inherited exam cards; all 40 website pages' social metadata;
 16 general website browser checks; and eight update/sample checks at desktop
 and mobile widths. Browser runners closed their contexts and local servers.
 
-Live hosting, reconciliation and cleanup evidence is recorded below in the
-manifest and the release receipt after the website-only deployment completes.
-Source push alone is not a live publication claim.
+The website-only deployment is **LIVE_VERIFIED** at source
+`d0d4b9bbc880a1ee72a96646da1ee8bad44bedc8`, Worker version
+`564f42e2-9c18-4e84-901e-e921cb5b1c69`, deployment
+`f4dbc714-e9e6-4bf9-b728-557ad3cdf654`. Exact live verification passed for all
+305 assembled files, 40 website pages and five PNG cards, 93 standard HTTP
+checks, 16 general browser checks and eight update/sample browser checks.
+All 97 application files remain the existing version 0.1.0 (24) bundle.
+
+The [release receipt](release.json) binds sanitized raw proofs. The
+[assembly reconciliation](reconciliation/preflight-reconciliation.json) verifies
+the prior 301-file live release, the task's page changes and the inherited
+committed note styling without a palette change. The earlier local guard
+assumptions and their bounded correction are preserved separately. The CCMA
+draft and its resources remain unpublished. The [cleanup receipt](cleanup.json)
+verifies owned browser/context/server and detached-checkout cleanup; the named
+workspace is cleaned only after this evidence is committed.
 
 No question submission: **0 phases, 0 questions, 0 replacements, 0 additions**.

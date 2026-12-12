@@ -1,0 +1,104 @@
+{
+  "checkedAtUtc": "2026-12-12T16:10:44.040Z",
+  "scope": "Updates pages, hub discovery, stable first-sample anchors, card inheritance; no app runtime or question semantic review",
+  "checks": [
+    {
+      "examId": "ati-teas-7",
+      "width": 1280,
+      "status": "PASS",
+      "updateAnchorVisible": true,
+      "hubLink": true,
+      "firstSampleAnchor": "#question-ati_ati-teas-7_t1_s1_lo20_APPLY-MCQ-P",
+      "legacyAnchorPreserved": true,
+      "count": 300,
+      "cardInherited": true
+    },
+    {
+      "examId": "hesi-a2",
+      "width": 1280,
+      "status": "PASS",
+      "updateAnchorVisible": true,
+      "hubLink": true,
+      "firstSampleAnchor": "#question-elsevier_hesi-a2_t1_s2_lo6_APPLY-MCQ-P",
+      "legacyAnchorPreserved": true,
+      "count": 300,
+      "cardInherited": true
+    },
+    {
+      "examId": "nln-nex",
+      "width": 1280,
+      "status": "PASS",
+      "updateAnchorVisible": true,
+      "hubLink": true,
+      "firstSampleAnchor": "#question-nln_nln-nex_t1_s1_lo4_APPLY-MCQ-P",
+      "legacyAnchorPreserved": true,
+      "count": 300,
+      "cardInherited": true
+    },
+    {
+      "examId": "kaplan-knat",
+      "width": 1280,
+      "status": "PASS",
+      "updateAnchorVisible": true,
+      "hubLink": true,
+      "firstSampleAnchor": "#question-kaplan_kaplan-knat_t1_s1_lo1_APPLY-MCQ-P",
+      "legacyAnchorPreserved": true,
+      "count": 300,
+      "cardInherited": true
+    },
+    {
+      "examId": "ati-teas-7",
+      "width": 390,
+      "status": "PASS",
+      "updateAnchorVisible": true,
+      "hubLink": true,
+      "firstSampleAnchor": "#question-ati_ati-teas-7_t1_s1_lo20_APPLY-MCQ-P",
+      "legacyAnchorPreserved": true,
+      "count": 300,
+      "cardInherited": true
+    },
+    {
+      "examId": "hesi-a2",
+      "width": 390,
+      "status": "PASS",
+      "updateAnchorVisible": true,
+      "hubLink": true,
+      "firstSampleAnchor": "#question-elsevier_hesi-a2_t1_s2_lo6_APPLY-MCQ-P",
+      "legacyAnchorPreserved": true,
+      "count": 300,
+      "cardInherited": true
+    },
+    {
+      "examId": "nln-nex",
+      "width": 390,
+      "status": "PASS",
+      "updateAnchorVisible": true,
+      "hubLink": true,
+      "firstSampleAnchor": "#question-nln_nln-nex_t1_s1_lo4_APPLY-MCQ-P",
+      "legacyAnchorPreserved": true,
+      "count": 300,
+      "cardInherited": true
+    },
+    {
+      "examId": "kaplan-knat",
+      "width": 390,
+      "status": "PASS",
+      "updateAnchorVisible": true,
+      "hubLink": true,
+      "firstSampleAnchor": "#question-kaplan_kaplan-knat_t1_s1_lo1_APPLY-MCQ-P",
+      "legacyAnchorPreserved": true,
+      "count": 300,
+      "cardInherited": true
+    }
+  ],
+  "screenshots": [
+    "1280-ati-teas-7-updates.png",
+    "390-kaplan-knat-updates.png"
+  ],
+  "cleanup": {
+    "contextsClosed": 2,
+    "browserClosed": true,
+    "serverClosed": true
+  },
+  "status": "PASS"
+}

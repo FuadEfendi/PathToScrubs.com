@@ -68,6 +68,31 @@
           "sha256": "ed0604d5032a38a4cce57017096ced0bfe1c693be73d5b9e78aadae75a6322b0",
           "bankPointer": "/banks/0"
         }
+      },
+      "liveChecks": {
+        "websitePublished": true,
+        "hubUpdatesLinkVerified": true,
+        "datedUpdateAnchorVerified": true,
+        "firstSampleAnchorVisibleInBrowser": true,
+        "genericLegacySampleAnchorVerified": true,
+        "renderedQuestionCount": 300,
+        "ogMetadataAndImageBytesVerified": true,
+        "pageSha256": "1639a931625a2d7e91ac43ecab924efb7a128f86812d409b79bce72eb043083c",
+        "cardImageSha256": "7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424"
+      },
+      "liveProofs": {
+        "http": {
+          "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/live/full-live-after.json",
+          "sha256": "4065fb22ef28d4a2dab98ae2fafabe2e4d5166971e88ed2891a8a16f90e1639b"
+        },
+        "social": {
+          "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/live/social-live.json",
+          "sha256": "2aa4be0245ca8ad5924ac7560ead59f5d4a1709239a06c00c0ba213b95631746"
+        },
+        "browser": {
+          "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/live/announcement-browser.json",
+          "sha256": "f91a23c318f3e6e7598c048fb8ba653747aaf4e2b9dc209b21ab952405df0a87"
+        }
       }
     },
     {
@@ -134,6 +159,31 @@
           "path": "/Users/fe/Projects/flutter/tokenizer-db/docs/reviews/2026-12-12-scrubs-linkedin-launch/counts/catalog-count-contract.json",
           "sha256": "ed0604d5032a38a4cce57017096ced0bfe1c693be73d5b9e78aadae75a6322b0",
           "bankPointer": "/banks/1"
+        }
+      },
+      "liveChecks": {
+        "websitePublished": true,
+        "hubUpdatesLinkVerified": true,
+        "datedUpdateAnchorVerified": true,
+        "firstSampleAnchorVisibleInBrowser": true,
+        "genericLegacySampleAnchorVerified": true,
+        "renderedQuestionCount": 300,
+        "ogMetadataAndImageBytesVerified": true,
+        "pageSha256": "38bcec434cd707746c5e98a07a2d33efa48b34ccd83156610910a143ea036b99",
+        "cardImageSha256": "98c190f0a42713073e583c1676afcb89c563390d8e12fd9a3cf04cd643bea30f"
+      },
+      "liveProofs": {
+        "http": {
+          "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/live/full-live-after.json",
+          "sha256": "4065fb22ef28d4a2dab98ae2fafabe2e4d5166971e88ed2891a8a16f90e1639b"
+        },
+        "social": {
+          "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/live/social-live.json",
+          "sha256": "2aa4be0245ca8ad5924ac7560ead59f5d4a1709239a06c00c0ba213b95631746"
+        },
+        "browser": {
+          "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/live/announcement-browser.json",
+          "sha256": "f91a23c318f3e6e7598c048fb8ba653747aaf4e2b9dc209b21ab952405df0a87"
         }
       }
     },
@@ -202,6 +252,31 @@
           "sha256": "ed0604d5032a38a4cce57017096ced0bfe1c693be73d5b9e78aadae75a6322b0",
           "bankPointer": "/banks/2"
         }
+      },
+      "liveChecks": {
+        "websitePublished": true,
+        "hubUpdatesLinkVerified": true,
+        "datedUpdateAnchorVerified": true,
+        "firstSampleAnchorVisibleInBrowser": true,
+        "genericLegacySampleAnchorVerified": true,
+        "renderedQuestionCount": 300,
+        "ogMetadataAndImageBytesVerified": true,
+        "pageSha256": "d0571c110bf993a5b1bb0f1b41e1721214d534479cb8fa3d2e6a599657a51f7d",
+        "cardImageSha256": "b0a6bca9c079fe58b335fc34a5fc36012257d86dc4463542eb6318caced38ed3"
+      },
+      "liveProofs": {
+        "http": {
+          "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/live/full-live-after.json",
+          "sha256": "4065fb22ef28d4a2dab98ae2fafabe2e4d5166971e88ed2891a8a16f90e1639b"
+        },
+        "social": {
+          "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/live/social-live.json",
+          "sha256": "2aa4be0245ca8ad5924ac7560ead59f5d4a1709239a06c00c0ba213b95631746"
+        },
+        "browser": {
+          "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/live/announcement-browser.json",
+          "sha256": "f91a23c318f3e6e7598c048fb8ba653747aaf4e2b9dc209b21ab952405df0a87"
+        }
       }
     },
     {
@@ -269,6 +344,31 @@
           "sha256": "ed0604d5032a38a4cce57017096ced0bfe1c693be73d5b9e78aadae75a6322b0",
           "bankPointer": "/banks/3"
         }
+      },
+      "liveChecks": {
+        "websitePublished": true,
+        "hubUpdatesLinkVerified": true,
+        "datedUpdateAnchorVerified": true,
+        "firstSampleAnchorVisibleInBrowser": true,
+        "genericLegacySampleAnchorVerified": true,
+        "renderedQuestionCount": 300,
+        "ogMetadataAndImageBytesVerified": true,
+        "pageSha256": "5bf7e8485f9a9cba788bd325fa7d7568a394c6fa0e6cb6a7cd909ab5760f7df0",
+        "cardImageSha256": "6d5ccfecfd46774a0adb2f0b00630de43685caf2788b70d9b65eef2fa707f39a"
+      },
+      "liveProofs": {
+        "http": {
+          "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/live/full-live-after.json",
+          "sha256": "4065fb22ef28d4a2dab98ae2fafabe2e4d5166971e88ed2891a8a16f90e1639b"
+        },
+        "social": {
+          "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/live/social-live.json",
+          "sha256": "2aa4be0245ca8ad5924ac7560ead59f5d4a1709239a06c00c0ba213b95631746"
+        },
+        "browser": {
+          "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/live/announcement-browser.json",
+          "sha256": "f91a23c318f3e6e7598c048fb8ba653747aaf4e2b9dc209b21ab952405df0a87"
+        }
       }
     }
   ],
@@ -282,11 +382,11 @@
     "sha256": "81d5e3d2c9cb17a44355fa520fa8f86edffe17b9acb16452d3db2c7b5a412c7f"
   },
   "latestVerifiedWebsiteRelease": {
-    "path": "docs/releases/2026-12-12-social-share/release.json",
-    "sha256": "3ebf92b7e63370a05894ac950c3a68b89a7354868fdd300db8fff9f15bacdb6e"
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/release.json",
+    "sha256": "f4e04dd6efb0a3d47e62577df669f51f69f3b85aef0bc03dca765bbb8b9f5333"
   },
-  "status": "LOCAL_VERIFIED",
-  "liveVerified": false,
+  "status": "LIVE_VERIFIED",
+  "liveVerified": true,
   "previewSource": {
     "baseCommit": "cce6a09b6cbef711a5374f0e8cd1dc66046ddc88",
     "files": {
@@ -336,9 +436,19 @@
       "nha-ccma"
     ],
     "proposedAnnouncementKey": "website:scrubs:launch:2026-12-12",
-    "liveVerified": false
+    "liveVerified": true,
+    "liveProofs": {
+      "http": {
+        "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/live/full-live-after.json",
+        "sha256": "4065fb22ef28d4a2dab98ae2fafabe2e4d5166971e88ed2891a8a16f90e1639b"
+      },
+      "social": {
+        "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/live/social-live.json",
+        "sha256": "2aa4be0245ca8ad5924ac7560ead59f5d4a1709239a06c00c0ba213b95631746"
+      }
+    }
   },
-  "checkedAt": "2026-12-12T16:01:42.017273+00:00",
+  "checkedAt": "2026-12-12T16:12:13.232797+00:00",
   "backendProofs": {
     "live-counts.json": {
       "path": "/Users/fe/Projects/flutter/tokenizer-db/docs/reviews/2026-12-12-scrubs-linkedin-launch/counts/live-counts.json",
@@ -352,5 +462,80 @@
       "path": "/Users/fe/Projects/flutter/tokenizer-db/docs/reviews/2026-12-12-scrubs-linkedin-launch/counts/catalog-count-contract.json",
       "sha256": "ed0604d5032a38a4cce57017096ced0bfe1c693be73d5b9e78aadae75a6322b0"
     }
-  }
+  },
+  "hosting": {
+    "sourceCommit": "d0d4b9bbc880a1ee72a96646da1ee8bad44bedc8",
+    "versionId": "564f42e2-9c18-4e84-901e-e921cb5b1c69",
+    "deploymentId": "f4dbc714-e9e6-4bf9-b728-557ad3cdf654",
+    "checkedAtUtc": "2026-12-12T16:11:20.663655+00:00",
+    "customDomain": "pathtoscrubs.com",
+    "trafficPercent": 100,
+    "rawDeployment": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/live/cloud-deployment.json",
+      "sha256": "7403ac0ddcec29fab4f87efb981500930c88d462726502c6a953df4c0a7dd39c"
+    }
+  },
+  "rawProofs": {
+    "http": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/live/full-live-after.json",
+      "sha256": "4065fb22ef28d4a2dab98ae2fafabe2e4d5166971e88ed2891a8a16f90e1639b"
+    },
+    "social": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/live/social-live.json",
+      "sha256": "2aa4be0245ca8ad5924ac7560ead59f5d4a1709239a06c00c0ba213b95631746"
+    },
+    "browser": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/live/announcement-browser.json",
+      "sha256": "f91a23c318f3e6e7598c048fb8ba653747aaf4e2b9dc209b21ab952405df0a87"
+    },
+    "generalBrowser": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/live/browser-review.json",
+      "sha256": "f726d840500872e17bf730f8941f94f27ceeb5b5b97ff0278f824ace594e4296"
+    },
+    "appIdentity": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/live/app-preflight.json",
+      "sha256": "26462c23bfaa5f5ba7784359bcdf1af0c190695ba55b957df6f5643d742efd49"
+    },
+    "appPreservationAfter": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/live/post-deploy-guard.json",
+      "sha256": "fa471bc755cbd58cf035e16c887a9d47e8f6574a3e991717f99f5d27fc4782c5"
+    },
+    "priorPreservation": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/reconciliation/preflight-reconciliation.json",
+      "sha256": "b8f9c01621953ae22b66ab855e753acd74624e2dfb2e15419f7c33cf61c6af4f"
+    },
+    "priorLiveAssembly": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/reconciliation/full-live-before.json",
+      "sha256": "2ea6c44c1aaab18adde6a3ba6b74794e078d4fa593cb3dc49ffbe5621f12b1f6"
+    },
+    "failedPreflight": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/reconciliation/preflight-error.json",
+      "sha256": "5363cc8c67706bb4faea5eda2cf53f8a8d703f6de87921cd3c176ff80c11ebf1"
+    },
+    "sitemapReconciliation": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/reconciliation/sitemap-reconciliation.json",
+      "sha256": "5f08fb4e8aaf8b03e8ef9879adb55ec470bf565eecf6bb4b41954ee8a9e4afbe"
+    },
+    "cloudDeployment": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/live/cloud-deployment.json",
+      "sha256": "7403ac0ddcec29fab4f87efb981500930c88d462726502c6a953df4c0a7dd39c"
+    }
+  },
+  "verificationScope": "Website publication, exact full-build page/image bytes, current counts, dated anchors, hub navigation, stable first-sample heading anchors and inherited cards. Fresh released-client discovery/setup/count and adopted earlier serving evidence are owned separately by the root announcement review; no new serving PASS is fabricated here.",
+  "publicationCounts": {
+    "canonicalPages": 40,
+    "cards": 5,
+    "fullAssemblyChecks": 305,
+    "publicOr404Checks": 304,
+    "nonpublicControlFilesVerified": 1,
+    "socialPageChecks": 40,
+    "generalHTTPChecks": 93,
+    "browserChecks": 24,
+    "browserContextsClosed": 17
+  },
+  "cleanupProof": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/cleanup.json",
+    "sha256": "48258f69cc942c8438260ca96bf8a2c0260eace3c95884617bd4b1c83fc8fef5"
+  },
+  "frozenAtUtc": "2026-12-12T16:13:30.796098+00:00"
 }

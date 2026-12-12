@@ -1,0 +1,3021 @@
+{
+  "checkedAtUtc": "2026-12-12T16:05:57.277487+00:00",
+  "origin": "https://pathtoscrubs.com",
+  "expectedManifest": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-12-social-share/immediate-upload-guard.json",
+  "expectedManifestSha256": "ffac99ada1f3c1eb9f4e500b0595123fe5826690d8f2d47cbfdb612d4c90cc6e",
+  "checks": [
+    {
+      "sourcePath": ".build/purgecss.json",
+      "route": "/.build/purgecss.json",
+      "httpStatus": 200,
+      "mime": "application/json",
+      "expectedSha256": "621e057db2e64591b21a681418d2846e5e8ac14d349a0077016877d39ee6f07d",
+      "liveSha256": "621e057db2e64591b21a681418d2846e5e8ac14d349a0077016877d39ee6f07d",
+      "bytes": 271,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "404.html",
+      "route": "/__scrubs-announcement-assembly-missing__/",
+      "httpStatus": 404,
+      "mime": "text/html",
+      "expectedSha256": "799c1ac9bdcc907aceb061d9d4cbceca894e20840e34a9b295adb2d773f96f0b",
+      "liveSha256": "799c1ac9bdcc907aceb061d9d4cbceca894e20840e34a9b295adb2d773f96f0b",
+      "bytes": 4199,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "_headers",
+      "route": "/_headers",
+      "httpStatus": 404,
+      "mime": "text/html",
+      "expectedSha256": "ff1402ec023b21bd6866b84ab50c5659e3e63751a8ea9b11e7c8acac57c598a2",
+      "controlNotServed": true,
+      "status": "PASS",
+      "configurationProof": "cloud-version-comparison.json"
+    },
+    {
+      "sourcePath": "about/index.html",
+      "route": "/about/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "a497d503167ddc8c242c4d3a34710ed072a48e0fc8dc206c1b91b146eec21229",
+      "liveSha256": "a497d503167ddc8c242c4d3a34710ed072a48e0fc8dc206c1b91b146eec21229",
+      "bytes": 8580,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/.last_build_id",
+      "route": "/app/.last_build_id",
+      "httpStatus": 200,
+      "mime": "text/plain",
+      "expectedSha256": "04de4bf8c5e2852e31f7df8f830c9d01f578c78d4e1c4d362966f5fc70223ef2",
+      "liveSha256": "04de4bf8c5e2852e31f7df8f830c9d01f578c78d4e1c4d362966f5fc70223ef2",
+      "bytes": 32,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/app-install.css",
+      "route": "/app/app-install.css",
+      "httpStatus": 200,
+      "mime": "text/css",
+      "expectedSha256": "6708c082ef5c4b843d38dfe032d8812c1fe0b1ea9609a7194ef3cfe05e1547c5",
+      "liveSha256": "6708c082ef5c4b843d38dfe032d8812c1fe0b1ea9609a7194ef3cfe05e1547c5",
+      "bytes": 1582,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/app-install.js",
+      "route": "/app/app-install.js",
+      "httpStatus": 200,
+      "mime": "text/javascript",
+      "expectedSha256": "3542988da3fb52d19f5f4350d09761c612aed180458824949cc8a714c666dbd7",
+      "liveSha256": "3542988da3fb52d19f5f4350d09761c612aed180458824949cc8a714c666dbd7",
+      "bytes": 10343,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/AssetManifest.bin",
+      "route": "/app/assets/AssetManifest.bin",
+      "httpStatus": 200,
+      "mime": "application/octet-stream",
+      "expectedSha256": "ee8e737af16270b0e126500bd41a3fe1aae80f54f594fd1880bebd3d3816ae7f",
+      "liveSha256": "ee8e737af16270b0e126500bd41a3fe1aae80f54f594fd1880bebd3d3816ae7f",
+      "bytes": 7060,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/AssetManifest.bin.json",
+      "route": "/app/assets/AssetManifest.bin.json",
+      "httpStatus": 200,
+      "mime": "application/json",
+      "expectedSha256": "b2d256651a2d2d0380a3060da952faf748799b3558d92ce01be3cdb1696a27b4",
+      "liveSha256": "b2d256651a2d2d0380a3060da952faf748799b3558d92ce01be3cdb1696a27b4",
+      "bytes": 9418,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/FontManifest.json",
+      "route": "/app/assets/FontManifest.json",
+      "httpStatus": 200,
+      "mime": "application/json",
+      "expectedSha256": "ae49b4a72a7ae8a14302104d9b07c5a36ff57ccfbdc41074eee8fda9cf2c598d",
+      "liveSha256": "ae49b4a72a7ae8a14302104d9b07c5a36ff57ccfbdc41074eee8fda9cf2c598d",
+      "bytes": 3519,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/NOTICES",
+      "route": "/app/assets/NOTICES",
+      "httpStatus": 200,
+      "mime": "text/plain",
+      "expectedSha256": "a13be536232b695883be5637350e6d2258c4d9390080dfdd23d97d460dfa0b21",
+      "liveSha256": "a13be536232b695883be5637350e6d2258c4d9390080dfdd23d97d460dfa0b21",
+      "bytes": 1483318,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/assets/branding/launch-art.webp",
+      "route": "/app/assets/assets/branding/launch-art.webp",
+      "httpStatus": 200,
+      "mime": "image/webp",
+      "expectedSha256": "aa5e9318e5b37fdd44af055f2c0abff706d94e3d0768376a7717c89f0e25cb6b",
+      "liveSha256": "aa5e9318e5b37fdd44af055f2c0abff706d94e3d0768376a7717c89f0e25cb6b",
+      "bytes": 73340,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/assets/branding/scrubs-logo-web.png",
+      "route": "/app/assets/assets/branding/scrubs-logo-web.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "expectedSha256": "fe26a2196cc2b599a42b49ce0a40602751aacd2ec9ac8892c590460e7676340c",
+      "liveSha256": "fe26a2196cc2b599a42b49ce0a40602751aacd2ec9ac8892c590460e7676340c",
+      "bytes": 29189,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/assets/icon_1024_transparent.png",
+      "route": "/app/assets/assets/icon_1024_transparent.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "expectedSha256": "996e01798783d8b9c144eb6771d34775950df2a088db3324e6ef498ad73ceb77",
+      "liveSha256": "996e01798783d8b9c144eb6771d34775950df2a088db3324e6ef498ad73ceb77",
+      "bytes": 26227,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/assets/icons/AppIcons.ttf",
+      "route": "/app/assets/assets/icons/AppIcons.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "febedf1661ffaa93aee98e7edc65e3d5992a229a5b3cdee145cf1e33fa6f7586",
+      "liveSha256": "febedf1661ffaa93aee98e7edc65e3d5992a229a5b3cdee145cf1e33fa6f7586",
+      "bytes": 1140,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/assets/icons/google.svg",
+      "route": "/app/assets/assets/icons/google.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "a16f47de284070c964b616d4578d27de108849d62a05a2b1f6532a469c96859e",
+      "liveSha256": "a16f47de284070c964b616d4578d27de108849d62a05a2b1f6532a469c96859e",
+      "bytes": 28036,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/fonts/MaterialIcons-Regular.otf",
+      "route": "/app/assets/fonts/MaterialIcons-Regular.otf",
+      "httpStatus": 200,
+      "mime": "font/otf",
+      "expectedSha256": "06e65c5105ce3b3fa26f63e1c1002d939cf2b06c227632090c251d50c568ef7e",
+      "liveSha256": "06e65c5105ce3b3fa26f63e1c1002d939cf2b06c227632090c251d50c568ef7e",
+      "bytes": 13812,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/cupertino_icons/assets/CupertinoIcons.ttf",
+      "route": "/app/assets/packages/cupertino_icons/assets/CupertinoIcons.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "9d8d1c5ec8089b5396386bd145d98f128749144ed62bccd1d111464bdda59fd0",
+      "liveSha256": "9d8d1c5ec8089b5396386bd145d98f128749144ed62bccd1d111464bdda59fd0",
+      "bytes": 844,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_AMS-Regular.ttf",
+      "route": "/app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_AMS-Regular.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "85f9f2224f9d30491039423bd936340739c6a4fdcf6f313bfdd9a23731785c6c",
+      "liveSha256": "85f9f2224f9d30491039423bd936340739c6a4fdcf6f313bfdd9a23731785c6c",
+      "bytes": 70936,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Caligraphic-Bold.ttf",
+      "route": "/app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Caligraphic-Bold.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "ed6f3b5e041d169286db66d08b4887959d12affa1b39428be03cff3df0b00e0c",
+      "liveSha256": "ed6f3b5e041d169286db66d08b4887959d12affa1b39428be03cff3df0b00e0c",
+      "bytes": 18208,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Caligraphic-Regular.ttf",
+      "route": "/app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Caligraphic-Regular.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "0ea93868466abdda9d8a7ade5429c333d72604cb8027f45a89109fad56f37db2",
+      "liveSha256": "0ea93868466abdda9d8a7ade5429c333d72604cb8027f45a89109fad56f37db2",
+      "bytes": 17564,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Fraktur-Bold.ttf",
+      "route": "/app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Fraktur-Bold.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "1c74228270fff6b69c11207af193ba4a9df3205679d2b5a59ea4c6afa47d5330",
+      "liveSha256": "1c74228270fff6b69c11207af193ba4a9df3205679d2b5a59ea4c6afa47d5330",
+      "bytes": 24400,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Fraktur-Regular.ttf",
+      "route": "/app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Fraktur-Regular.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "7fb43e3bc460c918cc1bc285ba333d918aa94ffd785c61746f04217d2a07c561",
+      "liveSha256": "7fb43e3bc460c918cc1bc285ba333d918aa94ffd785c61746f04217d2a07c561",
+      "bytes": 23904,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-Bold.ttf",
+      "route": "/app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-Bold.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "afba779276abb90d01d7dd4fb5690842738900749074106ab2d95efde4f35863",
+      "liveSha256": "afba779276abb90d01d7dd4fb5690842738900749074106ab2d95efde4f35863",
+      "bytes": 59704,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-BoldItalic.ttf",
+      "route": "/app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-BoldItalic.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "8f7ded0679aabf079c651e003d7bd02b749d62b06feb67cb7a089584bc8b74d9",
+      "liveSha256": "8f7ded0679aabf079c651e003d7bd02b749d62b06feb67cb7a089584bc8b74d9",
+      "bytes": 43364,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-Italic.ttf",
+      "route": "/app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-Italic.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "5d1f693d3abbfe380ec17587d0127a14389d5d9ad63265575efd692b97c7b046",
+      "liveSha256": "5d1f693d3abbfe380ec17587d0127a14389d5d9ad63265575efd692b97c7b046",
+      "bytes": 46536,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-Regular.ttf",
+      "route": "/app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-Regular.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "334f933a72d058b6c48afffacbdbc26d876a5836caab3ad9a3053e65ab00cd90",
+      "liveSha256": "334f933a72d058b6c48afffacbdbc26d876a5836caab3ad9a3053e65ab00cd90",
+      "bytes": 68376,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Math-BoldItalic.ttf",
+      "route": "/app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Math-BoldItalic.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "30a340e7be0633c46ab02e8c785b70a0c2af9535b20731eef46edab2cb8e9ab9",
+      "liveSha256": "30a340e7be0633c46ab02e8c785b70a0c2af9535b20731eef46edab2cb8e9ab9",
+      "bytes": 38184,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Math-Italic.ttf",
+      "route": "/app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Math-Italic.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "d8864703a46f8f8480ce559f0b45e427ea45dc896c83b69650b8d6996b192261",
+      "liveSha256": "d8864703a46f8f8480ce559f0b45e427ea45dc896c83b69650b8d6996b192261",
+      "bytes": 39912,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_SansSerif-Bold.ttf",
+      "route": "/app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_SansSerif-Bold.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "2e16724cc46345311b9bba1df70305cbdd5a7d7c02fadb8012388e3b86a805a1",
+      "liveSha256": "2e16724cc46345311b9bba1df70305cbdd5a7d7c02fadb8012388e3b86a805a1",
+      "bytes": 32588,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_SansSerif-Italic.ttf",
+      "route": "/app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_SansSerif-Italic.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "181f761261a61c2aca909519f10a1650e5d5c457bf8ab272d9218bb4f68fcb3b",
+      "liveSha256": "181f761261a61c2aca909519f10a1650e5d5c457bf8ab272d9218bb4f68fcb3b",
+      "bytes": 29860,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_SansSerif-Regular.ttf",
+      "route": "/app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_SansSerif-Regular.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "b43cecc782fea7c1f765e3cd434c724230f3d427d8c8fd8c32112d82920f519d",
+      "liveSha256": "b43cecc782fea7c1f765e3cd434c724230f3d427d8c8fd8c32112d82920f519d",
+      "bytes": 28708,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Script-Regular.ttf",
+      "route": "/app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Script-Regular.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "076ecacccedc95379909bcb77ae8321b3c84e246ac585d7ad48b0d2dd4ce7ea7",
+      "liveSha256": "076ecacccedc95379909bcb77ae8321b3c84e246ac585d7ad48b0d2dd4ce7ea7",
+      "bytes": 23520,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size1-Regular.ttf",
+      "route": "/app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size1-Regular.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "55d56f5a9989b75015060e0780a67d077a3e384dc53eeac750f45b1fc3bf80d0",
+      "liveSha256": "55d56f5a9989b75015060e0780a67d077a3e384dc53eeac750f45b1fc3bf80d0",
+      "bytes": 11932,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size2-Regular.ttf",
+      "route": "/app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size2-Regular.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "7a9f51ca341ba9367d7dd6897a80c7fa371694b0fa97ffd4444256cf8b000c68",
+      "liveSha256": "7a9f51ca341ba9367d7dd6897a80c7fa371694b0fa97ffd4444256cf8b000c68",
+      "bytes": 11080,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size3-Regular.ttf",
+      "route": "/app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size3-Regular.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "82af052b616478aa46a690a1f6337f23b529ee6fd7f6a58fa8939fee31c772e4",
+      "liveSha256": "82af052b616478aa46a690a1f6337f23b529ee6fd7f6a58fa8939fee31c772e4",
+      "bytes": 7028,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size4-Regular.ttf",
+      "route": "/app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size4-Regular.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "bb58709dd6babc8831cbcd714db69a90ed60da20f4e37bf7b06e680ee007a180",
+      "liveSha256": "bb58709dd6babc8831cbcd714db69a90ed60da20f4e37bf7b06e680ee007a180",
+      "bytes": 10008,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Typewriter-Regular.ttf",
+      "route": "/app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Typewriter-Regular.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "ef8bbd91d323fef1ec40bc046fe1e90dfc6c332619c59d912a893eb9a9fcea1d",
+      "liveSha256": "ef8bbd91d323fef1ec40bc046fe1e90dfc6c332619c59d912a893eb9a9fcea1d",
+      "bytes": 34560,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/material_ui/shaders/ink_sparkle.frag",
+      "route": "/app/assets/packages/material_ui/shaders/ink_sparkle.frag",
+      "httpStatus": 200,
+      "mime": "text/plain",
+      "expectedSha256": "2dca5ab93d4ec29e963f996f3916320ba60825e9537dfb149a68008c7a16b026",
+      "liveSha256": "2dca5ab93d4ec29e963f996f3916320ba60825e9537dfb149a68008c7a16b026",
+      "bytes": 8890,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/purchases_flutter/assets/web/purchases_js_hybrid_mappings.js",
+      "route": "/app/assets/packages/purchases_flutter/assets/web/purchases_js_hybrid_mappings.js",
+      "httpStatus": 200,
+      "mime": "text/javascript",
+      "expectedSha256": "95e9c8a67093a39f293267b2fc3467f612f2852ed7119f9501c50fee7017aa6d",
+      "liveSha256": "95e9c8a67093a39f293267b2fc3467f612f2852ed7119f9501c50fee7017aa6d",
+      "bytes": 1055114,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-Bold.ttf",
+      "route": "/app/assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-Bold.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "331215ec6445f41e98d8971251bb6237e722907f4101faae990583accfe79545",
+      "liveSha256": "331215ec6445f41e98d8971251bb6237e722907f4101faae990583accfe79545",
+      "bytes": 298048,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-BoldItalic.ttf",
+      "route": "/app/assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-BoldItalic.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "7f804549c941ceaac0a9635389ed09c4bbc86e4bfe37589191dacd1b5b0e26a5",
+      "liveSha256": "7f804549c941ceaac0a9635389ed09c4bbc86e4bfe37589191dacd1b5b0e26a5",
+      "bytes": 308292,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-Italic.ttf",
+      "route": "/app/assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-Italic.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "afb869eee8643d09915c3286edb61dad66278ceb1511c79b474ce21548421bcd",
+      "liveSha256": "afb869eee8643d09915c3286edb61dad66278ceb1511c79b474ce21548421bcd",
+      "bytes": 306880,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-Regular.ttf",
+      "route": "/app/assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-Regular.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "5a57f0184000371cb22fe3fcea4c500354cab1a69efaf7beaf3e6eca6ecfefea",
+      "liveSha256": "5a57f0184000371cb22fe3fcea4c500354cab1a69efaf7beaf3e6eca6ecfefea",
+      "bytes": 296856,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/OFL.txt",
+      "route": "/app/assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/OFL.txt",
+      "httpStatus": 200,
+      "mime": "text/plain",
+      "expectedSha256": "b81c4d4dc0a9f72c9155e78187316e016e2012a8102468804173dc61468b906d",
+      "liveSha256": "b81c4d4dc0a9f72c9155e78187316e016e2012a8102468804173dc61468b906d",
+      "bytes": 4387,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/tokenizer_prep_firebase/assets/icons/AppIcons.ttf",
+      "route": "/app/assets/packages/tokenizer_prep_firebase/assets/icons/AppIcons.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "341976af0b9b11dca7530bd14e2166183f64401c4738b3fbe9ab74dbcde548f9",
+      "liveSha256": "341976af0b9b11dca7530bd14e2166183f64401c4738b3fbe9ab74dbcde548f9",
+      "bytes": 4316,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/tokenizer_prep_firebase/assets/icons/code.svg",
+      "route": "/app/assets/packages/tokenizer_prep_firebase/assets/icons/code.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "4d99b9cef641a8d3b8855b7d63a0d189876e749c7e48fb68a145d514a6d1ca9a",
+      "liveSha256": "4d99b9cef641a8d3b8855b7d63a0d189876e749c7e48fb68a145d514a6d1ca9a",
+      "bytes": 322,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/tokenizer_prep_firebase/assets/icons/contact.svg",
+      "route": "/app/assets/packages/tokenizer_prep_firebase/assets/icons/contact.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "226dfc9faac5660dff9e5b39a54f3bf29e1dc98cf44fcf0617168bf51a9b58fa",
+      "liveSha256": "226dfc9faac5660dff9e5b39a54f3bf29e1dc98cf44fcf0617168bf51a9b58fa",
+      "bytes": 614,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/tokenizer_prep_firebase/assets/icons/email.svg",
+      "route": "/app/assets/packages/tokenizer_prep_firebase/assets/icons/email.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "e7675494b8621456ce9b4e0789562391f868190b442267502e4c080844289a08",
+      "liveSha256": "e7675494b8621456ce9b4e0789562391f868190b442267502e4c080844289a08",
+      "bytes": 638,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/tokenizer_prep_firebase/assets/icons/github.svg",
+      "route": "/app/assets/packages/tokenizer_prep_firebase/assets/icons/github.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "28c651ec7766701e2bb2fa7e840b3d8492b0111c3899e65fa89722a2a49409f8",
+      "liveSha256": "28c651ec7766701e2bb2fa7e840b3d8492b0111c3899e65fa89722a2a49409f8",
+      "bytes": 1000,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/tokenizer_prep_firebase/assets/icons/google.svg",
+      "route": "/app/assets/packages/tokenizer_prep_firebase/assets/icons/google.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "a16f47de284070c964b616d4578d27de108849d62a05a2b1f6532a469c96859e",
+      "liveSha256": "a16f47de284070c964b616d4578d27de108849d62a05a2b1f6532a469c96859e",
+      "bytes": 28036,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/tokenizer_prep_firebase/assets/icons/logout.svg",
+      "route": "/app/assets/packages/tokenizer_prep_firebase/assets/icons/logout.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "c388a8d2e11d9b7a6353f57428b6866801a141047ff0ca42572a2b7090e588e3",
+      "liveSha256": "c388a8d2e11d9b7a6353f57428b6866801a141047ff0ca42572a2b7090e588e3",
+      "bytes": 397,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/tokenizer_prep_firebase/assets/icons/menu.svg",
+      "route": "/app/assets/packages/tokenizer_prep_firebase/assets/icons/menu.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "ad954b0a215040928b6294002a32cf74a5902eb873927a9c1808b3a0894f5f8c",
+      "liveSha256": "ad954b0a215040928b6294002a32cf74a5902eb873927a9c1808b3a0894f5f8c",
+      "bytes": 1413,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/tokenizer_prep_firebase/assets/icons/menuleft.svg",
+      "route": "/app/assets/packages/tokenizer_prep_firebase/assets/icons/menuleft.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "23bc338756e5ccd25d5878c424ee4cd301078c013d60697983d129944faebde3",
+      "liveSha256": "23bc338756e5ccd25d5878c424ee4cd301078c013d60697983d129944faebde3",
+      "bytes": 653,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/tokenizer_prep_firebase/assets/icons/peace.svg",
+      "route": "/app/assets/packages/tokenizer_prep_firebase/assets/icons/peace.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "e013d74d0a9234505b7f4a32736fb8de26f9655540c42dfe806266131ba363b0",
+      "liveSha256": "e013d74d0a9234505b7f4a32736fb8de26f9655540c42dfe806266131ba363b0",
+      "bytes": 1096,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/tokenizer_prep_firebase/assets/icons/quiz_finished_mark.svg",
+      "route": "/app/assets/packages/tokenizer_prep_firebase/assets/icons/quiz_finished_mark.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "43898b95a7aface983b07c015e605e7ee61977c1d01c3c0e27e42ec2564ad7d6",
+      "liveSha256": "43898b95a7aface983b07c015e605e7ee61977c1d01c3c0e27e42ec2564ad7d6",
+      "bytes": 429,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/tokenizer_prep_firebase/assets/icons/rate.svg",
+      "route": "/app/assets/packages/tokenizer_prep_firebase/assets/icons/rate.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "7e24ac797eb85ef07d717bb5a242575dfd2361b5c02c5af53ec7a9f22e351227",
+      "liveSha256": "7e24ac797eb85ef07d717bb5a242575dfd2361b5c02c5af53ec7a9f22e351227",
+      "bytes": 498,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/tokenizer_prep_firebase/assets/icons/trophyoutline.svg",
+      "route": "/app/assets/packages/tokenizer_prep_firebase/assets/icons/trophyoutline.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "efe77ab1211ed64ae624ee67cfb7f88310904bb96ce9f6aedc8eb694be0fa7a6",
+      "liveSha256": "efe77ab1211ed64ae624ee67cfb7f88310904bb96ce9f6aedc8eb694be0fa7a6",
+      "bytes": 1350,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/tokenizer_prep_firebase/assets/icons/web.svg",
+      "route": "/app/assets/packages/tokenizer_prep_firebase/assets/icons/web.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "9b93ef2b05e7fe25451d3a783e1960ea4339defdee827395320918198de00b3f",
+      "liveSha256": "9b93ef2b05e7fe25451d3a783e1960ea4339defdee827395320918198de00b3f",
+      "bytes": 802,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/tokenizer_prep_firebase/assets/images/translation/README.md",
+      "route": "/app/assets/packages/tokenizer_prep_firebase/assets/images/translation/README.md",
+      "httpStatus": 200,
+      "mime": "text/markdown",
+      "expectedSha256": "527e760144710d6911c8b3c44987517bc0f4f58dc3afbfe809a7a1bc77885c5b",
+      "liveSha256": "527e760144710d6911c8b3c44987517bc0f4f58dc3afbfe809a7a1bc77885c5b",
+      "bytes": 614,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/tokenizer_prep_firebase/assets/images/translation/google-translate-color.png",
+      "route": "/app/assets/packages/tokenizer_prep_firebase/assets/images/translation/google-translate-color.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "expectedSha256": "13ba2624dd65b0bd00b41cf775df73f5a1d6c898c78ea7675485dc8b10715380",
+      "liveSha256": "13ba2624dd65b0bd00b41cf775df73f5a1d6c898c78ea7675485dc8b10715380",
+      "bytes": 8322,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/packages/tokenizer_prep_firebase/assets/images/translation/google-translate-white.png",
+      "route": "/app/assets/packages/tokenizer_prep_firebase/assets/images/translation/google-translate-white.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "expectedSha256": "1fdfd41d1528f726e6a3198dfaf49c2be19f770d4e3da9ed83bb8c50652602fc",
+      "liveSha256": "1fdfd41d1528f726e6a3198dfaf49c2be19f770d4e3da9ed83bb8c50652602fc",
+      "bytes": 6123,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/shaders/ink_sparkle.frag",
+      "route": "/app/assets/shaders/ink_sparkle.frag",
+      "httpStatus": 200,
+      "mime": "text/plain",
+      "expectedSha256": "2dca5ab93d4ec29e963f996f3916320ba60825e9537dfb149a68008c7a16b026",
+      "liveSha256": "2dca5ab93d4ec29e963f996f3916320ba60825e9537dfb149a68008c7a16b026",
+      "bytes": 8890,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/assets/shaders/stretch_effect.frag",
+      "route": "/app/assets/shaders/stretch_effect.frag",
+      "httpStatus": 200,
+      "mime": "text/plain",
+      "expectedSha256": "ab412f07a5b9b50b67a885b24dbe16929738ae28630407d6490c924caf0a3220",
+      "liveSha256": "ab412f07a5b9b50b67a885b24dbe16929738ae28630407d6490c924caf0a3220",
+      "bytes": 6737,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/canvaskit/canvaskit.js",
+      "route": "/app/canvaskit/canvaskit.js",
+      "httpStatus": 200,
+      "mime": "text/javascript",
+      "expectedSha256": "4719b51c8e2a4e2371c3b35286db039efdf76dcf7459fb810bf5fccaa22ee36c",
+      "liveSha256": "4719b51c8e2a4e2371c3b35286db039efdf76dcf7459fb810bf5fccaa22ee36c",
+      "bytes": 87031,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/canvaskit/canvaskit.js.symbols",
+      "route": "/app/canvaskit/canvaskit.js.symbols",
+      "httpStatus": 200,
+      "mime": "text/plain",
+      "expectedSha256": "d92e5bc59f105c86e22bdfded2a5382ee57429c86baa844d276bf6556afef722",
+      "liveSha256": "d92e5bc59f105c86e22bdfded2a5382ee57429c86baa844d276bf6556afef722",
+      "bytes": 1363368,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/canvaskit/canvaskit.wasm",
+      "route": "/app/canvaskit/canvaskit.wasm",
+      "httpStatus": 200,
+      "mime": "application/wasm",
+      "expectedSha256": "f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c",
+      "liveSha256": "f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c",
+      "bytes": 7315452,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/canvaskit/chromium/canvaskit.js",
+      "route": "/app/canvaskit/chromium/canvaskit.js",
+      "httpStatus": 200,
+      "mime": "text/javascript",
+      "expectedSha256": "b836e30a284ba783ffc91cc6adbedaa54efe95d1816e42781bb7234a7f0d3160",
+      "liveSha256": "b836e30a284ba783ffc91cc6adbedaa54efe95d1816e42781bb7234a7f0d3160",
+      "bytes": 86270,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/canvaskit/chromium/canvaskit.js.symbols",
+      "route": "/app/canvaskit/chromium/canvaskit.js.symbols",
+      "httpStatus": 200,
+      "mime": "text/plain",
+      "expectedSha256": "9673748931b829c2aa06964e578a2db47263579ab156b32670fb08f83ae6f372",
+      "liveSha256": "9673748931b829c2aa06964e578a2db47263579ab156b32670fb08f83ae6f372",
+      "bytes": 1242746,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/canvaskit/chromium/canvaskit.wasm",
+      "route": "/app/canvaskit/chromium/canvaskit.wasm",
+      "httpStatus": 200,
+      "mime": "application/wasm",
+      "expectedSha256": "e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f",
+      "liveSha256": "e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f",
+      "bytes": 5463539,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/canvaskit/skwasm.js",
+      "route": "/app/canvaskit/skwasm.js",
+      "httpStatus": 200,
+      "mime": "text/javascript",
+      "expectedSha256": "02e82120e4ebcc4517d6592ce23c3923380937ce63d00c7fd08c4db7ead30643",
+      "liveSha256": "02e82120e4ebcc4517d6592ce23c3923380937ce63d00c7fd08c4db7ead30643",
+      "bytes": 63987,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/canvaskit/skwasm.js.symbols",
+      "route": "/app/canvaskit/skwasm.js.symbols",
+      "httpStatus": 200,
+      "mime": "text/plain",
+      "expectedSha256": "d54fc40630a92e8f06a42784e8ae8a231f52390bf6083e1daa2853626586192a",
+      "liveSha256": "d54fc40630a92e8f06a42784e8ae8a231f52390bf6083e1daa2853626586192a",
+      "bytes": 1550388,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/canvaskit/skwasm.wasm",
+      "route": "/app/canvaskit/skwasm.wasm",
+      "httpStatus": 200,
+      "mime": "application/wasm",
+      "expectedSha256": "eee8d9962314004a929380cfcc44ccdec7319710647529265fb9abd3a05cc2a7",
+      "liveSha256": "eee8d9962314004a929380cfcc44ccdec7319710647529265fb9abd3a05cc2a7",
+      "bytes": 3612593,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/canvaskit/skwasm_heavy.js",
+      "route": "/app/canvaskit/skwasm_heavy.js",
+      "httpStatus": 200,
+      "mime": "text/javascript",
+      "expectedSha256": "545e678be9cdb965395a9c24593d72cfe88f90759d53b3509c4f8b1df03acb15",
+      "liveSha256": "545e678be9cdb965395a9c24593d72cfe88f90759d53b3509c4f8b1df03acb15",
+      "bytes": 64100,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/canvaskit/skwasm_heavy.js.symbols",
+      "route": "/app/canvaskit/skwasm_heavy.js.symbols",
+      "httpStatus": 200,
+      "mime": "text/plain",
+      "expectedSha256": "c4ab331060550d2f7bc9228c3c9983fece3b48d805ba7b8d65fa0f824d64efd3",
+      "liveSha256": "c4ab331060550d2f7bc9228c3c9983fece3b48d805ba7b8d65fa0f824d64efd3",
+      "bytes": 1682276,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/canvaskit/skwasm_heavy.wasm",
+      "route": "/app/canvaskit/skwasm_heavy.wasm",
+      "httpStatus": 200,
+      "mime": "application/wasm",
+      "expectedSha256": "7f038b46cf04e0237a80a506cfab62af7195d487a4a00949c99274737a88373b",
+      "liveSha256": "7f038b46cf04e0237a80a506cfab62af7195d487a4a00949c99274737a88373b",
+      "bytes": 5232730,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/canvaskit/webparagraph/canvaskit.js",
+      "route": "/app/canvaskit/webparagraph/canvaskit.js",
+      "httpStatus": 200,
+      "mime": "text/javascript",
+      "expectedSha256": "6a95972eb213d410941a4b092715cab960b2572e46ca9459af6ead7dd5cac073",
+      "liveSha256": "6a95972eb213d410941a4b092715cab960b2572e46ca9459af6ead7dd5cac073",
+      "bytes": 76114,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/canvaskit/webparagraph/canvaskit.js.symbols",
+      "route": "/app/canvaskit/webparagraph/canvaskit.js.symbols",
+      "httpStatus": 200,
+      "mime": "text/plain",
+      "expectedSha256": "f4a7075d029e64cbec18b97af282636cd05b60ca23f2544c245598aa22a355e4",
+      "liveSha256": "f4a7075d029e64cbec18b97af282636cd05b60ca23f2544c245598aa22a355e4",
+      "bytes": 967481,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/canvaskit/webparagraph/canvaskit.wasm",
+      "route": "/app/canvaskit/webparagraph/canvaskit.wasm",
+      "httpStatus": 200,
+      "mime": "application/wasm",
+      "expectedSha256": "01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e",
+      "liveSha256": "01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e",
+      "bytes": 3753480,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/canvaskit/wimp.js",
+      "route": "/app/canvaskit/wimp.js",
+      "httpStatus": 200,
+      "mime": "text/javascript",
+      "expectedSha256": "7a8fd95fc849389c510bcb142331a5a9d7890fa0f5881401dbb32a52a63bd2f4",
+      "liveSha256": "7a8fd95fc849389c510bcb142331a5a9d7890fa0f5881401dbb32a52a63bd2f4",
+      "bytes": 59634,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/canvaskit/wimp.js.symbols",
+      "route": "/app/canvaskit/wimp.js.symbols",
+      "httpStatus": 200,
+      "mime": "text/plain",
+      "expectedSha256": "2e40054b1bfc5ca8503dc251c239bb5a821181301531ba7b09b2974023143b5a",
+      "liveSha256": "2e40054b1bfc5ca8503dc251c239bb5a821181301531ba7b09b2974023143b5a",
+      "bytes": 1810678,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/canvaskit/wimp.wasm",
+      "route": "/app/canvaskit/wimp.wasm",
+      "httpStatus": 200,
+      "mime": "application/wasm",
+      "expectedSha256": "01d9aac38a88f55db167d4318932f568a421a1a402b13585789bedecf5f731fd",
+      "liveSha256": "01d9aac38a88f55db167d4318932f568a421a1a402b13585789bedecf5f731fd",
+      "bytes": 3604775,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/favicon-teal-3ec3a1838727.png",
+      "route": "/app/favicon-teal-3ec3a1838727.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "expectedSha256": "3ec3a183872792103fa3146c5443155a2b6f38a2cbf7904f0d0815c9fe1855ec",
+      "liveSha256": "3ec3a183872792103fa3146c5443155a2b6f38a2cbf7904f0d0815c9fe1855ec",
+      "bytes": 940,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/favicon.png",
+      "route": "/app/favicon.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "expectedSha256": "cdbf8e3bb5df34da087077e86d00b97878ebc421c2ec614fb2e7d6d9ac4ef8ca",
+      "liveSha256": "cdbf8e3bb5df34da087077e86d00b97878ebc421c2ec614fb2e7d6d9ac4ef8ca",
+      "bytes": 2857,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/flutter.js",
+      "route": "/app/flutter.js",
+      "httpStatus": 200,
+      "mime": "text/javascript",
+      "expectedSha256": "d2e7708f08b4a5b2a1bcd9671d2ff96f07daa0fd58e847d073d4e4ebff96f98f",
+      "liveSha256": "d2e7708f08b4a5b2a1bcd9671d2ff96f07daa0fd58e847d073d4e4ebff96f98f",
+      "bytes": 13169,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/flutter.js.map",
+      "route": "/app/flutter.js.map",
+      "httpStatus": 200,
+      "mime": "application/json",
+      "expectedSha256": "c8f1de3ab2e18affff2370674be06a88240038974c8fd8ca892f1ada076a330f",
+      "liveSha256": "c8f1de3ab2e18affff2370674be06a88240038974c8fd8ca892f1ada076a330f",
+      "bytes": 58794,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/flutter_bootstrap.js",
+      "route": "/app/flutter_bootstrap.js",
+      "httpStatus": 200,
+      "mime": "text/javascript",
+      "expectedSha256": "ca4eac92c79cb0ae6cc9fefa4b03db7621542cfca76c7768e4681a2cc4181a27",
+      "liveSha256": "ca4eac92c79cb0ae6cc9fefa4b03db7621542cfca76c7768e4681a2cc4181a27",
+      "bytes": 16182,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/flutter_service_worker.js",
+      "route": "/app/flutter_service_worker.js",
+      "httpStatus": 200,
+      "mime": "text/javascript",
+      "expectedSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "liveSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/icons/Icon-192.png",
+      "route": "/app/icons/Icon-192.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "expectedSha256": "6cdf2549383404d7f89edd33f2843061655cc29243e751a0ffa5fdd6a80298e2",
+      "liveSha256": "6cdf2549383404d7f89edd33f2843061655cc29243e751a0ffa5fdd6a80298e2",
+      "bytes": 8230,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/icons/Icon-512.png",
+      "route": "/app/icons/Icon-512.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "expectedSha256": "7b996a550654f68a82edce2b45a5276d5563963b14a181f1976b741b413e5188",
+      "liveSha256": "7b996a550654f68a82edce2b45a5276d5563963b14a181f1976b741b413e5188",
+      "bytes": 18893,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/icons/Icon-maskable-192.png",
+      "route": "/app/icons/Icon-maskable-192.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "expectedSha256": "cd700abb290e91d542ac14f5eba36f894027f09b56bffb982758467286cd910b",
+      "liveSha256": "cd700abb290e91d542ac14f5eba36f894027f09b56bffb982758467286cd910b",
+      "bytes": 4665,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/icons/Icon-maskable-512.png",
+      "route": "/app/icons/Icon-maskable-512.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "expectedSha256": "8ec422b9dabeb479cfcd3357eac74f6606d5e1cf61d5de41fc94ad1975772963",
+      "liveSha256": "8ec422b9dabeb479cfcd3357eac74f6606d5e1cf61d5de41fc94ad1975772963",
+      "bytes": 14393,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/icons/scrubs-teal-icon192-e4d30e56eb76.png",
+      "route": "/app/icons/scrubs-teal-icon192-e4d30e56eb76.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "expectedSha256": "e4d30e56eb762f0cbde5329ba40800cc4cc58467f6f7a2958f70265c8c8acab0",
+      "liveSha256": "e4d30e56eb762f0cbde5329ba40800cc4cc58467f6f7a2958f70265c8c8acab0",
+      "bytes": 4980,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/icons/scrubs-teal-icon512-670c9c101e42.png",
+      "route": "/app/icons/scrubs-teal-icon512-670c9c101e42.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "expectedSha256": "670c9c101e421c4be618c410f65053d87ec7ccbb923af7708f0d2bb19d45d70f",
+      "liveSha256": "670c9c101e421c4be618c410f65053d87ec7ccbb923af7708f0d2bb19d45d70f",
+      "bytes": 13145,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/icons/scrubs-teal-mask192-d09fa9dea8ae.png",
+      "route": "/app/icons/scrubs-teal-mask192-d09fa9dea8ae.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "expectedSha256": "d09fa9dea8ae01ff54f1c2793bc20a5b773366a0384bb483ba630c8097a8d130",
+      "liveSha256": "d09fa9dea8ae01ff54f1c2793bc20a5b773366a0384bb483ba630c8097a8d130",
+      "bytes": 3111,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/icons/scrubs-teal-mask512-f4ee1969ba54.png",
+      "route": "/app/icons/scrubs-teal-mask512-f4ee1969ba54.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "expectedSha256": "f4ee1969ba548307071a1cccfd01865e416deecf1689d72a201465b629272288",
+      "liveSha256": "f4ee1969ba548307071a1cccfd01865e416deecf1689d72a201465b629272288",
+      "bytes": 7334,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/index.html",
+      "route": "/app/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "liveSha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "bytes": 5435,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/main.dart.js",
+      "route": "/app/main.dart.js",
+      "httpStatus": 200,
+      "mime": "text/javascript",
+      "expectedSha256": "bb96381909d720bd204ed8d6b99bec9ca16f7806d8074ce4f3f2c46811cec365",
+      "liveSha256": "bb96381909d720bd204ed8d6b99bec9ca16f7806d8074ce4f3f2c46811cec365",
+      "bytes": 7156829,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/manifest.json",
+      "route": "/app/manifest.json",
+      "httpStatus": 200,
+      "mime": "application/json",
+      "expectedSha256": "1ab8f0c3ab6684a3a8f8d2c7e7584baa3fcc837dd07403d3da21803d7cbdd370",
+      "liveSha256": "1ab8f0c3ab6684a3a8f8d2c7e7584baa3fcc837dd07403d3da21803d7cbdd370",
+      "bytes": 858,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/startup.js",
+      "route": "/app/startup.js",
+      "httpStatus": 200,
+      "mime": "text/javascript",
+      "expectedSha256": "725a06012e5117156074324dc32dcaea89e84ba4b8280af040854bc7505cecc8",
+      "liveSha256": "725a06012e5117156074324dc32dcaea89e84ba4b8280af040854bc7505cecc8",
+      "bytes": 925,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "app/version.json",
+      "route": "/app/version.json",
+      "httpStatus": 200,
+      "mime": "application/json",
+      "expectedSha256": "b2e92f5b58d7ef76a5c23c267013649d14002ca2e90758baf87a79a7e5433f0c",
+      "liveSha256": "b2e92f5b58d7ef76a5c23c267013649d14002ca2e90758baf87a79a7e5433f0c",
+      "bytes": 99,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_AMS-Regular.ttf",
+      "route": "/css/fonts/KaTeX_AMS-Regular.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "68534840bcfdd2bffb6f0e8deb48684dd01e7f04ea2813267577afb906de1d13",
+      "liveSha256": "68534840bcfdd2bffb6f0e8deb48684dd01e7f04ea2813267577afb906de1d13",
+      "bytes": 63632,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_AMS-Regular.woff",
+      "route": "/css/fonts/KaTeX_AMS-Regular.woff",
+      "httpStatus": 200,
+      "mime": "font/woff",
+      "expectedSha256": "30da91e84c893f875e252689faebdc590b2871145e8adc7f9a9d4dbd8ce0b251",
+      "liveSha256": "30da91e84c893f875e252689faebdc590b2871145e8adc7f9a9d4dbd8ce0b251",
+      "bytes": 33516,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_AMS-Regular.woff2",
+      "route": "/css/fonts/KaTeX_AMS-Regular.woff2",
+      "httpStatus": 200,
+      "mime": "font/woff2",
+      "expectedSha256": "0cdd387c9590a1a9f9794560022dbb59654a7d86f187aa0c81495ad42d3a7308",
+      "liveSha256": "0cdd387c9590a1a9f9794560022dbb59654a7d86f187aa0c81495ad42d3a7308",
+      "bytes": 28076,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Caligraphic-Bold.ttf",
+      "route": "/css/fonts/KaTeX_Caligraphic-Bold.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "07d8e303ce4fc12b4bb54f1004170dd190a1f3db45d400fe68060df3e0897268",
+      "liveSha256": "07d8e303ce4fc12b4bb54f1004170dd190a1f3db45d400fe68060df3e0897268",
+      "bytes": 12368,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Caligraphic-Bold.woff",
+      "route": "/css/fonts/KaTeX_Caligraphic-Bold.woff",
+      "httpStatus": 200,
+      "mime": "font/woff",
+      "expectedSha256": "1ae6bd7475590e97e7f145a89e09ccde322f7a6bc0b91607b1c8b8ee28290fed",
+      "liveSha256": "1ae6bd7475590e97e7f145a89e09ccde322f7a6bc0b91607b1c8b8ee28290fed",
+      "bytes": 7716,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Caligraphic-Bold.woff2",
+      "route": "/css/fonts/KaTeX_Caligraphic-Bold.woff2",
+      "httpStatus": 200,
+      "mime": "font/woff2",
+      "expectedSha256": "de7701e42cf1f4cf0b766c03fb27977207eee2f4fd5d76fa82188406da43ea4c",
+      "liveSha256": "de7701e42cf1f4cf0b766c03fb27977207eee2f4fd5d76fa82188406da43ea4c",
+      "bytes": 6912,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Caligraphic-Regular.ttf",
+      "route": "/css/fonts/KaTeX_Caligraphic-Regular.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "ed0b74372feefcbb9c0666b2e210da37b7e49fa7fbbf3eeb11db5f693dacfbb7",
+      "liveSha256": "ed0b74372feefcbb9c0666b2e210da37b7e49fa7fbbf3eeb11db5f693dacfbb7",
+      "bytes": 12344,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Caligraphic-Regular.woff",
+      "route": "/css/fonts/KaTeX_Caligraphic-Regular.woff",
+      "httpStatus": 200,
+      "mime": "font/woff",
+      "expectedSha256": "3398dd02302557a793f2863f88e02d96ce10df2abffa07c8e9fa90775116e65c",
+      "liveSha256": "3398dd02302557a793f2863f88e02d96ce10df2abffa07c8e9fa90775116e65c",
+      "bytes": 7656,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Caligraphic-Regular.woff2",
+      "route": "/css/fonts/KaTeX_Caligraphic-Regular.woff2",
+      "httpStatus": 200,
+      "mime": "font/woff2",
+      "expectedSha256": "5d53e70ad607c2352162dec9e0923fb54ecdafaccbf604cd8dcf7d00facb989b",
+      "liveSha256": "5d53e70ad607c2352162dec9e0923fb54ecdafaccbf604cd8dcf7d00facb989b",
+      "bytes": 6908,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Fraktur-Bold.ttf",
+      "route": "/css/fonts/KaTeX_Fraktur-Bold.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "9163df9c7122432e6495b4229fa9071cf9ae86a758ae5efc4924ec2e1a6dbce1",
+      "liveSha256": "9163df9c7122432e6495b4229fa9071cf9ae86a758ae5efc4924ec2e1a6dbce1",
+      "bytes": 19584,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Fraktur-Bold.woff",
+      "route": "/css/fonts/KaTeX_Fraktur-Bold.woff",
+      "httpStatus": 200,
+      "mime": "font/woff",
+      "expectedSha256": "9be7ceb88004ab8ad124082246fbfcca4091e36385d4ec6ed1df67375dad50fb",
+      "liveSha256": "9be7ceb88004ab8ad124082246fbfcca4091e36385d4ec6ed1df67375dad50fb",
+      "bytes": 13296,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Fraktur-Bold.woff2",
+      "route": "/css/fonts/KaTeX_Fraktur-Bold.woff2",
+      "httpStatus": 200,
+      "mime": "font/woff2",
+      "expectedSha256": "74444efd593c005e3f4573b44524704c0af0a937fe911cca9e94068d0d140d3f",
+      "liveSha256": "74444efd593c005e3f4573b44524704c0af0a937fe911cca9e94068d0d140d3f",
+      "bytes": 11348,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Fraktur-Regular.ttf",
+      "route": "/css/fonts/KaTeX_Fraktur-Regular.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "1e6f9579e90e2cac37f8f60a597c436e075c114385652b7cbeb0dec0421291b3",
+      "liveSha256": "1e6f9579e90e2cac37f8f60a597c436e075c114385652b7cbeb0dec0421291b3",
+      "bytes": 19572,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Fraktur-Regular.woff",
+      "route": "/css/fonts/KaTeX_Fraktur-Regular.woff",
+      "httpStatus": 200,
+      "mime": "font/woff",
+      "expectedSha256": "5e28753be717dac97f559f49bc10be9cf3c124ddcabda6659d11cb68febc6463",
+      "liveSha256": "5e28753be717dac97f559f49bc10be9cf3c124ddcabda6659d11cb68febc6463",
+      "bytes": 13208,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Fraktur-Regular.woff2",
+      "route": "/css/fonts/KaTeX_Fraktur-Regular.woff2",
+      "httpStatus": 200,
+      "mime": "font/woff2",
+      "expectedSha256": "51814d270d06ff0255dba0799994fa4d8c84d11f09951d47595f4abb1f3602dc",
+      "liveSha256": "51814d270d06ff0255dba0799994fa4d8c84d11f09951d47595f4abb1f3602dc",
+      "bytes": 11316,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Main-Bold.ttf",
+      "route": "/css/fonts/KaTeX_Main-Bold.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "138ac28d1663b3037e9c5f52371fa5c63d8324f4a38d22cd573e6ea3a3fd0cf8",
+      "liveSha256": "138ac28d1663b3037e9c5f52371fa5c63d8324f4a38d22cd573e6ea3a3fd0cf8",
+      "bytes": 51336,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Main-Bold.woff",
+      "route": "/css/fonts/KaTeX_Main-Bold.woff",
+      "httpStatus": 200,
+      "mime": "font/woff",
+      "expectedSha256": "c76c5d696297d51b9cb1639c7da4334f0e7dec81b42b11213b5e25ef671bb822",
+      "liveSha256": "c76c5d696297d51b9cb1639c7da4334f0e7dec81b42b11213b5e25ef671bb822",
+      "bytes": 29912,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Main-Bold.woff2",
+      "route": "/css/fonts/KaTeX_Main-Bold.woff2",
+      "httpStatus": 200,
+      "mime": "font/woff2",
+      "expectedSha256": "0f60d1b897938ec918c8ce073092411baf9438f6739465693ff18b0f9d20b021",
+      "liveSha256": "0f60d1b897938ec918c8ce073092411baf9438f6739465693ff18b0f9d20b021",
+      "bytes": 25324,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Main-BoldItalic.ttf",
+      "route": "/css/fonts/KaTeX_Main-BoldItalic.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "70ee1f64a20f2048c21940ef46d0144fd215baa953ca69afd1e31e98544f708f",
+      "liveSha256": "70ee1f64a20f2048c21940ef46d0144fd215baa953ca69afd1e31e98544f708f",
+      "bytes": 32968,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Main-BoldItalic.woff",
+      "route": "/css/fonts/KaTeX_Main-BoldItalic.woff",
+      "httpStatus": 200,
+      "mime": "font/woff",
+      "expectedSha256": "a6f7ec0d846ac7ad975adb8959c37ed49b94acbc4ae436db9ce9e20287e4a64c",
+      "liveSha256": "a6f7ec0d846ac7ad975adb8959c37ed49b94acbc4ae436db9ce9e20287e4a64c",
+      "bytes": 19412,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Main-BoldItalic.woff2",
+      "route": "/css/fonts/KaTeX_Main-BoldItalic.woff2",
+      "httpStatus": 200,
+      "mime": "font/woff2",
+      "expectedSha256": "99cd42a3c072d918f2f44984a807cf7aa16e13545fd0875fc07c6c65f99e715b",
+      "liveSha256": "99cd42a3c072d918f2f44984a807cf7aa16e13545fd0875fc07c6c65f99e715b",
+      "bytes": 16780,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Main-Italic.ttf",
+      "route": "/css/fonts/KaTeX_Main-Italic.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "0d85ae7cc30f23790a7f1a58c4a112fdca8aae769b6ba11429af1d98b1b6cb3a",
+      "liveSha256": "0d85ae7cc30f23790a7f1a58c4a112fdca8aae769b6ba11429af1d98b1b6cb3a",
+      "bytes": 33580,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Main-Italic.woff",
+      "route": "/css/fonts/KaTeX_Main-Italic.woff",
+      "httpStatus": 200,
+      "mime": "font/woff",
+      "expectedSha256": "f1d6ef86f3b11a528bd5185199bd2443ecb2b0dead96d88674b5a2c12be24bdf",
+      "liveSha256": "f1d6ef86f3b11a528bd5185199bd2443ecb2b0dead96d88674b5a2c12be24bdf",
+      "bytes": 19676,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Main-Italic.woff2",
+      "route": "/css/fonts/KaTeX_Main-Italic.woff2",
+      "httpStatus": 200,
+      "mime": "font/woff2",
+      "expectedSha256": "97479ca6cce906abc961ecac96faa5f9ca2e61b8e7670d475826bcdee9a7c267",
+      "liveSha256": "97479ca6cce906abc961ecac96faa5f9ca2e61b8e7670d475826bcdee9a7c267",
+      "bytes": 16988,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Main-Regular.ttf",
+      "route": "/css/fonts/KaTeX_Main-Regular.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "d0332f52868370fd83ae7fa46470f90c8f2eab2fcf12bc4f88080b340c95a830",
+      "liveSha256": "d0332f52868370fd83ae7fa46470f90c8f2eab2fcf12bc4f88080b340c95a830",
+      "bytes": 53580,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Main-Regular.woff",
+      "route": "/css/fonts/KaTeX_Main-Regular.woff",
+      "httpStatus": 200,
+      "mime": "font/woff",
+      "expectedSha256": "c6368d87e8a1a3a5d337623d83d8dc4b868f242a9ad476237d6f8d1e0f168cdc",
+      "liveSha256": "c6368d87e8a1a3a5d337623d83d8dc4b868f242a9ad476237d6f8d1e0f168cdc",
+      "bytes": 30772,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Main-Regular.woff2",
+      "route": "/css/fonts/KaTeX_Main-Regular.woff2",
+      "httpStatus": 200,
+      "mime": "font/woff2",
+      "expectedSha256": "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+      "liveSha256": "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+      "bytes": 26272,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Math-BoldItalic.ttf",
+      "route": "/css/fonts/KaTeX_Math-BoldItalic.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "f9377ab0271cda59af24bcffbd46a4d0c8a3572ffafdbb38de2ad5ea7b0d5ee5",
+      "liveSha256": "f9377ab0271cda59af24bcffbd46a4d0c8a3572ffafdbb38de2ad5ea7b0d5ee5",
+      "bytes": 31196,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Math-BoldItalic.woff",
+      "route": "/css/fonts/KaTeX_Math-BoldItalic.woff",
+      "httpStatus": 200,
+      "mime": "font/woff",
+      "expectedSha256": "850c0af5c2238497febaf5e461d880bf458c341f42f4f330f1b1ab5698b1998e",
+      "liveSha256": "850c0af5c2238497febaf5e461d880bf458c341f42f4f330f1b1ab5698b1998e",
+      "bytes": 18668,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Math-BoldItalic.woff2",
+      "route": "/css/fonts/KaTeX_Math-BoldItalic.woff2",
+      "httpStatus": 200,
+      "mime": "font/woff2",
+      "expectedSha256": "dc47344dbb6cb5b655c8460d561f4df5f501b90c804ad3c6cec65fe322351ab1",
+      "liveSha256": "dc47344dbb6cb5b655c8460d561f4df5f501b90c804ad3c6cec65fe322351ab1",
+      "bytes": 16400,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Math-Italic.ttf",
+      "route": "/css/fonts/KaTeX_Math-Italic.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "08ce98e51b04d58945a301e639e02b6998af29fdfd61a7b8afdd07bbfc479d4a",
+      "liveSha256": "08ce98e51b04d58945a301e639e02b6998af29fdfd61a7b8afdd07bbfc479d4a",
+      "bytes": 31308,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Math-Italic.woff",
+      "route": "/css/fonts/KaTeX_Math-Italic.woff",
+      "httpStatus": 200,
+      "mime": "font/woff",
+      "expectedSha256": "8a8d244581371912b8f3f5a23e2437cb2a59cd9bcaebb0346e722c05737a2571",
+      "liveSha256": "8a8d244581371912b8f3f5a23e2437cb2a59cd9bcaebb0346e722c05737a2571",
+      "bytes": 18748,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Math-Italic.woff2",
+      "route": "/css/fonts/KaTeX_Math-Italic.woff2",
+      "httpStatus": 200,
+      "mime": "font/woff2",
+      "expectedSha256": "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264",
+      "liveSha256": "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264",
+      "bytes": 16440,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_SansSerif-Bold.ttf",
+      "route": "/css/fonts/KaTeX_SansSerif-Bold.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "1ece03f79f95277d57dc7f6b435a74e1379b0d46104a8530286b60ff49369ea0",
+      "liveSha256": "1ece03f79f95277d57dc7f6b435a74e1379b0d46104a8530286b60ff49369ea0",
+      "bytes": 24504,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_SansSerif-Bold.woff",
+      "route": "/css/fonts/KaTeX_SansSerif-Bold.woff",
+      "httpStatus": 200,
+      "mime": "font/woff",
+      "expectedSha256": "ece03cfd83e22c212cdef66feb8442d25a083beb988db3f1883f3f9738d750ba",
+      "liveSha256": "ece03cfd83e22c212cdef66feb8442d25a083beb988db3f1883f3f9738d750ba",
+      "bytes": 14408,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_SansSerif-Bold.woff2",
+      "route": "/css/fonts/KaTeX_SansSerif-Bold.woff2",
+      "httpStatus": 200,
+      "mime": "font/woff2",
+      "expectedSha256": "e99ae51144bf1232efcc1bfe5add36262c6866b0faab24fa75740e1b98577a62",
+      "liveSha256": "e99ae51144bf1232efcc1bfe5add36262c6866b0faab24fa75740e1b98577a62",
+      "bytes": 12216,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_SansSerif-Italic.ttf",
+      "route": "/css/fonts/KaTeX_SansSerif-Italic.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "3931dd81faed86ba021bb2bbdc36f5bed9a38d6b4f4077aca59b265aa1b02083",
+      "liveSha256": "3931dd81faed86ba021bb2bbdc36f5bed9a38d6b4f4077aca59b265aa1b02083",
+      "bytes": 22364,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_SansSerif-Italic.woff",
+      "route": "/css/fonts/KaTeX_SansSerif-Italic.woff",
+      "httpStatus": 200,
+      "mime": "font/woff",
+      "expectedSha256": "91ee67500cc0129aa0ace3ac5c61ff1692102f0f31d02b69347fba35dcb75bf2",
+      "liveSha256": "91ee67500cc0129aa0ace3ac5c61ff1692102f0f31d02b69347fba35dcb75bf2",
+      "bytes": 14112,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_SansSerif-Italic.woff2",
+      "route": "/css/fonts/KaTeX_SansSerif-Italic.woff2",
+      "httpStatus": 200,
+      "mime": "font/woff2",
+      "expectedSha256": "00b26ac825e2095056396e0553b8ac26d3f8ad158c3826e28b4c45b385c4714a",
+      "liveSha256": "00b26ac825e2095056396e0553b8ac26d3f8ad158c3826e28b4c45b385c4714a",
+      "bytes": 12028,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_SansSerif-Regular.ttf",
+      "route": "/css/fonts/KaTeX_SansSerif-Regular.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "f36ea897e19f4a2e571d1e900e4e3710e438deb05a842486045ba0a3e616a4ad",
+      "liveSha256": "f36ea897e19f4a2e571d1e900e4e3710e438deb05a842486045ba0a3e616a4ad",
+      "bytes": 19436,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_SansSerif-Regular.woff",
+      "route": "/css/fonts/KaTeX_SansSerif-Regular.woff",
+      "httpStatus": 200,
+      "mime": "font/woff",
+      "expectedSha256": "11e4dc8a6471ff6d6ee561d53d10fde8f7489e798257ff449c5d37c197435605",
+      "liveSha256": "11e4dc8a6471ff6d6ee561d53d10fde8f7489e798257ff449c5d37c197435605",
+      "bytes": 12316,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_SansSerif-Regular.woff2",
+      "route": "/css/fonts/KaTeX_SansSerif-Regular.woff2",
+      "httpStatus": 200,
+      "mime": "font/woff2",
+      "expectedSha256": "68e8c73ef42afd3ccec58bf0fba302cce448938e7fc020a5e31f8a952eee1342",
+      "liveSha256": "68e8c73ef42afd3ccec58bf0fba302cce448938e7fc020a5e31f8a952eee1342",
+      "bytes": 10344,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Script-Regular.ttf",
+      "route": "/css/fonts/KaTeX_Script-Regular.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "1c67f068fea8bb09bf099c088b1cf64bd27516a6e07f4684344873564bb66a67",
+      "liveSha256": "1c67f068fea8bb09bf099c088b1cf64bd27516a6e07f4684344873564bb66a67",
+      "bytes": 16648,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Script-Regular.woff",
+      "route": "/css/fonts/KaTeX_Script-Regular.woff",
+      "httpStatus": 200,
+      "mime": "font/woff",
+      "expectedSha256": "d96cdf2b3bdd4d64a8fd5f74a4c467f123a8a73931cd435889f08ffaf9bf947a",
+      "liveSha256": "d96cdf2b3bdd4d64a8fd5f74a4c467f123a8a73931cd435889f08ffaf9bf947a",
+      "bytes": 10588,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Script-Regular.woff2",
+      "route": "/css/fonts/KaTeX_Script-Regular.woff2",
+      "httpStatus": 200,
+      "mime": "font/woff2",
+      "expectedSha256": "036d4e95149b69ff9bcc0cd55771efeb25ffa3947293e69acd78d5ac328c684b",
+      "liveSha256": "036d4e95149b69ff9bcc0cd55771efeb25ffa3947293e69acd78d5ac328c684b",
+      "bytes": 9644,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Size1-Regular.ttf",
+      "route": "/css/fonts/KaTeX_Size1-Regular.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "95b6d2f1a50173bfedb8c63e1d1c99b10427d0a4df4201cb44513b226951a22b",
+      "liveSha256": "95b6d2f1a50173bfedb8c63e1d1c99b10427d0a4df4201cb44513b226951a22b",
+      "bytes": 12228,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Size1-Regular.woff",
+      "route": "/css/fonts/KaTeX_Size1-Regular.woff",
+      "httpStatus": 200,
+      "mime": "font/woff",
+      "expectedSha256": "c943cc986384f59e86bea5fd7dc50a9c4dfe567a7c05eb40d6790720dead97c9",
+      "liveSha256": "c943cc986384f59e86bea5fd7dc50a9c4dfe567a7c05eb40d6790720dead97c9",
+      "bytes": 6496,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Size1-Regular.woff2",
+      "route": "/css/fonts/KaTeX_Size1-Regular.woff2",
+      "httpStatus": 200,
+      "mime": "font/woff2",
+      "expectedSha256": "6b47c40166b6dbe21a5dfca7718413f2147fd2399be1ba605d8ad39cedf25dfe",
+      "liveSha256": "6b47c40166b6dbe21a5dfca7718413f2147fd2399be1ba605d8ad39cedf25dfe",
+      "bytes": 5468,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Size2-Regular.ttf",
+      "route": "/css/fonts/KaTeX_Size2-Regular.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "a6b2099fb555c60e3a0db3a08842ebf1d732c6eb4e4bf44913613bed4fc4e39b",
+      "liveSha256": "a6b2099fb555c60e3a0db3a08842ebf1d732c6eb4e4bf44913613bed4fc4e39b",
+      "bytes": 11508,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Size2-Regular.woff",
+      "route": "/css/fonts/KaTeX_Size2-Regular.woff",
+      "httpStatus": 200,
+      "mime": "font/woff",
+      "expectedSha256": "2014c523c3210bcc166648c4d4cc57f05b747df07a24277bf71c51e67dc79e3d",
+      "liveSha256": "2014c523c3210bcc166648c4d4cc57f05b747df07a24277bf71c51e67dc79e3d",
+      "bytes": 6188,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Size2-Regular.woff2",
+      "route": "/css/fonts/KaTeX_Size2-Regular.woff2",
+      "httpStatus": 200,
+      "mime": "font/woff2",
+      "expectedSha256": "d04c54219f9eaec6d4d4fd42dfb28785975a4794d6b2fc71e566b9cd6db842dd",
+      "liveSha256": "d04c54219f9eaec6d4d4fd42dfb28785975a4794d6b2fc71e566b9cd6db842dd",
+      "bytes": 5208,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Size3-Regular.ttf",
+      "route": "/css/fonts/KaTeX_Size3-Regular.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "500e04d54f0d51666332c9d2089aa803be22aa878eca539e59fa53c6e522b082",
+      "liveSha256": "500e04d54f0d51666332c9d2089aa803be22aa878eca539e59fa53c6e522b082",
+      "bytes": 7588,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Size3-Regular.woff",
+      "route": "/css/fonts/KaTeX_Size3-Regular.woff",
+      "httpStatus": 200,
+      "mime": "font/woff",
+      "expectedSha256": "6ab6b62e9b62dae2c00dd90f791bd10950be0ecc3490d7d6045f51c2e8fe0949",
+      "liveSha256": "6ab6b62e9b62dae2c00dd90f791bd10950be0ecc3490d7d6045f51c2e8fe0949",
+      "bytes": 4420,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Size3-Regular.woff2",
+      "route": "/css/fonts/KaTeX_Size3-Regular.woff2",
+      "httpStatus": 200,
+      "mime": "font/woff2",
+      "expectedSha256": "73d591271b1604960cb10bb90fee021670af7297017e0e98480b332d11f51995",
+      "liveSha256": "73d591271b1604960cb10bb90fee021670af7297017e0e98480b332d11f51995",
+      "bytes": 3624,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Size4-Regular.ttf",
+      "route": "/css/fonts/KaTeX_Size4-Regular.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "c647367d1dd4e162468717d020e1fc0f1dc5c26ebfdffbe55261713bf88c5877",
+      "liveSha256": "c647367d1dd4e162468717d020e1fc0f1dc5c26ebfdffbe55261713bf88c5877",
+      "bytes": 10364,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Size4-Regular.woff",
+      "route": "/css/fonts/KaTeX_Size4-Regular.woff",
+      "httpStatus": 200,
+      "mime": "font/woff",
+      "expectedSha256": "99f9c6750b489c9462bf04900bd3f939df9b829339daaaaa99ef5495cdddea58",
+      "liveSha256": "99f9c6750b489c9462bf04900bd3f939df9b829339daaaaa99ef5495cdddea58",
+      "bytes": 5980,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Size4-Regular.woff2",
+      "route": "/css/fonts/KaTeX_Size4-Regular.woff2",
+      "httpStatus": 200,
+      "mime": "font/woff2",
+      "expectedSha256": "a4af7d414440a1c1790825cfb700cf9cf43b0f2c4b04f0ebc523011ad9853ec0",
+      "liveSha256": "a4af7d414440a1c1790825cfb700cf9cf43b0f2c4b04f0ebc523011ad9853ec0",
+      "bytes": 4928,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Typewriter-Regular.ttf",
+      "route": "/css/fonts/KaTeX_Typewriter-Regular.ttf",
+      "httpStatus": 200,
+      "mime": "font/ttf",
+      "expectedSha256": "f01f3e87d9c6a61c0c081ceb577abd864eb00a612f7ac1620dd6915fad2ef5aa",
+      "liveSha256": "f01f3e87d9c6a61c0c081ceb577abd864eb00a612f7ac1620dd6915fad2ef5aa",
+      "bytes": 27556,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Typewriter-Regular.woff",
+      "route": "/css/fonts/KaTeX_Typewriter-Regular.woff",
+      "httpStatus": 200,
+      "mime": "font/woff",
+      "expectedSha256": "e14fed02b1aba7ce9f5afd5844b5d0321b22351febc720e0de8b8723527609f7",
+      "liveSha256": "e14fed02b1aba7ce9f5afd5844b5d0321b22351febc720e0de8b8723527609f7",
+      "bytes": 16028,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/fonts/KaTeX_Typewriter-Regular.woff2",
+      "route": "/css/fonts/KaTeX_Typewriter-Regular.woff2",
+      "httpStatus": 200,
+      "mime": "font/woff2",
+      "expectedSha256": "71d517d67827787cfabdf186914cc3358eda539e37931941f2b2fd4a21f68c0b",
+      "liveSha256": "71d517d67827787cfabdf186914cc3358eda539e37931941f2b2fd4a21f68c0b",
+      "bytes": 13568,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/hb.a70b062f744c15e1badbf9509a1e52d276b356c6fc4bcbf16aff965437781d53.css",
+      "route": "/css/hb.a70b062f744c15e1badbf9509a1e52d276b356c6fc4bcbf16aff965437781d53.css",
+      "httpStatus": 200,
+      "mime": "text/css",
+      "expectedSha256": "a70b062f744c15e1badbf9509a1e52d276b356c6fc4bcbf16aff965437781d53",
+      "liveSha256": "a70b062f744c15e1badbf9509a1e52d276b356c6fc4bcbf16aff965437781d53",
+      "bytes": 261580,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/hb.css.map",
+      "route": "/css/hb.css.map",
+      "httpStatus": 200,
+      "mime": "application/json",
+      "expectedSha256": "9c99469d0f57af76283c1f38e1e0295b6bf67e6e1dcf3ba3aa1fdd16616e0f4f",
+      "liveSha256": "9c99469d0f57af76283c1f38e1e0295b6bf67e6e1dcf3ba3aa1fdd16616e0f4f",
+      "bytes": 66482,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "css/katex.min.5d83b25788f60202e7d48c66963a28fc746a3ccb783b2b3e6b7880932d020d17.css",
+      "route": "/css/katex.min.5d83b25788f60202e7d48c66963a28fc746a3ccb783b2b3e6b7880932d020d17.css",
+      "httpStatus": 200,
+      "mime": "text/css",
+      "expectedSha256": "5d83b25788f60202e7d48c66963a28fc746a3ccb783b2b3e6b7880932d020d17",
+      "liveSha256": "5d83b25788f60202e7d48c66963a28fc746a3ccb783b2b3e6b7880932d020d17",
+      "bytes": 24740,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/cheat-sheet/ati-teas-7-cheat-sheet-full.pdf",
+      "route": "/exams/ati-teas-7/cheat-sheet/ati-teas-7-cheat-sheet-full.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "expectedSha256": "f30de07f9ed1fa6408bf22c2813f066a0b91609e66b8d9c12552d938d065f515",
+      "liveSha256": "f30de07f9ed1fa6408bf22c2813f066a0b91609e66b8d9c12552d938d065f515",
+      "bytes": 1664550,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/cheat-sheet/ati-teas-7-cheat-sheet.pdf",
+      "route": "/exams/ati-teas-7/cheat-sheet/ati-teas-7-cheat-sheet.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "expectedSha256": "04e4996543fe58bffc941e876331c3f527e6057a11d7df1a2d0812d4e26fbee9",
+      "liveSha256": "04e4996543fe58bffc941e876331c3f527e6057a11d7df1a2d0812d4e26fbee9",
+      "bytes": 1097822,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/cheat-sheet/figures/fig-blood-loop-4b8c9bde0906d1e4af5575234c70f63e56edb3b7f343f28145b4529e9152cb53.38e4cff919bf44eb7965f6a8df1a8c85.svg",
+      "route": "/exams/ati-teas-7/cheat-sheet/figures/fig-blood-loop-4b8c9bde0906d1e4af5575234c70f63e56edb3b7f343f28145b4529e9152cb53.38e4cff919bf44eb7965f6a8df1a8c85.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "4b8c9bde0906d1e4af5575234c70f63e56edb3b7f343f28145b4529e9152cb53",
+      "liveSha256": "4b8c9bde0906d1e4af5575234c70f63e56edb3b7f343f28145b4529e9152cb53",
+      "bytes": 4733,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/cheat-sheet/figures/fig-blood-loop-4b8c9bde0906d1e4af5575234c70f63e56edb3b7f343f28145b4529e9152cb53.svg",
+      "route": "/exams/ati-teas-7/cheat-sheet/figures/fig-blood-loop-4b8c9bde0906d1e4af5575234c70f63e56edb3b7f343f28145b4529e9152cb53.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "4b8c9bde0906d1e4af5575234c70f63e56edb3b7f343f28145b4529e9152cb53",
+      "liveSha256": "4b8c9bde0906d1e4af5575234c70f63e56edb3b7f343f28145b4529e9152cb53",
+      "bytes": 4733,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/cheat-sheet/figures/fig-blood-loop.puml",
+      "route": "/exams/ati-teas-7/cheat-sheet/figures/fig-blood-loop.puml",
+      "httpStatus": 200,
+      "mime": "text/plain",
+      "expectedSha256": "e239c9b6639b403203110d3380b6a0c573a21dcbe5aca5e6c28389b3656348c1",
+      "liveSha256": "e239c9b6639b403203110d3380b6a0c573a21dcbe5aca5e6c28389b3656348c1",
+      "bytes": 581,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/cheat-sheet/figures/fig-clause-join-0f7919928f6585d6900ae79f09af5c33cf46242b4d75e11ced8970e826410d3a.3001b2226016aa9733af288132b6e719.svg",
+      "route": "/exams/ati-teas-7/cheat-sheet/figures/fig-clause-join-0f7919928f6585d6900ae79f09af5c33cf46242b4d75e11ced8970e826410d3a.3001b2226016aa9733af288132b6e719.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "0f7919928f6585d6900ae79f09af5c33cf46242b4d75e11ced8970e826410d3a",
+      "liveSha256": "0f7919928f6585d6900ae79f09af5c33cf46242b4d75e11ced8970e826410d3a",
+      "bytes": 2621,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/cheat-sheet/figures/fig-clause-join-0f7919928f6585d6900ae79f09af5c33cf46242b4d75e11ced8970e826410d3a.svg",
+      "route": "/exams/ati-teas-7/cheat-sheet/figures/fig-clause-join-0f7919928f6585d6900ae79f09af5c33cf46242b4d75e11ced8970e826410d3a.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "0f7919928f6585d6900ae79f09af5c33cf46242b4d75e11ced8970e826410d3a",
+      "liveSha256": "0f7919928f6585d6900ae79f09af5c33cf46242b4d75e11ced8970e826410d3a",
+      "bytes": 2621,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/cheat-sheet/figures/fig-clause-join.puml",
+      "route": "/exams/ati-teas-7/cheat-sheet/figures/fig-clause-join.puml",
+      "httpStatus": 200,
+      "mime": "text/plain",
+      "expectedSha256": "4632dbbd1a33be245423896e91cc30183cd7b5da682d98d852d4963a374d0505",
+      "liveSha256": "4632dbbd1a33be245423896e91cc30183cd7b5da682d98d852d4963a374d0505",
+      "bytes": 587,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/cheat-sheet/figures/fig-composite-area-60a13676a4b47326a74f4e49924749b137dfee57904d30cf3cfec5daabe8cdb4.bd9c530a5cf21752d1c102d175941f97.svg",
+      "route": "/exams/ati-teas-7/cheat-sheet/figures/fig-composite-area-60a13676a4b47326a74f4e49924749b137dfee57904d30cf3cfec5daabe8cdb4.bd9c530a5cf21752d1c102d175941f97.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "60a13676a4b47326a74f4e49924749b137dfee57904d30cf3cfec5daabe8cdb4",
+      "liveSha256": "60a13676a4b47326a74f4e49924749b137dfee57904d30cf3cfec5daabe8cdb4",
+      "bytes": 1040,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/cheat-sheet/figures/fig-composite-area-60a13676a4b47326a74f4e49924749b137dfee57904d30cf3cfec5daabe8cdb4.svg",
+      "route": "/exams/ati-teas-7/cheat-sheet/figures/fig-composite-area-60a13676a4b47326a74f4e49924749b137dfee57904d30cf3cfec5daabe8cdb4.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "60a13676a4b47326a74f4e49924749b137dfee57904d30cf3cfec5daabe8cdb4",
+      "liveSha256": "60a13676a4b47326a74f4e49924749b137dfee57904d30cf3cfec5daabe8cdb4",
+      "bytes": 1040,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/cheat-sheet/figures/fig-reading-evidence-f2eae3ad687a7a2fcaada5b345210d6693ef7228f62be7750685a1ea480ff0bd.333bd89a6d1ac44922e77ebdababf97a.svg",
+      "route": "/exams/ati-teas-7/cheat-sheet/figures/fig-reading-evidence-f2eae3ad687a7a2fcaada5b345210d6693ef7228f62be7750685a1ea480ff0bd.333bd89a6d1ac44922e77ebdababf97a.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "f2eae3ad687a7a2fcaada5b345210d6693ef7228f62be7750685a1ea480ff0bd",
+      "liveSha256": "f2eae3ad687a7a2fcaada5b345210d6693ef7228f62be7750685a1ea480ff0bd",
+      "bytes": 2687,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/cheat-sheet/figures/fig-reading-evidence-f2eae3ad687a7a2fcaada5b345210d6693ef7228f62be7750685a1ea480ff0bd.svg",
+      "route": "/exams/ati-teas-7/cheat-sheet/figures/fig-reading-evidence-f2eae3ad687a7a2fcaada5b345210d6693ef7228f62be7750685a1ea480ff0bd.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "f2eae3ad687a7a2fcaada5b345210d6693ef7228f62be7750685a1ea480ff0bd",
+      "liveSha256": "f2eae3ad687a7a2fcaada5b345210d6693ef7228f62be7750685a1ea480ff0bd",
+      "bytes": 2687,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/cheat-sheet/figures/fig-reading-evidence.puml",
+      "route": "/exams/ati-teas-7/cheat-sheet/figures/fig-reading-evidence.puml",
+      "httpStatus": 200,
+      "mime": "text/plain",
+      "expectedSha256": "7381921136d71bd4f46f1a33ce1358c3859433d5c1656a6b1932b69682840814",
+      "liveSha256": "7381921136d71bd4f46f1a33ce1358c3859433d5c1656a6b1932b69682840814",
+      "bytes": 617,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/cheat-sheet/figures/fig-spring-data-cb11e2aa625765977c01115bdf12e2889a26099d4be1e87f8b3b5fa6cdc85d7e.c47d0645cf27e03f5ab3d6b791560c1e.svg",
+      "route": "/exams/ati-teas-7/cheat-sheet/figures/fig-spring-data-cb11e2aa625765977c01115bdf12e2889a26099d4be1e87f8b3b5fa6cdc85d7e.c47d0645cf27e03f5ab3d6b791560c1e.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "cb11e2aa625765977c01115bdf12e2889a26099d4be1e87f8b3b5fa6cdc85d7e",
+      "liveSha256": "cb11e2aa625765977c01115bdf12e2889a26099d4be1e87f8b3b5fa6cdc85d7e",
+      "bytes": 1374,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/cheat-sheet/figures/fig-spring-data-cb11e2aa625765977c01115bdf12e2889a26099d4be1e87f8b3b5fa6cdc85d7e.svg",
+      "route": "/exams/ati-teas-7/cheat-sheet/figures/fig-spring-data-cb11e2aa625765977c01115bdf12e2889a26099d4be1e87f8b3b5fa6cdc85d7e.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "cb11e2aa625765977c01115bdf12e2889a26099d4be1e87f8b3b5fa6cdc85d7e",
+      "liveSha256": "cb11e2aa625765977c01115bdf12e2889a26099d4be1e87f8b3b5fa6cdc85d7e",
+      "bytes": 1374,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-anatomy-physiology-4efaf1080800a78ab966a875a5521278f641b346daabd7167b69b34156a92e67.svg",
+      "route": "/exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-anatomy-physiology-4efaf1080800a78ab966a875a5521278f641b346daabd7167b69b34156a92e67.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "4efaf1080800a78ab966a875a5521278f641b346daabd7167b69b34156a92e67",
+      "liveSha256": "4efaf1080800a78ab966a875a5521278f641b346daabd7167b69b34156a92e67",
+      "bytes": 11945,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-biology-chemistry-reasoning-ef94951050bfc6ad1a4f05e9060be2e40a7067fbef2c31f4838e50a83214c170.svg",
+      "route": "/exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-biology-chemistry-reasoning-ef94951050bfc6ad1a4f05e9060be2e40a7067fbef2c31f4838e50a83214c170.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "ef94951050bfc6ad1a4f05e9060be2e40a7067fbef2c31f4838e50a83214c170",
+      "liveSha256": "ef94951050bfc6ad1a4f05e9060be2e40a7067fbef2c31f4838e50a83214c170",
+      "bytes": 12860,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-english-language-usage-dd86ae83cd491879cdaa7a31747a45432f1771df5ee0db8173aa166c94c9de5b.svg",
+      "route": "/exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-english-language-usage-dd86ae83cd491879cdaa7a31747a45432f1771df5ee0db8173aa166c94c9de5b.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "dd86ae83cd491879cdaa7a31747a45432f1771df5ee0db8173aa166c94c9de5b",
+      "liveSha256": "dd86ae83cd491879cdaa7a31747a45432f1771df5ee0db8173aa166c94c9de5b",
+      "bytes": 11790,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-exam-reading-72ba337425902bd652572573ca599a19a3c4ff8c0711f6f8b0fd33dc08443464.svg",
+      "route": "/exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-exam-reading-72ba337425902bd652572573ca599a19a3c4ff8c0711f6f8b0fd33dc08443464.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "72ba337425902bd652572573ca599a19a3c4ff8c0711f6f8b0fd33dc08443464",
+      "liveSha256": "72ba337425902bd652572573ca599a19a3c4ff8c0711f6f8b0fd33dc08443464",
+      "bytes": 10390,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-measurement-data-032aeb22c6b7e1b8b45fc340b754d48ad83d567199aa12353c77d0d83d6de908.svg",
+      "route": "/exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-measurement-data-032aeb22c6b7e1b8b45fc340b754d48ad83d567199aa12353c77d0d83d6de908.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "032aeb22c6b7e1b8b45fc340b754d48ad83d567199aa12353c77d0d83d6de908",
+      "liveSha256": "032aeb22c6b7e1b8b45fc340b754d48ad83d567199aa12353c77d0d83d6de908",
+      "bytes": 9729,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-numbers-algebra-c8bbe0727a534e8917142e9f578ae2a54b3cfb743dbab313e667221954417648.svg",
+      "route": "/exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-numbers-algebra-c8bbe0727a534e8917142e9f578ae2a54b3cfb743dbab313e667221954417648.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "c8bbe0727a534e8917142e9f578ae2a54b3cfb743dbab313e667221954417648",
+      "liveSha256": "c8bbe0727a534e8917142e9f578ae2a54b3cfb743dbab313e667221954417648",
+      "bytes": 10448,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/cheat-sheet/index.html",
+      "route": "/exams/ati-teas-7/cheat-sheet/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "c4f0ee4af6d45a856608a2fae227b336d4cd7ea051e654df7ecea059b8b5462b",
+      "liveSha256": "c4f0ee4af6d45a856608a2fae227b336d4cd7ea051e654df7ecea059b8b5462b",
+      "bytes": 139811,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/exam-blueprint/index.html",
+      "route": "/exams/ati-teas-7/exam-blueprint/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "47d0765984b44e3b1fba8615e84195efdb5b91ed09f412753719c26e295aefce",
+      "liveSha256": "47d0765984b44e3b1fba8615e84195efdb5b91ed09f412753719c26e295aefce",
+      "bytes": 8805,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/exam-experience/index.html",
+      "route": "/exams/ati-teas-7/exam-experience/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "1f8e16d2ca11fb669049b2545ee07d1dbdfab8ff0de292d005e32280fedd99f0",
+      "liveSha256": "1f8e16d2ca11fb669049b2545ee07d1dbdfab8ff0de292d005e32280fedd99f0",
+      "bytes": 8844,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/free-practice-exam/diagrams/question-diagram-f20762f5d7d99416ecac2ddd9187f1f1d5311e69a265a06b1cd535997eed4461.svg",
+      "route": "/exams/ati-teas-7/free-practice-exam/diagrams/question-diagram-f20762f5d7d99416ecac2ddd9187f1f1d5311e69a265a06b1cd535997eed4461.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "f20762f5d7d99416ecac2ddd9187f1f1d5311e69a265a06b1cd535997eed4461",
+      "liveSha256": "f20762f5d7d99416ecac2ddd9187f1f1d5311e69a265a06b1cd535997eed4461",
+      "bytes": 2070,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/free-practice-exam/diagrams/question-diagram-fcc628f18c01e1c9c23864104b490c0072cb56bc09ebd813e5fa1977a4cb7541.svg",
+      "route": "/exams/ati-teas-7/free-practice-exam/diagrams/question-diagram-fcc628f18c01e1c9c23864104b490c0072cb56bc09ebd813e5fa1977a4cb7541.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "fcc628f18c01e1c9c23864104b490c0072cb56bc09ebd813e5fa1977a4cb7541",
+      "liveSha256": "fcc628f18c01e1c9c23864104b490c0072cb56bc09ebd813e5fa1977a4cb7541",
+      "bytes": 5772,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/free-practice-exam/index.html",
+      "route": "/exams/ati-teas-7/free-practice-exam/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "a7abb3ac4bf1c4c04a336234a7c53347702e2fa2278e6e3615f8cc2b0ee1100f",
+      "liveSha256": "a7abb3ac4bf1c4c04a336234a7c53347702e2fa2278e6e3615f8cc2b0ee1100f",
+      "bytes": 44198,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/free-practice-exam/questions.json",
+      "route": "/exams/ati-teas-7/free-practice-exam/questions.json",
+      "httpStatus": 200,
+      "mime": "application/json",
+      "expectedSha256": "8489438916eead5e36aca7a59414daacb94a10421aa96dab30c80f09da15b085",
+      "liveSha256": "8489438916eead5e36aca7a59414daacb94a10421aa96dab30c80f09da15b085",
+      "bytes": 28661,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/index.html",
+      "route": "/exams/ati-teas-7/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "c8ba00fcd70e0550fb659f037f3ebc0903cc3a0535c5c2b9bbb22374184248a0",
+      "liveSha256": "c8ba00fcd70e0550fb659f037f3ebc0903cc3a0535c5c2b9bbb22374184248a0",
+      "bytes": 11816,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/official-resources/index.html",
+      "route": "/exams/ati-teas-7/official-resources/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "08fa5583ed32dc1b99f725e31209a7584abf5bccb81d39b9e66aae1e8e5630cf",
+      "liveSha256": "08fa5583ed32dc1b99f725e31209a7584abf5bccb81d39b9e66aae1e8e5630cf",
+      "bytes": 8262,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/scenario-guide/index.html",
+      "route": "/exams/ati-teas-7/scenario-guide/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "072e77b96b0bb7a40abd3a56e535a7fa3a651daf4403e58dd767cbb7c052dcd8",
+      "liveSha256": "072e77b96b0bb7a40abd3a56e535a7fa3a651daf4403e58dd767cbb7c052dcd8",
+      "bytes": 8378,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/ati-teas-7/study-plan/index.html",
+      "route": "/exams/ati-teas-7/study-plan/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "7b900eb68fe7a8ca5538e72904924b738f871f6c98f562943c7069e7c31bcbe9",
+      "liveSha256": "7b900eb68fe7a8ca5538e72904924b738f871f6c98f562943c7069e7c31bcbe9",
+      "bytes": 8604,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/cheat-sheet/figures/fig-activation-energy-858fdbed75d07ba36ad5ea2c42e92dd8fef1d33d2083fb0d7ca1a91d26e2da0f.fb00fffac3b11ccdecd0e55a520f249e.svg",
+      "route": "/exams/hesi-a2/cheat-sheet/figures/fig-activation-energy-858fdbed75d07ba36ad5ea2c42e92dd8fef1d33d2083fb0d7ca1a91d26e2da0f.fb00fffac3b11ccdecd0e55a520f249e.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "858fdbed75d07ba36ad5ea2c42e92dd8fef1d33d2083fb0d7ca1a91d26e2da0f",
+      "liveSha256": "858fdbed75d07ba36ad5ea2c42e92dd8fef1d33d2083fb0d7ca1a91d26e2da0f",
+      "bytes": 1547,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/cheat-sheet/figures/fig-activation-energy-858fdbed75d07ba36ad5ea2c42e92dd8fef1d33d2083fb0d7ca1a91d26e2da0f.svg",
+      "route": "/exams/hesi-a2/cheat-sheet/figures/fig-activation-energy-858fdbed75d07ba36ad5ea2c42e92dd8fef1d33d2083fb0d7ca1a91d26e2da0f.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "858fdbed75d07ba36ad5ea2c42e92dd8fef1d33d2083fb0d7ca1a91d26e2da0f",
+      "liveSha256": "858fdbed75d07ba36ad5ea2c42e92dd8fef1d33d2083fb0d7ca1a91d26e2da0f",
+      "bytes": 1547,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/cheat-sheet/figures/fig-circulation-d1bf422ecb61a8ce0e4a882e5352eea3f40cf2ed62f09f1ed01845e8caf1d93e.4d1929f5d2c29f14b8ebc55aeb59ef6c.svg",
+      "route": "/exams/hesi-a2/cheat-sheet/figures/fig-circulation-d1bf422ecb61a8ce0e4a882e5352eea3f40cf2ed62f09f1ed01845e8caf1d93e.4d1929f5d2c29f14b8ebc55aeb59ef6c.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "d1bf422ecb61a8ce0e4a882e5352eea3f40cf2ed62f09f1ed01845e8caf1d93e",
+      "liveSha256": "d1bf422ecb61a8ce0e4a882e5352eea3f40cf2ed62f09f1ed01845e8caf1d93e",
+      "bytes": 1974,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/cheat-sheet/figures/fig-circulation-d1bf422ecb61a8ce0e4a882e5352eea3f40cf2ed62f09f1ed01845e8caf1d93e.svg",
+      "route": "/exams/hesi-a2/cheat-sheet/figures/fig-circulation-d1bf422ecb61a8ce0e4a882e5352eea3f40cf2ed62f09f1ed01845e8caf1d93e.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "d1bf422ecb61a8ce0e4a882e5352eea3f40cf2ed62f09f1ed01845e8caf1d93e",
+      "liveSha256": "d1bf422ecb61a8ce0e4a882e5352eea3f40cf2ed62f09f1ed01845e8caf1d93e",
+      "bytes": 1974,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/cheat-sheet/figures/fig-nephron-directions-27491e32a8819faf946786767226c22a3e09e1fed4f5d2c3dc4fc2c8b2da7e3e.060f93dd30f7e644e3ec576d43d7cfd7.svg",
+      "route": "/exams/hesi-a2/cheat-sheet/figures/fig-nephron-directions-27491e32a8819faf946786767226c22a3e09e1fed4f5d2c3dc4fc2c8b2da7e3e.060f93dd30f7e644e3ec576d43d7cfd7.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "27491e32a8819faf946786767226c22a3e09e1fed4f5d2c3dc4fc2c8b2da7e3e",
+      "liveSha256": "27491e32a8819faf946786767226c22a3e09e1fed4f5d2c3dc4fc2c8b2da7e3e",
+      "bytes": 1415,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/cheat-sheet/figures/fig-nephron-directions-27491e32a8819faf946786767226c22a3e09e1fed4f5d2c3dc4fc2c8b2da7e3e.svg",
+      "route": "/exams/hesi-a2/cheat-sheet/figures/fig-nephron-directions-27491e32a8819faf946786767226c22a3e09e1fed4f5d2c3dc4fc2c8b2da7e3e.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "27491e32a8819faf946786767226c22a3e09e1fed4f5d2c3dc4fc2c8b2da7e3e",
+      "liveSha256": "27491e32a8819faf946786767226c22a3e09e1fed4f5d2c3dc4fc2c8b2da7e3e",
+      "bytes": 1415,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/cheat-sheet/figures/fig-photosynthesis-flow-cf3f1d31c22916a008469d19c49e6211f0e5d235554fd7bb9ffc363d6f64d96a.5e42ecfd556fccf096638fca2c6cc808.svg",
+      "route": "/exams/hesi-a2/cheat-sheet/figures/fig-photosynthesis-flow-cf3f1d31c22916a008469d19c49e6211f0e5d235554fd7bb9ffc363d6f64d96a.5e42ecfd556fccf096638fca2c6cc808.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "cf3f1d31c22916a008469d19c49e6211f0e5d235554fd7bb9ffc363d6f64d96a",
+      "liveSha256": "cf3f1d31c22916a008469d19c49e6211f0e5d235554fd7bb9ffc363d6f64d96a",
+      "bytes": 1864,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/cheat-sheet/figures/fig-photosynthesis-flow-cf3f1d31c22916a008469d19c49e6211f0e5d235554fd7bb9ffc363d6f64d96a.svg",
+      "route": "/exams/hesi-a2/cheat-sheet/figures/fig-photosynthesis-flow-cf3f1d31c22916a008469d19c49e6211f0e5d235554fd7bb9ffc363d6f64d96a.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "cf3f1d31c22916a008469d19c49e6211f0e5d235554fd7bb9ffc363d6f64d96a",
+      "liveSha256": "cf3f1d31c22916a008469d19c49e6211f0e5d235554fd7bb9ffc363d6f64d96a",
+      "bytes": 1864,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/cheat-sheet/figures/fig-reading-evidence-d8204ebb179f5a6d7ebafb5b47dac64b1d67047a4c927ef36027b097f3d1f4fc.aead830c5a3184541d4d7f89748f8c2b.svg",
+      "route": "/exams/hesi-a2/cheat-sheet/figures/fig-reading-evidence-d8204ebb179f5a6d7ebafb5b47dac64b1d67047a4c927ef36027b097f3d1f4fc.aead830c5a3184541d4d7f89748f8c2b.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "d8204ebb179f5a6d7ebafb5b47dac64b1d67047a4c927ef36027b097f3d1f4fc",
+      "liveSha256": "d8204ebb179f5a6d7ebafb5b47dac64b1d67047a4c927ef36027b097f3d1f4fc",
+      "bytes": 7327,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/cheat-sheet/figures/fig-reading-evidence-d8204ebb179f5a6d7ebafb5b47dac64b1d67047a4c927ef36027b097f3d1f4fc.svg",
+      "route": "/exams/hesi-a2/cheat-sheet/figures/fig-reading-evidence-d8204ebb179f5a6d7ebafb5b47dac64b1d67047a4c927ef36027b097f3d1f4fc.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "d8204ebb179f5a6d7ebafb5b47dac64b1d67047a4c927ef36027b097f3d1f4fc",
+      "liveSha256": "d8204ebb179f5a6d7ebafb5b47dac64b1d67047a4c927ef36027b097f3d1f4fc",
+      "bytes": 7327,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/cheat-sheet/figures/fig-reading-evidence.puml",
+      "route": "/exams/hesi-a2/cheat-sheet/figures/fig-reading-evidence.puml",
+      "httpStatus": 200,
+      "mime": "text/plain",
+      "expectedSha256": "2f5ff5b9cfb7165df932883cc42088fdbfe501b0ff1ed9bb88e61107926db1e6",
+      "liveSha256": "2f5ff5b9cfb7165df932883cc42088fdbfe501b0ff1ed9bb88e61107926db1e6",
+      "bytes": 400,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-anatomy-a7bb8d221c1802d698b176a9896b77f157cb32b5866f15878e9474903afcf7cb.svg",
+      "route": "/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-anatomy-a7bb8d221c1802d698b176a9896b77f157cb32b5866f15878e9474903afcf7cb.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "a7bb8d221c1802d698b176a9896b77f157cb32b5866f15878e9474903afcf7cb",
+      "liveSha256": "a7bb8d221c1802d698b176a9896b77f157cb32b5866f15878e9474903afcf7cb",
+      "bytes": 12841,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-biology-97d8699f1b776401982414e3ec7413ded6791ded9f67153fdae73cb06369bcac.svg",
+      "route": "/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-biology-97d8699f1b776401982414e3ec7413ded6791ded9f67153fdae73cb06369bcac.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "97d8699f1b776401982414e3ec7413ded6791ded9f67153fdae73cb06369bcac",
+      "liveSha256": "97d8699f1b776401982414e3ec7413ded6791ded9f67153fdae73cb06369bcac",
+      "bytes": 10512,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-chemistry-0443cd51d4801362f8f689d3bce2cf1c1bc4076c116e93dc75905067b881ab19.svg",
+      "route": "/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-chemistry-0443cd51d4801362f8f689d3bce2cf1c1bc4076c116e93dc75905067b881ab19.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "0443cd51d4801362f8f689d3bce2cf1c1bc4076c116e93dc75905067b881ab19",
+      "liveSha256": "0443cd51d4801362f8f689d3bce2cf1c1bc4076c116e93dc75905067b881ab19",
+      "bytes": 11326,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-grammar-acfeb519b2e6514781d6aaf2632bedf14b3f0a117270b732f106a6cbdc924f85.svg",
+      "route": "/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-grammar-acfeb519b2e6514781d6aaf2632bedf14b3f0a117270b732f106a6cbdc924f85.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "acfeb519b2e6514781d6aaf2632bedf14b3f0a117270b732f106a6cbdc924f85",
+      "liveSha256": "acfeb519b2e6514781d6aaf2632bedf14b3f0a117270b732f106a6cbdc924f85",
+      "bytes": 11013,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-math-4834c437ef9fc5b1bccb26197232ce9fefd0d6b846af00b0d88751f6be00c1c8.svg",
+      "route": "/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-math-4834c437ef9fc5b1bccb26197232ce9fefd0d6b846af00b0d88751f6be00c1c8.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "4834c437ef9fc5b1bccb26197232ce9fefd0d6b846af00b0d88751f6be00c1c8",
+      "liveSha256": "4834c437ef9fc5b1bccb26197232ce9fefd0d6b846af00b0d88751f6be00c1c8",
+      "bytes": 8699,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-reading-vocab-78790916c5a87340afcefc289855c02f359d10e8c301c10b9747bb68f25eb510.svg",
+      "route": "/exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-reading-vocab-78790916c5a87340afcefc289855c02f359d10e8c301c10b9747bb68f25eb510.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "78790916c5a87340afcefc289855c02f359d10e8c301c10b9747bb68f25eb510",
+      "liveSha256": "78790916c5a87340afcefc289855c02f359d10e8c301c10b9747bb68f25eb510",
+      "bytes": 11315,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/cheat-sheet/hesi-a2-cheat-sheet-full.pdf",
+      "route": "/exams/hesi-a2/cheat-sheet/hesi-a2-cheat-sheet-full.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "expectedSha256": "213681a4f08cfe4a499e3600c53d1791aff06d8b0f232cab036b42d31e14b150",
+      "liveSha256": "213681a4f08cfe4a499e3600c53d1791aff06d8b0f232cab036b42d31e14b150",
+      "bytes": 1667663,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/cheat-sheet/hesi-a2-cheat-sheet.pdf",
+      "route": "/exams/hesi-a2/cheat-sheet/hesi-a2-cheat-sheet.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "expectedSha256": "85e51bc059a45d00cf31219482b05454919535d42b5815e7c7944126111a935b",
+      "liveSha256": "85e51bc059a45d00cf31219482b05454919535d42b5815e7c7944126111a935b",
+      "bytes": 1405691,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/cheat-sheet/index.html",
+      "route": "/exams/hesi-a2/cheat-sheet/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "26e3c00af5712b44a615319d3994ab25c03b37ed33f2f7132a2d80e59515bddf",
+      "liveSha256": "26e3c00af5712b44a615319d3994ab25c03b37ed33f2f7132a2d80e59515bddf",
+      "bytes": 135223,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/exam-blueprint/index.html",
+      "route": "/exams/hesi-a2/exam-blueprint/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "800036b78556742ed7e862e377995155bae0cac254dc07167569f0f4b93d64cf",
+      "liveSha256": "800036b78556742ed7e862e377995155bae0cac254dc07167569f0f4b93d64cf",
+      "bytes": 9836,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/exam-experience/index.html",
+      "route": "/exams/hesi-a2/exam-experience/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "566a02220ab71d8979405c9823dceebbd642f888fd8f3e23422f408f586d5b67",
+      "liveSha256": "566a02220ab71d8979405c9823dceebbd642f888fd8f3e23422f408f586d5b67",
+      "bytes": 9352,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/free-practice-exam/diagrams/question-diagram-926f1ff15f3b55620fe6b2008c2cca2692cdad680aa435f58c623460e48be419.svg",
+      "route": "/exams/hesi-a2/free-practice-exam/diagrams/question-diagram-926f1ff15f3b55620fe6b2008c2cca2692cdad680aa435f58c623460e48be419.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "926f1ff15f3b55620fe6b2008c2cca2692cdad680aa435f58c623460e48be419",
+      "liveSha256": "926f1ff15f3b55620fe6b2008c2cca2692cdad680aa435f58c623460e48be419",
+      "bytes": 2354,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/free-practice-exam/index.html",
+      "route": "/exams/hesi-a2/free-practice-exam/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "dfa7bf5025d76b02e8e7164ce48b035fc2ad92bff793ef5886b6040fef8ba4a0",
+      "liveSha256": "dfa7bf5025d76b02e8e7164ce48b035fc2ad92bff793ef5886b6040fef8ba4a0",
+      "bytes": 33650,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/free-practice-exam/questions.json",
+      "route": "/exams/hesi-a2/free-practice-exam/questions.json",
+      "httpStatus": 200,
+      "mime": "application/json",
+      "expectedSha256": "eb69ee521ba728dc9d0dbece9cb40208f577db4a0a3edff0a19e9e4ff6ebad0b",
+      "liveSha256": "eb69ee521ba728dc9d0dbece9cb40208f577db4a0a3edff0a19e9e4ff6ebad0b",
+      "bytes": 26269,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/index.html",
+      "route": "/exams/hesi-a2/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "dd5803361ad8d690ac217f888b4284461975fa8f9e1d33cecc93a0d6132d7472",
+      "liveSha256": "dd5803361ad8d690ac217f888b4284461975fa8f9e1d33cecc93a0d6132d7472",
+      "bytes": 12009,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/official-resources/index.html",
+      "route": "/exams/hesi-a2/official-resources/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "c04d44b7d8e27d1e0cc42cdf11d0ecc5002d9a481d3338dcf830d69c56e54575",
+      "liveSha256": "c04d44b7d8e27d1e0cc42cdf11d0ecc5002d9a481d3338dcf830d69c56e54575",
+      "bytes": 9656,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/scenario-guide/index.html",
+      "route": "/exams/hesi-a2/scenario-guide/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "a152a6bd9d43cc42b9000ccd747757f8e95396f1bf1de68c2859db80f1bf8979",
+      "liveSha256": "a152a6bd9d43cc42b9000ccd747757f8e95396f1bf1de68c2859db80f1bf8979",
+      "bytes": 10105,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/hesi-a2/study-plan/index.html",
+      "route": "/exams/hesi-a2/study-plan/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "1584d25075d4cf3cee650eed58cf076f6d0b2d32bc30df9d47c8a347f1502d18",
+      "liveSha256": "1584d25075d4cf3cee650eed58cf076f6d0b2d32bc30df9d47c8a347f1502d18",
+      "bytes": 10379,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/index.html",
+      "route": "/exams/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "7703eb7f314d44f1a97f6b7ff2847d45529970c426bd49acfde5349f25333160",
+      "liveSha256": "7703eb7f314d44f1a97f6b7ff2847d45529970c426bd49acfde5349f25333160",
+      "bytes": 9559,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-3e6a92674e857dceacb9e5b3542195f81198d9bf64f1c2c2327241433fbf19df.svg",
+      "route": "/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-3e6a92674e857dceacb9e5b3542195f81198d9bf64f1c2c2327241433fbf19df.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "3e6a92674e857dceacb9e5b3542195f81198d9bf64f1c2c2327241433fbf19df",
+      "liveSha256": "3e6a92674e857dceacb9e5b3542195f81198d9bf64f1c2c2327241433fbf19df",
+      "bytes": 3392,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-466f4bf549d9df5be92a980e8a75a4b12265685ebb5b1f984c07ec084d90ae90.svg",
+      "route": "/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-466f4bf549d9df5be92a980e8a75a4b12265685ebb5b1f984c07ec084d90ae90.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "466f4bf549d9df5be92a980e8a75a4b12265685ebb5b1f984c07ec084d90ae90",
+      "liveSha256": "466f4bf549d9df5be92a980e8a75a4b12265685ebb5b1f984c07ec084d90ae90",
+      "bytes": 1565,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-4a9c459497ea59912058f049b282fc8c03fcefa322a141ab97ad4e59060bad45.svg",
+      "route": "/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-4a9c459497ea59912058f049b282fc8c03fcefa322a141ab97ad4e59060bad45.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "4a9c459497ea59912058f049b282fc8c03fcefa322a141ab97ad4e59060bad45",
+      "liveSha256": "4a9c459497ea59912058f049b282fc8c03fcefa322a141ab97ad4e59060bad45",
+      "bytes": 2951,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-9dd6e2a9eb8e5b5e0b4f8ba3fef630c470d5a7bf65de2cd097e292832e1f8fb8.svg",
+      "route": "/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-9dd6e2a9eb8e5b5e0b4f8ba3fef630c470d5a7bf65de2cd097e292832e1f8fb8.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "9dd6e2a9eb8e5b5e0b4f8ba3fef630c470d5a7bf65de2cd097e292832e1f8fb8",
+      "liveSha256": "9dd6e2a9eb8e5b5e0b4f8ba3fef630c470d5a7bf65de2cd097e292832e1f8fb8",
+      "bytes": 2222,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-db353d608737f42cca79ef0c46a20e092fb69132827975630f6a38d0b8e07821.svg",
+      "route": "/exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-db353d608737f42cca79ef0c46a20e092fb69132827975630f6a38d0b8e07821.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "db353d608737f42cca79ef0c46a20e092fb69132827975630f6a38d0b8e07821",
+      "liveSha256": "db353d608737f42cca79ef0c46a20e092fb69132827975630f6a38d0b8e07821",
+      "bytes": 2219,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/kaplan-knat/cheat-sheet/figures/sheet-knat-digestion-defense-senses.svg",
+      "route": "/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-digestion-defense-senses.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "56971031c25c21c73d99d7b5b7a159544e0e28a78c78a072ffd42eb84f94b21b",
+      "liveSha256": "56971031c25c21c73d99d7b5b7a159544e0e28a78c78a072ffd42eb84f94b21b",
+      "bytes": 11298,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/kaplan-knat/cheat-sheet/figures/sheet-knat-heart-lungs-blood.svg",
+      "route": "/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-heart-lungs-blood.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "e6096262ed11b0f26d81f530a26e976a145349eca930fb3e8fd8f6ab390b8511",
+      "liveSha256": "e6096262ed11b0f26d81f530a26e976a145349eca930fb3e8fd8f6ab390b8511",
+      "bytes": 10477,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/kaplan-knat/cheat-sheet/figures/sheet-knat-mathematics.svg",
+      "route": "/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-mathematics.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "81209e68cba1beaa2e27c8f1c5bcc2d282aa1a2f03f4eba31350a2d2ae83c22b",
+      "liveSha256": "81209e68cba1beaa2e27c8f1c5bcc2d282aa1a2f03f4eba31350a2d2ae83c22b",
+      "bytes": 10742,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/kaplan-knat/cheat-sheet/figures/sheet-knat-reading.svg",
+      "route": "/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-reading.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "50964a4884726894bc93e8ad66763c6a1d8dc149748acf58d96e87a8000913ef",
+      "liveSha256": "50964a4884726894bc93e8ad66763c6a1d8dc149748acf58d96e87a8000913ef",
+      "bytes": 10013,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/kaplan-knat/cheat-sheet/figures/sheet-knat-renal-feedback.svg",
+      "route": "/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-renal-feedback.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "154308bbeae76d1e7841752744a670d8273a132f57aead3d6dfdb118f40e2a17",
+      "liveSha256": "154308bbeae76d1e7841752744a670d8273a132f57aead3d6dfdb118f40e2a17",
+      "bytes": 10782,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/kaplan-knat/cheat-sheet/figures/sheet-knat-writing.svg",
+      "route": "/exams/kaplan-knat/cheat-sheet/figures/sheet-knat-writing.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "1d145925f3ef0245124fb457d7573fa6c410ea19dcf732febe89838c4f22dc10",
+      "liveSha256": "1d145925f3ef0245124fb457d7573fa6c410ea19dcf732febe89838c4f22dc10",
+      "bytes": 10235,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/kaplan-knat/cheat-sheet/index.html",
+      "route": "/exams/kaplan-knat/cheat-sheet/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "ed0482aa49f8a14ca662620d83686b3a8a0839bbdfde5f8c2fc65d0209eefb83",
+      "liveSha256": "ed0482aa49f8a14ca662620d83686b3a8a0839bbdfde5f8c2fc65d0209eefb83",
+      "bytes": 131813,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet-full.pdf",
+      "route": "/exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet-full.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "expectedSha256": "3827105a2b5169689c794707dd3f339ab9839714b858348700ca73c41fc0957a",
+      "liveSha256": "3827105a2b5169689c794707dd3f339ab9839714b858348700ca73c41fc0957a",
+      "bytes": 1271281,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet.pdf",
+      "route": "/exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "expectedSha256": "6ebdf2a09be7ad211f939306e8d17ec1c08627214dcc1b50ee03bf23d2cf41e7",
+      "liveSha256": "6ebdf2a09be7ad211f939306e8d17ec1c08627214dcc1b50ee03bf23d2cf41e7",
+      "bytes": 1129334,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/kaplan-knat/exam-blueprint/index.html",
+      "route": "/exams/kaplan-knat/exam-blueprint/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "dc9437f8870beffdfdcf3d7019673b5cc8d4fe789d588f4a167069117c8a4738",
+      "liveSha256": "dc9437f8870beffdfdcf3d7019673b5cc8d4fe789d588f4a167069117c8a4738",
+      "bytes": 13430,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/kaplan-knat/exam-experience/index.html",
+      "route": "/exams/kaplan-knat/exam-experience/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "045dba27b1a59c56ba2ab280645ce6a735c86b7562933735e9c4628d9ef92ca8",
+      "liveSha256": "045dba27b1a59c56ba2ab280645ce6a735c86b7562933735e9c4628d9ef92ca8",
+      "bytes": 11851,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/kaplan-knat/free-practice-exam/diagrams/question-diagram-6ccc2c2cdbc23383adaedb990344a4849ee84475c14f350af5d645ed554ad4fb.svg",
+      "route": "/exams/kaplan-knat/free-practice-exam/diagrams/question-diagram-6ccc2c2cdbc23383adaedb990344a4849ee84475c14f350af5d645ed554ad4fb.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "6ccc2c2cdbc23383adaedb990344a4849ee84475c14f350af5d645ed554ad4fb",
+      "liveSha256": "6ccc2c2cdbc23383adaedb990344a4849ee84475c14f350af5d645ed554ad4fb",
+      "bytes": 2349,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/kaplan-knat/free-practice-exam/diagrams/question-diagram-87fd35074e6ad08c7fa206c9a05b4c7d063e2d607f7ddddda6ce96d7421749c8.svg",
+      "route": "/exams/kaplan-knat/free-practice-exam/diagrams/question-diagram-87fd35074e6ad08c7fa206c9a05b4c7d063e2d607f7ddddda6ce96d7421749c8.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "87fd35074e6ad08c7fa206c9a05b4c7d063e2d607f7ddddda6ce96d7421749c8",
+      "liveSha256": "87fd35074e6ad08c7fa206c9a05b4c7d063e2d607f7ddddda6ce96d7421749c8",
+      "bytes": 704,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/kaplan-knat/free-practice-exam/index.html",
+      "route": "/exams/kaplan-knat/free-practice-exam/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "12f3750a81396e5b3f05b4adfbb1c40ce3e56cf2530a7e795c04be8fef604433",
+      "liveSha256": "12f3750a81396e5b3f05b4adfbb1c40ce3e56cf2530a7e795c04be8fef604433",
+      "bytes": 36216,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/kaplan-knat/free-practice-exam/questions.json",
+      "route": "/exams/kaplan-knat/free-practice-exam/questions.json",
+      "httpStatus": 200,
+      "mime": "application/json",
+      "expectedSha256": "cc45c697bcaa47b3a35dad38dabf15cbd3f01311f54788fcdbdcca54b91eb8f9",
+      "liveSha256": "cc45c697bcaa47b3a35dad38dabf15cbd3f01311f54788fcdbdcca54b91eb8f9",
+      "bytes": 28914,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/kaplan-knat/index.html",
+      "route": "/exams/kaplan-knat/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "a3602a018afc34b0dfab1d6c0876a0e29c8839eaa7bfe6581a73dfc7f51de3db",
+      "liveSha256": "a3602a018afc34b0dfab1d6c0876a0e29c8839eaa7bfe6581a73dfc7f51de3db",
+      "bytes": 14730,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/kaplan-knat/official-resources/index.html",
+      "route": "/exams/kaplan-knat/official-resources/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "40e3a7606d078822b067f36b7d8919f6658519e4d2775538b9da9f9989cbb820",
+      "liveSha256": "40e3a7606d078822b067f36b7d8919f6658519e4d2775538b9da9f9989cbb820",
+      "bytes": 12720,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/kaplan-knat/study-plan/index.html",
+      "route": "/exams/kaplan-knat/study-plan/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "3ffa4565993ab57637e812dbbb044006b8404018273ad5e5fec4b2f5e424507b",
+      "liveSha256": "3ffa4565993ab57637e812dbbb044006b8404018273ad5e5fec4b2f5e424507b",
+      "bytes": 14566,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/cheat-sheet/figures/fig-blood-circuit-bc01a70acc0f0f25ff2c7ad4bbab7cc99051be688315dedcbb4ee24ed8e9f295.ac81616d1f528fbcbfaeaaec5617be9e.svg",
+      "route": "/exams/nln-nex/cheat-sheet/figures/fig-blood-circuit-bc01a70acc0f0f25ff2c7ad4bbab7cc99051be688315dedcbb4ee24ed8e9f295.ac81616d1f528fbcbfaeaaec5617be9e.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "bc01a70acc0f0f25ff2c7ad4bbab7cc99051be688315dedcbb4ee24ed8e9f295",
+      "liveSha256": "bc01a70acc0f0f25ff2c7ad4bbab7cc99051be688315dedcbb4ee24ed8e9f295",
+      "bytes": 1848,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/cheat-sheet/figures/fig-blood-circuit-bc01a70acc0f0f25ff2c7ad4bbab7cc99051be688315dedcbb4ee24ed8e9f295.svg",
+      "route": "/exams/nln-nex/cheat-sheet/figures/fig-blood-circuit-bc01a70acc0f0f25ff2c7ad4bbab7cc99051be688315dedcbb4ee24ed8e9f295.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "bc01a70acc0f0f25ff2c7ad4bbab7cc99051be688315dedcbb4ee24ed8e9f295",
+      "liveSha256": "bc01a70acc0f0f25ff2c7ad4bbab7cc99051be688315dedcbb4ee24ed8e9f295",
+      "bytes": 1848,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/cheat-sheet/figures/fig-osmosis-direction-590473a39bbb61dd3718d4e1e9e8dd8d2274cf544af4a51d393fd75b054dddb0.090df7d18ecba2af90d15f5b6fa9cbfd.svg",
+      "route": "/exams/nln-nex/cheat-sheet/figures/fig-osmosis-direction-590473a39bbb61dd3718d4e1e9e8dd8d2274cf544af4a51d393fd75b054dddb0.090df7d18ecba2af90d15f5b6fa9cbfd.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "590473a39bbb61dd3718d4e1e9e8dd8d2274cf544af4a51d393fd75b054dddb0",
+      "liveSha256": "590473a39bbb61dd3718d4e1e9e8dd8d2274cf544af4a51d393fd75b054dddb0",
+      "bytes": 1670,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/cheat-sheet/figures/fig-osmosis-direction-590473a39bbb61dd3718d4e1e9e8dd8d2274cf544af4a51d393fd75b054dddb0.svg",
+      "route": "/exams/nln-nex/cheat-sheet/figures/fig-osmosis-direction-590473a39bbb61dd3718d4e1e9e8dd8d2274cf544af4a51d393fd75b054dddb0.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "590473a39bbb61dd3718d4e1e9e8dd8d2274cf544af4a51d393fd75b054dddb0",
+      "liveSha256": "590473a39bbb61dd3718d4e1e9e8dd8d2274cf544af4a51d393fd75b054dddb0",
+      "bytes": 1670,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/cheat-sheet/figures/fig-prevention-purpose-d0080eb39d72aeb681a9ed0da60fa706ae88957857598f5dab6e35b1a8ea2c0f.9a294f29dc1b398323efc071a51fec00.svg",
+      "route": "/exams/nln-nex/cheat-sheet/figures/fig-prevention-purpose-d0080eb39d72aeb681a9ed0da60fa706ae88957857598f5dab6e35b1a8ea2c0f.9a294f29dc1b398323efc071a51fec00.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "d0080eb39d72aeb681a9ed0da60fa706ae88957857598f5dab6e35b1a8ea2c0f",
+      "liveSha256": "d0080eb39d72aeb681a9ed0da60fa706ae88957857598f5dab6e35b1a8ea2c0f",
+      "bytes": 3020,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/cheat-sheet/figures/fig-prevention-purpose-d0080eb39d72aeb681a9ed0da60fa706ae88957857598f5dab6e35b1a8ea2c0f.svg",
+      "route": "/exams/nln-nex/cheat-sheet/figures/fig-prevention-purpose-d0080eb39d72aeb681a9ed0da60fa706ae88957857598f5dab6e35b1a8ea2c0f.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "d0080eb39d72aeb681a9ed0da60fa706ae88957857598f5dab6e35b1a8ea2c0f",
+      "liveSha256": "d0080eb39d72aeb681a9ed0da60fa706ae88957857598f5dab6e35b1a8ea2c0f",
+      "bytes": 3020,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/cheat-sheet/figures/fig-reading-evidence-1ae7ebe4f03b302d2ca61afda4fbb6b097bb2d1bcfd74413672e1c1bfaf1d3c9.caa7217a9c15a368ce27ff0c2d3360c9.svg",
+      "route": "/exams/nln-nex/cheat-sheet/figures/fig-reading-evidence-1ae7ebe4f03b302d2ca61afda4fbb6b097bb2d1bcfd74413672e1c1bfaf1d3c9.caa7217a9c15a368ce27ff0c2d3360c9.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "1ae7ebe4f03b302d2ca61afda4fbb6b097bb2d1bcfd74413672e1c1bfaf1d3c9",
+      "liveSha256": "1ae7ebe4f03b302d2ca61afda4fbb6b097bb2d1bcfd74413672e1c1bfaf1d3c9",
+      "bytes": 3646,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/cheat-sheet/figures/fig-reading-evidence-1ae7ebe4f03b302d2ca61afda4fbb6b097bb2d1bcfd74413672e1c1bfaf1d3c9.svg",
+      "route": "/exams/nln-nex/cheat-sheet/figures/fig-reading-evidence-1ae7ebe4f03b302d2ca61afda4fbb6b097bb2d1bcfd74413672e1c1bfaf1d3c9.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "1ae7ebe4f03b302d2ca61afda4fbb6b097bb2d1bcfd74413672e1c1bfaf1d3c9",
+      "liveSha256": "1ae7ebe4f03b302d2ca61afda4fbb6b097bb2d1bcfd74413672e1c1bfaf1d3c9",
+      "bytes": 3646,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/cheat-sheet/figures/fig-unit-cancellation-58456c4149e863775fbcc4394a79e105d58c582bc99df53d0ff95900d548584f.fccef6e14dcd6f6b87e12118be7c93d2.svg",
+      "route": "/exams/nln-nex/cheat-sheet/figures/fig-unit-cancellation-58456c4149e863775fbcc4394a79e105d58c582bc99df53d0ff95900d548584f.fccef6e14dcd6f6b87e12118be7c93d2.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "58456c4149e863775fbcc4394a79e105d58c582bc99df53d0ff95900d548584f",
+      "liveSha256": "58456c4149e863775fbcc4394a79e105d58c582bc99df53d0ff95900d548584f",
+      "bytes": 1410,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/cheat-sheet/figures/fig-unit-cancellation-58456c4149e863775fbcc4394a79e105d58c582bc99df53d0ff95900d548584f.svg",
+      "route": "/exams/nln-nex/cheat-sheet/figures/fig-unit-cancellation-58456c4149e863775fbcc4394a79e105d58c582bc99df53d0ff95900d548584f.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "58456c4149e863775fbcc4394a79e105d58c582bc99df53d0ff95900d548584f",
+      "liveSha256": "58456c4149e863775fbcc4394a79e105d58c582bc99df53d0ff95900d548584f",
+      "bytes": 1410,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/cheat-sheet/figures/sheet-nex-anatomy-physiology-91738208b3387048cfd3bccddf5d29bb0d7a788d06ed05fce175899bce853506.svg",
+      "route": "/exams/nln-nex/cheat-sheet/figures/sheet-nex-anatomy-physiology-91738208b3387048cfd3bccddf5d29bb0d7a788d06ed05fce175899bce853506.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "91738208b3387048cfd3bccddf5d29bb0d7a788d06ed05fce175899bce853506",
+      "liveSha256": "91738208b3387048cfd3bccddf5d29bb0d7a788d06ed05fce175899bce853506",
+      "bytes": 10535,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/cheat-sheet/figures/sheet-nex-biology-e8ad326de2ff8dafa27170e5285e5bcdc254cf02c5fa0d719d3b1453c2a47144.svg",
+      "route": "/exams/nln-nex/cheat-sheet/figures/sheet-nex-biology-e8ad326de2ff8dafa27170e5285e5bcdc254cf02c5fa0d719d3b1453c2a47144.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "e8ad326de2ff8dafa27170e5285e5bcdc254cf02c5fa0d719d3b1453c2a47144",
+      "liveSha256": "e8ad326de2ff8dafa27170e5285e5bcdc254cf02c5fa0d719d3b1453c2a47144",
+      "bytes": 10511,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/cheat-sheet/figures/sheet-nex-chemistry-health-bbffc79ef315cfed3538515cacf05a4013c2bb3d0d732e5350fcc3188fcec8f9.svg",
+      "route": "/exams/nln-nex/cheat-sheet/figures/sheet-nex-chemistry-health-bbffc79ef315cfed3538515cacf05a4013c2bb3d0d732e5350fcc3188fcec8f9.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "bbffc79ef315cfed3538515cacf05a4013c2bb3d0d732e5350fcc3188fcec8f9",
+      "liveSha256": "bbffc79ef315cfed3538515cacf05a4013c2bb3d0d732e5350fcc3188fcec8f9",
+      "bytes": 9394,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/cheat-sheet/figures/sheet-nex-exam-map-adc20b8b728de105c42fa3ccef2b29664181918361ac5ad6c67946f81d9cfa98.svg",
+      "route": "/exams/nln-nex/cheat-sheet/figures/sheet-nex-exam-map-adc20b8b728de105c42fa3ccef2b29664181918361ac5ad6c67946f81d9cfa98.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "adc20b8b728de105c42fa3ccef2b29664181918361ac5ad6c67946f81d9cfa98",
+      "liveSha256": "adc20b8b728de105c42fa3ccef2b29664181918361ac5ad6c67946f81d9cfa98",
+      "bytes": 9576,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/cheat-sheet/figures/sheet-nex-math-0bb0e25625727c596afda64e45cfbcc963135110b04c4604dcffe5132d085d44.svg",
+      "route": "/exams/nln-nex/cheat-sheet/figures/sheet-nex-math-0bb0e25625727c596afda64e45cfbcc963135110b04c4604dcffe5132d085d44.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "0bb0e25625727c596afda64e45cfbcc963135110b04c4604dcffe5132d085d44",
+      "liveSha256": "0bb0e25625727c596afda64e45cfbcc963135110b04c4604dcffe5132d085d44",
+      "bytes": 9805,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/cheat-sheet/figures/sheet-nex-verbal-3a4322ed62d5bfa9ed3988149b4dbb15cc847bc55703cfa48b912a3f3335b864.svg",
+      "route": "/exams/nln-nex/cheat-sheet/figures/sheet-nex-verbal-3a4322ed62d5bfa9ed3988149b4dbb15cc847bc55703cfa48b912a3f3335b864.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "3a4322ed62d5bfa9ed3988149b4dbb15cc847bc55703cfa48b912a3f3335b864",
+      "liveSha256": "3a4322ed62d5bfa9ed3988149b4dbb15cc847bc55703cfa48b912a3f3335b864",
+      "bytes": 8837,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/cheat-sheet/index.html",
+      "route": "/exams/nln-nex/cheat-sheet/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "a61955e69cceb31d9365791095bc87ea2e3dbe3b1e40b6a1d28027e694c24c9c",
+      "liveSha256": "a61955e69cceb31d9365791095bc87ea2e3dbe3b1e40b6a1d28027e694c24c9c",
+      "bytes": 138883,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/cheat-sheet/nln-nex-cheat-sheet-full.pdf",
+      "route": "/exams/nln-nex/cheat-sheet/nln-nex-cheat-sheet-full.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "expectedSha256": "e07a2846a035b8fd7b63a8eb3895e9f58256f71ca2faca980446960dcb60bf4c",
+      "liveSha256": "e07a2846a035b8fd7b63a8eb3895e9f58256f71ca2faca980446960dcb60bf4c",
+      "bytes": 1521158,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/cheat-sheet/nln-nex-cheat-sheet.pdf",
+      "route": "/exams/nln-nex/cheat-sheet/nln-nex-cheat-sheet.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "expectedSha256": "9715d2504ebd8586eec456036475a1a5c0799afa017fd0c3f8bf6d5ac0a4687f",
+      "liveSha256": "9715d2504ebd8586eec456036475a1a5c0799afa017fd0c3f8bf6d5ac0a4687f",
+      "bytes": 1117833,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/exam-blueprint/index.html",
+      "route": "/exams/nln-nex/exam-blueprint/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "adc371940c65745734e67a9897c8454de9297cec5472a0e2c5198a61757dde57",
+      "liveSha256": "adc371940c65745734e67a9897c8454de9297cec5472a0e2c5198a61757dde57",
+      "bytes": 13746,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/exam-experience/index.html",
+      "route": "/exams/nln-nex/exam-experience/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "1d60c6e60c625ed19ded8629c99552d0e3116dcab2dccf7dc3591ffcb15a9186",
+      "liveSha256": "1d60c6e60c625ed19ded8629c99552d0e3116dcab2dccf7dc3591ffcb15a9186",
+      "bytes": 12644,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/free-practice-exam/diagrams/question-diagram-14b7607b8505949678d7f13dd3035aebcf3579b8cda13b1740b94abbf602805a.svg",
+      "route": "/exams/nln-nex/free-practice-exam/diagrams/question-diagram-14b7607b8505949678d7f13dd3035aebcf3579b8cda13b1740b94abbf602805a.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "14b7607b8505949678d7f13dd3035aebcf3579b8cda13b1740b94abbf602805a",
+      "liveSha256": "14b7607b8505949678d7f13dd3035aebcf3579b8cda13b1740b94abbf602805a",
+      "bytes": 17481,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/free-practice-exam/diagrams/question-diagram-d8d365d728b029ce86be604a63692786c904fd98067f084d986c4dcb31e28d9b.svg",
+      "route": "/exams/nln-nex/free-practice-exam/diagrams/question-diagram-d8d365d728b029ce86be604a63692786c904fd98067f084d986c4dcb31e28d9b.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "d8d365d728b029ce86be604a63692786c904fd98067f084d986c4dcb31e28d9b",
+      "liveSha256": "d8d365d728b029ce86be604a63692786c904fd98067f084d986c4dcb31e28d9b",
+      "bytes": 11364,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/free-practice-exam/index.html",
+      "route": "/exams/nln-nex/free-practice-exam/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "1089e90766d36cece5c8e838a65842111546d01a446767f8b8ced0a16e720b7d",
+      "liveSha256": "1089e90766d36cece5c8e838a65842111546d01a446767f8b8ced0a16e720b7d",
+      "bytes": 62669,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/free-practice-exam/questions.json",
+      "route": "/exams/nln-nex/free-practice-exam/questions.json",
+      "httpStatus": 200,
+      "mime": "application/json",
+      "expectedSha256": "8774141640f1796dcd9c86133e448c859abebf93e472b783edc13bb782d02af7",
+      "liveSha256": "8774141640f1796dcd9c86133e448c859abebf93e472b783edc13bb782d02af7",
+      "bytes": 27814,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/index.html",
+      "route": "/exams/nln-nex/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "d73e8400add0df9f82a95018abf9e383dad70d9f2937d8eeb03963ffc0f7d529",
+      "liveSha256": "d73e8400add0df9f82a95018abf9e383dad70d9f2937d8eeb03963ffc0f7d529",
+      "bytes": 12243,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/official-resources/index.html",
+      "route": "/exams/nln-nex/official-resources/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "a31f297f35fc2ac1feca04a3b426db3437e55dba8430f658a3a82dd2a6584162",
+      "liveSha256": "a31f297f35fc2ac1feca04a3b426db3437e55dba8430f658a3a82dd2a6584162",
+      "bytes": 11573,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "exams/nln-nex/study-plan/index.html",
+      "route": "/exams/nln-nex/study-plan/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "a975de685d44eaff19267301fd8e05a8dddf75dfb4fa3320b582cfe096db2cab",
+      "liveSha256": "a975de685d44eaff19267301fd8e05a8dddf75dfb4fa3320b582cfe096db2cab",
+      "bytes": 15190,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "favicon.svg",
+      "route": "/favicon.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "0fb5579e86c5fcd282c6f13ef0b0fab7865e303a522349ab530b484dc94bcfac",
+      "liveSha256": "0fb5579e86c5fcd282c6f13ef0b0fab7865e303a522349ab530b484dc94bcfac",
+      "bytes": 427,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "getting-started/diagrams/question-diagram-cb37e1ed6e9f656dd82a45ecae6a6774303ff438e358ada0f1d7f1d16723f18e.svg",
+      "route": "/getting-started/diagrams/question-diagram-cb37e1ed6e9f656dd82a45ecae6a6774303ff438e358ada0f1d7f1d16723f18e.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "cb37e1ed6e9f656dd82a45ecae6a6774303ff438e358ada0f1d7f1d16723f18e",
+      "liveSha256": "cb37e1ed6e9f656dd82a45ecae6a6774303ff438e358ada0f1d7f1d16723f18e",
+      "bytes": 847,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "getting-started/index.html",
+      "route": "/getting-started/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "9aaa137fdbc42d8c98d8d7e3f9f4e0fc8c4bbcdea80f6e6a14e7a690e66e14ea",
+      "liveSha256": "9aaa137fdbc42d8c98d8d7e3f9f4e0fc8c4bbcdea80f6e6a14e7a690e66e14ea",
+      "bytes": 13309,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "images/next-chapter.svg",
+      "route": "/images/next-chapter.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "f9bfab4edfc22f8055dcd49458f6406c8e17404b906fc928ecbf6a125635b4df",
+      "liveSha256": "f9bfab4edfc22f8055dcd49458f6406c8e17404b906fc928ecbf6a125635b4df",
+      "bytes": 3623,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "images/social/ati-teas-7-1a6d2935dda41ae0.png",
+      "route": "/images/social/ati-teas-7-1a6d2935dda41ae0.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "expectedSha256": "7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424",
+      "liveSha256": "7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424",
+      "bytes": 87752,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "images/social/ati-teas-7-1a6d2935dda41ae0.svg",
+      "route": "/images/social/ati-teas-7-1a6d2935dda41ae0.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "1a6d2935dda41ae0fffcd60ef8b4bcceab058fc1840d75c9fb4baf4b5122f211",
+      "liveSha256": "1a6d2935dda41ae0fffcd60ef8b4bcceab058fc1840d75c9fb4baf4b5122f211",
+      "bytes": 4877,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "images/social/hesi-a2-139e843deccb7d0a.png",
+      "route": "/images/social/hesi-a2-139e843deccb7d0a.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "expectedSha256": "98c190f0a42713073e583c1676afcb89c563390d8e12fd9a3cf04cd643bea30f",
+      "liveSha256": "98c190f0a42713073e583c1676afcb89c563390d8e12fd9a3cf04cd643bea30f",
+      "bytes": 86268,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "images/social/hesi-a2-139e843deccb7d0a.svg",
+      "route": "/images/social/hesi-a2-139e843deccb7d0a.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "139e843deccb7d0a845bc373774cc7e37714355b62eb3c3da601f5df01871749",
+      "liveSha256": "139e843deccb7d0a845bc373774cc7e37714355b62eb3c3da601f5df01871749",
+      "bytes": 4894,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "images/social/kaplan-knat-662073807d5ecc22.png",
+      "route": "/images/social/kaplan-knat-662073807d5ecc22.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "expectedSha256": "6d5ccfecfd46774a0adb2f0b00630de43685caf2788b70d9b65eef2fa707f39a",
+      "liveSha256": "6d5ccfecfd46774a0adb2f0b00630de43685caf2788b70d9b65eef2fa707f39a",
+      "bytes": 91004,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "images/social/kaplan-knat-662073807d5ecc22.svg",
+      "route": "/images/social/kaplan-knat-662073807d5ecc22.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "662073807d5ecc22bfd11aadcc7c703c4e5beb9f4b40ea57ac4ec4ddae53ef20",
+      "liveSha256": "662073807d5ecc22bfd11aadcc7c703c4e5beb9f4b40ea57ac4ec4ddae53ef20",
+      "bytes": 4919,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "images/social/nln-nex-9e8c7ef2437fed1a.png",
+      "route": "/images/social/nln-nex-9e8c7ef2437fed1a.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "expectedSha256": "b0a6bca9c079fe58b335fc34a5fc36012257d86dc4463542eb6318caced38ed3",
+      "liveSha256": "b0a6bca9c079fe58b335fc34a5fc36012257d86dc4463542eb6318caced38ed3",
+      "bytes": 87631,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "images/social/nln-nex-9e8c7ef2437fed1a.svg",
+      "route": "/images/social/nln-nex-9e8c7ef2437fed1a.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "9e8c7ef2437fed1ae65e33f3b801b947c3f981ef33cf028d5fc4b4f0653f73e8",
+      "liveSha256": "9e8c7ef2437fed1ae65e33f3b801b947c3f981ef33cf028d5fc4b4f0653f73e8",
+      "bytes": 4895,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "images/social/site-01ee8cdf32251b31.png",
+      "route": "/images/social/site-01ee8cdf32251b31.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "expectedSha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "liveSha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "bytes": 104872,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "images/social/site-01ee8cdf32251b31.svg",
+      "route": "/images/social/site-01ee8cdf32251b31.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "expectedSha256": "01ee8cdf32251b312b19eb76f5cddffd1d24d615fdd757502a9b2ec7ee160757",
+      "liveSha256": "01ee8cdf32251b312b19eb76f5cddffd1d24d615fdd757502a9b2ec7ee160757",
+      "bytes": 5029,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "index.html",
+      "route": "/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "15fbf7e983f066ccc530bd0bf09495d1cb8ae7b03a6e5b387b09f8571b2785f0",
+      "liveSha256": "15fbf7e983f066ccc530bd0bf09495d1cb8ae7b03a6e5b387b09f8571b2785f0",
+      "bytes": 12501,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "js/hb.97e6620140dc7253a0d9696f481ec5943d49b32850d1d0c88ba03b3f68e567e6.js",
+      "route": "/js/hb.97e6620140dc7253a0d9696f481ec5943d49b32850d1d0c88ba03b3f68e567e6.js",
+      "httpStatus": 200,
+      "mime": "text/javascript",
+      "expectedSha256": "97e6620140dc7253a0d9696f481ec5943d49b32850d1d0c88ba03b3f68e567e6",
+      "liveSha256": "97e6620140dc7253a0d9696f481ec5943d49b32850d1d0c88ba03b3f68e567e6",
+      "bytes": 16225,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "js/init.8669f048a0e9a5d47dc657306109ab437da6683ad925fbd6a451aef72542a787.js",
+      "route": "/js/init.8669f048a0e9a5d47dc657306109ab437da6683ad925fbd6a451aef72542a787.js",
+      "httpStatus": 200,
+      "mime": "text/javascript",
+      "expectedSha256": "8669f048a0e9a5d47dc657306109ab437da6683ad925fbd6a451aef72542a787",
+      "liveSha256": "8669f048a0e9a5d47dc657306109ab437da6683ad925fbd6a451aef72542a787",
+      "bytes": 25,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "js/katex.3bb9ac93322bf93bc6b72dc761d7845e4501ba8200aa27eb68cb8f650731e93b.js",
+      "route": "/js/katex.3bb9ac93322bf93bc6b72dc761d7845e4501ba8200aa27eb68cb8f650731e93b.js",
+      "httpStatus": 200,
+      "mime": "text/javascript",
+      "expectedSha256": "3bb9ac93322bf93bc6b72dc761d7845e4501ba8200aa27eb68cb8f650731e93b",
+      "liveSha256": "3bb9ac93322bf93bc6b72dc761d7845e4501ba8200aa27eb68cb8f650731e93b",
+      "bytes": 276570,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "js/math.min.643ebbc21b20dafea93ce42f23cbd23534cb301d4184582c7182d2fffa775d5d.js",
+      "route": "/js/math.min.643ebbc21b20dafea93ce42f23cbd23534cb301d4184582c7182d2fffa775d5d.js",
+      "httpStatus": 200,
+      "mime": "text/javascript",
+      "expectedSha256": "643ebbc21b20dafea93ce42f23cbd23534cb301d4184582c7182d2fffa775d5d",
+      "liveSha256": "643ebbc21b20dafea93ce42f23cbd23534cb301d4184582c7182d2fffa775d5d",
+      "bytes": 928,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "js/site.min.6d93bc83d2571ed4eb1806df098a287301b8718744fbc427b5730add000362f0.js",
+      "route": "/js/site.min.6d93bc83d2571ed4eb1806df098a287301b8718744fbc427b5730add000362f0.js",
+      "httpStatus": 200,
+      "mime": "text/javascript",
+      "expectedSha256": "6d93bc83d2571ed4eb1806df098a287301b8718744fbc427b5730add000362f0",
+      "liveSha256": "6d93bc83d2571ed4eb1806df098a287301b8718744fbc427b5730add000362f0",
+      "bytes": 1596,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "privacy/index.html",
+      "route": "/privacy/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "35864fc37bfa4ae787bf898893e976972a96ea97017fd0f6c004ec701ffe6aa3",
+      "liveSha256": "35864fc37bfa4ae787bf898893e976972a96ea97017fd0f6c004ec701ffe6aa3",
+      "bytes": 11080,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "robots.txt",
+      "route": "/robots.txt",
+      "httpStatus": 200,
+      "mime": "text/plain",
+      "expectedSha256": "fd89345af6aca5dab85f2aa6a830e270a362b1fa6b5f19607ddd773a081ed651",
+      "liveSha256": "fd89345af6aca5dab85f2aa6a830e270a362b1fa6b5f19607ddd773a081ed651",
+      "bytes": 14,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "sitemap.xml",
+      "route": "/sitemap.xml",
+      "httpStatus": 200,
+      "mime": "application/xml",
+      "expectedSha256": "8fe4cb1da8c636ed62c0f7b91c7ad39b35c44e15b19a1a1f74e7dd0704926fe7",
+      "liveSha256": "8fe4cb1da8c636ed62c0f7b91c7ad39b35c44e15b19a1a1f74e7dd0704926fe7",
+      "bytes": 3526,
+      "status": "PASS"
+    },
+    {
+      "sourcePath": "terms/index.html",
+      "route": "/terms/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "expectedSha256": "c490752441777c89b1f4a5bc2c710f4524d1b7daa1b6eb4aadac2ceb2abdaacb",
+      "liveSha256": "c490752441777c89b1f4a5bc2c710f4524d1b7daa1b6eb4aadac2ceb2abdaacb",
+      "bytes": 11745,
+      "status": "PASS"
+    }
+  ],
+  "fileCount": 301,
+  "errors": [],
+  "status": "PASS"
+}

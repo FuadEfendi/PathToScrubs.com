@@ -1,0 +1,18 @@
+{
+  "status": "OWNED_BROWSER_AND_WORKTREE_CLEANED",
+  "checkedAtUtc": "2026-12-12T16:13:30.795292+00:00",
+  "owner": "scrubs-announcement-baseline-20261212",
+  "normalBrowserTabsCreatedByThisTask": 0,
+  "automatedBrowserContextsClosed": 34,
+  "isolatedBrowsersClosed": 4,
+  "qaServersClosed": true,
+  "sharedDeploymentLockReleased": true,
+  "detachedWorktreeRemoved": true,
+  "worktreeRemovalVerified": true,
+  "canonicalPrivateStatePreserved": true,
+  "namedQAWorkspace": "awaiting committed release checkpoint then finish",
+  "retainedTemporaryResources": [
+    "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/release/announcement-baseline-20261212/scrubs-announcement-baseline-20261212"
+  ],
+  "retainedReason": "Commit the durable release checkpoint before cleaning the owned named workspace. No browser/server/worktree retained."
+}

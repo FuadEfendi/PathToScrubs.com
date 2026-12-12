@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "checkedAtUtc": "2026-12-12T16:11:18.516270+00:00",
+  "sourceSha": "d0d4b9bbc880a1ee72a96646da1ee8bad44bedc8",
+  "appFileCount": 97,
+  "publicFileCount": 305,
+  "canonicalCopiedAndPublicAppSnapshotExact": true,
+  "deploymentRebuildExactReviewedAssembly": true,
+  "deploymentLockReleased": true,
+  "trackedSourceClean": true
+}

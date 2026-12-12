@@ -1,0 +1,1568 @@
+{
+  "status": "PASS",
+  "checkedAtUtc": "2026-12-12T16:09:32.054662+00:00",
+  "priorSourceSha": "363df0212fbb34122a37ea3b97e54d424f7b4009",
+  "proposedSourceSha": "d0d4b9bbc880a1ee72a96646da1ee8bad44bedc8",
+  "priorLiveAllFilesExact": true,
+  "priorLiveProof": "full-live-before.json",
+  "priorFileCount": 301,
+  "proposedFileCount": 305,
+  "newFiles": [
+    "css/hb.524cedb4c7b15b00cd781a86ccab851295f4c199478ef90432a67a7c5a5a947c.css",
+    "exams/ati-teas-7/updates/index.html",
+    "exams/hesi-a2/updates/index.html",
+    "exams/kaplan-knat/updates/index.html",
+    "exams/nln-nex/updates/index.html"
+  ],
+  "removedFiles": [
+    "css/hb.a70b062f744c15e1badbf9509a1e52d276b356c6fc4bcbf16aff965437781d53.css"
+  ],
+  "htmlChanges": [
+    {
+      "path": "404.html",
+      "priorSha256": "799c1ac9bdcc907aceb061d9d4cbceca894e20840e34a9b295adb2d773f96f0b",
+      "proposedSha256": "b31a26374bbcf071c5b97276c0b4aa791ac6c352d6d919d65afe4fa21fe75a40",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "about/index.html",
+      "priorSha256": "a497d503167ddc8c242c4d3a34710ed072a48e0fc8dc206c1b91b146eec21229",
+      "proposedSha256": "9e181366a0708306cc66a1c98375cae2b85d679e02cf8ce0b1641037706e6a53",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "exams/ati-teas-7/cheat-sheet/index.html",
+      "priorSha256": "c4f0ee4af6d45a856608a2fae227b336d4cd7ea051e654df7ecea059b8b5462b",
+      "proposedSha256": "13a9d17ec04647a900fb06f9befaa04bbc55b7cef711f98faa38fd200833ef3c",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "exams/ati-teas-7/exam-blueprint/index.html",
+      "priorSha256": "47d0765984b44e3b1fba8615e84195efdb5b91ed09f412753719c26e295aefce",
+      "proposedSha256": "20899b881537b1b0468fb26422c3e2ebff5ec08911a00597bc6dc7639db9a8ca",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "exams/ati-teas-7/exam-experience/index.html",
+      "priorSha256": "1f8e16d2ca11fb669049b2545ee07d1dbdfab8ff0de292d005e32280fedd99f0",
+      "proposedSha256": "be1d3518121c148b3de89113ed3d504aeb944a196febbf9efaee7f30471ca00f",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "exams/ati-teas-7/free-practice-exam/index.html",
+      "priorSha256": "a7abb3ac4bf1c4c04a336234a7c53347702e2fa2278e6e3615f8cc2b0ee1100f",
+      "proposedSha256": "63ee149dc822564f896770b37151a702bb733f03161b5e57bc9c664472ec5830",
+      "equalAfterKnownStylesheetLinkNormalization": false,
+      "taskPage": true
+    },
+    {
+      "path": "exams/ati-teas-7/index.html",
+      "priorSha256": "c8ba00fcd70e0550fb659f037f3ebc0903cc3a0535c5c2b9bbb22374184248a0",
+      "proposedSha256": "c4cfd96646e27d431c0e54eea7307d4b7d6ad0ece7e84f22250db7adc07ee5d5",
+      "equalAfterKnownStylesheetLinkNormalization": false,
+      "taskPage": true
+    },
+    {
+      "path": "exams/ati-teas-7/official-resources/index.html",
+      "priorSha256": "08fa5583ed32dc1b99f725e31209a7584abf5bccb81d39b9e66aae1e8e5630cf",
+      "proposedSha256": "e2a324eb13c6f7037a3e80747bc30b6d4ec393d50980abf32308049beedadd64",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "exams/ati-teas-7/scenario-guide/index.html",
+      "priorSha256": "072e77b96b0bb7a40abd3a56e535a7fa3a651daf4403e58dd767cbb7c052dcd8",
+      "proposedSha256": "f2a05856419dc1c5f6ee5c6bdf943471a277c55ade849e2d5853ee1eb8ce8028",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "exams/ati-teas-7/study-plan/index.html",
+      "priorSha256": "7b900eb68fe7a8ca5538e72904924b738f871f6c98f562943c7069e7c31bcbe9",
+      "proposedSha256": "d11b01bd1e0467bb05e7536fdc5c76eeba2af85737f6a608aa766d9a0fc60219",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "exams/hesi-a2/cheat-sheet/index.html",
+      "priorSha256": "26e3c00af5712b44a615319d3994ab25c03b37ed33f2f7132a2d80e59515bddf",
+      "proposedSha256": "e5a2023e872ce160635e7483e0a0610171ff7e6963952d1a8768061194769623",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "exams/hesi-a2/exam-blueprint/index.html",
+      "priorSha256": "800036b78556742ed7e862e377995155bae0cac254dc07167569f0f4b93d64cf",
+      "proposedSha256": "eac14e5b52760febb752ba8d7d0650d230186d8cb3c494d4f7cadedf1a6b3b64",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "exams/hesi-a2/exam-experience/index.html",
+      "priorSha256": "566a02220ab71d8979405c9823dceebbd642f888fd8f3e23422f408f586d5b67",
+      "proposedSha256": "5c5b787d51a102e5b600c690aaef1b06fd07f5e5efafcd78ae8dd42519d9cb54",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "exams/hesi-a2/free-practice-exam/index.html",
+      "priorSha256": "dfa7bf5025d76b02e8e7164ce48b035fc2ad92bff793ef5886b6040fef8ba4a0",
+      "proposedSha256": "d68d5aff6677cd03191fa1757e90d999586ff819ff88046c60e91114f77baa3b",
+      "equalAfterKnownStylesheetLinkNormalization": false,
+      "taskPage": true
+    },
+    {
+      "path": "exams/hesi-a2/index.html",
+      "priorSha256": "dd5803361ad8d690ac217f888b4284461975fa8f9e1d33cecc93a0d6132d7472",
+      "proposedSha256": "154ce6d7aa484f52f88c714e69209948b8b34cbce249175138da4f3f5fae7dfa",
+      "equalAfterKnownStylesheetLinkNormalization": false,
+      "taskPage": true
+    },
+    {
+      "path": "exams/hesi-a2/official-resources/index.html",
+      "priorSha256": "c04d44b7d8e27d1e0cc42cdf11d0ecc5002d9a481d3338dcf830d69c56e54575",
+      "proposedSha256": "fb73c3f821b3e8abc22e65fd5a95e20270aacdd06ef3a9b324b19a869d8c4eaf",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "exams/hesi-a2/scenario-guide/index.html",
+      "priorSha256": "a152a6bd9d43cc42b9000ccd747757f8e95396f1bf1de68c2859db80f1bf8979",
+      "proposedSha256": "d90375992208bb9c45a594ff1ca1f1ae0893a9f7592f9648cab8ca08dd4d4dbb",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "exams/hesi-a2/study-plan/index.html",
+      "priorSha256": "1584d25075d4cf3cee650eed58cf076f6d0b2d32bc30df9d47c8a347f1502d18",
+      "proposedSha256": "bfbd84e117281dc39eca6dd21d24ee1f063edbb7cd82c29f642a73818b2b1414",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "exams/index.html",
+      "priorSha256": "7703eb7f314d44f1a97f6b7ff2847d45529970c426bd49acfde5349f25333160",
+      "proposedSha256": "df2c2bef3bcb9cb3aa6c21c7f6a1cba8d85dab00d5bcc21bb93b22ac4e0c626a",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "exams/kaplan-knat/cheat-sheet/index.html",
+      "priorSha256": "ed0482aa49f8a14ca662620d83686b3a8a0839bbdfde5f8c2fc65d0209eefb83",
+      "proposedSha256": "bac36ec9f4e1b05382d55085fb35b5bcdacc15bf0194ed464e91f860c0b984eb",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "exams/kaplan-knat/exam-blueprint/index.html",
+      "priorSha256": "dc9437f8870beffdfdcf3d7019673b5cc8d4fe789d588f4a167069117c8a4738",
+      "proposedSha256": "bfd1aaa1d9869dd39641f26e8b8cc7c9e55e1947d7c768d8d9fdeeceb72be3f9",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "exams/kaplan-knat/exam-experience/index.html",
+      "priorSha256": "045dba27b1a59c56ba2ab280645ce6a735c86b7562933735e9c4628d9ef92ca8",
+      "proposedSha256": "cf403661e516e27acc3d78d294e0c5df530ff3521fb056e91670c82b44c38c6b",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "exams/kaplan-knat/free-practice-exam/index.html",
+      "priorSha256": "12f3750a81396e5b3f05b4adfbb1c40ce3e56cf2530a7e795c04be8fef604433",
+      "proposedSha256": "b0bcaaf70284d87d9d5751fb5e0c484357c4d7f7e3bcaeb9b2bc9cfc614dbed4",
+      "equalAfterKnownStylesheetLinkNormalization": false,
+      "taskPage": true
+    },
+    {
+      "path": "exams/kaplan-knat/index.html",
+      "priorSha256": "a3602a018afc34b0dfab1d6c0876a0e29c8839eaa7bfe6581a73dfc7f51de3db",
+      "proposedSha256": "dfd0ef71e57dedf87849b4ac7cc530954adc5c9d56b8181fb0637c69d909dc74",
+      "equalAfterKnownStylesheetLinkNormalization": false,
+      "taskPage": true
+    },
+    {
+      "path": "exams/kaplan-knat/official-resources/index.html",
+      "priorSha256": "40e3a7606d078822b067f36b7d8919f6658519e4d2775538b9da9f9989cbb820",
+      "proposedSha256": "8577cef7a419757bb8ab202cac7dc2b31a824f9e84c0d4182012e9dd6e7170fe",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "exams/kaplan-knat/study-plan/index.html",
+      "priorSha256": "3ffa4565993ab57637e812dbbb044006b8404018273ad5e5fec4b2f5e424507b",
+      "proposedSha256": "b8f0cb6eeeef4cb9236ffdb6fa3ce5310de5e77b88dd21d2f2dc5baf96279484",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "exams/nln-nex/cheat-sheet/index.html",
+      "priorSha256": "a61955e69cceb31d9365791095bc87ea2e3dbe3b1e40b6a1d28027e694c24c9c",
+      "proposedSha256": "ba9adef337b3460b523b353e5e9d48023b24f632b325b0023b12401bb2485d65",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "exams/nln-nex/exam-blueprint/index.html",
+      "priorSha256": "adc371940c65745734e67a9897c8454de9297cec5472a0e2c5198a61757dde57",
+      "proposedSha256": "506ab17ddaae30d47b032874af3b9da954c09078d716653feab940cd07044c73",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "exams/nln-nex/exam-experience/index.html",
+      "priorSha256": "1d60c6e60c625ed19ded8629c99552d0e3116dcab2dccf7dc3591ffcb15a9186",
+      "proposedSha256": "00ff406a769689f529b341aa0f6308b9b3bd49fb0c27483b4b5ce7bbd62182fd",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "exams/nln-nex/free-practice-exam/index.html",
+      "priorSha256": "1089e90766d36cece5c8e838a65842111546d01a446767f8b8ced0a16e720b7d",
+      "proposedSha256": "db6d5cc71861f71a52eb82866fad172523ac5a097316937e0ba002d867c61c23",
+      "equalAfterKnownStylesheetLinkNormalization": false,
+      "taskPage": true
+    },
+    {
+      "path": "exams/nln-nex/index.html",
+      "priorSha256": "d73e8400add0df9f82a95018abf9e383dad70d9f2937d8eeb03963ffc0f7d529",
+      "proposedSha256": "b059a53eef7bd6b9343b215b0a485c779a37e7624418994fe7f335240fde7843",
+      "equalAfterKnownStylesheetLinkNormalization": false,
+      "taskPage": true
+    },
+    {
+      "path": "exams/nln-nex/official-resources/index.html",
+      "priorSha256": "a31f297f35fc2ac1feca04a3b426db3437e55dba8430f658a3a82dd2a6584162",
+      "proposedSha256": "e126c484a8edb63685be7217c56e02848901d3fa193431ab33b20361ddd3eff8",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "exams/nln-nex/study-plan/index.html",
+      "priorSha256": "a975de685d44eaff19267301fd8e05a8dddf75dfb4fa3320b582cfe096db2cab",
+      "proposedSha256": "738855b9bb129dc5a5379efa8f31aaaf82ed0a75eb643bfbb4b686b2f69e247e",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "getting-started/index.html",
+      "priorSha256": "9aaa137fdbc42d8c98d8d7e3f9f4e0fc8c4bbcdea80f6e6a14e7a690e66e14ea",
+      "proposedSha256": "d81337130fa2c009e35b48db8550eb53a2fa946813c02ce1135f227279e97401",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "index.html",
+      "priorSha256": "15fbf7e983f066ccc530bd0bf09495d1cb8ae7b03a6e5b387b09f8571b2785f0",
+      "proposedSha256": "7da4dc7a0da056dbfc8a6538a600773b8f3f73ca5820bfa6f3596e31043cc79a",
+      "equalAfterKnownStylesheetLinkNormalization": false,
+      "taskPage": true
+    },
+    {
+      "path": "privacy/index.html",
+      "priorSha256": "35864fc37bfa4ae787bf898893e976972a96ea97017fd0f6c004ec701ffe6aa3",
+      "proposedSha256": "6cd258e6ee8eb50cda6eb68f926115c413091e71617994b3f2a0693c24ca860a",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    },
+    {
+      "path": "terms/index.html",
+      "priorSha256": "c490752441777c89b1f4a5bc2c710f4524d1b7daa1b6eb4aadac2ceb2abdaacb",
+      "proposedSha256": "675043de5abf1067da7a6ec117c14817b42f448092ce35f04eb3ce6be1232712",
+      "equalAfterKnownStylesheetLinkNormalization": true,
+      "taskPage": false
+    }
+  ],
+  "otherChangedFiles": [
+    "sitemap.xml",
+    "css/hb.css.map"
+  ],
+  "sitemapOnlyFourUpdatesAdded": true,
+  "inheritedCommittedCSS": {
+    "sourceCommit": "58bfe84",
+    "sourceDiff": "8 peer lines for details.cheat-sheet-notes/walkthrough; palette unchanged",
+    "priorStylesheet": "css/hb.a70b062f744c15e1badbf9509a1e52d276b356c6fc4bcbf16aff965437781d53.css",
+    "proposedStylesheet": "css/hb.524cedb4c7b15b00cd781a86ccab851295f4c199478ef90432a67a7c5a5a947c.css",
+    "exactOnlyThreeReviewedNoteRulesAdded": true,
+    "compiledRules": [
+      ".pts-prose :is(details.cheat-sheet-notes,details.cheat-sheet-walkthrough){margin-block:1rem}",
+      ".pts-prose :is(details.cheat-sheet-notes,details.cheat-sheet-walkthrough)>summary{min-height:2.75rem;padding-block:.375rem;cursor:pointer;font-weight:650}",
+      ".pts-prose :is(details.cheat-sheet-notes,details.cheat-sheet-walkthrough)[open]>summary{margin-bottom:.5rem}"
+    ]
+  },
+  "draftCCMAExcluded": true,
+  "appAll97FilesUnchanged": true,
+  "workerCompiledCodeUnchanged": true,
+  "cloudDeploymentUnchanged": {
+    "id": "1eda40be-b0e7-481b-b46a-81f5aafe0030",
+    "versions": [
+      {
+        "version_id": "8b62b6c2-f782-4c55-af60-88c2c6aca652",
+        "percentage": 100
+      }
+    ],
+    "created_on": "2026-12-12T13:29:59.10615Z"
+  },
+  "cloudSettings": {
+    "compatibilityDate": "2026-12-05",
+    "bindings": [
+      {
+        "name": "ASSETS",
+        "type": "assets"
+      }
+    ],
+    "domains": [
+      "pathtoscrubs.com"
+    ],
+    "workersDev": false,
+    "previewURLs": false,
+    "assets": {
+      "html_handling": "auto-trailing-slash",
+      "not_found_handling": "404-page",
+      "headers": {
+        "version": 2,
+        "rules": {
+          "/*": {
+            "set": {
+              "cache-control": "public, max-age=0, must-revalidate, no-transform",
+              "referrer-policy": "strict-origin-when-cross-origin",
+              "x-content-type-options": "nosniff"
+            },
+            "unset": []
+          }
+        }
+      },
+      "raw_headers": "/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  Cache-Control: public, max-age=0, must-revalidate, no-transform\n",
+      "serve_directly": false,
+      "raw_run_worker_first": true,
+      "base_path": "/"
+    }
+  },
+  "proposedPublicFileHashes": {
+    ".build/purgecss.json": {
+      "sha256": "621e057db2e64591b21a681418d2846e5e8ac14d349a0077016877d39ee6f07d",
+      "bytes": 271
+    },
+    "404.html": {
+      "sha256": "b31a26374bbcf071c5b97276c0b4aa791ac6c352d6d919d65afe4fa21fe75a40",
+      "bytes": 4199
+    },
+    "_headers": {
+      "sha256": "ff1402ec023b21bd6866b84ab50c5659e3e63751a8ea9b11e7c8acac57c598a2",
+      "bytes": 154
+    },
+    "about/index.html": {
+      "sha256": "9e181366a0708306cc66a1c98375cae2b85d679e02cf8ce0b1641037706e6a53",
+      "bytes": 8580
+    },
+    "app/.last_build_id": {
+      "sha256": "04de4bf8c5e2852e31f7df8f830c9d01f578c78d4e1c4d362966f5fc70223ef2",
+      "bytes": 32
+    },
+    "app/app-install.css": {
+      "sha256": "6708c082ef5c4b843d38dfe032d8812c1fe0b1ea9609a7194ef3cfe05e1547c5",
+      "bytes": 1582
+    },
+    "app/app-install.js": {
+      "sha256": "3542988da3fb52d19f5f4350d09761c612aed180458824949cc8a714c666dbd7",
+      "bytes": 10343
+    },
+    "app/assets/AssetManifest.bin": {
+      "sha256": "ee8e737af16270b0e126500bd41a3fe1aae80f54f594fd1880bebd3d3816ae7f",
+      "bytes": 7060
+    },
+    "app/assets/AssetManifest.bin.json": {
+      "sha256": "b2d256651a2d2d0380a3060da952faf748799b3558d92ce01be3cdb1696a27b4",
+      "bytes": 9418
+    },
+    "app/assets/FontManifest.json": {
+      "sha256": "ae49b4a72a7ae8a14302104d9b07c5a36ff57ccfbdc41074eee8fda9cf2c598d",
+      "bytes": 3519
+    },
+    "app/assets/NOTICES": {
+      "sha256": "a13be536232b695883be5637350e6d2258c4d9390080dfdd23d97d460dfa0b21",
+      "bytes": 1483318
+    },
+    "app/assets/assets/branding/launch-art.webp": {
+      "sha256": "aa5e9318e5b37fdd44af055f2c0abff706d94e3d0768376a7717c89f0e25cb6b",
+      "bytes": 73340
+    },
+    "app/assets/assets/branding/scrubs-logo-web.png": {
+      "sha256": "fe26a2196cc2b599a42b49ce0a40602751aacd2ec9ac8892c590460e7676340c",
+      "bytes": 29189
+    },
+    "app/assets/assets/icon_1024_transparent.png": {
+      "sha256": "996e01798783d8b9c144eb6771d34775950df2a088db3324e6ef498ad73ceb77",
+      "bytes": 26227
+    },
+    "app/assets/assets/icons/AppIcons.ttf": {
+      "sha256": "febedf1661ffaa93aee98e7edc65e3d5992a229a5b3cdee145cf1e33fa6f7586",
+      "bytes": 1140
+    },
+    "app/assets/assets/icons/google.svg": {
+      "sha256": "a16f47de284070c964b616d4578d27de108849d62a05a2b1f6532a469c96859e",
+      "bytes": 28036
+    },
+    "app/assets/fonts/MaterialIcons-Regular.otf": {
+      "sha256": "06e65c5105ce3b3fa26f63e1c1002d939cf2b06c227632090c251d50c568ef7e",
+      "bytes": 13812
+    },
+    "app/assets/packages/cupertino_icons/assets/CupertinoIcons.ttf": {
+      "sha256": "9d8d1c5ec8089b5396386bd145d98f128749144ed62bccd1d111464bdda59fd0",
+      "bytes": 844
+    },
+    "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_AMS-Regular.ttf": {
+      "sha256": "85f9f2224f9d30491039423bd936340739c6a4fdcf6f313bfdd9a23731785c6c",
+      "bytes": 70936
+    },
+    "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Caligraphic-Bold.ttf": {
+      "sha256": "ed6f3b5e041d169286db66d08b4887959d12affa1b39428be03cff3df0b00e0c",
+      "bytes": 18208
+    },
+    "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Caligraphic-Regular.ttf": {
+      "sha256": "0ea93868466abdda9d8a7ade5429c333d72604cb8027f45a89109fad56f37db2",
+      "bytes": 17564
+    },
+    "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Fraktur-Bold.ttf": {
+      "sha256": "1c74228270fff6b69c11207af193ba4a9df3205679d2b5a59ea4c6afa47d5330",
+      "bytes": 24400
+    },
+    "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Fraktur-Regular.ttf": {
+      "sha256": "7fb43e3bc460c918cc1bc285ba333d918aa94ffd785c61746f04217d2a07c561",
+      "bytes": 23904
+    },
+    "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-Bold.ttf": {
+      "sha256": "afba779276abb90d01d7dd4fb5690842738900749074106ab2d95efde4f35863",
+      "bytes": 59704
+    },
+    "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-BoldItalic.ttf": {
+      "sha256": "8f7ded0679aabf079c651e003d7bd02b749d62b06feb67cb7a089584bc8b74d9",
+      "bytes": 43364
+    },
+    "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-Italic.ttf": {
+      "sha256": "5d1f693d3abbfe380ec17587d0127a14389d5d9ad63265575efd692b97c7b046",
+      "bytes": 46536
+    },
+    "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-Regular.ttf": {
+      "sha256": "334f933a72d058b6c48afffacbdbc26d876a5836caab3ad9a3053e65ab00cd90",
+      "bytes": 68376
+    },
+    "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Math-BoldItalic.ttf": {
+      "sha256": "30a340e7be0633c46ab02e8c785b70a0c2af9535b20731eef46edab2cb8e9ab9",
+      "bytes": 38184
+    },
+    "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Math-Italic.ttf": {
+      "sha256": "d8864703a46f8f8480ce559f0b45e427ea45dc896c83b69650b8d6996b192261",
+      "bytes": 39912
+    },
+    "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_SansSerif-Bold.ttf": {
+      "sha256": "2e16724cc46345311b9bba1df70305cbdd5a7d7c02fadb8012388e3b86a805a1",
+      "bytes": 32588
+    },
+    "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_SansSerif-Italic.ttf": {
+      "sha256": "181f761261a61c2aca909519f10a1650e5d5c457bf8ab272d9218bb4f68fcb3b",
+      "bytes": 29860
+    },
+    "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_SansSerif-Regular.ttf": {
+      "sha256": "b43cecc782fea7c1f765e3cd434c724230f3d427d8c8fd8c32112d82920f519d",
+      "bytes": 28708
+    },
+    "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Script-Regular.ttf": {
+      "sha256": "076ecacccedc95379909bcb77ae8321b3c84e246ac585d7ad48b0d2dd4ce7ea7",
+      "bytes": 23520
+    },
+    "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size1-Regular.ttf": {
+      "sha256": "55d56f5a9989b75015060e0780a67d077a3e384dc53eeac750f45b1fc3bf80d0",
+      "bytes": 11932
+    },
+    "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size2-Regular.ttf": {
+      "sha256": "7a9f51ca341ba9367d7dd6897a80c7fa371694b0fa97ffd4444256cf8b000c68",
+      "bytes": 11080
+    },
+    "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size3-Regular.ttf": {
+      "sha256": "82af052b616478aa46a690a1f6337f23b529ee6fd7f6a58fa8939fee31c772e4",
+      "bytes": 7028
+    },
+    "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size4-Regular.ttf": {
+      "sha256": "bb58709dd6babc8831cbcd714db69a90ed60da20f4e37bf7b06e680ee007a180",
+      "bytes": 10008
+    },
+    "app/assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Typewriter-Regular.ttf": {
+      "sha256": "ef8bbd91d323fef1ec40bc046fe1e90dfc6c332619c59d912a893eb9a9fcea1d",
+      "bytes": 34560
+    },
+    "app/assets/packages/material_ui/shaders/ink_sparkle.frag": {
+      "sha256": "2dca5ab93d4ec29e963f996f3916320ba60825e9537dfb149a68008c7a16b026",
+      "bytes": 8890
+    },
+    "app/assets/packages/purchases_flutter/assets/web/purchases_js_hybrid_mappings.js": {
+      "sha256": "95e9c8a67093a39f293267b2fc3467f612f2852ed7119f9501c50fee7017aa6d",
+      "bytes": 1055114
+    },
+    "app/assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-Bold.ttf": {
+      "sha256": "331215ec6445f41e98d8971251bb6237e722907f4101faae990583accfe79545",
+      "bytes": 298048
+    },
+    "app/assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-BoldItalic.ttf": {
+      "sha256": "7f804549c941ceaac0a9635389ed09c4bbc86e4bfe37589191dacd1b5b0e26a5",
+      "bytes": 308292
+    },
+    "app/assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-Italic.ttf": {
+      "sha256": "afb869eee8643d09915c3286edb61dad66278ceb1511c79b474ce21548421bcd",
+      "bytes": 306880
+    },
+    "app/assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-Regular.ttf": {
+      "sha256": "5a57f0184000371cb22fe3fcea4c500354cab1a69efaf7beaf3e6eca6ecfefea",
+      "bytes": 296856
+    },
+    "app/assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/OFL.txt": {
+      "sha256": "b81c4d4dc0a9f72c9155e78187316e016e2012a8102468804173dc61468b906d",
+      "bytes": 4387
+    },
+    "app/assets/packages/tokenizer_prep_firebase/assets/icons/AppIcons.ttf": {
+      "sha256": "341976af0b9b11dca7530bd14e2166183f64401c4738b3fbe9ab74dbcde548f9",
+      "bytes": 4316
+    },
+    "app/assets/packages/tokenizer_prep_firebase/assets/icons/code.svg": {
+      "sha256": "4d99b9cef641a8d3b8855b7d63a0d189876e749c7e48fb68a145d514a6d1ca9a",
+      "bytes": 322
+    },
+    "app/assets/packages/tokenizer_prep_firebase/assets/icons/contact.svg": {
+      "sha256": "226dfc9faac5660dff9e5b39a54f3bf29e1dc98cf44fcf0617168bf51a9b58fa",
+      "bytes": 614
+    },
+    "app/assets/packages/tokenizer_prep_firebase/assets/icons/email.svg": {
+      "sha256": "e7675494b8621456ce9b4e0789562391f868190b442267502e4c080844289a08",
+      "bytes": 638
+    },
+    "app/assets/packages/tokenizer_prep_firebase/assets/icons/github.svg": {
+      "sha256": "28c651ec7766701e2bb2fa7e840b3d8492b0111c3899e65fa89722a2a49409f8",
+      "bytes": 1000
+    },
+    "app/assets/packages/tokenizer_prep_firebase/assets/icons/google.svg": {
+      "sha256": "a16f47de284070c964b616d4578d27de108849d62a05a2b1f6532a469c96859e",
+      "bytes": 28036
+    },
+    "app/assets/packages/tokenizer_prep_firebase/assets/icons/logout.svg": {
+      "sha256": "c388a8d2e11d9b7a6353f57428b6866801a141047ff0ca42572a2b7090e588e3",
+      "bytes": 397
+    },
+    "app/assets/packages/tokenizer_prep_firebase/assets/icons/menu.svg": {
+      "sha256": "ad954b0a215040928b6294002a32cf74a5902eb873927a9c1808b3a0894f5f8c",
+      "bytes": 1413
+    },
+    "app/assets/packages/tokenizer_prep_firebase/assets/icons/menuleft.svg": {
+      "sha256": "23bc338756e5ccd25d5878c424ee4cd301078c013d60697983d129944faebde3",
+      "bytes": 653
+    },
+    "app/assets/packages/tokenizer_prep_firebase/assets/icons/peace.svg": {
+      "sha256": "e013d74d0a9234505b7f4a32736fb8de26f9655540c42dfe806266131ba363b0",
+      "bytes": 1096
+    },
+    "app/assets/packages/tokenizer_prep_firebase/assets/icons/quiz_finished_mark.svg": {
+      "sha256": "43898b95a7aface983b07c015e605e7ee61977c1d01c3c0e27e42ec2564ad7d6",
+      "bytes": 429
+    },
+    "app/assets/packages/tokenizer_prep_firebase/assets/icons/rate.svg": {
+      "sha256": "7e24ac797eb85ef07d717bb5a242575dfd2361b5c02c5af53ec7a9f22e351227",
+      "bytes": 498
+    },
+    "app/assets/packages/tokenizer_prep_firebase/assets/icons/trophyoutline.svg": {
+      "sha256": "efe77ab1211ed64ae624ee67cfb7f88310904bb96ce9f6aedc8eb694be0fa7a6",
+      "bytes": 1350
+    },
+    "app/assets/packages/tokenizer_prep_firebase/assets/icons/web.svg": {
+      "sha256": "9b93ef2b05e7fe25451d3a783e1960ea4339defdee827395320918198de00b3f",
+      "bytes": 802
+    },
+    "app/assets/packages/tokenizer_prep_firebase/assets/images/translation/README.md": {
+      "sha256": "527e760144710d6911c8b3c44987517bc0f4f58dc3afbfe809a7a1bc77885c5b",
+      "bytes": 614
+    },
+    "app/assets/packages/tokenizer_prep_firebase/assets/images/translation/google-translate-color.png": {
+      "sha256": "13ba2624dd65b0bd00b41cf775df73f5a1d6c898c78ea7675485dc8b10715380",
+      "bytes": 8322
+    },
+    "app/assets/packages/tokenizer_prep_firebase/assets/images/translation/google-translate-white.png": {
+      "sha256": "1fdfd41d1528f726e6a3198dfaf49c2be19f770d4e3da9ed83bb8c50652602fc",
+      "bytes": 6123
+    },
+    "app/assets/shaders/ink_sparkle.frag": {
+      "sha256": "2dca5ab93d4ec29e963f996f3916320ba60825e9537dfb149a68008c7a16b026",
+      "bytes": 8890
+    },
+    "app/assets/shaders/stretch_effect.frag": {
+      "sha256": "ab412f07a5b9b50b67a885b24dbe16929738ae28630407d6490c924caf0a3220",
+      "bytes": 6737
+    },
+    "app/canvaskit/canvaskit.js": {
+      "sha256": "4719b51c8e2a4e2371c3b35286db039efdf76dcf7459fb810bf5fccaa22ee36c",
+      "bytes": 87031
+    },
+    "app/canvaskit/canvaskit.js.symbols": {
+      "sha256": "d92e5bc59f105c86e22bdfded2a5382ee57429c86baa844d276bf6556afef722",
+      "bytes": 1363368
+    },
+    "app/canvaskit/canvaskit.wasm": {
+      "sha256": "f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c",
+      "bytes": 7315452
+    },
+    "app/canvaskit/chromium/canvaskit.js": {
+      "sha256": "b836e30a284ba783ffc91cc6adbedaa54efe95d1816e42781bb7234a7f0d3160",
+      "bytes": 86270
+    },
+    "app/canvaskit/chromium/canvaskit.js.symbols": {
+      "sha256": "9673748931b829c2aa06964e578a2db47263579ab156b32670fb08f83ae6f372",
+      "bytes": 1242746
+    },
+    "app/canvaskit/chromium/canvaskit.wasm": {
+      "sha256": "e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f",
+      "bytes": 5463539
+    },
+    "app/canvaskit/skwasm.js": {
+      "sha256": "02e82120e4ebcc4517d6592ce23c3923380937ce63d00c7fd08c4db7ead30643",
+      "bytes": 63987
+    },
+    "app/canvaskit/skwasm.js.symbols": {
+      "sha256": "d54fc40630a92e8f06a42784e8ae8a231f52390bf6083e1daa2853626586192a",
+      "bytes": 1550388
+    },
+    "app/canvaskit/skwasm.wasm": {
+      "sha256": "eee8d9962314004a929380cfcc44ccdec7319710647529265fb9abd3a05cc2a7",
+      "bytes": 3612593
+    },
+    "app/canvaskit/skwasm_heavy.js": {
+      "sha256": "545e678be9cdb965395a9c24593d72cfe88f90759d53b3509c4f8b1df03acb15",
+      "bytes": 64100
+    },
+    "app/canvaskit/skwasm_heavy.js.symbols": {
+      "sha256": "c4ab331060550d2f7bc9228c3c9983fece3b48d805ba7b8d65fa0f824d64efd3",
+      "bytes": 1682276
+    },
+    "app/canvaskit/skwasm_heavy.wasm": {
+      "sha256": "7f038b46cf04e0237a80a506cfab62af7195d487a4a00949c99274737a88373b",
+      "bytes": 5232730
+    },
+    "app/canvaskit/webparagraph/canvaskit.js": {
+      "sha256": "6a95972eb213d410941a4b092715cab960b2572e46ca9459af6ead7dd5cac073",
+      "bytes": 76114
+    },
+    "app/canvaskit/webparagraph/canvaskit.js.symbols": {
+      "sha256": "f4a7075d029e64cbec18b97af282636cd05b60ca23f2544c245598aa22a355e4",
+      "bytes": 967481
+    },
+    "app/canvaskit/webparagraph/canvaskit.wasm": {
+      "sha256": "01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e",
+      "bytes": 3753480
+    },
+    "app/canvaskit/wimp.js": {
+      "sha256": "7a8fd95fc849389c510bcb142331a5a9d7890fa0f5881401dbb32a52a63bd2f4",
+      "bytes": 59634
+    },
+    "app/canvaskit/wimp.js.symbols": {
+      "sha256": "2e40054b1bfc5ca8503dc251c239bb5a821181301531ba7b09b2974023143b5a",
+      "bytes": 1810678
+    },
+    "app/canvaskit/wimp.wasm": {
+      "sha256": "01d9aac38a88f55db167d4318932f568a421a1a402b13585789bedecf5f731fd",
+      "bytes": 3604775
+    },
+    "app/favicon-teal-3ec3a1838727.png": {
+      "sha256": "3ec3a183872792103fa3146c5443155a2b6f38a2cbf7904f0d0815c9fe1855ec",
+      "bytes": 940
+    },
+    "app/favicon.png": {
+      "sha256": "cdbf8e3bb5df34da087077e86d00b97878ebc421c2ec614fb2e7d6d9ac4ef8ca",
+      "bytes": 2857
+    },
+    "app/flutter.js": {
+      "sha256": "d2e7708f08b4a5b2a1bcd9671d2ff96f07daa0fd58e847d073d4e4ebff96f98f",
+      "bytes": 13169
+    },
+    "app/flutter.js.map": {
+      "sha256": "c8f1de3ab2e18affff2370674be06a88240038974c8fd8ca892f1ada076a330f",
+      "bytes": 58794
+    },
+    "app/flutter_bootstrap.js": {
+      "sha256": "ca4eac92c79cb0ae6cc9fefa4b03db7621542cfca76c7768e4681a2cc4181a27",
+      "bytes": 16182
+    },
+    "app/flutter_service_worker.js": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "app/icons/Icon-192.png": {
+      "sha256": "6cdf2549383404d7f89edd33f2843061655cc29243e751a0ffa5fdd6a80298e2",
+      "bytes": 8230
+    },
+    "app/icons/Icon-512.png": {
+      "sha256": "7b996a550654f68a82edce2b45a5276d5563963b14a181f1976b741b413e5188",
+      "bytes": 18893
+    },
+    "app/icons/Icon-maskable-192.png": {
+      "sha256": "cd700abb290e91d542ac14f5eba36f894027f09b56bffb982758467286cd910b",
+      "bytes": 4665
+    },
+    "app/icons/Icon-maskable-512.png": {
+      "sha256": "8ec422b9dabeb479cfcd3357eac74f6606d5e1cf61d5de41fc94ad1975772963",
+      "bytes": 14393
+    },
+    "app/icons/scrubs-teal-icon192-e4d30e56eb76.png": {
+      "sha256": "e4d30e56eb762f0cbde5329ba40800cc4cc58467f6f7a2958f70265c8c8acab0",
+      "bytes": 4980
+    },
+    "app/icons/scrubs-teal-icon512-670c9c101e42.png": {
+      "sha256": "670c9c101e421c4be618c410f65053d87ec7ccbb923af7708f0d2bb19d45d70f",
+      "bytes": 13145
+    },
+    "app/icons/scrubs-teal-mask192-d09fa9dea8ae.png": {
+      "sha256": "d09fa9dea8ae01ff54f1c2793bc20a5b773366a0384bb483ba630c8097a8d130",
+      "bytes": 3111
+    },
+    "app/icons/scrubs-teal-mask512-f4ee1969ba54.png": {
+      "sha256": "f4ee1969ba548307071a1cccfd01865e416deecf1689d72a201465b629272288",
+      "bytes": 7334
+    },
+    "app/index.html": {
+      "sha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "bytes": 5435
+    },
+    "app/main.dart.js": {
+      "sha256": "bb96381909d720bd204ed8d6b99bec9ca16f7806d8074ce4f3f2c46811cec365",
+      "bytes": 7156829
+    },
+    "app/manifest.json": {
+      "sha256": "1ab8f0c3ab6684a3a8f8d2c7e7584baa3fcc837dd07403d3da21803d7cbdd370",
+      "bytes": 858
+    },
+    "app/startup.js": {
+      "sha256": "725a06012e5117156074324dc32dcaea89e84ba4b8280af040854bc7505cecc8",
+      "bytes": 925
+    },
+    "app/version.json": {
+      "sha256": "b2e92f5b58d7ef76a5c23c267013649d14002ca2e90758baf87a79a7e5433f0c",
+      "bytes": 99
+    },
+    "css/fonts/KaTeX_AMS-Regular.ttf": {
+      "sha256": "68534840bcfdd2bffb6f0e8deb48684dd01e7f04ea2813267577afb906de1d13",
+      "bytes": 63632
+    },
+    "css/fonts/KaTeX_AMS-Regular.woff": {
+      "sha256": "30da91e84c893f875e252689faebdc590b2871145e8adc7f9a9d4dbd8ce0b251",
+      "bytes": 33516
+    },
+    "css/fonts/KaTeX_AMS-Regular.woff2": {
+      "sha256": "0cdd387c9590a1a9f9794560022dbb59654a7d86f187aa0c81495ad42d3a7308",
+      "bytes": 28076
+    },
+    "css/fonts/KaTeX_Caligraphic-Bold.ttf": {
+      "sha256": "07d8e303ce4fc12b4bb54f1004170dd190a1f3db45d400fe68060df3e0897268",
+      "bytes": 12368
+    },
+    "css/fonts/KaTeX_Caligraphic-Bold.woff": {
+      "sha256": "1ae6bd7475590e97e7f145a89e09ccde322f7a6bc0b91607b1c8b8ee28290fed",
+      "bytes": 7716
+    },
+    "css/fonts/KaTeX_Caligraphic-Bold.woff2": {
+      "sha256": "de7701e42cf1f4cf0b766c03fb27977207eee2f4fd5d76fa82188406da43ea4c",
+      "bytes": 6912
+    },
+    "css/fonts/KaTeX_Caligraphic-Regular.ttf": {
+      "sha256": "ed0b74372feefcbb9c0666b2e210da37b7e49fa7fbbf3eeb11db5f693dacfbb7",
+      "bytes": 12344
+    },
+    "css/fonts/KaTeX_Caligraphic-Regular.woff": {
+      "sha256": "3398dd02302557a793f2863f88e02d96ce10df2abffa07c8e9fa90775116e65c",
+      "bytes": 7656
+    },
+    "css/fonts/KaTeX_Caligraphic-Regular.woff2": {
+      "sha256": "5d53e70ad607c2352162dec9e0923fb54ecdafaccbf604cd8dcf7d00facb989b",
+      "bytes": 6908
+    },
+    "css/fonts/KaTeX_Fraktur-Bold.ttf": {
+      "sha256": "9163df9c7122432e6495b4229fa9071cf9ae86a758ae5efc4924ec2e1a6dbce1",
+      "bytes": 19584
+    },
+    "css/fonts/KaTeX_Fraktur-Bold.woff": {
+      "sha256": "9be7ceb88004ab8ad124082246fbfcca4091e36385d4ec6ed1df67375dad50fb",
+      "bytes": 13296
+    },
+    "css/fonts/KaTeX_Fraktur-Bold.woff2": {
+      "sha256": "74444efd593c005e3f4573b44524704c0af0a937fe911cca9e94068d0d140d3f",
+      "bytes": 11348
+    },
+    "css/fonts/KaTeX_Fraktur-Regular.ttf": {
+      "sha256": "1e6f9579e90e2cac37f8f60a597c436e075c114385652b7cbeb0dec0421291b3",
+      "bytes": 19572
+    },
+    "css/fonts/KaTeX_Fraktur-Regular.woff": {
+      "sha256": "5e28753be717dac97f559f49bc10be9cf3c124ddcabda6659d11cb68febc6463",
+      "bytes": 13208
+    },
+    "css/fonts/KaTeX_Fraktur-Regular.woff2": {
+      "sha256": "51814d270d06ff0255dba0799994fa4d8c84d11f09951d47595f4abb1f3602dc",
+      "bytes": 11316
+    },
+    "css/fonts/KaTeX_Main-Bold.ttf": {
+      "sha256": "138ac28d1663b3037e9c5f52371fa5c63d8324f4a38d22cd573e6ea3a3fd0cf8",
+      "bytes": 51336
+    },
+    "css/fonts/KaTeX_Main-Bold.woff": {
+      "sha256": "c76c5d696297d51b9cb1639c7da4334f0e7dec81b42b11213b5e25ef671bb822",
+      "bytes": 29912
+    },
+    "css/fonts/KaTeX_Main-Bold.woff2": {
+      "sha256": "0f60d1b897938ec918c8ce073092411baf9438f6739465693ff18b0f9d20b021",
+      "bytes": 25324
+    },
+    "css/fonts/KaTeX_Main-BoldItalic.ttf": {
+      "sha256": "70ee1f64a20f2048c21940ef46d0144fd215baa953ca69afd1e31e98544f708f",
+      "bytes": 32968
+    },
+    "css/fonts/KaTeX_Main-BoldItalic.woff": {
+      "sha256": "a6f7ec0d846ac7ad975adb8959c37ed49b94acbc4ae436db9ce9e20287e4a64c",
+      "bytes": 19412
+    },
+    "css/fonts/KaTeX_Main-BoldItalic.woff2": {
+      "sha256": "99cd42a3c072d918f2f44984a807cf7aa16e13545fd0875fc07c6c65f99e715b",
+      "bytes": 16780
+    },
+    "css/fonts/KaTeX_Main-Italic.ttf": {
+      "sha256": "0d85ae7cc30f23790a7f1a58c4a112fdca8aae769b6ba11429af1d98b1b6cb3a",
+      "bytes": 33580
+    },
+    "css/fonts/KaTeX_Main-Italic.woff": {
+      "sha256": "f1d6ef86f3b11a528bd5185199bd2443ecb2b0dead96d88674b5a2c12be24bdf",
+      "bytes": 19676
+    },
+    "css/fonts/KaTeX_Main-Italic.woff2": {
+      "sha256": "97479ca6cce906abc961ecac96faa5f9ca2e61b8e7670d475826bcdee9a7c267",
+      "bytes": 16988
+    },
+    "css/fonts/KaTeX_Main-Regular.ttf": {
+      "sha256": "d0332f52868370fd83ae7fa46470f90c8f2eab2fcf12bc4f88080b340c95a830",
+      "bytes": 53580
+    },
+    "css/fonts/KaTeX_Main-Regular.woff": {
+      "sha256": "c6368d87e8a1a3a5d337623d83d8dc4b868f242a9ad476237d6f8d1e0f168cdc",
+      "bytes": 30772
+    },
+    "css/fonts/KaTeX_Main-Regular.woff2": {
+      "sha256": "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866",
+      "bytes": 26272
+    },
+    "css/fonts/KaTeX_Math-BoldItalic.ttf": {
+      "sha256": "f9377ab0271cda59af24bcffbd46a4d0c8a3572ffafdbb38de2ad5ea7b0d5ee5",
+      "bytes": 31196
+    },
+    "css/fonts/KaTeX_Math-BoldItalic.woff": {
+      "sha256": "850c0af5c2238497febaf5e461d880bf458c341f42f4f330f1b1ab5698b1998e",
+      "bytes": 18668
+    },
+    "css/fonts/KaTeX_Math-BoldItalic.woff2": {
+      "sha256": "dc47344dbb6cb5b655c8460d561f4df5f501b90c804ad3c6cec65fe322351ab1",
+      "bytes": 16400
+    },
+    "css/fonts/KaTeX_Math-Italic.ttf": {
+      "sha256": "08ce98e51b04d58945a301e639e02b6998af29fdfd61a7b8afdd07bbfc479d4a",
+      "bytes": 31308
+    },
+    "css/fonts/KaTeX_Math-Italic.woff": {
+      "sha256": "8a8d244581371912b8f3f5a23e2437cb2a59cd9bcaebb0346e722c05737a2571",
+      "bytes": 18748
+    },
+    "css/fonts/KaTeX_Math-Italic.woff2": {
+      "sha256": "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264",
+      "bytes": 16440
+    },
+    "css/fonts/KaTeX_SansSerif-Bold.ttf": {
+      "sha256": "1ece03f79f95277d57dc7f6b435a74e1379b0d46104a8530286b60ff49369ea0",
+      "bytes": 24504
+    },
+    "css/fonts/KaTeX_SansSerif-Bold.woff": {
+      "sha256": "ece03cfd83e22c212cdef66feb8442d25a083beb988db3f1883f3f9738d750ba",
+      "bytes": 14408
+    },
+    "css/fonts/KaTeX_SansSerif-Bold.woff2": {
+      "sha256": "e99ae51144bf1232efcc1bfe5add36262c6866b0faab24fa75740e1b98577a62",
+      "bytes": 12216
+    },
+    "css/fonts/KaTeX_SansSerif-Italic.ttf": {
+      "sha256": "3931dd81faed86ba021bb2bbdc36f5bed9a38d6b4f4077aca59b265aa1b02083",
+      "bytes": 22364
+    },
+    "css/fonts/KaTeX_SansSerif-Italic.woff": {
+      "sha256": "91ee67500cc0129aa0ace3ac5c61ff1692102f0f31d02b69347fba35dcb75bf2",
+      "bytes": 14112
+    },
+    "css/fonts/KaTeX_SansSerif-Italic.woff2": {
+      "sha256": "00b26ac825e2095056396e0553b8ac26d3f8ad158c3826e28b4c45b385c4714a",
+      "bytes": 12028
+    },
+    "css/fonts/KaTeX_SansSerif-Regular.ttf": {
+      "sha256": "f36ea897e19f4a2e571d1e900e4e3710e438deb05a842486045ba0a3e616a4ad",
+      "bytes": 19436
+    },
+    "css/fonts/KaTeX_SansSerif-Regular.woff": {
+      "sha256": "11e4dc8a6471ff6d6ee561d53d10fde8f7489e798257ff449c5d37c197435605",
+      "bytes": 12316
+    },
+    "css/fonts/KaTeX_SansSerif-Regular.woff2": {
+      "sha256": "68e8c73ef42afd3ccec58bf0fba302cce448938e7fc020a5e31f8a952eee1342",
+      "bytes": 10344
+    },
+    "css/fonts/KaTeX_Script-Regular.ttf": {
+      "sha256": "1c67f068fea8bb09bf099c088b1cf64bd27516a6e07f4684344873564bb66a67",
+      "bytes": 16648
+    },
+    "css/fonts/KaTeX_Script-Regular.woff": {
+      "sha256": "d96cdf2b3bdd4d64a8fd5f74a4c467f123a8a73931cd435889f08ffaf9bf947a",
+      "bytes": 10588
+    },
+    "css/fonts/KaTeX_Script-Regular.woff2": {
+      "sha256": "036d4e95149b69ff9bcc0cd55771efeb25ffa3947293e69acd78d5ac328c684b",
+      "bytes": 9644
+    },
+    "css/fonts/KaTeX_Size1-Regular.ttf": {
+      "sha256": "95b6d2f1a50173bfedb8c63e1d1c99b10427d0a4df4201cb44513b226951a22b",
+      "bytes": 12228
+    },
+    "css/fonts/KaTeX_Size1-Regular.woff": {
+      "sha256": "c943cc986384f59e86bea5fd7dc50a9c4dfe567a7c05eb40d6790720dead97c9",
+      "bytes": 6496
+    },
+    "css/fonts/KaTeX_Size1-Regular.woff2": {
+      "sha256": "6b47c40166b6dbe21a5dfca7718413f2147fd2399be1ba605d8ad39cedf25dfe",
+      "bytes": 5468
+    },
+    "css/fonts/KaTeX_Size2-Regular.ttf": {
+      "sha256": "a6b2099fb555c60e3a0db3a08842ebf1d732c6eb4e4bf44913613bed4fc4e39b",
+      "bytes": 11508
+    },
+    "css/fonts/KaTeX_Size2-Regular.woff": {
+      "sha256": "2014c523c3210bcc166648c4d4cc57f05b747df07a24277bf71c51e67dc79e3d",
+      "bytes": 6188
+    },
+    "css/fonts/KaTeX_Size2-Regular.woff2": {
+      "sha256": "d04c54219f9eaec6d4d4fd42dfb28785975a4794d6b2fc71e566b9cd6db842dd",
+      "bytes": 5208
+    },
+    "css/fonts/KaTeX_Size3-Regular.ttf": {
+      "sha256": "500e04d54f0d51666332c9d2089aa803be22aa878eca539e59fa53c6e522b082",
+      "bytes": 7588
+    },
+    "css/fonts/KaTeX_Size3-Regular.woff": {
+      "sha256": "6ab6b62e9b62dae2c00dd90f791bd10950be0ecc3490d7d6045f51c2e8fe0949",
+      "bytes": 4420
+    },
+    "css/fonts/KaTeX_Size3-Regular.woff2": {
+      "sha256": "73d591271b1604960cb10bb90fee021670af7297017e0e98480b332d11f51995",
+      "bytes": 3624
+    },
+    "css/fonts/KaTeX_Size4-Regular.ttf": {
+      "sha256": "c647367d1dd4e162468717d020e1fc0f1dc5c26ebfdffbe55261713bf88c5877",
+      "bytes": 10364
+    },
+    "css/fonts/KaTeX_Size4-Regular.woff": {
+      "sha256": "99f9c6750b489c9462bf04900bd3f939df9b829339daaaaa99ef5495cdddea58",
+      "bytes": 5980
+    },
+    "css/fonts/KaTeX_Size4-Regular.woff2": {
+      "sha256": "a4af7d414440a1c1790825cfb700cf9cf43b0f2c4b04f0ebc523011ad9853ec0",
+      "bytes": 4928
+    },
+    "css/fonts/KaTeX_Typewriter-Regular.ttf": {
+      "sha256": "f01f3e87d9c6a61c0c081ceb577abd864eb00a612f7ac1620dd6915fad2ef5aa",
+      "bytes": 27556
+    },
+    "css/fonts/KaTeX_Typewriter-Regular.woff": {
+      "sha256": "e14fed02b1aba7ce9f5afd5844b5d0321b22351febc720e0de8b8723527609f7",
+      "bytes": 16028
+    },
+    "css/fonts/KaTeX_Typewriter-Regular.woff2": {
+      "sha256": "71d517d67827787cfabdf186914cc3358eda539e37931941f2b2fd4a21f68c0b",
+      "bytes": 13568
+    },
+    "css/hb.524cedb4c7b15b00cd781a86ccab851295f4c199478ef90432a67a7c5a5a947c.css": {
+      "sha256": "524cedb4c7b15b00cd781a86ccab851295f4c199478ef90432a67a7c5a5a947c",
+      "bytes": 261934
+    },
+    "css/hb.css.map": {
+      "sha256": "3458db45fef6996eae90dddfea81773985e2e07ba501216ad57caaf57b202b5d",
+      "bytes": 66553
+    },
+    "css/katex.min.5d83b25788f60202e7d48c66963a28fc746a3ccb783b2b3e6b7880932d020d17.css": {
+      "sha256": "5d83b25788f60202e7d48c66963a28fc746a3ccb783b2b3e6b7880932d020d17",
+      "bytes": 24740
+    },
+    "exams/ati-teas-7/cheat-sheet/ati-teas-7-cheat-sheet-full.pdf": {
+      "sha256": "f30de07f9ed1fa6408bf22c2813f066a0b91609e66b8d9c12552d938d065f515",
+      "bytes": 1664550
+    },
+    "exams/ati-teas-7/cheat-sheet/ati-teas-7-cheat-sheet.pdf": {
+      "sha256": "04e4996543fe58bffc941e876331c3f527e6057a11d7df1a2d0812d4e26fbee9",
+      "bytes": 1097822
+    },
+    "exams/ati-teas-7/cheat-sheet/figures/fig-blood-loop-4b8c9bde0906d1e4af5575234c70f63e56edb3b7f343f28145b4529e9152cb53.38e4cff919bf44eb7965f6a8df1a8c85.svg": {
+      "sha256": "4b8c9bde0906d1e4af5575234c70f63e56edb3b7f343f28145b4529e9152cb53",
+      "bytes": 4733
+    },
+    "exams/ati-teas-7/cheat-sheet/figures/fig-blood-loop-4b8c9bde0906d1e4af5575234c70f63e56edb3b7f343f28145b4529e9152cb53.svg": {
+      "sha256": "4b8c9bde0906d1e4af5575234c70f63e56edb3b7f343f28145b4529e9152cb53",
+      "bytes": 4733
+    },
+    "exams/ati-teas-7/cheat-sheet/figures/fig-blood-loop.puml": {
+      "sha256": "e239c9b6639b403203110d3380b6a0c573a21dcbe5aca5e6c28389b3656348c1",
+      "bytes": 581
+    },
+    "exams/ati-teas-7/cheat-sheet/figures/fig-clause-join-0f7919928f6585d6900ae79f09af5c33cf46242b4d75e11ced8970e826410d3a.3001b2226016aa9733af288132b6e719.svg": {
+      "sha256": "0f7919928f6585d6900ae79f09af5c33cf46242b4d75e11ced8970e826410d3a",
+      "bytes": 2621
+    },
+    "exams/ati-teas-7/cheat-sheet/figures/fig-clause-join-0f7919928f6585d6900ae79f09af5c33cf46242b4d75e11ced8970e826410d3a.svg": {
+      "sha256": "0f7919928f6585d6900ae79f09af5c33cf46242b4d75e11ced8970e826410d3a",
+      "bytes": 2621
+    },
+    "exams/ati-teas-7/cheat-sheet/figures/fig-clause-join.puml": {
+      "sha256": "4632dbbd1a33be245423896e91cc30183cd7b5da682d98d852d4963a374d0505",
+      "bytes": 587
+    },
+    "exams/ati-teas-7/cheat-sheet/figures/fig-composite-area-60a13676a4b47326a74f4e49924749b137dfee57904d30cf3cfec5daabe8cdb4.bd9c530a5cf21752d1c102d175941f97.svg": {
+      "sha256": "60a13676a4b47326a74f4e49924749b137dfee57904d30cf3cfec5daabe8cdb4",
+      "bytes": 1040
+    },
+    "exams/ati-teas-7/cheat-sheet/figures/fig-composite-area-60a13676a4b47326a74f4e49924749b137dfee57904d30cf3cfec5daabe8cdb4.svg": {
+      "sha256": "60a13676a4b47326a74f4e49924749b137dfee57904d30cf3cfec5daabe8cdb4",
+      "bytes": 1040
+    },
+    "exams/ati-teas-7/cheat-sheet/figures/fig-reading-evidence-f2eae3ad687a7a2fcaada5b345210d6693ef7228f62be7750685a1ea480ff0bd.333bd89a6d1ac44922e77ebdababf97a.svg": {
+      "sha256": "f2eae3ad687a7a2fcaada5b345210d6693ef7228f62be7750685a1ea480ff0bd",
+      "bytes": 2687
+    },
+    "exams/ati-teas-7/cheat-sheet/figures/fig-reading-evidence-f2eae3ad687a7a2fcaada5b345210d6693ef7228f62be7750685a1ea480ff0bd.svg": {
+      "sha256": "f2eae3ad687a7a2fcaada5b345210d6693ef7228f62be7750685a1ea480ff0bd",
+      "bytes": 2687
+    },
+    "exams/ati-teas-7/cheat-sheet/figures/fig-reading-evidence.puml": {
+      "sha256": "7381921136d71bd4f46f1a33ce1358c3859433d5c1656a6b1932b69682840814",
+      "bytes": 617
+    },
+    "exams/ati-teas-7/cheat-sheet/figures/fig-spring-data-cb11e2aa625765977c01115bdf12e2889a26099d4be1e87f8b3b5fa6cdc85d7e.c47d0645cf27e03f5ab3d6b791560c1e.svg": {
+      "sha256": "cb11e2aa625765977c01115bdf12e2889a26099d4be1e87f8b3b5fa6cdc85d7e",
+      "bytes": 1374
+    },
+    "exams/ati-teas-7/cheat-sheet/figures/fig-spring-data-cb11e2aa625765977c01115bdf12e2889a26099d4be1e87f8b3b5fa6cdc85d7e.svg": {
+      "sha256": "cb11e2aa625765977c01115bdf12e2889a26099d4be1e87f8b3b5fa6cdc85d7e",
+      "bytes": 1374
+    },
+    "exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-anatomy-physiology-4efaf1080800a78ab966a875a5521278f641b346daabd7167b69b34156a92e67.svg": {
+      "sha256": "4efaf1080800a78ab966a875a5521278f641b346daabd7167b69b34156a92e67",
+      "bytes": 11945
+    },
+    "exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-biology-chemistry-reasoning-ef94951050bfc6ad1a4f05e9060be2e40a7067fbef2c31f4838e50a83214c170.svg": {
+      "sha256": "ef94951050bfc6ad1a4f05e9060be2e40a7067fbef2c31f4838e50a83214c170",
+      "bytes": 12860
+    },
+    "exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-english-language-usage-dd86ae83cd491879cdaa7a31747a45432f1771df5ee0db8173aa166c94c9de5b.svg": {
+      "sha256": "dd86ae83cd491879cdaa7a31747a45432f1771df5ee0db8173aa166c94c9de5b",
+      "bytes": 11790
+    },
+    "exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-exam-reading-72ba337425902bd652572573ca599a19a3c4ff8c0711f6f8b0fd33dc08443464.svg": {
+      "sha256": "72ba337425902bd652572573ca599a19a3c4ff8c0711f6f8b0fd33dc08443464",
+      "bytes": 10390
+    },
+    "exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-measurement-data-032aeb22c6b7e1b8b45fc340b754d48ad83d567199aa12353c77d0d83d6de908.svg": {
+      "sha256": "032aeb22c6b7e1b8b45fc340b754d48ad83d567199aa12353c77d0d83d6de908",
+      "bytes": 9729
+    },
+    "exams/ati-teas-7/cheat-sheet/figures/sheet-ati-teas-7-numbers-algebra-c8bbe0727a534e8917142e9f578ae2a54b3cfb743dbab313e667221954417648.svg": {
+      "sha256": "c8bbe0727a534e8917142e9f578ae2a54b3cfb743dbab313e667221954417648",
+      "bytes": 10448
+    },
+    "exams/ati-teas-7/cheat-sheet/index.html": {
+      "sha256": "13a9d17ec04647a900fb06f9befaa04bbc55b7cef711f98faa38fd200833ef3c",
+      "bytes": 139811
+    },
+    "exams/ati-teas-7/exam-blueprint/index.html": {
+      "sha256": "20899b881537b1b0468fb26422c3e2ebff5ec08911a00597bc6dc7639db9a8ca",
+      "bytes": 8805
+    },
+    "exams/ati-teas-7/exam-experience/index.html": {
+      "sha256": "be1d3518121c148b3de89113ed3d504aeb944a196febbf9efaee7f30471ca00f",
+      "bytes": 8844
+    },
+    "exams/ati-teas-7/free-practice-exam/diagrams/question-diagram-f20762f5d7d99416ecac2ddd9187f1f1d5311e69a265a06b1cd535997eed4461.svg": {
+      "sha256": "f20762f5d7d99416ecac2ddd9187f1f1d5311e69a265a06b1cd535997eed4461",
+      "bytes": 2070
+    },
+    "exams/ati-teas-7/free-practice-exam/diagrams/question-diagram-fcc628f18c01e1c9c23864104b490c0072cb56bc09ebd813e5fa1977a4cb7541.svg": {
+      "sha256": "fcc628f18c01e1c9c23864104b490c0072cb56bc09ebd813e5fa1977a4cb7541",
+      "bytes": 5772
+    },
+    "exams/ati-teas-7/free-practice-exam/index.html": {
+      "sha256": "63ee149dc822564f896770b37151a702bb733f03161b5e57bc9c664472ec5830",
+      "bytes": 44268
+    },
+    "exams/ati-teas-7/free-practice-exam/questions.json": {
+      "sha256": "8489438916eead5e36aca7a59414daacb94a10421aa96dab30c80f09da15b085",
+      "bytes": 28661
+    },
+    "exams/ati-teas-7/index.html": {
+      "sha256": "c4cfd96646e27d431c0e54eea7307d4b7d6ad0ece7e84f22250db7adc07ee5d5",
+      "bytes": 11882
+    },
+    "exams/ati-teas-7/official-resources/index.html": {
+      "sha256": "e2a324eb13c6f7037a3e80747bc30b6d4ec393d50980abf32308049beedadd64",
+      "bytes": 8262
+    },
+    "exams/ati-teas-7/scenario-guide/index.html": {
+      "sha256": "f2a05856419dc1c5f6ee5c6bdf943471a277c55ade849e2d5853ee1eb8ce8028",
+      "bytes": 8378
+    },
+    "exams/ati-teas-7/study-plan/index.html": {
+      "sha256": "d11b01bd1e0467bb05e7536fdc5c76eeba2af85737f6a608aa766d9a0fc60219",
+      "bytes": 8604
+    },
+    "exams/ati-teas-7/updates/index.html": {
+      "sha256": "1639a931625a2d7e91ac43ecab924efb7a128f86812d409b79bce72eb043083c",
+      "bytes": 7555
+    },
+    "exams/hesi-a2/cheat-sheet/figures/fig-activation-energy-858fdbed75d07ba36ad5ea2c42e92dd8fef1d33d2083fb0d7ca1a91d26e2da0f.fb00fffac3b11ccdecd0e55a520f249e.svg": {
+      "sha256": "858fdbed75d07ba36ad5ea2c42e92dd8fef1d33d2083fb0d7ca1a91d26e2da0f",
+      "bytes": 1547
+    },
+    "exams/hesi-a2/cheat-sheet/figures/fig-activation-energy-858fdbed75d07ba36ad5ea2c42e92dd8fef1d33d2083fb0d7ca1a91d26e2da0f.svg": {
+      "sha256": "858fdbed75d07ba36ad5ea2c42e92dd8fef1d33d2083fb0d7ca1a91d26e2da0f",
+      "bytes": 1547
+    },
+    "exams/hesi-a2/cheat-sheet/figures/fig-circulation-d1bf422ecb61a8ce0e4a882e5352eea3f40cf2ed62f09f1ed01845e8caf1d93e.4d1929f5d2c29f14b8ebc55aeb59ef6c.svg": {
+      "sha256": "d1bf422ecb61a8ce0e4a882e5352eea3f40cf2ed62f09f1ed01845e8caf1d93e",
+      "bytes": 1974
+    },
+    "exams/hesi-a2/cheat-sheet/figures/fig-circulation-d1bf422ecb61a8ce0e4a882e5352eea3f40cf2ed62f09f1ed01845e8caf1d93e.svg": {
+      "sha256": "d1bf422ecb61a8ce0e4a882e5352eea3f40cf2ed62f09f1ed01845e8caf1d93e",
+      "bytes": 1974
+    },
+    "exams/hesi-a2/cheat-sheet/figures/fig-nephron-directions-27491e32a8819faf946786767226c22a3e09e1fed4f5d2c3dc4fc2c8b2da7e3e.060f93dd30f7e644e3ec576d43d7cfd7.svg": {
+      "sha256": "27491e32a8819faf946786767226c22a3e09e1fed4f5d2c3dc4fc2c8b2da7e3e",
+      "bytes": 1415
+    },
+    "exams/hesi-a2/cheat-sheet/figures/fig-nephron-directions-27491e32a8819faf946786767226c22a3e09e1fed4f5d2c3dc4fc2c8b2da7e3e.svg": {
+      "sha256": "27491e32a8819faf946786767226c22a3e09e1fed4f5d2c3dc4fc2c8b2da7e3e",
+      "bytes": 1415
+    },
+    "exams/hesi-a2/cheat-sheet/figures/fig-photosynthesis-flow-cf3f1d31c22916a008469d19c49e6211f0e5d235554fd7bb9ffc363d6f64d96a.5e42ecfd556fccf096638fca2c6cc808.svg": {
+      "sha256": "cf3f1d31c22916a008469d19c49e6211f0e5d235554fd7bb9ffc363d6f64d96a",
+      "bytes": 1864
+    },
+    "exams/hesi-a2/cheat-sheet/figures/fig-photosynthesis-flow-cf3f1d31c22916a008469d19c49e6211f0e5d235554fd7bb9ffc363d6f64d96a.svg": {
+      "sha256": "cf3f1d31c22916a008469d19c49e6211f0e5d235554fd7bb9ffc363d6f64d96a",
+      "bytes": 1864
+    },
+    "exams/hesi-a2/cheat-sheet/figures/fig-reading-evidence-d8204ebb179f5a6d7ebafb5b47dac64b1d67047a4c927ef36027b097f3d1f4fc.aead830c5a3184541d4d7f89748f8c2b.svg": {
+      "sha256": "d8204ebb179f5a6d7ebafb5b47dac64b1d67047a4c927ef36027b097f3d1f4fc",
+      "bytes": 7327
+    },
+    "exams/hesi-a2/cheat-sheet/figures/fig-reading-evidence-d8204ebb179f5a6d7ebafb5b47dac64b1d67047a4c927ef36027b097f3d1f4fc.svg": {
+      "sha256": "d8204ebb179f5a6d7ebafb5b47dac64b1d67047a4c927ef36027b097f3d1f4fc",
+      "bytes": 7327
+    },
+    "exams/hesi-a2/cheat-sheet/figures/fig-reading-evidence.puml": {
+      "sha256": "2f5ff5b9cfb7165df932883cc42088fdbfe501b0ff1ed9bb88e61107926db1e6",
+      "bytes": 400
+    },
+    "exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-anatomy-a7bb8d221c1802d698b176a9896b77f157cb32b5866f15878e9474903afcf7cb.svg": {
+      "sha256": "a7bb8d221c1802d698b176a9896b77f157cb32b5866f15878e9474903afcf7cb",
+      "bytes": 12841
+    },
+    "exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-biology-97d8699f1b776401982414e3ec7413ded6791ded9f67153fdae73cb06369bcac.svg": {
+      "sha256": "97d8699f1b776401982414e3ec7413ded6791ded9f67153fdae73cb06369bcac",
+      "bytes": 10512
+    },
+    "exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-chemistry-0443cd51d4801362f8f689d3bce2cf1c1bc4076c116e93dc75905067b881ab19.svg": {
+      "sha256": "0443cd51d4801362f8f689d3bce2cf1c1bc4076c116e93dc75905067b881ab19",
+      "bytes": 11326
+    },
+    "exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-grammar-acfeb519b2e6514781d6aaf2632bedf14b3f0a117270b732f106a6cbdc924f85.svg": {
+      "sha256": "acfeb519b2e6514781d6aaf2632bedf14b3f0a117270b732f106a6cbdc924f85",
+      "bytes": 11013
+    },
+    "exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-math-4834c437ef9fc5b1bccb26197232ce9fefd0d6b846af00b0d88751f6be00c1c8.svg": {
+      "sha256": "4834c437ef9fc5b1bccb26197232ce9fefd0d6b846af00b0d88751f6be00c1c8",
+      "bytes": 8699
+    },
+    "exams/hesi-a2/cheat-sheet/figures/sheet-hesi-a2-reading-vocab-78790916c5a87340afcefc289855c02f359d10e8c301c10b9747bb68f25eb510.svg": {
+      "sha256": "78790916c5a87340afcefc289855c02f359d10e8c301c10b9747bb68f25eb510",
+      "bytes": 11315
+    },
+    "exams/hesi-a2/cheat-sheet/hesi-a2-cheat-sheet-full.pdf": {
+      "sha256": "213681a4f08cfe4a499e3600c53d1791aff06d8b0f232cab036b42d31e14b150",
+      "bytes": 1667663
+    },
+    "exams/hesi-a2/cheat-sheet/hesi-a2-cheat-sheet.pdf": {
+      "sha256": "85e51bc059a45d00cf31219482b05454919535d42b5815e7c7944126111a935b",
+      "bytes": 1405691
+    },
+    "exams/hesi-a2/cheat-sheet/index.html": {
+      "sha256": "e5a2023e872ce160635e7483e0a0610171ff7e6963952d1a8768061194769623",
+      "bytes": 135223
+    },
+    "exams/hesi-a2/exam-blueprint/index.html": {
+      "sha256": "eac14e5b52760febb752ba8d7d0650d230186d8cb3c494d4f7cadedf1a6b3b64",
+      "bytes": 9836
+    },
+    "exams/hesi-a2/exam-experience/index.html": {
+      "sha256": "5c5b787d51a102e5b600c690aaef1b06fd07f5e5efafcd78ae8dd42519d9cb54",
+      "bytes": 9352
+    },
+    "exams/hesi-a2/free-practice-exam/diagrams/question-diagram-926f1ff15f3b55620fe6b2008c2cca2692cdad680aa435f58c623460e48be419.svg": {
+      "sha256": "926f1ff15f3b55620fe6b2008c2cca2692cdad680aa435f58c623460e48be419",
+      "bytes": 2354
+    },
+    "exams/hesi-a2/free-practice-exam/index.html": {
+      "sha256": "d68d5aff6677cd03191fa1757e90d999586ff819ff88046c60e91114f77baa3b",
+      "bytes": 33721
+    },
+    "exams/hesi-a2/free-practice-exam/questions.json": {
+      "sha256": "eb69ee521ba728dc9d0dbece9cb40208f577db4a0a3edff0a19e9e4ff6ebad0b",
+      "bytes": 26269
+    },
+    "exams/hesi-a2/index.html": {
+      "sha256": "154ce6d7aa484f52f88c714e69209948b8b34cbce249175138da4f3f5fae7dfa",
+      "bytes": 12072
+    },
+    "exams/hesi-a2/official-resources/index.html": {
+      "sha256": "fb73c3f821b3e8abc22e65fd5a95e20270aacdd06ef3a9b324b19a869d8c4eaf",
+      "bytes": 9656
+    },
+    "exams/hesi-a2/scenario-guide/index.html": {
+      "sha256": "d90375992208bb9c45a594ff1ca1f1ae0893a9f7592f9648cab8ca08dd4d4dbb",
+      "bytes": 10105
+    },
+    "exams/hesi-a2/study-plan/index.html": {
+      "sha256": "bfbd84e117281dc39eca6dd21d24ee1f063edbb7cd82c29f642a73818b2b1414",
+      "bytes": 10379
+    },
+    "exams/hesi-a2/updates/index.html": {
+      "sha256": "38bcec434cd707746c5e98a07a2d33efa48b34ccd83156610910a143ea036b99",
+      "bytes": 7672
+    },
+    "exams/index.html": {
+      "sha256": "df2c2bef3bcb9cb3aa6c21c7f6a1cba8d85dab00d5bcc21bb93b22ac4e0c626a",
+      "bytes": 9559
+    },
+    "exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-3e6a92674e857dceacb9e5b3542195f81198d9bf64f1c2c2327241433fbf19df.svg": {
+      "sha256": "3e6a92674e857dceacb9e5b3542195f81198d9bf64f1c2c2327241433fbf19df",
+      "bytes": 3392
+    },
+    "exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-466f4bf549d9df5be92a980e8a75a4b12265685ebb5b1f984c07ec084d90ae90.svg": {
+      "sha256": "466f4bf549d9df5be92a980e8a75a4b12265685ebb5b1f984c07ec084d90ae90",
+      "bytes": 1565
+    },
+    "exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-4a9c459497ea59912058f049b282fc8c03fcefa322a141ab97ad4e59060bad45.svg": {
+      "sha256": "4a9c459497ea59912058f049b282fc8c03fcefa322a141ab97ad4e59060bad45",
+      "bytes": 2951
+    },
+    "exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-9dd6e2a9eb8e5b5e0b4f8ba3fef630c470d5a7bf65de2cd097e292832e1f8fb8.svg": {
+      "sha256": "9dd6e2a9eb8e5b5e0b4f8ba3fef630c470d5a7bf65de2cd097e292832e1f8fb8",
+      "bytes": 2222
+    },
+    "exams/kaplan-knat/cheat-sheet/diagrams/question-diagram-db353d608737f42cca79ef0c46a20e092fb69132827975630f6a38d0b8e07821.svg": {
+      "sha256": "db353d608737f42cca79ef0c46a20e092fb69132827975630f6a38d0b8e07821",
+      "bytes": 2219
+    },
+    "exams/kaplan-knat/cheat-sheet/figures/sheet-knat-digestion-defense-senses.svg": {
+      "sha256": "56971031c25c21c73d99d7b5b7a159544e0e28a78c78a072ffd42eb84f94b21b",
+      "bytes": 11298
+    },
+    "exams/kaplan-knat/cheat-sheet/figures/sheet-knat-heart-lungs-blood.svg": {
+      "sha256": "e6096262ed11b0f26d81f530a26e976a145349eca930fb3e8fd8f6ab390b8511",
+      "bytes": 10477
+    },
+    "exams/kaplan-knat/cheat-sheet/figures/sheet-knat-mathematics.svg": {
+      "sha256": "81209e68cba1beaa2e27c8f1c5bcc2d282aa1a2f03f4eba31350a2d2ae83c22b",
+      "bytes": 10742
+    },
+    "exams/kaplan-knat/cheat-sheet/figures/sheet-knat-reading.svg": {
+      "sha256": "50964a4884726894bc93e8ad66763c6a1d8dc149748acf58d96e87a8000913ef",
+      "bytes": 10013
+    },
+    "exams/kaplan-knat/cheat-sheet/figures/sheet-knat-renal-feedback.svg": {
+      "sha256": "154308bbeae76d1e7841752744a670d8273a132f57aead3d6dfdb118f40e2a17",
+      "bytes": 10782
+    },
+    "exams/kaplan-knat/cheat-sheet/figures/sheet-knat-writing.svg": {
+      "sha256": "1d145925f3ef0245124fb457d7573fa6c410ea19dcf732febe89838c4f22dc10",
+      "bytes": 10235
+    },
+    "exams/kaplan-knat/cheat-sheet/index.html": {
+      "sha256": "bac36ec9f4e1b05382d55085fb35b5bcdacc15bf0194ed464e91f860c0b984eb",
+      "bytes": 131813
+    },
+    "exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet-full.pdf": {
+      "sha256": "3827105a2b5169689c794707dd3f339ab9839714b858348700ca73c41fc0957a",
+      "bytes": 1271281
+    },
+    "exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet.pdf": {
+      "sha256": "6ebdf2a09be7ad211f939306e8d17ec1c08627214dcc1b50ee03bf23d2cf41e7",
+      "bytes": 1129334
+    },
+    "exams/kaplan-knat/exam-blueprint/index.html": {
+      "sha256": "bfd1aaa1d9869dd39641f26e8b8cc7c9e55e1947d7c768d8d9fdeeceb72be3f9",
+      "bytes": 13430
+    },
+    "exams/kaplan-knat/exam-experience/index.html": {
+      "sha256": "cf403661e516e27acc3d78d294e0c5df530ff3521fb056e91670c82b44c38c6b",
+      "bytes": 11851
+    },
+    "exams/kaplan-knat/free-practice-exam/diagrams/question-diagram-6ccc2c2cdbc23383adaedb990344a4849ee84475c14f350af5d645ed554ad4fb.svg": {
+      "sha256": "6ccc2c2cdbc23383adaedb990344a4849ee84475c14f350af5d645ed554ad4fb",
+      "bytes": 2349
+    },
+    "exams/kaplan-knat/free-practice-exam/diagrams/question-diagram-87fd35074e6ad08c7fa206c9a05b4c7d063e2d607f7ddddda6ce96d7421749c8.svg": {
+      "sha256": "87fd35074e6ad08c7fa206c9a05b4c7d063e2d607f7ddddda6ce96d7421749c8",
+      "bytes": 704
+    },
+    "exams/kaplan-knat/free-practice-exam/index.html": {
+      "sha256": "b0bcaaf70284d87d9d5751fb5e0c484357c4d7f7e3bcaeb9b2bc9cfc614dbed4",
+      "bytes": 36289
+    },
+    "exams/kaplan-knat/free-practice-exam/questions.json": {
+      "sha256": "cc45c697bcaa47b3a35dad38dabf15cbd3f01311f54788fcdbdcca54b91eb8f9",
+      "bytes": 28914
+    },
+    "exams/kaplan-knat/index.html": {
+      "sha256": "dfd0ef71e57dedf87849b4ac7cc530954adc5c9d56b8181fb0637c69d909dc74",
+      "bytes": 14797
+    },
+    "exams/kaplan-knat/official-resources/index.html": {
+      "sha256": "8577cef7a419757bb8ab202cac7dc2b31a824f9e84c0d4182012e9dd6e7170fe",
+      "bytes": 12720
+    },
+    "exams/kaplan-knat/study-plan/index.html": {
+      "sha256": "b8f0cb6eeeef4cb9236ffdb6fa3ce5310de5e77b88dd21d2f2dc5baf96279484",
+      "bytes": 14566
+    },
+    "exams/kaplan-knat/updates/index.html": {
+      "sha256": "5bf7e8485f9a9cba788bd325fa7d7568a394c6fa0e6cb6a7cd909ab5760f7df0",
+      "bytes": 7758
+    },
+    "exams/nln-nex/cheat-sheet/figures/fig-blood-circuit-bc01a70acc0f0f25ff2c7ad4bbab7cc99051be688315dedcbb4ee24ed8e9f295.ac81616d1f528fbcbfaeaaec5617be9e.svg": {
+      "sha256": "bc01a70acc0f0f25ff2c7ad4bbab7cc99051be688315dedcbb4ee24ed8e9f295",
+      "bytes": 1848
+    },
+    "exams/nln-nex/cheat-sheet/figures/fig-blood-circuit-bc01a70acc0f0f25ff2c7ad4bbab7cc99051be688315dedcbb4ee24ed8e9f295.svg": {
+      "sha256": "bc01a70acc0f0f25ff2c7ad4bbab7cc99051be688315dedcbb4ee24ed8e9f295",
+      "bytes": 1848
+    },
+    "exams/nln-nex/cheat-sheet/figures/fig-osmosis-direction-590473a39bbb61dd3718d4e1e9e8dd8d2274cf544af4a51d393fd75b054dddb0.090df7d18ecba2af90d15f5b6fa9cbfd.svg": {
+      "sha256": "590473a39bbb61dd3718d4e1e9e8dd8d2274cf544af4a51d393fd75b054dddb0",
+      "bytes": 1670
+    },
+    "exams/nln-nex/cheat-sheet/figures/fig-osmosis-direction-590473a39bbb61dd3718d4e1e9e8dd8d2274cf544af4a51d393fd75b054dddb0.svg": {
+      "sha256": "590473a39bbb61dd3718d4e1e9e8dd8d2274cf544af4a51d393fd75b054dddb0",
+      "bytes": 1670
+    },
+    "exams/nln-nex/cheat-sheet/figures/fig-prevention-purpose-d0080eb39d72aeb681a9ed0da60fa706ae88957857598f5dab6e35b1a8ea2c0f.9a294f29dc1b398323efc071a51fec00.svg": {
+      "sha256": "d0080eb39d72aeb681a9ed0da60fa706ae88957857598f5dab6e35b1a8ea2c0f",
+      "bytes": 3020
+    },
+    "exams/nln-nex/cheat-sheet/figures/fig-prevention-purpose-d0080eb39d72aeb681a9ed0da60fa706ae88957857598f5dab6e35b1a8ea2c0f.svg": {
+      "sha256": "d0080eb39d72aeb681a9ed0da60fa706ae88957857598f5dab6e35b1a8ea2c0f",
+      "bytes": 3020
+    },
+    "exams/nln-nex/cheat-sheet/figures/fig-reading-evidence-1ae7ebe4f03b302d2ca61afda4fbb6b097bb2d1bcfd74413672e1c1bfaf1d3c9.caa7217a9c15a368ce27ff0c2d3360c9.svg": {
+      "sha256": "1ae7ebe4f03b302d2ca61afda4fbb6b097bb2d1bcfd74413672e1c1bfaf1d3c9",
+      "bytes": 3646
+    },
+    "exams/nln-nex/cheat-sheet/figures/fig-reading-evidence-1ae7ebe4f03b302d2ca61afda4fbb6b097bb2d1bcfd74413672e1c1bfaf1d3c9.svg": {
+      "sha256": "1ae7ebe4f03b302d2ca61afda4fbb6b097bb2d1bcfd74413672e1c1bfaf1d3c9",
+      "bytes": 3646
+    },
+    "exams/nln-nex/cheat-sheet/figures/fig-unit-cancellation-58456c4149e863775fbcc4394a79e105d58c582bc99df53d0ff95900d548584f.fccef6e14dcd6f6b87e12118be7c93d2.svg": {
+      "sha256": "58456c4149e863775fbcc4394a79e105d58c582bc99df53d0ff95900d548584f",
+      "bytes": 1410
+    },
+    "exams/nln-nex/cheat-sheet/figures/fig-unit-cancellation-58456c4149e863775fbcc4394a79e105d58c582bc99df53d0ff95900d548584f.svg": {
+      "sha256": "58456c4149e863775fbcc4394a79e105d58c582bc99df53d0ff95900d548584f",
+      "bytes": 1410
+    },
+    "exams/nln-nex/cheat-sheet/figures/sheet-nex-anatomy-physiology-91738208b3387048cfd3bccddf5d29bb0d7a788d06ed05fce175899bce853506.svg": {
+      "sha256": "91738208b3387048cfd3bccddf5d29bb0d7a788d06ed05fce175899bce853506",
+      "bytes": 10535
+    },
+    "exams/nln-nex/cheat-sheet/figures/sheet-nex-biology-e8ad326de2ff8dafa27170e5285e5bcdc254cf02c5fa0d719d3b1453c2a47144.svg": {
+      "sha256": "e8ad326de2ff8dafa27170e5285e5bcdc254cf02c5fa0d719d3b1453c2a47144",
+      "bytes": 10511
+    },
+    "exams/nln-nex/cheat-sheet/figures/sheet-nex-chemistry-health-bbffc79ef315cfed3538515cacf05a4013c2bb3d0d732e5350fcc3188fcec8f9.svg": {
+      "sha256": "bbffc79ef315cfed3538515cacf05a4013c2bb3d0d732e5350fcc3188fcec8f9",
+      "bytes": 9394
+    },
+    "exams/nln-nex/cheat-sheet/figures/sheet-nex-exam-map-adc20b8b728de105c42fa3ccef2b29664181918361ac5ad6c67946f81d9cfa98.svg": {
+      "sha256": "adc20b8b728de105c42fa3ccef2b29664181918361ac5ad6c67946f81d9cfa98",
+      "bytes": 9576
+    },
+    "exams/nln-nex/cheat-sheet/figures/sheet-nex-math-0bb0e25625727c596afda64e45cfbcc963135110b04c4604dcffe5132d085d44.svg": {
+      "sha256": "0bb0e25625727c596afda64e45cfbcc963135110b04c4604dcffe5132d085d44",
+      "bytes": 9805
+    },
+    "exams/nln-nex/cheat-sheet/figures/sheet-nex-verbal-3a4322ed62d5bfa9ed3988149b4dbb15cc847bc55703cfa48b912a3f3335b864.svg": {
+      "sha256": "3a4322ed62d5bfa9ed3988149b4dbb15cc847bc55703cfa48b912a3f3335b864",
+      "bytes": 8837
+    },
+    "exams/nln-nex/cheat-sheet/index.html": {
+      "sha256": "ba9adef337b3460b523b353e5e9d48023b24f632b325b0023b12401bb2485d65",
+      "bytes": 138883
+    },
+    "exams/nln-nex/cheat-sheet/nln-nex-cheat-sheet-full.pdf": {
+      "sha256": "e07a2846a035b8fd7b63a8eb3895e9f58256f71ca2faca980446960dcb60bf4c",
+      "bytes": 1521158
+    },
+    "exams/nln-nex/cheat-sheet/nln-nex-cheat-sheet.pdf": {
+      "sha256": "9715d2504ebd8586eec456036475a1a5c0799afa017fd0c3f8bf6d5ac0a4687f",
+      "bytes": 1117833
+    },
+    "exams/nln-nex/exam-blueprint/index.html": {
+      "sha256": "506ab17ddaae30d47b032874af3b9da954c09078d716653feab940cd07044c73",
+      "bytes": 13746
+    },
+    "exams/nln-nex/exam-experience/index.html": {
+      "sha256": "00ff406a769689f529b341aa0f6308b9b3bd49fb0c27483b4b5ce7bbd62182fd",
+      "bytes": 12644
+    },
+    "exams/nln-nex/free-practice-exam/diagrams/question-diagram-14b7607b8505949678d7f13dd3035aebcf3579b8cda13b1740b94abbf602805a.svg": {
+      "sha256": "14b7607b8505949678d7f13dd3035aebcf3579b8cda13b1740b94abbf602805a",
+      "bytes": 17481
+    },
+    "exams/nln-nex/free-practice-exam/diagrams/question-diagram-d8d365d728b029ce86be604a63692786c904fd98067f084d986c4dcb31e28d9b.svg": {
+      "sha256": "d8d365d728b029ce86be604a63692786c904fd98067f084d986c4dcb31e28d9b",
+      "bytes": 11364
+    },
+    "exams/nln-nex/free-practice-exam/index.html": {
+      "sha256": "db6d5cc71861f71a52eb82866fad172523ac5a097316937e0ba002d867c61c23",
+      "bytes": 62735
+    },
+    "exams/nln-nex/free-practice-exam/questions.json": {
+      "sha256": "8774141640f1796dcd9c86133e448c859abebf93e472b783edc13bb782d02af7",
+      "bytes": 27814
+    },
+    "exams/nln-nex/index.html": {
+      "sha256": "b059a53eef7bd6b9343b215b0a485c779a37e7624418994fe7f335240fde7843",
+      "bytes": 12306
+    },
+    "exams/nln-nex/official-resources/index.html": {
+      "sha256": "e126c484a8edb63685be7217c56e02848901d3fa193431ab33b20361ddd3eff8",
+      "bytes": 11573
+    },
+    "exams/nln-nex/study-plan/index.html": {
+      "sha256": "738855b9bb129dc5a5379efa8f31aaaf82ed0a75eb643bfbb4b686b2f69e247e",
+      "bytes": 15190
+    },
+    "exams/nln-nex/updates/index.html": {
+      "sha256": "d0571c110bf993a5b1bb0f1b41e1721214d534479cb8fa3d2e6a599657a51f7d",
+      "bytes": 7629
+    },
+    "favicon.svg": {
+      "sha256": "0fb5579e86c5fcd282c6f13ef0b0fab7865e303a522349ab530b484dc94bcfac",
+      "bytes": 427
+    },
+    "getting-started/diagrams/question-diagram-cb37e1ed6e9f656dd82a45ecae6a6774303ff438e358ada0f1d7f1d16723f18e.svg": {
+      "sha256": "cb37e1ed6e9f656dd82a45ecae6a6774303ff438e358ada0f1d7f1d16723f18e",
+      "bytes": 847
+    },
+    "getting-started/index.html": {
+      "sha256": "d81337130fa2c009e35b48db8550eb53a2fa946813c02ce1135f227279e97401",
+      "bytes": 13309
+    },
+    "images/next-chapter.svg": {
+      "sha256": "f9bfab4edfc22f8055dcd49458f6406c8e17404b906fc928ecbf6a125635b4df",
+      "bytes": 3623
+    },
+    "images/social/ati-teas-7-1a6d2935dda41ae0.png": {
+      "sha256": "7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424",
+      "bytes": 87752
+    },
+    "images/social/ati-teas-7-1a6d2935dda41ae0.svg": {
+      "sha256": "1a6d2935dda41ae0fffcd60ef8b4bcceab058fc1840d75c9fb4baf4b5122f211",
+      "bytes": 4877
+    },
+    "images/social/hesi-a2-139e843deccb7d0a.png": {
+      "sha256": "98c190f0a42713073e583c1676afcb89c563390d8e12fd9a3cf04cd643bea30f",
+      "bytes": 86268
+    },
+    "images/social/hesi-a2-139e843deccb7d0a.svg": {
+      "sha256": "139e843deccb7d0a845bc373774cc7e37714355b62eb3c3da601f5df01871749",
+      "bytes": 4894
+    },
+    "images/social/kaplan-knat-662073807d5ecc22.png": {
+      "sha256": "6d5ccfecfd46774a0adb2f0b00630de43685caf2788b70d9b65eef2fa707f39a",
+      "bytes": 91004
+    },
+    "images/social/kaplan-knat-662073807d5ecc22.svg": {
+      "sha256": "662073807d5ecc22bfd11aadcc7c703c4e5beb9f4b40ea57ac4ec4ddae53ef20",
+      "bytes": 4919
+    },
+    "images/social/nln-nex-9e8c7ef2437fed1a.png": {
+      "sha256": "b0a6bca9c079fe58b335fc34a5fc36012257d86dc4463542eb6318caced38ed3",
+      "bytes": 87631
+    },
+    "images/social/nln-nex-9e8c7ef2437fed1a.svg": {
+      "sha256": "9e8c7ef2437fed1ae65e33f3b801b947c3f981ef33cf028d5fc4b4f0653f73e8",
+      "bytes": 4895
+    },
+    "images/social/site-01ee8cdf32251b31.png": {
+      "sha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "bytes": 104872
+    },
+    "images/social/site-01ee8cdf32251b31.svg": {
+      "sha256": "01ee8cdf32251b312b19eb76f5cddffd1d24d615fdd757502a9b2ec7ee160757",
+      "bytes": 5029
+    },
+    "index.html": {
+      "sha256": "7da4dc7a0da056dbfc8a6538a600773b8f3f73ca5820bfa6f3596e31043cc79a",
+      "bytes": 12540
+    },
+    "js/hb.97e6620140dc7253a0d9696f481ec5943d49b32850d1d0c88ba03b3f68e567e6.js": {
+      "sha256": "97e6620140dc7253a0d9696f481ec5943d49b32850d1d0c88ba03b3f68e567e6",
+      "bytes": 16225
+    },
+    "js/init.8669f048a0e9a5d47dc657306109ab437da6683ad925fbd6a451aef72542a787.js": {
+      "sha256": "8669f048a0e9a5d47dc657306109ab437da6683ad925fbd6a451aef72542a787",
+      "bytes": 25
+    },
+    "js/katex.3bb9ac93322bf93bc6b72dc761d7845e4501ba8200aa27eb68cb8f650731e93b.js": {
+      "sha256": "3bb9ac93322bf93bc6b72dc761d7845e4501ba8200aa27eb68cb8f650731e93b",
+      "bytes": 276570
+    },
+    "js/math.min.643ebbc21b20dafea93ce42f23cbd23534cb301d4184582c7182d2fffa775d5d.js": {
+      "sha256": "643ebbc21b20dafea93ce42f23cbd23534cb301d4184582c7182d2fffa775d5d",
+      "bytes": 928
+    },
+    "js/site.min.6d93bc83d2571ed4eb1806df098a287301b8718744fbc427b5730add000362f0.js": {
+      "sha256": "6d93bc83d2571ed4eb1806df098a287301b8718744fbc427b5730add000362f0",
+      "bytes": 1596
+    },
+    "privacy/index.html": {
+      "sha256": "6cd258e6ee8eb50cda6eb68f926115c413091e71617994b3f2a0693c24ca860a",
+      "bytes": 11080
+    },
+    "robots.txt": {
+      "sha256": "fd89345af6aca5dab85f2aa6a830e270a362b1fa6b5f19607ddd773a081ed651",
+      "bytes": 14
+    },
+    "sitemap.xml": {
+      "sha256": "0ec500f48949b31b6017c09fede0bf76ad06cef84bd0306b82ecee792f425e5c",
+      "bytes": 3985
+    },
+    "terms/index.html": {
+      "sha256": "675043de5abf1067da7a6ec117c14817b42f448092ce35f04eb3ce6be1232712",
+      "bytes": 11745
+    }
+  }
+}

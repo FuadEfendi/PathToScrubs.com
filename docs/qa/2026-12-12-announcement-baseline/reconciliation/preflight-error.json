@@ -1,0 +1,19 @@
+{
+  "status": "STOPPED_BEFORE_UPLOAD",
+  "recordedAtUtc": "2026-12-12T16:07:43.460421+00:00",
+  "failedStage": "stylesheet artifact discovery in local assembly comparison",
+  "cause": "Guard assumed hb.min.<hash>.css; actual generated artifact shape differs. No upload was started.",
+  "priorCSSFiles": [
+    "css/hb.a70b062f744c15e1badbf9509a1e52d276b356c6fc4bcbf16aff965437781d53.css",
+    "css/katex.min.5d83b25788f60202e7d48c66963a28fc746a3ccb783b2b3e6b7880932d020d17.css"
+  ],
+  "proposedCSSFiles": [
+    "css/hb.524cedb4c7b15b00cd781a86ccab851295f4c199478ef90432a67a7c5a5a947c.css",
+    "css/katex.min.5d83b25788f60202e7d48c66963a28fc746a3ccb783b2b3e6b7880932d020d17.css"
+  ],
+  "productionWrites": 0,
+  "fullPriorAssembly": "PASS301/301",
+  "appSnapshotAndLiveIdentity": "PASS",
+  "continuation": "Await root review of corrected positive reconciliation before upload.",
+  "additionalResolvedAssumption": "Existing sitemap ancestor rows advance lastmod when their new Updates leaf is dated December12. Exact four-hub lastmod-only changes verified in sitemap-reconciliation.json; no unexplained URL/content change."
+}
