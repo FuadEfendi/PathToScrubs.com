@@ -20,7 +20,9 @@ All questions here use four options with one correct answer. The official ATI as
 
 ## Reading
 
-### Question 1
+<span id="question-1"></span>
+
+### Question 1 {#question-ati_ati-teas-7_t1_s1_lo20_APPLY-MCQ-P}
 
 The city reports the number of open appointments for two services at four centers on an upcoming Friday and Saturday.
 

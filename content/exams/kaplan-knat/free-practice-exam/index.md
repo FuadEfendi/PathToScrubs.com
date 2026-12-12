@@ -22,7 +22,9 @@ Each question has four options and one correct answer. These original questions 
 
 ## Reading
 
-### Question 1
+<span id="question-1"></span>
+
+### Question 1 {#question-kaplan_kaplan-knat_t1_s1_lo1_APPLY-MCQ-P}
 
 At a city museum, volunteers watched how people looking for the map gallery chose between two hallways. The museum first placed its lobby directory beside the entrance, then moved it to the spot where the lobby opened onto the two hallways. The wall arrows and the information desk stayed in place. The volunteers grouped visitors by whether they had been to the gallery before, not by whether they had been to the museum.
 

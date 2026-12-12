@@ -20,7 +20,9 @@ Each question has four options and one correct answer. Your school chooses which
 
 ## Basic Math Skills
 
-### Question 1
+<span id="question-1"></span>
+
+### Question 1 {#question-elsevier_hesi-a2_t1_s2_lo6_APPLY-MCQ-P}
 
 A roll holds 9 yards of ribbon. A volunteer cuts off one piece measuring \(2\frac{5}{8}\) yards for a display.
 

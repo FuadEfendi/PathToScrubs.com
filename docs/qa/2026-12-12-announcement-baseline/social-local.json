@@ -1,0 +1,494 @@
+{
+  "status": "PASS",
+  "checkedAtUtc": "2026-12-12T16:00:24.903891+00:00",
+  "verificationKind": "source_build",
+  "build": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/release/announcement-baseline-20261212/scrubs-announcement-baseline-20261212/preview-public",
+  "liveBase": null,
+  "manifestSha256": "0cb6b94efc62ed94f1ffd6a3497d89b349f38ab964b2235e2a991b72adfc1d85",
+  "site": {
+    "examId": null,
+    "title": "Path to Scrubs",
+    "label": "Path to Scrubs",
+    "route": "/",
+    "source": "site",
+    "alt": "Path to Scrubs — original nursing and healthcare exam practice",
+    "image": "/images/social/site-01ee8cdf32251b31.png",
+    "svg": "/images/social/site-01ee8cdf32251b31.svg",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png",
+    "svgSha256": "01ee8cdf32251b312b19eb76f5cddffd1d24d615fdd757502a9b2ec7ee160757",
+    "pngSha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a"
+  },
+  "sourceHashes": {
+    "scripts/social_share.py": "3baf368d7c84267a1e2c2367b69e6bd6230082a5c52974e623a3c088c5568852",
+    "static/images/next-chapter.svg": "f9bfab4edfc22f8055dcd49458f6406c8e17404b906fc928ecbf6a125635b4df",
+    "layouts/partials/hugopress/modules/scrubs/hooks/head-end.html": "1ebfe47668794a0b2297beb76692ec678a0fd870bdf5206f0b05ffa88168f2cf"
+  },
+  "exams": {
+    "ati-teas-7": {
+      "examId": "ati-teas-7",
+      "title": "ATI TEAS 7",
+      "label": "ATI TEAS 7",
+      "route": "/exams/ati-teas-7/",
+      "source": "content/exams/ati-teas-7/_index.md",
+      "alt": "ATI TEAS 7 preparation with Path to Scrubs",
+      "image": "/images/social/ati-teas-7-1a6d2935dda41ae0.png",
+      "svg": "/images/social/ati-teas-7-1a6d2935dda41ae0.svg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/png",
+      "svgSha256": "1a6d2935dda41ae0fffcd60ef8b4bcceab058fc1840d75c9fb4baf4b5122f211",
+      "pngSha256": "7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424"
+    },
+    "hesi-a2": {
+      "examId": "hesi-a2",
+      "title": "HESI Admission Assessment (A2)",
+      "label": "HESI A2",
+      "route": "/exams/hesi-a2/",
+      "source": "content/exams/hesi-a2/_index.md",
+      "alt": "HESI Admission Assessment (A2) preparation with Path to Scrubs",
+      "image": "/images/social/hesi-a2-139e843deccb7d0a.png",
+      "svg": "/images/social/hesi-a2-139e843deccb7d0a.svg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/png",
+      "svgSha256": "139e843deccb7d0a845bc373774cc7e37714355b62eb3c3da601f5df01871749",
+      "pngSha256": "98c190f0a42713073e583c1676afcb89c563390d8e12fd9a3cf04cd643bea30f"
+    },
+    "kaplan-knat": {
+      "examId": "kaplan-knat",
+      "title": "Kaplan Nursing Admission Test (KNAT) Practice Tests",
+      "label": "Kaplan KNAT",
+      "route": "/exams/kaplan-knat/",
+      "source": "content/exams/kaplan-knat/_index.md",
+      "alt": "Kaplan Nursing Admission Test (KNAT) Practice Tests preparation with Path to Scrubs",
+      "image": "/images/social/kaplan-knat-662073807d5ecc22.png",
+      "svg": "/images/social/kaplan-knat-662073807d5ecc22.svg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/png",
+      "svgSha256": "662073807d5ecc22bfd11aadcc7c703c4e5beb9f4b40ea57ac4ec4ddae53ef20",
+      "pngSha256": "6d5ccfecfd46774a0adb2f0b00630de43685caf2788b70d9b65eef2fa707f39a"
+    },
+    "nln-nex": {
+      "examId": "nln-nex",
+      "title": "NLN Nursing Entrance Exam (NEX)",
+      "label": "NLN NEX",
+      "route": "/exams/nln-nex/",
+      "source": "content/exams/nln-nex/_index.md",
+      "alt": "NLN Nursing Entrance Exam (NEX) preparation with Path to Scrubs",
+      "image": "/images/social/nln-nex-9e8c7ef2437fed1a.png",
+      "svg": "/images/social/nln-nex-9e8c7ef2437fed1a.svg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/png",
+      "svgSha256": "9e8c7ef2437fed1ae65e33f3b801b947c3f981ef33cf028d5fc4b4f0653f73e8",
+      "pngSha256": "b0a6bca9c079fe58b335fc34a5fc36012257d86dc4463542eb6318caced38ed3"
+    }
+  },
+  "pages": [
+    {
+      "route": "/about/",
+      "examId": null,
+      "canonicalURL": "https://pathtoscrubs.com/about/",
+      "imageURL": "https://pathtoscrubs.com/images/social/site-01ee8cdf32251b31.png",
+      "pngSha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/ati-teas-7/cheat-sheet/",
+      "examId": "ati-teas-7",
+      "canonicalURL": "https://pathtoscrubs.com/exams/ati-teas-7/cheat-sheet/",
+      "imageURL": "https://pathtoscrubs.com/images/social/ati-teas-7-1a6d2935dda41ae0.png",
+      "pngSha256": "7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/ati-teas-7/exam-blueprint/",
+      "examId": "ati-teas-7",
+      "canonicalURL": "https://pathtoscrubs.com/exams/ati-teas-7/exam-blueprint/",
+      "imageURL": "https://pathtoscrubs.com/images/social/ati-teas-7-1a6d2935dda41ae0.png",
+      "pngSha256": "7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/ati-teas-7/exam-experience/",
+      "examId": "ati-teas-7",
+      "canonicalURL": "https://pathtoscrubs.com/exams/ati-teas-7/exam-experience/",
+      "imageURL": "https://pathtoscrubs.com/images/social/ati-teas-7-1a6d2935dda41ae0.png",
+      "pngSha256": "7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/ati-teas-7/free-practice-exam/",
+      "examId": "ati-teas-7",
+      "canonicalURL": "https://pathtoscrubs.com/exams/ati-teas-7/free-practice-exam/",
+      "imageURL": "https://pathtoscrubs.com/images/social/ati-teas-7-1a6d2935dda41ae0.png",
+      "pngSha256": "7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/ati-teas-7/",
+      "examId": "ati-teas-7",
+      "canonicalURL": "https://pathtoscrubs.com/exams/ati-teas-7/",
+      "imageURL": "https://pathtoscrubs.com/images/social/ati-teas-7-1a6d2935dda41ae0.png",
+      "pngSha256": "7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/ati-teas-7/official-resources/",
+      "examId": "ati-teas-7",
+      "canonicalURL": "https://pathtoscrubs.com/exams/ati-teas-7/official-resources/",
+      "imageURL": "https://pathtoscrubs.com/images/social/ati-teas-7-1a6d2935dda41ae0.png",
+      "pngSha256": "7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/ati-teas-7/scenario-guide/",
+      "examId": "ati-teas-7",
+      "canonicalURL": "https://pathtoscrubs.com/exams/ati-teas-7/scenario-guide/",
+      "imageURL": "https://pathtoscrubs.com/images/social/ati-teas-7-1a6d2935dda41ae0.png",
+      "pngSha256": "7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/ati-teas-7/study-plan/",
+      "examId": "ati-teas-7",
+      "canonicalURL": "https://pathtoscrubs.com/exams/ati-teas-7/study-plan/",
+      "imageURL": "https://pathtoscrubs.com/images/social/ati-teas-7-1a6d2935dda41ae0.png",
+      "pngSha256": "7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/ati-teas-7/updates/",
+      "examId": "ati-teas-7",
+      "canonicalURL": "https://pathtoscrubs.com/exams/ati-teas-7/updates/",
+      "imageURL": "https://pathtoscrubs.com/images/social/ati-teas-7-1a6d2935dda41ae0.png",
+      "pngSha256": "7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/hesi-a2/cheat-sheet/",
+      "examId": "hesi-a2",
+      "canonicalURL": "https://pathtoscrubs.com/exams/hesi-a2/cheat-sheet/",
+      "imageURL": "https://pathtoscrubs.com/images/social/hesi-a2-139e843deccb7d0a.png",
+      "pngSha256": "98c190f0a42713073e583c1676afcb89c563390d8e12fd9a3cf04cd643bea30f",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/hesi-a2/exam-blueprint/",
+      "examId": "hesi-a2",
+      "canonicalURL": "https://pathtoscrubs.com/exams/hesi-a2/exam-blueprint/",
+      "imageURL": "https://pathtoscrubs.com/images/social/hesi-a2-139e843deccb7d0a.png",
+      "pngSha256": "98c190f0a42713073e583c1676afcb89c563390d8e12fd9a3cf04cd643bea30f",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/hesi-a2/exam-experience/",
+      "examId": "hesi-a2",
+      "canonicalURL": "https://pathtoscrubs.com/exams/hesi-a2/exam-experience/",
+      "imageURL": "https://pathtoscrubs.com/images/social/hesi-a2-139e843deccb7d0a.png",
+      "pngSha256": "98c190f0a42713073e583c1676afcb89c563390d8e12fd9a3cf04cd643bea30f",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/hesi-a2/free-practice-exam/",
+      "examId": "hesi-a2",
+      "canonicalURL": "https://pathtoscrubs.com/exams/hesi-a2/free-practice-exam/",
+      "imageURL": "https://pathtoscrubs.com/images/social/hesi-a2-139e843deccb7d0a.png",
+      "pngSha256": "98c190f0a42713073e583c1676afcb89c563390d8e12fd9a3cf04cd643bea30f",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/hesi-a2/",
+      "examId": "hesi-a2",
+      "canonicalURL": "https://pathtoscrubs.com/exams/hesi-a2/",
+      "imageURL": "https://pathtoscrubs.com/images/social/hesi-a2-139e843deccb7d0a.png",
+      "pngSha256": "98c190f0a42713073e583c1676afcb89c563390d8e12fd9a3cf04cd643bea30f",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/hesi-a2/official-resources/",
+      "examId": "hesi-a2",
+      "canonicalURL": "https://pathtoscrubs.com/exams/hesi-a2/official-resources/",
+      "imageURL": "https://pathtoscrubs.com/images/social/hesi-a2-139e843deccb7d0a.png",
+      "pngSha256": "98c190f0a42713073e583c1676afcb89c563390d8e12fd9a3cf04cd643bea30f",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/hesi-a2/scenario-guide/",
+      "examId": "hesi-a2",
+      "canonicalURL": "https://pathtoscrubs.com/exams/hesi-a2/scenario-guide/",
+      "imageURL": "https://pathtoscrubs.com/images/social/hesi-a2-139e843deccb7d0a.png",
+      "pngSha256": "98c190f0a42713073e583c1676afcb89c563390d8e12fd9a3cf04cd643bea30f",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/hesi-a2/study-plan/",
+      "examId": "hesi-a2",
+      "canonicalURL": "https://pathtoscrubs.com/exams/hesi-a2/study-plan/",
+      "imageURL": "https://pathtoscrubs.com/images/social/hesi-a2-139e843deccb7d0a.png",
+      "pngSha256": "98c190f0a42713073e583c1676afcb89c563390d8e12fd9a3cf04cd643bea30f",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/hesi-a2/updates/",
+      "examId": "hesi-a2",
+      "canonicalURL": "https://pathtoscrubs.com/exams/hesi-a2/updates/",
+      "imageURL": "https://pathtoscrubs.com/images/social/hesi-a2-139e843deccb7d0a.png",
+      "pngSha256": "98c190f0a42713073e583c1676afcb89c563390d8e12fd9a3cf04cd643bea30f",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/",
+      "examId": null,
+      "canonicalURL": "https://pathtoscrubs.com/exams/",
+      "imageURL": "https://pathtoscrubs.com/images/social/site-01ee8cdf32251b31.png",
+      "pngSha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/kaplan-knat/cheat-sheet/",
+      "examId": "kaplan-knat",
+      "canonicalURL": "https://pathtoscrubs.com/exams/kaplan-knat/cheat-sheet/",
+      "imageURL": "https://pathtoscrubs.com/images/social/kaplan-knat-662073807d5ecc22.png",
+      "pngSha256": "6d5ccfecfd46774a0adb2f0b00630de43685caf2788b70d9b65eef2fa707f39a",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/kaplan-knat/exam-blueprint/",
+      "examId": "kaplan-knat",
+      "canonicalURL": "https://pathtoscrubs.com/exams/kaplan-knat/exam-blueprint/",
+      "imageURL": "https://pathtoscrubs.com/images/social/kaplan-knat-662073807d5ecc22.png",
+      "pngSha256": "6d5ccfecfd46774a0adb2f0b00630de43685caf2788b70d9b65eef2fa707f39a",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/kaplan-knat/exam-experience/",
+      "examId": "kaplan-knat",
+      "canonicalURL": "https://pathtoscrubs.com/exams/kaplan-knat/exam-experience/",
+      "imageURL": "https://pathtoscrubs.com/images/social/kaplan-knat-662073807d5ecc22.png",
+      "pngSha256": "6d5ccfecfd46774a0adb2f0b00630de43685caf2788b70d9b65eef2fa707f39a",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/kaplan-knat/free-practice-exam/",
+      "examId": "kaplan-knat",
+      "canonicalURL": "https://pathtoscrubs.com/exams/kaplan-knat/free-practice-exam/",
+      "imageURL": "https://pathtoscrubs.com/images/social/kaplan-knat-662073807d5ecc22.png",
+      "pngSha256": "6d5ccfecfd46774a0adb2f0b00630de43685caf2788b70d9b65eef2fa707f39a",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/kaplan-knat/",
+      "examId": "kaplan-knat",
+      "canonicalURL": "https://pathtoscrubs.com/exams/kaplan-knat/",
+      "imageURL": "https://pathtoscrubs.com/images/social/kaplan-knat-662073807d5ecc22.png",
+      "pngSha256": "6d5ccfecfd46774a0adb2f0b00630de43685caf2788b70d9b65eef2fa707f39a",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/kaplan-knat/official-resources/",
+      "examId": "kaplan-knat",
+      "canonicalURL": "https://pathtoscrubs.com/exams/kaplan-knat/official-resources/",
+      "imageURL": "https://pathtoscrubs.com/images/social/kaplan-knat-662073807d5ecc22.png",
+      "pngSha256": "6d5ccfecfd46774a0adb2f0b00630de43685caf2788b70d9b65eef2fa707f39a",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/kaplan-knat/study-plan/",
+      "examId": "kaplan-knat",
+      "canonicalURL": "https://pathtoscrubs.com/exams/kaplan-knat/study-plan/",
+      "imageURL": "https://pathtoscrubs.com/images/social/kaplan-knat-662073807d5ecc22.png",
+      "pngSha256": "6d5ccfecfd46774a0adb2f0b00630de43685caf2788b70d9b65eef2fa707f39a",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/kaplan-knat/updates/",
+      "examId": "kaplan-knat",
+      "canonicalURL": "https://pathtoscrubs.com/exams/kaplan-knat/updates/",
+      "imageURL": "https://pathtoscrubs.com/images/social/kaplan-knat-662073807d5ecc22.png",
+      "pngSha256": "6d5ccfecfd46774a0adb2f0b00630de43685caf2788b70d9b65eef2fa707f39a",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/nln-nex/cheat-sheet/",
+      "examId": "nln-nex",
+      "canonicalURL": "https://pathtoscrubs.com/exams/nln-nex/cheat-sheet/",
+      "imageURL": "https://pathtoscrubs.com/images/social/nln-nex-9e8c7ef2437fed1a.png",
+      "pngSha256": "b0a6bca9c079fe58b335fc34a5fc36012257d86dc4463542eb6318caced38ed3",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/nln-nex/exam-blueprint/",
+      "examId": "nln-nex",
+      "canonicalURL": "https://pathtoscrubs.com/exams/nln-nex/exam-blueprint/",
+      "imageURL": "https://pathtoscrubs.com/images/social/nln-nex-9e8c7ef2437fed1a.png",
+      "pngSha256": "b0a6bca9c079fe58b335fc34a5fc36012257d86dc4463542eb6318caced38ed3",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/nln-nex/exam-experience/",
+      "examId": "nln-nex",
+      "canonicalURL": "https://pathtoscrubs.com/exams/nln-nex/exam-experience/",
+      "imageURL": "https://pathtoscrubs.com/images/social/nln-nex-9e8c7ef2437fed1a.png",
+      "pngSha256": "b0a6bca9c079fe58b335fc34a5fc36012257d86dc4463542eb6318caced38ed3",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/nln-nex/free-practice-exam/",
+      "examId": "nln-nex",
+      "canonicalURL": "https://pathtoscrubs.com/exams/nln-nex/free-practice-exam/",
+      "imageURL": "https://pathtoscrubs.com/images/social/nln-nex-9e8c7ef2437fed1a.png",
+      "pngSha256": "b0a6bca9c079fe58b335fc34a5fc36012257d86dc4463542eb6318caced38ed3",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/nln-nex/",
+      "examId": "nln-nex",
+      "canonicalURL": "https://pathtoscrubs.com/exams/nln-nex/",
+      "imageURL": "https://pathtoscrubs.com/images/social/nln-nex-9e8c7ef2437fed1a.png",
+      "pngSha256": "b0a6bca9c079fe58b335fc34a5fc36012257d86dc4463542eb6318caced38ed3",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/nln-nex/official-resources/",
+      "examId": "nln-nex",
+      "canonicalURL": "https://pathtoscrubs.com/exams/nln-nex/official-resources/",
+      "imageURL": "https://pathtoscrubs.com/images/social/nln-nex-9e8c7ef2437fed1a.png",
+      "pngSha256": "b0a6bca9c079fe58b335fc34a5fc36012257d86dc4463542eb6318caced38ed3",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/nln-nex/study-plan/",
+      "examId": "nln-nex",
+      "canonicalURL": "https://pathtoscrubs.com/exams/nln-nex/study-plan/",
+      "imageURL": "https://pathtoscrubs.com/images/social/nln-nex-9e8c7ef2437fed1a.png",
+      "pngSha256": "b0a6bca9c079fe58b335fc34a5fc36012257d86dc4463542eb6318caced38ed3",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/exams/nln-nex/updates/",
+      "examId": "nln-nex",
+      "canonicalURL": "https://pathtoscrubs.com/exams/nln-nex/updates/",
+      "imageURL": "https://pathtoscrubs.com/images/social/nln-nex-9e8c7ef2437fed1a.png",
+      "pngSha256": "b0a6bca9c079fe58b335fc34a5fc36012257d86dc4463542eb6318caced38ed3",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/getting-started/",
+      "examId": null,
+      "canonicalURL": "https://pathtoscrubs.com/getting-started/",
+      "imageURL": "https://pathtoscrubs.com/images/social/site-01ee8cdf32251b31.png",
+      "pngSha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/",
+      "examId": null,
+      "canonicalURL": "https://pathtoscrubs.com/",
+      "imageURL": "https://pathtoscrubs.com/images/social/site-01ee8cdf32251b31.png",
+      "pngSha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/privacy/",
+      "examId": null,
+      "canonicalURL": "https://pathtoscrubs.com/privacy/",
+      "imageURL": "https://pathtoscrubs.com/images/social/site-01ee8cdf32251b31.png",
+      "pngSha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    },
+    {
+      "route": "/terms/",
+      "examId": null,
+      "canonicalURL": "https://pathtoscrubs.com/terms/",
+      "imageURL": "https://pathtoscrubs.com/images/social/site-01ee8cdf32251b31.png",
+      "pngSha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "width": 1200,
+      "height": 630,
+      "builtMetadata": "PASS"
+    }
+  ],
+  "liveImages": {},
+  "runningFlutterAppVerified": false
+}

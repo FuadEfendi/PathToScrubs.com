@@ -1,0 +1,356 @@
+{
+  "owner": "scrubs-announcement-baseline-20261212",
+  "application": "Scrubs",
+  "date": "2026-12-12",
+  "exams": [
+    {
+      "examId": "ati-teas-7",
+      "examTitle": "ATI TEAS 7",
+      "label": "ATI TEAS 7",
+      "hubUrl": "https://pathtoscrubs.com/exams/ati-teas-7/",
+      "updateUrl": "https://pathtoscrubs.com/exams/ati-teas-7/updates/#update-2026-12-12-current-practice",
+      "updateAnchor": "update-2026-12-12-current-practice",
+      "sampleUrl": "https://pathtoscrubs.com/exams/ati-teas-7/free-practice-exam/#question-ati_ati-teas-7_t1_s1_lo20_APPLY-MCQ-P",
+      "sampleQuestionId": "ati_ati-teas-7_t1_s1_lo20_APPLY-MCQ-P",
+      "publishedItemCount": 300,
+      "itemUnit": "questions",
+      "publicSampleCount": 10,
+      "releaseKey": "qbank:scrubs:ati-teas-7:update-2026-12-12-current-practice",
+      "releaseDate": "2026-12-12",
+      "baseline": "one-time current released practice announcement; no new QBank publication",
+      "source": "content/exams/ati-teas-7/updates/index.md",
+      "sourceSha256": "959167b319d09d00225e1aab2cb221efec732e6d2ae3ec7f25cbae6a17dfd4bf",
+      "existingReleaseEvidence": {
+        "path": "docs/releases/2026-12-06-ati-teas-7/release.json",
+        "sha256": "08cf8bed1af85758cc45436f68b27a61ff25d8a735f226e7ce64ff06b2a41fd8"
+      },
+      "sampleSource": {
+        "path": "content/exams/ati-teas-7/free-practice-exam/questions.json",
+        "sha256": "8489438916eead5e36aca7a59414daacb94a10421aa96dab30c80f09da15b085"
+      },
+      "card": {
+        "title": "ATI TEAS 7 Updates & Feedback",
+        "description": "See the current ATI TEAS 7 practice collection: 300 original questions, free explained samples and a way to report feedback.",
+        "imageUrl": "https://pathtoscrubs.com/images/social/ati-teas-7-1a6d2935dda41ae0.png",
+        "imagePath": "docs/qa/2026-12-12-announcement-baseline/images/ati-teas-7.png",
+        "imageSha256": "7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424",
+        "width": 1200,
+        "height": 630
+      },
+      "canonicalUpdateUrl": "https://pathtoscrubs.com/exams/ati-teas-7/updates/",
+      "renderedQuestionCount": 300,
+      "localChecks": {
+        "updateAnchor": true,
+        "hubLink": true,
+        "sampleItemAnchor": true,
+        "genericLegacySampleAnchor": true,
+        "countText": true,
+        "examCardInheritance": true,
+        "existingHubTitlePreserved": true
+      },
+      "transactionPath": "docs/linkedin/qbank/0cc95736a89b18ec630455ce98aa241f0fa5d5706795054251ab707b3fc539cf",
+      "resourceReview": {
+        "role": "updates",
+        "disposition": "created",
+        "source": "content/exams/ati-teas-7/updates/index.md",
+        "sha256": "959167b319d09d00225e1aab2cb221efec732e6d2ae3ec7f25cbae6a17dfd4bf",
+        "finding": "Dated current-practice baseline; verified existing 300-question count, public sample/app route and feedback contact, inherited exam card and existing hub resource discovery."
+      },
+      "countEvidence": {
+        "path": "/Users/fe/Projects/flutter/tokenizer-db/docs/reviews/2026-12-12-scrubs-linkedin-launch/counts/live-counts.json",
+        "sha256": "81d5e3d2c9cb17a44355fa520fa8f86edffe17b9acb16452d3db2c7b5a412c7f",
+        "inventoryCountPointer": "/banks/0/inventory/distinctDocumentIds",
+        "servingCountPointer": "/banks/0/servingIndex/libraryCount",
+        "catalogPointer": "/banks/0/catalog",
+        "catalogCountContract": "catalog identity uses the serving-index itemIds.length; no independent stored catalog bank count",
+        "catalogDerivedServingContract": {
+          "path": "/Users/fe/Projects/flutter/tokenizer-db/docs/reviews/2026-12-12-scrubs-linkedin-launch/counts/catalog-count-contract.json",
+          "sha256": "ed0604d5032a38a4cce57017096ced0bfe1c693be73d5b9e78aadae75a6322b0",
+          "bankPointer": "/banks/0"
+        }
+      }
+    },
+    {
+      "examId": "hesi-a2",
+      "examTitle": "HESI Admission Assessment (A2)",
+      "label": "HESI A2",
+      "hubUrl": "https://pathtoscrubs.com/exams/hesi-a2/",
+      "updateUrl": "https://pathtoscrubs.com/exams/hesi-a2/updates/#update-2026-12-12-current-practice",
+      "updateAnchor": "update-2026-12-12-current-practice",
+      "sampleUrl": "https://pathtoscrubs.com/exams/hesi-a2/free-practice-exam/#question-elsevier_hesi-a2_t1_s2_lo6_APPLY-MCQ-P",
+      "sampleQuestionId": "elsevier_hesi-a2_t1_s2_lo6_APPLY-MCQ-P",
+      "publishedItemCount": 300,
+      "itemUnit": "questions",
+      "publicSampleCount": 10,
+      "releaseKey": "qbank:scrubs:hesi-a2:update-2026-12-12-current-practice",
+      "releaseDate": "2026-12-12",
+      "baseline": "one-time current released practice announcement; no new QBank publication",
+      "source": "content/exams/hesi-a2/updates/index.md",
+      "sourceSha256": "aec5bf928ae2f681bb99be505397ac3b9263ffabf489ed83ad198b722bd32bfc",
+      "existingReleaseEvidence": {
+        "path": "docs/releases/2026-12-06-hesi-a2/receipt.json",
+        "sha256": "f537a77e792920d8b397b1b8bcf8c6060a39e92ffff72a03dc80d0067c3d898f"
+      },
+      "sampleSource": {
+        "path": "content/exams/hesi-a2/free-practice-exam/questions.json",
+        "sha256": "eb69ee521ba728dc9d0dbece9cb40208f577db4a0a3edff0a19e9e4ff6ebad0b"
+      },
+      "card": {
+        "title": "HESI Admission Assessment (A2) Updates & Feedback",
+        "description": "See the current HESI A2 practice collection: 300 original questions, free explained samples and a way to report feedback.",
+        "imageUrl": "https://pathtoscrubs.com/images/social/hesi-a2-139e843deccb7d0a.png",
+        "imagePath": "docs/qa/2026-12-12-announcement-baseline/images/hesi-a2.png",
+        "imageSha256": "98c190f0a42713073e583c1676afcb89c563390d8e12fd9a3cf04cd643bea30f",
+        "width": 1200,
+        "height": 630
+      },
+      "canonicalUpdateUrl": "https://pathtoscrubs.com/exams/hesi-a2/updates/",
+      "renderedQuestionCount": 300,
+      "localChecks": {
+        "updateAnchor": true,
+        "hubLink": true,
+        "sampleItemAnchor": true,
+        "genericLegacySampleAnchor": true,
+        "countText": true,
+        "examCardInheritance": true,
+        "existingHubTitlePreserved": true
+      },
+      "transactionPath": "docs/linkedin/qbank/c1a39b7c854d12281598c764ed42133d8dc0e1ab866308a5ce3b8bd7343f2560",
+      "resourceReview": {
+        "role": "updates",
+        "disposition": "created",
+        "source": "content/exams/hesi-a2/updates/index.md",
+        "sha256": "aec5bf928ae2f681bb99be505397ac3b9263ffabf489ed83ad198b722bd32bfc",
+        "finding": "Dated current-practice baseline; verified existing 300-question count, public sample/app route and feedback contact, inherited exam card and existing hub resource discovery."
+      },
+      "countEvidence": {
+        "path": "/Users/fe/Projects/flutter/tokenizer-db/docs/reviews/2026-12-12-scrubs-linkedin-launch/counts/live-counts.json",
+        "sha256": "81d5e3d2c9cb17a44355fa520fa8f86edffe17b9acb16452d3db2c7b5a412c7f",
+        "inventoryCountPointer": "/banks/1/inventory/distinctDocumentIds",
+        "servingCountPointer": "/banks/1/servingIndex/libraryCount",
+        "catalogPointer": "/banks/1/catalog",
+        "catalogCountContract": "catalog identity uses the serving-index itemIds.length; no independent stored catalog bank count",
+        "catalogDerivedServingContract": {
+          "path": "/Users/fe/Projects/flutter/tokenizer-db/docs/reviews/2026-12-12-scrubs-linkedin-launch/counts/catalog-count-contract.json",
+          "sha256": "ed0604d5032a38a4cce57017096ced0bfe1c693be73d5b9e78aadae75a6322b0",
+          "bankPointer": "/banks/1"
+        }
+      }
+    },
+    {
+      "examId": "nln-nex",
+      "examTitle": "NLN Nursing Entrance Exam (NEX)",
+      "label": "NLN NEX",
+      "hubUrl": "https://pathtoscrubs.com/exams/nln-nex/",
+      "updateUrl": "https://pathtoscrubs.com/exams/nln-nex/updates/#update-2026-12-12-current-practice",
+      "updateAnchor": "update-2026-12-12-current-practice",
+      "sampleUrl": "https://pathtoscrubs.com/exams/nln-nex/free-practice-exam/#question-nln_nln-nex_t1_s1_lo4_APPLY-MCQ-P",
+      "sampleQuestionId": "nln_nln-nex_t1_s1_lo4_APPLY-MCQ-P",
+      "publishedItemCount": 300,
+      "itemUnit": "questions",
+      "publicSampleCount": 10,
+      "releaseKey": "qbank:scrubs:nln-nex:update-2026-12-12-current-practice",
+      "releaseDate": "2026-12-12",
+      "baseline": "one-time current released practice announcement; no new QBank publication",
+      "source": "content/exams/nln-nex/updates/index.md",
+      "sourceSha256": "2d429c0303a62f8436a8741edb86a724db051b49a0c3e4cfffe590041d8f860e",
+      "existingReleaseEvidence": {
+        "path": "docs/releases/2026-12-10-nln-nex/release.json",
+        "sha256": "24c808b2763daeceaf082031ae8011e1511fe9f5d24022cb2f128e652e4614a8"
+      },
+      "sampleSource": {
+        "path": "content/exams/nln-nex/free-practice-exam/questions.json",
+        "sha256": "8774141640f1796dcd9c86133e448c859abebf93e472b783edc13bb782d02af7"
+      },
+      "card": {
+        "title": "NLN Nursing Entrance Exam (NEX) Updates & Feedback",
+        "description": "See the current NLN NEX practice collection: 300 original questions, free explained samples and a way to report feedback.",
+        "imageUrl": "https://pathtoscrubs.com/images/social/nln-nex-9e8c7ef2437fed1a.png",
+        "imagePath": "docs/qa/2026-12-12-announcement-baseline/images/nln-nex.png",
+        "imageSha256": "b0a6bca9c079fe58b335fc34a5fc36012257d86dc4463542eb6318caced38ed3",
+        "width": 1200,
+        "height": 630
+      },
+      "canonicalUpdateUrl": "https://pathtoscrubs.com/exams/nln-nex/updates/",
+      "renderedQuestionCount": 300,
+      "localChecks": {
+        "updateAnchor": true,
+        "hubLink": true,
+        "sampleItemAnchor": true,
+        "genericLegacySampleAnchor": true,
+        "countText": true,
+        "examCardInheritance": true,
+        "existingHubTitlePreserved": true
+      },
+      "transactionPath": "docs/linkedin/qbank/341578ba2d13b5a248048e4e726a6a83871d51ed215ceb6e39dad4053671172c",
+      "resourceReview": {
+        "role": "updates",
+        "disposition": "created",
+        "source": "content/exams/nln-nex/updates/index.md",
+        "sha256": "2d429c0303a62f8436a8741edb86a724db051b49a0c3e4cfffe590041d8f860e",
+        "finding": "Dated current-practice baseline; verified existing 300-question count, public sample/app route and feedback contact, inherited exam card and existing hub resource discovery."
+      },
+      "countEvidence": {
+        "path": "/Users/fe/Projects/flutter/tokenizer-db/docs/reviews/2026-12-12-scrubs-linkedin-launch/counts/live-counts.json",
+        "sha256": "81d5e3d2c9cb17a44355fa520fa8f86edffe17b9acb16452d3db2c7b5a412c7f",
+        "inventoryCountPointer": "/banks/3/inventory/distinctDocumentIds",
+        "servingCountPointer": "/banks/3/servingIndex/libraryCount",
+        "catalogPointer": "/banks/3/catalog",
+        "catalogCountContract": "catalog identity uses the serving-index itemIds.length; no independent stored catalog bank count",
+        "catalogDerivedServingContract": {
+          "path": "/Users/fe/Projects/flutter/tokenizer-db/docs/reviews/2026-12-12-scrubs-linkedin-launch/counts/catalog-count-contract.json",
+          "sha256": "ed0604d5032a38a4cce57017096ced0bfe1c693be73d5b9e78aadae75a6322b0",
+          "bankPointer": "/banks/2"
+        }
+      }
+    },
+    {
+      "examId": "kaplan-knat",
+      "examTitle": "Kaplan Nursing Admission Test (KNAT) Practice Tests",
+      "label": "Kaplan KNAT",
+      "hubUrl": "https://pathtoscrubs.com/exams/kaplan-knat/",
+      "updateUrl": "https://pathtoscrubs.com/exams/kaplan-knat/updates/#update-2026-12-12-current-practice",
+      "updateAnchor": "update-2026-12-12-current-practice",
+      "sampleUrl": "https://pathtoscrubs.com/exams/kaplan-knat/free-practice-exam/#question-kaplan_kaplan-knat_t1_s1_lo1_APPLY-MCQ-P",
+      "sampleQuestionId": "kaplan_kaplan-knat_t1_s1_lo1_APPLY-MCQ-P",
+      "publishedItemCount": 300,
+      "itemUnit": "questions",
+      "publicSampleCount": 10,
+      "releaseKey": "qbank:scrubs:kaplan-knat:update-2026-12-12-current-practice",
+      "releaseDate": "2026-12-12",
+      "baseline": "one-time current released practice announcement; no new QBank publication",
+      "source": "content/exams/kaplan-knat/updates/index.md",
+      "sourceSha256": "576545cf27049284c6d10938a50e187f1d6171fba371d6fcbaf0264115a73752",
+      "existingReleaseEvidence": {
+        "path": "docs/releases/2026-12-11-kaplan-knat/release.json",
+        "sha256": "a24ff1fe10d94c70b6c7a6acc42405afcfa22377b144a2c8e46bc5618550b408"
+      },
+      "sampleSource": {
+        "path": "content/exams/kaplan-knat/free-practice-exam/questions.json",
+        "sha256": "cc45c697bcaa47b3a35dad38dabf15cbd3f01311f54788fcdbdcca54b91eb8f9"
+      },
+      "card": {
+        "title": "Kaplan Nursing Admission Test (KNAT) Updates & Feedback",
+        "description": "See the current Kaplan KNAT practice collection: 300 original questions, free explained samples and a way to report feedback.",
+        "imageUrl": "https://pathtoscrubs.com/images/social/kaplan-knat-662073807d5ecc22.png",
+        "imagePath": "docs/qa/2026-12-12-announcement-baseline/images/kaplan-knat.png",
+        "imageSha256": "6d5ccfecfd46774a0adb2f0b00630de43685caf2788b70d9b65eef2fa707f39a",
+        "width": 1200,
+        "height": 630
+      },
+      "canonicalUpdateUrl": "https://pathtoscrubs.com/exams/kaplan-knat/updates/",
+      "renderedQuestionCount": 300,
+      "localChecks": {
+        "updateAnchor": true,
+        "hubLink": true,
+        "sampleItemAnchor": true,
+        "genericLegacySampleAnchor": true,
+        "countText": true,
+        "examCardInheritance": true,
+        "existingHubTitlePreserved": true
+      },
+      "transactionPath": "docs/linkedin/qbank/918bd7b0647dda1ba8ed1e67f71d2953f91d3292a115ce0eb2320e6601e14be8",
+      "resourceReview": {
+        "role": "updates",
+        "disposition": "created",
+        "source": "content/exams/kaplan-knat/updates/index.md",
+        "sha256": "576545cf27049284c6d10938a50e187f1d6171fba371d6fcbaf0264115a73752",
+        "finding": "Dated current-practice baseline; verified existing 300-question count, public sample/app route and feedback contact, inherited exam card and existing hub resource discovery."
+      },
+      "countEvidence": {
+        "path": "/Users/fe/Projects/flutter/tokenizer-db/docs/reviews/2026-12-12-scrubs-linkedin-launch/counts/live-counts.json",
+        "sha256": "81d5e3d2c9cb17a44355fa520fa8f86edffe17b9acb16452d3db2c7b5a412c7f",
+        "inventoryCountPointer": "/banks/2/inventory/distinctDocumentIds",
+        "servingCountPointer": "/banks/2/servingIndex/libraryCount",
+        "catalogPointer": "/banks/2/catalog",
+        "catalogCountContract": "catalog identity uses the serving-index itemIds.length; no independent stored catalog bank count",
+        "catalogDerivedServingContract": {
+          "path": "/Users/fe/Projects/flutter/tokenizer-db/docs/reviews/2026-12-12-scrubs-linkedin-launch/counts/catalog-count-contract.json",
+          "sha256": "ed0604d5032a38a4cce57017096ced0bfe1c693be73d5b9e78aadae75a6322b0",
+          "bankPointer": "/banks/3"
+        }
+      }
+    }
+  ],
+  "excludedPreparationOnly": [
+    "nha-ccma"
+  ],
+  "qbankSubmissions": 0,
+  "qbankDataWrites": 0,
+  "appCountSource": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/docs/reviews/2026-12-12-scrubs-linkedin-launch/counts/live-counts.json",
+    "sha256": "81d5e3d2c9cb17a44355fa520fa8f86edffe17b9acb16452d3db2c7b5a412c7f"
+  },
+  "latestVerifiedWebsiteRelease": {
+    "path": "docs/releases/2026-12-12-social-share/release.json",
+    "sha256": "3ebf92b7e63370a05894ac950c3a68b89a7354868fdd300db8fff9f15bacdb6e"
+  },
+  "status": "LOCAL_VERIFIED",
+  "liveVerified": false,
+  "previewSource": {
+    "baseCommit": "cce6a09b6cbef711a5374f0e8cd1dc66046ddc88",
+    "files": {
+      "content/exams/ati-teas-7/_index.md": "36aa6c54ac0bfe16ba5d552a99dbf2004217b1df15d2f59f70abd7549edd8121",
+      "content/exams/ati-teas-7/free-practice-exam/index.md": "f274033829c4f6ed40512fe7fb300a3bca294b7c66136660947a0a37cdb236f8",
+      "content/exams/hesi-a2/_index.md": "59c338cef8260ad5302ec7d59f3a98504d72b206bbd5a657620a0f7201d07e36",
+      "content/exams/hesi-a2/free-practice-exam/index.md": "4d9ecce4f9054218974acb085466faec08b17c0c6959de8fbb6c4119fcee511c",
+      "content/exams/nln-nex/_index.md": "50b54b3a6d70ff1cc9ca365b50b72f40cfb327b37924bf82bdc9289159f1841f",
+      "content/exams/nln-nex/free-practice-exam/index.md": "fbd6ab09fe89834bb83a0c541f798ef9e7d2cd0d5f489125b4c7e4dca8d8d0af",
+      "content/exams/kaplan-knat/_index.md": "3af61458343d2f7e114cf8c339b8b0aa1be142a65842e03bc23d339b471e8d11",
+      "content/exams/kaplan-knat/free-practice-exam/index.md": "4fe883404d83fe5119ddfd0f137effd895293f61f2e126b93eed6d8663d6d6de"
+    },
+    "preservedExistingHubTitles": {
+      "ati-teas-7": "title: ATI TEAS 7",
+      "hesi-a2": "title: HESI Admission Assessment (A2)",
+      "nln-nex": "title: NLN Nursing Entrance Exam (NEX)",
+      "kaplan-knat": "title: Kaplan Nursing Admission Test (KNAT) Practice Tests"
+    },
+    "overlay": [
+      "content/_index.md",
+      "content/exams/ati-teas-7/updates/index.md",
+      "content/exams/ati-teas-7/free-practice-exam/index.md",
+      "content/exams/hesi-a2/updates/index.md",
+      "content/exams/hesi-a2/free-practice-exam/index.md",
+      "content/exams/nln-nex/updates/index.md",
+      "content/exams/nln-nex/free-practice-exam/index.md",
+      "content/exams/kaplan-knat/updates/index.md",
+      "content/exams/kaplan-knat/free-practice-exam/index.md"
+    ],
+    "mode": "Current tracked source plus four task-owned Updates leaves, stable first-sample heading anchors with generic legacy anchors preserved, and home description naming all four existing banks; unchanged staged app."
+  },
+  "titlePreservation": "All existing hub/sample titles preserved. New Updates titles identify exact exams; linkTitle is Updates & Feedback. Stable first-item heading anchors preserve generic question-1 compatibility anchors.",
+  "siteAnnouncement": {
+    "url": "https://pathtoscrubs.com/",
+    "card": {
+      "title": "Path to Scrubs",
+      "description": "Prepare for ATI TEAS 7, HESI A2, NLN NEX and Kaplan KNAT with reviewed questions, worked explanations, free samples and printable resources, guided by your school's requirements.",
+      "imageUrl": "https://pathtoscrubs.com/images/social/site-01ee8cdf32251b31.png",
+      "imagePath": "docs/qa/2026-12-12-announcement-baseline/images/site.png",
+      "imageSha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "width": 1200,
+      "height": 630
+    },
+    "releasedBankCount": 4,
+    "publishedQuestionCount": 1200,
+    "preparationOnlyExcluded": [
+      "nha-ccma"
+    ],
+    "proposedAnnouncementKey": "website:scrubs:launch:2026-12-12",
+    "liveVerified": false
+  },
+  "checkedAt": "2026-12-12T16:01:42.017273+00:00",
+  "backendProofs": {
+    "live-counts.json": {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/docs/reviews/2026-12-12-scrubs-linkedin-launch/counts/live-counts.json",
+      "sha256": "81d5e3d2c9cb17a44355fa520fa8f86edffe17b9acb16452d3db2c7b5a412c7f"
+    },
+    "content-identity.json": {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/docs/reviews/2026-12-12-scrubs-linkedin-launch/counts/content-identity.json",
+      "sha256": "9ea73f2b05386891d593d99dc630ab86f00b4d8dd3e7efe77a83ea97f5e7aad1"
+    },
+    "catalog-count-contract.json": {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/docs/reviews/2026-12-12-scrubs-linkedin-launch/counts/catalog-count-contract.json",
+      "sha256": "ed0604d5032a38a4cce57017096ced0bfe1c693be73d5b9e78aadae75a6322b0"
+    }
+  }
+}

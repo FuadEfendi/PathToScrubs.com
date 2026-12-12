@@ -1,0 +1,31 @@
+{
+  "baseCommit": "cce6a09b6cbef711a5374f0e8cd1dc66046ddc88",
+  "files": {
+    "content/exams/ati-teas-7/_index.md": "36aa6c54ac0bfe16ba5d552a99dbf2004217b1df15d2f59f70abd7549edd8121",
+    "content/exams/ati-teas-7/free-practice-exam/index.md": "f274033829c4f6ed40512fe7fb300a3bca294b7c66136660947a0a37cdb236f8",
+    "content/exams/hesi-a2/_index.md": "59c338cef8260ad5302ec7d59f3a98504d72b206bbd5a657620a0f7201d07e36",
+    "content/exams/hesi-a2/free-practice-exam/index.md": "4d9ecce4f9054218974acb085466faec08b17c0c6959de8fbb6c4119fcee511c",
+    "content/exams/nln-nex/_index.md": "50b54b3a6d70ff1cc9ca365b50b72f40cfb327b37924bf82bdc9289159f1841f",
+    "content/exams/nln-nex/free-practice-exam/index.md": "fbd6ab09fe89834bb83a0c541f798ef9e7d2cd0d5f489125b4c7e4dca8d8d0af",
+    "content/exams/kaplan-knat/_index.md": "3af61458343d2f7e114cf8c339b8b0aa1be142a65842e03bc23d339b471e8d11",
+    "content/exams/kaplan-knat/free-practice-exam/index.md": "4fe883404d83fe5119ddfd0f137effd895293f61f2e126b93eed6d8663d6d6de"
+  },
+  "preservedExistingHubTitles": {
+    "ati-teas-7": "title: ATI TEAS 7",
+    "hesi-a2": "title: HESI Admission Assessment (A2)",
+    "nln-nex": "title: NLN Nursing Entrance Exam (NEX)",
+    "kaplan-knat": "title: Kaplan Nursing Admission Test (KNAT) Practice Tests"
+  },
+  "overlay": [
+    "content/_index.md",
+    "content/exams/ati-teas-7/updates/index.md",
+    "content/exams/ati-teas-7/free-practice-exam/index.md",
+    "content/exams/hesi-a2/updates/index.md",
+    "content/exams/hesi-a2/free-practice-exam/index.md",
+    "content/exams/nln-nex/updates/index.md",
+    "content/exams/nln-nex/free-practice-exam/index.md",
+    "content/exams/kaplan-knat/updates/index.md",
+    "content/exams/kaplan-knat/free-practice-exam/index.md"
+  ],
+  "mode": "Current tracked source plus four task-owned Updates leaves, stable first-sample heading anchors with generic legacy anchors preserved, and home description naming all four existing banks; unchanged staged app."
+}
