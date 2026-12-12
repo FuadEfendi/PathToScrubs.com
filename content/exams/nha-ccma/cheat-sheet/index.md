@@ -534,11 +534,7 @@ The key distinction is **unstable patient versus stable patient with uncertain d
 **Dose-to-volume formula:** First express the desired and available doses in the same unit, then multiply by the volume that contains the available dose.
 
 \[
-\text{Volume to give}
-=
-\frac{\text{ordered dose}}{\text{dose on hand}}
-\times
-\text{volume containing the dose on hand}
+\text{Volume to give} = \frac{\text{ordered dose}}{\text{dose on hand}} \times \text{volume containing the dose on hand}
 \]
 
 <details class="cheat-sheet-notes" open>

@@ -1,10 +1,10 @@
 {
-  "checkedAtUtc": "2026-12-12T13:29:01.602884+00:00",
+  "checkedAtUtc": "2026-12-12T13:38:00.981913+00:00",
   "examId": "nha-ccma",
   "workflow": "Scrubs Growth",
   "phase": 1,
   "stage": "article_and_full_pdf_locally_accepted_svg_prepared",
-  "articleSha256": "07f988683e843e1579fbba2e0bc7a19a50a7136e5622a477834301c34ba2cabe",
+  "articleSha256": "b166d50042e12081c8a2f2b9329e192a9eaf5a74cc384d9b5acef5edd1dae0af",
   "fullPdf": {
     "path": "/Users/fe/Projects/flutter/PathToScrubs.com/content/exams/nha-ccma/cheat-sheet/nha-ccma-cheat-sheet-full.pdf",
     "sha256": "da557c3daf00c4b308d2d6248b24d6b1dc85604918aef9d79c0bf72fbc69ceab",
@@ -22,8 +22,8 @@
       39,
       40
     ],
-    "exactVisualReuse": "v2toV3changedpage28only;v3toV4changedpage35only, each fresh final page primary inspected. Unchanged pages reuse exact raster evidence.",
-    "mechanical": "mechanical/pdf-final-v4.json"
+    "exactVisualReuse": "v2toV3changedpage28only;v3toV4changedpage35only, each fresh final page primary inspected. Unchanged pages reuse exact raster evidence.;source display line-join v5:all40page rasters identical to v4, canonicalPDF unchanged.",
+    "mechanical": "mechanical/pdf-final-v5.json"
   },
   "figures": {
     "figures/fig-chest-leads-ba741908ae3fe2dbb159e9b28522e683209d4939c1642c26452117b14b7e4461.svg": "ba741908ae3fe2dbb159e9b28522e683209d4939c1642c26452117b14b7e4461",
@@ -35,13 +35,16 @@
   "primaryAcceptance": "mastery-scrubs/nha/nha-ccma/qa/growth-article-delivery-20261212/article-acceptance.json",
   "browser": {
     "sixCases": "desktop/phone, light/dark,200%text",
-    "kaTex": 43,
+    "kaTex": 44,
     "responsiveTables": 51,
     "notes": 4,
     "allNotesPrintAndStateRestore": true,
     "currentClavicleDelta": "Three exact consumer captures and currentPDFGET after final one-page diagram correction.",
     "normalChromeAndInheritedTakeoverUntouched": true,
-    "browserAndServerClosed": true
+    "browserAndServerClosed": true,
+    "displayMath": 1,
+    "unexpectedArticleH1": 0,
+    "doseFormula": "Exact source-count comparison plus actual desktop/phone/enlarged rendering; native horizontal equation keyboard scroll verified."
   },
   "pdfReview": "40page contacts plus exact final changed-page inspection; arithmetic, units, diagrams, page breaks and all worked notes checked.",
   "notesSupport": "Existing KNAT page-local print handler reused verbatim;8scoped SCSS lines improve native summary spacing. Global site.js is byte-unchanged.",
@@ -53,5 +56,6 @@
     "additions": 0,
     "replacements": 0
   },
-  "appOrFirebaseChanges": false
+  "appOrFirebaseChanges": false,
+  "htmlRepair": "Standalone equals was parsed as setext heading; unchanged formula joined onto one line. Earlier unsubmittedSVG input archived and replaced before upload."
 }
