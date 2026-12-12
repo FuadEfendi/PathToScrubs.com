@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "application": "Scrubs",
+  "examId": "nln-nex",
+  "author": "urn:li:organization:321641",
+  "owner": "codex-scrubs-launch-20261212",
+  "releaseKey": "qbank:scrubs:nln-nex:update-2026-12-12-current-practice",
+  "releaseDate": "2026-12-12",
+  "releaseKind": "first_launch",
+  "announcementScope": "Explicit owner-authorized first public announcement of an already-published bank; no new generation/publication claim.",
+  "hubUrl": "https://pathtoscrubs.com/exams/nln-nex/",
+  "sampleUrl": "https://pathtoscrubs.com/exams/nln-nex/free-practice-exam/#question-nln_nln-nex_t1_s1_lo4_APPLY-MCQ-P",
+  "updateUrl": "https://pathtoscrubs.com/exams/nln-nex/updates/#update-2026-12-12-current-practice",
+  "publishedItemCount": 300,
+  "itemUnit": "questions",
+  "card": {
+    "title": "NLN Nursing Entrance Exam (NEX) Updates & Feedback",
+    "description": "See the current NLN NEX practice collection: 300 original questions, free explained samples and a way to report feedback.",
+    "imageUrl": "https://pathtoscrubs.com/images/social/nln-nex-9e8c7ef2437fed1a.png",
+    "imagePath": "docs/qa/2026-12-12-announcement-baseline/images/nln-nex.png",
+    "imageSha256": "b0a6bca9c079fe58b335fc34a5fc36012257d86dc4463542eb6318caced38ed3",
+    "width": 1200,
+    "height": 630
+  },
+  "postPath": "docs/linkedin/qbank/341578ba2d13b5a248048e4e726a6a83871d51ed215ceb6e39dad4053671172c/post.txt",
+  "postSha256": "dc7631afbe663446353e80fe405d0c4a35967118bf86e164d8b4c3bcc38c05cf",
+  "hashtags": [
+    "NLNNEX",
+    "NursingSchool",
+    "PathToScrubs",
+    "TokenizerInc"
+  ],
+  "releaseEvidence": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nln/nln-nex/qa/growth-phase1-delivery-20261210/release/publication-readback.json",
+    "sha256": "fc17c8cf6a4f24aff97478e13d79755f02eab55cdb512151c93fee5405823096"
+  },
+  "releaseVerification": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/docs/reviews/2026-12-12-scrubs-linkedin-launch/verified/nln-nex/live-verified.json",
+    "sha256": "8f60d82dbad0a850bda629c30e8080836017a73400d819e27287473fd5d86162"
+  }
+}

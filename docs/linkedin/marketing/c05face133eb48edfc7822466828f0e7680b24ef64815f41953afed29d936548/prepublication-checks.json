@@ -1,0 +1,16 @@
+{
+  "checks": [
+    {
+      "action": "validate",
+      "exitCode": 0,
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"action\": \"offline_validation\",\n  \"releaseKey\": \"website:scrubs:launch:2026-12-12\",\n  \"liveWrites\": 0\n}\n",
+      "stderr": ""
+    },
+    {
+      "action": "check-source",
+      "exitCode": 0,
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"checkedAtUtc\": \"2026-12-12T16:13:51.989326+00:00\",\n  \"pages\": {\n    \"homepage\": {\n      \"url\": \"https://pathtoscrubs.com/\",\n      \"sha256\": \"7da4dc7a0da056dbfc8a6538a600773b8f3f73ca5820bfa6f3596e31043cc79a\"\n    },\n    \"directory\": {\n      \"url\": \"https://pathtoscrubs.com/exams/\",\n      \"sha256\": \"df2c2bef3bcb9cb3aa6c21c7f6a1cba8d85dab00d5bcc21bb93b22ac4e0c626a\"\n    }\n  },\n  \"image\": {\n    \"url\": \"https://pathtoscrubs.com/images/social/site-01ee8cdf32251b31.png\",\n    \"sha256\": \"561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a\",\n    \"mime\": \"image/png\",\n    \"width\": 1200,\n    \"height\": 630\n  }\n}\n",
+      "stderr": ""
+    }
+  ]
+}

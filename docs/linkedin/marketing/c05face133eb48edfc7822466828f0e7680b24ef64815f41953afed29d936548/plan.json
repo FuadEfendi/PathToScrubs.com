@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "application": "Scrubs",
+  "publicationKind": "website_launch",
+  "siteId": "pathtoscrubs.com",
+  "author": "urn:li:organization:321641",
+  "owner": "codex-scrubs-launch-20261212",
+  "releaseDate": "2026-12-12",
+  "releaseKey": "website:scrubs:launch:2026-12-12",
+  "sourceUrl": "https://pathtoscrubs.com/",
+  "discoveryUrl": "https://pathtoscrubs.com/exams/",
+  "postPath": "docs/linkedin/marketing/c05face133eb48edfc7822466828f0e7680b24ef64815f41953afed29d936548/post.txt",
+  "postSha256": "384b8a8efb994308bc46481763e4e46193cd44d3c087bfbd847b1055aacfa9f4",
+  "hashtags": [
+    "NursingSchool",
+    "NursingAdmissions",
+    "PathToScrubs",
+    "TokenizerInc"
+  ],
+  "card": {
+    "title": "Path to Scrubs",
+    "description": "Prepare for ATI TEAS 7, HESI A2, NLN NEX and Kaplan KNAT with reviewed questions, worked explanations, free samples and printable resources, guided by your school's requirements.",
+    "imageUrl": "https://pathtoscrubs.com/images/social/site-01ee8cdf32251b31.png",
+    "imagePath": "docs/qa/2026-12-12-announcement-baseline/images/site.png",
+    "imageSha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+    "width": 1200,
+    "height": 630
+  },
+  "releaseEvidence": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/announcement-manifest.json",
+    "sha256": "116d8d8251f8eaad0bcebec785283b18f74d691c994a071fce89fbd5e10f1520"
+  },
+  "websiteVerification": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/docs/reviews/2026-12-12-scrubs-linkedin-launch/verified/website-live-verified.json",
+    "sha256": "05474d6d299e284881c66b08ef7eb5815ad0c4583d2b7d04a116e82ccbbbe54a"
+  }
+}

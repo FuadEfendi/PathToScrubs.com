@@ -1,0 +1,16 @@
+{
+  "checks": [
+    {
+      "action": "validate",
+      "exitCode": 0,
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"action\": \"offline_validation\",\n  \"releaseKey\": \"qbank:scrubs:ati-teas-7:update-2026-12-12-current-practice\",\n  \"liveWrites\": 0\n}\n",
+      "stderr": ""
+    },
+    {
+      "action": "check-source",
+      "exitCode": 0,
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"checkedAtUtc\": \"2026-12-12T16:13:50.800326+00:00\",\n  \"pages\": {\n    \"hub\": {\n      \"url\": \"https://pathtoscrubs.com/exams/ati-teas-7/\",\n      \"sha256\": \"c4cfd96646e27d431c0e54eea7307d4b7d6ad0ece7e84f22250db7adc07ee5d5\"\n    },\n    \"update\": {\n      \"url\": \"https://pathtoscrubs.com/exams/ati-teas-7/updates/#update-2026-12-12-current-practice\",\n      \"sha256\": \"1639a931625a2d7e91ac43ecab924efb7a128f86812d409b79bce72eb043083c\"\n    },\n    \"sample\": {\n      \"url\": \"https://pathtoscrubs.com/exams/ati-teas-7/free-practice-exam/#question-ati_ati-teas-7_t1_s1_lo20_APPLY-MCQ-P\",\n      \"sha256\": \"63ee149dc822564f896770b37151a702bb733f03161b5e57bc9c664472ec5830\"\n    }\n  },\n  \"image\": {\n    \"url\": \"https://pathtoscrubs.com/images/social/ati-teas-7-1a6d2935dda41ae0.png\",\n    \"sha256\": \"7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424\",\n    \"mime\": \"image/png\",\n    \"width\": 1200,\n    \"height\": 630\n  }\n}\n",
+      "stderr": ""
+    }
+  ]
+}

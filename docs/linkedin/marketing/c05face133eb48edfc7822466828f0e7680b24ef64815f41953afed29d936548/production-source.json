@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "checkedAtUtc": "2026-12-12T16:13:51.989326+00:00",
+  "pages": {
+    "homepage": {
+      "url": "https://pathtoscrubs.com/",
+      "sha256": "7da4dc7a0da056dbfc8a6538a600773b8f3f73ca5820bfa6f3596e31043cc79a"
+    },
+    "directory": {
+      "url": "https://pathtoscrubs.com/exams/",
+      "sha256": "df2c2bef3bcb9cb3aa6c21c7f6a1cba8d85dab00d5bcc21bb93b22ac4e0c626a"
+    }
+  },
+  "image": {
+    "url": "https://pathtoscrubs.com/images/social/site-01ee8cdf32251b31.png",
+    "sha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+    "mime": "image/png",
+    "width": 1200,
+    "height": 630
+  }
+}

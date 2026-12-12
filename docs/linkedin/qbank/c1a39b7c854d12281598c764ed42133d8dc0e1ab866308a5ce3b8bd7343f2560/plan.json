@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "application": "Scrubs",
+  "examId": "hesi-a2",
+  "author": "urn:li:organization:321641",
+  "owner": "codex-scrubs-launch-20261212",
+  "releaseKey": "qbank:scrubs:hesi-a2:update-2026-12-12-current-practice",
+  "releaseDate": "2026-12-12",
+  "releaseKind": "first_launch",
+  "announcementScope": "Explicit owner-authorized first public announcement of an already-published bank; no new generation/publication claim.",
+  "hubUrl": "https://pathtoscrubs.com/exams/hesi-a2/",
+  "sampleUrl": "https://pathtoscrubs.com/exams/hesi-a2/free-practice-exam/#question-elsevier_hesi-a2_t1_s2_lo6_APPLY-MCQ-P",
+  "updateUrl": "https://pathtoscrubs.com/exams/hesi-a2/updates/#update-2026-12-12-current-practice",
+  "publishedItemCount": 300,
+  "itemUnit": "questions",
+  "card": {
+    "title": "HESI Admission Assessment (A2) Updates & Feedback",
+    "description": "See the current HESI A2 practice collection: 300 original questions, free explained samples and a way to report feedback.",
+    "imageUrl": "https://pathtoscrubs.com/images/social/hesi-a2-139e843deccb7d0a.png",
+    "imagePath": "docs/qa/2026-12-12-announcement-baseline/images/hesi-a2.png",
+    "imageSha256": "98c190f0a42713073e583c1676afcb89c563390d8e12fd9a3cf04cd643bea30f",
+    "width": 1200,
+    "height": 630
+  },
+  "postPath": "docs/linkedin/qbank/c1a39b7c854d12281598c764ed42133d8dc0e1ab866308a5ce3b8bd7343f2560/post.txt",
+  "postSha256": "a1ada6800657a4721d302c072866f8f6280f87a2ac509589c55a6043c743dd7d",
+  "hashtags": [
+    "HESIA2",
+    "NursingSchool",
+    "PathToScrubs",
+    "TokenizerInc"
+  ],
+  "releaseEvidence": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/elsevier/hesi-a2/qa/growth-phase1-delivery-20261206/release/publication-readback.json",
+    "sha256": "2457d81f7ca7a92caad669254cc765dd9755a130be765d4c3690d5f7ae5f5bb0"
+  },
+  "releaseVerification": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/docs/reviews/2026-12-12-scrubs-linkedin-launch/verified/hesi-a2/live-verified.json",
+    "sha256": "576fa873476ad81e508416eeab46ba17ac9597945c06c59b7805581f3fa1175c"
+  }
+}

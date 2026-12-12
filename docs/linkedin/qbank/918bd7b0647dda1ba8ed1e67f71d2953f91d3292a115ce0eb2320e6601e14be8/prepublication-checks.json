@@ -1,0 +1,16 @@
+{
+  "checks": [
+    {
+      "action": "validate",
+      "exitCode": 0,
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"action\": \"offline_validation\",\n  \"releaseKey\": \"qbank:scrubs:kaplan-knat:update-2026-12-12-current-practice\",\n  \"liveWrites\": 0\n}\n",
+      "stderr": ""
+    },
+    {
+      "action": "check-source",
+      "exitCode": 0,
+      "stdout": "{\n  \"status\": \"PASS\",\n  \"checkedAtUtc\": \"2026-12-12T16:13:51.730670+00:00\",\n  \"pages\": {\n    \"hub\": {\n      \"url\": \"https://pathtoscrubs.com/exams/kaplan-knat/\",\n      \"sha256\": \"dfd0ef71e57dedf87849b4ac7cc530954adc5c9d56b8181fb0637c69d909dc74\"\n    },\n    \"update\": {\n      \"url\": \"https://pathtoscrubs.com/exams/kaplan-knat/updates/#update-2026-12-12-current-practice\",\n      \"sha256\": \"5bf7e8485f9a9cba788bd325fa7d7568a394c6fa0e6cb6a7cd909ab5760f7df0\"\n    },\n    \"sample\": {\n      \"url\": \"https://pathtoscrubs.com/exams/kaplan-knat/free-practice-exam/#question-kaplan_kaplan-knat_t1_s1_lo1_APPLY-MCQ-P\",\n      \"sha256\": \"b0bcaaf70284d87d9d5751fb5e0c484357c4d7f7e3bcaeb9b2bc9cfc614dbed4\"\n    }\n  },\n  \"image\": {\n    \"url\": \"https://pathtoscrubs.com/images/social/kaplan-knat-662073807d5ecc22.png\",\n    \"sha256\": \"6d5ccfecfd46774a0adb2f0b00630de43685caf2788b70d9b65eef2fa707f39a\",\n    \"mime\": \"image/png\",\n    \"width\": 1200,\n    \"height\": 630\n  }\n}\n",
+      "stderr": ""
+    }
+  ]
+}

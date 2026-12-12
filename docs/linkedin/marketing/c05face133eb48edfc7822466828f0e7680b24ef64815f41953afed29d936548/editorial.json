@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-12T16:13:51.994955+00:00",
+  "postSha256": "384b8a8efb994308bc46481763e4e46193cd44d3c087bfbd847b1055aacfa9f4",
+  "imageSha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+  "captionReviewed": true,
+  "imageReviewed": true,
+  "sourceLinksReviewed": true,
+  "primaryReview": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/docs/reviews/2026-12-12-scrubs-linkedin-launch/caption-review.json",
+    "sha256": "49f2b8009289a6dcef0a7fb8787c9af513dac6092963c094cb0b72d439c5b767"
+  },
+  "finding": "Current four admissions offerings, ten-question free website samples distinct from larger300-question app banks; no account needed for public samples, source guides/printable resources and school requirements accurately stated.",
+  "visualReview": {
+    "status": "PASS",
+    "contactSheet": {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/docs/reviews/2026-12-12-scrubs-linkedin-launch/contact-sheet.png",
+      "sha256": "928c66a3165d1b69e62eb3b83450442224c93937b7f0b6945a2d2e0734c8736f"
+    },
+    "finding": "All five viewed at feed preview size. Correct Path to Scrubs/app/site, readable distinct exam labels, no clipped text; teal/mist diagonal motif matches brand. Each1200x630PNG matches intended card."
+  },
+  "sourceReview": "Existing publisher check-source passed for exact live anchors, Open Graph metadata and image bytes."
+}

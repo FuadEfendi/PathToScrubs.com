@@ -1,0 +1,32 @@
+{
+  "examId": "nln-nex",
+  "releaseKey": "qbank:scrubs:nln-nex:update-2026-12-12-current-practice",
+  "postSha256": "dc7631afbe663446353e80fe405d0c4a35967118bf86e164d8b4c3bcc38c05cf",
+  "hashtags": [
+    "NLNNEX",
+    "NursingSchool",
+    "PathToScrubs",
+    "TokenizerInc"
+  ],
+  "announcementScope": "Owner-authorized current already-published baseline",
+  "sourceManifestAtDraft": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/announcement-manifest.json",
+    "sha256": "7473603de5468bac07ddf65198f18621d01f06591d18fd0eab1b7b064c0ac010"
+  },
+  "sampleQuestionId": "nln_nln-nex_t1_s1_lo4_APPLY-MCQ-P",
+  "sampleSource": {
+    "path": "content/exams/nln-nex/free-practice-exam/questions.json",
+    "sha256": "8774141640f1796dcd9c86133e448c859abebf93e472b783edc13bb782d02af7"
+  },
+  "card": {
+    "title": "NLN Nursing Entrance Exam (NEX) Updates & Feedback",
+    "description": "See the current NLN NEX practice collection: 300 original questions, free explained samples and a way to report feedback.",
+    "imageUrl": "https://pathtoscrubs.com/images/social/nln-nex-9e8c7ef2437fed1a.png",
+    "imagePath": "docs/qa/2026-12-12-announcement-baseline/images/nln-nex.png",
+    "imageSha256": "b0a6bca9c079fe58b335fc34a5fc36012257d86dc4463542eb6318caced38ed3",
+    "width": 1200,
+    "height": 630
+  },
+  "publishedItemCount": 300,
+  "newQuestionsPublishedByThisTask": 0
+}

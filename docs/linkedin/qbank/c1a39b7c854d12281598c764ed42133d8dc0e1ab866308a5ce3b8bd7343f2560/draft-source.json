@@ -1,0 +1,32 @@
+{
+  "examId": "hesi-a2",
+  "releaseKey": "qbank:scrubs:hesi-a2:update-2026-12-12-current-practice",
+  "postSha256": "a1ada6800657a4721d302c072866f8f6280f87a2ac509589c55a6043c743dd7d",
+  "hashtags": [
+    "HESIA2",
+    "NursingSchool",
+    "PathToScrubs",
+    "TokenizerInc"
+  ],
+  "announcementScope": "Owner-authorized current already-published baseline",
+  "sourceManifestAtDraft": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/announcement-manifest.json",
+    "sha256": "7473603de5468bac07ddf65198f18621d01f06591d18fd0eab1b7b064c0ac010"
+  },
+  "sampleQuestionId": "elsevier_hesi-a2_t1_s2_lo6_APPLY-MCQ-P",
+  "sampleSource": {
+    "path": "content/exams/hesi-a2/free-practice-exam/questions.json",
+    "sha256": "eb69ee521ba728dc9d0dbece9cb40208f577db4a0a3edff0a19e9e4ff6ebad0b"
+  },
+  "card": {
+    "title": "HESI Admission Assessment (A2) Updates & Feedback",
+    "description": "See the current HESI A2 practice collection: 300 original questions, free explained samples and a way to report feedback.",
+    "imageUrl": "https://pathtoscrubs.com/images/social/hesi-a2-139e843deccb7d0a.png",
+    "imagePath": "docs/qa/2026-12-12-announcement-baseline/images/hesi-a2.png",
+    "imageSha256": "98c190f0a42713073e583c1676afcb89c563390d8e12fd9a3cf04cd643bea30f",
+    "width": 1200,
+    "height": 630
+  },
+  "publishedItemCount": 300,
+  "newQuestionsPublishedByThisTask": 0
+}

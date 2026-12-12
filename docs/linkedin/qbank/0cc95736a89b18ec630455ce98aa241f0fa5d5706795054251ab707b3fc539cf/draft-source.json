@@ -1,0 +1,32 @@
+{
+  "examId": "ati-teas-7",
+  "releaseKey": "qbank:scrubs:ati-teas-7:update-2026-12-12-current-practice",
+  "postSha256": "21e6f967409424f6dfe8e6abb6f4b6d5434220e84d4ef4c7fa40a59102ef7244",
+  "hashtags": [
+    "TEAS7",
+    "NursingSchool",
+    "PathToScrubs",
+    "TokenizerInc"
+  ],
+  "announcementScope": "Owner-authorized current already-published baseline",
+  "sourceManifestAtDraft": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/announcement-manifest.json",
+    "sha256": "7473603de5468bac07ddf65198f18621d01f06591d18fd0eab1b7b064c0ac010"
+  },
+  "sampleQuestionId": "ati_ati-teas-7_t1_s1_lo20_APPLY-MCQ-P",
+  "sampleSource": {
+    "path": "content/exams/ati-teas-7/free-practice-exam/questions.json",
+    "sha256": "8489438916eead5e36aca7a59414daacb94a10421aa96dab30c80f09da15b085"
+  },
+  "card": {
+    "title": "ATI TEAS 7 Updates & Feedback",
+    "description": "See the current ATI TEAS 7 practice collection: 300 original questions, free explained samples and a way to report feedback.",
+    "imageUrl": "https://pathtoscrubs.com/images/social/ati-teas-7-1a6d2935dda41ae0.png",
+    "imagePath": "docs/qa/2026-12-12-announcement-baseline/images/ati-teas-7.png",
+    "imageSha256": "7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424",
+    "width": 1200,
+    "height": 630
+  },
+  "publishedItemCount": 300,
+  "newQuestionsPublishedByThisTask": 0
+}

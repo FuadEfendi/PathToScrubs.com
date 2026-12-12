@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "checkedAtUtc": "2026-12-12T16:13:51.730670+00:00",
+  "pages": {
+    "hub": {
+      "url": "https://pathtoscrubs.com/exams/kaplan-knat/",
+      "sha256": "dfd0ef71e57dedf87849b4ac7cc530954adc5c9d56b8181fb0637c69d909dc74"
+    },
+    "update": {
+      "url": "https://pathtoscrubs.com/exams/kaplan-knat/updates/#update-2026-12-12-current-practice",
+      "sha256": "5bf7e8485f9a9cba788bd325fa7d7568a394c6fa0e6cb6a7cd909ab5760f7df0"
+    },
+    "sample": {
+      "url": "https://pathtoscrubs.com/exams/kaplan-knat/free-practice-exam/#question-kaplan_kaplan-knat_t1_s1_lo1_APPLY-MCQ-P",
+      "sha256": "b0bcaaf70284d87d9d5751fb5e0c484357c4d7f7e3bcaeb9b2bc9cfc614dbed4"
+    }
+  },
+  "image": {
+    "url": "https://pathtoscrubs.com/images/social/kaplan-knat-662073807d5ecc22.png",
+    "sha256": "6d5ccfecfd46774a0adb2f0b00630de43685caf2788b70d9b65eef2fa707f39a",
+    "mime": "image/png",
+    "width": 1200,
+    "height": 630
+  }
+}

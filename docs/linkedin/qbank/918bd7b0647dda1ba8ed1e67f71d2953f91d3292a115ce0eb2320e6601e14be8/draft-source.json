@@ -1,0 +1,32 @@
+{
+  "examId": "kaplan-knat",
+  "releaseKey": "qbank:scrubs:kaplan-knat:update-2026-12-12-current-practice",
+  "postSha256": "a9cc4deab9ea69d97b9d2e07849000568f32ad04225098ed0aa416e3f5c2e239",
+  "hashtags": [
+    "KNAT",
+    "NursingAdmissions",
+    "PathToScrubs",
+    "TokenizerInc"
+  ],
+  "announcementScope": "Owner-authorized current already-published baseline",
+  "sourceManifestAtDraft": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-12-announcement-baseline/announcement-manifest.json",
+    "sha256": "7473603de5468bac07ddf65198f18621d01f06591d18fd0eab1b7b064c0ac010"
+  },
+  "sampleQuestionId": "kaplan_kaplan-knat_t1_s1_lo1_APPLY-MCQ-P",
+  "sampleSource": {
+    "path": "content/exams/kaplan-knat/free-practice-exam/questions.json",
+    "sha256": "cc45c697bcaa47b3a35dad38dabf15cbd3f01311f54788fcdbdcca54b91eb8f9"
+  },
+  "card": {
+    "title": "Kaplan Nursing Admission Test (KNAT) Updates & Feedback",
+    "description": "See the current Kaplan KNAT practice collection: 300 original questions, free explained samples and a way to report feedback.",
+    "imageUrl": "https://pathtoscrubs.com/images/social/kaplan-knat-662073807d5ecc22.png",
+    "imagePath": "docs/qa/2026-12-12-announcement-baseline/images/kaplan-knat.png",
+    "imageSha256": "6d5ccfecfd46774a0adb2f0b00630de43685caf2788b70d9b65eef2fa707f39a",
+    "width": 1200,
+    "height": 630
+  },
+  "publishedItemCount": 300,
+  "newQuestionsPublishedByThisTask": 0
+}

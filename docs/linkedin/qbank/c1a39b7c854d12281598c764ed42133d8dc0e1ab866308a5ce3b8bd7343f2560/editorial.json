@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-12T16:13:51.087419+00:00",
+  "postSha256": "a1ada6800657a4721d302c072866f8f6280f87a2ac509589c55a6043c743dd7d",
+  "imageSha256": "98c190f0a42713073e583c1676afcb89c563390d8e12fd9a3cf04cd643bea30f",
+  "captionReviewed": true,
+  "imageReviewed": true,
+  "sourceLinksReviewed": true,
+  "primaryReview": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/docs/reviews/2026-12-12-scrubs-linkedin-launch/caption-review.json",
+    "sha256": "49f2b8009289a6dcef0a7fb8787c9af513dac6092963c094cb0b72d439c5b767"
+  },
+  "finding": "Primary reviewed exact sample and all choices/key/explanations:9 minus2⅝ equals6⅜; regrouping is correct. Seven academic modules named accurately, no unsupported Physics/full-school-coverage claim.",
+  "visualReview": {
+    "status": "PASS",
+    "contactSheet": {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/docs/reviews/2026-12-12-scrubs-linkedin-launch/contact-sheet.png",
+      "sha256": "928c66a3165d1b69e62eb3b83450442224c93937b7f0b6945a2d2e0734c8736f"
+    },
+    "finding": "All five viewed at feed preview size. Correct Path to Scrubs/app/site, readable distinct exam labels, no clipped text; teal/mist diagonal motif matches brand. Each1200x630PNG matches intended card."
+  },
+  "sourceReview": "Existing publisher check-source passed for exact live anchors, Open Graph metadata and image bytes."
+}
