@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794">
+  <title>ECG Placement, Rhythm Recognition, and Functional Testing</title>
+  <desc>Locate V1 through V6 by chest landmarks. Read the waveform endpoints and estimate rate at standard paper speed. Recognize rhythm and artifact patterns, assess the patient first, and route findings for interpretation.</desc>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#193347;font-size:13.5px}
+    .k{font-size:12px;font-weight:700;letter-spacing:1.15px;fill:#08656b}
+    .h1{font-size:34px;font-weight:700}.sub{font-size:14.5px}
+    .h2{font-size:20px;font-weight:700}.h3{font-size:16px;font-weight:700;fill:#08656b}
+    .b{font-weight:700}.hot{fill:#852f26}.small{font-size:12px}.foot{font-size:11.8px;fill:#415767}
+    .rule{stroke:#c5d5d9;stroke-width:1}
+  </style>
+  <defs>
+    <pattern id="ecg-small-grid" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M8 0H0V8" fill="none" stroke="#ebd9d7" stroke-width="0.8"/>
+    </pattern>
+    <pattern id="ecg-large-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="url(#ecg-small-grid)"/>
+      <path d="M40 0H0V40" fill="none" stroke="#dcbab6" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1123" height="794" fill="#fff"/>
+  <path d="M36 23H1087" stroke="#08656b" stroke-width="3"/>
+  <text class="k" x="36" y="43">NHA CCMA 3.0 / CARDIOVASCULAR &amp; FUNCTIONAL TESTS</text>
+  <text class="k" x="1087" y="43" text-anchor="end">05 / 06</text>
+  <text class="h1" x="36" y="77">ECG placement, rhythms &amp; diagnostic checks</text>
+  <text class="sub" x="36" y="101">10 electrodes produce 12 leads • ECG records electricity, not a pulse • Check the patient before the tracing.</text>
+  <path class="rule" d="M545 116V747"/>
+
+  <text class="h2" x="36" y="130">Chest leads: patient’s left is your right</text>
+  <rect x="36" y="141" width="235" height="161" rx="6" fill="#edf5f5"/>
+  <path d="M47 281 53 210Q54 191 74 184L101 176Q112 171 112 155H144Q144 171 158 176L228 184Q248 188 254 209L264 281" fill="#fff" stroke="#607e89" stroke-width="1.4"/>
+  <path d="M117 185H128V243L122.5 251 117 243Z" fill="#e0eaed" stroke="#92aab2" stroke-width="1"/>
+  <path d="M182 186V264M216 190V264M249 199V264M76 214H145M173 254H258" fill="none" stroke="#88a6ae" stroke-width="1" stroke-dasharray="3 3"/>
+  <path d="M134 214 182 254" fill="none" stroke="#88a6ae" stroke-width="1" stroke-dasharray="3 3"/>
+  <g fill="#08656b" stroke="#fff" stroke-width="1.3">
+    <circle cx="110" cy="214" r="4.8"/><circle cx="134" cy="214" r="4.8"/>
+    <circle cx="158" cy="234" r="4.8"/><circle cx="182" cy="254" r="4.8"/>
+    <circle cx="216" cy="254" r="4.8"/><circle cx="249" cy="254" r="4.8"/>
+  </g>
+  <g class="small b" text-anchor="middle">
+    <text x="110" y="205">V1</text><text x="134" y="205">V2</text><text x="158" y="225">V3</text>
+    <text x="182" y="245">V4</text><text x="216" y="245">V5</text><text x="249" y="245">V6</text>
+    <text x="182" y="278">MCL</text><text x="216" y="278">AAL</text><text x="249" y="278">MAL</text>
+  </g>
+  <text class="small" x="57" y="219">4th</text>
+  <text class="small" x="46" y="296">Front view • schematic, not to scale</text>
+  <text x="281" y="158"><tspan class="b">V1</tspan> Right sternal border, 4th space</text>
+  <text x="281" y="176"><tspan class="b">V2</tspan> 4th space, left sternal border</text>
+  <text x="281" y="194"><tspan class="b">V4</tspan> 5th space, left midclavicular line</text>
+  <text x="281" y="212"><tspan class="b">V3</tspan> Midway V2–V4; place V4 first</text>
+  <text x="281" y="230"><tspan class="b">V5</tspan> Left anterior axillary line, level with V4</text>
+  <text x="281" y="248"><tspan class="b">V6</tspan> Left midaxillary line, level with V4</text>
+  <text x="281" y="272">Find 2nd rib at sternal angle; count spaces.</text>
+  <text x="281" y="289">Use chest wall landmarks, not nipple position.</text>
+  <text x="36" y="320"><tspan class="b">RA/LA/RL/LL:</tspan> Use limb placement; RL is reference. Document torso modifications.</text>
+  <text x="36" y="337">U.S. example: RA white, LA black, RL green, LL red. Read labels.</text>
+  <text x="36" y="354">I = LA−RA, II = LL−RA, III = LL−LA; aVR/aVL/aVF face R arm/L arm/L foot.</text>
+  <text x="36" y="371">Inferior II/III/aVF; lateral I/aVL/V5–V6; septal V1–V2; anterior V3–V4.</text>
+
+  <text class="h2" x="36" y="395">Waveform endpoints</text>
+  <rect x="36" y="405" width="499" height="119" rx="4" fill="#fff9f8"/>
+  <rect x="36" y="405" width="499" height="119" rx="4" fill="url(#ecg-large-grid)"/>
+  <path d="M49 455H84C91 455 94 439 104 439S115 455 127 455H170L181 464 198 421 213 473 229 455H285C298 455 311 435 326 435S357 455 373 455H520" fill="none" stroke="#193347" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M84 473V483M170 473V514M229 473V483M285 473V483M373 473V514" fill="none" stroke="#0d6c72" stroke-width="1.1"/>
+  <path d="M84 478H170M229 478H285M170 508H373" fill="none" stroke="#0d6c72" stroke-width="1.5"/>
+  <g class="b" text-anchor="middle">
+    <text x="104" y="433">P</text><text x="201" y="418">QRS</text><text x="326" y="429">T</text>
+    <text class="small" x="127" y="495">PR interval</text>
+    <text class="small" x="257" y="495">ST segment</text>
+    <text class="small" x="335" y="504">QT interval</text>
+  </g>
+  <text class="small" x="525" y="514" text-anchor="end">Schematic, not timed</text>
+  <text x="36" y="542">P: atrial depolarization. QRS: ventricular depolarization; narrow &lt;0.12 s.</text>
+  <text x="36" y="559">T: ventricular repolarization. PR interval: P onset to QRS onset, 0.12–0.20 s.</text>
+  <text x="36" y="576">PR segment: P end to QRS onset. ST segment: QRS end (J point) to T onset.</text>
+  <text x="36" y="593">QT: QRS onset to T end; QTc adjusts for rate. Use endpoints, not peaks.</text>
+
+  <rect x="36" y="605" width="499" height="98" rx="6" fill="#e8f3f2"/>
+  <text class="h3" x="47" y="626">Rate at 25 mm/s • Standard gain 10 mm/mV</text>
+  <text x="47" y="645">Small box = 0.04 s; large = 0.20 s. Vertical 1 mm = 0.1 mV.</text>
+  <text x="47" y="663"><tspan class="b">Regular:</tspan> 300 ÷ large R–R boxes (4 → 75/min).</text>
+  <text x="47" y="680"><tspan class="b">Regular:</tspan> 1,500 ÷ small R–R boxes (20 → 75/min).</text>
+  <text x="47" y="697"><tspan class="b">Irregular:</tspan> QRS in 6 s (30 large boxes) × 10 (8 → 80/min).</text>
+  <text x="36" y="722"><tspan class="b">Conduction:</tspan> SA → AV → bundle of His → bundle branches → Purkinje.</text>
+  <text x="36" y="741"><tspan class="b">Record:</tspan> IDs/order; clean, dry skin; relax/still. Verify speed/gain and chart.</text>
+
+  <text class="h2" x="558" y="130">Recognize patterns; route for interpretation</text>
+  <rect x="558" y="140" width="529" height="317" rx="4" fill="#f3f7f8"/>
+  <path fill="#deecef" d="M558 140h529v23H558z"/>
+  <path fill="#fff" d="M558 184h529v21H558zM558 226h529v21H558zM558 268h529v21H558zM558 310h529v21H558zM558 352h529v21H558zM558 394h529v21H558zM558 436h529v21H558z"/>
+  <path class="rule" d="M886 140V457"/>
+  <text class="b" x="569" y="156">Visual clue</text>
+  <text class="b" x="896" y="156">Pattern to recognize</text>
+  <text x="569" y="178">
+    <tspan>Regular 60–100/min, consistent P before each QRS</tspan>
+    <tspan x="569" dy="21">Sinus pattern, slow or fast</tspan>
+    <tspan x="569" dy="21">Irregularly irregular; no consistent discrete P</tspan>
+    <tspan x="569" dy="21">Sawtooth atrial activity</tspan>
+    <tspan x="569" dy="21">Early wide QRS without linked P</tspan>
+    <tspan x="569" dy="21">Very fast regular, often narrow; P obscured</tspan>
+    <tspan x="569" dy="21">PR &gt;0.20 s; each P conducted</tspan>
+    <tspan x="569" dy="21">PR progressively longer, then dropped QRS</tspan>
+    <tspan x="569" dy="21">Fixed PR on conducted beats, then dropped QRS</tspan>
+    <tspan x="569" dy="21">Atria and ventricles appear independent</tspan>
+    <tspan x="569" dy="21">Rapid, wide complexes</tspan>
+    <tspan x="569" dy="21">Chaotic trace; no organized QRS</tspan>
+    <tspan x="569" dy="21">Flat or near-flat tracing</tspan>
+    <tspan x="569" dy="21">Organized tracing, no pulse</tspan>
+  </text>
+  <text x="896" y="178">
+    <tspan>Normal sinus rhythm</tspan>
+    <tspan x="896" dy="21">Sinus bradycardia/tachycardia</tspan>
+    <tspan x="896" dy="21">Atrial fibrillation</tspan>
+    <tspan x="896" dy="21">Atrial flutter</tspan>
+    <tspan x="896" dy="21">Premature ventricular complex</tspan>
+    <tspan x="896" dy="21">Supraventricular tachycardia</tspan>
+    <tspan x="896" dy="21">First-degree AV block</tspan>
+    <tspan x="896" dy="21">Second-degree type I</tspan>
+    <tspan x="896" dy="21">Second-degree type II</tspan>
+    <tspan x="896" dy="21">Complete AV block</tspan>
+    <tspan x="896" dy="21">Ventricular tachycardia (VT)</tspan>
+    <tspan x="896" dy="21">Ventricular fibrillation (VF)</tspan>
+    <tspan x="896" dy="21">Possible asystole or lead off</tspan>
+    <tspan x="896" dy="21">Pulseless electrical activity (PEA)</tspan>
+  </text>
+  <rect x="558" y="465" width="529" height="42" rx="5" fill="#faeae3"/>
+  <text x="569" y="482"><tspan class="b hot">Patient first:</tspan> Assess responsiveness, breathing and pulse; in arrest, activate</text>
+  <text x="569" y="499">help, start CPR and follow AED prompts. PEA itself is not shockable.</text>
+
+  <text class="h3" x="558" y="528">If stable: check artifact, then repeat as appropriate</text>
+  <text x="558" y="548">Slow drift: motion/contact. Jagged noise: tremor, shivering, talking or tension.</text>
+  <text x="558" y="565">Fine regular noise: electrical. Dropout/implausible lead: pads, wires or placement.</text>
+  <text x="558" y="584"><tspan class="b">Stress test:</tspan> baseline, supervision, emergency gear; follow symptom/stop protocol.</text>
+  <text x="558" y="601"><tspan class="b">Holter:</tspan> continuous; <tspan class="b">event monitor:</tspan> selected episodes. Teach diary and device care.</text>
+
+  <text class="h3" x="558" y="624">Vision, hearing &amp; pulmonary lookup</text>
+  <text x="558" y="643">Snellen often 20 ft: OD right, OS left, OU both; note corrective lenses.</text>
+  <text x="558" y="660">20/40: sees at 20 ft what the reference eye sees at 40 ft. Ishihara = color.</text>
+  <text x="558" y="677">Pure tone: quiet, calibrated; chart each ear. Rinne: air &gt; bone normally.</text>
+  <text x="558" y="694">Weber goes toward affected ear in conductive loss, better ear in unilateral SN loss.</text>
+  <text x="558" y="711">Spirometry: deep inhale, hard sustained blow; check cough, seal and effort.</text>
+  <text x="558" y="728">FEV₁ = first second; FVC = total forced volume. Low ratio suggests obstruction.</text>
+  <text x="558" y="745">Peak flow (% personal best): green ≥80, yellow 50–&lt;80, red &lt;50; follow plan.</text>
+  <path class="rule" d="M36 755H1087"/>
+  <text class="foot" x="36" y="772">MCL = midclavicular line • AAL = anterior axillary line • MAL = midaxillary line • SN = sensorineural. Screen results and pattern cues are not final diagnoses.</text>
+</svg>

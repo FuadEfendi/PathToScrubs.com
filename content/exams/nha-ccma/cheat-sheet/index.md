@@ -12,9 +12,20 @@ math: true
 lastmod: 2026-12-12
 ---
 
-[Download the full Cheat Sheet PDF](nha-ccma-cheat-sheet-full.pdf) · 40 pages · 1.09 MB
+[Download the compact Printable reference sheets PDF](nha-ccma-cheat-sheet.pdf) (6 A4 pages, 1.34 MB) · [Download the full Cheat Sheet PDF](nha-ccma-cheat-sheet-full.pdf) (40 pages, 1.10 MB)
 
 This cheat sheet helps you prepare for the NHA CCMA exam by pairing high-yield scenario rules with quick lookup tables for clinical procedures, safety, documentation, and office workflows.
+
+## Printable reference sheets
+
+Use the compact PDF for printing, or open an individual A4 SVG at full size to zoom or print it.
+
+- [CCMA exam map and clinical foundations (SVG)](figures/sheet-ccma-exam-foundations.svg)
+- [Patient intake, vital signs, and first response (SVG)](figures/sheet-ccma-intake-emergencies.svg)
+- [Infection control, procedures, and medication safety (SVG)](figures/sheet-ccma-procedure-safety.svg)
+- [Phlebotomy, specimen handling, and point-of-care testing (SVG)](figures/sheet-ccma-specimens.svg)
+- [ECG placement, rhythm recognition, and functional testing (SVG)](figures/sheet-ccma-ecg.svg)
+- [Care coordination, administration, communication, and law (SVG)](figures/sheet-ccma-office.svg)
 
 ## Quick Review
 

@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123">
+  <title>Patient Intake, Vital Signs, and First Response</title>
+  <desc>First decide whether the patient is stable. Verify questionable measurements in stable patients; activate the emergency response without delay when the patient is unstable. Includes manual BP, adult values, CPR, AED, and choking cues.</desc>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#193347;font-size:13.5px}
+    .k{font-size:12px;font-weight:700;letter-spacing:1.15px;fill:#08656b}
+    .h1{font-size:35px;font-weight:700}.sub{font-size:14.5px}
+    .h2{font-size:22px;font-weight:700}.h3{font-size:15.5px;font-weight:700;fill:#08656b}
+    .hot{fill:#852f26}.b{font-weight:700}.metric{font-size:19px;font-weight:700;fill:#852f26}
+    .small{font-size:12px}.foot{font-size:11.8px;fill:#415767}.rule{stroke:#c5d5d9;stroke-width:1}
+  </style>
+  <rect width="794" height="1123" fill="#fff"/>
+  <path d="M38 27H756" stroke="#08656b" stroke-width="3"/>
+  <text class="k" x="38" y="49">NHA CCMA 3.0 / INTAKE &amp; FIRST RESPONSE</text>
+  <text class="k" x="756" y="49" text-anchor="end">02 / 06</text>
+  <text class="h1" x="38" y="86">Intake, vitals &amp; emergency response</text>
+  <text class="sub" x="38" y="110">Distinguish an unstable patient from a stable patient with uncertain data.</text>
+
+  <rect x="223" y="126" width="348" height="32" rx="6" fill="#e8f3f2"/>
+  <text class="b" x="397" y="147" text-anchor="middle">FIRST: Check the patient and scene.</text>
+  <path d="M397 158V169M213 178V169H582V178" fill="none" stroke="#6e8a97" stroke-width="1.6"/>
+  <path d="m208 174 5 6 5-6m359 0 5 6 5-6" fill="none" stroke="#6e8a97" stroke-width="1.6"/>
+  <rect x="38" y="181" width="349" height="69" rx="6" fill="#faeae3"/>
+  <rect x="408" y="181" width="348" height="69" rx="6" fill="#e8f3f2"/>
+  <text class="h3 hot" x="50" y="202">Unstable / immediate threat</text>
+  <text x="50" y="222">Stop the task, activate response/EMS and start trained</text>
+  <text x="50" y="239">support. Do not repeat a vital or fix leads first.</text>
+  <text class="h3" x="420" y="202">Stable / uncertain data</text>
+  <text x="420" y="222">Check two IDs, order, allergies and technique. Stop</text>
+  <text x="420" y="239">for a mismatch; verify before proceeding.</text>
+
+  <text x="38" y="276"><tspan class="b">Identify:</tspan> Ask the patient to state two approved IDs (e.g., name and DOB); match chart/order, not room or face.</text>
+  <text x="38" y="294"><tspan class="b">Ask:</tspan> Chief concern in their words; what changed, pertinent history, OTC products, last doses and allergy reactions.</text>
+  <text x="38" y="312"><tspan class="b">OPQRST:</tspan> Onset, provocation/palliation, quality, region/radiation, severity, timing; ask about associated symptoms.</text>
+  <text x="38" y="330"><tspan class="b">Chart &amp; report:</tspan> Units, site/route, position, O₂ device and flow, initial and repeat readings, symptoms and actions.</text>
+  <path class="rule" d="M38 343H756M397 352V1027"/>
+
+  <text class="h2" x="38" y="369">Vitals &amp; technique</text>
+  <text x="38" y="390">Resting adult cues; age, baseline and symptoms matter.</text>
+  <rect x="38" y="401" width="349" height="137" rx="6" fill="#edf4f7"/>
+  <text class="h3" x="49" y="423">Manual BP · mm Hg</text>
+  <text x="49" y="443">
+    <tspan>Rest ~5 min; if feasible, allow 30 min after caffeine,</tspan>
+    <tspan x="49" dy="17">nicotine or exercise. Back supported, legs uncrossed.</tspan>
+    <tspan x="49" dy="17">Feet flat; support bare arm at heart level; size cuff.</tspan>
+    <tspan x="49" dy="17">When indicated, palpate an SBP estimate; inflate</tspan>
+    <tspan x="49" dy="17">20–30 above it; deflate 2–3 mm Hg/sec.</tspan>
+    <tspan x="49" dy="17" class="b">First Korotkoff = SBP; disappearance = usual DBP.</tspan>
+  </text>
+
+  <path fill="#e8f3f2" d="M38 550h349v24H38z"/>
+  <path fill="#f2f6f7" d="M38 594h349v20H38zM38 634h349v20H38z"/>
+  <path fill="#faeae3" d="M38 654h349v20H38z"/>
+  <text class="b" x="47" y="566">Adult BP category</text>
+  <text class="b" x="206" y="566" text-anchor="middle">SBP</text>
+  <text class="b" x="272" y="566" text-anchor="middle">DBP</text>
+  <text class="b" x="341" y="566" text-anchor="middle">Rule</text>
+  <text x="47" y="588"><tspan>Normal</tspan><tspan x="47" dy="20">Elevated</tspan><tspan x="47" dy="20">Stage 1</tspan><tspan x="47" dy="20">Stage 2</tspan><tspan class="b hot" x="47" dy="20">Severe elevation</tspan></text>
+  <text x="206" y="588" text-anchor="middle"><tspan>&lt;120</tspan><tspan x="206" dy="20">120–129</tspan><tspan x="206" dy="20">130–139</tspan><tspan x="206" dy="20">≥140</tspan><tspan x="206" dy="20">&gt;180</tspan></text>
+  <text x="272" y="588" text-anchor="middle"><tspan>&lt;80</tspan><tspan x="272" dy="20">&lt;80</tspan><tspan x="272" dy="20">80–89</tspan><tspan x="272" dy="20">≥90</tspan><tspan x="272" dy="20">&gt;120</tspan></text>
+  <text x="341" y="588" text-anchor="middle"><tspan>Both</tspan><tspan x="341" dy="20">Both</tspan><tspan x="341" dy="20">Either</tspan><tspan x="341" dy="20">Either</tspan><tspan x="341" dy="20">Either</tspan></text>
+  <text x="38" y="691">
+    <tspan class="b">Use the higher category. One reading ≠ diagnosis.</tspan>
+    <tspan x="38" dy="17">Severe: assess symptoms now. If stable, verify/repeat per</tspan>
+    <tspan x="38" dy="17">protocol and notify promptly. If unstable, activate help.</tspan>
+    <tspan x="38" dy="17">High bias: small cuff/low arm. Low: large cuff/high arm.</tspan>
+    <tspan x="38" dy="17">Fast deflation can miss sounds; talking distorts readings.</tspan>
+  </text>
+  <text class="h3" x="38" y="781">Other adult values &amp; pitfalls</text>
+  <text x="38" y="801"><tspan class="b">Pulse 60–100/min</tspan> • Note rhythm/strength; full min if</text>
+  <text x="38" y="818">irregular. Apical: left 5th ICS at midclavicular line.</text>
+  <text x="38" y="838"><tspan class="b">Resp 12–20/min</tspan> • Count discreetly; note effort/depth.</text>
+  <text x="38" y="858"><tspan class="b">Oral 36.5–37.5 °C</tspan>; fever often ≥38 °C (100.4 °F).</text>
+  <text x="38" y="875">Hot/cold drinks affect oral readings; no fixed offset.</text>
+  <text x="38" y="895"><tspan class="b">SpO₂ often 95–100%</tspan> (healthy, sea level). Check signal,</text>
+  <text x="38" y="912">motion and perfusion. Skin pigmentation can affect</text>
+  <text x="38" y="929">accuracy; a normal reading does not rule out distress.</text>
+  <text x="38" y="949"><tspan class="b">Glucose &lt;70 mg/dL</tspan>: common hypoglycemia alert.</text>
+  <text x="38" y="969"><tspan class="b">Orthostatics:</tspan> BP/pulse after 5 min supine, then at 1 and</text>
+  <text x="38" y="986">3 min standing. Drop ≥20 SBP or ≥10 DBP in 3 min;</text>
+  <text x="38" y="1003">record symptoms and position. Stop if unsafe to stand.</text>
+  <text x="38" y="1023">Use an age-fit pain scale; reassess after intervention.</text>
+
+  <text class="h2" x="408" y="369">Adult BLS &amp; choking</text>
+  <text x="408" y="390">2025 AHA • Follow training and facility protocol.</text>
+  <rect x="408" y="401" width="348" height="200" rx="6" fill="#fbefe9"/>
+  <text class="h3 hot" x="419" y="423">Unresponsive; gasps ≠ normal breathing.</text>
+  <text x="419" y="443">
+    <tspan>Call for help/AED; check breathing and carotid pulse</tspan>
+    <tspan x="419" dy="17">together in ≤10 s. No definite pulse and no normal</tspan>
+    <tspan x="419" dy="17">breathing: CPR. Definite pulse, no normal breathing:</tspan>
+    <tspan x="419" dy="17">1 breath per 6 s; recheck pulse about every 2 min.</tspan>
+  </text>
+  <path d="M419 505H745M547 509V543M669 509V543" stroke="#d8afa2" fill="none"/>
+  <text class="metric" x="483" y="526" text-anchor="middle">30:2</text>
+  <text class="metric" x="608" y="526" text-anchor="middle">100–120</text>
+  <text class="metric" x="707" y="526" text-anchor="middle">5–6 cm</text>
+  <text class="small" x="483" y="541" text-anchor="middle">compressions : breaths</text>
+  <text class="small" x="608" y="541" text-anchor="middle">compressions/min</text>
+  <text class="small" x="707" y="541" text-anchor="middle">depth 2–2.4 in</text>
+  <text x="419" y="559">Lower half of sternum; full recoil, few pauses. Give</text>
+  <text x="419" y="576">breaths over ~1 s to visible rise. AED: bare chest, clear</text>
+  <text x="419" y="593">for analysis/shock; resume CPR if arrest persists.</text>
+
+  <text class="h3" x="408" y="623">Choking: effective cough vs severe obstruction</text>
+  <text x="408" y="643">
+    <tspan>Effective cough → encourage coughing and monitor.</tspan>
+    <tspan x="408" dy="17">Severe: activate help; cycle </tspan><tspan class="b">5 back blows</tspan><tspan>, then</tspan>
+    <tspan x="408" dy="17" class="b">5 abdominal thrusts.</tspan><tspan> Use chest thrusts instead in late</tspan>
+    <tspan x="408" dy="17">pregnancy or if you cannot encircle the abdomen.</tspan>
+    <tspan x="408" dy="17">Unresponsive: lower safely; get help/AED, start CPR.</tspan>
+    <tspan x="408" dy="17">Look before breaths; remove only a visible object.</tspan>
+    <tspan x="408" dy="17">Infant: back blows + chest thrusts, never abdominal.</tspan>
+  </text>
+
+  <text class="h3 hot" x="408" y="768">Recognize &amp; escalate</text>
+  <text class="b" x="408" y="789">Stroke / chest pressure / severe dyspnea</text>
+  <text x="408" y="806">Activate response now; stroke: record last known well.</text>
+  <text class="b" x="408" y="827">Anaphylaxis</text>
+  <text x="408" y="844">Activate help; IM epinephrine per authorized protocol.</text>
+  <text x="408" y="861">Rash may be absent; antihistamine alone is not first-line.</text>
+  <text class="b" x="408" y="882">Hypoglycemia</text>
+  <text x="408" y="899">Alert and can swallow: per protocol, 15 g fast carb,</text>
+  <text x="408" y="916">recheck in 15 min. Unable to swallow: help; no oral intake.</text>
+  <text class="b" x="408" y="937">Seizure / bleeding / syncope</text>
+  <text x="408" y="954">Protect and time a seizure; no restraint, nothing in mouth.</text>
+  <text x="408" y="971">Major bleed: help, PPE and direct pressure as appropriate.</text>
+  <text x="408" y="988">Fainting: stop, prevent a fall, assess; don’t leave alone.</text>
+  <text x="408" y="1008"><tspan class="b">Child/infant CPR:</tspan> depth ~⅓ of chest; 30:2 single rescuer,</text>
+  <text x="408" y="1025">15:2 with two health care rescuers.</text>
+
+  <rect x="38" y="1038" width="718" height="42" rx="5" fill="#e8f3f2"/>
+  <text x="48" y="1055"><tspan class="b">Pulse pressure</tspan> = SBP − DBP (118 − 72 = 46 mm Hg). <tspan class="b">Pulse deficit</tspan> = simultaneous apical − radial (88 − 78 = 10/min).</text>
+  <text x="48" y="1072"><tspan class="b">BMI</tspan> = kg/m² or 703 × lb/in². Adult bands: underweight &lt;18.5 • healthy 18.5–&lt;25 • overweight 25–&lt;30 • obesity ≥30.</text>
+  <text class="foot" x="38" y="1098">Adult BLS: AHA 2025 • Orthostatics: CDC STEADI • Pediatric vitals and BMI require age-appropriate reference values.</text>
+</svg>

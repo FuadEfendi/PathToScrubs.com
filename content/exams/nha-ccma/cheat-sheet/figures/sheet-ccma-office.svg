@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123">
+  <title>Care Coordination, Office Workflows, and Law</title>
+  <desc>Identify care gaps, remove barriers, and confirm follow-up. Review teach-back and handoffs, claim and coverage distinctions, consent, privacy, reporting, and scope.</desc>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#193347;font-size:13.5px}
+    .k{font-size:12px;font-weight:700;letter-spacing:1.15px;fill:#08656b}
+    .h1{font-size:33px;font-weight:700}.sub{font-size:14.5px}.h2{font-size:21px;font-weight:700}
+    .h3{font-size:15px;font-weight:700;fill:#08656b}.b{font-weight:700}.hot{fill:#852f26}
+    .foot{font-size:11.8px;fill:#415767}.rule{stroke:#c5d5d9;stroke-width:1}
+  </style>
+  <rect width="794" height="1123" fill="#fff"/>
+  <path d="M38 27H756" stroke="#08656b" stroke-width="3"/>
+  <text class="k" x="38" y="49">NHA CCMA 3.0 / COORDINATION, SERVICE &amp; LAW</text>
+  <text class="k" x="756" y="49" text-anchor="end">06 / 06</text>
+  <text class="h1" x="38" y="86">Care coordination, office workflows &amp; law</text>
+  <text class="sub" x="38" y="110">A placed order isn’t a completed referral. A sent message isn’t an acknowledged handoff.</text>
+
+  <rect x="38" y="132" width="718" height="122" rx="7" fill="#e8f3f2"/>
+  <path class="rule" d="M215 144V242M395 144V242M575 144V242"/>
+  <path d="m211 150 8 5-8 5zm180 0 8 5-8 5zm180 0 8 5-8 5z" fill="#08656b"/>
+  <text class="h3" x="49" y="160">01  Find the gap</text>
+  <text x="49" y="180"><tspan>Review meds and records.</tspan><tspan x="49" dy="16">Verify outside tests before</tspan><tspan x="49" dy="16">duplicating. Flag due care</tspan><tspan x="49" dy="16">for clinician review.</tspan></text>
+  <text class="h3" x="227" y="160">02  Resolve barriers</text>
+  <text x="227" y="180"><tspan>Ask about cost, transport,</tspan><tspan x="227" dy="16">food, language and access.</tspan><tspan x="227" dy="16">Offer resources and a warm</tspan><tspan x="227" dy="16">handoff with permission.</tspan></text>
+  <text class="h3" x="407" y="160">03  Arrange care</text>
+  <text x="407" y="180"><tspan>Send approved referral;</tspan><tspan x="407" dy="16">verify authorization, book.</tspan><tspan x="407" dy="16">Transitions: medications,</tspan><tspan x="407" dy="16">equipment, and owner of</tspan><tspan x="407" dy="16">pending results.</tspan></text>
+  <text class="h3" x="587" y="160">04  Confirm completion</text>
+  <text x="587" y="180"><tspan>Track visit, obtain report,</tspan><tspan x="587" dy="16">route for review. Measure:</tspan><tspan x="587" dy="16">completed ÷ eligible × 100</tspan><tspan x="587" dy="16">(45/60 = 75%); use</tspan><tspan x="587" dy="16">measure exclusions.</tspan></text>
+
+  <text x="38" y="269"><tspan class="b">Prevention:</tspan> Primary prevents onset (vaccines); secondary detects early (screening); tertiary limits harm (rehab).</text>
+  <text x="38" y="287"><tspan class="b">USPSTF examples:</tspan> Colorectal ages 45–75; breast ages 40–74 every 2 yr; annual low-dose lung CT ages 50–80</text>
+  <text x="38" y="305">with ≥20 pack-years and current smoking or quit within 15 yr. Pack-years = packs/day × years. Verify eligibility.</text>
+
+  <rect x="38" y="315" width="349" height="120" rx="6" fill="#f1f6f8"/>
+  <rect x="408" y="315" width="348" height="120" rx="6" fill="#f1f6f8"/>
+  <text class="h3" x="49" y="337">Ask, adapt &amp; teach</text>
+  <text x="49" y="357"><tspan>Open, then focused questions; reflect emotion.</tspan>
+    <tspan x="49" dy="16">Qualified interpreter; speak directly to the patient.</tspan>
+    <tspan x="49" dy="16">Teach-back: “Show me how you’ll use this at home.”</tspan>
+    <tspan x="49" dy="16">Reteach and recheck. OARS: open questions,</tspan>
+    <tspan x="49" dy="16">affirmations, reflections, summaries.</tspan>
+  </text>
+  <text class="h3" x="419" y="337">Handoff &amp; chart</text>
+  <text x="419" y="357"><tspan>SBAR: Situation, Background, Assessment/</tspan>
+    <tspan x="419" dy="16">observations, Recommendation/request. Get a reply.</tspan>
+    <tspan x="419" dy="16">SOAP: Subjective report, Objective findings, clinician</tspan>
+    <tspan x="419" dy="16">Assessment, authorized Plan. Time-stamp actions;</tspan>
+    <tspan x="419" dy="16">amend with audit trail. File a separate safety report.</tspan>
+  </text>
+
+  <path class="rule" d="M397 449V1030"/>
+  <text class="h2" x="38" y="462">Scheduling to settlement</text>
+  <text class="h3" x="38" y="486">Scheduling &amp; records</text>
+  <text x="38" y="505">
+    <tspan>Emergency symptoms → approved emergency pathway,</tspan>
+    <tspan x="38" dy="17">not booking or copay. Match staff, equipment, visit</tspan>
+    <tspan x="38" dy="17">length and access needs; confirm prep and callback.</tspan>
+    <tspan x="38" dy="17">Stream: timed slots; wave: grouped; modified wave:</tspan>
+    <tspan x="38" dy="17">group plus stagger/catch-up; cluster: similar visits.</tspan>
+    <tspan x="38" dy="17">Scan to right chart. Verify recipient and secure route.</tspan>
+    <tspan x="38" dy="17">Portal: authorized proxy, not shared logins. Telehealth:</tspan>
+    <tspan x="38" dy="17">confirm location/privacy; have a disconnect plan.</tspan>
+    <tspan x="38" dy="17">Stock: earliest expiry first; log lots; quarantine issues.</tspan>
+  </text>
+  <text class="h3" x="38" y="665">Revenue cycle</text>
+  <g class="b" fill="#08656b">
+    <text x="38" y="685">1</text><text x="38" y="702">2</text><text x="38" y="736">3</text>
+    <text x="38" y="787">4</text><text x="38" y="821">5</text><text x="38" y="855">6</text>
+  </g>
+  <text x="55" y="685">
+    <tspan>Eligibility: dates, network, benefits and patient cost.</tspan>
+    <tspan x="55" dy="17">Referral directs care; authorization is payer review.</tspan>
+    <tspan x="55" dy="17">Verify scope, dates, reference. No payment guarantee.</tspan>
+    <tspan x="55" dy="17">ICD-10-CM = diagnosis/reason; CPT = services;</tspan>
+    <tspan x="55" dy="17">HCPCS II = supplies, DME, some drugs. Outpatient:</tspan>
+    <tspan x="55" dy="17">do not code suspected diagnoses as confirmed.</tspan>
+    <tspan x="55" dy="17">Rejection: not adjudicated → correct/resubmit.</tspan>
+    <tspan x="55" dy="17">Denial: adjudicated → reconcile, correct or appeal.</tspan>
+    <tspan x="55" dy="17">EOB ≠ bill. Post allowed/payment/adjustment;</tspan>
+    <tspan x="55" dy="17">verify patient cost and secondary coverage.</tspan>
+    <tspan x="55" dy="17">Reconcile receipts/deposits; track aged accounts.</tspan>
+  </text>
+  <text x="38" y="877">No upcoding, unbundling or unsupported modifiers.</text>
+  <text x="38" y="894">ABN: notice for certain Original Medicare noncoverage.</text>
+  <text class="h3" x="38" y="916">Coverage &amp; cost terms</text>
+  <text x="38" y="935">
+    <tspan>Medicare: A hospital • B medical • C Advantage • D drugs.</tspan>
+    <tspan x="38" dy="17">Medicaid: federal/state; CHIP: eligible children.</tspan>
+    <tspan x="38" dy="17">HMO: PCP/network; PPO: often out-of-network option;</tspan>
+    <tspan x="38" dy="17">EPO: usually network only for nonemergency care.</tspan>
+    <tspan x="38" dy="17">Premium maintains coverage; deductible is paid first</tspan>
+    <tspan x="38" dy="17">as required. Copay = set $; coinsurance = % allowed.</tspan>
+  </text>
+
+  <text class="h2" x="408" y="462">Consent, privacy &amp; ethics</text>
+  <text class="h3" x="408" y="486">Consent &amp; advance directives</text>
+  <text x="408" y="505">
+    <tspan>Clinician explains procedure, risks, benefits, alternatives</tspan>
+    <tspan x="408" dy="17">and refusal. Verify consent; witness only per policy.</tspan>
+    <tspan x="408" dy="17">“Stop” overrides signature: stop nonemergency care,</tspan>
+    <tspan x="408" dy="17">protect, notify and document. Capacity is task-specific.</tspan>
+    <tspan x="408" dy="17">Minor/representative: verify authority and state-law</tspan>
+    <tspan x="408" dy="17">exceptions. A parent is not automatically a portal proxy.</tspan>
+    <tspan x="408" dy="17">Living will = wishes; health care POA = agent;</tspan>
+    <tspan x="408" dy="17">POLST may be an order. DNR limits CPR, not other care.</tspan>
+  </text>
+  <text class="h3" x="408" y="648">HIPAA: verify the purpose and recipient</text>
+  <text x="408" y="667">
+    <tspan>Specified treatment/payment/operations disclosures</tspan>
+    <tspan x="408" dy="17">generally need no separate HIPAA authorization.</tspan>
+    <tspan x="408" dy="17">Clinical consent and HIPAA authorization are different.</tspan>
+    <tspan x="408" dy="17">Minimum necessary where applicable (e.g., payer);</tspan>
+    <tspan x="408" dy="17">not for disclosures to or requests by a provider for</tspan>
+    <tspan x="408" dy="17">treatment. Still verify role, authority and secure channel.</tspan>
+    <tspan x="408" dy="17">Family/employer/media: verify basis before disclosure.</tspan>
+    <tspan x="408" dy="17">Patient access/amendment: route; preserve audit trail.</tspan>
+    <tspan x="408" dy="17">Privacy incident: contain safely; notify designated lead.</tspan>
+  </text>
+  <text class="h3" x="408" y="827">Scope, reporting &amp; liability</text>
+  <text x="408" y="846">
+    <tspan>Scope: state law, policy, training, delegation and orders.</tspan>
+    <tspan x="408" dy="17">No independent diagnosis, prescribing or interpretation.</tspan>
+    <tspan x="408" dy="17">Suspected abuse: protect and report as law requires.</tspan>
+    <tspan x="408" dy="17">Document facts; don’t investigate or wait for proof.</tspan>
+    <tspan x="408" dy="17">Negligence: duty, breach, causation and damages.</tspan>
+    <tspan x="408" dy="17">Malpractice: professional negligence. Assault: fear of</tspan>
+    <tspan x="408" dy="17">imminent harmful contact; battery: unauthorized contact.</tspan>
+    <tspan x="408" dy="17">Autonomy = choice; beneficence = promote well-being;</tspan>
+    <tspan x="408" dy="17">nonmaleficence = avoid harm; justice = treat fairly.</tspan>
+    <tspan x="408" dy="17">OSHA: worker safety. CLIA/CMS: lab testing. HHS OCR:</tspan>
+    <tspan x="408" dy="17">HIPAA. State law governs scope, consent and reporting.</tspan>
+  </text>
+
+  <rect x="38" y="1038" width="718" height="44" rx="6" fill="#e8f3f2"/>
+  <text class="h3" x="49" y="1056">Worked remittance • covered in-network service</text>
+  <text x="49" y="1074">$150 billed, $100 allowed, deductible met, 20% coinsurance → patient $20 • payer $80 • contractual adjustment $50.</text>
+  <text class="foot" x="38" y="1099">Check current USPSTF recommendations, HHS HIPAA guidance, state rules and facility policy.</text>
+</svg>

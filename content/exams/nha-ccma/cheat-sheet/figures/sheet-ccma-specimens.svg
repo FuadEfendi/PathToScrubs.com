@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123">
+  <title>Phlebotomy, Specimen Handling, and Point-of-Care Testing</title>
+  <desc>Follow the venous draw workflow and additive-based draw order, compare serum and plasma after centrifugation, and use quality controls and reporting rules before releasing patient results.</desc>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#193347;font-size:13.5px}
+    .k{font-size:12px;font-weight:700;letter-spacing:1.15px;fill:#08656b}
+    .h1{font-size:35px;font-weight:700}.sub{font-size:14.5px}.h2{font-size:21px;font-weight:700}
+    .h3{font-size:15px;font-weight:700;fill:#08656b}.b{font-weight:700}.small{font-size:12px}
+    .hot{fill:#852f26}.foot{font-size:11.8px;fill:#415767}.rule{stroke:#bfd1d6;stroke-width:1}
+  </style>
+  <rect width="794" height="1123" fill="#fff"/>
+  <path d="M38 27H756" stroke="#08656b" stroke-width="3"/>
+  <text class="k" x="38" y="49">NHA CCMA 3.0 / COLLECTION &amp; LAB QUALITY</text>
+  <text class="k" x="756" y="49" text-anchor="end">04 / 06</text>
+  <text class="h1" x="38" y="86">Phlebotomy &amp; point-of-care testing</text>
+  <text class="sub" x="38" y="110">Right patient → intact specimen → valid test → acknowledged result</text>
+
+  <rect x="38" y="126" width="718" height="173" rx="7" fill="#edf5f5"/>
+  <path class="rule" d="M397 133V291M48 182H746M48 238H746"/>
+  <text class="h3" x="49" y="146">01  Verify &amp; position</text>
+  <text x="49" y="163">Order/two IDs, fasting or timing, allergies, fainting risk.</text>
+  <text x="49" y="178">Seat safely or recline; respect attempt limits.</text>
+  <text class="h3" x="408" y="146">02  Select access</text>
+  <text x="408" y="163">Median cubital first, then cephalic; basilic needs caution.</text>
+  <text x="408" y="178">No dialysis access; IV, edema, surgery: follow site policy.</text>
+  <text class="h3" x="49" y="202">03  Clean &amp; collect</text>
+  <text x="49" y="219">Tourniquet 3–4 in up, usually ≤1 min; no fist pumping.</text>
+  <text x="49" y="234">Let antiseptic dry; bevel up, 15–30°. Fill/mix as directed.</text>
+  <text class="h3" x="408" y="202">04  Remove &amp; label</text>
+  <text x="408" y="219">Release tourniquet before needle out; activate safety,</text>
+  <text x="408" y="234">discard; apply pressure. Label in the patient’s presence.</text>
+  <text class="h3 hot" x="49" y="258">05  Stop for complications</text>
+  <text x="49" y="275">Faintness, swelling or shooting pain? Release, remove</text>
+  <text x="49" y="290">safely, apply pressure, protect and assess; get help.</text>
+  <text class="h3" x="408" y="258">06  Preserve &amp; transport</text>
+  <text x="408" y="275">Match label to order (IDs/time/collector/source). Follow</text>
+  <text x="408" y="290">time/temp/light rules. Spin balanced at validated settings.</text>
+
+  <text class="h2" x="38" y="325">Venous order of draw</text>
+  <text class="k" x="756" y="324" text-anchor="end">READ THE ADDITIVE, NOT JUST THE CAP</text>
+  <rect x="38" y="338" width="718" height="240" rx="4" fill="#f4f7f8"/>
+  <path fill="#deecef" d="M38 338h718v24H38z"/>
+  <path fill="#fff" d="M38 398h718v36H38zM38 470h718v36H38zM38 542h718v36H38z"/>
+  <path class="rule" d="M38 398H756M38 434H756M38 470H756M38 506H756M38 542H756M38 578H756M73 362V578M300 338V578M490 338V578"/>
+  <path d="M41 364v32" stroke="#a38b58" stroke-width="5"/>
+  <path d="M41 400v32" stroke="#5c9fbf" stroke-width="5"/>
+  <path d="M41 436v32" stroke="#bc625c" stroke-width="5"/>
+  <path d="M41 472v32" stroke="#49836d" stroke-width="5"/>
+  <path d="M41 508v32" stroke="#8c73a9" stroke-width="5"/>
+  <path d="M41 544v32" stroke="#788591" stroke-width="5"/>
+  <text class="b" x="56" y="355" text-anchor="middle">#</text>
+  <text class="b" x="83" y="355">Common cap / additive</text>
+  <text class="b" x="311" y="355">Specimen &amp; use</text>
+  <text class="b" x="501" y="355">High-yield check</text>
+  <text class="b" x="56" y="384" text-anchor="middle"><tspan>1</tspan><tspan x="56" dy="36">2</tspan><tspan x="56" dy="36">3</tspan><tspan x="56" dy="36">4</tspan><tspan x="56" dy="36">5</tspan><tspan x="56" dy="36">6</tspan></text>
+  <g>
+    <text x="83" y="378">Culture bottles or sterile SPS</text>
+    <text x="311" y="378">Blood culture</text>
+    <text x="501" y="378">Culture-specific antisepsis and volume;<tspan x="501" dy="15">winged set: often aerobic first per lab.</tspan></text>
+    <text x="83" y="414">Light blue / sodium citrate</text>
+    <text x="311" y="414">Plasma • PT/INR, aPTT</text>
+    <text x="501" y="414"><tspan class="b">9:1 blood:citrate</tspan>; fill to mark. Hct &gt;55%<tspan x="501" dy="15">may need lab adjustment; never top off.</tspan></text>
+    <text x="83" y="450">Red / plain or clot activator;<tspan x="83" dy="15">gold/tiger / serum separator</tspan></text>
+    <text x="311" y="450">Serum • chemistry, serology</text>
+    <text x="501" y="450">Clot as instructed before spinning.</text>
+    <text x="83" y="486">Green or light green / heparin,<tspan x="83" dy="15">with or without gel</tspan></text>
+    <text x="311" y="486">Plasma • select chemistry</text>
+    <text x="501" y="486">Verify lithium vs sodium heparin<tspan x="501" dy="15">and whether gel is allowed.</tspan></text>
+    <text x="83" y="522">Lavender or pink / EDTA</text>
+    <text x="311" y="522">Whole blood • CBC (lavender);<tspan x="311" dy="15">blood bank (often pink)</tspan></text>
+    <text x="501" y="522">Mix gently as directed. EDTA carryover<tspan x="501" dy="15">can raise potassium and lower calcium.</tspan></text>
+    <text x="83" y="558">Gray / usually fluoride plus<tspan x="83" dy="15">anticoagulant (verify)</tspan></text>
+    <text x="311" y="558">Glucose or specified assays</text>
+    <text x="501" y="558">Check test-specific additive and transport.</text>
+  </g>
+  <text x="38" y="599"><tspan class="b">Winged set:</tspan> If light blue is first through air-filled tubing, use an approved discard to prime; not routine for straight draws.</text>
+  <text x="38" y="620"><tspan class="b">Capillary:</tspan> Gases (if ordered/supported) → EDTA → other additives → serum. Avoid hard squeezing.</text>
+  <text x="38" y="638">Adult: lateral pad of middle/ring fingertip. Infant: medial/lateral plantar heel. Wipe first drop unless kit differs.</text>
+
+  <path class="rule" d="M38 653H756M394 664V1032"/>
+  <text class="h2" x="38" y="679">Serum, plasma or whole blood?</text>
+  <rect x="38" y="690" width="345" height="122" rx="5" fill="#f2f6f7"/>
+  <text class="small b" x="53" y="710">CLOTTED DRAW</text>
+  <text class="small b" x="218" y="710">ANTICOAGULATED</text>
+  <g>
+    <path d="M54 724H95V761H54Z" fill="#f4d995"/>
+    <path d="M54 761H95V784a20.5 15 0 0 1-41 0Z" fill="#ac554e"/>
+    <path d="M54 724H95V784a20.5 15 0 0 1-41 0Z" fill="none" stroke="#4d6677" stroke-width="1.5"/>
+    <path d="M219 724H260V753H219Z" fill="#f4d995"/>
+    <path d="M219 753H260V762H219Z" fill="#e4ded3"/>
+    <path d="M219 762H260V784a20.5 15 0 0 1-41 0Z" fill="#ac554e"/>
+    <path d="M219 724H260V784a20.5 15 0 0 1-41 0Z" fill="none" stroke="#4d6677" stroke-width="1.5"/>
+    <path d="M95 744h13M95 779h13M260 737h13M260 757h13M260 781h13" fill="none" stroke="#4d6677" stroke-width="1.2"/>
+    <text x="113" y="748">Serum</text><text x="113" y="783">Clot</text>
+    <text x="278" y="741">Plasma</text><text x="278" y="761">Buffy coat</text><text x="278" y="785">Red cells</text>
+  </g>
+  <text x="38" y="832"><tspan>Serum lacks fibrinogen; plasma retains it.</tspan>
+    <tspan x="38" dy="17">Buffy coat: white cells and platelets. Whole blood:</tspan>
+    <tspan x="38" dy="17">cells and fluid stay together. Do not spin EDTA for CBC.</tspan>
+  </text>
+  <text class="h3 hot" x="38" y="889">Hold a compromised specimen</text>
+  <text x="38" y="908"><tspan>Pink/red plasma or serum: possible hemolysis; K⁺ may rise.</tspan>
+    <tspan x="38" dy="17">EDTA clot: CBC may be invalid; never pick out the clot.</tspan>
+    <tspan x="38" dy="17">Long tourniquet time can cause hemoconcentration.</tspan>
+    <tspan x="38" dy="17">Wrong/missing label, leak or underfill: hold, notify</tspan>
+    <tspan x="38" dy="17">and recollect per policy. Never relabel from memory</tspan>
+    <tspan x="38" dy="17">or pour into another additive tube.</tspan>
+    <tspan x="38" dy="17">Chain of custody adds seals as required, access control</tspan>
+    <tspan x="38" dy="17">and signed, timed transfers.</tspan>
+  </text>
+
+  <text class="h2" x="405" y="679">POCT: validity before release</text>
+  <text x="405" y="701"><tspan class="b">CLIA-waived:</tspan> certified site + exact waived method.</text>
+  <text x="405" y="718">Follow instructions for lot, expiry, timing and volume.</text>
+  <text x="405" y="735"><tspan class="b">Before:</tspan> ID, order, sample, container and transport.</text>
+  <text x="405" y="752"><tspan class="b">Run:</tspan> Control checks expected output; calibration links</text>
+  <text x="405" y="769">signal to known value. Check both as applicable.</text>
+  <text x="405" y="786" class="b hot">Failed control → withhold result and correct QC.</text>
+  <text x="405" y="803"><tspan class="b">After:</tspan> Verify patient, result validity, range and units.</text>
+  <text x="405" y="820"><tspan class="b">Critical:</tspan> Notify now; confirm receipt/read-back as required,</text>
+  <text x="405" y="837">log who/when and escalate if no response.</text>
+  <text class="h3" x="405" y="860">Common collection &amp; test cues</text>
+  <text x="405" y="879"><tspan>Clean catch: cleanse, void, collect midstream. Use a</tspan>
+    <tspan x="405" dy="17">sterile container for culture as required. 24 h: discard first</tspan>
+    <tspan x="405" dy="17">void; collect all through timed final void. Report misses.</tspan>
+    <tspan x="405" dy="17">Dipstick: time each pad. Urine hCG can miss early</tspan>
+    <tspan x="405" dy="17">pregnancy; pain or bleeding takes priority over repeat.</tspan>
+    <tspan x="405" dy="17">Stool: no urine/water; FIT and guaiac kit rules differ.</tspan>
+    <tspan x="405" dy="17">Sputum: deep cough. Throat swab: tonsillar/posterior</tspan>
+    <tspan x="405" dy="17">pharynx; avoid cheeks and tongue.</tspan>
+    <tspan x="405" dy="17">Glucose: clean dry skin; food can falsely raise it.</tspan>
+    <tspan x="405" dy="17">Single-use lancet; disinfect shared meter as directed.</tspan>
+  </text>
+
+  <rect x="38" y="1046" width="718" height="31" rx="5" fill="#faeae3"/>
+  <text x="49" y="1066"><tspan class="b hot">Symptoms outrank an unusable result:</tspan> Assess and escalate clinically; don’t wait for a rerun before activating help.</text>
+  <text class="foot" x="38" y="1096">Use laboratory and device instructions for specimen acceptance, processing, and critical thresholds.</text>
+</svg>

@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794">
+  <title>Infection Control, Procedures, and Medication Safety</title>
+  <desc>Choose precautions, maintain asepsis, respond to exposures, and verify authorized care. Compare injection routes and practice dose-to-volume calculations with unit checks.</desc>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#193347;font-size:13.5px}
+    .k{font-size:12px;font-weight:700;letter-spacing:1.15px;fill:#08656b}
+    .h1{font-size:34px;font-weight:700}.sub{font-size:14.5px}.h2{font-size:20px;font-weight:700}
+    .h3{font-size:15px;font-weight:700;fill:#08656b}.b{font-weight:700}.hot{fill:#852f26}
+    .route{font-size:15px;fill:#08656b;font-weight:700}.angle{font-size:17px;font-weight:700}
+    .foot{font-size:12px;fill:#415767}.rule{stroke:#c5d5d9;stroke-width:1}
+  </style>
+  <rect width="1123" height="794" fill="#fff"/>
+  <path d="M36 23H1087" stroke="#08656b" stroke-width="3"/>
+  <text class="k" x="36" y="43">NHA CCMA 3.0 / GENERAL CARE &amp; SAFETY</text>
+  <text class="k" x="1087" y="43" text-anchor="end">03 / 06</text>
+  <text class="h1" x="36" y="77">Procedure safety, infection control &amp; medications</text>
+  <text class="sub" x="36" y="101">Verify two identifiers, order, allergies/reactions and delegated authority. No independent treatment changes; the exam excludes IV medication administration.</text>
+  <path class="rule" d="M382 118V745M740 118V745"/>
+
+  <circle cx="47" cy="128" r="11" fill="#dcefed"/>
+  <text class="b" x="47" y="133" text-anchor="middle">1</text>
+  <text class="h2" x="65" y="135">Infection barriers</text>
+  <text x="36" y="156"><tspan class="b">Standard • every patient:</tspan> Hand hygiene, task-based PPE,</text>
+  <text x="36" y="172">respiratory hygiene, safe injections and sharps control.</text>
+  <text x="36" y="194"><tspan class="b">Contact + Standard</tspan> • e.g., <tspan font-style="italic">C. difficile</tspan>: gown/gloves;</text>
+  <text x="36" y="210">dedicate equipment; sporicidal cleaning as indicated.</text>
+  <text x="36" y="228"><tspan class="b">Droplet + Standard</tspan> • e.g., flu/pertussis: medical mask</text>
+  <text x="36" y="244">on entry as directed; source control; eye PPE if needed.</text>
+  <text x="36" y="262"><tspan class="b">Airborne + Standard</tspan> • e.g., TB/measles: fit-tested</text>
+  <text x="36" y="278">respirator (e.g., N95); negative-pressure room if available.</text>
+  <text x="36" y="296">Varicella commonly requires Airborne + Contact.</text>
+
+  <text class="h3" x="36" y="322">Hands &amp; PPE</text>
+  <text x="36" y="341"><tspan>Clean hands before contact/asepsis; after fluid risk,</tspan>
+    <tspan x="36" dy="16">contact, surroundings and glove removal. Rub until dry.</tspan>
+    <tspan x="36" dy="16">Soap/water ≥20 s if soiled, after restroom or per protocol</tspan>
+    <tspan x="36" dy="16">(e.g., spores). Start donning with clean hands.</tspan>
+    <tspan x="36" dy="16">On: gown → mask/respirator → eye PPE → gloves.</tspan>
+    <tspan x="36" dy="16">Off: gloves → eye PPE → gown → mask; clean hands.</tspan>
+    <tspan x="36" dy="16">Respirator off outside, door shut; seal-check each use.</tspan>
+  </text>
+  <text class="h3" x="36" y="458">Reprocessing: clean first</text>
+  <text x="36" y="477"><tspan>Disinfect for labeled wet contact time; antisepsis is for skin.</tspan>
+    <tspan x="36" dy="16">Noncritical (intact skin) → low-level disinfection.</tspan>
+    <tspan x="36" dy="16">Semicritical (mucosa/nonintact skin) → at least high-level.</tspan>
+    <tspan x="36" dy="16">Critical (sterile tissue/vascular) → sterilize.</tspan>
+    <tspan x="36" dy="16">Mechanical = cycle; chemical = exposure; biological</tspan>
+    <tspan x="36" dy="16">= spore test. Tape ≠ proof. Failed cycle → hold/recall.</tspan>
+  </text>
+  <text class="h3 hot" x="36" y="579">Exposure &amp; hazards</text>
+  <text x="36" y="598"><tspan>Safety on; discard immediately. Don’t routinely recap.</tspan>
+    <tspan x="36" dy="16">Stick/splash: wash skin or flush mucosa; report now.</tspan>
+    <tspan x="36" dy="16">Urgent occupational care: HIV PEP is time-sensitive;</tspan>
+    <tspan x="36" dy="16">HBV depends on immunity; HCV needs follow-up testing.</tspan>
+    <tspan x="36" dy="16">Spill: limit access; use PPE/kit, tools for broken glass.</tspan>
+    <tspan x="36" dy="16">SDS: §2 hazards; §4 first aid; §6 spill; §7 storage; §8 PPE.</tspan>
+    <tspan x="36" dy="16">Faulty device: take out of use, label and report.</tspan>
+    <tspan x="36" dy="16">RACE: rescue, alarm, contain, extinguish/evacuate.</tspan>
+    <tspan x="36" dy="16">PASS: pull, aim at base, squeeze, sweep. Use only if</tspan>
+    <tspan x="36" dy="16">trained and safe, with an escape route.</tspan>
+  </text>
+
+  <circle cx="404" cy="128" r="11" fill="#dcefed"/>
+  <text class="b" x="404" y="133" text-anchor="middle">2</text>
+  <text class="h2" x="422" y="135">Room, field &amp; procedures</text>
+  <text x="393" y="154"><tspan>Turn over room; stage PPE/supplies and protect privacy.</tspan>
+    <tspan x="393" dy="16">Explain, verify consent, drape and offer a chaperone</tspan>
+    <tspan x="393" dy="16">per policy. Routine exam: inspect → palpate → percuss</tspan>
+    <tspan x="393" dy="16">→ auscultate. </tspan><tspan class="b">Abdomen:</tspan><tspan> inspect → auscultate →</tspan>
+    <tspan x="393" dy="16">percuss → palpate. Minor surgery: team time-out for</tspan>
+    <tspan x="393" dy="16">patient/site/laterality and procedure. Verify specimen.</tspan>
+  </text>
+  <rect x="393" y="247" width="337" height="104" rx="6" fill="#e8f3f2"/>
+  <text class="h3" x="404" y="269">Sterile field • far flap → sides → near</text>
+  <text x="404" y="288"><tspan>Check wrapper, indicator, expiry; do not reach over.</tspan>
+    <tspan x="404" dy="16">Keep in sight, dry, at/above waist; avoid outer 1 in.</tspan>
+    <tspan x="404" dy="16">Sterile → sterile. Wet strike-through can contaminate.</tspan>
+    <tspan class="b" x="404" dy="16">Break in asepsis? Stop and replace item or field.</tspan>
+  </text>
+  <text class="h3" x="393" y="375">Position &amp; procedure cues</text>
+  <text x="393" y="394"><tspan>Fowler: torso up; supine: on back; lithotomy: pelvic;</tspan>
+    <tspan x="393" dy="16">Sims: side-lying for some rectal exams; drape/support.</tspan>
+    <tspan x="393" dy="16">Wound: clean least to most contaminated. Note edges,</tspan>
+    <tspan x="393" dy="16">drainage and skin. Report spreading redness or fever.</tspan>
+    <tspan x="393" dy="16">Sutures: cut near skin; count. Separation? Stop/report.</tspan>
+    <tspan x="393" dy="16">Ear: near body temp; aim along canal wall; stop for</tspan>
+    <tspan x="393" dy="16">intolerance. Suspected perforation/tubes → review.</tspan>
+    <tspan x="393" dy="16" class="b hot">Chemical eye splashes: flush immediately.</tspan><tspan> Remove</tspan>
+    <tspan x="393" dy="16">contacts if easy, without delay. SDS often calls for ≥15 min.</tspan>
+    <tspan x="393" dy="16">Embedded eye object: protect; urgent eval; don’t remove.</tspan>
+    <tspan x="393" dy="16">Splint as found; check distal circulation, feeling, motion.</tspan>
+  </text>
+  <text class="h3" x="393" y="579">Medication checks &amp; logs</text>
+  <text x="393" y="598"><tspan>Check label: select → prepare → before giving.</tspan>
+    <tspan x="393" dy="16">Verify patient, medication, dose/strength, route, time,</tspan>
+    <tspan x="393" dy="16">indication, allergies and expiry. Clarify discrepancies.</tspan>
+    <tspan x="393" dy="16">New sterile needle AND syringe every injection. Label</tspan>
+    <tspan x="393" dy="16">prepared meds per policy; verify reconstituted strength.</tspan>
+    <tspan x="393" dy="16">Chart after: dose, route/site, time, who and response.</tspan>
+    <tspan x="393" dy="16">Log refusal/error; protect and notify. Give VIS before</tspan>
+    <tspan x="393" dy="16">covered vaccine; log product, lot, manufacturer and VIS.</tspan>
+    <tspan x="393" dy="16">Quarantine temp excursions. Refills need approval;</tspan>
+    <tspan x="393" dy="16">Schedule II prescriptions cannot be refilled.</tspan>
+  </text>
+
+  <circle cx="761" cy="128" r="11" fill="#dcefed"/>
+  <text class="b" x="761" y="133" text-anchor="middle">3</text>
+  <text class="h2" x="779" y="135">Routes &amp; dose math</text>
+  <text x="750" y="155">Angles to skin • Higher gauge = thinner needle.</text>
+  <rect x="750" y="167" width="337" height="57" rx="5" fill="#ebf4f4"/>
+  <rect x="750" y="229" width="337" height="57" rx="5" fill="#f0f5f8"/>
+  <rect x="750" y="291" width="337" height="57" rx="5" fill="#ebf4f4"/>
+  <path class="rule" d="M833 176V215M833 238V277M833 300V339"/>
+  <text class="route" x="762" y="188">ID</text><text class="angle" x="762" y="209">5–15°</text>
+  <text class="route" x="762" y="250">SC</text><text class="angle" x="762" y="271">45°/90°</text>
+  <text class="route" x="762" y="312">IM</text><text class="angle" x="762" y="333">90°</text>
+  <text x="844" y="184"><tspan>Bevel up; expect a small wheal.</tspan><tspan x="844" dy="16">TB skin test: read induration in mm</tspan><tspan x="844" dy="16">at 48–72 h, not redness.</tspan></text>
+  <text x="844" y="246"><tspan>Abdomen/arm/thigh if appropriate.</tspan><tspan x="844" dy="16">Select by depth; rotate sites. Match</tspan><tspan x="844" dy="16">insulin concentration to device.</tspan></text>
+  <text x="844" y="308"><tspan>Adult vaccine: often deltoid; infant:</tspan><tspan x="844" dy="16">vastus lateralis. Often 22–25 gauge;</tspan><tspan x="844" dy="16">no aspiration at vaccine sites.</tspan></text>
+  <text class="h3" x="750" y="372">Other routes</text>
+  <text x="750" y="391"><tspan>PO: check swallow/NPO; use oral device. Don’t crush</tspan>
+    <tspan x="750" dy="16">extended-release or enteric-coated without checking.</tspan>
+    <tspan x="750" dy="16">Sublingual: under tongue; buccal: between cheek/gum.</tspan>
+    <tspan x="750" dy="16">Eye: lower conjunctival sac; avoid touching tip.</tspan>
+    <tspan x="750" dy="16">Ear drops: up/back age ~3+; down/back if younger.</tspan>
+    <tspan x="750" dy="16">Patch: remove old as ordered; don’t cut or heat it.</tspan>
+    <tspan x="750" dy="16">Inhaler: device-specific; demonstrate and recheck.</tspan>
+    <tspan x="750" dy="16">Rinse after inhaled corticosteroids as directed.</tspan>
+  </text>
+
+  <rect x="750" y="516" width="337" height="229" rx="6" fill="#edf4f7"/>
+  <text class="h3" x="761" y="539">Volume = (ordered ÷ on hand)</text>
+  <text class="h3" x="761" y="556">× supplied volume</text>
+  <text x="761" y="575">Match dose units first; check actual concentration.</text>
+  <text x="761" y="594">125 mg ordered, 250 mg in 5 mL → <tspan class="b">2.5 mL</tspan>.</text>
+  <text x="761" y="611">10 mg/kg/<tspan class="b">day</tspan> × 20 kg ÷ 2 doses → <tspan class="b">100 mg/dose</tspan>.</text>
+  <text x="761" y="628">10 mg/kg/<tspan class="b">dose</tspan> at 20 kg → <tspan class="b">200 mg per dose</tspan>.</text>
+  <path class="rule" d="M761 637H1076"/>
+  <text x="761" y="655"><tspan>154 lb ÷ 2.2 ≈ 70 kg • 1 g = 1,000 mg</tspan>
+    <tspan x="761" dy="16">1 mg = 1,000 mcg • 1 L = 1,000 mL • 1 in = 2.54 cm</tspan>
+    <tspan x="761" dy="16">1 tsp = 5 mL; 1 tbsp = 15 mL; U.S. fl oz ≈ 30 mL.</tspan>
+    <tspan x="761" dy="16">°C = (°F − 32) × 5/9; °F = (°C × 9/5) + 32.</tspan>
+    <tspan x="761" dy="16">Write 0.5 mg, not .5; 5 mg, not 5.0; spell out units.</tspan>
+    <tspan x="761" dy="16" class="b">Round last per policy; clarify implausible orders.</tspan>
+  </text>
+  <path class="rule" d="M36 754H1087"/>
+  <text class="foot" x="36" y="771"><tspan class="b">Chain of infection:</tspan> agent → reservoir → portal of exit → transmission → portal of entry → susceptible host. Hand hygiene interrupts transmission.</text>
+</svg>

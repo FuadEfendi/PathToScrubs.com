@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123">
+  <title>CCMA Exam Map and Clinical Foundations</title>
+  <desc>Use the scored blueprint to prioritize study. Review foundational vocabulary, medication concepts, nutrition, and body systems alongside the heart circuit and population terms.</desc>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#193347;font-size:13.5px}
+    .k{font-size:12px;font-weight:700;letter-spacing:1.2px;fill:#08656b}
+    .h1{font-size:35px;font-weight:700}.sub{font-size:14.5px}
+    .h2{font-size:21px;font-weight:700}.h3{font-size:15px;font-weight:700;fill:#08656b}
+    .num{font-size:26px;font-weight:700;fill:#08656b}.b{font-weight:700}
+    .small{font-size:12px}.foot{font-size:11.8px;fill:#415767}
+    .rule{stroke:#bdd0d5;stroke-width:1}
+  </style>
+  <rect width="794" height="1123" fill="#fff"/>
+  <path d="M38 27H756" stroke="#08656b" stroke-width="3"/>
+  <text class="k" x="38" y="49">NHA CCMA 3.0 / EXAM MAP</text>
+  <text class="k" x="756" y="49" text-anchor="end">01 / 06</text>
+  <text class="h1" x="38" y="86">Exam strategy &amp; clinical foundations</text>
+  <text class="sub" x="38" y="110">U.S. clinical medical assisting • 2022 job analysis • CCMA 3.0 first given Jan 10, 2024</text>
+
+  <rect x="38" y="127" width="718" height="57" rx="7" fill="#e8f3f2"/>
+  <path class="rule" d="M212 136V175M386 136V175M560 136V175"/>
+  <g>
+    <text class="num" x="52" y="155">150</text><text x="52" y="174">scored items</text>
+    <text class="num" x="226" y="155">180</text><text x="226" y="174">delivered (30 pretest)</text>
+    <text class="num" x="400" y="155">3 hours</text><text x="400" y="174">≈ 1 min per delivered item</text>
+    <text class="num" x="574" y="155">390</text><text x="574" y="174">passing (scale: 200–500)</text>
+  </g>
+  <text class="h2" x="38" y="211">Scored blueprint</text>
+  <text class="h2" x="416" y="211">Clinical Patient Care</text>
+  <text class="k" x="38" y="231">DOMAIN</text>
+  <text class="small b" x="329" y="231" text-anchor="end">ITEMS</text>
+  <text class="small b" x="391" y="231" text-anchor="end">SHARE</text>
+  <text class="k" x="416" y="231">CLINICAL SUBDOMAIN</text>
+  <text class="small b" x="750" y="231" text-anchor="end">ITEMS</text>
+  <path class="rule" d="M38 238H391M416 238H756"/>
+  <rect x="38" y="281" width="357" height="20" rx="3" fill="#deefed"/>
+  <rect x="416" y="361" width="340" height="20" rx="3" fill="#deefed"/>
+  <g>
+    <text x="42" y="255">Foundational Knowledge &amp; Basic Science</text>
+    <text x="42" y="275">Anatomy &amp; Physiology</text>
+    <text class="b" x="42" y="295">Clinical Patient Care</text>
+    <text x="42" y="315">Patient Care Coordination &amp; Education</text>
+    <text x="42" y="335">Administrative Assisting</text>
+    <text x="42" y="355">Communication &amp; Customer Service</text>
+    <text x="42" y="375">Medical Law &amp; Ethics</text>
+    <text x="329" y="255" text-anchor="end"><tspan>15</tspan><tspan x="329" dy="20">8</tspan><tspan class="b" x="329" dy="20">84</tspan><tspan x="329" dy="20">12</tspan><tspan x="329" dy="20">12</tspan><tspan x="329" dy="20">12</tspan><tspan x="329" dy="20">7</tspan></text>
+    <text x="391" y="255" text-anchor="end"><tspan>10%</tspan><tspan x="391" dy="20">5.3%</tspan><tspan class="b" x="391" dy="20">56%</tspan><tspan x="391" dy="20">8%</tspan><tspan x="391" dy="20">8%</tspan><tspan x="391" dy="20">8%</tspan><tspan x="391" dy="20">4.7%</tspan></text>
+    <text x="420" y="255"><tspan>Patient Intake &amp; Vitals</tspan><tspan x="420" dy="20">General Patient Care</tspan><tspan x="420" dy="20">Infection Control &amp; Safety</tspan><tspan x="420" dy="20">Point-of-Care Testing &amp; Lab Procedures</tspan><tspan x="420" dy="20">Phlebotomy</tspan><tspan x="420" dy="20">EKG &amp; Cardiovascular Testing</tspan><tspan class="b" x="420" dy="20">Clinical subtotal</tspan></text>
+    <text x="750" y="255" text-anchor="end"><tspan>14</tspan><tspan x="750" dy="20">28</tspan><tspan x="750" dy="20">15</tspan><tspan x="750" dy="20">9</tspan><tspan x="750" dy="20">12</tspan><tspan x="750" dy="20">6</tspan><tspan class="b" x="750" dy="20">84</tspan></text>
+  </g>
+
+  <rect x="38" y="390" width="718" height="80" rx="6" fill="#f0f5f8"/>
+  <text x="49" y="409"><tspan class="b">Pacing:</tspan> Treat every item as scored. Pretest items are not marked. Flag slow items if review is available.</text>
+  <text x="49" y="426"><tspan class="b">Dec 10, 2026 handbook:</tspan> English, proctored computer-based MCQ; embedded calculator. No published raw cutoff.</text>
+  <text x="49" y="443">From Jun 1, 2026: PSI center/remote use whiteboards; institution-hosted testing uses proctor-supplied paper.</text>
+  <text x="49" y="460">Provisional window changed to 18 months Oct 1, 2026; other pathway rules apply. Confirm with NHA.</text>
+
+  <path class="rule" d="M397 486V1065"/>
+  <text class="h2" x="38" y="501">Foundations</text>
+  <text class="h3" x="38" y="522">Setting, role &amp; payment</text>
+  <text x="38" y="541">
+    <tspan>Primary: prevention/follow-up; specialty: focused care.</tspan>
+    <tspan x="38" dy="17">Urgent care: non-life-threatening; time-critical: ED/EMS.</tspan>
+    <tspan x="38" dy="17">Inpatient = admitted; observation ≠ admission.</tspan>
+    <tspan x="38" dy="17">Home health: skilled at home. Palliative: symptom relief</tspan>
+    <tspan x="38" dy="17">at any serious-illness stage; hospice has eligibility.</tspan>
+    <tspan x="38" dy="17">PCMH: team primary care; ACO: coordinated network.</tspan>
+    <tspan x="38" dy="17">Fee-for-service pays per service; value-based adds quality.</tspan>
+    <tspan x="38" dy="17">MA gathers/reinforces; clinician directs. Cert. ≠ license.</tspan>
+  </text>
+  <text class="h3" x="38" y="681">Terminology that changes the answer</text>
+  <text x="38" y="700">
+    <tspan>hypo-/hyper- = low/high; brady-/tachy- = slow/fast.</tspan>
+    <tspan x="38" dy="17">a-, an- = without; dys- = difficult, painful, or abnormal.</tspan>
+    <tspan x="38" dy="17">peri-/endo-/sub- = around/within/beneath.</tspan>
+    <tspan x="38" dy="17">-ectomy removes; -otomy incises; -ostomy opens.</tspan>
+    <tspan x="38" dy="17">Sign = observed; symptom = reported; prognosis = course.</tspan>
+    <tspan x="38" dy="17">Acute = short-term; chronic = persistent; flare = worse.</tspan>
+    <tspan x="38" dy="17">NPO = nothing by mouth; PRN = as needed (check limits).</tspan>
+  </text>
+  <text class="h3" x="38" y="827">Pharmacology</text>
+  <text x="38" y="846">
+    <tspan>ADME: absorb → distribute → metabolize → excrete.</tspan>
+    <tspan x="38" dy="17">Reconcile actual use, including OTC and supplements.</tspan>
+    <tspan x="38" dy="17">Indication = why; contraindication = reason not to use.</tspan>
+    <tspan x="38" dy="17">Record the allergy reaction; trough level is pre-dose.</tspan>
+    <tspan x="38" dy="17">NSAIDs: GI, kidney, bleeding risks. Anticoagulants: bleeding.</tspan>
+    <tspan x="38" dy="17">Insulin: check product, concentration and units.</tspan>
+  </text>
+  <text class="h3" x="38" y="954">Nutrition &amp; behavior</text>
+  <text x="38" y="973">
+    <tspan>kcal = 4 × (carb g + protein g) + 9 × fat g. A/D/E/K:</tspan>
+    <tspan x="38" dy="17">fat-soluble; B/C: water-soluble. Kidney diet: individualize.</tspan>
+    <tspan x="38" dy="17">Celiac: wheat/barley/rye and cross-contact matter.</tspan>
+    <tspan x="38" dy="17">Escalate self-harm threats; don’t promise secrecy.</tspan>
+    <tspan x="38" dy="17">Erikson (young → old): trust, autonomy, initiative,</tspan>
+    <tspan x="38" dy="17">industry, identity, intimacy, generativity, integrity.</tspan>
+  </text>
+
+  <text class="h2" x="409" y="501">Body systems &amp; tests</text>
+  <text class="h3" x="409" y="522">Body map</text>
+  <text x="409" y="541">
+    <tspan>Right/left = patient’s; palms forward. Sagittal: L/R;</tspan>
+    <tspan x="409" dy="17">coronal: front/back; transverse: upper/lower.</tspan>
+    <tspan x="409" dy="17">Proximal/distal: nearer/farther from attachment.</tspan>
+    <tspan x="409" dy="17">RUQ liver/gallbladder • LUQ stomach/spleen • RLQ</tspan>
+    <tspan x="409" dy="17">cecum/appendix • LLQ sigmoid. Location ≠ diagnosis.</tspan>
+  </text>
+  <text class="h3" x="409" y="630">Structure → function → assessment</text>
+  <path fill="#eef5f5" d="M407 634h349v22H407zM407 694h349v22H407zM407 738h349v22H407zM407 782h349v22H407zM407 826h349v38H407zM407 886h349v22H407z"/>
+  <g class="b">
+    <text x="414" y="649">Skin</text><text x="414" y="671">MSK</text>
+    <text x="414" y="709">Heart</text><text x="414" y="731">Lungs</text>
+    <text x="414" y="753">Nerves</text><text x="414" y="775">Endocrine</text>
+    <text x="414" y="797">GI</text><text x="414" y="819">Urinary</text>
+    <text x="414" y="841">Repro</text><text x="414" y="879">Blood</text>
+    <text x="414" y="901">Lab panels</text>
+  </g>
+  <g>
+    <text x="489" y="649">Barrier; chart wound size, drainage, edges.</text>
+    <text x="489" y="671">Tendon: muscle–bone; ligament: bone–bone.<tspan x="489" dy="16">Strain: muscle/tendon; sprain: ligament.</tspan></text>
+    <text x="489" y="709">Arteries away, veins return; BP, ECG, echo.</text>
+    <text x="489" y="731">Alveoli exchange gases; SpO₂, spirometry.</text>
+    <text x="489" y="753">CNS: brain and cord; sudden deficits urgent.</text>
+    <text x="489" y="775">Islets regulate glucose; A1c; thyroid → TSH.</text>
+    <text x="489" y="797">Liver makes bile; gallbladder stores it.</text>
+    <text x="489" y="819">Kidney → ureter → bladder → urethra.</text>
+    <text x="489" y="841">hCG, cervical and STI tests. Pain/bleeding<tspan x="489" dy="16">with possible pregnancy → prompt review.</tspan></text>
+    <text x="489" y="879">RBCs carry O₂; WBCs defend; platelets clot.</text>
+    <text x="489" y="901">CBC = cells; chemistry = electrolytes, etc.</text>
+  </g>
+  <rect x="407" y="916" width="349" height="69" rx="6" fill="#e8f3f2"/>
+  <text x="416" y="936"><tspan class="b">Heart flow:</tspan> systemic veins → RA → tricuspid → RV</text>
+  <text x="416" y="953">→ pulmonary valve/arteries → lungs → pulmonary veins</text>
+  <text x="416" y="970">→ LA → mitral → LV → aortic valve → aorta.</text>
+  <text class="h3" x="409" y="1006">Population terms</text>
+  <text x="409" y="1025"><tspan class="b">Incidence</tspan> = new cases; <tspan class="b">prevalence</tspan> = existing cases.</text>
+  <text x="409" y="1042">Endemic = expected; outbreak = above expected;</text>
+  <text x="409" y="1059">pandemic = geographic spread, not severity.</text>
+  <path class="rule" d="M38 1076H756"/>
+  <text class="foot" x="38" y="1093">Check test-day rules and eligibility against the current NHA Candidate Handbook and your appointment instructions.</text>
+</svg>

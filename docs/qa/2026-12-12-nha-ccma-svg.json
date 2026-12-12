@@ -1,0 +1,43 @@
+{
+  "checkedAtUtc": "2026-12-12T15:46:44.616626+00:00",
+  "examId": "nha-ccma",
+  "workflow": "Scrubs Growth SVGdelivery",
+  "stage": "six_svg_sheets_and_both_pdfs_locally_accepted_draft",
+  "articleSha256": "1ee631963d4812b889d6a8fcf0be1a3b7ccb377e47d3863b93fd7329d3d30f20",
+  "compactPdf": {
+    "file": "nha-ccma-cheat-sheet.pdf",
+    "pages": 6,
+    "bytes": 1338561,
+    "sha256": "20e437efeaed7461147c1ce57b0f49b00c958d00996a6ac7ff676b08daa55ec5"
+  },
+  "fullPdf": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/content/exams/nha-ccma/cheat-sheet/nha-ccma-cheat-sheet-full.pdf",
+    "file": "nha-ccma-cheat-sheet-full.pdf",
+    "sha256": "2d5a54ac3883e96f8045ef95270bb5c6ad23833b6b2297f8f2b223d6619d0050",
+    "pages": 40,
+    "bytes": 1099722
+  },
+  "acceptedSheetFiles": {
+    "figures/sheet-ccma-exam-foundations.svg": "e927f0e276c3449cacbb3a9988fb61d445cd98ded603a6dad48604eb4ed17102",
+    "figures/sheet-ccma-intake-emergencies.svg": "4f92b453d3550f40692956a7574037a08960aa07e980940860ba8a4251dfe920",
+    "figures/sheet-ccma-procedure-safety.svg": "e7a48467fb55b00bafed05c0da59266d7f2672fbc4f719d6adc5cab884b80adf",
+    "figures/sheet-ccma-specimens.svg": "f6aff73ada8694abc5a91819c87b87d33aac63f1fd989f313c1bddedf3cb98e3",
+    "figures/sheet-ccma-ecg.svg": "851ac8a6ca0f70207651e54a71e30ae346fb793153770f90f43f17cd8398e27f",
+    "figures/sheet-ccma-office.svg": "8d41ed52affdf3570b01736bacd27f26943cc6f05660835e15c089c249aa9926",
+    "nha-ccma-cheat-sheet.pdf": "20e437efeaed7461147c1ce57b0f49b00c958d00996a6ac7ff676b08daa55ec5"
+  },
+  "primaryReview": "mastery-scrubs/nha/nha-ccma/qa/growth-svg-delivery-20261212/sheet-review.json",
+  "browser": "6cases passed;2PDF/6SVGbyteGET checks;44math/1display/noarticleH1; notes/keyboard/print;4exactSVGimage cases at1:1/lightdark. StandaloneSVGprotocol screenshot timeout preserved in underlying evidence.",
+  "published": false,
+  "deployed": false,
+  "allFiveSourcesRemainDraft": true,
+  "appBundleAndOtherSourcesPreserved": true,
+  "newQuestionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  },
+  "newPaidRequests": 0,
+  "appOrFirebaseChanges": false
+}
