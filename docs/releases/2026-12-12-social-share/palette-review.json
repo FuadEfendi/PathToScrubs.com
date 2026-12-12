@@ -1,0 +1,19 @@
+{
+  "checkedAtUtc": "2026-12-12T13:28:45.899129+00:00",
+  "status": "PASS",
+  "liveSiteColors": {
+    "--pts-mist": "#eef5f6",
+    "--pts-teal-deep": "#0a4b47",
+    "--pts-teal": "#12645e",
+    "--pts-ink": "#172f3b"
+  },
+  "cardCanvas": "#eef5f6",
+  "cardDiagonal": "#0a4b47",
+  "cardStripe": "#b7d2cb",
+  "originalIllustrationPanel": "#DCECEE",
+  "reviewedPreviewImages": [
+    "site-01ee8cdf32251b31.png",
+    "ati-teas-7-1a6d2935dda41ae0.png"
+  ],
+  "findings": "Cool mist/teal canvas matches the live site hero palette. Warm colors are confined to small reused illustration accents. No background replacement needed. Root confirmed continuation after palette review."
+}

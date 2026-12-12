@@ -1,0 +1,25 @@
+{
+  "checkedAtUtc": "2026-12-12T13:26:56.600947+00:00",
+  "browser": "connected normal Chrome",
+  "url": "https://pathtoscrubs.com/app/#/certification-selection",
+  "version": "0.1.0 (24)",
+  "signedInIdentityVerified": true,
+  "libraryOpened": true,
+  "nursingEntranceGroupOpened": true,
+  "examDisplayNames": [
+    "ATI TEAS Test of Essential Academic Skills",
+    "HESI A2 HESI Admission Assessment",
+    "NLN NEX NLN Nursing Entrance Exam",
+    "Kaplan KNAT Kaplan Nursing Admission Test"
+  ],
+  "teasPublishedQuestions": 300,
+  "existingSavedDraftPreserved": true,
+  "startedPractice": false,
+  "changedAccountOrPurchases": false,
+  "cleanup": {
+    "createdTabs": 1,
+    "closedTabs": 1,
+    "closureVerified": true,
+    "retainedOwnedTabs": 0
+  }
+}

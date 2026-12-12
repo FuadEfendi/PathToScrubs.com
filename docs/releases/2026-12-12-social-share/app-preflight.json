@@ -1,0 +1,1217 @@
+{
+  "checkedAtUtc": "2026-12-12T13:25:12.996595+00:00",
+  "sourceSha": "363df0212fbb34122a37ea3b97e54d424f7b4009",
+  "sourceBundle": "/Users/fe/Projects/flutter/PathToScrubs.com/static/app",
+  "copiedBundle": "/Users/fe/.codex/worktrees/paired-social-20261212/PathToScrubs.com/static/app",
+  "fileCount": 97,
+  "sourceBeforeCopy": {
+    ".last_build_id": {
+      "sha256": "04de4bf8c5e2852e31f7df8f830c9d01f578c78d4e1c4d362966f5fc70223ef2",
+      "bytes": 32
+    },
+    "app-install.css": {
+      "sha256": "6708c082ef5c4b843d38dfe032d8812c1fe0b1ea9609a7194ef3cfe05e1547c5",
+      "bytes": 1582
+    },
+    "app-install.js": {
+      "sha256": "3542988da3fb52d19f5f4350d09761c612aed180458824949cc8a714c666dbd7",
+      "bytes": 10343
+    },
+    "assets/AssetManifest.bin": {
+      "sha256": "ee8e737af16270b0e126500bd41a3fe1aae80f54f594fd1880bebd3d3816ae7f",
+      "bytes": 7060
+    },
+    "assets/AssetManifest.bin.json": {
+      "sha256": "b2d256651a2d2d0380a3060da952faf748799b3558d92ce01be3cdb1696a27b4",
+      "bytes": 9418
+    },
+    "assets/FontManifest.json": {
+      "sha256": "ae49b4a72a7ae8a14302104d9b07c5a36ff57ccfbdc41074eee8fda9cf2c598d",
+      "bytes": 3519
+    },
+    "assets/NOTICES": {
+      "sha256": "a13be536232b695883be5637350e6d2258c4d9390080dfdd23d97d460dfa0b21",
+      "bytes": 1483318
+    },
+    "assets/assets/branding/launch-art.webp": {
+      "sha256": "aa5e9318e5b37fdd44af055f2c0abff706d94e3d0768376a7717c89f0e25cb6b",
+      "bytes": 73340
+    },
+    "assets/assets/branding/scrubs-logo-web.png": {
+      "sha256": "fe26a2196cc2b599a42b49ce0a40602751aacd2ec9ac8892c590460e7676340c",
+      "bytes": 29189
+    },
+    "assets/assets/icon_1024_transparent.png": {
+      "sha256": "996e01798783d8b9c144eb6771d34775950df2a088db3324e6ef498ad73ceb77",
+      "bytes": 26227
+    },
+    "assets/assets/icons/AppIcons.ttf": {
+      "sha256": "febedf1661ffaa93aee98e7edc65e3d5992a229a5b3cdee145cf1e33fa6f7586",
+      "bytes": 1140
+    },
+    "assets/assets/icons/google.svg": {
+      "sha256": "a16f47de284070c964b616d4578d27de108849d62a05a2b1f6532a469c96859e",
+      "bytes": 28036
+    },
+    "assets/fonts/MaterialIcons-Regular.otf": {
+      "sha256": "06e65c5105ce3b3fa26f63e1c1002d939cf2b06c227632090c251d50c568ef7e",
+      "bytes": 13812
+    },
+    "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf": {
+      "sha256": "9d8d1c5ec8089b5396386bd145d98f128749144ed62bccd1d111464bdda59fd0",
+      "bytes": 844
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_AMS-Regular.ttf": {
+      "sha256": "85f9f2224f9d30491039423bd936340739c6a4fdcf6f313bfdd9a23731785c6c",
+      "bytes": 70936
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Caligraphic-Bold.ttf": {
+      "sha256": "ed6f3b5e041d169286db66d08b4887959d12affa1b39428be03cff3df0b00e0c",
+      "bytes": 18208
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Caligraphic-Regular.ttf": {
+      "sha256": "0ea93868466abdda9d8a7ade5429c333d72604cb8027f45a89109fad56f37db2",
+      "bytes": 17564
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Fraktur-Bold.ttf": {
+      "sha256": "1c74228270fff6b69c11207af193ba4a9df3205679d2b5a59ea4c6afa47d5330",
+      "bytes": 24400
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Fraktur-Regular.ttf": {
+      "sha256": "7fb43e3bc460c918cc1bc285ba333d918aa94ffd785c61746f04217d2a07c561",
+      "bytes": 23904
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-Bold.ttf": {
+      "sha256": "afba779276abb90d01d7dd4fb5690842738900749074106ab2d95efde4f35863",
+      "bytes": 59704
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-BoldItalic.ttf": {
+      "sha256": "8f7ded0679aabf079c651e003d7bd02b749d62b06feb67cb7a089584bc8b74d9",
+      "bytes": 43364
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-Italic.ttf": {
+      "sha256": "5d1f693d3abbfe380ec17587d0127a14389d5d9ad63265575efd692b97c7b046",
+      "bytes": 46536
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-Regular.ttf": {
+      "sha256": "334f933a72d058b6c48afffacbdbc26d876a5836caab3ad9a3053e65ab00cd90",
+      "bytes": 68376
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Math-BoldItalic.ttf": {
+      "sha256": "30a340e7be0633c46ab02e8c785b70a0c2af9535b20731eef46edab2cb8e9ab9",
+      "bytes": 38184
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Math-Italic.ttf": {
+      "sha256": "d8864703a46f8f8480ce559f0b45e427ea45dc896c83b69650b8d6996b192261",
+      "bytes": 39912
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_SansSerif-Bold.ttf": {
+      "sha256": "2e16724cc46345311b9bba1df70305cbdd5a7d7c02fadb8012388e3b86a805a1",
+      "bytes": 32588
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_SansSerif-Italic.ttf": {
+      "sha256": "181f761261a61c2aca909519f10a1650e5d5c457bf8ab272d9218bb4f68fcb3b",
+      "bytes": 29860
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_SansSerif-Regular.ttf": {
+      "sha256": "b43cecc782fea7c1f765e3cd434c724230f3d427d8c8fd8c32112d82920f519d",
+      "bytes": 28708
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Script-Regular.ttf": {
+      "sha256": "076ecacccedc95379909bcb77ae8321b3c84e246ac585d7ad48b0d2dd4ce7ea7",
+      "bytes": 23520
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size1-Regular.ttf": {
+      "sha256": "55d56f5a9989b75015060e0780a67d077a3e384dc53eeac750f45b1fc3bf80d0",
+      "bytes": 11932
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size2-Regular.ttf": {
+      "sha256": "7a9f51ca341ba9367d7dd6897a80c7fa371694b0fa97ffd4444256cf8b000c68",
+      "bytes": 11080
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size3-Regular.ttf": {
+      "sha256": "82af052b616478aa46a690a1f6337f23b529ee6fd7f6a58fa8939fee31c772e4",
+      "bytes": 7028
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size4-Regular.ttf": {
+      "sha256": "bb58709dd6babc8831cbcd714db69a90ed60da20f4e37bf7b06e680ee007a180",
+      "bytes": 10008
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Typewriter-Regular.ttf": {
+      "sha256": "ef8bbd91d323fef1ec40bc046fe1e90dfc6c332619c59d912a893eb9a9fcea1d",
+      "bytes": 34560
+    },
+    "assets/packages/material_ui/shaders/ink_sparkle.frag": {
+      "sha256": "2dca5ab93d4ec29e963f996f3916320ba60825e9537dfb149a68008c7a16b026",
+      "bytes": 8890
+    },
+    "assets/packages/purchases_flutter/assets/web/purchases_js_hybrid_mappings.js": {
+      "sha256": "95e9c8a67093a39f293267b2fc3467f612f2852ed7119f9501c50fee7017aa6d",
+      "bytes": 1055114
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-Bold.ttf": {
+      "sha256": "331215ec6445f41e98d8971251bb6237e722907f4101faae990583accfe79545",
+      "bytes": 298048
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-BoldItalic.ttf": {
+      "sha256": "7f804549c941ceaac0a9635389ed09c4bbc86e4bfe37589191dacd1b5b0e26a5",
+      "bytes": 308292
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-Italic.ttf": {
+      "sha256": "afb869eee8643d09915c3286edb61dad66278ceb1511c79b474ce21548421bcd",
+      "bytes": 306880
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-Regular.ttf": {
+      "sha256": "5a57f0184000371cb22fe3fcea4c500354cab1a69efaf7beaf3e6eca6ecfefea",
+      "bytes": 296856
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/OFL.txt": {
+      "sha256": "b81c4d4dc0a9f72c9155e78187316e016e2012a8102468804173dc61468b906d",
+      "bytes": 4387
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/AppIcons.ttf": {
+      "sha256": "341976af0b9b11dca7530bd14e2166183f64401c4738b3fbe9ab74dbcde548f9",
+      "bytes": 4316
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/code.svg": {
+      "sha256": "4d99b9cef641a8d3b8855b7d63a0d189876e749c7e48fb68a145d514a6d1ca9a",
+      "bytes": 322
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/contact.svg": {
+      "sha256": "226dfc9faac5660dff9e5b39a54f3bf29e1dc98cf44fcf0617168bf51a9b58fa",
+      "bytes": 614
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/email.svg": {
+      "sha256": "e7675494b8621456ce9b4e0789562391f868190b442267502e4c080844289a08",
+      "bytes": 638
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/github.svg": {
+      "sha256": "28c651ec7766701e2bb2fa7e840b3d8492b0111c3899e65fa89722a2a49409f8",
+      "bytes": 1000
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/google.svg": {
+      "sha256": "a16f47de284070c964b616d4578d27de108849d62a05a2b1f6532a469c96859e",
+      "bytes": 28036
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/logout.svg": {
+      "sha256": "c388a8d2e11d9b7a6353f57428b6866801a141047ff0ca42572a2b7090e588e3",
+      "bytes": 397
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/menu.svg": {
+      "sha256": "ad954b0a215040928b6294002a32cf74a5902eb873927a9c1808b3a0894f5f8c",
+      "bytes": 1413
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/menuleft.svg": {
+      "sha256": "23bc338756e5ccd25d5878c424ee4cd301078c013d60697983d129944faebde3",
+      "bytes": 653
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/peace.svg": {
+      "sha256": "e013d74d0a9234505b7f4a32736fb8de26f9655540c42dfe806266131ba363b0",
+      "bytes": 1096
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/quiz_finished_mark.svg": {
+      "sha256": "43898b95a7aface983b07c015e605e7ee61977c1d01c3c0e27e42ec2564ad7d6",
+      "bytes": 429
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/rate.svg": {
+      "sha256": "7e24ac797eb85ef07d717bb5a242575dfd2361b5c02c5af53ec7a9f22e351227",
+      "bytes": 498
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/trophyoutline.svg": {
+      "sha256": "efe77ab1211ed64ae624ee67cfb7f88310904bb96ce9f6aedc8eb694be0fa7a6",
+      "bytes": 1350
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/web.svg": {
+      "sha256": "9b93ef2b05e7fe25451d3a783e1960ea4339defdee827395320918198de00b3f",
+      "bytes": 802
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/images/translation/README.md": {
+      "sha256": "527e760144710d6911c8b3c44987517bc0f4f58dc3afbfe809a7a1bc77885c5b",
+      "bytes": 614
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/images/translation/google-translate-color.png": {
+      "sha256": "13ba2624dd65b0bd00b41cf775df73f5a1d6c898c78ea7675485dc8b10715380",
+      "bytes": 8322
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/images/translation/google-translate-white.png": {
+      "sha256": "1fdfd41d1528f726e6a3198dfaf49c2be19f770d4e3da9ed83bb8c50652602fc",
+      "bytes": 6123
+    },
+    "assets/shaders/ink_sparkle.frag": {
+      "sha256": "2dca5ab93d4ec29e963f996f3916320ba60825e9537dfb149a68008c7a16b026",
+      "bytes": 8890
+    },
+    "assets/shaders/stretch_effect.frag": {
+      "sha256": "ab412f07a5b9b50b67a885b24dbe16929738ae28630407d6490c924caf0a3220",
+      "bytes": 6737
+    },
+    "canvaskit/canvaskit.js": {
+      "sha256": "4719b51c8e2a4e2371c3b35286db039efdf76dcf7459fb810bf5fccaa22ee36c",
+      "bytes": 87031
+    },
+    "canvaskit/canvaskit.js.symbols": {
+      "sha256": "d92e5bc59f105c86e22bdfded2a5382ee57429c86baa844d276bf6556afef722",
+      "bytes": 1363368
+    },
+    "canvaskit/canvaskit.wasm": {
+      "sha256": "f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c",
+      "bytes": 7315452
+    },
+    "canvaskit/chromium/canvaskit.js": {
+      "sha256": "b836e30a284ba783ffc91cc6adbedaa54efe95d1816e42781bb7234a7f0d3160",
+      "bytes": 86270
+    },
+    "canvaskit/chromium/canvaskit.js.symbols": {
+      "sha256": "9673748931b829c2aa06964e578a2db47263579ab156b32670fb08f83ae6f372",
+      "bytes": 1242746
+    },
+    "canvaskit/chromium/canvaskit.wasm": {
+      "sha256": "e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f",
+      "bytes": 5463539
+    },
+    "canvaskit/skwasm.js": {
+      "sha256": "02e82120e4ebcc4517d6592ce23c3923380937ce63d00c7fd08c4db7ead30643",
+      "bytes": 63987
+    },
+    "canvaskit/skwasm.js.symbols": {
+      "sha256": "d54fc40630a92e8f06a42784e8ae8a231f52390bf6083e1daa2853626586192a",
+      "bytes": 1550388
+    },
+    "canvaskit/skwasm.wasm": {
+      "sha256": "eee8d9962314004a929380cfcc44ccdec7319710647529265fb9abd3a05cc2a7",
+      "bytes": 3612593
+    },
+    "canvaskit/skwasm_heavy.js": {
+      "sha256": "545e678be9cdb965395a9c24593d72cfe88f90759d53b3509c4f8b1df03acb15",
+      "bytes": 64100
+    },
+    "canvaskit/skwasm_heavy.js.symbols": {
+      "sha256": "c4ab331060550d2f7bc9228c3c9983fece3b48d805ba7b8d65fa0f824d64efd3",
+      "bytes": 1682276
+    },
+    "canvaskit/skwasm_heavy.wasm": {
+      "sha256": "7f038b46cf04e0237a80a506cfab62af7195d487a4a00949c99274737a88373b",
+      "bytes": 5232730
+    },
+    "canvaskit/webparagraph/canvaskit.js": {
+      "sha256": "6a95972eb213d410941a4b092715cab960b2572e46ca9459af6ead7dd5cac073",
+      "bytes": 76114
+    },
+    "canvaskit/webparagraph/canvaskit.js.symbols": {
+      "sha256": "f4a7075d029e64cbec18b97af282636cd05b60ca23f2544c245598aa22a355e4",
+      "bytes": 967481
+    },
+    "canvaskit/webparagraph/canvaskit.wasm": {
+      "sha256": "01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e",
+      "bytes": 3753480
+    },
+    "canvaskit/wimp.js": {
+      "sha256": "7a8fd95fc849389c510bcb142331a5a9d7890fa0f5881401dbb32a52a63bd2f4",
+      "bytes": 59634
+    },
+    "canvaskit/wimp.js.symbols": {
+      "sha256": "2e40054b1bfc5ca8503dc251c239bb5a821181301531ba7b09b2974023143b5a",
+      "bytes": 1810678
+    },
+    "canvaskit/wimp.wasm": {
+      "sha256": "01d9aac38a88f55db167d4318932f568a421a1a402b13585789bedecf5f731fd",
+      "bytes": 3604775
+    },
+    "favicon-teal-3ec3a1838727.png": {
+      "sha256": "3ec3a183872792103fa3146c5443155a2b6f38a2cbf7904f0d0815c9fe1855ec",
+      "bytes": 940
+    },
+    "favicon.png": {
+      "sha256": "cdbf8e3bb5df34da087077e86d00b97878ebc421c2ec614fb2e7d6d9ac4ef8ca",
+      "bytes": 2857
+    },
+    "flutter.js": {
+      "sha256": "d2e7708f08b4a5b2a1bcd9671d2ff96f07daa0fd58e847d073d4e4ebff96f98f",
+      "bytes": 13169
+    },
+    "flutter.js.map": {
+      "sha256": "c8f1de3ab2e18affff2370674be06a88240038974c8fd8ca892f1ada076a330f",
+      "bytes": 58794
+    },
+    "flutter_bootstrap.js": {
+      "sha256": "ca4eac92c79cb0ae6cc9fefa4b03db7621542cfca76c7768e4681a2cc4181a27",
+      "bytes": 16182
+    },
+    "flutter_service_worker.js": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "icons/Icon-192.png": {
+      "sha256": "6cdf2549383404d7f89edd33f2843061655cc29243e751a0ffa5fdd6a80298e2",
+      "bytes": 8230
+    },
+    "icons/Icon-512.png": {
+      "sha256": "7b996a550654f68a82edce2b45a5276d5563963b14a181f1976b741b413e5188",
+      "bytes": 18893
+    },
+    "icons/Icon-maskable-192.png": {
+      "sha256": "cd700abb290e91d542ac14f5eba36f894027f09b56bffb982758467286cd910b",
+      "bytes": 4665
+    },
+    "icons/Icon-maskable-512.png": {
+      "sha256": "8ec422b9dabeb479cfcd3357eac74f6606d5e1cf61d5de41fc94ad1975772963",
+      "bytes": 14393
+    },
+    "icons/scrubs-teal-icon192-e4d30e56eb76.png": {
+      "sha256": "e4d30e56eb762f0cbde5329ba40800cc4cc58467f6f7a2958f70265c8c8acab0",
+      "bytes": 4980
+    },
+    "icons/scrubs-teal-icon512-670c9c101e42.png": {
+      "sha256": "670c9c101e421c4be618c410f65053d87ec7ccbb923af7708f0d2bb19d45d70f",
+      "bytes": 13145
+    },
+    "icons/scrubs-teal-mask192-d09fa9dea8ae.png": {
+      "sha256": "d09fa9dea8ae01ff54f1c2793bc20a5b773366a0384bb483ba630c8097a8d130",
+      "bytes": 3111
+    },
+    "icons/scrubs-teal-mask512-f4ee1969ba54.png": {
+      "sha256": "f4ee1969ba548307071a1cccfd01865e416deecf1689d72a201465b629272288",
+      "bytes": 7334
+    },
+    "index.html": {
+      "sha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "bytes": 5435
+    },
+    "main.dart.js": {
+      "sha256": "bb96381909d720bd204ed8d6b99bec9ca16f7806d8074ce4f3f2c46811cec365",
+      "bytes": 7156829
+    },
+    "manifest.json": {
+      "sha256": "1ab8f0c3ab6684a3a8f8d2c7e7584baa3fcc837dd07403d3da21803d7cbdd370",
+      "bytes": 858
+    },
+    "startup.js": {
+      "sha256": "725a06012e5117156074324dc32dcaea89e84ba4b8280af040854bc7505cecc8",
+      "bytes": 925
+    },
+    "version.json": {
+      "sha256": "b2e92f5b58d7ef76a5c23c267013649d14002ca2e90758baf87a79a7e5433f0c",
+      "bytes": 99
+    }
+  },
+  "copied": {
+    ".last_build_id": {
+      "sha256": "04de4bf8c5e2852e31f7df8f830c9d01f578c78d4e1c4d362966f5fc70223ef2",
+      "bytes": 32
+    },
+    "app-install.css": {
+      "sha256": "6708c082ef5c4b843d38dfe032d8812c1fe0b1ea9609a7194ef3cfe05e1547c5",
+      "bytes": 1582
+    },
+    "app-install.js": {
+      "sha256": "3542988da3fb52d19f5f4350d09761c612aed180458824949cc8a714c666dbd7",
+      "bytes": 10343
+    },
+    "assets/AssetManifest.bin": {
+      "sha256": "ee8e737af16270b0e126500bd41a3fe1aae80f54f594fd1880bebd3d3816ae7f",
+      "bytes": 7060
+    },
+    "assets/AssetManifest.bin.json": {
+      "sha256": "b2d256651a2d2d0380a3060da952faf748799b3558d92ce01be3cdb1696a27b4",
+      "bytes": 9418
+    },
+    "assets/FontManifest.json": {
+      "sha256": "ae49b4a72a7ae8a14302104d9b07c5a36ff57ccfbdc41074eee8fda9cf2c598d",
+      "bytes": 3519
+    },
+    "assets/NOTICES": {
+      "sha256": "a13be536232b695883be5637350e6d2258c4d9390080dfdd23d97d460dfa0b21",
+      "bytes": 1483318
+    },
+    "assets/assets/branding/launch-art.webp": {
+      "sha256": "aa5e9318e5b37fdd44af055f2c0abff706d94e3d0768376a7717c89f0e25cb6b",
+      "bytes": 73340
+    },
+    "assets/assets/branding/scrubs-logo-web.png": {
+      "sha256": "fe26a2196cc2b599a42b49ce0a40602751aacd2ec9ac8892c590460e7676340c",
+      "bytes": 29189
+    },
+    "assets/assets/icon_1024_transparent.png": {
+      "sha256": "996e01798783d8b9c144eb6771d34775950df2a088db3324e6ef498ad73ceb77",
+      "bytes": 26227
+    },
+    "assets/assets/icons/AppIcons.ttf": {
+      "sha256": "febedf1661ffaa93aee98e7edc65e3d5992a229a5b3cdee145cf1e33fa6f7586",
+      "bytes": 1140
+    },
+    "assets/assets/icons/google.svg": {
+      "sha256": "a16f47de284070c964b616d4578d27de108849d62a05a2b1f6532a469c96859e",
+      "bytes": 28036
+    },
+    "assets/fonts/MaterialIcons-Regular.otf": {
+      "sha256": "06e65c5105ce3b3fa26f63e1c1002d939cf2b06c227632090c251d50c568ef7e",
+      "bytes": 13812
+    },
+    "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf": {
+      "sha256": "9d8d1c5ec8089b5396386bd145d98f128749144ed62bccd1d111464bdda59fd0",
+      "bytes": 844
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_AMS-Regular.ttf": {
+      "sha256": "85f9f2224f9d30491039423bd936340739c6a4fdcf6f313bfdd9a23731785c6c",
+      "bytes": 70936
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Caligraphic-Bold.ttf": {
+      "sha256": "ed6f3b5e041d169286db66d08b4887959d12affa1b39428be03cff3df0b00e0c",
+      "bytes": 18208
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Caligraphic-Regular.ttf": {
+      "sha256": "0ea93868466abdda9d8a7ade5429c333d72604cb8027f45a89109fad56f37db2",
+      "bytes": 17564
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Fraktur-Bold.ttf": {
+      "sha256": "1c74228270fff6b69c11207af193ba4a9df3205679d2b5a59ea4c6afa47d5330",
+      "bytes": 24400
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Fraktur-Regular.ttf": {
+      "sha256": "7fb43e3bc460c918cc1bc285ba333d918aa94ffd785c61746f04217d2a07c561",
+      "bytes": 23904
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-Bold.ttf": {
+      "sha256": "afba779276abb90d01d7dd4fb5690842738900749074106ab2d95efde4f35863",
+      "bytes": 59704
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-BoldItalic.ttf": {
+      "sha256": "8f7ded0679aabf079c651e003d7bd02b749d62b06feb67cb7a089584bc8b74d9",
+      "bytes": 43364
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-Italic.ttf": {
+      "sha256": "5d1f693d3abbfe380ec17587d0127a14389d5d9ad63265575efd692b97c7b046",
+      "bytes": 46536
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-Regular.ttf": {
+      "sha256": "334f933a72d058b6c48afffacbdbc26d876a5836caab3ad9a3053e65ab00cd90",
+      "bytes": 68376
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Math-BoldItalic.ttf": {
+      "sha256": "30a340e7be0633c46ab02e8c785b70a0c2af9535b20731eef46edab2cb8e9ab9",
+      "bytes": 38184
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Math-Italic.ttf": {
+      "sha256": "d8864703a46f8f8480ce559f0b45e427ea45dc896c83b69650b8d6996b192261",
+      "bytes": 39912
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_SansSerif-Bold.ttf": {
+      "sha256": "2e16724cc46345311b9bba1df70305cbdd5a7d7c02fadb8012388e3b86a805a1",
+      "bytes": 32588
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_SansSerif-Italic.ttf": {
+      "sha256": "181f761261a61c2aca909519f10a1650e5d5c457bf8ab272d9218bb4f68fcb3b",
+      "bytes": 29860
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_SansSerif-Regular.ttf": {
+      "sha256": "b43cecc782fea7c1f765e3cd434c724230f3d427d8c8fd8c32112d82920f519d",
+      "bytes": 28708
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Script-Regular.ttf": {
+      "sha256": "076ecacccedc95379909bcb77ae8321b3c84e246ac585d7ad48b0d2dd4ce7ea7",
+      "bytes": 23520
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size1-Regular.ttf": {
+      "sha256": "55d56f5a9989b75015060e0780a67d077a3e384dc53eeac750f45b1fc3bf80d0",
+      "bytes": 11932
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size2-Regular.ttf": {
+      "sha256": "7a9f51ca341ba9367d7dd6897a80c7fa371694b0fa97ffd4444256cf8b000c68",
+      "bytes": 11080
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size3-Regular.ttf": {
+      "sha256": "82af052b616478aa46a690a1f6337f23b529ee6fd7f6a58fa8939fee31c772e4",
+      "bytes": 7028
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size4-Regular.ttf": {
+      "sha256": "bb58709dd6babc8831cbcd714db69a90ed60da20f4e37bf7b06e680ee007a180",
+      "bytes": 10008
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Typewriter-Regular.ttf": {
+      "sha256": "ef8bbd91d323fef1ec40bc046fe1e90dfc6c332619c59d912a893eb9a9fcea1d",
+      "bytes": 34560
+    },
+    "assets/packages/material_ui/shaders/ink_sparkle.frag": {
+      "sha256": "2dca5ab93d4ec29e963f996f3916320ba60825e9537dfb149a68008c7a16b026",
+      "bytes": 8890
+    },
+    "assets/packages/purchases_flutter/assets/web/purchases_js_hybrid_mappings.js": {
+      "sha256": "95e9c8a67093a39f293267b2fc3467f612f2852ed7119f9501c50fee7017aa6d",
+      "bytes": 1055114
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-Bold.ttf": {
+      "sha256": "331215ec6445f41e98d8971251bb6237e722907f4101faae990583accfe79545",
+      "bytes": 298048
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-BoldItalic.ttf": {
+      "sha256": "7f804549c941ceaac0a9635389ed09c4bbc86e4bfe37589191dacd1b5b0e26a5",
+      "bytes": 308292
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-Italic.ttf": {
+      "sha256": "afb869eee8643d09915c3286edb61dad66278ceb1511c79b474ce21548421bcd",
+      "bytes": 306880
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-Regular.ttf": {
+      "sha256": "5a57f0184000371cb22fe3fcea4c500354cab1a69efaf7beaf3e6eca6ecfefea",
+      "bytes": 296856
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/OFL.txt": {
+      "sha256": "b81c4d4dc0a9f72c9155e78187316e016e2012a8102468804173dc61468b906d",
+      "bytes": 4387
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/AppIcons.ttf": {
+      "sha256": "341976af0b9b11dca7530bd14e2166183f64401c4738b3fbe9ab74dbcde548f9",
+      "bytes": 4316
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/code.svg": {
+      "sha256": "4d99b9cef641a8d3b8855b7d63a0d189876e749c7e48fb68a145d514a6d1ca9a",
+      "bytes": 322
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/contact.svg": {
+      "sha256": "226dfc9faac5660dff9e5b39a54f3bf29e1dc98cf44fcf0617168bf51a9b58fa",
+      "bytes": 614
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/email.svg": {
+      "sha256": "e7675494b8621456ce9b4e0789562391f868190b442267502e4c080844289a08",
+      "bytes": 638
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/github.svg": {
+      "sha256": "28c651ec7766701e2bb2fa7e840b3d8492b0111c3899e65fa89722a2a49409f8",
+      "bytes": 1000
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/google.svg": {
+      "sha256": "a16f47de284070c964b616d4578d27de108849d62a05a2b1f6532a469c96859e",
+      "bytes": 28036
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/logout.svg": {
+      "sha256": "c388a8d2e11d9b7a6353f57428b6866801a141047ff0ca42572a2b7090e588e3",
+      "bytes": 397
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/menu.svg": {
+      "sha256": "ad954b0a215040928b6294002a32cf74a5902eb873927a9c1808b3a0894f5f8c",
+      "bytes": 1413
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/menuleft.svg": {
+      "sha256": "23bc338756e5ccd25d5878c424ee4cd301078c013d60697983d129944faebde3",
+      "bytes": 653
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/peace.svg": {
+      "sha256": "e013d74d0a9234505b7f4a32736fb8de26f9655540c42dfe806266131ba363b0",
+      "bytes": 1096
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/quiz_finished_mark.svg": {
+      "sha256": "43898b95a7aface983b07c015e605e7ee61977c1d01c3c0e27e42ec2564ad7d6",
+      "bytes": 429
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/rate.svg": {
+      "sha256": "7e24ac797eb85ef07d717bb5a242575dfd2361b5c02c5af53ec7a9f22e351227",
+      "bytes": 498
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/trophyoutline.svg": {
+      "sha256": "efe77ab1211ed64ae624ee67cfb7f88310904bb96ce9f6aedc8eb694be0fa7a6",
+      "bytes": 1350
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/web.svg": {
+      "sha256": "9b93ef2b05e7fe25451d3a783e1960ea4339defdee827395320918198de00b3f",
+      "bytes": 802
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/images/translation/README.md": {
+      "sha256": "527e760144710d6911c8b3c44987517bc0f4f58dc3afbfe809a7a1bc77885c5b",
+      "bytes": 614
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/images/translation/google-translate-color.png": {
+      "sha256": "13ba2624dd65b0bd00b41cf775df73f5a1d6c898c78ea7675485dc8b10715380",
+      "bytes": 8322
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/images/translation/google-translate-white.png": {
+      "sha256": "1fdfd41d1528f726e6a3198dfaf49c2be19f770d4e3da9ed83bb8c50652602fc",
+      "bytes": 6123
+    },
+    "assets/shaders/ink_sparkle.frag": {
+      "sha256": "2dca5ab93d4ec29e963f996f3916320ba60825e9537dfb149a68008c7a16b026",
+      "bytes": 8890
+    },
+    "assets/shaders/stretch_effect.frag": {
+      "sha256": "ab412f07a5b9b50b67a885b24dbe16929738ae28630407d6490c924caf0a3220",
+      "bytes": 6737
+    },
+    "canvaskit/canvaskit.js": {
+      "sha256": "4719b51c8e2a4e2371c3b35286db039efdf76dcf7459fb810bf5fccaa22ee36c",
+      "bytes": 87031
+    },
+    "canvaskit/canvaskit.js.symbols": {
+      "sha256": "d92e5bc59f105c86e22bdfded2a5382ee57429c86baa844d276bf6556afef722",
+      "bytes": 1363368
+    },
+    "canvaskit/canvaskit.wasm": {
+      "sha256": "f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c",
+      "bytes": 7315452
+    },
+    "canvaskit/chromium/canvaskit.js": {
+      "sha256": "b836e30a284ba783ffc91cc6adbedaa54efe95d1816e42781bb7234a7f0d3160",
+      "bytes": 86270
+    },
+    "canvaskit/chromium/canvaskit.js.symbols": {
+      "sha256": "9673748931b829c2aa06964e578a2db47263579ab156b32670fb08f83ae6f372",
+      "bytes": 1242746
+    },
+    "canvaskit/chromium/canvaskit.wasm": {
+      "sha256": "e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f",
+      "bytes": 5463539
+    },
+    "canvaskit/skwasm.js": {
+      "sha256": "02e82120e4ebcc4517d6592ce23c3923380937ce63d00c7fd08c4db7ead30643",
+      "bytes": 63987
+    },
+    "canvaskit/skwasm.js.symbols": {
+      "sha256": "d54fc40630a92e8f06a42784e8ae8a231f52390bf6083e1daa2853626586192a",
+      "bytes": 1550388
+    },
+    "canvaskit/skwasm.wasm": {
+      "sha256": "eee8d9962314004a929380cfcc44ccdec7319710647529265fb9abd3a05cc2a7",
+      "bytes": 3612593
+    },
+    "canvaskit/skwasm_heavy.js": {
+      "sha256": "545e678be9cdb965395a9c24593d72cfe88f90759d53b3509c4f8b1df03acb15",
+      "bytes": 64100
+    },
+    "canvaskit/skwasm_heavy.js.symbols": {
+      "sha256": "c4ab331060550d2f7bc9228c3c9983fece3b48d805ba7b8d65fa0f824d64efd3",
+      "bytes": 1682276
+    },
+    "canvaskit/skwasm_heavy.wasm": {
+      "sha256": "7f038b46cf04e0237a80a506cfab62af7195d487a4a00949c99274737a88373b",
+      "bytes": 5232730
+    },
+    "canvaskit/webparagraph/canvaskit.js": {
+      "sha256": "6a95972eb213d410941a4b092715cab960b2572e46ca9459af6ead7dd5cac073",
+      "bytes": 76114
+    },
+    "canvaskit/webparagraph/canvaskit.js.symbols": {
+      "sha256": "f4a7075d029e64cbec18b97af282636cd05b60ca23f2544c245598aa22a355e4",
+      "bytes": 967481
+    },
+    "canvaskit/webparagraph/canvaskit.wasm": {
+      "sha256": "01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e",
+      "bytes": 3753480
+    },
+    "canvaskit/wimp.js": {
+      "sha256": "7a8fd95fc849389c510bcb142331a5a9d7890fa0f5881401dbb32a52a63bd2f4",
+      "bytes": 59634
+    },
+    "canvaskit/wimp.js.symbols": {
+      "sha256": "2e40054b1bfc5ca8503dc251c239bb5a821181301531ba7b09b2974023143b5a",
+      "bytes": 1810678
+    },
+    "canvaskit/wimp.wasm": {
+      "sha256": "01d9aac38a88f55db167d4318932f568a421a1a402b13585789bedecf5f731fd",
+      "bytes": 3604775
+    },
+    "favicon-teal-3ec3a1838727.png": {
+      "sha256": "3ec3a183872792103fa3146c5443155a2b6f38a2cbf7904f0d0815c9fe1855ec",
+      "bytes": 940
+    },
+    "favicon.png": {
+      "sha256": "cdbf8e3bb5df34da087077e86d00b97878ebc421c2ec614fb2e7d6d9ac4ef8ca",
+      "bytes": 2857
+    },
+    "flutter.js": {
+      "sha256": "d2e7708f08b4a5b2a1bcd9671d2ff96f07daa0fd58e847d073d4e4ebff96f98f",
+      "bytes": 13169
+    },
+    "flutter.js.map": {
+      "sha256": "c8f1de3ab2e18affff2370674be06a88240038974c8fd8ca892f1ada076a330f",
+      "bytes": 58794
+    },
+    "flutter_bootstrap.js": {
+      "sha256": "ca4eac92c79cb0ae6cc9fefa4b03db7621542cfca76c7768e4681a2cc4181a27",
+      "bytes": 16182
+    },
+    "flutter_service_worker.js": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "icons/Icon-192.png": {
+      "sha256": "6cdf2549383404d7f89edd33f2843061655cc29243e751a0ffa5fdd6a80298e2",
+      "bytes": 8230
+    },
+    "icons/Icon-512.png": {
+      "sha256": "7b996a550654f68a82edce2b45a5276d5563963b14a181f1976b741b413e5188",
+      "bytes": 18893
+    },
+    "icons/Icon-maskable-192.png": {
+      "sha256": "cd700abb290e91d542ac14f5eba36f894027f09b56bffb982758467286cd910b",
+      "bytes": 4665
+    },
+    "icons/Icon-maskable-512.png": {
+      "sha256": "8ec422b9dabeb479cfcd3357eac74f6606d5e1cf61d5de41fc94ad1975772963",
+      "bytes": 14393
+    },
+    "icons/scrubs-teal-icon192-e4d30e56eb76.png": {
+      "sha256": "e4d30e56eb762f0cbde5329ba40800cc4cc58467f6f7a2958f70265c8c8acab0",
+      "bytes": 4980
+    },
+    "icons/scrubs-teal-icon512-670c9c101e42.png": {
+      "sha256": "670c9c101e421c4be618c410f65053d87ec7ccbb923af7708f0d2bb19d45d70f",
+      "bytes": 13145
+    },
+    "icons/scrubs-teal-mask192-d09fa9dea8ae.png": {
+      "sha256": "d09fa9dea8ae01ff54f1c2793bc20a5b773366a0384bb483ba630c8097a8d130",
+      "bytes": 3111
+    },
+    "icons/scrubs-teal-mask512-f4ee1969ba54.png": {
+      "sha256": "f4ee1969ba548307071a1cccfd01865e416deecf1689d72a201465b629272288",
+      "bytes": 7334
+    },
+    "index.html": {
+      "sha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "bytes": 5435
+    },
+    "main.dart.js": {
+      "sha256": "bb96381909d720bd204ed8d6b99bec9ca16f7806d8074ce4f3f2c46811cec365",
+      "bytes": 7156829
+    },
+    "manifest.json": {
+      "sha256": "1ab8f0c3ab6684a3a8f8d2c7e7584baa3fcc837dd07403d3da21803d7cbdd370",
+      "bytes": 858
+    },
+    "startup.js": {
+      "sha256": "725a06012e5117156074324dc32dcaea89e84ba4b8280af040854bc7505cecc8",
+      "bytes": 925
+    },
+    "version.json": {
+      "sha256": "b2e92f5b58d7ef76a5c23c267013649d14002ca2e90758baf87a79a7e5433f0c",
+      "bytes": 99
+    }
+  },
+  "sourceAfterCopy": {
+    ".last_build_id": {
+      "sha256": "04de4bf8c5e2852e31f7df8f830c9d01f578c78d4e1c4d362966f5fc70223ef2",
+      "bytes": 32
+    },
+    "app-install.css": {
+      "sha256": "6708c082ef5c4b843d38dfe032d8812c1fe0b1ea9609a7194ef3cfe05e1547c5",
+      "bytes": 1582
+    },
+    "app-install.js": {
+      "sha256": "3542988da3fb52d19f5f4350d09761c612aed180458824949cc8a714c666dbd7",
+      "bytes": 10343
+    },
+    "assets/AssetManifest.bin": {
+      "sha256": "ee8e737af16270b0e126500bd41a3fe1aae80f54f594fd1880bebd3d3816ae7f",
+      "bytes": 7060
+    },
+    "assets/AssetManifest.bin.json": {
+      "sha256": "b2d256651a2d2d0380a3060da952faf748799b3558d92ce01be3cdb1696a27b4",
+      "bytes": 9418
+    },
+    "assets/FontManifest.json": {
+      "sha256": "ae49b4a72a7ae8a14302104d9b07c5a36ff57ccfbdc41074eee8fda9cf2c598d",
+      "bytes": 3519
+    },
+    "assets/NOTICES": {
+      "sha256": "a13be536232b695883be5637350e6d2258c4d9390080dfdd23d97d460dfa0b21",
+      "bytes": 1483318
+    },
+    "assets/assets/branding/launch-art.webp": {
+      "sha256": "aa5e9318e5b37fdd44af055f2c0abff706d94e3d0768376a7717c89f0e25cb6b",
+      "bytes": 73340
+    },
+    "assets/assets/branding/scrubs-logo-web.png": {
+      "sha256": "fe26a2196cc2b599a42b49ce0a40602751aacd2ec9ac8892c590460e7676340c",
+      "bytes": 29189
+    },
+    "assets/assets/icon_1024_transparent.png": {
+      "sha256": "996e01798783d8b9c144eb6771d34775950df2a088db3324e6ef498ad73ceb77",
+      "bytes": 26227
+    },
+    "assets/assets/icons/AppIcons.ttf": {
+      "sha256": "febedf1661ffaa93aee98e7edc65e3d5992a229a5b3cdee145cf1e33fa6f7586",
+      "bytes": 1140
+    },
+    "assets/assets/icons/google.svg": {
+      "sha256": "a16f47de284070c964b616d4578d27de108849d62a05a2b1f6532a469c96859e",
+      "bytes": 28036
+    },
+    "assets/fonts/MaterialIcons-Regular.otf": {
+      "sha256": "06e65c5105ce3b3fa26f63e1c1002d939cf2b06c227632090c251d50c568ef7e",
+      "bytes": 13812
+    },
+    "assets/packages/cupertino_icons/assets/CupertinoIcons.ttf": {
+      "sha256": "9d8d1c5ec8089b5396386bd145d98f128749144ed62bccd1d111464bdda59fd0",
+      "bytes": 844
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_AMS-Regular.ttf": {
+      "sha256": "85f9f2224f9d30491039423bd936340739c6a4fdcf6f313bfdd9a23731785c6c",
+      "bytes": 70936
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Caligraphic-Bold.ttf": {
+      "sha256": "ed6f3b5e041d169286db66d08b4887959d12affa1b39428be03cff3df0b00e0c",
+      "bytes": 18208
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Caligraphic-Regular.ttf": {
+      "sha256": "0ea93868466abdda9d8a7ade5429c333d72604cb8027f45a89109fad56f37db2",
+      "bytes": 17564
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Fraktur-Bold.ttf": {
+      "sha256": "1c74228270fff6b69c11207af193ba4a9df3205679d2b5a59ea4c6afa47d5330",
+      "bytes": 24400
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Fraktur-Regular.ttf": {
+      "sha256": "7fb43e3bc460c918cc1bc285ba333d918aa94ffd785c61746f04217d2a07c561",
+      "bytes": 23904
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-Bold.ttf": {
+      "sha256": "afba779276abb90d01d7dd4fb5690842738900749074106ab2d95efde4f35863",
+      "bytes": 59704
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-BoldItalic.ttf": {
+      "sha256": "8f7ded0679aabf079c651e003d7bd02b749d62b06feb67cb7a089584bc8b74d9",
+      "bytes": 43364
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-Italic.ttf": {
+      "sha256": "5d1f693d3abbfe380ec17587d0127a14389d5d9ad63265575efd692b97c7b046",
+      "bytes": 46536
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Main-Regular.ttf": {
+      "sha256": "334f933a72d058b6c48afffacbdbc26d876a5836caab3ad9a3053e65ab00cd90",
+      "bytes": 68376
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Math-BoldItalic.ttf": {
+      "sha256": "30a340e7be0633c46ab02e8c785b70a0c2af9535b20731eef46edab2cb8e9ab9",
+      "bytes": 38184
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Math-Italic.ttf": {
+      "sha256": "d8864703a46f8f8480ce559f0b45e427ea45dc896c83b69650b8d6996b192261",
+      "bytes": 39912
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_SansSerif-Bold.ttf": {
+      "sha256": "2e16724cc46345311b9bba1df70305cbdd5a7d7c02fadb8012388e3b86a805a1",
+      "bytes": 32588
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_SansSerif-Italic.ttf": {
+      "sha256": "181f761261a61c2aca909519f10a1650e5d5c457bf8ab272d9218bb4f68fcb3b",
+      "bytes": 29860
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_SansSerif-Regular.ttf": {
+      "sha256": "b43cecc782fea7c1f765e3cd434c724230f3d427d8c8fd8c32112d82920f519d",
+      "bytes": 28708
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Script-Regular.ttf": {
+      "sha256": "076ecacccedc95379909bcb77ae8321b3c84e246ac585d7ad48b0d2dd4ce7ea7",
+      "bytes": 23520
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size1-Regular.ttf": {
+      "sha256": "55d56f5a9989b75015060e0780a67d077a3e384dc53eeac750f45b1fc3bf80d0",
+      "bytes": 11932
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size2-Regular.ttf": {
+      "sha256": "7a9f51ca341ba9367d7dd6897a80c7fa371694b0fa97ffd4444256cf8b000c68",
+      "bytes": 11080
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size3-Regular.ttf": {
+      "sha256": "82af052b616478aa46a690a1f6337f23b529ee6fd7f6a58fa8939fee31c772e4",
+      "bytes": 7028
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Size4-Regular.ttf": {
+      "sha256": "bb58709dd6babc8831cbcd714db69a90ed60da20f4e37bf7b06e680ee007a180",
+      "bytes": 10008
+    },
+    "assets/packages/flutter_math_fork/lib/katex_fonts/fonts/KaTeX_Typewriter-Regular.ttf": {
+      "sha256": "ef8bbd91d323fef1ec40bc046fe1e90dfc6c332619c59d912a893eb9a9fcea1d",
+      "bytes": 34560
+    },
+    "assets/packages/material_ui/shaders/ink_sparkle.frag": {
+      "sha256": "2dca5ab93d4ec29e963f996f3916320ba60825e9537dfb149a68008c7a16b026",
+      "bytes": 8890
+    },
+    "assets/packages/purchases_flutter/assets/web/purchases_js_hybrid_mappings.js": {
+      "sha256": "95e9c8a67093a39f293267b2fc3467f612f2852ed7119f9501c50fee7017aa6d",
+      "bytes": 1055114
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-Bold.ttf": {
+      "sha256": "331215ec6445f41e98d8971251bb6237e722907f4101faae990583accfe79545",
+      "bytes": 298048
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-BoldItalic.ttf": {
+      "sha256": "7f804549c941ceaac0a9635389ed09c4bbc86e4bfe37589191dacd1b5b0e26a5",
+      "bytes": 308292
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-Italic.ttf": {
+      "sha256": "afb869eee8643d09915c3286edb61dad66278ceb1511c79b474ce21548421bcd",
+      "bytes": 306880
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/Cousine-Regular.ttf": {
+      "sha256": "5a57f0184000371cb22fe3fcea4c500354cab1a69efaf7beaf3e6eca6ecfefea",
+      "bytes": 296856
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/fonts/cousine/OFL.txt": {
+      "sha256": "b81c4d4dc0a9f72c9155e78187316e016e2012a8102468804173dc61468b906d",
+      "bytes": 4387
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/AppIcons.ttf": {
+      "sha256": "341976af0b9b11dca7530bd14e2166183f64401c4738b3fbe9ab74dbcde548f9",
+      "bytes": 4316
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/code.svg": {
+      "sha256": "4d99b9cef641a8d3b8855b7d63a0d189876e749c7e48fb68a145d514a6d1ca9a",
+      "bytes": 322
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/contact.svg": {
+      "sha256": "226dfc9faac5660dff9e5b39a54f3bf29e1dc98cf44fcf0617168bf51a9b58fa",
+      "bytes": 614
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/email.svg": {
+      "sha256": "e7675494b8621456ce9b4e0789562391f868190b442267502e4c080844289a08",
+      "bytes": 638
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/github.svg": {
+      "sha256": "28c651ec7766701e2bb2fa7e840b3d8492b0111c3899e65fa89722a2a49409f8",
+      "bytes": 1000
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/google.svg": {
+      "sha256": "a16f47de284070c964b616d4578d27de108849d62a05a2b1f6532a469c96859e",
+      "bytes": 28036
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/logout.svg": {
+      "sha256": "c388a8d2e11d9b7a6353f57428b6866801a141047ff0ca42572a2b7090e588e3",
+      "bytes": 397
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/menu.svg": {
+      "sha256": "ad954b0a215040928b6294002a32cf74a5902eb873927a9c1808b3a0894f5f8c",
+      "bytes": 1413
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/menuleft.svg": {
+      "sha256": "23bc338756e5ccd25d5878c424ee4cd301078c013d60697983d129944faebde3",
+      "bytes": 653
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/peace.svg": {
+      "sha256": "e013d74d0a9234505b7f4a32736fb8de26f9655540c42dfe806266131ba363b0",
+      "bytes": 1096
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/quiz_finished_mark.svg": {
+      "sha256": "43898b95a7aface983b07c015e605e7ee61977c1d01c3c0e27e42ec2564ad7d6",
+      "bytes": 429
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/rate.svg": {
+      "sha256": "7e24ac797eb85ef07d717bb5a242575dfd2361b5c02c5af53ec7a9f22e351227",
+      "bytes": 498
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/trophyoutline.svg": {
+      "sha256": "efe77ab1211ed64ae624ee67cfb7f88310904bb96ce9f6aedc8eb694be0fa7a6",
+      "bytes": 1350
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/icons/web.svg": {
+      "sha256": "9b93ef2b05e7fe25451d3a783e1960ea4339defdee827395320918198de00b3f",
+      "bytes": 802
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/images/translation/README.md": {
+      "sha256": "527e760144710d6911c8b3c44987517bc0f4f58dc3afbfe809a7a1bc77885c5b",
+      "bytes": 614
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/images/translation/google-translate-color.png": {
+      "sha256": "13ba2624dd65b0bd00b41cf775df73f5a1d6c898c78ea7675485dc8b10715380",
+      "bytes": 8322
+    },
+    "assets/packages/tokenizer_prep_firebase/assets/images/translation/google-translate-white.png": {
+      "sha256": "1fdfd41d1528f726e6a3198dfaf49c2be19f770d4e3da9ed83bb8c50652602fc",
+      "bytes": 6123
+    },
+    "assets/shaders/ink_sparkle.frag": {
+      "sha256": "2dca5ab93d4ec29e963f996f3916320ba60825e9537dfb149a68008c7a16b026",
+      "bytes": 8890
+    },
+    "assets/shaders/stretch_effect.frag": {
+      "sha256": "ab412f07a5b9b50b67a885b24dbe16929738ae28630407d6490c924caf0a3220",
+      "bytes": 6737
+    },
+    "canvaskit/canvaskit.js": {
+      "sha256": "4719b51c8e2a4e2371c3b35286db039efdf76dcf7459fb810bf5fccaa22ee36c",
+      "bytes": 87031
+    },
+    "canvaskit/canvaskit.js.symbols": {
+      "sha256": "d92e5bc59f105c86e22bdfded2a5382ee57429c86baa844d276bf6556afef722",
+      "bytes": 1363368
+    },
+    "canvaskit/canvaskit.wasm": {
+      "sha256": "f3c2ff164f324217ebe1d84900110e425c0195fc63f34e8b58de842a047e0c1c",
+      "bytes": 7315452
+    },
+    "canvaskit/chromium/canvaskit.js": {
+      "sha256": "b836e30a284ba783ffc91cc6adbedaa54efe95d1816e42781bb7234a7f0d3160",
+      "bytes": 86270
+    },
+    "canvaskit/chromium/canvaskit.js.symbols": {
+      "sha256": "9673748931b829c2aa06964e578a2db47263579ab156b32670fb08f83ae6f372",
+      "bytes": 1242746
+    },
+    "canvaskit/chromium/canvaskit.wasm": {
+      "sha256": "e269e717aad848981ed07db8573b4f7923ccd557d2e696f2944f541f4ff3df9f",
+      "bytes": 5463539
+    },
+    "canvaskit/skwasm.js": {
+      "sha256": "02e82120e4ebcc4517d6592ce23c3923380937ce63d00c7fd08c4db7ead30643",
+      "bytes": 63987
+    },
+    "canvaskit/skwasm.js.symbols": {
+      "sha256": "d54fc40630a92e8f06a42784e8ae8a231f52390bf6083e1daa2853626586192a",
+      "bytes": 1550388
+    },
+    "canvaskit/skwasm.wasm": {
+      "sha256": "eee8d9962314004a929380cfcc44ccdec7319710647529265fb9abd3a05cc2a7",
+      "bytes": 3612593
+    },
+    "canvaskit/skwasm_heavy.js": {
+      "sha256": "545e678be9cdb965395a9c24593d72cfe88f90759d53b3509c4f8b1df03acb15",
+      "bytes": 64100
+    },
+    "canvaskit/skwasm_heavy.js.symbols": {
+      "sha256": "c4ab331060550d2f7bc9228c3c9983fece3b48d805ba7b8d65fa0f824d64efd3",
+      "bytes": 1682276
+    },
+    "canvaskit/skwasm_heavy.wasm": {
+      "sha256": "7f038b46cf04e0237a80a506cfab62af7195d487a4a00949c99274737a88373b",
+      "bytes": 5232730
+    },
+    "canvaskit/webparagraph/canvaskit.js": {
+      "sha256": "6a95972eb213d410941a4b092715cab960b2572e46ca9459af6ead7dd5cac073",
+      "bytes": 76114
+    },
+    "canvaskit/webparagraph/canvaskit.js.symbols": {
+      "sha256": "f4a7075d029e64cbec18b97af282636cd05b60ca23f2544c245598aa22a355e4",
+      "bytes": 967481
+    },
+    "canvaskit/webparagraph/canvaskit.wasm": {
+      "sha256": "01f0337c620a2afe20b92578ab5ec8db8e5bb6eccdef751d30bac9d1d683988e",
+      "bytes": 3753480
+    },
+    "canvaskit/wimp.js": {
+      "sha256": "7a8fd95fc849389c510bcb142331a5a9d7890fa0f5881401dbb32a52a63bd2f4",
+      "bytes": 59634
+    },
+    "canvaskit/wimp.js.symbols": {
+      "sha256": "2e40054b1bfc5ca8503dc251c239bb5a821181301531ba7b09b2974023143b5a",
+      "bytes": 1810678
+    },
+    "canvaskit/wimp.wasm": {
+      "sha256": "01d9aac38a88f55db167d4318932f568a421a1a402b13585789bedecf5f731fd",
+      "bytes": 3604775
+    },
+    "favicon-teal-3ec3a1838727.png": {
+      "sha256": "3ec3a183872792103fa3146c5443155a2b6f38a2cbf7904f0d0815c9fe1855ec",
+      "bytes": 940
+    },
+    "favicon.png": {
+      "sha256": "cdbf8e3bb5df34da087077e86d00b97878ebc421c2ec614fb2e7d6d9ac4ef8ca",
+      "bytes": 2857
+    },
+    "flutter.js": {
+      "sha256": "d2e7708f08b4a5b2a1bcd9671d2ff96f07daa0fd58e847d073d4e4ebff96f98f",
+      "bytes": 13169
+    },
+    "flutter.js.map": {
+      "sha256": "c8f1de3ab2e18affff2370674be06a88240038974c8fd8ca892f1ada076a330f",
+      "bytes": 58794
+    },
+    "flutter_bootstrap.js": {
+      "sha256": "ca4eac92c79cb0ae6cc9fefa4b03db7621542cfca76c7768e4681a2cc4181a27",
+      "bytes": 16182
+    },
+    "flutter_service_worker.js": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "icons/Icon-192.png": {
+      "sha256": "6cdf2549383404d7f89edd33f2843061655cc29243e751a0ffa5fdd6a80298e2",
+      "bytes": 8230
+    },
+    "icons/Icon-512.png": {
+      "sha256": "7b996a550654f68a82edce2b45a5276d5563963b14a181f1976b741b413e5188",
+      "bytes": 18893
+    },
+    "icons/Icon-maskable-192.png": {
+      "sha256": "cd700abb290e91d542ac14f5eba36f894027f09b56bffb982758467286cd910b",
+      "bytes": 4665
+    },
+    "icons/Icon-maskable-512.png": {
+      "sha256": "8ec422b9dabeb479cfcd3357eac74f6606d5e1cf61d5de41fc94ad1975772963",
+      "bytes": 14393
+    },
+    "icons/scrubs-teal-icon192-e4d30e56eb76.png": {
+      "sha256": "e4d30e56eb762f0cbde5329ba40800cc4cc58467f6f7a2958f70265c8c8acab0",
+      "bytes": 4980
+    },
+    "icons/scrubs-teal-icon512-670c9c101e42.png": {
+      "sha256": "670c9c101e421c4be618c410f65053d87ec7ccbb923af7708f0d2bb19d45d70f",
+      "bytes": 13145
+    },
+    "icons/scrubs-teal-mask192-d09fa9dea8ae.png": {
+      "sha256": "d09fa9dea8ae01ff54f1c2793bc20a5b773366a0384bb483ba630c8097a8d130",
+      "bytes": 3111
+    },
+    "icons/scrubs-teal-mask512-f4ee1969ba54.png": {
+      "sha256": "f4ee1969ba548307071a1cccfd01865e416deecf1689d72a201465b629272288",
+      "bytes": 7334
+    },
+    "index.html": {
+      "sha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "bytes": 5435
+    },
+    "main.dart.js": {
+      "sha256": "bb96381909d720bd204ed8d6b99bec9ca16f7806d8074ce4f3f2c46811cec365",
+      "bytes": 7156829
+    },
+    "manifest.json": {
+      "sha256": "1ab8f0c3ab6684a3a8f8d2c7e7584baa3fcc837dd07403d3da21803d7cbdd370",
+      "bytes": 858
+    },
+    "startup.js": {
+      "sha256": "725a06012e5117156074324dc32dcaea89e84ba4b8280af040854bc7505cecc8",
+      "bytes": 925
+    },
+    "version.json": {
+      "sha256": "b2e92f5b58d7ef76a5c23c267013649d14002ca2e90758baf87a79a7e5433f0c",
+      "bytes": 99
+    }
+  },
+  "fullSnapshotMatch": true,
+  "version": {
+    "app_name": "mastery_scrubs",
+    "version": "0.1.0",
+    "build_number": "24",
+    "package_name": "mastery_scrubs"
+  },
+  "deploymentLockSharedWithCanonical": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-state",
+  "liveIdentity": {
+    "index.html": {
+      "url": "https://pathtoscrubs.com/app/index.html",
+      "status": 200,
+      "mime": "text/html",
+      "sha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "bytes": 5435
+    },
+    "flutter_bootstrap.js": {
+      "url": "https://pathtoscrubs.com/app/flutter_bootstrap.js",
+      "status": 200,
+      "mime": "text/javascript",
+      "sha256": "ca4eac92c79cb0ae6cc9fefa4b03db7621542cfca76c7768e4681a2cc4181a27",
+      "bytes": 16182
+    },
+    "main.dart.js": {
+      "url": "https://pathtoscrubs.com/app/main.dart.js",
+      "status": 200,
+      "mime": "text/javascript",
+      "sha256": "bb96381909d720bd204ed8d6b99bec9ca16f7806d8074ce4f3f2c46811cec365",
+      "bytes": 7156829
+    },
+    "version.json": {
+      "url": "https://pathtoscrubs.com/app/version.json",
+      "status": 200,
+      "mime": "application/json",
+      "sha256": "b2e92f5b58d7ef76a5c23c267013649d14002ca2e90758baf87a79a7e5433f0c",
+      "bytes": 99
+    }
+  },
+  "status": "PASS",
+  "liveIdentityMatch": true
+}

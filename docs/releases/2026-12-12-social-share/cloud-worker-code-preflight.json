@@ -1,0 +1,14 @@
+{
+  "checkedAtUtc": "2026-12-12T13:27:42.838749+00:00",
+  "localBundledWorker": "index.js",
+  "localSha256": "70281d22625485a03e7eee57a25f81e0e6fc3cf4e0ca08fea0bbd3fb6bf49d38",
+  "liveModules": [
+    {
+      "name": "index.js",
+      "mime": "application/javascript+module",
+      "sha256": "70281d22625485a03e7eee57a25f81e0e6fc3cf4e0ca08fea0bbd3fb6bf49d38",
+      "bytes": 348
+    }
+  ],
+  "status": "PASS"
+}

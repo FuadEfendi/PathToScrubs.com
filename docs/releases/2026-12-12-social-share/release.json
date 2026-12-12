@@ -1,0 +1,81 @@
+{
+  "checkedAtUtc": "2026-12-12T13:35:51.900560+00:00",
+  "status": "LIVE_VERIFIED",
+  "site": "https://pathtoscrubs.com",
+  "sourceSha": "363df0212fbb34122a37ea3b97e54d424f7b4009",
+  "cloudflare": {
+    "worker": "pathtoscrubs-com",
+    "deploymentId": "1eda40be-b0e7-481b-b46a-81f5aafe0030",
+    "versionId": "8b62b6c2-f782-4c55-af60-88c2c6aca652",
+    "domain": "pathtoscrubs.com",
+    "newCloudConfiguration": false
+  },
+  "qa": {
+    "unitTestsPassed": 8,
+    "localBrowserChecksPassed": 16,
+    "liveBrowserChecksPassed": 16,
+    "liveHTTPChecksPassed": 93,
+    "liveWebsitePagesWithCorrectSocialImages": 36,
+    "socialCardCount": 5,
+    "allCards1200x630": true,
+    "exactPngHashReadback": true,
+    "wranglerDryRunPassed": true,
+    "normalChromeReleasedAppLibraryVerified": true,
+    "examCounts": {
+      "ati-teas-7": 300,
+      "hesi-a2": 300,
+      "nln-nex": 300,
+      "kaplan-knat": 300
+    },
+    "appVersion": "0.1.0 (24)",
+    "unchangedAppFiles": 97,
+    "exactReviewedPublicBuildFiles": 301
+  },
+  "scope": {
+    "websiteDeployed": true,
+    "newAppBuilt": false,
+    "appBundleChanged": false,
+    "qbankChanged": false,
+    "linkedInPostCreated": false,
+    "canonicalPeerWorkPreserved": true
+  },
+  "cleanup": {
+    "normalBrowserOwnedTabsClosed": 2,
+    "normalBrowserClosureVerified": true,
+    "isolatedContextsClosed": true,
+    "qaServersClosed": true,
+    "deploymentLockReleased": true,
+    "detachedWorktreeRemoved": true,
+    "namedWorkspaceCleanup": "after committed checkpoint",
+    "detachedWorktreeRemovalVerified": true
+  },
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  },
+  "receipts": {
+    "README.md": "0e6dab8b001bb351877746bc9d80e8e905b0de035d3f287f0cdf8f9a30081d64",
+    "app-preflight.json": "7d99acb28f5913e2dc24a06636371e098b74e01b5b6b8dabc697e76b0f1a7152",
+    "cloud-after.json": "fac1f8112933543502c867d3410c51d8c00e8a53a6873ec17deafe161067e8e7",
+    "cloud-settings-preflight.json": "abc4a10f3f48048f614ca3ee0e3c961f7f3c7da6635b4455a262b1d74b881b63",
+    "cloud-worker-code-preflight.json": "6c6d53c9ede1db9a24f538505c3f3cfe8aa3c51ba1eacc9c94b127e09210494e",
+    "deploy.log": "2bdf7a30408b630109e15f7bdfafcf3b64fe0ab01347fdfae78c0cc45ac74dd2",
+    "immediate-upload-guard.json": "ffac99ada1f3c1eb9f4e500b0595123fe5826690d8f2d47cbfdb612d4c90cc6e",
+    "live-browser.json": "61cf7e411682fe8a09fc153d86defb834422b534955fe1efbd4ef36e025d7e6c",
+    "live-http.json": "b028035fc1fddeb7b2be411a3955ffcdba33affa46931960dedc555f9b3031ba",
+    "local-browser.json": "7782125cc72fc0fee105aff92a28bf87cc0495089def32f71ade3df564d74eff",
+    "normal-browser-after.json": "b9c2d32b6bd15f2006cfd74d270d7a869583cb3381fbbd14e98c281ceca11506",
+    "normal-browser-before.json": "470e55a44fe559c51b030b7dd879327e3eb7efbd53c7c6c1e00e4ffc332a50ca",
+    "palette-review.json": "a9f61322b3dbdf1edccae2a22bff22225f1d4dc606a2c5fb2813bff89b9d322d",
+    "post-deploy-local-guard.json": "861ce943e5e6b3e8a5db2c2484fbee26350fa79db763163fdcbcd7b30cb2c646",
+    "screenshots/1280-home.png": "5413576d67b8d4095d151d5108054dfa01d50d03cc8e2db664ed4e7c3f516fe9",
+    "screenshots/390-home.png": "7954792aee1ac2333aa88e69685437616ead0bdadfd39f62cad67a5284c1fa98",
+    "screenshots/social-ati-teas-7.png": "7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424",
+    "screenshots/social-site.png": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+    "social-live.json": "60b3131660d0799cf1829fcc036bece8183e41ae00079cf388e1ff63e9ad5690",
+    "social-local.json": "fc825e88ff2ba9d39322a5aada6d287e68ba4c8e0bc129e4ac748823c3a25239"
+  },
+  "logNormalization": "Trailing terminal table padding removed from deploy.log; original output retained until workspace cleanup."
+}

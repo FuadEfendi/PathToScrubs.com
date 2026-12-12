@@ -1,0 +1,22 @@
+{
+  "checkedAtUtc": "2026-12-12T13:26:56.600816+00:00",
+  "worker": "pathtoscrubs-com",
+  "compatibilityDate": "2026-12-05",
+  "compatibilityFlags": [],
+  "bindings": [
+    {
+      "name": "ASSETS",
+      "type": "assets"
+    }
+  ],
+  "customDomains": [
+    {
+      "hostname": "pathtoscrubs.com",
+      "service": "pathtoscrubs-com",
+      "environment": "production"
+    }
+  ],
+  "workersDev": false,
+  "previewURLs": false,
+  "status": "PASS"
+}
