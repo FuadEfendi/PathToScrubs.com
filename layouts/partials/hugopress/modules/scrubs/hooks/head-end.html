@@ -5,6 +5,34 @@
 <meta property="og:url" content="{{ .Page.Permalink }}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{{ site.Title }}">
+{{- $card := site.Data.social_share.site -}}
+{{- $examID := .Page.Params.exam_id -}}
+{{- $examDepth := 0 -}}
+{{- if $examID }}{{ $examDepth = len .Page.RelPermalink }}{{ end -}}
+{{- range .Page.Ancestors -}}
+  {{- if and .Params.exam_id (gt (len .RelPermalink) $examDepth) -}}
+    {{- $examID = .Params.exam_id -}}
+    {{- $examDepth = len .RelPermalink -}}
+  {{- end -}}
+{{- end -}}
+{{- with $examID -}}
+  {{- with index site.Data.social_share.exams . -}}
+    {{- $card = . -}}
+  {{- else -}}
+    {{- errorf "Missing social image for exam %s on %s; run npm run social:generate" $examID $.Page.RelPermalink -}}
+  {{- end -}}
+{{- end -}}
+<meta property="og:image" content="{{ $card.image | absURL }}">
+<meta property="og:image:secure_url" content="{{ $card.image | absURL }}">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="{{ $card.width }}">
+<meta property="og:image:height" content="{{ $card.height }}">
+<meta property="og:image:alt" content="{{ $card.alt }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ .Page.Title }}">
+<meta name="twitter:description" content="{{ .Page.Description }}">
+<meta name="twitter:image" content="{{ $card.image | absURL }}">
+<meta name="twitter:image:alt" content="{{ $card.alt }}">
 {{ else }}<meta name="robots" content="noindex">{{ end }}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#142e3b">

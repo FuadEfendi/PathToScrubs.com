@@ -14,6 +14,7 @@ For an app release, run the app repository's authorized `../mastery-scrubs/build
 npm ci
 npm test
 npm run build -- --require-app
+npm run check:social -- --build public
 ```
 
 Review relevant website changes through the documented browser runner. Complete source QA, acquire this checkout's short Git claim, commit only task-owned changes on `main`, push normally, verify the remote SHA, and release the Git claim before uploading.
@@ -33,11 +34,19 @@ Use ordinary DNS and certificate validation against the public domain:
 ```sh
 node scripts/check-live.mjs --base https://pathtoscrubs.com --build public --output .local-qa/tasks/release/manual/owner/http
 node scripts/check-browser.mjs --base https://pathtoscrubs.com --build public --output .local-qa/tasks/release/manual/owner/browser
+npm run check:social -- --build public --base https://pathtoscrubs.com --output .local-qa/tasks/release/manual/owner/social.json
 ```
 
 Use a registered, task-owned workspace in real release work. The HTTP checker compares exact live/build bytes, including the Flutter entry, bootstrap and application JavaScript. It checks canonical URLs, MIME types, local fonts and SVGs, 404s, and redirects. The browser runner verifies desktop and mobile layouts, keyboard use, the checklist, enlarged text, no-JavaScript access, math/diagram rendering, and navigation to the Flutter entry with its bootstrap paused. Verify the running Flutter app separately in a browser.
 
 Record the deployed source SHA, Cloudflare deployment/version and domain binding, DNS/HTTPS results, and browser evidence under `docs/releases/`. Source push alone is not live publication. Keep the exact generated build until readback is complete, then retain durable evidence before cleaning task-owned temporary files.
+
+Growth and Coverage complete the shared [release/public-app QA](../../tokenizer-db/docs/DESK_SCRUBS_LOOPS.md#release-publication-and-live-qa)
+and [social-image checks](../../tokenizer-db/docs/DESK_SCRUBS_LOOPS.md#social-share-images)
+for their selected exam. The normal build refreshes cards from published hubs
+before Hugo renders metadata; [social-image tooling](SOCIAL_SHARE_IMAGES.md)
+documents the source manifest and commands. Inspect changed images before the
+source commit. Use the existing reviewed Flutter bundle for content releases.
 
 ## Flutter bundle
 

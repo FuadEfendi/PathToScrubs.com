@@ -19,6 +19,12 @@ the exam hubs, resource leaves, curated public samples and exact `/app/` handoff
 Review the selected hub and leaves before submission. At delivery, check actual
 timed practice and item-format claims, HESI module counts, and the website's
 bank link against released inventory and behavior.
+Complete the shared [live release checks](../tokenizer-db/docs/DESK_SCRUBS_LOOPS.md#release-publication-and-live-qa)
+and [social-image delivery](../tokenizer-db/docs/DESK_SCRUBS_LOOPS.md#social-share-images).
+The build generates a site card and a distinct card for every published exam
+hub. Use `npm run check:social -- --build PATH` to verify metadata and inherited
+resource-page cards; add `--base https://pathtoscrubs.com --output PATH` for live
+evidence. Keep source, deployment and released-app checks separate.
 Keep each exam hub at `/exams/<slug>/` as a Hugo branch bundle. Follow the
 [resource roles and delivery checks](../tokenizer-db/docs/DESK_SCRUBS_LOOPS.md#website-review-for-a-selected-run)
 and the [site's content structure](docs/ARCHITECTURE.md#content-and-routes).

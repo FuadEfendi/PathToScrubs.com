@@ -1,0 +1,7 @@
+{
+  "status": "FAIL",
+  "checkedAtUtc": "2026-12-12T13:22:15.263583+00:00",
+  "build": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/social-share/site-and-exams-20261212/scrubs-social-release-20261212/build",
+  "liveBase": null,
+  "error": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/social-share/site-and-exams-20261212/scrubs-social-release-20261212/build/exams/kaplan-knat/cheat-sheet/index.html: og:image expected exactly 'https://pathtoscrubs.com/images/social/kaplan-knat-662073807d5ecc22.png', found ['https://pathtoscrubs.com/images/social/site-01ee8cdf32251b31.png']"
+}

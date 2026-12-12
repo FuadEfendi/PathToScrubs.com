@@ -3,6 +3,10 @@ set -euo pipefail
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.."
 export PATH="$PWD/node_modules/.bin:$PATH"
 
+# Refresh original site/exam share cards from Hugo's published hub metadata.
+# This runs before the source QA/commit and is deterministic on this toolchain.
+python3 scripts/social_share.py
+
 require_app="${1:-}"
 if (( $# > 1 )) || [[ -n "$require_app" && "$require_app" != "--require-app" ]]; then
   echo "Usage: bash scripts/build_site.sh [--require-app]" >&2

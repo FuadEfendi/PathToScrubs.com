@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "site": {
+    "examId": null,
+    "title": "Path to Scrubs",
+    "label": "Path to Scrubs",
+    "route": "/",
+    "source": "site",
+    "alt": "Path to Scrubs — original nursing and healthcare exam practice",
+    "image": "/images/social/site-01ee8cdf32251b31.png",
+    "svg": "/images/social/site-01ee8cdf32251b31.svg",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png",
+    "svgSha256": "01ee8cdf32251b312b19eb76f5cddffd1d24d615fdd757502a9b2ec7ee160757",
+    "pngSha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a"
+  },
+  "exams": {
+    "ati-teas-7": {
+      "examId": "ati-teas-7",
+      "title": "ATI TEAS 7",
+      "label": "ATI TEAS 7",
+      "route": "/exams/ati-teas-7/",
+      "source": "content/exams/ati-teas-7/_index.md",
+      "alt": "ATI TEAS 7 preparation with Path to Scrubs",
+      "image": "/images/social/ati-teas-7-1a6d2935dda41ae0.png",
+      "svg": "/images/social/ati-teas-7-1a6d2935dda41ae0.svg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/png",
+      "svgSha256": "1a6d2935dda41ae0fffcd60ef8b4bcceab058fc1840d75c9fb4baf4b5122f211",
+      "pngSha256": "7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424"
+    },
+    "hesi-a2": {
+      "examId": "hesi-a2",
+      "title": "HESI Admission Assessment (A2)",
+      "label": "HESI A2",
+      "route": "/exams/hesi-a2/",
+      "source": "content/exams/hesi-a2/_index.md",
+      "alt": "HESI Admission Assessment (A2) preparation with Path to Scrubs",
+      "image": "/images/social/hesi-a2-139e843deccb7d0a.png",
+      "svg": "/images/social/hesi-a2-139e843deccb7d0a.svg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/png",
+      "svgSha256": "139e843deccb7d0a845bc373774cc7e37714355b62eb3c3da601f5df01871749",
+      "pngSha256": "98c190f0a42713073e583c1676afcb89c563390d8e12fd9a3cf04cd643bea30f"
+    },
+    "kaplan-knat": {
+      "examId": "kaplan-knat",
+      "title": "Kaplan Nursing Admission Test (KNAT) Practice Tests",
+      "label": "Kaplan KNAT",
+      "route": "/exams/kaplan-knat/",
+      "source": "content/exams/kaplan-knat/_index.md",
+      "alt": "Kaplan Nursing Admission Test (KNAT) Practice Tests preparation with Path to Scrubs",
+      "image": "/images/social/kaplan-knat-662073807d5ecc22.png",
+      "svg": "/images/social/kaplan-knat-662073807d5ecc22.svg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/png",
+      "svgSha256": "662073807d5ecc22bfd11aadcc7c703c4e5beb9f4b40ea57ac4ec4ddae53ef20",
+      "pngSha256": "6d5ccfecfd46774a0adb2f0b00630de43685caf2788b70d9b65eef2fa707f39a"
+    },
+    "nln-nex": {
+      "examId": "nln-nex",
+      "title": "NLN Nursing Entrance Exam (NEX)",
+      "label": "NLN NEX",
+      "route": "/exams/nln-nex/",
+      "source": "content/exams/nln-nex/_index.md",
+      "alt": "NLN Nursing Entrance Exam (NEX) preparation with Path to Scrubs",
+      "image": "/images/social/nln-nex-9e8c7ef2437fed1a.png",
+      "svg": "/images/social/nln-nex-9e8c7ef2437fed1a.svg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/png",
+      "svgSha256": "9e8c7ef2437fed1ae65e33f3b801b947c3f981ef33cf028d5fc4b4f0653f73e8",
+      "pngSha256": "b0a6bca9c079fe58b335fc34a5fc36012257d86dc4463542eb6318caced38ed3"
+    }
+  }
+}

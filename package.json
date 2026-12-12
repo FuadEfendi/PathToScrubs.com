@@ -6,6 +6,10 @@
     "dev": "hugo server --bind 127.0.0.1 --disableFastRender",
     "build": "bash scripts/build_site.sh",
     "check:browser": "node scripts/check-browser.mjs",
+    "social:generate": "python3 scripts/social_share.py",
+    "social:check": "python3 scripts/social_share.py --check",
+    "social:check-build": "python3 scripts/social_share.py --check-build",
+    "check:social": "python3 scripts/social_share.py --check-build",
     "test": "node --test tests/*.test.mjs",
     "deploy:site": "bash scripts/deploy_site.sh"
   },

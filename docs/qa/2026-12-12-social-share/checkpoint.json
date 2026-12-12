@@ -1,0 +1,135 @@
+{
+  "status": "SOURCE_READY_PARENT_COMMIT_PENDING",
+  "checkedAtUtc": "2026-12-12T13:22:30.975997+00:00",
+  "owner": "scrubs-social-release-20261212",
+  "site": "PathToScrubs.com",
+  "siteCard": "/images/social/site-01ee8cdf32251b31.png",
+  "examIds": [
+    "ati-teas-7",
+    "hesi-a2",
+    "kaplan-knat",
+    "nln-nex"
+  ],
+  "cardCount": 5,
+  "dimensions": [
+    1200,
+    630
+  ],
+  "builtPagesChecked": 36,
+  "existingTestsPassed": 8,
+  "automaticGenerationInNormalBuild": true,
+  "wrongChildImageRejected": true,
+  "repeatGenerationIdentical": true,
+  "allFinalCardsVisuallyInspected": true,
+  "visualFindings": "All five final PNGs were inspected; labels, illustration, subtitle and domain fit without clipping/overlap. Original illustration fill semantics preserved. Compact existing linkTitle/acronym labels retain complete page titles in metadata.",
+  "sourceFiles": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "098db60b41a7d719f6e91ec114c02e249400dd8978b63bd638f22abbb093d88b"
+    },
+    {
+      "path": "docs/DEPLOYMENT.md",
+      "sha256": "72dbd3a0b6fdd0288fd7d5330140af9cddc6af3f9740101e60ba709f3f8780bd"
+    },
+    {
+      "path": "docs/SOCIAL_SHARE_IMAGES.md",
+      "sha256": "d233e78fc01939e23f3ca7c0d7737672b4d499896d425358a26d920e7f1cd7b1"
+    },
+    {
+      "path": "package.json",
+      "sha256": "761c57c9ba7c340bce772147569f3e314747c20986b19a42b2c355d49abfa4b8"
+    },
+    {
+      "path": "scripts/build_site.sh",
+      "sha256": "5cae62c7c0016b35fee82fae7c2eeb257235f59612fd4da42d229bfa29dfe627"
+    },
+    {
+      "path": "scripts/social_share.py",
+      "sha256": "3baf368d7c84267a1e2c2367b69e6bd6230082a5c52974e623a3c088c5568852"
+    },
+    {
+      "path": "layouts/partials/hugopress/modules/scrubs/hooks/head-end.html",
+      "sha256": "1ebfe47668794a0b2297beb76692ec678a0fd870bdf5206f0b05ffa88168f2cf"
+    },
+    {
+      "path": "data/social_share.json",
+      "sha256": "0cb6b94efc62ed94f1ffd6a3497d89b349f38ab964b2235e2a991b72adfc1d85"
+    },
+    {
+      "path": "static/images/social/site-01ee8cdf32251b31.png",
+      "sha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a"
+    },
+    {
+      "path": "static/images/social/site-01ee8cdf32251b31.svg",
+      "sha256": "01ee8cdf32251b312b19eb76f5cddffd1d24d615fdd757502a9b2ec7ee160757"
+    },
+    {
+      "path": "static/images/social/ati-teas-7-1a6d2935dda41ae0.png",
+      "sha256": "7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424"
+    },
+    {
+      "path": "static/images/social/ati-teas-7-1a6d2935dda41ae0.svg",
+      "sha256": "1a6d2935dda41ae0fffcd60ef8b4bcceab058fc1840d75c9fb4baf4b5122f211"
+    },
+    {
+      "path": "static/images/social/hesi-a2-139e843deccb7d0a.png",
+      "sha256": "98c190f0a42713073e583c1676afcb89c563390d8e12fd9a3cf04cd643bea30f"
+    },
+    {
+      "path": "static/images/social/hesi-a2-139e843deccb7d0a.svg",
+      "sha256": "139e843deccb7d0a845bc373774cc7e37714355b62eb3c3da601f5df01871749"
+    },
+    {
+      "path": "static/images/social/kaplan-knat-662073807d5ecc22.png",
+      "sha256": "6d5ccfecfd46774a0adb2f0b00630de43685caf2788b70d9b65eef2fa707f39a"
+    },
+    {
+      "path": "static/images/social/kaplan-knat-662073807d5ecc22.svg",
+      "sha256": "662073807d5ecc22bfd11aadcc7c703c4e5beb9f4b40ea57ac4ec4ddae53ef20"
+    },
+    {
+      "path": "static/images/social/nln-nex-9e8c7ef2437fed1a.png",
+      "sha256": "b0a6bca9c079fe58b335fc34a5fc36012257d86dc4463542eb6318caced38ed3"
+    },
+    {
+      "path": "static/images/social/nln-nex-9e8c7ef2437fed1a.svg",
+      "sha256": "9e8c7ef2437fed1ae65e33f3b801b947c3f981ef33cf028d5fc4b4f0653f73e8"
+    }
+  ],
+  "tools": {
+    "hugo": "hugo v0.158.0-f41be7959a44108641f1e081adf5c4be7fc1bb63+extended darwin/arm64 BuildDate=2026-03-16T17:42:04Z VendorInfo=gohugoio",
+    "rsvgConvert": "rsvg-convert version 2.61.1",
+    "newNpmDependencies": 0
+  },
+  "qaWorkspace": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/social-share/site-and-exams-20261212/scrubs-social-release-20261212",
+  "retainedWorkspaceReason": "Awaiting coordinating parent source commit before named-workspace cleanup; receipt files are now durable. No browser/server/process was created.",
+  "publication": {
+    "sourceCommitted": false,
+    "sourcePushed": false,
+    "deployed": false,
+    "liveMetadataVerified": false,
+    "runningFlutterAppVerified": false,
+    "linkedInPostCreated": false
+  },
+  "applicationBundleReadOnlyHashes": {
+    "index.html": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+    "flutter_bootstrap.js": "ca4eac92c79cb0ae6cc9fefa4b03db7621542cfca76c7768e4681a2cc4181a27",
+    "main.dart.js": "bb96381909d720bd204ed8d6b99bec9ca16f7806d8074ce4f3f2c46811cec365"
+  },
+  "unrelatedWorkPreserved": [
+    "assets/hb/modules/custom/scss/index.scss",
+    "assets/js/site.js",
+    "content/exams/nha-ccma/cheat-sheet/index.md",
+    "content/exams/nha-ccma/cheat-sheet/figures/",
+    "content/exams/nha-ccma/cheat-sheet/nha-ccma-cheat-sheet-full.pdf"
+  ],
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  },
+  "nestedExamAncestorsSupported": true,
+  "directExamIdOnUpdatesSupported": true,
+  "allPublishedHubsRequiredInBuiltReceipt": true
+}
