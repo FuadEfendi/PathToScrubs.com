@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="294" viewBox="0 0 256 294">
+<title>First safe action: emergency support or verification</title><desc>Check the patient and scene. Immediate danger leads to calling for help and authorized support. Otherwise verify identity, order and inputs before proceeding or clarifying. Both paths lead to reporting and documentation.</desc>
+<rect x="15" y="8" width="226" height="42" rx="7" fill="#E2E8F0" stroke="#181818"/>
+<text x="128" y="26" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Check the patient</text><text x="128" y="43" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">and scene</text>
+<path d="M128 50 V65 M124 59 L128 65 L132 59" fill="none" stroke="#181818"/>
+<path d="M128 66 L238 98 L128 130 L18 98 Z" fill="#FEF3C7" stroke="#181818"/>
+<text x="128" y="95" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Immediate</text><text x="128" y="113" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">danger?</text>
+<path d="M62 111 V155 M58 149 L62 155 L66 149 M194 111 V155 M190 149 L194 155 L198 149" fill="none" stroke="#181818"/>
+<text x="50" y="143" text-anchor="end" font-family="sans-serif" font-size="13" fill="#111827">Yes</text><text x="206" y="143" font-family="sans-serif" font-size="13" fill="#111827">No</text>
+<rect x="8" y="155" width="116" height="70" rx="6" fill="#E2E8F0" stroke="#181818"/><rect x="132" y="155" width="116" height="70" rx="6" fill="#E2E8F0" stroke="#181818"/>
+<text x="66" y="174" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#111827">Call for help</text><text x="66" y="194" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#111827">Give authorized</text><text x="66" y="214" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#111827">support</text>
+<text x="190" y="174" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#111827">Verify ID/order</text><text x="190" y="194" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#111827">Check inputs</text><text x="190" y="214" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#111827">Proceed/clarify</text>
+<path d="M66 225 V239 H190 V225 M128 239 V250 M124 244 L128 250 L132 244" fill="none" stroke="#181818"/>
+<rect x="15" y="250" width="226" height="35" rx="6" fill="#E2E8F0" stroke="#181818"/><text x="128" y="273" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Report and document</text></svg>

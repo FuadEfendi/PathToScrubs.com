@@ -151,6 +151,14 @@ summary { cursor: pointer; }
 .pts-prose table { width: 100%; font-size: .9375rem; margin-block: 1rem 1.5rem; overflow-wrap: normal; }
 .pts-prose th, .pts-prose td { padding: .65rem; border-bottom: 1px solid var(--pts-line); }
 .pts-prose th { background: var(--pts-mist); color: var(--pts-ink); }
+.pts-prose :is(details.cheat-sheet-notes, details.cheat-sheet-walkthrough) { margin-block: 1rem; }
+.pts-prose :is(details.cheat-sheet-notes, details.cheat-sheet-walkthrough) > summary {
+  min-height: 2.75rem;
+  padding-block: .375rem;
+  cursor: pointer;
+  font-weight: 650;
+}
+.pts-prose :is(details.cheat-sheet-notes, details.cheat-sheet-walkthrough)[open] > summary { margin-bottom: .5rem; }
 .pts-exam-aside { border: 1px solid var(--pts-line); border-radius: .4rem; padding: 1.6rem; background: #f4f8f7; }
 .pts-exam-aside h2 { font-family: inherit; font-size: 1.1rem; font-weight: 650; line-height: 1.45; letter-spacing: -.01em; }
 .pts-exam-aside p, .pts-exam-aside > a:not(.pts-button) { font-size: .9375rem; }

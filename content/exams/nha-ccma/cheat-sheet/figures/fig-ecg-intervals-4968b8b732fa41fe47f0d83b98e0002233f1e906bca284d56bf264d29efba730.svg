@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="156" viewBox="0 0 256 156">
+  <title>The ECG complex and interval endpoints</title>
+  <desc>A stylized single complex, not to scale, distinguishes waveform labels and the endpoints of the PR interval, ST segment, and QT interval.</desc>
+  <path d="M10 30 H246 M10 49 H246 M10 67 H246 M10 86 H246" fill="none" stroke="#CBD5E1" stroke-width="1"/>
+  <path d="M10 67 H26 Q39 43 52 67 H79 L87 74 L95 27 L104 85 L113 67 H149 Q177 29 207 67 H246" fill="none" stroke="#0369A1" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="39" y="45" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#111827">P</text>
+  <text x="95" y="17" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#111827">QRS</text>
+  <text x="177" y="40" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#111827">T</text>
+  <path d="M26 95 V104 M26 99.5 H79 M79 95 V104 M113 95 V104 M113 99.5 H149 M149 95 V104 M79 126 V135 M79 130.5 H207 M207 126 V135" fill="none" stroke="#181818" stroke-width="1.2"/>
+  <text x="52.5" y="117" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">PR interval</text>
+  <text x="131" y="117" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">ST</text>
+  <text x="143" y="150" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">QT interval</text>
+</svg>

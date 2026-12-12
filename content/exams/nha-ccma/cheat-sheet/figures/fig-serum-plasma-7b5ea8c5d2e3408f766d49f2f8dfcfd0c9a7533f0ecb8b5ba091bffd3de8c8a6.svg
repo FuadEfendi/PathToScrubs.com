@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="151" viewBox="0 0 256 151">
+  <title>Serum versus plasma after centrifugation</title>
+  <desc>Two simplified tubes show serum above a clot on the left and plasma above a buffy coat and red cells on the right. No separator gel is shown.</desc>
+  <text x="64" y="17" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#111827">Clotted first</text>
+  <text x="192" y="17" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#111827">Anticoagulated</text>
+  <path d="M16 33 H49 V121 Q49 136 32.5 136 Q16 136 16 121 Z" fill="#E2E8F0" stroke="none"/>
+  <path d="M16 48 H49 V96 H16 Z" fill="#FDE68A" stroke="none"/>
+  <path d="M16 96 H49 V121 Q49 136 32.5 136 Q16 136 16 121 Z" fill="#FCA5A5" stroke="none"/>
+  <path d="M16 33 H49 V121 Q49 136 32.5 136 Q16 136 16 121 Z" fill="none" stroke="#181818" stroke-width="1.4"/>
+  <path d="M142 33 H175 V121 Q175 136 158.5 136 Q142 136 142 121 Z" fill="#E2E8F0" stroke="none"/>
+  <path d="M142 48 H175 V91 H142 Z" fill="#FDE68A" stroke="none"/>
+  <path d="M142 91 H175 V97 H142 Z" fill="#F8FAFC" stroke="none"/>
+  <path d="M142 97 H175 V121 Q175 136 158.5 136 Q142 136 142 121 Z" fill="#FCA5A5" stroke="none"/>
+  <path d="M142 33 H175 V121 Q175 136 158.5 136 Q142 136 142 121 Z" fill="none" stroke="#181818" stroke-width="1.4"/>
+  <path d="M49 70 H56 M49 113 H56 M175 70 H182 M175 94 H182 M175 117 H182" fill="none" stroke="#181818"/>
+  <text x="59" y="74" font-family="sans-serif" font-size="12" fill="#111827">Serum</text>
+  <text x="59" y="117" font-family="sans-serif" font-size="12" fill="#111827">Clot</text>
+  <text x="185" y="74" font-family="sans-serif" font-size="12" fill="#111827">Plasma</text>
+  <text x="185" y="98" font-family="sans-serif" font-size="12" fill="#111827">Buffy coat</text>
+  <text x="185" y="121" font-family="sans-serif" font-size="12" fill="#111827">Red cells</text>
+</svg>
