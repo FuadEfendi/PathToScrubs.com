@@ -1,0 +1,68 @@
+{
+  "releaseKey": "website:scrubs:launch:2026-12-12",
+  "application": "Scrubs",
+  "siteId": "pathtoscrubs.com",
+  "publicationKind": "website_launch",
+  "author": "urn:li:organization:321641",
+  "owner": "codex-scrubs-launch-20261212",
+  "status": "published_verified",
+  "planSha256": "237a033a77174bce53a694e84611a808dddc47b97910809373875a933596eb27",
+  "postSha256": "384b8a8efb994308bc46481763e4e46193cd44d3c087bfbd847b1055aacfa9f4",
+  "imageSha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+  "apiVersion": "202610",
+  "feedReconciledAtUtc": "2026-12-12T16:15:44.022876+00:00",
+  "sourceVerification": {
+    "status": "PASS",
+    "checkedAtUtc": "2026-12-12T16:15:44.131343+00:00",
+    "pages": {
+      "homepage": {
+        "url": "https://pathtoscrubs.com/",
+        "sha256": "7da4dc7a0da056dbfc8a6538a600773b8f3f73ca5820bfa6f3596e31043cc79a"
+      },
+      "directory": {
+        "url": "https://pathtoscrubs.com/exams/",
+        "sha256": "df2c2bef3bcb9cb3aa6c21c7f6a1cba8d85dab00d5bcc21bb93b22ac4e0c626a"
+      }
+    },
+    "image": {
+      "url": "https://pathtoscrubs.com/images/social/site-01ee8cdf32251b31.png",
+      "sha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "imageUrn": "urn:li:image:D5610AQFZwfHLJfQ9Lg",
+  "imageInitializedAtUtc": "2026-12-12T16:15:44.378959+00:00",
+  "imageUploadedAtUtc": "2026-12-12T16:15:44.620268+00:00",
+  "requestedAtUtc": "2026-12-12T16:15:46.048779+00:00",
+  "requestSha256": "1085eeaccf77d8335ef172120cef48e4a40bacdac91785d0b43e179c3c0147f9",
+  "postUrn": "urn:li:share:7537550778018983936",
+  "createdAtUtc": "2026-12-12T16:15:46.785645+00:00",
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537550778018983936/",
+  "verifiedAtUtc": "2026-12-12T16:15:47.406203+00:00",
+  "copyVerified": true,
+  "authorVerified": true,
+  "visibilityVerified": true,
+  "articleVerified": true,
+  "imageVerified": true,
+  "postObservation": {
+    "id": "urn:li:share:7537550778018983936",
+    "author": "urn:li:organization:321641",
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "content": {
+      "article": {
+        "description": "Prepare for ATI TEAS 7, HESI A2, NLN NEX and Kaplan KNAT with reviewed questions, worked explanations, free samples and printable resources, guided by your school's requirements.",
+        "thumbnail": "urn:li:image:D5610AQFZwfHLJfQ9Lg",
+        "source": "https://pathtoscrubs.com/",
+        "title": "Path to Scrubs"
+      }
+    }
+  },
+  "imageObservation": {
+    "id": "urn:li:image:D5610AQFZwfHLJfQ9Lg",
+    "owner": "urn:li:organization:321641",
+    "status": "AVAILABLE"
+  }
+}

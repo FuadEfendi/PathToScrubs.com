@@ -1,0 +1,174 @@
+{
+  "status": "COMPLETE_PUBLISHED_VERIFIED",
+  "checkedAt": "2026-12-12T16:16:46.886444+00:00",
+  "application": "Scrubs",
+  "company": "urn:li:organization:321641",
+  "authorization": "Owner asked to continue the completed Desk per-exam and website baseline announcements for Scrubs.",
+  "postsCreated": 5,
+  "examPosts": 4,
+  "websitePosts": 1,
+  "records": [
+    {
+      "publicationKind": "exam_baseline",
+      "examId": "ati-teas-7",
+      "siteId": null,
+      "title": "ATI TEAS 7",
+      "releaseKey": "qbank:scrubs:ati-teas-7:update-2026-12-12-current-practice",
+      "postUrn": "urn:li:share:7537550701242073090",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537550701242073090/",
+      "verifiedAtUtc": "2026-12-12T16:15:29.276270+00:00",
+      "status": "published_verified",
+      "postSha256": "21e6f967409424f6dfe8e6abb6f4b6d5434220e84d4ef4c7fa40a59102ef7244",
+      "imageSha256": "7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424",
+      "hashtags": [
+        "TEAS7",
+        "NursingSchool",
+        "PathToScrubs",
+        "TokenizerInc"
+      ],
+      "plan": "docs/linkedin/qbank/0cc95736a89b18ec630455ce98aa241f0fa5d5706795054251ab707b3fc539cf/plan.json",
+      "receipt": {
+        "path": "docs/linkedin/qbank/0cc95736a89b18ec630455ce98aa241f0fa5d5706795054251ab707b3fc539cf/publication.json",
+        "sha256": "cef96c71745cc86cafcba4753815733ce8d369ef874418a4bc5341b698c4c38b"
+      },
+      "publishedQuestionCount": 300,
+      "coveredAcceptedCanonicalSha256": "6d6b037f36cb66fca0d43f01789d27813561a15cc46973acefea9384adb4941a",
+      "coveredPublishedIdSetSha256": "3517e5dcd4e3905af66e3ed9c9f9ccc910e1e4ef60c2ecc79ebd032a4548f3a4",
+      "coveredPublishedPhases": [
+        1
+      ],
+      "sampleUrl": "https://pathtoscrubs.com/exams/ati-teas-7/free-practice-exam/#question-ati_ati-teas-7_t1_s1_lo20_APPLY-MCQ-P",
+      "updateUrl": "https://pathtoscrubs.com/exams/ati-teas-7/updates/#update-2026-12-12-current-practice"
+    },
+    {
+      "publicationKind": "exam_baseline",
+      "examId": "hesi-a2",
+      "siteId": null,
+      "title": "HESI Admission Assessment (A2)",
+      "releaseKey": "qbank:scrubs:hesi-a2:update-2026-12-12-current-practice",
+      "postUrn": "urn:li:share:7537550720456179713",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537550720456179713/",
+      "verifiedAtUtc": "2026-12-12T16:15:33.805188+00:00",
+      "status": "published_verified",
+      "postSha256": "a1ada6800657a4721d302c072866f8f6280f87a2ac509589c55a6043c743dd7d",
+      "imageSha256": "98c190f0a42713073e583c1676afcb89c563390d8e12fd9a3cf04cd643bea30f",
+      "hashtags": [
+        "HESIA2",
+        "NursingSchool",
+        "PathToScrubs",
+        "TokenizerInc"
+      ],
+      "plan": "docs/linkedin/qbank/c1a39b7c854d12281598c764ed42133d8dc0e1ab866308a5ce3b8bd7343f2560/plan.json",
+      "receipt": {
+        "path": "docs/linkedin/qbank/c1a39b7c854d12281598c764ed42133d8dc0e1ab866308a5ce3b8bd7343f2560/publication.json",
+        "sha256": "5bb7ccf3c8a422f271c2a788eb1e9aa2ffecfd34b23faee45f50cb4e4bf3a5e5"
+      },
+      "publishedQuestionCount": 300,
+      "coveredAcceptedCanonicalSha256": "29cce0a01304abe731c8bb4a417613dee180312bc2e653daff145fb20518f5f3",
+      "coveredPublishedIdSetSha256": "b5c156289ef7c71d8f4c3069a0c3a7d98ccc8d63b61f91b9dd3bcca394734bfe",
+      "coveredPublishedPhases": [
+        1
+      ],
+      "sampleUrl": "https://pathtoscrubs.com/exams/hesi-a2/free-practice-exam/#question-elsevier_hesi-a2_t1_s2_lo6_APPLY-MCQ-P",
+      "updateUrl": "https://pathtoscrubs.com/exams/hesi-a2/updates/#update-2026-12-12-current-practice"
+    },
+    {
+      "publicationKind": "exam_baseline",
+      "examId": "nln-nex",
+      "siteId": null,
+      "title": "NLN Nursing Entrance Exam (NEX)",
+      "releaseKey": "qbank:scrubs:nln-nex:update-2026-12-12-current-practice",
+      "postUrn": "urn:li:share:7537550738390949888",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537550738390949888/",
+      "verifiedAtUtc": "2026-12-12T16:15:38.068838+00:00",
+      "status": "published_verified",
+      "postSha256": "dc7631afbe663446353e80fe405d0c4a35967118bf86e164d8b4c3bcc38c05cf",
+      "imageSha256": "b0a6bca9c079fe58b335fc34a5fc36012257d86dc4463542eb6318caced38ed3",
+      "hashtags": [
+        "NLNNEX",
+        "NursingSchool",
+        "PathToScrubs",
+        "TokenizerInc"
+      ],
+      "plan": "docs/linkedin/qbank/341578ba2d13b5a248048e4e726a6a83871d51ed215ceb6e39dad4053671172c/plan.json",
+      "receipt": {
+        "path": "docs/linkedin/qbank/341578ba2d13b5a248048e4e726a6a83871d51ed215ceb6e39dad4053671172c/publication.json",
+        "sha256": "20100a5ce2f3b6d9327b193a8dcd9d8de9e9d960014b5d90e19f8d34319b994d"
+      },
+      "publishedQuestionCount": 300,
+      "coveredAcceptedCanonicalSha256": "7d40d8b7829eae2c5b23d7792d65564f33b98f42f079949d11442b3c0635a03d",
+      "coveredPublishedIdSetSha256": "df0dff8de96c9da44934a55fd3857ca51d14d73bccf7e8e01fc9ff9b6c6e32c1",
+      "coveredPublishedPhases": [
+        1
+      ],
+      "sampleUrl": "https://pathtoscrubs.com/exams/nln-nex/free-practice-exam/#question-nln_nln-nex_t1_s1_lo4_APPLY-MCQ-P",
+      "updateUrl": "https://pathtoscrubs.com/exams/nln-nex/updates/#update-2026-12-12-current-practice"
+    },
+    {
+      "publicationKind": "exam_baseline",
+      "examId": "kaplan-knat",
+      "siteId": null,
+      "title": "Kaplan Nursing Admission Test (KNAT) Practice Tests",
+      "releaseKey": "qbank:scrubs:kaplan-knat:update-2026-12-12-current-practice",
+      "postUrn": "urn:li:share:7537550758376849408",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537550758376849408/",
+      "verifiedAtUtc": "2026-12-12T16:15:42.824685+00:00",
+      "status": "published_verified",
+      "postSha256": "a9cc4deab9ea69d97b9d2e07849000568f32ad04225098ed0aa416e3f5c2e239",
+      "imageSha256": "6d5ccfecfd46774a0adb2f0b00630de43685caf2788b70d9b65eef2fa707f39a",
+      "hashtags": [
+        "KNAT",
+        "NursingAdmissions",
+        "PathToScrubs",
+        "TokenizerInc"
+      ],
+      "plan": "docs/linkedin/qbank/918bd7b0647dda1ba8ed1e67f71d2953f91d3292a115ce0eb2320e6601e14be8/plan.json",
+      "receipt": {
+        "path": "docs/linkedin/qbank/918bd7b0647dda1ba8ed1e67f71d2953f91d3292a115ce0eb2320e6601e14be8/publication.json",
+        "sha256": "cd3f6cb604df28935dce6a46759627b2406b7152985f388cecc0897cc99459a3"
+      },
+      "publishedQuestionCount": 300,
+      "coveredAcceptedCanonicalSha256": "a0ef92d5ddb52a8970ea128c096602cb80cac06771d51b2c1a2ede3a783c99b8",
+      "coveredPublishedIdSetSha256": "82f83e4949cbb2aa54147a0b559d44133e935744b9dcd30356444b98d93d7b97",
+      "coveredPublishedPhases": [
+        1
+      ],
+      "sampleUrl": "https://pathtoscrubs.com/exams/kaplan-knat/free-practice-exam/#question-kaplan_kaplan-knat_t1_s1_lo1_APPLY-MCQ-P",
+      "updateUrl": "https://pathtoscrubs.com/exams/kaplan-knat/updates/#update-2026-12-12-current-practice"
+    },
+    {
+      "publicationKind": "website_launch",
+      "examId": null,
+      "siteId": "pathtoscrubs.com",
+      "title": "Path to Scrubs website",
+      "releaseKey": "website:scrubs:launch:2026-12-12",
+      "postUrn": "urn:li:share:7537550778018983936",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537550778018983936/",
+      "verifiedAtUtc": "2026-12-12T16:15:47.406203+00:00",
+      "status": "published_verified",
+      "postSha256": "384b8a8efb994308bc46481763e4e46193cd44d3c087bfbd847b1055aacfa9f4",
+      "imageSha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "hashtags": [
+        "NursingSchool",
+        "NursingAdmissions",
+        "PathToScrubs",
+        "TokenizerInc"
+      ],
+      "plan": "docs/linkedin/marketing/c05face133eb48edfc7822466828f0e7680b24ef64815f41953afed29d936548/plan.json",
+      "receipt": {
+        "path": "docs/linkedin/marketing/c05face133eb48edfc7822466828f0e7680b24ef64815f41953afed29d936548/publication.json",
+        "sha256": "098e634d1b36b4274eb575bc1f88bd1472455c29883828c8aaff482b6e179258"
+      }
+    }
+  ],
+  "excludedPreparationOnly": [
+    "nha-ccma"
+  ],
+  "handoff": "The current four-bank baseline is announced. Future authorized Growth/Coverage visits use ordinary triggers for subsequent verified first launches/substantive releases and reconcile these exact keys/receipts before any create. Preserve announcements/permalinks; no historical replay or new QBank generation implied.",
+  "questionSubmissions": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  }
+}

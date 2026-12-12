@@ -1,0 +1,71 @@
+{
+  "releaseKey": "qbank:scrubs:kaplan-knat:update-2026-12-12-current-practice",
+  "application": "Scrubs",
+  "examId": "kaplan-knat",
+  "author": "urn:li:organization:321641",
+  "owner": "codex-scrubs-launch-20261212",
+  "status": "published_verified",
+  "planSha256": "11195d379b4ec0a62fd2845d58731a2441d2514887136830c1e71e4e46f91eed",
+  "postSha256": "a9cc4deab9ea69d97b9d2e07849000568f32ad04225098ed0aa416e3f5c2e239",
+  "imageSha256": "6d5ccfecfd46774a0adb2f0b00630de43685caf2788b70d9b65eef2fa707f39a",
+  "apiVersion": "202610",
+  "feedReconciledAtUtc": "2026-12-12T16:15:39.425337+00:00",
+  "sourceVerification": {
+    "status": "PASS",
+    "checkedAtUtc": "2026-12-12T16:15:39.568601+00:00",
+    "pages": {
+      "hub": {
+        "url": "https://pathtoscrubs.com/exams/kaplan-knat/",
+        "sha256": "dfd0ef71e57dedf87849b4ac7cc530954adc5c9d56b8181fb0637c69d909dc74"
+      },
+      "update": {
+        "url": "https://pathtoscrubs.com/exams/kaplan-knat/updates/#update-2026-12-12-current-practice",
+        "sha256": "5bf7e8485f9a9cba788bd325fa7d7568a394c6fa0e6cb6a7cd909ab5760f7df0"
+      },
+      "sample": {
+        "url": "https://pathtoscrubs.com/exams/kaplan-knat/free-practice-exam/#question-kaplan_kaplan-knat_t1_s1_lo1_APPLY-MCQ-P",
+        "sha256": "b0bcaaf70284d87d9d5751fb5e0c484357c4d7f7e3bcaeb9b2bc9cfc614dbed4"
+      }
+    },
+    "image": {
+      "url": "https://pathtoscrubs.com/images/social/kaplan-knat-662073807d5ecc22.png",
+      "sha256": "6d5ccfecfd46774a0adb2f0b00630de43685caf2788b70d9b65eef2fa707f39a",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "imageUrn": "urn:li:image:D5610AQGsPhFHm1_PYQ",
+  "imageInitializedAtUtc": "2026-12-12T16:15:39.761921+00:00",
+  "imageUploadedAtUtc": "2026-12-12T16:15:39.977570+00:00",
+  "requestedAtUtc": "2026-12-12T16:15:41.559607+00:00",
+  "requestSha256": "166837d5b37782859262f1de7814f3cd714aab617a3f8bbcfbb2f89b2e748f78",
+  "postUrn": "urn:li:share:7537550758376849408",
+  "createdAtUtc": "2026-12-12T16:15:42.067110+00:00",
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537550758376849408/",
+  "verifiedAtUtc": "2026-12-12T16:15:42.824685+00:00",
+  "copyVerified": true,
+  "authorVerified": true,
+  "visibilityVerified": true,
+  "articleVerified": true,
+  "imageVerified": true,
+  "postObservation": {
+    "id": "urn:li:share:7537550758376849408",
+    "author": "urn:li:organization:321641",
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "content": {
+      "article": {
+        "description": "See the current Kaplan KNAT practice collection: 300 original questions, free explained samples and a way to report feedback.",
+        "thumbnail": "urn:li:image:D5610AQGsPhFHm1_PYQ",
+        "source": "https://pathtoscrubs.com/exams/kaplan-knat/updates/#update-2026-12-12-current-practice",
+        "title": "Kaplan Nursing Admission Test (KNAT) Updates & Feedback"
+      }
+    }
+  },
+  "imageObservation": {
+    "id": "urn:li:image:D5610AQGsPhFHm1_PYQ",
+    "owner": "urn:li:organization:321641",
+    "status": "AVAILABLE"
+  }
+}
