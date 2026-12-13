@@ -1,0 +1,60 @@
+{
+  "status": "DRAFT_SOURCE_LOCAL_QA_PASS",
+  "examId": "nha-cpct-a",
+  "date": "2026-12-13",
+  "sourceRows": [
+    {
+      "path": "content/exams/nha-cpct-a/_index.md",
+      "sha256": "a040d920b428e69826704587a4747a330d2623433c0299c6c37c68be724dff23",
+      "title": "NHA Certified Patient Care Technician/Assistant (CPCT/A) Practice Tests",
+      "draft": true
+    },
+    {
+      "path": "content/exams/nha-cpct-a/cheat-sheet/index.md",
+      "sha256": "93ebf3f6e4521ca419a674f54a425c41cdb2b328562d785b4711cbc398b61595",
+      "title": "NHA CPCT/A Quick Review and Quick Reference",
+      "draft": true
+    },
+    {
+      "path": "content/exams/nha-cpct-a/exam-blueprint/index.md",
+      "sha256": "ca6f74eef0d17959885db48707209a77147f20524bdb169acf3f93ee459299f1",
+      "title": "NHA CPCT/A Exam Blueprint",
+      "draft": true
+    },
+    {
+      "path": "content/exams/nha-cpct-a/exam-experience/index.md",
+      "sha256": "ac06c00a4ce7b8a756801344f401ad03589f58fa02acc925ff79353f124fcd7c",
+      "title": "NHA CPCT/A Exam Experience and Preparation",
+      "draft": true
+    },
+    {
+      "path": "content/exams/nha-cpct-a/free-practice-exam/index.md",
+      "sha256": "e9bcf978cebef84b8005c3507bb923fa5c96e39e3031b1ba8a40bd117e90f7d7",
+      "title": "NHA CPCT/A Free Practice Questions",
+      "draft": true
+    },
+    {
+      "path": "content/exams/nha-cpct-a/study-plan/index.md",
+      "sha256": "21c9b4932de05b957b6dbddacb07f4b296b6ccf5965c53ed308fa533ab6d1952",
+      "title": "NHA CPCT/A Study Plan",
+      "draft": true
+    }
+  ],
+  "databaseReview": "../tokenizer-db/mastery-scrubs/nha/nha-cpct-a/qa/growth-entry-20261213/website/review.json",
+  "officialPlan": "2025jobanalysis; examinations beginning2027-01-13",
+  "repositoryTests": {
+    "passed": 8,
+    "failed": 0
+  },
+  "browserCases": 14,
+  "draftPages": 6,
+  "publicDeployment": false,
+  "appBundleModified": false,
+  "notes": "Actual article/PDFs, question sample and live release are not delivered by these draft pages. Existing production data/templates/cards remain unchanged. The named private QA overlay supports the draft-only card during local rendering.",
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  }
+}
