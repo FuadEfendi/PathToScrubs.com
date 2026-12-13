@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="s6-title s6-desc" font-family="Arial, Helvetica, sans-serif" font-size="14.15" fill="#252c3e">
+  <title id="s6-title">EKG placement, timing and rhythm cues</title>
+  <desc id="s6-desc">A front-view schematic of V1–V6 placement and limb leads, paper speed and rate shortcuts, an annotated regular-rate strip, artifact troubleshooting, and rhythm features to report under nursing direction.</desc>
+  <style>
+    .tag{font-size:12.5px;font-weight:bold;letter-spacing:1px;fill:#504873}
+    .title{font-size:41px;font-weight:bold;letter-spacing:-.8px}
+    .h{font-size:20px;font-weight:bold;fill:#40375f}
+    .b{font-weight:bold}
+    .small{font-size:13px}
+    .lead{font-size:13px;font-weight:bold;fill:#293955}
+  </style>
+  <defs>
+    <pattern id="s6-small-grid" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M10 0H0V10" fill="none" stroke="#d9bac7" stroke-width="1" />
+    </pattern>
+    <pattern id="s6-large-grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M50 0H0V50" fill="none" stroke="#a5627e" stroke-width="1.3" />
+    </pattern>
+  </defs>
+  <rect width="1123" height="794" fill="#fff" />
+  <text class="tag" x="34" y="42">NHA CPCT/A  /  STANDARD EKG &amp; MONITORING</text>
+  <text class="title" x="32" y="86">EKG: place, measure, act</text>
+  <rect x="664" y="26" width="425" height="65" rx="7" fill="#faeeeb" />
+  <text class="tag" x="678" y="45" style="fill:#87362d">PATIENT FIRST</text>
+  <text x="678" y="64">Unstable or pulseless? Activate help/BLS as indicated.
+    <tspan x="678" dy="17">Don't wait for a better tracing or a machine interpretation.</tspan>
+  </text>
+  <text x="34" y="114" font-size="15"><tspan class="b">10 electrodes = 4 limb + 6 chest → 12 electrical views.</tspan> A rhythm is not proof of a pulse.</text>
+  <path d="M34 126H1089M382 137V751M741 137V751" fill="none" stroke="#c4c1d4" />
+
+  <text class="h" x="34" y="150">1 / Acquire &amp; place</text>
+  <text x="34" y="172">Match two IDs and order. Explain, drape and ask
+    <tspan x="34" dy="17">about symptoms. Supine if tolerated; still and quiet.</tspan>
+    <tspan x="34" dy="17">Clean and dry skin; clip only if needed and allowed.</tspan>
+    <tspan x="34" dy="17">Match labels to sites and document modifications.</tspan>
+  </text>
+  <text x="34" y="245"><tspan class="b">RA white • LA black • RL green • LL red.</tspan>
+    <tspan x="34" dy="17">U.S. AHA colors; trust cable labels. RL = reference.</tspan>
+    <tspan x="34" dy="17">Use corresponding limb sites; torso ≠ standard.</tspan>
+  </text>
+
+  <rect x="34" y="289" width="339" height="155" rx="7" fill="#eef2f7" />
+  <text class="tag" x="45" y="307" font-size="12">PATIENT RIGHT</text>
+  <text class="tag" x="362" y="307" text-anchor="end" font-size="12">PATIENT LEFT</text>
+  <path d="M90 434L93 370Q94 345 112 339L153 325Q170 319 172 310H205Q208 319 225 325L269 339Q293 345 301 369L309 434Z" fill="#fff" stroke="#8fa2b7" stroke-width="1.25" />
+  <path d="M185 327Q189 321 193 327L194 398 189 408 184 398Z" fill="#e2e8ef" stroke="#b6c4d3" />
+  <path d="M185 344Q163 331 133 340M193 344Q215 331 246 340M184 362Q154 349 126 358M194 362Q222 349 256 358M184 381Q156 366 122 378M194 381Q223 366 268 380" fill="none" stroke="#d0dbe5" stroke-width="1.3" />
+  <path d="M104 364H202M233 335V405M233 405H309" fill="none" stroke="#5f7895" stroke-width="1.2" stroke-dasharray="4 3" />
+  <path d="M202 364L233 405" stroke="#8ea1b3" stroke-dasharray="3 3" />
+  <text x="45" y="369" font-size="12.5" fill="#293955">4th ICS</text>
+  <g fill="#405477" stroke="#fff" stroke-width="1.6">
+    <circle cx="176" cy="364" r="5" /><circle cx="202" cy="364" r="5" />
+    <circle cx="217.5" cy="384.5" r="5" /><circle cx="233" cy="405" r="5" />
+    <circle cx="268" cy="405" r="5" /><circle cx="301" cy="405" r="5" />
+  </g>
+  <g class="lead" text-anchor="middle">
+    <text x="176" y="354">V1</text><text x="202" y="354">V2</text>
+    <text x="234" y="386">V3</text><text x="233" y="424">V4</text>
+    <text x="268" y="424">V5</text><text x="301" y="424">V6</text>
+  </g>
+  <text x="45" y="329" font-size="12.5" fill="#384f65">Schematic</text>
+  <text x="34" y="465"><tspan class="b">V1/V2:</tspan> 4th space, right/left sternal borders.
+    <tspan x="34" dy="17"><tspan class="b">V4:</tspan> 5th space, left midclavicular line.</tspan>
+    <tspan x="34" dy="17"><tspan class="b">V3:</tspan> midway between V2 and V4. Place V4 first.</tspan>
+    <tspan x="34" dy="17"><tspan class="b">V5/V6:</tspan> left anterior/midaxillary lines, level with V4.</tspan>
+    <tspan x="34" dy="17">Count from rib 2 at sternal angle; use chest wall,</tspan>
+    <tspan x="34" dy="17">beneath breast tissue as needed, with privacy.</tspan>
+  </text>
+  <text class="h" x="34" y="577">Lead views &amp; monitoring</text>
+  <text x="34" y="599"><tspan class="b">I:</tspan> LA+ / RA−  •  <tspan class="b">II:</tspan> LL+ / RA−  •  <tspan class="b">III:</tspan> LL+ / LA−.
+    <tspan x="34" dy="16">aVR/aVL/aVF: augmented. V1–V6: chest views.</tspan>
+    <tspan x="34" dy="16">3 electrodes often RA/LA/LL; 5 adds RL + chest.</tspan>
+    <tspan x="34" dy="16">Use ordered map. Telemetry: live surveillance, not</tspan>
+    <tspan x="34" dy="16">a diagnostic 12-lead. Holter: continuous recording.</tspan>
+    <tspan x="34" dy="16">Event/patch: triggered or continuous per device.</tspan>
+    <tspan x="34" dy="16">Teach wear, symptom log, restrictions and return.</tspan>
+    <tspan x="34" dy="16">Severe symptoms → emergency help, not just a log.</tspan>
+    <tspan x="34" dy="16">Check power, cables, settings, cleaning and delivery.</tspan>
+    <tspan x="34" dy="16">Verify transmission; take damaged gear out of use.</tspan>
+  </text>
+
+  <text class="h" x="393" y="150">2 / Time &amp; rate</text>
+  <text x="393" y="173"><tspan class="b">25 mm/sec:</tspan> small box 0.04 s; large box 0.20 s (×5).
+    <tspan x="393" dy="17"><tspan class="b">10 mm/mV:</tspan> small box 0.1 mV; large box 0.5 mV.</tspan>
+    <tspan x="393" dy="17">At 50 mm/sec, a large box = 0.10 s. Verify settings.</tspan>
+  </text>
+  <g transform="translate(393 225)" aria-label="A schematic standard-speed EKG strip with R peaks four large boxes apart">
+    <rect width="337" height="110" fill="#fff8fa" />
+    <rect width="337" height="110" fill="url(#s6-small-grid)" />
+    <rect width="337" height="110" fill="url(#s6-large-grid)" stroke="#be9aab" />
+    <path d="M50 24V12H250V24" fill="none" stroke="#5b4563" stroke-width="1.2" />
+    <rect x="80" y="3" width="140" height="19" rx="3" fill="#fff8fa" />
+    <text x="150" y="17" text-anchor="middle" font-size="13" font-weight="bold">4 large boxes = 0.80 s</text>
+    <path d="M0 71H18Q26 56 34 71H42L46 77 50 27 55 84 60 71H69Q87 41 104 71H218Q226 56 234 71H242L246 77 250 27 255 84 260 71H269Q287 41 304 71H337" fill="none" stroke="#383253" stroke-width="2.2" stroke-linejoin="round" />
+    <text x="25" y="95" text-anchor="middle" font-size="12.5">P</text>
+    <text x="52" y="102" text-anchor="middle" font-size="12.5">QRS</text>
+    <text x="88" y="95" text-anchor="middle" font-size="12.5">T</text>
+  </g>
+  <text x="393" y="359"><tspan class="b">Regular rate at 25 mm/sec:</tspan> 300 ÷ large or 1500 ÷
+    <tspan x="393" dy="17">small R–R boxes. 300 ÷ 4 = <tspan class="b">75 bpm.</tspan> Count spaces,</tspan>
+    <tspan x="393" dy="17">not gridlines. Use actual time at other speeds.</tspan>
+    <tspan x="393" dy="20"><tspan class="b">Timed/irregular:</tspan> QRS count × 60 ÷ strip seconds.</tspan>
+    <tspan x="393" dy="17">8 QRS in 6 s → <tspan class="b">80 bpm</tspan> (confirm strip duration).</tspan>
+  </text>
+  <text class="h" x="393" y="459">Read the waveform</text>
+  <text x="393" y="482"><tspan class="b">P:</tspan> atrial depolarization. <tspan class="b">QRS:</tspan> ventricular.
+    <tspan x="393" dy="17"><tspan class="b">PR:</tspan> start P → start QRS (~0.12–0.20 s).</tspan>
+    <tspan x="393" dy="17"><tspan class="b">QRS ≥0.12 s:</tspan> common wide-complex threshold.</tspan>
+    <tspan x="393" dy="17"><tspan class="b">ST:</tspan> after QRS, before T; report new symptomatic</tspan>
+    <tspan x="393" dy="17">changes. <tspan class="b">T:</tspan> ventricular repolarization.</tspan>
+    <tspan x="393" dy="17"><tspan class="b">QT:</tspan> start QRS → end T; varies with rate.</tspan>
+    <tspan x="393" dy="17">SA→atria→AV delay→His→branches→Purkinje.</tspan>
+  </text>
+  <text class="h" x="393" y="615">Artifact fixes / only if stable</text>
+  <text x="393" y="638"><tspan class="b">Drift:</tspan> dry skin, check contacts, support cables.
+    <tspan x="393" dy="17"><tspan class="b">Tremor:</tspan> jagged; warm, relax and support the limbs.</tspan>
+    <tspan x="393" dy="17"><tspan class="b">AC:</tspan> fine regular noise; check connections/sources.</tspan>
+    <tspan x="393" dy="17"><tspan class="b">Lead-off:</tspan> jumps/dropout; reconnect or replace pad.</tspan>
+    <tspan x="393" dy="17"><tspan class="b">Reversal:</tspan> odd views; match labels and repeat.</tspan>
+    <tspan x="393" dy="17">Don't disable critical gear or hide noise with filters.</tspan>
+    <tspan x="393" dy="17">Send tracing; record time, position and symptoms.</tspan>
+  </text>
+
+  <text class="h" x="752" y="150">3 / Recognize &amp; report</text>
+  <text x="752" y="172">Describe rate, regularity, P waves, P:QRS, PR
+    <tspan x="752" dy="17">and width. Use cues to report, not diagnose/treat.</tspan>
+  </text>
+  <path d="M752 199H1089M752 353H1089M752 473H1089" stroke="#c8c4d8" />
+  <text x="752" y="219"><tspan class="b">Sinus:</tspan> regular P before every QRS, stable PR.
+    <tspan x="752" dy="17">60–100 typical; &lt;60 brady; &gt;100 tachy.</tspan>
+    <tspan x="752" dy="21"><tspan class="b">AF:</tspan> irregularly irregular, no consistent P waves.</tspan>
+    <tspan x="752" dy="21"><tspan class="b">Flutter:</tspan> sawtooth; response regular or variable.</tspan>
+    <tspan x="752" dy="21"><tspan class="b">SVT:</tspan> very fast, often regular/narrow; P hard to see.</tspan>
+    <tspan x="752" dy="21"><tspan class="b">PAC:</tspan> early altered P; often narrow QRS.</tspan>
+    <tspan x="752" dy="17"><tspan class="b">PVC:</tspan> early, wide; no normally timed P.</tspan>
+  </text>
+  <text x="752" y="375"><tspan class="b">1° AV block:</tspan> PR &gt;0.20 s; each P conducts.
+    <tspan x="752" dy="21"><tspan class="b">2° type I:</tspan> PR lengthens before nonconducted P.</tspan>
+    <tspan x="752" dy="17"><tspan class="b">Type II:</tspan> conducted PRs consistent; drops occur.</tspan>
+    <tspan x="752" dy="17">A 2:1 pattern may not establish the subtype.</tspan>
+    <tspan x="752" dy="21"><tspan class="b">3° AV block:</tspan> independent P and QRS, often slow.</tspan>
+  </text>
+  <text x="752" y="495"><tspan class="b">VT:</tspan> rapid wide run; check pulse/patient at once.
+    <tspan x="752" dy="17">Pulseless VT: arrest. With pulse: may be unstable.</tspan>
+    <tspan x="752" dy="21"><tspan class="b">VF:</tspan> chaotic trace without organized QRS.</tspan>
+    <tspan x="752" dy="21"><tspan class="b">Asystole:</tspan> near-flat; check leads without delaying</tspan>
+    <tspan x="752" dy="17">CPR if the patient is in arrest.</tspan>
+    <tspan x="752" dy="21"><tspan class="b">PEA:</tspan> organized activity + no pulse (not strip alone).</tspan>
+  </text>
+  <rect x="752" y="624" width="337" height="125" rx="7" fill="#faeeeb" />
+  <text x="764" y="645" font-size="15.5" font-weight="bold" fill="#76352e">Escalate for new or symptomatic change</text>
+  <text x="764" y="666" font-size="14">Chest pressure, dyspnea, diaphoresis, poor
+    <tspan x="764" dy="16">perfusion or altered alertness need urgent help.</tspan>
+    <tspan x="764" dy="19">Unresponsive, not breathing normally, no definite</tspan>
+    <tspan x="764" dy="16">pulse? Start code/BLS. VF and pulseless VT are</tspan>
+    <tspan x="764" dy="16">shockable. PEA and asystole are not.</tspan>
+  </text>
+
+  <path d="M34 757H1089" stroke="#c4c1d4" />
+  <text class="small" x="34" y="775">Verify speed and gain. Report urgent symptoms immediately, and record nonstandard placements or settings under nursing direction.</text>
+  <text class="tag" x="1089" y="775" text-anchor="end">06</text>
+</svg>

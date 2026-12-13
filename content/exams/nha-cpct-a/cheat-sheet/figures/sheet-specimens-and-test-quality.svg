@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="s5-title s5-desc" font-family="Arial, Helvetica, sans-serif" font-size="14.25" fill="#202f3c">
+  <title id="s5-title">Specimen collection and test quality</title>
+  <desc id="s5-desc">A preanalytical workflow for the CPCT/A exam. It includes venous and capillary collection, tube additives and order of draw, bedside labeling and transport, common nonblood specimens, and invalid-control decisions.</desc>
+  <style>
+    .tag{font-size:12.5px;font-weight:bold;letter-spacing:1px;fill:#3a607d}
+    .title{font-size:41px;font-weight:bold;letter-spacing:-.8px}
+    .h{font-size:21px;font-weight:bold;fill:#284d68}
+    .b{font-weight:bold}
+    .small{font-size:13px}
+  </style>
+  <rect width="794" height="1123" fill="#fff" />
+  <text class="tag" x="34" y="46">NHA CPCT/A  /  PHLEBOTOMY &amp; NONBLOOD SPECIMENS</text>
+  <text class="title" x="32" y="90">Collect a valid specimen</text>
+  <text x="34" y="114" font-size="15">Most preventable errors occur before analysis. Check timing, preparation, restrictions and supplies first.</text>
+
+  <rect x="34" y="129" width="726" height="33" rx="6" fill="#e8f0f6" />
+  <path d="M161 129l12 16.5-12 16.5M302 129l12 16.5-12 16.5M450 129l12 16.5-12 16.5M592 129l12 16.5-12 16.5" fill="none" stroke="#a6bfce" stroke-width="1.3" />
+  <g font-size="14" font-weight="bold" text-anchor="middle">
+    <text x="97" y="151">Order &amp; prep</text>
+    <text x="236" y="151">Two IDs &amp; consent</text>
+    <text x="382" y="151">Correct collection</text>
+    <text x="527" y="151">Bedside label</text>
+    <text x="679" y="151">Required transport</text>
+  </g>
+
+  <text class="h" x="34" y="192">Venipuncture</text>
+  <text class="h" x="406" y="192">Capillary collection</text>
+  <path d="M391 181V335" stroke="#bdcdd9" />
+  <text x="34" y="214"><tspan class="b">Vein:</tspan> median cubital if suitable; then cephalic.
+    <tspan x="34" dy="17">Basilic is near a nerve and artery. Avoid restrictions</tspan>
+    <tspan x="34" dy="17">and active infusion sites. Evacuated tubes for routine</tspan>
+    <tspan x="34" dy="17">draws; winged for small veins; syringe + safety transfer</tspan>
+    <tspan x="34" dy="17">if authorized. Support arm; tourniquet 3–4 in above,</tspan>
+    <tspan x="34" dy="17">about 1 min max. Clean/dry; bevel up ~15–30°.</tspan>
+    <tspan x="34" dy="17">No fist pumping. Release before needle withdrawal.</tspan>
+    <tspan x="34" dy="17">Activate safety, discard sharp, apply direct pressure.</tspan>
+  </text>
+  <text x="406" y="214"><tspan class="b">Adult:</tspan> side of pad of middle or ring finger.
+    <tspan x="406" dy="17"><tspan class="b">Infant:</tspan> medial/lateral plantar heel, not center or</tspan>
+    <tspan x="406" dy="17">rear curve. Verify site, lancet depth and test suitability.</tspan>
+    <tspan x="406" dy="17">Let antiseptic dry; first drop per kit/procedure.</tspan>
+    <tspan x="406" dy="17">Collect free-flowing blood; no forceful squeezing.</tspan>
+    <tspan x="406" dy="17">Apply pressure, discard lancet and link to patient.</tspan>
+    <tspan x="406" dy="17"><tspan class="b">Order:</tspan> gases → EDTA → other additives → serum.</tspan>
+    <tspan x="406" dy="17">Direct point-of-care devices may differ.</tspan>
+  </text>
+
+  <text class="h" x="34" y="360">Venous order of draw</text>
+  <text x="760" y="359" text-anchor="end" font-size="14" font-weight="bold">Read the additive and label, not just the cap.</text>
+  <rect x="34" y="372" width="726" height="170" rx="5" fill="#fff" stroke="#bdcdd9" />
+  <path d="M39 372H755Q760 372 760 377V398H34V377Q34 372 39 372Z" fill="#dfebf3" />
+  <path d="M34 422H760V446H34ZM34 470H760V494H34ZM34 518H760V542H34Z" fill="#f2f6f9" />
+  <path d="M77 372V542M286 372V542M514 372V542M34 398H760M34 422H760M34 446H760M34 470H760M34 494H760M34 518H760" fill="none" stroke="#c4d3dc" />
+  <g class="tag">
+    <text x="45" y="390">#</text><text x="89" y="390">CONTAINER</text><text x="298" y="390">ADDITIVE / SPECIMEN</text><text x="526" y="390">USE OR TRAP</text>
+  </g>
+  <g>
+    <rect x="89" y="405" width="7" height="11" fill="#bb8b25" />
+    <rect x="89" y="429" width="7" height="11" fill="#6198bc" />
+    <rect x="89" y="453" width="7" height="11" fill="#ab4c3a" />
+    <rect x="89" y="477" width="7" height="11" fill="#4b8265" />
+    <rect x="89" y="501" width="7" height="11" fill="#8c629f" />
+    <rect x="89" y="525" width="7" height="11" fill="#6f7a84" />
+  </g>
+  <g font-size="14">
+    <text x="46" y="415"><tspan class="b">1</tspan><tspan x="105">Cultures / yellow SPS</tspan><tspan x="298">Culture system or SPS</tspan><tspan x="526">Collect first. Yellow ACD ≠ SPS.</tspan></text>
+    <text x="46" y="439"><tspan class="b">2</tspan><tspan x="105">Light blue</tspan><tspan x="298">Sodium citrate</tspan><tspan x="526">PT/INR, aPTT; fill to line (≈9:1).</tspan></text>
+    <text x="46" y="463"><tspan class="b">3</tspan><tspan x="105">Red / gold / tiger-top</tspan><tspan x="298">Serum; activator or gel may vary</tspan><tspan x="526">No anticoagulant; clot per lab.</tspan></text>
+    <text x="46" y="487"><tspan class="b">4</tspan><tspan x="105">Green / light green</tspan><tspan x="298">Heparin, with or without gel</tspan><tspan x="526">Plasma chemistry; verify type.</tspan></text>
+    <text x="46" y="511"><tspan class="b">5</tspan><tspan x="105">Lavender / pink</tspan><tspan x="298">EDTA</tspan><tspan x="526">CBC (lavender); blood bank (pink).</tspan></text>
+    <text x="46" y="535"><tspan class="b">6</tspan><tspan x="105">Gray</tspan><tspan x="298">Often fluoride + anticoagulant</tspan><tspan x="526">Selected glucose/other tests per lab.</tspan></text>
+  </g>
+  <text x="34" y="564">Winged set + citrate first? Use approved discard to fill tubing. An earlier valid collection<tspan x="34" dy="17">may already fill tubing; follow lab policy. Fill citrate to its mark: blood:citrate ≈9:1.</tspan><tspan x="34" dy="17">Whole blood keeps cells; plasma comes from anticoagulated blood; serum from clotted blood.</tspan></text>
+
+  <path d="M34 610H760M391 622V1070" fill="none" stroke="#bdcdd9" />
+  <text class="h" x="34" y="636">Quality &amp; reaction guide</text>
+  <text class="h" x="406" y="636">Nonblood &amp; waived tests</text>
+  <text x="34" y="659"><tspan class="b">Stop the draw:</tspan> swelling, electric pain/numbness,
+    <tspan x="34" dy="17">brisk pulsatile flow or faintness. Release tourniquet,</tspan>
+    <tspan x="34" dy="17">withdraw safely and apply direct pressure. If dizzy,</tspan>
+    <tspan x="34" dy="17">protect/recline, get help and stay. Never probe.</tspan>
+  </text>
+  <text x="34" y="737"><tspan class="b">Reject/clarify:</tspan> wrong or missing ID, wrong tube,
+    <tspan x="34" dy="17">underfill, clot in anticoagulated sample, hemolysis</tspan>
+    <tspan x="34" dy="17">or leak. Don't top off, pour tubes or relabel from</tspan>
+    <tspan x="34" dy="17">memory. Invert per manufacturer; don't shake.</tspan>
+  </text>
+  <text x="34" y="815"><tspan class="b">Stasis/fist pumping</tspan> alter analytes; hemolysis ↑ K.
+    <tspan x="34" dy="17">EDTA carryover ↑ K / ↓ Ca. Nearby IV may dilute.</tspan>
+  </text>
+  <text x="34" y="859"><tspan class="b">Cultures:</tspan> aseptic skin + septum prep; let dry.
+    <tspan x="34" dy="17">Verify sets, volumes and sites. Before antibiotics if</tspan>
+    <tspan x="34" dy="17">ordered/feasible without delaying care. Winged set:</tspan>
+    <tspan x="34" dy="17">often aerobic first; read local/device instructions.</tspan>
+  </text>
+  <text x="34" y="937"><tspan class="b">Label after collection</tspan> in patient’s presence: two IDs,
+    <tspan x="34" dy="17">date/time, collector and source/timing as required.</tspan>
+    <tspan x="34" dy="17">Seal; use leak-resistant containment, paper separate.</tspan>
+    <tspan x="34" dy="17">Check time, temperature and light (e.g., bilirubin).</tspan>
+    <tspan x="34" dy="17"><tspan class="b">Chain of custody:</tspan> seals, times, storage and each</tspan>
+    <tspan x="34" dy="17">handoff; report gaps. Never reconstruct signatures.</tspan>
+  </text>
+  <text x="34" y="1049"><tspan class="b">Wrong prep?</tspan> Clarify with nurse/lab. Don't fake fasting
+    <tspan x="34" dy="17">or timing, or tell the patient to change medications.</tspan>
+  </text>
+
+  <text x="406" y="659"><tspan class="b">Random urine:</tspan> ordered container; prompt handling.
+    <tspan x="406" dy="17"><tspan class="b">Clean-catch:</tspan> cleanse, start in toilet, catch midstream;</tspan>
+    <tspan x="406" dy="17">don't touch inside cup/lid. <tspan class="b">Catheter:</tspan> sampling port</tspan>
+    <tspan x="406" dy="17">if ordered/authorized, not the drainage bag.</tspan>
+  </text>
+  <text x="406" y="737"><tspan class="b">Timed urine:</tspan> discard first void and mark start; save all
+    <tspan x="406" dy="17">through final void. Follow storage/preservative rules.</tspan>
+    <tspan x="406" dy="17">Missed void or spill? Notify lab; don't extend time.</tspan>
+  </text>
+  <text x="406" y="798"><tspan class="b">Stool:</tspan> no toilet water, paper or urine; use correct kit.
+    <tspan x="406" dy="17"><tspan class="b">Sputum:</tspan> deep cough, not saliva. Use specified PPE/site.</tspan>
+    <tspan x="406" dy="17"><tspan class="b">Semen:</tspan> approved cup, lab timing and handling;</tspan>
+    <tspan x="406" dy="17">avoid unapproved lubricants; report incomplete sample.</tspan>
+  </text>
+  <text x="406" y="876"><tspan class="b">POC glucose:</tspan> correct drop, in-date strip, patient link,
+    <tspan x="406" dy="17">QC and shared-meter disinfection. <tspan class="b">Strep:</tspan> tonsillar/</tspan>
+    <tspan x="406" dy="17">posterior pharynx; avoid tongue/cheeks. <tspan class="b">Dipstick:</tspan></tspan>
+    <tspan x="406" dy="17">timed pads. <tspan class="b">Pregnancy:</tspan> exact read window. <tspan class="b">Mono:</tspan></tspan>
+    <tspan x="406" dy="17">kit-approved specimen, controls and timing.</tspan>
+  </text>
+  <rect x="406" y="957" width="354" height="113" rx="6" fill="#f7f0df" />
+  <text x="418" y="978" font-size="16" font-weight="bold">Waived ≠ quality-control-free</text>
+  <text x="418" y="998" font-size="14">Verify lot, expiry, storage, sample and reading time.
+    <tspan x="418" dy="16">Failed control? <tspan class="b">Stop result release.</tspan> Troubleshoot</tspan>
+    <tspan x="418" dy="16">and repeat per instructions; address prior affected</tspan>
+    <tspan x="418" dy="16">results as directed. Invalid ≠ positive or negative.</tspan>
+  </text>
+  <text class="small" x="34" y="1095">Use the exact test instructions and laboratory policy. Collect or test only when trained and authorized.</text>
+  <text class="tag" x="760" y="1095" text-anchor="end">05</text>
+</svg>

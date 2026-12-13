@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="s3-title s3-desc" font-family="Arial, Helvetica, sans-serif" font-size="14.25" fill="#183137">
+  <title id="s3-title">Safe bedside care: mobility, skin and procedures</title>
+  <desc id="s3-desc">A landscape CPCT/A reference for safe moves, positions, ADLs, aspiration precautions, pressure injury recognition, equipment and delegated procedures, and care near the end of life.</desc>
+  <style>
+    .tag{font-size:12.5px;letter-spacing:1.05px;font-weight:bold;fill:#216764}
+    .title{font-size:43px;font-weight:bold;letter-spacing:-.9px}
+    .col{font-size:21px;font-weight:bold;fill:#174e4c}
+    .h{font-size:17px;font-weight:bold;fill:#174e4c}
+    .b{font-weight:bold}
+    .small{font-size:13px}
+  </style>
+  <rect width="1123" height="794" fill="#fff" />
+  <text class="tag" x="34" y="42">NHA CPCT/A  /  PATIENT CARE AT THE BEDSIDE</text>
+  <text class="title" x="32" y="86">Safe bedside care</text>
+  <rect x="545" y="27" width="544" height="77" rx="8" fill="#e9f3f0" />
+  <text class="tag" x="559" y="45">COMFORT THROUGH END OF LIFE</text>
+  <text x="559" y="63" font-size="14">Palliative care may accompany treatment. Hospice still provides comfort care.
+    <tspan x="559" dy="16">After pronouncement, follow direction for identification, belongings and cultural care.</tspan>
+    <tspan x="559" dy="16">Confirm medical examiner, autopsy or donation rules before removing devices.</tspan>
+  </text>
+  <text x="34" y="113" font-size="15">Verify the care plan and your role. Preserve independence and privacy; report new symptoms and changes from baseline.</text>
+
+  <path d="M383 132V746M741 132V746" stroke="#b9ceca" />
+  <path d="M34 131H373M392 131H731M750 131H1089" stroke="#36817b" stroke-width="3" />
+  <text class="col" x="34" y="156">Move &amp; position</text>
+  <text class="col" x="392" y="156">Daily care &amp; skin</text>
+  <text class="col" x="750" y="156">Procedures &amp; devices</text>
+
+  <text x="34" y="180"><tspan class="b">Before moving:</tspan> verify load limits, help, footwear.
+    <tspan x="34" dy="17">Stage gear → lock bed/chair → clear footrests and</tspan>
+    <tspan x="34" dy="17">obstacles → track lines → move together → align,</tspan>
+    <tspan x="34" dy="17">check gear and place call light in reach. Pivot feet;</tspan>
+    <tspan x="34" dy="17">don't twist. Body mechanics don't replace equipment.</tspan>
+  </text>
+  <text class="h" x="34" y="268">Choose the move</text>
+  <text x="34" y="289"><tspan class="b">Stand-pivot:</tspan> only if approved, in planned direction
+    <tspan x="34" dy="17">(often to stronger side). Never pull the arms.</tspan>
+    <tspan x="34" dy="17"><tspan class="b">No safe stand?</tspan> Prescribed lift or lateral aid with</tspan>
+    <tspan x="34" dy="17">trained staff. Match sling or board and weight rating.</tspan>
+    <tspan x="34" dy="17"><tspan class="b">Buckles?</tspan> Guide down, protect head, call for help.</tspan>
+    <tspan x="34" dy="17"><tspan class="b">Transport:</tspan> handoff; secure lines, drains and O₂.</tspan>
+    <tspan x="34" dy="17">Use rails or belts as indicated; supervise as required.</tspan>
+  </text>
+  <text class="h" x="34" y="416">Positions / head of bed</text>
+  <text x="34" y="437">Supine: back if tolerated; lateral: supported side.<tspan x="34" dy="17">Left Sims: enema if allowed; prone: per plan.</tspan><tspan x="34" dy="17">Semi-Fowler 30–45°: e.g., aspiration precautions.</tspan><tspan x="34" dy="17">Fowler 45–60°; high 60–90°: eating or breathing.</tspan><tspan x="34" dy="17">Use the ordered angle; never force a position.</tspan></text>
+  <text class="h" x="34" y="532">Walking aids &amp; weight-bearing</text>
+  <text x="34" y="553"><tspan class="b">Cane:</tspan> strong side; cane → weak leg → strong leg.
+    <tspan x="34" dy="17">Stairs as taught: up strong, down aid and weak first.</tspan>
+    <tspan x="34" dy="17"><tspan class="b">Walker:</tspan> walker → weak → strong, per plan. Don't</tspan>
+    <tspan x="34" dy="17">pull up on it. <tspan class="b">Crutches:</tspan> load hands, not axillae.</tspan>
+    <tspan x="34" dy="17">Approved gait belt; avoid incisions/tubes as directed.</tspan>
+    <tspan x="34" dy="17"><tspan class="b">NWB:</tspan> no load. <tspan class="b">TTWB/TDWB:</tspan> touch for balance.</tspan>
+    <tspan x="34" dy="17"><tspan class="b">PWB:</tspan> prescribed load. <tspan class="b">WBAT:</tspan> tolerated within order.</tspan>
+    <tspan x="34" dy="17">Clarify limits; WBAT ≠ independent walking.</tspan>
+  </text>
+  <rect x="34" y="687" width="339" height="62" rx="6" fill="#e9f3f0" />
+  <text x="45" y="706" font-size="14"><tspan class="b">ROM:</tspan> active = patient moves; active-assist = patient
+    <tspan x="45" dy="16">starts, helper assists; passive = helper moves joint.</tspan>
+    <tspan x="45" dy="16">Support limb; stop at pain/resistance; obey orders.</tspan>
+  </text>
+
+  <text x="392" y="180"><tspan class="b">Round:</tspan> pain, position, potty, possessions. Introduce,
+    <tspan x="392" dy="17">Explain, ask; allow time/aids. Assist as needed.</tspan>
+    <tspan x="392" dy="17">Face the patient for hearing loss. For low vision,</tspan>
+    <tspan x="392" dy="17">orient and explain before touch. For aphasia, allow</tspan>
+    <tspan x="392" dy="17">time and use yes/no or pointing. Use calm short cues</tspan>
+    <tspan x="392" dy="17">for cognitive impairment; new confusion ≠ baseline.</tspan>
+  </text>
+  <text class="h" x="392" y="289">Hygiene &amp; swallowing</text>
+  <text x="392" y="310">Clean → dirty; dry folds, keep warm and private.
+    <tspan x="392" dy="17">Vulval care: front to back; return retracted foreskin.</tspan>
+    <tspan x="392" dy="17">Dress weak arm first, undress last. Check water</tspan>
+    <tspan x="392" dy="17">temperature; follow the exact CHG product protocol.</tspan>
+    <tspan x="392" dy="17">Roll soiled linen in; don't shake. Bed low and locked,</tspan>
+    <tspan x="392" dy="17">Call light in reach. Label dentures; never use tissue.</tspan>
+    <tspan x="392" dy="17">Verify food texture, liquids, posture and assistance.</tspan>
+    <tspan x="392" dy="17">Cough/wet voice/choking? Stop feeding; get help.</tspan>
+    <tspan x="392" dy="17">No water to clear it. Avoid fluid pooling in oral care.</tspan>
+    <tspan x="392" dy="17">Tube feeds: ordered elevation; report leak, kinks,</tspan>
+    <tspan x="392" dy="17">shift or vomiting. No air-bolus checks or rate changes.</tspan>
+  </text>
+  <text class="h" x="392" y="507">Pressure cues / clinical team stages</text>
+  <rect x="392" y="516" width="339" height="139" rx="6" fill="#f1f6f4" />
+  <text x="403" y="535" font-size="14"><tspan class="b">1</tspan>  Intact, localized nonblanchable change; compare
+    <tspan x="417" dy="17">color, warmth or firmness on darker skin.</tspan>
+    <tspan x="403" dy="17"><tspan class="b">2</tspan>  Exposed dermis or serum blister; no fat/eschar.</tspan>
+    <tspan x="403" dy="17"><tspan class="b">3</tspan>  Full thickness; fat may show, no deep structures.</tspan>
+    <tspan x="403" dy="17"><tspan class="b">4</tspan>  Deep structures exposed or directly palpable.</tspan>
+    <tspan x="403" dy="17"><tspan class="b">Unstageable:</tspan> slough/eschar obscures extent.</tspan>
+    <tspan x="403" dy="17">Deep tissue: deep red/maroon/purple; may blister.</tspan>
+  </text>
+  <text x="392" y="675">Off-load/report. Lift, do not drag (friction/shear).<tspan x="392" dy="17">Moisture: clean/dry; apply the assigned barrier.</tspan><tspan x="392" dy="17">Reposition per plan, even on specialty surfaces.</tspan><tspan x="392" dy="17">Report new pain, warmth, redness or purulence.</tspan><tspan x="392" dy="17">Heavy bleeding? Help now; do not lift dressings.</tspan></text>
+
+  <text x="750" y="180"><tspan class="b">O₂:</tspan> verify ordered setup and patent tubing. Reservoir
+    <tspan x="750" dy="17">on a nonrebreather stays inflated during inspiration.</tspan>
+    <tspan x="750" dy="17">Don't titrate outside scope. Alarms → patient first.</tspan>
+    <tspan x="750" dy="17">Incentive spirometry: upright; exhale away;</tspan>
+    <tspan x="750" dy="17">inhale slowly → brief hold → rest, as taught.</tspan>
+    <tspan x="750" dy="17">Cough/deep breathe; splint incision if directed.</tspan>
+    <tspan x="750" dy="17">Suction/nebulizer only as assigned; stop for distress.</tspan>
+  </text>
+  <text class="h" x="750" y="307">Elimination</text>
+  <text x="750" y="328"><tspan class="b">Foley:</tspan> hygiene, secure, bag below bladder/off floor;
+    <tspan x="750" dy="17">closed system. Empty without outlet touching cup.</tspan>
+    <tspan x="750" dy="17">Sample at port only as authorized. Insertion is sterile.</tspan>
+    <tspan x="750" dy="17">Removal: deflate balloon fully; never force. Report</tspan>
+    <tspan x="750" dy="17">pain, bleeding or failure to void as directed.</tspan>
+    <tspan x="750" dy="17"><tspan class="b">Stoma:</tspan> pink/red, moist. Empty pouch at ⅓–½ full.</tspan>
+    <tspan x="750" dy="17">Report dusky/black color, bleeding or output change.</tspan>
+    <tspan x="750" dy="17"><tspan class="b">Enema:</tspan> verify type/order. Stop for pain, resistance,</tspan>
+    <tspan x="750" dy="17">bleeding or faintness. Don't repeat independently.</tspan>
+    <tspan x="750" dy="17">Report blood, black stool or coffee-ground emesis.</tspan>
+  </text>
+  <text class="h" x="750" y="506">Ordered tasks / verify authorization</text>
+  <text x="750" y="527"><tspan class="b">Pre-op:</tspan> ID, prep, allergies and consent; report gaps.
+    <tspan x="750" dy="17">Team time-out; separate soiled and sterile work.</tspan>
+    <tspan x="750" dy="17"><tspan class="b">Peripheral IV only:</tspan> order/protocol and competency.</tspan>
+    <tspan x="750" dy="17">Stop infusion per policy, withdraw gently, apply</tspan>
+    <tspan x="750" dy="17">pressure, check intact tip, dress/chart. Stop/report</tspan>
+    <tspan x="750" dy="17">resistance; report bleeding or damage. New cool</tspan>
+    <tspan x="750" dy="17">swelling or warm/red site? Notify. Don't flush or</tspan>
+    <tspan x="750" dy="17">assume routine removal for suspected extravasation.</tspan>
+    <tspan x="750" dy="17"><tspan class="b">SCDs cycle;</tspan> stockings smooth, never rolled. Painful,</tspan>
+    <tspan x="750" dy="17">warm swollen calf? Hold compression and report.</tspan>
+    <tspan x="750" dy="17">Orthosis supports; prosthesis replaces. Check skin.</tspan>
+    <tspan x="750" dy="17">Heat/cold: check skin, sensation, time; use barrier.</tspan>
+    <tspan x="750" dy="17">Check fit; stop for pain, numbness or color change.</tspan>
+  </text>
+  <path d="M34 757H1089" stroke="#b9ceca" />
+  <text class="small" x="34" y="775">Certification does not authorize every task. Follow nursing direction, patient-specific orders, facility policy and demonstrated competency.</text>
+  <text class="tag" x="1089" y="775" text-anchor="end">03</text>
+</svg>

@@ -1,7 +1,7 @@
 ---
 title: NHA Certified Patient Care Technician/Assistant (CPCT/A) Practice Tests
 linkTitle: NHA CPCT/A
-description: Review NHA CPCT/A patient care, safety, infection control, specimens and EKG for the January 2027 exam update. Includes a full-article PDF; practice questions and compact reference sheets are in preparation.
+description: Review NHA CPCT/A patient care, safety, infection control, specimens and EKG for the January 2027 exam update. Includes a full-article PDF and six printable reference sheets; practice questions are in preparation.
 layout: single
 exam_id: nha-cpct-a
 app_family: scrubs
@@ -16,14 +16,14 @@ NHA's **Certified Patient Care Technician/Assistant (CPCT/A)** credential concer
 
 This section is being prepared around NHA's **2025 job-analysis test plan**, which applies to the updated exam beginning **January 13, 2027**. The [official update notice](https://info.nhanow.com/mediacenter/coming-soon-new-cpcta-certification-exam-study-materials) identifies that date. Use your appointment instructions and NHA's materials for the version you will take.
 
-The question bank is in preparation. The [Quick Review and Quick Reference](cheat-sheet/) contains the comprehensive article and its full-article PDF. A separate compact PDF of printable reference sheets is being prepared; no CPCT/A practice-question inventory is claimed yet.
+The question bank is in preparation. The [Quick Review and Quick Reference](cheat-sheet/) contains the comprehensive article and its full-article PDF. Six A4 reference sheets and their compact PDF provide a separate printable edition. No CPCT/A practice-question inventory is claimed yet.
 
 ## Choose a study task
 
 - [Exam blueprint](exam-blueprint/): understand the five domains and the difference between scored items and all administered items.
 - [Study plan](study-plan/): connect a missed decision to a focused correction and another check.
 - [Exam experience](exam-experience/): separate exam knowledge, appointment conditions and hands-on competency.
-- [Quick Review and Quick Reference](cheat-sheet/): review the tables and worked decisions, or download the full-article PDF. The separate compact reference sheets are in preparation.
+- [Quick Review and Quick Reference](cheat-sheet/): review the tables and worked decisions, or download the full-article PDF. Open the individual reference sheets or the compact PDF for printing.
 - [Sample Questions](free-practice-exam/): the future sample will come from reviewed, released questions, with worked explanations.
 
 ## Use official sources for official decisions

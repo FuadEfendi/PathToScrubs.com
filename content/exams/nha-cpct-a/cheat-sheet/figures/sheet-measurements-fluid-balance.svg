@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="s2-title s2-desc" font-family="Arial, Helvetica, sans-serif" font-size="14.5" fill="#1c2b40">
+  <title id="s2-title">Patient care measurements and fluid balance</title>
+  <desc id="s2-desc">Contextual adult reference values and measurement tips, a blood pressure setup guide, fluid balance and weight calculations, and a reporting example for the NHA CPCT/A exam.</desc>
+  <style>
+    .tag{font-size:12.5px;font-weight:bold;letter-spacing:1.1px;fill:#3c4d78}
+    .title{font-size:41px;font-weight:bold;letter-spacing:-.8px}
+    .h{font-size:21px;font-weight:bold;fill:#293b62}
+    .b{font-weight:bold}
+    .muted{fill:#384962}
+    .small{font-size:13px}
+  </style>
+  <rect width="794" height="1123" fill="#fff" />
+  <rect x="34" y="29" width="10" height="63" fill="#495d8b" />
+  <text class="tag" x="56" y="46">NHA CPCT/A  /  PATIENT CARE MEASUREMENTS</text>
+  <text class="title" x="54" y="88">Measure, compare, report</text>
+  <text x="34" y="116"><tspan class="b">Adult resting references, not universal alarm limits.</tspan> Use baseline, diagnosis, orders and reporting parameters.</text>
+  <text x="34" y="136">For children, use age-appropriate ranges, cuff, site and pain tool. Escalate new symptoms even with a normal value.</text>
+
+  <rect x="34" y="155" width="726" height="395" rx="5" fill="#fff" stroke="#bcc6d7" />
+  <path d="M39 155H755Q760 155 760 160V184H34V160Q34 155 39 155Z" fill="#dfe6f3" />
+  <path d="M34 184H760V228H34ZM34 269H760V310H34ZM34 351H760V405H34ZM34 456H760V497H34Z" fill="#f2f5fa" />
+  <path d="M165 155V550M400 155V550M34 184H760M34 228H760M34 269H760M34 310H760M34 351H760M34 405H760M34 456H760M34 497H760" stroke="#cbd3e1" fill="none" />
+  <g font-size="14.2">
+    <text class="tag" x="46" y="174">MEASURE</text>
+    <text class="tag" x="177" y="174">COMMON REFERENCE / CUE</text>
+    <text class="tag" x="412" y="174">TECHNIQUE &amp; CONTEXT</text>
+    <text class="b" x="46" y="201">Temperature</text>
+    <text x="177" y="201">~36.5–37.5 °C (97.7–99.5 °F)<tspan x="177" dy="17">Fever cue: 38 °C (100.4 °F)</tspan></text>
+    <text x="412" y="201">Record route and time; recent oral intake can shift<tspan x="412" dy="17">results. No fixed correction between routes.</tspan></text>
+
+    <text class="b" x="46" y="245">Pulse</text>
+    <text class="b" x="177" y="245">60–100/min</text>
+    <text x="412" y="245">Regular: 30 sec × 2 if allowed; full minute if irregular.<tspan x="412" dy="17">Record rate, rhythm, site, quality; apical if ordered.</tspan></text>
+
+    <text class="b" x="46" y="286">Respirations</text>
+    <text class="b" x="177" y="286">12–20/min</text>
+    <text x="412" y="286">Inhale + exhale = one breath. Count unobtrusively;<tspan x="412" dy="17">full minute if irregular. Note depth, effort, pattern.</tspan></text>
+
+    <text class="b" x="46" y="327">Blood pressure</text>
+    <text x="177" y="327">Normal: &lt;120 and &lt;80 mmHg<tspan x="177" dy="17">SBP &lt;90: common low alert cue</tspan></text>
+    <text x="412" y="327">Use bare, supported arm at heart level; check cuff.<tspan x="412" dy="17">Record arm and position when relevant.</tspan></text>
+
+    <text class="b" x="46" y="368">SpO₂</text>
+    <text x="177" y="368">Often <tspan class="b">95–100%</tspan> in healthy adults<tspan x="177" dy="17">near sea level; targets can vary.</tspan></text>
+    <text x="412" y="368">Check signal, motion and perfusion. Cold, nail<tspan x="412" dy="15">products and skin pigmentation bias can affect</tspan><tspan x="412" dy="15">readings. Record symptoms and O₂ device/setting.</tspan></text>
+
+    <text class="b" x="46" y="421">Glucose</text>
+    <text x="177" y="421"><tspan class="b">&lt;70 mg/dL:</tspan> common low alert<tspan x="177" dy="15">Fasting plasma: 70–99 mg/dL</tspan><tspan x="177" dy="15">(nonpregnant adults)</tspan></text>
+    <text x="412" y="421">Bedside meter ≠ diagnostic fasting plasma. Report<tspan x="412" dy="15">critical/symptomatic readings promptly. Oral carbs</tspan><tspan x="412" dy="15">only if authorized and safe to swallow.</tspan></text>
+
+    <text class="b" x="46" y="473">Urine output</text>
+    <text x="177" y="473"><tspan class="b">~0.5 mL/kg/hr</tspan> is a common cue.<tspan x="177" dy="17">30 mL/hr is only a rough shortcut.</tspan></text>
+    <text x="412" y="473">Report falling/low output in context. Check tubing;<tspan x="412" dy="17">preserve closed system. Missing entry ≠ known zero.</tspan></text>
+
+    <text class="b" x="46" y="514">Pain</text>
+    <text x="177" y="514"><tspan class="b">0–10</tspan> if appropriate: 0 no pain;<tspan x="177" dy="17">10 worst as defined by the tool.</tspan></text>
+    <text x="412" y="514">Self-report first: location, intensity, function.<tspan x="412" dy="15">Patient picks faces; observe if no self-report.</tspan><tspan x="412" dy="15">Reassess at directed time; record and report effect.</tspan></text>
+  </g>
+
+  <text class="h" x="34" y="579">Blood pressure: choose the setup before interpreting</text>
+  <rect x="34" y="591" width="726" height="133" rx="6" fill="#f2f5fa" />
+  <path d="M397 601V714" stroke="#b9c6da" />
+  <text x="47" y="610" font-size="14.2"><tspan class="b">Routine:</tspan> rest ~5 min if feasible. Back/arm supported,
+    <tspan x="47" dy="17">feet flat, legs uncrossed and quiet. Size cuff by arm.</tspan>
+    <tspan x="47" dy="17"><tspan class="b">Small cuff → high;</tspan> large → low. Use bare skin.</tspan>
+    <tspan x="47" dy="17"><tspan class="b">Arm above heart → low;</tspan> below heart → high.</tspan>
+    <tspan x="47" dy="17">Check dialysis access, infusion, injury or other</tspan>
+    <tspan x="47" dy="17">restrictions. Clarify an approved alternate site.</tspan>
+    <tspan x="47" dy="17">If stable, correct setup and repeat as indicated.</tspan>
+  </text>
+  <text x="410" y="610" font-size="14.2"><tspan class="b">Manual:</tspan> inflate 20–30 mmHg above palpated
+    <tspan x="410" dy="17">estimate; deflate ~2–3 mmHg/sec. First sounds</tspan>
+    <tspan x="410" dy="17">= systolic; disappearance usually = diastolic.</tspan>
+    <tspan x="410" dy="17"><tspan class="b">Orthostatic, if ordered/safe:</tspan> supine 5 min; then</tspan>
+    <tspan x="410" dy="17">stand with help. BP + pulse at 1 and 3 min. Drop</tspan>
+    <tspan x="410" dy="17">≥20 systolic or ≥10 diastolic mmHg in 3 min is a cue.</tspan>
+    <tspan x="410" dy="17">Dizzy? Assist to safety; report even without the drop.</tspan>
+  </text>
+
+  <text class="h" x="34" y="753">Intake, output and weight</text>
+  <rect x="34" y="765" width="726" height="103" rx="6" fill="#e9edf7" />
+  <path d="M433 775V858" stroke="#b9c6da" />
+  <g font-size="14.7">
+    <text class="b" x="47" y="786">Net balance = measurable intake − measurable output</text>
+    <text class="b" x="47" y="808">Urine (mL/kg/hr) = urine mL ÷ (kg × hours)</text>
+    <text class="b" x="47" y="830">Patient weight = combined weight − actual chair/gear</text>
+    <text x="47" y="852">°F = (°C × 9/5) + 32    •    °C = (°F − 32) × 5/9</text>
+    <text x="447" y="786">700 mL in − 580 mL out = <tspan class="b">+120 mL</tspan></text>
+    <text x="447" y="808">90 ÷ (70 × 3) ≈ <tspan class="b">0.43 mL/kg/hr</tspan></text>
+    <text x="447" y="830">(88.4 − 17.6) kg = <tspan class="b">70.8 kg</tspan></text>
+    <text x="447" y="852">1 kg ≈ 2.2 lb    •    1 fl oz ≈ 30 mL</text>
+  </g>
+  <text x="34" y="891" font-size="14.2"><tspan class="b">Use common units and the same interval.</tspan> 1 L = 1,000 mL. Half of an 8-fl-oz drink ≈120 mL. Chart meal % separately.
+    <tspan x="34" dy="18">Count foods liquid at room temperature and ice per policy (often ½ ice volume). Don't double-count feed or flushes.</tspan>
+    <tspan x="34" dy="18">Read at eye level on a level surface. Record unmeasured counts. Pad urine: wet − dry mass; 1 g ≈1 mL.</tspan>
+    <tspan x="34" dy="18">Tare the actual chair/gear or bed setup. Use a safe scale, similar timing and comparable clothing/linens for trends.</tspan>
+    <tspan x="34" dy="18">About 1 kg of acute weight change may represent 1 L of water; it isn't a measured intake or output entry.</tspan>
+  </text>
+
+  <rect x="34" y="980" width="726" height="92" rx="6" fill="#f6f1e7" />
+  <text class="h" x="47" y="1003" font-size="19">Report the patient, not just the number</text>
+  <text x="47" y="1024" font-size="14.1">Value/units, time, baseline or trend, symptoms and action: “RR 30 and labored now; was 16 and unlabored.”
+    <tspan x="47" dy="17">A normal SpO₂ doesn't exclude compromise. Don't delay urgent help for a repeat or confirmation.</tspan>
+    <tspan x="47" dy="17">Describe, don't diagnose: site/side, warmth, extent, drainage or clots. Report new painful unilateral swelling.</tspan>
+  </text>
+  <text class="small muted" x="34" y="1095">NHA 2025 job-analysis plan  •  Record actual measurements and context under nursing direction.</text>
+  <text class="tag" x="760" y="1095" text-anchor="end">02</text>
+</svg>

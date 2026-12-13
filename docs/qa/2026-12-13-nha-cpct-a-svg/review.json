@@ -1,0 +1,52 @@
+{
+  "recordedAtUtc": "2026-12-13T23:34:00.228646+00:00",
+  "application": "Scrubs",
+  "examId": "nha-cpct-a",
+  "ownerId": "542cbc02-d728-4717-867d-76518cc69b34",
+  "status": "LOCAL_DRAFT_RESOURCES_ACCEPTED",
+  "sheetsAccepted": 6,
+  "compact": {
+    "sha256": "ce5ceb2ef0047485c577a5511a255012629fad991119b619fd8cade2ce8ce6f8",
+    "pages": 6,
+    "bytes": 2507121
+  },
+  "full": {
+    "sha256": "37731730f934a1dd60c2dcc27ecb4033ffb33e811c5a5f288e5442ad1fa9a76f",
+    "pages": 42,
+    "bytes": 1097980
+  },
+  "articleSha256": "b9228a2ff75761e94204ea003f79fee25db61b092af1abeb559950b59d622da8",
+  "originalAcceptedArticleSha256": "5900f1073c51e760b6c8fcfc1939ddeb7e841f8dc29a11844fb24da813016ad0",
+  "files": {
+    "figures/sheet-exam-first-actions-bls.svg": "fabfbcfdb087edccf925816b7060762e7b79c530b0baf6ff5e71ab9aa0e43c65",
+    "figures/sheet-measurements-fluid-balance.svg": "9b5fec7ac5619409be7fbba0d6708d608d7f11575e0caee92451fe2867f31952",
+    "figures/sheet-safe-bedside-care.svg": "02d4622f784cd311b1406cc3b3a0fcef170350176b42aa8d7d1a221d4d97d19d",
+    "figures/sheet-verification-infection-control.svg": "df876a772fffe04cd27dd3b4b6bd88bc976ca4519095df2395f479d0a70964f6",
+    "figures/sheet-specimens-and-test-quality.svg": "6f28f15d3245ca7e935186a0655aa352b476f778144b2e724a877df3fc3ac419",
+    "figures/sheet-ekg-placement-rate-rhythm.svg": "cb04ffe75a4d3fbf0f9bd1381bbd3dacf58db937ecf0fecec53ee2de706cdfee",
+    "nha-cpct-a-cheat-sheet.pdf": "ce5ceb2ef0047485c577a5511a255012629fad991119b619fd8cade2ce8ce6f8"
+  },
+  "tests": {
+    "passed": 8,
+    "failed": 0
+  },
+  "hugoBuildPassed": true,
+  "websiteQa": "1280, 390 and 320 CSS-pixel widths in Light/Dark; 390 at 200% root font; 61 math expressions, 3 expandable examples, 4 existing inline figures; no horizontal overflow or JS errors; all eight new download assets HTTP 200 with correct MIME and exact source hashes.",
+  "connectedChrome": "Article link section plus native 6-page/42-page PDF viewers and rendered first pages verified; owned tab closed.",
+  "printQa": "All six compact pages color/grayscale; changed full pages 1–9 reviewed and 33 exact prior pixel matches reused.",
+  "detailedEvidenceRepository": "/Users/fe/Projects/flutter/tokenizer-db",
+  "svgAcceptance": "mastery-scrubs/nha/nha-cpct-a/qa/growth-svg-delivery-20261213/svg-acceptance.json",
+  "articleAcceptance": "mastery-scrubs/nha/nha-cpct-a/qa/growth-svg-delivery-20261213/article-acceptance.json",
+  "draft": true,
+  "deployed": false,
+  "qbankPublished": false,
+  "appBuilt": false,
+  "firebaseChanged": false,
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  },
+  "nextAction": "Keep six draft pages and reviewed PDFs for the same CPCT/A question-phase and paired-release handoff."
+}

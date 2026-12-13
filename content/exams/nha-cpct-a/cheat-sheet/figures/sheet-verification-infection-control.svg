@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="s4-title s4-desc" font-family="Arial, Helvetica, sans-serif" font-size="14.15" fill="#203142">
+  <title id="s4-title">Compliance, safety and infection control</title>
+  <desc id="s4-desc">A CPCT/A decision reference for identification, consent, SBAR, privacy, restraints and workplace safety, alongside Standard and transmission-based precautions, PPE, sterile setup, disinfection, sharps and exposure care.</desc>
+  <style>
+    .tag{font-size:12.5px;letter-spacing:.9px;font-weight:bold;fill:#3a5572}
+    .title{font-size:41px;font-weight:bold;letter-spacing:-.8px}
+    .h{font-size:20px;font-weight:bold;fill:#233f59}
+    .b{font-weight:bold}
+    .small{font-size:13px}
+  </style>
+  <defs>
+    <pattern id="s4-hatch" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M-1 1L1-1M0 7L7 0M6 8L8 6" fill="none" stroke="#ad6b58" stroke-width="1" />
+    </pattern>
+  </defs>
+  <rect width="1123" height="794" fill="#fff" />
+  <text class="tag" x="34" y="43">NHA CPCT/A  /  COMPLIANCE, SAFETY &amp; INFECTION CONTROL</text>
+  <text class="title" x="32" y="88">Verify. Protect. Escalate.</text>
+  <text x="34" y="112" font-size="15">Standard Precautions apply to every patient. Stop for an unresolved mismatch, refusal, unsafe setup or work beyond your scope.</text>
+  <text class="tag" x="1089" y="43" text-anchor="end">19 COMPLIANCE + 16 INFECTION / SCORED ITEMS</text>
+  <path d="M34 124H1089M481 137V756" fill="none" stroke="#b4c3ce" />
+
+  <text class="h" x="34" y="149">Permission &amp; accountability</text>
+  <text x="34" y="170"><tspan class="b">Delegation:</tspan> right task, circumstance, person, direction/
+    <tspan x="34" dy="17">communication and supervision/evaluation. Verify your</tspan>
+    <tspan x="34" dy="17">authority and competency; clarify limits and when to report.</tspan>
+    <tspan x="34" dy="19"><tspan class="b">Two approved IDs:</tspan> ask for name + DOB, match band and order.</tspan>
+    <tspan x="34" dy="17">Room ≠ ID. If unable to respond, use the approved ID process.</tspan>
+    <tspan x="34" dy="17">Explain the task. Verify permission, order and restrictions.</tspan>
+    <tspan x="34" dy="19"><tspan class="b">Consent:</tspan> express = spoken/written; deliberate action may</tspan>
+    <tspan x="34" dy="17">imply consent. Silence is not consent. The clinician explains</tspan>
+    <tspan x="34" dy="17">risks, benefits and options. Missing consent or refusal?</tspan>
+    <tspan x="34" dy="17">Stop, ask respectfully, notify the nurse and chart objectively.</tspan>
+    <tspan x="34" dy="19"><tspan class="b">Rights:</tspan> choice, dignity, privacy, fair care and access per policy.</tspan>
+    <tspan x="34" dy="17">Use a qualified interpreter; speak directly to the patient.</tspan>
+    <tspan x="34" dy="17"><tspan class="b">Ethics:</tspan> autonomy (choice), beneficence (benefit),</tspan>
+    <tspan x="34" dy="17">nonmaleficence (avoid harm), justice (fairness).</tspan>
+  </text>
+
+  <text class="h" x="34" y="417">Chart, report and escalate</text>
+  <text x="34" y="439"><tspan class="b">SBAR:</tspan> situation → background → assessment/observations →
+    <tspan x="34" dy="17">recommendation/request. Give value/units, time, trend, symptoms</tspan>
+    <tspan x="34" dy="17">and action. Read back as required. Risk persists? Chain of</tspan>
+    <tspan x="34" dy="17">command: RN → charge → supervisor; emergencies go direct.</tspan>
+    <tspan x="34" dy="17"><tspan class="b">PHI:</tspan> job-based access, approved channels. Provider treatment</tspan>
+    <tspan x="34" dy="17">disclosures/requests generally excepted from HIPAA minimum</tspan>
+    <tspan x="34" dy="17">necessary, not secure handling. No hallway updates or shared</tspan>
+    <tspan x="34" dy="17">logins. Correct errors via the EHR amendment process.</tspan>
+    <tspan x="34" dy="17"><tspan class="b">Safety event:</tspan> protect first; chart facts and file separate report.</tspan>
+    <tspan x="34" dy="17"><tspan class="b">Abuse:</tspan> ensure safety; exact words/facts; report per law/policy.</tspan>
+    <tspan x="34" dy="17"><tspan class="b">Self-harm, withdrawal or aggression:</tspan> get help; maintain ordered</tspan>
+    <tspan x="34" dy="17">observation; obtain qualified relief. Never promise secrecy.</tspan>
+    <tspan x="34" dy="17"><tspan class="b">Restraints:</tspan> alternatives first; authorize, monitor skin, breathing</tspan>
+    <tspan x="34" dy="17">and care/release; chart. Never tie to a movable rail.</tspan>
+  </text>
+
+  <rect x="34" y="674" width="434" height="82" rx="6" fill="#f2f5f8" />
+  <text x="45" y="691" font-size="13.5"><tspan class="b">RACE:</tspan> Rescue/Remove, Alarm, Confine, Extinguish/Evacuate.
+    <tspan x="45" dy="15"><tspan class="b">PASS:</tspan> Pull, Aim at base, Squeeze, Sweep (trained, safe exit).</tspan>
+    <tspan x="45" dy="15">Damaged gear → stop/flag. SDS → PPE, handling and spill plan.</tspan>
+    <tspan x="45" dy="15">OSHA enforces; NIOSH studies; CDC guides; TJC accredits.</tspan>
+    <tspan x="45" dy="15">CLSI: lab standards. CLIA: federal testing. HCAHPS: experience.</tspan>
+  </text>
+
+  <text class="h" x="500" y="149">Choose precautions by route</text>
+  <rect x="500" y="160" width="589" height="178" rx="6" fill="#f0f5f7" />
+  <path d="M599 160V338M500 202H1089M500 245H1089M500 288H1089" fill="none" stroke="#c4d2db" />
+  <g font-size="14">
+    <text class="b" x="511" y="179">Standard</text>
+    <text x="610" y="178">Every patient: clean hands. Gloves for likely fluid or mucosa contact;<tspan x="610" dy="16">protect face/eyes for splash. Handle sharps, linen and gear safely.</tspan></text>
+    <text class="b" x="511" y="220">Contact</text>
+    <text x="610" y="220">Gown + gloves as directed on entry; dedicate/disinfect equipment.<tspan x="610" dy="16">Examples: C. difficile or scabies per protocol.</tspan></text>
+    <text class="b" x="511" y="263">Droplet</text>
+    <text x="610" y="263">Procedure mask on entry; add PPE for anticipated exposure.<tspan x="610" dy="16">Examples: influenza, pertussis or meningococcal disease.</tspan></text>
+    <text class="b" x="511" y="307">Airborne</text>
+    <text x="610" y="306">Negative-pressure room, door closed, fit-tested N95 or higher.<tspan x="610" dy="16">Examples: infectious pulmonary TB, measles. Varicella: add contact.</tspan></text>
+  </g>
+  <text x="500" y="356" font-size="13.7">Use Standard too. Limit transport; notify receiver, contain drainage and use source control.<tspan x="500" dy="17">Isolation: infected/suspected. Quarantine: exposed. End precautions by protocol.</tspan></text>
+
+  <text class="h" x="500" y="397">Hands &amp; PPE</text>
+  <text x="500" y="417" font-size="13.9">Clean before contact/asepsis; after fluid risk, patient, surroundings and gloves.<tspan x="500" dy="16">Change gloves between patients and dirty → clean. Wash visible soil (~20 sec).</tspan><tspan x="500" dy="16">Alcohol does not kill C. difficile spores; routine hand rub is preferred if unsoiled.</tspan><tspan x="500" dy="16">Let hand rub dry. Use soap/water for outbreaks/as directed. Keep gown/gloves.</tspan></text>
+  <rect x="500" y="475" width="589" height="54" rx="5" fill="#e8eff5" />
+  <text x="511" y="490" font-size="13.7"><tspan class="b">DON:</tspan> clean hands → gown → mask/respirator → eye protection → gloves. Seal-check respirator.
+    <tspan x="511" dy="16"><tspan class="b">DOFF (example):</tspan> gloves → eye protection → gown → mask/respirator → hand hygiene.</tspan>
+    <tspan x="511" dy="16">Follow local sequence/location; airborne respirator off after exit and door closure per protocol.</tspan>
+  </text>
+
+  <text class="h" x="500" y="554">Sterile setup</text>
+  <text class="h" x="805" y="554">Gear &amp; waste</text>
+  <rect x="501" y="566" width="285" height="57" rx="2" fill="#f8eae5" stroke="#a7705f" />
+  <rect x="501" y="566" width="285" height="57" rx="2" fill="url(#s4-hatch)" />
+  <rect x="522" y="579" width="243" height="31" fill="#e8f2f2" stroke="#4c777d" />
+  <text x="643.5" y="599" text-anchor="middle" font-size="14" font-weight="bold">STERILE TOUCHES STERILE</text>
+  <path d="M510 617V635H523" stroke="#8d5142" fill="none" />
+  <text x="529" y="640" font-size="13.7" font-weight="bold">Hatched edge: outer 1 in is unsterile</text>
+  <text x="500" y="663" font-size="13.9">Check pack: intact, dry, date and indicators.
+    <tspan x="500" dy="16">Open far flap → sides → near. Above waist,</tspan>
+    <tspan x="500" dy="16">in sight; don't reach over. Touch, strike-through</tspan>
+    <tspan x="500" dy="16">or loss of observation? Stop and replace/reset.</tspan>
+  </text>
+  <text x="805" y="574" font-size="13.9">Clean soil first. Intact-skin gear: disinfect
+    <tspan x="805" dy="16">and keep wet for labeled contact time.</tspan>
+    <tspan x="805" dy="16">Mucosa: usually high-level disinfection.</tspan>
+    <tspan x="805" dy="16">Sterile tissue: sterilize, including spores.</tspan>
+    <tspan x="805" dy="16">Contain soiled gear for approved processing.</tspan>
+    <tspan x="805" dy="16">Sharp: safety device → sharps bin now.</tspan>
+    <tspan x="805" dy="16">No routine recap, bending or red bag.</tspan>
+    <tspan x="805" dy="16">Saturated waste → regulated container.</tspan>
+    <tspan x="805" dy="16">Soiled linen → bag at use; don't shake.</tspan>
+  </text>
+  <rect x="500" y="723" width="589" height="36" rx="5" fill="#faeee8" />
+  <text x="511" y="738" font-size="13.8"><tspan class="b">EXPOSURE:</tspan> Wash skin or flush eyes/mucosa now. Report immediately for occupational-health
+    <tspan x="511" dy="15">evaluation. Don't squeeze a puncture, use caustics or wait for the end of the shift.</tspan>
+  </text>
+  <text class="small" x="34" y="775">Use the facility emergency plan, CDC infection-prevention guidance and the required reporting pathways.</text>
+  <text class="tag" x="1089" y="775" text-anchor="end">04</text>
+</svg>

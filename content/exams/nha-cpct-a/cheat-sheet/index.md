@@ -1,7 +1,7 @@
 ---
 title: NHA CPCT/A Quick Review and Quick Reference
 linkTitle: Quick Review
-description: Review NHA CPCT/A patient care, safety, infection control, specimen collection and EKG decisions for the January 2027 exam update, with worked examples and a full-article PDF.
+description: Review NHA CPCT/A patient care, safety, infection control, specimens and EKG for the January 2027 exam update, with worked examples, six reference sheets and two printable PDFs.
 layout: single
 exam_id: nha-cpct-a
 app_family: scrubs
@@ -13,9 +13,7 @@ math: true
 lastmod: 2026-12-13
 ---
 
-[Download the full Cheat Sheet PDF](nha-cpct-a-cheat-sheet-full.pdf) (42 pages, 1.09 MB)
-
-The separate compact PDF of printable reference sheets is in preparation.
+[Download the compact Printable reference sheets PDF](nha-cpct-a-cheat-sheet.pdf) (6 A4 pages, 2.51 MB) · [Download the full Cheat Sheet PDF](nha-cpct-a-cheat-sheet-full.pdf) (42 pages, 1.10 MB)
 
 Use this sheet to review the decisions tested on the NHA CPCT/A exam, then use the reference tables to drill the procedures, values, and distinctions you need to recall under time pressure.
 
@@ -24,6 +22,17 @@ Use the [exam blueprint](../exam-blueprint/) to check the official scope and the
 **Which version this covers:** NHA’s published **2025 job-analysis test plan** applies to updated CPCT/A exams beginning **January 13, 2027**. NHA lists **October 7, 2026** for updated study materials; that is not the exam transition date. If you test before January 13, confirm which plan applies to your appointment.
 
 **Scope throughout:** The exam tests U.S. patient-care technician/assistant knowledge **under nursing direction**. Certification, eligibility, employer authorization, and supervised hands-on competency are separate. A task listed in the test plan—such as peripheral IV removal, sterile catheter work, or point-of-care testing—is not automatically within your scope at every facility.
+
+## Printable reference sheets
+
+Use the compact PDF for printing, or open an individual A4 SVG at full size to zoom or print it. The six sheets use portrait or landscape orientation to suit their content.
+
+- [CPCT/A exam map, first actions and BLS (SVG)](figures/sheet-exam-first-actions-bls.svg)
+- [Patient care measurements and fluid balance (SVG)](figures/sheet-measurements-fluid-balance.svg)
+- [Safe bedside care: mobility, skin and procedures (SVG)](figures/sheet-safe-bedside-care.svg)
+- [Compliance, safety and infection control (SVG)](figures/sheet-verification-infection-control.svg)
+- [Specimen collection and test quality (SVG)](figures/sheet-specimens-and-test-quality.svg)
+- [EKG placement, timing and rhythm cues (SVG)](figures/sheet-ekg-placement-rate-rhythm.svg)
 
 ## Quick Review
 
