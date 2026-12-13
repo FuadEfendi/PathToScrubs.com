@@ -11,7 +11,7 @@ date: 2026-12-12
 draft: false
 ---
 
-> This guide maps official CCMA exam content. Path to Scrubs CCMA practice questions are not available yet.
+> This guide maps official CCMA exam content. The [released practice bank](../) contains 300 original single-answer questions. Its practice inventory is separate from the official scored-domain counts below.
 
 ## Read the current outline at two levels
 

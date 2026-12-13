@@ -1,4 +1,4 @@
 ---
 title: Path to Scrubs
-description: Explore four 300-question entrance exam banks for ATI TEAS 7, HESI A2, NLN NEX and Kaplan KNAT, plus NHA CCMA study guides and printable references.
+description: Prepare with four 300-question nursing entrance banks for ATI TEAS 7, HESI A2, NLN NEX and Kaplan KNAT, plus 300-question NHA CCMA medical assisting practice, study guides and printable references.
 ---

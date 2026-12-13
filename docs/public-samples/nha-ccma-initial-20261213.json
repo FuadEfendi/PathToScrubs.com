@@ -1,0 +1,127 @@
+{
+  "sampleStandard": "2026-11-21",
+  "application": "Scrubs",
+  "examId": "nha-ccma",
+  "format": "questions",
+  "selectionMode": "initial",
+  "seed": "scrubs:nha-ccma:phase1:2026-12-13",
+  "pagePath": "content/exams/nha-ccma/free-practice-exam",
+  "sourcePath": "../tokenizer-db/mastery-scrubs/nha/nha-ccma/questions/nha_nha-ccma_questions.json",
+  "sourceSha256": "ace79b7188cc0025006cba3aee9f9bb37fbeddb9c56233ac81a3d5a00527c086",
+  "qaEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-ccma/qa/growth-phase1-delivery-20261213/primary-review-ledger.json",
+  "acceptanceEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-ccma/qa/growth-phase1-delivery-20261213/question-acceptance.json",
+  "publicationEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-ccma/qa/growth-phase1-delivery-20261213/release/publication-readback.json",
+  "curationEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-ccma/qa/growth-phase1-delivery-20261213/release/primary-sample-curation.json",
+  "questions": [
+    {
+      "number": 1,
+      "questionId": "nha_nha-ccma_t1_s3_lo4_APPLY-MCQ-P",
+      "sourceHash": "2c82441d2b0ff6d6f2bbc09df488d7b410cef3b94e72d884a0f9a8382d0b8d7b",
+      "topicId": "t1",
+      "sectionId": "s3",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Foundational Knowledge and Basic Science",
+      "interaction": "single-select",
+      "reason": "Dose unit conversion and a measurable syringe mark, with dimensional reasoning."
+    },
+    {
+      "number": 2,
+      "questionId": "nha_nha-ccma_t2_s1_lo7_APPLY-MCQ-P",
+      "sourceHash": "58628350605a5b7c67e690d8b67be2278a09c105636168de71cd913774dedadb",
+      "topicId": "t2",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Anatomy and Physiology",
+      "interaction": "single-select",
+      "reason": "Pulmonary circulation and oxygen carriage rather than memorizing an isolated structure."
+    },
+    {
+      "number": 3,
+      "questionId": "nha_nha-ccma_t3_s2_lo3_APPLY-MCQ-P",
+      "sourceHash": "ca30049679fb3b023c035b5a9fe51650cdb32631006c86e792648a23e413db2e",
+      "topicId": "t3",
+      "sectionId": "s2",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Clinical Patient Care",
+      "interaction": "single-select",
+      "reason": "First and disappearing Korotkoff sounds in a realistic blood-pressure record."
+    },
+    {
+      "number": 4,
+      "questionId": "nha_nha-ccma_t3_s12_lo2_APPLY-MCQ-P",
+      "sourceHash": "d737a9fbf5847193376ebe8ccdd7bd89256059262ce3fe8113842f0826c100cf",
+      "topicId": "t3",
+      "sectionId": "s12",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Clinical Patient Care",
+      "interaction": "single-select",
+      "reason": "Portal-of-exit source control distinguished from other chain-of-infection actions."
+    },
+    {
+      "number": 5,
+      "questionId": "nha_nha-ccma_t3_s21_lo5_APPLY-MCQ-P",
+      "sourceHash": "7f1aaf05bf942a7a61fdbcf10dbf4dbcbc2ca833b3fd1d4d8ae58919847eecde",
+      "topicId": "t3",
+      "sectionId": "s21",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Clinical Patient Care",
+      "interaction": "single-select",
+      "reason": "Full tube inversion distinguished from half-turn counts and shaking."
+    },
+    {
+      "number": 6,
+      "questionId": "nha_nha-ccma_t3_s25_lo1_APPLY-MCQ-P",
+      "sourceHash": "1ae17b3a8f14cfeefe2bf8878d1edf41ec8b888ee19c32f7a5c0326d4ca506c0",
+      "topicId": "t3",
+      "sectionId": "s25",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Clinical Patient Care",
+      "interaction": "single-select",
+      "reason": "Rate from mean complete R-R intervals on genuine calibrated ECG data; regularity separately considered."
+    },
+    {
+      "number": 7,
+      "questionId": "nha_nha-ccma_t4_s2_lo3_APPLY-MCQ-P",
+      "sourceHash": "d9fd9ccad6687044b62651e720a164445c4afc53c6c00401bd772a6b1b982508",
+      "topicId": "t4",
+      "sectionId": "s2",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Patient Care Coordination and Education",
+      "interaction": "single-select",
+      "reason": "Accessible referral choice satisfies mobility, qualified-language support, duration and transport constraints."
+    },
+    {
+      "number": 8,
+      "questionId": "nha_nha-ccma_t5_s2_lo2_APPLY-MCQ-P",
+      "sourceHash": "a4d9d7f18bd6125947ae0b3c8da6c3829b5862616bbbcba468b69faf50ddd075",
+      "topicId": "t5",
+      "sectionId": "s2",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Administrative Assisting",
+      "interaction": "single-select",
+      "reason": "Copayment, remaining deductible and coinsurance applied separately with transparent arithmetic."
+    },
+    {
+      "number": 9,
+      "questionId": "nha_nha-ccma_t6_s1_lo4_APPLY-MCQ-P",
+      "sourceHash": "a4ba0ecf0a1346a86739070e73df1a6e8ae703c21ef341469034ba70c96da046",
+      "topicId": "t6",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Communication and Customer Service",
+      "interaction": "single-select",
+      "reason": "Qualified interpretation preserves direct clinician-patient communication and requested family support."
+    },
+    {
+      "number": 10,
+      "questionId": "nha_nha-ccma_t7_s2_lo2_APPLY-MCQ-P",
+      "sourceHash": "392d3d5d7b610dd7a2df550bebeb57f4e0ce746462f249a46a5ba61cd3a9c85e",
+      "topicId": "t7",
+      "sectionId": "s2",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Medical Law and Ethics",
+      "interaction": "single-select",
+      "reason": "Treatment-versus-payment minimum-necessary distinction retains independent requester verification."
+    }
+  ]
+}

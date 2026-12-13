@@ -11,7 +11,7 @@ date: 2026-12-12
 draft: false
 ---
 
-> The examples below are original study demonstrations, not official NHA questions or a bank-derived public sample. CCMA practice questions are not available here yet.
+> The examples below are original study demonstrations, separate from official NHA questions and the [ten-question bank-derived sample](../free-practice-exam/). Use the [300-question CCMA practice bank](../) to check your correction on fresh work.
 
 ## Begin with a task you can explain
 

@@ -53,11 +53,11 @@
   category: clinical-certification
   resources_available: true
   provider_url: /exams/nha/
-  status: Study resources available
-  practice_available: false
+  status: Practice available
+  practice_available: true
   short: Review medical assisting certification skills.
-  description: Read the CCMA blueprint, study plan, testing-conditions guide and reviewed Quick Review. CCMA practice questions and a bank-derived sample are not available yet.
+  description: Practise medical assisting certification decisions with 300 original single-answer questions and worked explanations, plus the blueprint, study plan, testing-conditions guide and Quick Review.
   subjects: [Foundational Knowledge and Basic Science, Anatomy and Physiology, Clinical Patient Care, Patient Care Coordination and Education, Administrative Assisting, Communication and Customer Service, Medical Law and Ethics]
-  focus: A full review article, a 40-page full PDF, six A4 SVG reference sheets and a six-page compact PDF
+  focus: 300 single-answer practice questions, a full review article, a 40-page full PDF, six A4 SVG reference sheets and a six-page compact PDF
   guidance: Confirm your NHA eligibility pathway, appointment instructions and approved accommodations directly with the issuer.
   official: https://www.nhanow.com/certification/nha-certifications/certified-clinical-medical-assistant-(ccma)

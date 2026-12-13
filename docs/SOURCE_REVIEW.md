@@ -42,3 +42,12 @@ ATI still identifies Version 7, and the checked official blueprint history descr
 ## December 10 NEX bank publication and website preparation
 
 The December 10 official recheck found no material change to the current NEX identity, published scope or timing and no final-sitting or successor announcement in the checked sources. Phase 1 now has 300 accepted and published four-option, single-answer questions: Verbal 103, Mathematics 83 and Science 114. The separately curated ten-question sample and reviewed article, 39-page full PDF and six-sheet compact PDF are prepared for the first website release. Website deployment and live-domain readback remain separate. See the bank's [publication readback](../../tokenizer-db/mastery-scrubs/nln/nln-nex/qa/growth-phase1-delivery-20261210/release/publication-readback.json) and [official recheck](../../tokenizer-db/mastery-scrubs/nln/nln-nex/qa/growth-phase1-submission-20261210/official-recheck/finding.json). The earlier dated skeleton findings remain historical.
+
+
+## December 13 NHA CCMA first question release
+
+The December 13 source-only recheck retains the provider-linked CCMA 3.0 scope based on the 2022 job analysis: 150 scored items plus 30 unidentified pretest items in three hours. The checked official sources did not announce a later CCMA blueprint, final sitting or distinct successor. The December 10 handbook archive is reused with matching current link/HEAD metadata; this does not claim a fresh remote-body hash. The provisional-candidate cohort notice and PSI tool conditions remain qualified by their stated delivery/cohort scope.
+
+The first question release now has 300 accepted and published original single-answer questions, with exact catalog and question readback. Topic counts are 30, 16, 168, 24, 24, 24 and 14 across the seven scored domains. The primary curated ten-question website sample touches every domain, including four Clinical Patient Care examples; it is a compact overview, not a blueprint-proportional mock. The accepted study resources, 40-page full PDF, six A4 SVG sheets and six-page compact PDF remain unchanged.
+
+This entry records backend release and website source preparation. Website deployment and live/released-client verification are separate. Source evidence: `../../tokenizer-db/mastery-scrubs/nha/nha-ccma/qa/growth-phase1-delivery-20261213/official-recheck.json`, `release/publication-readback.json` and `release/primary-sample-curation.json` in that same bank QA directory.

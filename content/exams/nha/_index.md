@@ -1,7 +1,7 @@
 ---
 title: NHA Certification Study Resources
 linkTitle: NHA Resources
-description: Find NHA CCMA medical assisting certification guides, the Quick Review and full and compact printable PDFs from Path to Scrubs. CCMA practice questions and a bank-derived sample are not available yet.
+description: Find NHA CCMA practice with 300 original questions, medical assisting study guides and full and compact printable reviews from Path to Scrubs.
 layout: single
 resource_category: clinical-certification
 date: 2026-12-12
@@ -19,6 +19,6 @@ The National Healthcareer Association (NHA) offers the **Certified Clinical Medi
 - [Exam experience](../nha-ccma/exam-experience/): prepare for the delivery-specific conditions in the current NHA handbook.
 - [Quick Review and Quick Reference](../nha-ccma/cheat-sheet/): read the review article, download its 40-page full PDF or six-page compact PDF, and open the six individual A4 reference sheets.
 
-These study resources are available independently of a practice bank. **Path to Scrubs CCMA questions and a bank-derived public sample are not available yet.** The review's original teaching checks are not official NHA examination questions.
+[Open NHA CCMA practice](/app/#/quiz-setup/nha-ccma) for 300 original questions with worked explanations. [Try ten free CCMA sample questions](../nha-ccma/free-practice-exam/) with answers and explanations. The review's original teaching checks remain separate from any bank-derived sample; none of these resources is an official NHA examination.
 
 [Explore the NHA CCMA study overview](../nha-ccma/).
