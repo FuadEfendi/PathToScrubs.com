@@ -3,7 +3,18 @@
 <main id="main-content" tabindex="-1">
 <section class="pts-page-hero"><div class="pts-container"><p class="pts-eyebrow">Entrance exams</p><h1>{{ .Title }}</h1><p class="pts-lead">The right preparation begins with the exam your program requires. {{ if $hasPractice }}Check each exam for available practice and the subjects it covers.{{ else }}Explore the exam your program requires.{{ end }}</p>{{ if not $hasPractice }}<p class="pts-availability"><span class="pts-tag">Coming later</span> Practice banks are still in development.</p>{{ end }}</div></section>
 <div class="pts-container pts-section">
-  <div class="pts-exam-grid">{{ range site.Data.exams }}<article class="pts-exam-card"><span class="pts-tag">{{ .status }}</span><h2><a href="{{ .url }}">{{ .title }}</a></h2><p class="pts-card-subtitle">{{ .full_name }}</p><p>{{ .description }}</p><h3>Exam subject areas</h3><ul>{{ range .subjects }}<li>{{ . }}</li>{{ end }}</ul><div class="pts-exam-card__plan"><h3>{{ if .practice_available }}Practice focus{{ else }}Our planned focus{{ end }}</h3><p>{{ .focus }}</p></div><a class="pts-outline-button" href="{{ .url }}">Explore {{ .title }}</a></article>{{ end }}</div>
+  <div class="pts-exam-grid">{{ range where site.Data.exams "category" "ne" "clinical-certification" }}<article class="pts-exam-card"><span class="pts-tag">{{ .status }}</span><h2><a href="{{ .url }}">{{ .title }}</a></h2><p class="pts-card-subtitle">{{ .full_name }}</p><p>{{ .description }}</p><h3>Exam subject areas</h3><ul>{{ range .subjects }}<li>{{ . }}</li>{{ end }}</ul><div class="pts-exam-card__plan"><h3>{{ if .practice_available }}Practice focus{{ else }}Our planned focus{{ end }}</h3><p>{{ .focus }}</p></div><a class="pts-outline-button" href="{{ .url }}">Explore {{ .title }}</a></article>{{ end }}</div>
   <aside class="pts-callout"><h2>Your school makes the choice.</h2><p>Subject lists are an orientation, not a promise of available practice. HESI requirements vary by school; score thresholds, test dates, and retake rules can vary for these exams.</p><a class="pts-text-link" href="/getting-started/">Check your program's requirements</a></aside>
-</div></main>
+</div>
+  {{ with where (where site.Data.exams "category" "clinical-certification") "resources_available" true }}
+  <section class="pts-section pts-container pts-clinical-resources" aria-labelledby="clinical-resources-heading">
+    <div class="pts-section-heading"><div><p class="pts-eyebrow">Professional certification</p><h2 id="clinical-resources-heading">Clinical certification study resources</h2></div><p>Read the available guides and printable references. These resources are separate from the four nursing entrance practice banks.</p></div>
+    {{ range . }}<article class="pts-exam-row">
+      <div class="pts-exam-row__identity"><span class="pts-tag">{{ .status }}</span><h3><a href="{{ .url }}">{{ .title }}</a></h3><p>{{ .full_name }}</p></div>
+      <div class="pts-exam-row__copy"><p>{{ .description }}</p><p>{{ .focus }}.</p><p><a href="{{ .provider_url }}">NHA certification resources</a></p></div>
+      <a class="pts-outline-button" href="{{ .url }}">Read {{ .title }} study resources</a>
+    </article>{{ end }}
+  </section>
+  {{ end }}
+</main>
 {{ end }}

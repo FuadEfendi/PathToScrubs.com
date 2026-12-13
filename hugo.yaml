@@ -33,7 +33,7 @@ module:
 params:
   flutterpreview: false
   website_ga4: G-0B4YPQ6YBM
-  description: Find your starting point for nursing entrance prep. Explore ATI TEAS 7, HESI A2, NLN NEX and Kaplan KNAT, and make a plan around your school's requirements.
+  description: Explore four 300-question entrance exam banks for ATI TEAS 7, HESI A2, NLN NEX and Kaplan KNAT, plus NHA CCMA study guides and printable references.
   title_separator: '|'
   title_sections: false
   hb:

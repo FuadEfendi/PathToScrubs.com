@@ -5,12 +5,13 @@ description: Prepare for CCMA timing, unidentified pretest items, delivery-speci
 layout: single
 exam_id: nha-ccma
 app_family: scrubs
+resource_category: clinical-certification
 weight: 40
 date: 2026-12-12
-draft: true
+draft: false
 ---
 
-> **Editorial draft — unpublished.** This guide summarizes checked official testing information. Confirm your own appointment instructions and any approved accommodations before rehearsal or travel.
+> This guide summarizes checked official testing information. Confirm your own appointment instructions and any approved accommodations before rehearsal or travel.
 
 ## Use the right source for content and logistics
 

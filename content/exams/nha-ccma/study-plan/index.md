@@ -5,12 +5,13 @@ description: Build a CCMA study cycle around the official domains, diagnose know
 layout: single
 exam_id: nha-ccma
 app_family: scrubs
+resource_category: clinical-certification
 weight: 30
 date: 2026-12-12
-draft: true
+draft: false
 ---
 
-> **Editorial draft — unpublished.** The examples below are original study demonstrations, not official CCMA questions or accepted Path to Scrubs QBank items. No CCMA practice bank is available here yet.
+> The examples below are original study demonstrations, not official NHA questions or a bank-derived public sample. CCMA practice questions are not available here yet.
 
 ## Begin with a task you can explain
 

@@ -5,12 +5,13 @@ description: Map all seven NHA CCMA domains and six Clinical Patient Care subdom
 layout: single
 exam_id: nha-ccma
 app_family: scrubs
+resource_category: clinical-certification
 weight: 20
 date: 2026-12-12
-draft: true
+draft: false
 ---
 
-> **Editorial draft — unpublished.** This scope guide describes official exam content. It does not advertise a released Path to Scrubs CCMA bank.
+> This guide maps official CCMA exam content. Path to Scrubs CCMA practice questions are not available yet.
 
 ## Read the current outline at two levels
 

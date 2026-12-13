@@ -61,6 +61,21 @@
       "svgSha256": "662073807d5ecc22bfd11aadcc7c703c4e5beb9f4b40ea57ac4ec4ddae53ef20",
       "pngSha256": "6d5ccfecfd46774a0adb2f0b00630de43685caf2788b70d9b65eef2fa707f39a"
     },
+    "nha-ccma": {
+      "examId": "nha-ccma",
+      "title": "NHA Certified Clinical Medical Assistant (CCMA) Practice Tests",
+      "label": "NHA CCMA",
+      "route": "/exams/nha-ccma/",
+      "source": "content/exams/nha-ccma/_index.md",
+      "alt": "NHA Certified Clinical Medical Assistant (CCMA) Practice Tests preparation with Path to Scrubs",
+      "image": "/images/social/nha-ccma-b8897917e38b8d0d.png",
+      "svg": "/images/social/nha-ccma-b8897917e38b8d0d.svg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/png",
+      "svgSha256": "b8897917e38b8d0d1bd34c99dcf8c2f8707b2673662f008735bb803ec0b6a705",
+      "pngSha256": "f9a418baf6fb99cf6c6f6f12eea26dd75569d69efb9631977daf0a33e0fab1ae"
+    },
     "nln-nex": {
       "examId": "nln-nex",
       "title": "NLN Nursing Entrance Exam (NEX)",

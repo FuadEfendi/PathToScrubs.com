@@ -1,0 +1,9 @@
+# CCMA study-resource publication QA — December 12, 2026
+
+Publish five accepted CCMA study pages, the NHA resource landing, six SVG reference sheets and the 40-page full/six-page compact PDFs. The CCMA practice bank and bank-derived sample remain unavailable. Existing titles, home hero/ATI action, four released banks/counts, Analytics and staged app bytes are preserved.
+
+Eight repository tests pass. Source/social metadata checks cover six cards and 46 pages. Focused browser QA covers 58 initial route cases, two discovery flows, 14 clinical-layout cases and four final footer checks plus a canary. Primary visual review accepted the new clinical navigation/discovery and actual repaired desktop/phone/enlarged-text layouts. Prior complete educational article, math, notes, PDF and SVG QA is reused against exact bytes. All isolated browsers and servers closed; an inherited manual takeover is preserved.
+
+Detailed source hashes, screenshots, actual review scope and app-byte guards are in the owning tokenizer-db [primary acceptance](../../../../tokenizer-db/mastery-scrubs/nha/nha-ccma/qa/growth-phase1-preparation-20261212/website/primary-website-acceptance.json) and [final readiness](../../../../tokenizer-db/mastery-scrubs/nha/nha-ccma/qa/growth-phase1-preparation-20261212/website/final-release/qa.json). The staged app entry, main JavaScript, bootstrap and version bytes already match production; this website release introduces no app bundle change or app build.
+
+Source push, Cloudflare upload and live readback are separate operations, recorded in the owning release receipt. The existing directory title is retained verbatim for the owner's naming review. The nine Mastery practice-directory sites are inapplicable to Scrubs; its paired domain owns these resources. No QBank submission or publication occurs in this website-only change: 0 questions, 0 replacements, 0 additions.

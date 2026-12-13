@@ -46,3 +46,18 @@
   focus: 300 single-answer questions across four academic sections
   guidance: Confirm your required sections, calculator arrangement and current admissions conditions with your program.
   official: https://kaplan.com/institutions-educators/higher-education/nursing-schools/nursing-admissions-test
+- key: ccma
+  title: NHA CCMA
+  full_name: NHA Certified Clinical Medical Assistant (CCMA)
+  url: /exams/nha-ccma/
+  category: clinical-certification
+  resources_available: true
+  provider_url: /exams/nha/
+  status: Study resources available
+  practice_available: false
+  short: Review medical assisting certification skills.
+  description: Read the CCMA blueprint, study plan, testing-conditions guide and reviewed Quick Review. CCMA practice questions and a bank-derived sample are not available yet.
+  subjects: [Foundational Knowledge and Basic Science, Anatomy and Physiology, Clinical Patient Care, Patient Care Coordination and Education, Administrative Assisting, Communication and Customer Service, Medical Law and Ethics]
+  focus: A full review article, a 40-page full PDF, six A4 SVG reference sheets and a six-page compact PDF
+  guidance: Confirm your NHA eligibility pathway, appointment instructions and approved accommodations directly with the issuer.
+  official: https://www.nhanow.com/certification/nha-certifications/certified-clinical-medical-assistant-(ccma)

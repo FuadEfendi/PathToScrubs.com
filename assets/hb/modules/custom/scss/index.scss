@@ -276,6 +276,13 @@ summary { cursor: pointer; }
   .pts-checklist__status { flex-wrap: wrap; }
   .pts-holding { padding-block: 3rem; }
 }
+.pts-clinical-resources .pts-exam-row { grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
+@media screen and (max-width: 36rem) {
+  .pts-footer__top { grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); }
+  .pts-clinical-resources { width: calc(100% - clamp(24px, 7.5vw, 40px)); }
+  .pts-clinical-resources .pts-exam-row { padding-inline: clamp(8px, 3vw, 16px); }
+  .pts-clinical-resources .pts-outline-button { padding-inline: clamp(8px, 3vw, 16px); }
+}
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; } }
 @media print {
   .pts-announcement, .pts-header, .pts-footer, .pts-skip, .pts-reset, .pts-exam-aside { display: none !important; }

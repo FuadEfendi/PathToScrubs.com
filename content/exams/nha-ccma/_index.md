@@ -1,16 +1,17 @@
 ---
 title: NHA Certified Clinical Medical Assistant (CCMA) Practice Tests
 linkTitle: NHA CCMA
-description: Plan preparation for the National Healthcareer Association Certified Clinical Medical Assistant (CCMA) exam using its current test plan, scored-domain emphasis and testing conditions. Path to Scrubs CCMA practice and printable resources are not available yet.
+description: Prepare for the National Healthcareer Association Certified Clinical Medical Assistant (CCMA) exam with the blueprint, study plan, testing-conditions guide and reviewed Quick Review, including full and compact printable PDFs. Path to Scrubs CCMA practice questions and a bank-derived sample are not available yet.
 layout: single
 exam_id: nha-ccma
 app_family: scrubs
+resource_category: clinical-certification
 weight: 0
 date: 2026-12-12
-draft: true
+draft: false
 ---
 
-> **Editorial draft — unpublished.** Path to Scrubs CCMA practice questions, a public sample and printable editions are not available yet.
+> **Study resources available.** Read the CCMA guides and printable review editions below. CCMA practice questions and a bank-derived public sample are not available yet.
 
 ## Prepare for a medical assisting certification
 
@@ -30,14 +31,16 @@ For each topic, identify the work the assistant is expected to perform, the info
 
 The plan explicitly includes recall and critical thinking, but does not publish a percentage allocation between them. Practise explaining why the stated facts support a decision and what additional information would be needed to go further. Study scenarios should preserve the assistant's responsibilities and the conditions in the question rather than assume authority to diagnose or independently prescribe care.
 
-## Use the draft resources for different jobs
+## Use the study resources for different jobs
 
 - [Exam blueprint](exam-blueprint/): decide what belongs in your preparation and how much official emphasis it receives.
 - [Study plan](study-plan/): diagnose a specific error, practise the correction and test it again on fresh work.
 - [Exam experience and testing conditions](exam-experience/): match rehearsal to your institution, PSI center or remote appointment.
-- [Quick Review and Quick Reference](cheat-sheet/): pending article and printable-resource delivery; no download is available.
+- [Quick Review and Quick Reference](cheat-sheet/): read the reviewed article, download the 40-page full review or six-page compact reference PDF, and open the six individual A4 SVG sheets.
 
-A bank-derived public sample depends on accepted and published questions. No sample, practice count, paid access, full-length mock or release date is offered here. The original teaching demonstrations in these drafts are not official questions or accepted QBank items.
+The CCMA practice bank remains unreleased. These resources provide original teaching demonstrations rather than a bank-derived sample or an official NHA examination. No CCMA question inventory, paid practice access or full-length mock is offered here.
+
+[See NHA certification study resources](../nha/).
 
 ## Official resources
 
