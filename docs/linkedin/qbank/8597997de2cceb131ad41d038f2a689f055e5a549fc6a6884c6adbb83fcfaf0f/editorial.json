@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "reviewer": "primary active Codex session",
+  "checkedAt": "2026-12-13T15:21:38.062102+00:00",
+  "postSha256": "8bc5204d1b7e149c128532b8f83e2465ec777625547c9fac5445dac50257635d",
+  "imageSha256": "f9a418baf6fb99cf6c6f6f12eea26dd75569d69efb9631977daf0a33e0fab1ae",
+  "captionReviewed": true,
+  "imageReviewed": true,
+  "sourceLinksReviewed": true,
+  "findings": [
+    "Opening faithfully uses actual live Question6 meancompleteR-R decision without giving away answer or implying rhythm diagnosis.",
+    "Caption names NHA CCMA/PathtoScrubs, verified300practicequestions/workedexplanations and a concrete practice benefit. One primarysampleaction plus datedrelease link; no unsupportedpricing/freeapp/fullmock/passguarantee.",
+    "Four distinct credential/subject/app/imprinttags end exactsavedcaption.",
+    "ExactliveUpdatesOGtitle/description and distinct reviewed1200\u00d7630examartwork; actuallivebytes/metadata matched.",
+    "Source/liveQA is hash-bound to accepted300questionrelease and six pairedchecks/five actualcounts."
+  ],
+  "liveSourceObservation": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-ccma/qa/growth-phase1-delivery-20261213/website/live/updates-observation.json",
+    "sha256": "cb316ac8165a382b06b3b20310de7ce70ad56b9fafd7b3e64ab35f480bc881ac"
+  },
+  "visualAcceptance": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-ccma/qa/growth-phase1-delivery-20261213/website/primary-visual-acceptance.json",
+    "sha256": "ac2f9bb54d81f4d88e6db669deb21a719ac9502c1a3ff8f249f4503eed9634c3"
+  },
+  "liveVisualAcceptance": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-ccma/qa/growth-phase1-delivery-20261213/website/live/primary-live-visual-acceptance.json",
+    "sha256": "ecfd25a5289dd1dc69752aa7bf56321ce7fe1329fde1bec4dd69366f6953f04f"
+  }
+}

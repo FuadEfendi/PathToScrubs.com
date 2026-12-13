@@ -1,0 +1,32 @@
+{
+  "status": "LOCAL_MECHANICS_AND_PRIMARY_VISUAL_ACCEPTANCE_PASS",
+  "examId": "nha-ccma",
+  "phase": 1,
+  "publishedQuestionsByPrimary": 300,
+  "publishedAdditions": 300,
+  "publishedReplacements": 0,
+  "sampleQuestions": 10,
+  "sourceFreeze": "../../../../tokenizer-db/mastery-scrubs/nha/nha-ccma/qa/growth-phase1-delivery-20261213/website/source-file-hashes.json",
+  "mechanicalEvidence": "../../../../tokenizer-db/mastery-scrubs/nha/nha-ccma/qa/growth-phase1-delivery-20261213/website/mechanical-checks.json",
+  "screenshots": "../../../../tokenizer-db/mastery-scrubs/nha/nha-ccma/qa/growth-phase1-delivery-20261213/website/screenshot-index.json",
+  "checks": {
+    "existingAssertionsPassed": 8,
+    "sampleViewportCases": 9,
+    "discoveryCases": 15,
+    "selectedRoutes": 10,
+    "exactHttpMimeChecks": 28,
+    "actualNativeSvgOpenPanCases": 2,
+    "mathEndScrollFormulas": 2,
+    "fullPdfPages": 40,
+    "compactPdfPages": 6,
+    "stagedAndBuiltAppFilesExact": 96
+  },
+  "primaryOwnership": "Primary inspected source/representative consumer pixels and owns final math-end pixel acceptance, Git, deployment,livewebsite and LinkedIn. No appbuild or websiteagent app execution.",
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  },
+  "primaryVisualAcceptance": "../../../../tokenizer-db/mastery-scrubs/nha/nha-ccma/qa/growth-phase1-delivery-20261213/website/primary-visual-acceptance.json"
+}

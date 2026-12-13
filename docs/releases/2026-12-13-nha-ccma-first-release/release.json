@@ -1,0 +1,43 @@
+{
+  "status": "VERIFIED_LIVE",
+  "application": "Scrubs",
+  "examId": "nha-ccma",
+  "checkedAt": "2026-12-13T15:24:12.966761+00:00",
+  "deployedSourceCommit": "e07c5e0fb42e85007ddc8cff5294f580ebfcbe2d",
+  "versionId": "7733c052-d335-4c79-87bd-f6f3991f2f42",
+  "hubUrl": "https://pathtoscrubs.com/exams/nha-ccma/",
+  "publishedQuestions": 300,
+  "publishedAdditions": 300,
+  "publishedReplacements": 0,
+  "sampleQuestions": 10,
+  "fullPdfPages": 40,
+  "compactPdfPages": 6,
+  "referenceSvgSheets": 6,
+  "pairedRelease": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-ccma/qa/growth-phase1-delivery-20261213/release/live-release-verified.json",
+    "sha256": "c4d09c08bdb4e3c5358d8d0d4d6ca90011e223d3ded9f58d76d0e7f32ef11fb2"
+  },
+  "nativePublication": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-ccma/qa/growth-phase1-delivery-20261213/release/publication-readback.json",
+    "sha256": "bff72fd467217aba291da88b399688332f9b3efa7a07b07dd043e6382e994351"
+  },
+  "actualReleasedApp": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-ccma/qa/growth-phase1-delivery-20261213/release/released-client-check.json",
+    "sha256": "8b5b4d261679b9bbc684670237e5467c6d2b45b136440209d0d45fcdafa0174e"
+  },
+  "linkedIn": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/8597997de2cceb131ad41d038f2a689f055e5a549fc6a6884c6adbb83fcfaf0f/publication.json",
+    "sha256": "a739242242e868e1bb8c1869c0eb3664171720f5149c819e99ca144f5c547548"
+  },
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537899642190213120/",
+  "sourcePushVerified": true,
+  "firebaseInfrastructureChanges": 0,
+  "appBuildsOrBundleReplacement": 0,
+  "glossary": "Required914term auxiliary Growth delivery remains separate; the owning DB checkpoint records exact stage/job.",
+  "newQuestionSubmissions": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  }
+}

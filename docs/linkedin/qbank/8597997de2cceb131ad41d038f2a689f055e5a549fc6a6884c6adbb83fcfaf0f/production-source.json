@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "checkedAtUtc": "2026-12-13T15:21:48.309190+00:00",
+  "pages": {
+    "hub": {
+      "url": "https://pathtoscrubs.com/exams/nha-ccma/",
+      "sha256": "a567ba80a79a6d914fd70c895f2ce5bd49f85b4e297ac3ecc011aa79d224776d"
+    },
+    "update": {
+      "url": "https://pathtoscrubs.com/exams/nha-ccma/updates/#update-2026-12-13",
+      "sha256": "f6232aa00f265050d9428ae7332aa8420e89a80b561abecef818f52c69e3e899"
+    },
+    "sample": {
+      "url": "https://pathtoscrubs.com/exams/nha-ccma/free-practice-exam/#question-6",
+      "sha256": "cab558da5d05c59cc6d5d7f002ae94c5af8bf2562277e6278f13bdaf2724135d"
+    }
+  },
+  "image": {
+    "url": "https://pathtoscrubs.com/images/social/nha-ccma-b8897917e38b8d0d.png",
+    "sha256": "f9a418baf6fb99cf6c6f6f12eea26dd75569d69efb9631977daf0a33e0fab1ae",
+    "mime": "image/png",
+    "width": 1200,
+    "height": 630
+  }
+}
