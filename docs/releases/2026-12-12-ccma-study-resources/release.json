@@ -1,0 +1,108 @@
+{
+  "verifiedAtUtc": "2026-12-13T04:19:02.935212+00:00",
+  "status": "VERIFIED_LIVE_STUDY_RESOURCES",
+  "examId": "nha-ccma",
+  "domain": "https://pathtoscrubs.com",
+  "sourceCommit": "2e940806f9b67065af2d6500ce242f7b092f26c6",
+  "sourcePushVerified": true,
+  "deploymentCommand": "npm run deploy:site",
+  "worker": "pathtoscrubs-com",
+  "versionId": "3920231c-ddff-45c7-b017-8d03dcc3a7eb",
+  "liveUrl": "https://pathtoscrubs.com/exams/nha-ccma/",
+  "sourceQa": "primary-website-acceptance.json",
+  "httpChecks": {
+    "passed": 93,
+    "failed": 0,
+    "receipt": "live-http/live-review.json"
+  },
+  "selectedResourceChecks": {
+    "passed": 16,
+    "exactBytesMime": true,
+    "receipt": "live-selected-resources.json",
+    "downloads": [
+      {
+        "path": "/exams/nha-ccma/cheat-sheet/nha-ccma-cheat-sheet.pdf",
+        "status": 200,
+        "mime": "application/pdf",
+        "bytes": 1338561,
+        "sha256": "20e437efeaed7461147c1ce57b0f49b00c958d00996a6ac7ff676b08daa55ec5",
+        "exactBuiltBytes": true
+      },
+      {
+        "path": "/exams/nha-ccma/cheat-sheet/nha-ccma-cheat-sheet-full.pdf",
+        "status": 200,
+        "mime": "application/pdf",
+        "bytes": 1099722,
+        "sha256": "2d5a54ac3883e96f8045ef95270bb5c6ad23833b6b2297f8f2b223d6619d0050",
+        "exactBuiltBytes": true
+      },
+      {
+        "path": "/exams/nha-ccma/cheat-sheet/figures/sheet-ccma-ecg.svg",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "bytes": 11214,
+        "sha256": "851ac8a6ca0f70207651e54a71e30ae346fb793153770f90f43f17cd8398e27f",
+        "exactBuiltBytes": true
+      },
+      {
+        "path": "/exams/nha-ccma/cheat-sheet/figures/sheet-ccma-exam-foundations.svg",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "bytes": 10853,
+        "sha256": "e927f0e276c3449cacbb3a9988fb61d445cd98ded603a6dad48604eb4ed17102",
+        "exactBuiltBytes": true
+      },
+      {
+        "path": "/exams/nha-ccma/cheat-sheet/figures/sheet-ccma-intake-emergencies.svg",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "bytes": 11176,
+        "sha256": "4f92b453d3550f40692956a7574037a08960aa07e980940860ba8a4251dfe920",
+        "exactBuiltBytes": true
+      },
+      {
+        "path": "/exams/nha-ccma/cheat-sheet/figures/sheet-ccma-office.svg",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "bytes": 10682,
+        "sha256": "8d41ed52affdf3570b01736bacd27f26943cc6f05660835e15c089c249aa9926",
+        "exactBuiltBytes": true
+      },
+      {
+        "path": "/exams/nha-ccma/cheat-sheet/figures/sheet-ccma-procedure-safety.svg",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "bytes": 11966,
+        "sha256": "e7a48467fb55b00bafed05c0da59266d7f2672fbc4f719d6adc5cab884b80adf",
+        "exactBuiltBytes": true
+      },
+      {
+        "path": "/exams/nha-ccma/cheat-sheet/figures/sheet-ccma-specimens.svg",
+        "status": 200,
+        "mime": "image/svg+xml",
+        "bytes": 10839,
+        "sha256": "f6aff73ada8694abc5a91819c87b87d33aac63f1fd989f313c1bddedf3cb98e3",
+        "exactBuiltBytes": true
+      }
+    ]
+  },
+  "social": {
+    "livePages": 46,
+    "cards": 6,
+    "receipt": "live-social.json"
+  },
+  "app": "Existing96staged files retained; liveentry/main/bootstrap/version alreadymatchedbeforeupload. Noappbuild, sourceoverride,billing/session reset or client run.",
+  "practiceAvailable": false,
+  "acceptedPublishedQuestions": 0,
+  "bankDerivedSampleAvailable": false,
+  "requiredLater": "Complete300-question outputQA, guardedQBank/catalog/free/public/glossarydelivery and corresponding truepractice-count release; no releaseannouncement yet.",
+  "practiceDirectories": "AllnineMasterydirectories inapplicable toScrubs paired-domain release.",
+  "ownedBrowserCleanup": "AllisolatedQA resources closed; inheritedmanualtakeover preserved.",
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  },
+  "owningEvidence": "../../../../tokenizer-db/mastery-scrubs/nha/nha-ccma/qa/growth-phase1-preparation-20261212/website/release.json"
+}
