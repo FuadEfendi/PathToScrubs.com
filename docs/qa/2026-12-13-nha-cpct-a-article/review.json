@@ -1,0 +1,32 @@
+{
+  "examId": "nha-cpct-a",
+  "localOnly": true,
+  "articleSha256": "5900f1073c51e760b6c8fcfc1939ddeb7e841f8dc29a11844fb24da813016ad0",
+  "fullPdf": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/content/exams/nha-cpct-a/cheat-sheet/nha-cpct-a-cheat-sheet-full.pdf",
+    "sha256": "1e294ff17735980f48490a38fa3ee6d3a6122294219478c8926ef7a05822bc7b",
+    "pages": 42,
+    "bytes": 1086922,
+    "outlineEntries": 49,
+    "allPagesVisuallyReviewed": true,
+    "textBoundsOutsidePage": 0,
+    "workedExamplesIncluded": true
+  },
+  "rootReview": "mastery-scrubs/nha/nha-cpct-a/qa/growth-article-delivery-20261213",
+  "testsPassed": 8,
+  "hugoDraftBuildPassed": true,
+  "diagrams": 4,
+  "responsiveThemes": true,
+  "notesAndPrint": true,
+  "allCpctPagesDraft": true,
+  "sourceFilesChanged": [
+    "content/exams/nha-cpct-a/_index.md",
+    "content/exams/nha-cpct-a/study-plan/index.md",
+    "content/exams/nha-cpct-a/cheat-sheet/index.md",
+    "content/exams/nha-cpct-a/cheat-sheet/diagrams",
+    "content/exams/nha-cpct-a/cheat-sheet/nha-cpct-a-cheat-sheet-full.pdf"
+  ],
+  "deployment": false,
+  "appChanges": false,
+  "pending": "Separate SVG/reference-sheet PDF, then selected bank first-release gates."
+}

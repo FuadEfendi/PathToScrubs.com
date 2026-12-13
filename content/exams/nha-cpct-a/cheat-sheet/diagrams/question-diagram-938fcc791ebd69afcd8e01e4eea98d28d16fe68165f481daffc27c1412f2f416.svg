@@ -1,0 +1,11 @@
+<svg data-diagram-type="TYPED" data-diagram-style="neutral-white-v1" data-diagram-source-hash="85cb7367ad7e8bc2ab080f08f7b4646e5f931b8e94f4f58386fc501e572cdc30" xmlns="http://www.w3.org/2000/svg" width="280" height="144" viewBox="0 0 280 144">
+  <title>Count large boxes from R peak to R peak</title>
+  <desc>Two R peaks sit at vertical grid positions 55 and 215. The small boxes are eight pixels wide; each large box contains five small boxes. Four large boxes give a rate of 75 beats per minute at standard speed.</desc>
+  <path d="M15 25V105M23 25V105M31 25V105M39 25V105M47 25V105M55 25V105M63 25V105M71 25V105M79 25V105M87 25V105M95 25V105M103 25V105M111 25V105M119 25V105M127 25V105M135 25V105M143 25V105M151 25V105M159 25V105M167 25V105M175 25V105M183 25V105M191 25V105M199 25V105M207 25V105M215 25V105M223 25V105M231 25V105M239 25V105M247 25V105M255 25V105M15 25H255M15 33H255M15 41H255M15 49H255M15 57H255M15 65H255M15 73H255M15 81H255M15 89H255M15 97H255M15 105H255" fill="none" stroke="#CBD5E1" stroke-width="0.6"/>
+  <path d="M15 25V105M55 25V105M95 25V105M135 25V105M175 25V105M215 25V105M255 25V105M15 25H255M15 65H255M15 105H255" fill="none" stroke="#CBD5E1" stroke-width="1.8"/>
+  <path d="M17 77H27Q33 65 39 77H48L51 81L55 42L60 86L64 77H76Q90 58 103 77H187Q193 65 199 77H208L211 81L215 42L220 86L224 77H236Q244 60 253 77" fill="none" stroke="#205982" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M55 105V117M215 105V117M55 113H215" fill="none" stroke="#181818" stroke-width="1.4"/>
+  <text x="55" y="18" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">R</text>
+  <text x="215" y="18" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">R</text>
+  <text x="135" y="136" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">4 large boxes = 0.80 s</text>
+</svg>

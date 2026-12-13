@@ -1,0 +1,10 @@
+<svg data-diagram-type="TYPED" data-diagram-style="neutral-white-v1" data-diagram-source-hash="5c23531d24519d324e9b61a53a08d81cb70b51a0beaa679e6cea2dc4f359f357" xmlns="http://www.w3.org/2000/svg" width="280" height="140" viewBox="0 0 280 140">
+  <title>Sterile field margin</title>
+  <desc>An outlined wrapper shows a shaded unsterile margin and a separate light green usable interior. A leader points to the one-inch margin.</desc>
+  <rect x="32" y="10" width="216" height="92" rx="4" fill="#E2E8F0" stroke="#181818" stroke-width="1.5"/>
+  <rect x="52" y="30" width="176" height="52" fill="#E2E8F0" stroke="#181818" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text x="140" y="61" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#111827">Sterile interior</text>
+  <path d="M82 118L61 96" fill="none" stroke="#181818" stroke-width="1.5"/>
+  <circle cx="61" cy="96" r="2.5" fill="#181818" stroke="#181818"/>
+  <text x="90" y="125" font-family="sans-serif" font-size="14" fill="#111827">1 in margin: not sterile</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg data-diagram-type="TYPED" data-diagram-style="neutral-white-v1" data-diagram-source-hash="326584c21f10b761e5307acca486d363e4eb5aa19d89505a9e292d3e6fdf43e5" xmlns="http://www.w3.org/2000/svg" width="256" height="318" viewBox="0 0 256 318">
+<title>Choose the first safe action</title><desc>Check the patient. If there is an immediate threat, activate help and give indicated BLS. Otherwise make safe, verify if safe and report. Document when safe.</desc>
+<rect x="14" y="8" width="228" height="36" rx="6" fill="#E2E8F0" stroke="#181818"/>
+<text x="128" y="32" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#111827">Check the patient</text>
+<path d="M128 44V60M124 54L128 60L132 54" fill="none" stroke="#181818"/>
+<path d="M128 61L237 94L128 127L19 94Z" fill="#E2E8F0" stroke="#181818"/>
+<text x="128" y="89" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Immediate</text><text x="128" y="108" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">threat?</text>
+<path d="M62 108V159M58 153L62 159L66 153M194 108V159M190 153L194 159L198 153" fill="none" stroke="#181818"/>
+<text x="48" y="145" text-anchor="end" font-family="sans-serif" font-size="14" fill="#111827">Yes</text><text x="208" y="145" font-family="sans-serif" font-size="14" fill="#111827">No</text>
+<rect x="7" y="160" width="118" height="83" rx="6" fill="#E2E8F0" stroke="#181818"/><rect x="131" y="160" width="118" height="83" rx="6" fill="#E2E8F0" stroke="#181818"/>
+<text x="66" y="181" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Activate help</text><text x="66" y="204" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Give indicated</text><text x="66" y="227" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">BLS</text>
+<text x="190" y="181" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Make safe</text><text x="190" y="204" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Verify if safe</text><text x="190" y="227" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Report change</text>
+<path d="M66 243V261H190V243M128 261V275M124 269L128 275L132 269" fill="none" stroke="#181818"/>
+<rect x="14" y="276" width="228" height="34" rx="6" fill="#E2E8F0" stroke="#181818"/><text x="128" y="299" text-anchor="middle" font-family="sans-serif" font-size="15" fill="#111827">Document when safe</text></svg>

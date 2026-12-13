@@ -45,4 +45,4 @@ Patient Care is 43% of the scored blueprint, so it deserves substantial attentio
 
 When a mixed set is available, use it to check whether you can switch among domains without losing accuracy. Record both the decision error and any avoidable time spent. A short study set is not an official-length examination or evidence that you have met hands-on competency requirements.
 
-Return to the [overview](../) for resource availability. The review article, printable editions and bank-derived sample are being prepared and will be linked when usable.
+Return to the [overview](../) for resource availability. Use the [Quick Review article and full-article PDF](../cheat-sheet/) for lookup tables and worked examples. Compact reference sheets and the bank-derived sample are in preparation.
