@@ -1,0 +1,67 @@
+{
+  "checkedAt": "2026-12-14T22:59:37.892190+00:00",
+  "scope": "Owner-approved product copy on Path to Scrubs homepage FAQ and About page only.",
+  "sourceFiles": {
+    "layouts/home.html": "afd8dddeb5f53a489000a3d1fd1346dee9033e09efae37b5eebc6dc8e7d3f86c",
+    "content/about/index.md": "1e11c80e0314c72e49e85b18a7bbcc7187b7c858225b064c268700925b49dc24",
+    "content/terms/index.md": "9de852c168333728e0df3c09dc745766e60992b096219793e2207642c112df64"
+  },
+  "build": {
+    "status": "pass",
+    "environment": "production",
+    "hugo": "0.158.0 extended",
+    "pages": 66,
+    "nonPageFiles": 112,
+    "staticFiles": 115,
+    "warnings": "Existing upstream HBStack/Bootstrap Dart Sass deprecations.",
+    "isolation": "Task-owned destination, cache and resource directories. Shared public output and staged app bundle unchanged.",
+    "appEntry": "The existing static/app/index.html was mounted unchanged only in the isolated build, as the normal site build does. No app runtime build or verification."
+  },
+  "tests": {
+    "command": "npm test",
+    "passed": 15,
+    "failed": 0
+  },
+  "browser": {
+    "existingRunnerChecksPassed": 17,
+    "existingRunnerChecksFailed": 0,
+    "focusedCopyCasesPassed": 3,
+    "widths": [
+      1280,
+      768,
+      390,
+      320
+    ],
+    "focus": "New FAQ native keyboard disclosure, exact paragraph, access-terms link and no horizontal overflow, including 320px with 200% text.",
+    "visualInspection": [
+      "faq-390.png",
+      "faq-320-200percent.png",
+      "about-390.png"
+    ],
+    "cleanup": "All 19 isolated contexts, two Chromium instances and two local servers closed; runner processes exited0."
+  },
+  "copyConsistency": {
+    "status": "pass",
+    "unchanged": [
+      "US$24.99 one-time web offer",
+      "365-day web access",
+      "No automatic web-pass renewal",
+      "New published banks included while access is active",
+      "No promised publication date for a particular future bank",
+      "Store-specific products and billing terms"
+    ],
+    "decision": "Weekly improvements and regular additions describe the service cadence without promising a publication date for a named future exam."
+  },
+  "release": {
+    "commit": "Deferred to parent task owner by explicit instruction.",
+    "push": "Not run.",
+    "deployment": "Not run. Separate authorized release uses npm run deploy:site (Cloudflare pathtoscrubs-com Workers Static Assets)."
+  },
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  },
+  "scratchRetention": "Task workspace retained pending parent source/evidence commit; parent may finish the registered workspace after that checkpoint. Unrelated scripts/__pycache__/ preserved."
+}

@@ -1,0 +1,36 @@
+{
+  "checks": [
+    {
+      "width": 1280,
+      "textScale": 1,
+      "status": "pass",
+      "keyboardDisclosure": true,
+      "exactCopy": true,
+      "termsLink": true,
+      "noPageOverflow": true
+    },
+    {
+      "width": 390,
+      "textScale": 1,
+      "status": "pass",
+      "keyboardDisclosure": true,
+      "exactCopy": true,
+      "termsLink": true,
+      "noPageOverflow": true
+    },
+    {
+      "width": 320,
+      "textScale": 2,
+      "status": "pass",
+      "keyboardDisclosure": true,
+      "exactCopy": true,
+      "termsLink": true,
+      "noPageOverflow": true
+    }
+  ],
+  "cleanup": {
+    "browserClosed": true,
+    "serverClosed": true,
+    "contextsClosed": 3
+  }
+}

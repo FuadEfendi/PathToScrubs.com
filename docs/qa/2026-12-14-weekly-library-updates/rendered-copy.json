@@ -1,0 +1,12 @@
+{
+  "/": {
+    "approvedCopyOccurrences": 1,
+    "sha256": "eae5e8e4f7529583f977a387c7812e146b031c1f0078aa5624c9027a5a80cf48"
+  },
+  "/about/": {
+    "approvedCopyOccurrences": 1,
+    "sha256": "749bb87ef800c8d7ddb058a6e6b0ea62c4741be1634d675288fecef72c99c92b"
+  },
+  "termsPreserved": true,
+  "appEntryExact": true
+}
