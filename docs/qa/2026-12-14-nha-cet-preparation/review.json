@@ -1,0 +1,76 @@
+{
+  "atUtc": "2026-12-14T22:16:56.947725+00:00",
+  "status": "DRAFT_SOURCE_LOCAL_QA_PASS",
+  "examId": "nha-cet",
+  "workflow": "Scrubs Growth introduction8 / article preparation",
+  "sourceRows": [
+    {
+      "source": "content/exams/nha-cet/_index.md",
+      "sha256": "78aa96aa2e83487595a5b40339e8518fe8dc33bc2e492cae3c878cda14b81660",
+      "title": "NHA Certified EKG Technician (CET)",
+      "draft": true
+    },
+    {
+      "source": "content/exams/nha-cet/exam-blueprint/index.md",
+      "sha256": "c620c234cb9be16dffedb9455ac3607bee9cfe4c03ceacaf230ce04b5c18cd16",
+      "title": "NHA CET Exam Blueprint and 2026 Plan Update",
+      "draft": true
+    },
+    {
+      "source": "content/exams/nha-cet/study-plan/index.md",
+      "sha256": "c269f1811e9dad3c277e8fb1cd6df059218eb53cb92292834dc93b5de803a449",
+      "title": "NHA CET Study Plan for Acquisition and Rhythm Reasoning",
+      "draft": true
+    },
+    {
+      "source": "content/exams/nha-cet/exam-experience/index.md",
+      "sha256": "be264053f467dd824f5942a0f6100bfe07bf2090e3c84f231590dde3dc93b4b8",
+      "title": "NHA CET Testing Conditions and Preparation Limits",
+      "draft": true
+    },
+    {
+      "source": "content/exams/nha-cet/free-practice-exam/index.md",
+      "sha256": "687881c3759f26681b4d5dee6691c8212f962a0ca025045b99fbfb7acbf2b4eb",
+      "title": "NHA CET Sample Questions and Worked Reasoning",
+      "draft": true
+    },
+    {
+      "source": "content/exams/nha-cet/cheat-sheet/index.md",
+      "sha256": "41dc9c6480698a30e744121130fbca057342cb73f80f3df338a8892d1343bae4",
+      "title": "NHA CET Cheat Sheet and Printable Review",
+      "draft": true
+    }
+  ],
+  "localQa": {
+    "productionBuild": "PASS; excludes all6CETdrafts and ownerappbundle",
+    "draftBuild": "PASS; private social overlay only",
+    "selectedBrowserChecksPassed": 14,
+    "widths": [
+      320,
+      390,
+      1440
+    ],
+    "enlargedText": 2,
+    "noJavaScript": true,
+    "existingTestsPassed": 13,
+    "productionSocialPagesVerified": 62,
+    "contextsCreated": 4,
+    "contextsClosed": 4,
+    "browserClosed": true,
+    "serverClosed": true
+  },
+  "rateExample": "4largeboxesx5mm=20mm;20mm/25mm/s=0.8s;60s/min/0.8s/beat=75beats/min. Compact units repaired after actual narrow enlarged-text inspection.",
+  "durableDetailedEvidence": "../tokenizer-db/mastery-scrubs/nha/nha-cet/qa/growth-entry-20261214/website/",
+  "sourceOnly": true,
+  "deployed": false,
+  "appBuildRun": false,
+  "sourceTitlesPreserved": true,
+  "sharedStyleOrBehaviorChanged": false,
+  "futureDiscovery": "At accepted release add truthful CET directory/NHA/home-navigation discovery, real sample/count and both reviewed PDFs. Current7banks and source metadata remain unchanged.",
+  "newQuestionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  }
+}
