@@ -1,0 +1,153 @@
+{
+  "status": "DRAFT_SOURCE_AND_LOCAL_QA_COMPLETE_ARTICLE_PREPARED",
+  "examId": "nha-cpt",
+  "workflow": "Growth",
+  "checkedAtUtc": "2026-12-14T13:27:51.112244+00:00",
+  "websiteBaselineCommit": "27a8fc7d0a67dda4422ffc429b57260d1b0dac12",
+  "sourceRows": [
+    {
+      "source": "content/exams/nha-cpt/_index.md",
+      "sha256": "3a02a9e9a145c9487fba4a41a1af547c2c0e35468527eac0ea9b0279e239786e",
+      "title": "NHA Certified Phlebotomy Technician (CPT)",
+      "draft": true
+    },
+    {
+      "source": "content/exams/nha-cpt/exam-blueprint/index.md",
+      "sha256": "8c79eb64b099883c6cdf08214531369ecface72c3967ea739f89204a15186312",
+      "title": "NHA CPT Exam Blueprint",
+      "draft": true
+    },
+    {
+      "source": "content/exams/nha-cpt/study-plan/index.md",
+      "sha256": "979b1c95dc663a4ed2332d7e7e54415812c17381037771a97f32e18c912b1023",
+      "title": "NHA CPT Study Plan",
+      "draft": true
+    },
+    {
+      "source": "content/exams/nha-cpt/exam-experience/index.md",
+      "sha256": "6c563e5c2e3cc65b59798a3aa3c3ae250f4af51b5d1908046a4217e99de70750",
+      "title": "NHA CPT Testing Conditions and Preparation",
+      "draft": true
+    },
+    {
+      "source": "content/exams/nha-cpt/free-practice-exam/index.md",
+      "sha256": "5af774890d240486ab0725e8fe642fdc0538b2b98545e66c91f43dd7c46ef99f",
+      "title": "NHA CPT Sample Questions",
+      "draft": true
+    },
+    {
+      "source": "content/exams/nha-cpt/cheat-sheet/index.md",
+      "sha256": "35a623058cc5867085b447b0ff5ebc94b3418e466c687571a6f4d359f6493cec",
+      "title": "NHA CPT Quick Review and Quick Reference",
+      "draft": true
+    }
+  ],
+  "resourceReview": {
+    "examId": "nha-cpt",
+    "workflow": "Growth",
+    "visit": "growth-entry-20261214",
+    "phase": 1,
+    "route": "/exams/nha-cpt/",
+    "stage": "preparation",
+    "roles": {
+      "hub": {
+        "disposition": "created",
+        "source": "content/exams/nha-cpt/_index.md",
+        "sha256": "3a02a9e9a145c9487fba4a41a1af547c2c0e35468527eac0ea9b0279e239786e",
+        "finding": "Created exact NHA/phlebotomy overview, current official plan, live-collection eligibility distinction and honest in-preparation state. No available bank count or app link."
+      },
+      "exam-blueprint": {
+        "disposition": "created",
+        "source": "content/exams/nha-cpt/exam-blueprint/index.md",
+        "sha256": "8c79eb64b099883c6cdf08214531369ecface72c3967ea739f89204a15186312",
+        "finding": "Created five-domain map with actual tasks, 100 scored versus120 administered, January2026 applicability and integrated core knowledge."
+      },
+      "study-plan": {
+        "disposition": "created",
+        "source": "content/exams/nha-cpt/study-plan/index.md",
+        "sha256": "979b1c95dc663a4ed2332d7e7e54415812c17381037771a97f32e18c912b1023",
+        "finding": "Created error/correction/fresh-check method, six-step specimen walkthrough and explicit09:10-to10:20 processing example:70minutes exceeds the supplied60-minute limit."
+      },
+      "exam-experience": {
+        "disposition": "created",
+        "source": "content/exams/nha-cpt/exam-experience/index.md",
+        "sha256": "6c563e5c2e3cc65b59798a3aa3c3ae250f4af51b5d1908046a4217e99de70750",
+        "finding": "Created distinct official testing-conditions guide: PSI calculator/whiteboard/no-scratch-paper change, route limits, appointment and practical-eligibility distinction. No population difficulty report claimed."
+      },
+      "free-practice-exam": {
+        "disposition": "created",
+        "source": "content/exams/nha-cpt/free-practice-exam/index.md",
+        "sha256": "5af774890d240486ab0725e8fe642fdc0538b2b98545e66c91f43dd7c46ef99f",
+        "finding": "Draft placeholder only. Curate from accepted published Phase1 records, then verify exact IDs, render-time answer shuffling and explanations before release."
+      },
+      "cheat-sheet": {
+        "disposition": "created",
+        "source": "content/exams/nha-cpt/cheat-sheet/index.md",
+        "sha256": "35a623058cc5867085b447b0ff5ebc94b3418e466c687571a6f4d359f6493cec",
+        "finding": "Draft title is frozen. One current official-outline article request is prepared; article/full-PDF acceptance must precede a separate SVG-sheet/compact-PDF request. No unfinished downloads linked."
+      },
+      "official-resources": {
+        "disposition": "included",
+        "inRole": "hub",
+        "anchor": "official-resources",
+        "finding": "Four direct issuer sources have distinct purposes on the hub; a separate URL would duplicate that useful list."
+      },
+      "scenario-guide": {
+        "disposition": "not_applicable",
+        "finding": "The study plan teaches a repeatable collection walkthrough and a worked timing correction; later bank-derived sample explanations teach their actual scenarios. No separate scenario URL is needed now."
+      }
+    }
+  },
+  "optionalResources": {
+    "version-change": "No distinct later CPT version or transition page needed beyond the blueprint and testing guide.",
+    "handbook": "No handbook offering admitted or generated; official handbook is linked."
+  },
+  "discoveryReview": {
+    "routes": [
+      "/exams/",
+      "/exams/nha/",
+      "/"
+    ],
+    "sourceFiles": [
+      "data/exams.yaml",
+      "content/exams/_index.md",
+      "content/exams/nha/_index.md",
+      "content/_index.md"
+    ],
+    "finding": "Current six released banks and existing titles preserved. Draft CPT is not added to public data/navigation until useful resources support release; add correct planned or published status, provider links and exact counts in that same authorized release.",
+    "pendingRelease": true
+  },
+  "qa": {
+    "websiteTestsPassed": 8,
+    "productionHugoBuild": "PASS; all six CPT drafts omitted",
+    "draftHugoBuild": "PASS with task-private social-data overlay",
+    "browserCasesPassed": 14,
+    "browserEvidence": "browser-qa.json",
+    "visualReview": "Primary inspected complete390px blueprint (all five weights/tasks),1440px hub,320px200% no-script reading/heading views and exact final1200x630 source-label card. Text wraps without page overflow, table stays readable and card label is clear.",
+    "enlargedText": "32px computed root at320/390px; page scripts disabled. Browser automation sets a synchronous font style for the QA fixture.",
+    "social": "Final QA card uses the exact hub linkTitle through the unchanged renderer; canonical social manifest remains unchanged. All six rendered head bindings match; all six main bodies are identical to the14-case browser run.",
+    "initialHarnessAttempt": "No-script addStyleTag wait stalled. Only task-owned browser PID96742 was terminated; owning Node96689 exited and both were verified absent. Harness now uses synchronous style property and robust cleanup; final4contexts/browser/server closed."
+  },
+  "publicDeployment": false,
+  "appBuildRunOrUpload": false,
+  "firebaseInfrastructureChanged": false,
+  "articleRun": "docs/cheat-sheets/growth/Scrubs/nha-cpt",
+  "publicationDependencies": [
+    "Accepted article and reviewed full PDF",
+    "Accepted-article SVG sheets and compact PDF",
+    "Accepted/published bank-derived sample and exact app/catalog handoff",
+    "Reviewed category/collection activation, released counts, directory/provider/home links, social generation, paired live QA and announcement"
+  ],
+  "practiceDirectoryFollowThrough": {
+    "status": "pending_release",
+    "destination": "PathToScrubs.com own exam/provider discovery",
+    "masteryNineDirectories": "No Scrubs entries applicable; do not inject a Scrubs offering into Finance/IT/PM directories."
+  },
+  "newQuestionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  },
+  "bankEvidenceRoot": "../tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/growth-entry-20261214/website"
+}
