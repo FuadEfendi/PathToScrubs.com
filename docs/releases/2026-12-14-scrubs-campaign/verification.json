@@ -1,0 +1,127 @@
+{
+  "source": "9f22d8d9267a42da896c62d1db82ac57714f1d18",
+  "worker": "pathtoscrubs-com",
+  "version": "7fc7c186-e1a3-4230-8537-b7a8b34f256e",
+  "domain": "pathtoscrubs.com",
+  "dnsIPv4": "172.64.80.1",
+  "publishedUtc": "2026-12-14T21:46:09Z",
+  "updatedFiles": 62,
+  "reusedFiles": 317,
+  "http": {
+    "status": "pass",
+    "checks": 93,
+    "time": "2026-12-14T21:46:17.291Z",
+    "errors": 0
+  },
+  "social": {
+    "cards": 8,
+    "pages": 62,
+    "status": "PASS",
+    "time": "2026-12-14T21:46:30.193040+00:00",
+    "manifest": "94e0fa6758395b3010fcae8ccbdf9bb08c037b2624631c5daf83f351c4bc42f1"
+  },
+  "browser": {
+    "time": "2026-12-14T21:46:17.554Z",
+    "status": "pass",
+    "checks": 17,
+    "errors": 0,
+    "blockedAnalytics": 84,
+    "handoff": {
+      "results": [
+        {
+          "examId": "ati-teas-7",
+          "source": "/exams/ati-teas-7/free-practice-exam/",
+          "route": "#/quiz-setup/ati-teas-7"
+        },
+        {
+          "examId": "hesi-a2",
+          "source": "/exams/hesi-a2/free-practice-exam/",
+          "route": "#/quiz-setup/hesi-a2"
+        },
+        {
+          "examId": "kaplan-knat",
+          "source": "/exams/kaplan-knat/free-practice-exam/",
+          "route": "#/quiz-setup/kaplan-knat"
+        },
+        {
+          "examId": "nha-ccma",
+          "source": "/exams/nha-ccma/free-practice-exam/",
+          "route": "#/quiz-setup/nha-ccma"
+        },
+        {
+          "examId": "nha-cpct-a",
+          "source": "/exams/nha-cpct-a/free-practice-exam/",
+          "route": "#/quiz-setup/nha-cpct-a"
+        },
+        {
+          "examId": "nha-cpt",
+          "source": "/exams/nha-cpt/free-practice-exam/",
+          "route": "#/quiz-setup/nha-cpt"
+        },
+        {
+          "examId": "nln-nex",
+          "source": "/exams/nln-nex/free-practice-exam/",
+          "route": "#/quiz-setup/nln-nex"
+        }
+      ],
+      "analyticsStubbed": true,
+      "flutterBootstrapPaused": true
+    },
+    "cleanup": {
+      "contextsClosed": 16,
+      "browserClosed": true,
+      "serverStarted": false,
+      "serverClosed": true
+    }
+  },
+  "websiteAnalytics": {
+    "mode": "live",
+    "states": [
+      "fresh",
+      "allow",
+      "decline",
+      "blocked",
+      "GPC"
+    ],
+    "measurement": "G-0B4YPQ6YBM",
+    "time": "2026-12-14T21:46:17.523Z",
+    "sha256": "580bc133f730848cc04d826c68fa8e013401aaee6bfb226742cf88275f560502",
+    "passed": true
+  },
+  "bundleBefore": {
+    "time": "2026-12-14T21:45:58.972746+00:00",
+    "build": {
+      "app_name": "mastery_scrubs",
+      "version": "2.7.9",
+      "build_number": "37",
+      "package_name": "mastery_scrubs"
+    },
+    "match": 96,
+    "total": 96,
+    "hash": "1c3c141ccd8adaa1779e789b0f29f43f59572422503be08cc4c25b3fc42791cd",
+    "appFiles": {
+      "flutter_bootstrap.js": "ca4eac92c79cb0ae6cc9fefa4b03db7621542cfca76c7768e4681a2cc4181a27",
+      "index.html": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "main.dart.js": "abb047aa7d8744132fc2b755bf86d2fa392875290c1611de9ef4324c03b3d01b",
+      "version.json": "f52f50c4d42ffd235d5458909800bf32dc3ab73098015b3ab5d4594f799a5579"
+    }
+  },
+  "bundleAfter": {
+    "time": "2026-12-14T21:46:18.472273+00:00",
+    "build": {
+      "app_name": "mastery_scrubs",
+      "version": "2.7.9",
+      "build_number": "37",
+      "package_name": "mastery_scrubs"
+    },
+    "match": 96,
+    "total": 96,
+    "hash": "1c3c141ccd8adaa1779e789b0f29f43f59572422503be08cc4c25b3fc42791cd",
+    "appFiles": {
+      "flutter_bootstrap.js": "ca4eac92c79cb0ae6cc9fefa4b03db7621542cfca76c7768e4681a2cc4181a27",
+      "index.html": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "main.dart.js": "abb047aa7d8744132fc2b755bf86d2fa392875290c1611de9ef4324c03b3d01b",
+      "version.json": "f52f50c4d42ffd235d5458909800bf32dc3ab73098015b3ab5d4594f799a5579"
+    }
+  }
+}
