@@ -33,10 +33,10 @@
 <meta name="twitter:description" content="{{ .Page.Description }}">
 <meta name="twitter:image" content="{{ $card.image | absURL }}">
 <meta name="twitter:image:alt" content="{{ $card.alt }}">
+{{ partial "components/website_ga4.html" (dict "Page" .Page "Exam" ($examID | default "")) }}
 {{ else }}<meta name="robots" content="noindex">{{ end }}
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#142e3b">
-{{ partial "components/website_ga4.html" . }}
 {{- $script := resources.Get "js/site.js" | minify | fingerprint -}}
 <script defer src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}"></script>
 {{ if .Page.Params.math }}

@@ -507,6 +507,59 @@ try {
     return { visibleNavigation: true, nativeFAQ: true, usableChecklist: true };
   }, { javaScriptEnabled: false }));
 
+  if (appPreview && analyticsLoader) await check('Campaign attribution from study pages to the matching app quiz', () => usePage(390, async (page) => {
+    const catalog = JSON.parse(await readFile(new URL('../data/social_share.json', import.meta.url), 'utf8'));
+    const expected = { utm_source: 'google', utm_medium: 'cpc', utm_campaign: 'scrubs_qa', gclid: 'fixture-id' };
+    const params = new URLSearchParams({ ...expected, attemptId: 'private', email: 'private', answer: 'private',
+      landing_exam_id: 'incorrect', landing_page: 'private', utm_term: 'private@example.org' });
+    const results = [];
+    for (const { examId, route } of Object.values(catalog.exams)) {
+      const sample = route + 'free-practice-exam/';
+      if (!await stat(path.join(build, sample, 'index.html')).catch(() => null)) continue;
+      await ready(page, route + 'cheat-sheet/?' + params + '#private');
+      for (const destination of [route, sample, '/app/']) {
+        const source = new URL(page.url()).pathname;
+        const config = await page.evaluate(() => window.dataLayer.map(entry => [...entry]));
+        const commands = config.filter(([event]) => event === 'config');
+        assert.equal(commands.length, 1);
+        const [, id, settings] = commands[0];
+        assert.equal(id, new URL(analyticsLoader).searchParams.get('id'));
+        const tracked = new URL(settings.page_location);
+        assert.equal(tracked.origin, 'https://pathtoscrubs.com');
+        assert.equal(tracked.pathname, source);
+        assert.equal(tracked.hash, '');
+        assert.deepEqual(Object.fromEntries(tracked.searchParams), expected);
+        assert(!settings.page_referrer.includes('private'));
+        assert.equal(settings.allow_google_signals, false);
+        assert.equal(settings.allow_ad_personalization_signals, false);
+        assert.deepEqual(config.find(([event]) => event === 'consent')[2], {
+          analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'
+        });
+        // A local #fragment keeps the current address without leaving the page.
+        const links = await page.locator('a[href]:not([href^="#"])').evaluateAll(items => items.map(item => item.href));
+        for (const link of links) {
+          const url = new URL(link);
+          if (url.origin === baseURL && url.pathname === '/app/' && !url.hash) {
+            assert.equal(url.searchParams.get('landing_exam_id'), examId);
+            assert.equal(url.searchParams.get('landing_page'), source);
+          }
+          assert(!url.search.includes('private') && !url.search.includes('incorrect'), 'Private query propagated to ' + url.pathname);
+          if (url.origin !== baseURL || url.pathname.endsWith('.pdf')) assert(!url.search.includes('scrubs_qa'));
+        }
+        const target = links.map(h => new URL(h)).find(url => url.origin === baseURL && url.pathname === destination &&
+          (destination === '/app/' ? url.hash === '#/quiz-setup/' + examId : !url.hash));
+        assert(target, source + ' must link to ' + destination);
+        assert.deepEqual(Object.fromEntries(target.searchParams), destination === '/app/'
+          ? { ...expected, landing_app_family: 'scrubs', landing_exam_id: examId, landing_page: sample } : expected);
+        await page.goto(target.href, { waitUntil: 'load' });
+        assert.equal(page.url(), target.href);
+      }
+      results.push({ examId, source: sample, route: new URL(page.url()).hash });
+    }
+    assert(results.length > 0);
+    return { results, analyticsStubbed: true, flutterBootstrapPaused: true };
+  }));
+
   await check('Every internal link and fragment resolves', () => usePage(1280, async (page) => {
     const paths = [...localLinks].sort();
     assert(paths.includes('/exams/') && paths.includes('/getting-started/') && paths.includes('/app/'));
