@@ -1,0 +1,79 @@
+{
+  "status": "FIRST_QUESTION_RELEASE_COMPLETE_GLOSSARY_REQUIRED",
+  "application": "Scrubs",
+  "workflow": "Growth",
+  "examId": "nha-cpct-a",
+  "phase": 1,
+  "introduction": 6,
+  "publishedQuestions": 300,
+  "publishedAdditions": 300,
+  "publishedReplacements": 0,
+  "publishedDeletions": 0,
+  "acceptedQuestions": 300,
+  "diagrams": 44,
+  "questionIndices": 12,
+  "catalogDocuments": 3,
+  "sharedPools": 6,
+  "freePoolUnion": 154,
+  "firstReleaseVerified": true,
+  "questionSubmissionThisVisit": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  },
+  "atUtc": "2026-12-14T06:39:04.274095+00:00",
+  "pairedRelease": {
+    "path": "mastery-scrubs/nha/nha-cpct-a/qa/growth-phase1-delivery-20261213/release/paired-release-verified.json",
+    "sha256": "cc54119a7d54565023197454102fb49061cfeff8a463ad643e0358c40764471e"
+  },
+  "verifiedDelivery": {
+    "path": "mastery-scrubs/nha/nha-cpct-a/qa/growth-phase1-delivery-20261213/release/verified-delivery.json",
+    "sha256": "100db0f21c276d24d646d9370ee8c01dd3e50e93621e3260d983a5e4759a347c"
+  },
+  "linkedin": {
+    "status": "published_verified",
+    "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7538129744446283776/",
+    "receipt": {
+      "path": "mastery-scrubs/nha/nha-cpct-a/qa/growth-phase1-delivery-20261213/release/linkedin-publication.json",
+      "sha256": "c931cba6a1a37fe830767a036dd8a239623b8857736b8c032b680fde140c229d"
+    }
+  },
+  "remainingCompletionPhaseIds": [
+    2,
+    3
+  ],
+  "remainingQuestionPairs": 600,
+  "futurePlanTotal": 900,
+  "glossary": {
+    "state": "856missingeligibleterms_prepared_unsubmitted",
+    "missingEligibleTerms": 856,
+    "providerRequestsPrepared": 43,
+    "reviewed": 0,
+    "accepted": 0,
+    "published": 0,
+    "owner": "542cbc02-d728-4717-867d-76518cc69b34"
+  },
+  "nextPreparationExamId": "nha-cpt",
+  "nextPreparationPhase": 1,
+  "nextPreparationIntroduction": 7,
+  "nextPreparationStarted": false,
+  "browserCleanup": {
+    "path": "mastery-scrubs/nha/nha-cpct-a/qa/growth-phase1-delivery-20261213/release/released-client/browser-cleanup.json",
+    "sha256": "757894fcc78d6f39ce44072982cbb2c8d12f2933b7b0aac897ba6b24c5e288b7"
+  },
+  "practiceDirectory": {
+    "status": "not_applicable",
+    "reason": "Allnine Mastery directories excludeScrubs; PathToScrubs paired release complete."
+  },
+  "firebaseRulesFunctionsPermissionsChanged": false,
+  "appOrSharedSourceChanged": false,
+  "appBuilt": false,
+  "websiteSourceCommit": "f85edfb00716e1b5b3f4119bed73d440c0b3a471",
+  "hostingVersionId": "ff20478e-9f1d-437c-aba2-fa23e4293c78",
+  "websiteDeployed": true,
+  "ownerSuccessorEvidence": {
+    "path": "mastery-scrubs/nha/nha-cpct-a/qa/growth-phase1-delivery-20261213/official-recheck.json",
+    "sha256": "8601ab765f49142cc9a8db82a31700a52c5de7fbc1be59c969f0cf33d55352b9"
+  }
+}

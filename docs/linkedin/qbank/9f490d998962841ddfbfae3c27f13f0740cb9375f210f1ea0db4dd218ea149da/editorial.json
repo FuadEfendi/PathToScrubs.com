@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "reviewedAtUtc": "2026-12-14T06:35:53.657993+00:00",
+  "primary": "542cbc02-d728-4717-867d-76518cc69b34",
+  "postSha256": "a33c60a6bb8718fd32289c923e7832d9af28740a58651093e3de2989bb2dbe46",
+  "imageSha256": "6c46b94c2284c8e3b9d60664805997ed7d1aa80ce8ea217de269ada23f94af32",
+  "captionReviewed": true,
+  "imageReviewed": true,
+  "sourceLinksReviewed": true,
+  "finding": "Faithful publicsampleQuestion1:18/9mmHg falls below20/10 butstandingdizziness is an independent abnormal STEADIcriterion. Caption invitesreasoningwithoutclaimingscoreorpracticalcompetency. Exact300singleanswer/5domains,42pagePDF+6sheets,Jan13,2027planmatchliveQA. All4relevanttags, reviewedmist/tealCPCT/Afeedcard, actualsampleanddatedupdateanchorschecked.",
+  "visualEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpct-a/qa/growth-phase1-delivery-20261213/website/exam-card-feed.png"
+}

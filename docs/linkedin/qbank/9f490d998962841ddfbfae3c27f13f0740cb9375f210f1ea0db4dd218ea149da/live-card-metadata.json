@@ -1,0 +1,18 @@
+{
+  "url": "https://pathtoscrubs.com/exams/nha-cpct-a/updates/#release-2026-12-14",
+  "meta": {
+    "og:title": "NHA CPCT/A Updates & Feedback",
+    "og:description": "See NHA CPCT/A practice-bank release details and how to report a specific question or study-resource concern to Path to Scrubs.",
+    "og:url": "https://pathtoscrubs.com/exams/nha-cpct-a/updates/",
+    "og:type": "website",
+    "og:site_name": "Path to Scrubs",
+    "og:image": "https://pathtoscrubs.com/images/social/nha-cpct-a-8ab5bdab850b2ce4.png",
+    "og:image:secure_url": "https://pathtoscrubs.com/images/social/nha-cpct-a-8ab5bdab850b2ce4.png",
+    "og:image:type": "image/png",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "og:image:alt": "NHA Certified Patient Care Technician/Assistant (CPCT/A) Practice Tests preparation with Path to Scrubs"
+  },
+  "htmlSha256": "e97d8ebfc94054dce2034a784d8b5645e09c3d31fc98d2d07f358ac9b1deef98",
+  "fetchMethod": "Node fetch; Python urllib defaultUA received403, not an access gate."
+}
