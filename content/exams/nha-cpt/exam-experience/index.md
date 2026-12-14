@@ -8,7 +8,7 @@ app_family: scrubs
 resource_category: clinical-certification
 weight: 40
 date: 2026-12-14
-draft: true
+draft: false
 ---
 
 ## Rehearse the current examination conditions

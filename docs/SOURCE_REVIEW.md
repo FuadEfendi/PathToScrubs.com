@@ -60,3 +60,12 @@ The December 13 official delivery recheck retains the CPCT/A identity and the pu
 The first phase has 300 accepted and published original single-answer questions: 129 Patient Care, 57 Compliance, Safety, and Professional Responsibility, 48 Infection Control, 36 Phlebotomy and Nonblood Specimen Collection, and 30 EKG. Exact question, index, asset and catalog readback passes. The ten-question public sample covers all five domains in a 4/2/2/1/1 mix, with four actual-source diagrams. It is a compact overview; practical competency requires separate assessment. Existing titles, the accepted full article, 42-page full PDF, six SVGs and six-page compact PDF are preserved.
 
 Evidence: `../../tokenizer-db/mastery-scrubs/nha/nha-cpct-a/qa/growth-phase1-delivery-20261213/official-recheck.json`, `release/publication-readback.json`, `release/primary-sample-curation.json` and `website-preparation/`. This source entry precedes separate deployment, live and running-app verification. No new question submission: 0 phases, 0 questions, 0 additions, 0 replacements.
+
+
+## December 14 NHA CPT study-resource release
+
+The current NHA CPT offering and product-change notices were rechecked December 14. The controlling test plan is based on the 2024 job analysis, with the updated examination released January 7, 2026: 100 scored and 20 pretest items in two hours. No exact final sitting or later distinct CPT successor was found in the bounded issuer check. The credential's documented live-collection requirements remain separate from study resources.
+
+The overview, blueprint, study plan, testing-conditions guide and complete Quick Review are ready for publication. The article has four reviewed diagrams, a refreshed 32-page full PDF, six fully reviewed A4 SVG reference sheets and a six-page vector compact PDF. Current clinical protocol facts reuse the exact accepted article's dated primary-source review; all six sheets and both print editions have complete local QA. The question bank and public sample remain in preparation, with no CPT practice-start link or available question count. Existing six banks remain unchanged.
+
+Evidence: `../../tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/growth-svg-delivery-20261214/sheet-acceptance.json`, `official-recheck.json` and the resource-release receipt in that same directory. This entry records source readiness; deployment and live readback are separate. Question submission: 0 phases, 0 questions, 0 replacements, 0 additions.

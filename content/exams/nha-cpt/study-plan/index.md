@@ -8,7 +8,7 @@ app_family: scrubs
 resource_category: clinical-certification
 weight: 30
 date: 2026-12-14
-draft: true
+draft: false
 ---
 
 Start by checking your NHA eligibility pathway, required live collections and examination date. Then use the [five-domain blueprint](../exam-blueprint/) to organize knowledge practice. The plan below is a study method, not a promise of readiness after a fixed number of days.

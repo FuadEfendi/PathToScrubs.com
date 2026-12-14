@@ -1,0 +1,166 @@
+{
+  "examId": "nha-cpt",
+  "workflow": "Growth",
+  "sourceRows": [
+    {
+      "source": "content/exams/nha-cpt/_index.md",
+      "sha256": "602a6c4046bc21a4912dc4dda905ae6d468167967ec3d6554a93b077a8a2fc1d",
+      "title": "NHA Certified Phlebotomy Technician (CPT)",
+      "draft": false
+    },
+    {
+      "source": "content/exams/nha-cpt/exam-blueprint/index.md",
+      "sha256": "d82b7965c8155a30a6de89a44299cc4cbca8095c1d476076d2088afdb436eb1b",
+      "title": "NHA CPT Exam Blueprint",
+      "draft": false
+    },
+    {
+      "source": "content/exams/nha-cpt/study-plan/index.md",
+      "sha256": "e9480dc79d4bb39654b5d871f33c07941e980e7d9f110ab5c017622deff35dff",
+      "title": "NHA CPT Study Plan",
+      "draft": false
+    },
+    {
+      "source": "content/exams/nha-cpt/exam-experience/index.md",
+      "sha256": "af7c48f084e00f26b03b2460fd01be8673785ca3bf42db8d7b5ac74b80259d30",
+      "title": "NHA CPT Testing Conditions and Preparation",
+      "draft": false
+    },
+    {
+      "source": "content/exams/nha-cpt/free-practice-exam/index.md",
+      "sha256": "5af774890d240486ab0725e8fe642fdc0538b2b98545e66c91f43dd7c46ef99f",
+      "title": "NHA CPT Sample Questions",
+      "draft": true
+    },
+    {
+      "source": "content/exams/nha-cpt/cheat-sheet/index.md",
+      "sha256": "1b0f80df149d0aaa1b0ea8ca125c2587c3ed8a361dde92a51518ba5708f9aee4",
+      "title": "NHA CPT Quick Review and Quick Reference",
+      "draft": false
+    }
+  ],
+  "resourceReview": {
+    "examId": "nha-cpt",
+    "workflow": "Growth",
+    "visit": "growth-svg-delivery-20261214-resource-release",
+    "phase": 1,
+    "route": "/exams/nha-cpt/",
+    "stage": "resource_release",
+    "roles": {
+      "hub": {
+        "disposition": "created",
+        "source": "content/exams/nha-cpt/_index.md",
+        "sha256": "602a6c4046bc21a4912dc4dda905ae6d468167967ec3d6554a93b077a8a2fc1d",
+        "finding": "Published-resource candidate: exact current NHA/phlebotomy identity, source/eligibility distinctions, links to four usable child resources and both PDFs; question bank explicitly in preparation."
+      },
+      "exam-blueprint": {
+        "disposition": "created",
+        "source": "content/exams/nha-cpt/exam-blueprint/index.md",
+        "sha256": "d82b7965c8155a30a6de89a44299cc4cbca8095c1d476076d2088afdb436eb1b",
+        "finding": "Created five-domain map with actual tasks, 100 scored versus120 administered, January2026 applicability and integrated core knowledge."
+      },
+      "study-plan": {
+        "disposition": "created",
+        "source": "content/exams/nha-cpt/study-plan/index.md",
+        "sha256": "e9480dc79d4bb39654b5d871f33c07941e980e7d9f110ab5c017622deff35dff",
+        "finding": "Created error/correction/fresh-check method, six-step specimen walkthrough and explicit09:10-to10:20 processing example:70minutes exceeds the supplied60-minute limit."
+      },
+      "exam-experience": {
+        "disposition": "created",
+        "source": "content/exams/nha-cpt/exam-experience/index.md",
+        "sha256": "af7c48f084e00f26b03b2460fd01be8673785ca3bf42db8d7b5ac74b80259d30",
+        "finding": "Created distinct official testing-conditions guide: PSI calculator/whiteboard/no-scratch-paper change, route limits, appointment and practical-eligibility distinction. No population difficulty report claimed."
+      },
+      "free-practice-exam": {
+        "disposition": "reviewed",
+        "source": "content/exams/nha-cpt/free-practice-exam/index.md",
+        "sha256": "5af774890d240486ab0725e8fe642fdc0538b2b98545e66c91f43dd7c46ef99f",
+        "finding": "Retained private draft until accepted published QBank records exist; excluded from production and intentionally404. No fabricated sample or CPT practice-start link.",
+        "draft": true,
+        "pending_release": "Curate only after accepted published CPT QBank records exist."
+      },
+      "cheat-sheet": {
+        "disposition": "updated",
+        "source": "content/exams/nha-cpt/cheat-sheet/index.md",
+        "sha256": "1b0f80df149d0aaa1b0ea8ca125c2587c3ed8a361dde92a51518ba5708f9aee4",
+        "finding": "Complete accepted article, four accepted figures, six fully reviewed A4 sheets and vector compactPDF6pages/1.11MB; fullPDFre-exported32pages/0.88MB. All32fullpages and sixcolor/grayscalecompactpages visually inspected. Exact eight named downloads and24actual-consumer figurecases pass. No clinical article text changed; only completed-resource metadata and links added.",
+        "fullPdf": {
+          "file": "nha-cpt-cheat-sheet-full.pdf",
+          "sha256": "b0da2dac37f82de03307c61d1f661c8c72bd5c2f8e090fa2a52528cf4d3d0625",
+          "pages": 32,
+          "bytes": 879926
+        },
+        "compactPdf": "nha-cpt-cheat-sheet.pdf",
+        "sheetExport": "mastery-scrubs/nha/nha-cpt/qa/growth-svg-delivery-20261214/sheet-export.json",
+        "sheetReview": "mastery-scrubs/nha/nha-cpt/qa/growth-svg-delivery-20261214/sheet-acceptance.json"
+      },
+      "official-resources": {
+        "disposition": "included",
+        "inRole": "hub",
+        "anchor": "official-resources",
+        "finding": "Four direct issuer sources have distinct purposes on the hub; a separate URL would duplicate that useful list."
+      },
+      "scenario-guide": {
+        "disposition": "not_applicable",
+        "finding": "The study plan teaches a repeatable collection walkthrough and a worked timing correction; later bank-derived sample explanations teach their actual scenarios. No separate scenario URL is needed now."
+      }
+    }
+  },
+  "optionalResources": {
+    "version-change": "No distinct later CPT version or transition page needed beyond the blueprint and testing guide.",
+    "handbook": "No handbook offering admitted or generated; official handbook is linked."
+  },
+  "discoveryReview": {
+    "routes": [
+      "/",
+      "/exams/",
+      "/exams/nha/"
+    ],
+    "finding": "Added CPT as a clinical-certification resource offering via existing data selectors, separate from the four entrance banks and six released banks. resources_available true, practice_available false. NHA directory and homepage/directory clinical copy name phlebotomy and truthful in-preparation question state. Existing titles and counts preserved; corrected obsolete directory description that called released CCMA unreleased.",
+    "sourceHashes": {
+      "data/exams.yaml": "91037387be4c9a92cdeae05bdf03559cbed361c7a65283d1c31cab5d3d2dcdb9",
+      "content/exams/_index.md": "10a2b7b7ba1ddb7a6d1b5487576c5a11408cb0cd3cbe7dd601546cf177708e54",
+      "content/exams/nha/_index.md": "b578a7dcb171897cbeeb26a2938f568a5a9dc64bf79085a39d540a545398769d",
+      "layouts/home.html": "2ce30b3a4ccd17b01b4f1a5a758cfbb7d3d9dc4550c5ec2c8e2134e7fe910646",
+      "layouts/_default/exams.html": "3bfdca5f16e9838c971154ec0d0bbf2c0635c44a193638aff9748384e840fe02"
+    }
+  },
+  "status": "RESOURCE_RELEASE_SOURCE_READY",
+  "checkedAtUtc": "2026-12-14T16:00:59.365053+00:00",
+  "articleAcceptance": "mastery-scrubs/nha/nha-cpt/qa/growth-svg-delivery-20261214/sheet-acceptance.json",
+  "sharedJavascriptChanged": false,
+  "appBuild": false,
+  "deployed": false,
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  },
+  "pending_release": "Source ready for this five-page resource release; live exact-byte/download/card verification follows deployment. CPT question bank, sample, catalog activation and release notification remain a separate future first-QBank stage.",
+  "practiceDirectory": {
+    "status": "inapplicable",
+    "finding": "All nine Mastery practice-directory sites are outside Scrubs. This release updates paired PathToScrubs.com discovery and accepted PDF links."
+  },
+  "notification": {
+    "linkedin": "Not triggered: resource-only delivery, no verified QBank release. Preserve existing posts.",
+    "newsletter": "Not applicable to this Growth resource-only visit."
+  },
+  "scopeReconciliation": {
+    "rule": "docs/EXAM_QUEUE_WORKFLOW.md#ready-delivery-before-new-preparation",
+    "branch": "Earlier SVG output actionable: delivery-only; no new selected question cohort this invocation.",
+    "nextPreparation": "Same CPT introduction7 / Phase1,300additions,0replacements on next owner continuation after source prerequisites.",
+    "newModelRequests": 0
+  },
+  "appPreservation": "96files exact prior reviewed2.7.9(31), no app build/source/counter change; existing bundle reused for the website release.",
+  "validation": {
+    "sourceLocalSelectedCases": 26,
+    "generalBrowserChecks": 16,
+    "repositoryTestsPassed": 8,
+    "socialCards": 8,
+    "socialPages": 60,
+    "appFilesMatchPriorReviewedAndBuild": 96,
+    "screenshots": "Primary reviewed new CPT card, desktop hub, narrow blueprint, every sheet color/grayscale and fullPDFall32pages.",
+    "initialHarnessDiagnostics": "Custom release checker initially denied its own root route and compared a CSS-uppercase tag case-sensitively. Corrected only the QA helper; final26cases pass. No product workaround."
+  }
+}

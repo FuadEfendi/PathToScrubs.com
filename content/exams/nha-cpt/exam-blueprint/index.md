@@ -8,7 +8,7 @@ app_family: scrubs
 resource_category: clinical-certification
 weight: 20
 date: 2026-12-14
-draft: true
+draft: false
 ---
 
 The [current NHA CPT detailed plan](https://info.nhanow.com/hubfs/Test%20Plans/nha-2025-cpt-test-plan.pdf) is based on a **job analysis completed in 2024**. The updated examination began **January 7, 2026**. The year in the PDF filename is not a different job-analysis year.

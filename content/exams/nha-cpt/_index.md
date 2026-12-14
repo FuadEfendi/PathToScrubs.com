@@ -1,13 +1,13 @@
 ---
 title: NHA Certified Phlebotomy Technician (CPT)
 linkTitle: NHA CPT
-description: Prepare for NHA's Certified Phlebotomy Technician (CPT) exam with a five-domain blueprint, a practical study plan and current testing conditions. Knowledge practice does not replace required live collections.
+description: Prepare for NHA's Certified Phlebotomy Technician exam with a five-domain blueprint, study plan, full review and printable reference sheets. Live collection requirements are separate.
 layout: single
 exam_id: nha-cpt
 app_family: scrubs
 resource_category: clinical-certification
 date: 2026-12-14
-draft: true
+draft: false
 ---
 
 NHA's **Certified Phlebotomy Technician (CPT)** credential concerns phlebotomy: preparing patients, collecting suitable specimens and preserving their identity and quality through processing. This is a U.S. healthcare certification, separate from nursing entrance tests and other credentials that share the letters CPT.
@@ -18,7 +18,7 @@ The [NHA CPT test plan](https://info.nhanow.com/hubfs/Test%20Plans/nha-2025-cpt-
 
 Use the [exam blueprint](exam-blueprint/) to connect each domain to work you can practise. The [study plan](study-plan/) shows how to diagnose an error and check the correction. The [testing-conditions guide](exam-experience/) distinguishes official timing and PSI tools from this independent practice product.
 
-The Path to Scrubs CPT question bank is **in preparation**. No available CPT question count or practice-start link is claimed here. The article and its two printable editions will be linked when reviewed and usable.
+The Path to Scrubs CPT question bank is **in preparation**. You can use the [Quick Review and Quick Reference](cheat-sheet/) now, with its **32-page full review PDF**, **six-page printable reference PDF** and six individual A4 SVG sheets.
 
 ## Check eligibility separately from studying
 

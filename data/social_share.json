@@ -91,6 +91,21 @@
       "svgSha256": "8ab5bdab850b2ce40bddc3964cdc1fda2a473e9ec41afa0bccfb3491641d24e5",
       "pngSha256": "6c46b94c2284c8e3b9d60664805997ed7d1aa80ce8ea217de269ada23f94af32"
     },
+    "nha-cpt": {
+      "examId": "nha-cpt",
+      "title": "NHA Certified Phlebotomy Technician (CPT)",
+      "label": "NHA CPT",
+      "route": "/exams/nha-cpt/",
+      "source": "content/exams/nha-cpt/_index.md",
+      "alt": "NHA Certified Phlebotomy Technician (CPT) preparation with Path to Scrubs",
+      "image": "/images/social/nha-cpt-02600b652a1b44e2.png",
+      "svg": "/images/social/nha-cpt-02600b652a1b44e2.svg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/png",
+      "svgSha256": "02600b652a1b44e284e965dd873024a6d1f2c78912d82befb2f23baed0ff4436",
+      "pngSha256": "0d35ea753991d7a1e10837f9513b3803ca8a304bf59426f37bbc0ebf6241f494"
+    },
     "nln-nex": {
       "examId": "nln-nex",
       "title": "NLN Nursing Entrance Exam (NEX)",

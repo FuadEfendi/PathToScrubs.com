@@ -1,5 +1,5 @@
 ---
 title: Find your entrance exam
-description: Compare ATI TEAS 7, HESI A2, NLN NEX and Kaplan KNAT subjects and available practice. Each has its own 300-question bank; your nursing program decides which exam and requirements apply. NHA CCMA clinical certification study resources are also available; its practice bank remains unreleased.
+description: Compare four nursing entrance banks with 300 questions each. Explore separate NHA CCMA and CPCT/A practice, plus CPT phlebotomy study guides and printable reviews.
 layout: exams
 ---
