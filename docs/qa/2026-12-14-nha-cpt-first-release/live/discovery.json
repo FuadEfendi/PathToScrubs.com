@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "examId": "nha-cpt",
+  "checks": {
+    "directory": true,
+    "familyNHA": true,
+    "homepage": true,
+    "navigation": true,
+    "sitemap": true,
+    "libraryFullNameAndCode": true
+  },
+  "evidence": [
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-14-nha-cpt-first-release/live/selected-browser.json",
+      "sha256": "7f4202392625eef4e6ff0b7a654576527423cc3fc6508849d4dc966a8dabc427",
+      "jsonPointer": "/status"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-14-nha-cpt-first-release/live/exact-live-routes.json",
+      "sha256": "cc898caaac6156e2803e304768cfc14cba7c06360f4ad3f9e651beb0681c4e05",
+      "jsonPointer": "/status"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-14-nha-cpt-first-release/live/app-browser.json",
+      "sha256": "dfd8364b475453051a175ae3bf32f161c10b151bd8cc8884417cadae5c3d192d",
+      "jsonPointer": "/status"
+    }
+  ]
+}

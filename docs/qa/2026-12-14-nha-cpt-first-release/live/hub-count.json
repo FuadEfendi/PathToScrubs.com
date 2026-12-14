@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "examId": "nha-cpt",
+  "visibleCount": 300,
+  "observedText": "300 original single-answer questions",
+  "evidence": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-14-nha-cpt-first-release/live/exact-live-routes.json",
+    "sha256": "cc898caaac6156e2803e304768cfc14cba7c06360f4ad3f9e651beb0681c4e05",
+    "jsonPointer": "/rows/3"
+  }
+}

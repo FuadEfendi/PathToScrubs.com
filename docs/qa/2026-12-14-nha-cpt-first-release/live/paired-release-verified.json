@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "application": "Scrubs",
+  "examId": "nha-cpt",
+  "publishedItemCount": 300,
+  "itemUnit": "questions",
+  "checkedAt": "2026-12-14T20:23:37.990933+00:00",
+  "workflow": "Growth",
+  "checks": {
+    "websitePublished": true,
+    "webAppServing": true,
+    "discoveryVerified": true,
+    "countsVerified": true,
+    "publicSampleVerified": true,
+    "socialPreviewVerified": true
+  },
+  "hubUrl": "https://pathtoscrubs.com/exams/nha-cpt/",
+  "sampleUrl": "https://pathtoscrubs.com/exams/nha-cpt/free-practice-exam/#question-9",
+  "updateUrl": "https://pathtoscrubs.com/exams/nha-cpt/updates/#release-2026-12-14",
+  "deployment": {
+    "origin": "https://pathtoscrubs.com",
+    "sourceCommit": "6cf1dc097ec35f141ffb3482fe5a9ae93b2d2773",
+    "versionId": "e2387b4e-faee-4715-b9eb-4061840143b6"
+  },
+  "socialImages": {
+    "site": {
+      "url": "https://pathtoscrubs.com/images/social/site-01ee8cdf32251b31.png",
+      "sha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "width": 1200,
+      "height": 630
+    },
+    "exam": {
+      "url": "https://pathtoscrubs.com/images/social/nha-cpt-02600b652a1b44e2.png",
+      "sha256": "0d35ea753991d7a1e10837f9513b3803ca8a304bf59426f37bbc0ebf6241f494",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "evidence": [
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-14-nha-cpt-first-release/live/deployment.json",
+      "sha256": "4604763b0cbfde444ecf94c8495db2c8adc07a64b0451f8216f0034abdf819a1"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-14-nha-cpt-first-release/live/app-browser.json",
+      "sha256": "dfd8364b475453051a175ae3bf32f161c10b151bd8cc8884417cadae5c3d192d"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-14-nha-cpt-first-release/live/discovery.json",
+      "sha256": "a0902e1ec6b4d215dd5f34a10a2a622e8e78209868d2d4a16bc79f974d5d2197"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-14-nha-cpt-first-release/live/counts.json",
+      "sha256": "4ce6e83e0db4e725626f9e51ae77555b7b037078d8587b42a4551ecfc1003d84"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-14-nha-cpt-first-release/live/public-sample.json",
+      "sha256": "a5fc66c935058511feaf374ce6226ebaa04fa41d333a257ad7e6de240b222b05"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-14-nha-cpt-first-release/live/social.json",
+      "sha256": "2f18f293a6a933e085748414c5aa5f7703647d71711a3dcaf643f5076a6a7ab8"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/growth-phase1-delivery-20261214/backend-preflight/post-question-publication-v2/readback-summary.json",
+      "sha256": "a3df11fc743516019aeb5f2628a23e8b9cbc74aebce4bfe1e8a6750c1fbd879e"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-14-nha-cpt-first-release/live/catalog-count.json",
+      "sha256": "c9cd77a0b9b9db32972407fc6c81cfc7e09049edcefff4b63f369c91e4f8bf46"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-14-nha-cpt-first-release/live/serving-index-count.json",
+      "sha256": "7b96037ce1b7e7ea4af92b6634c23605f3819fab3503e4700410c38d9b932c7b"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-14-nha-cpt-first-release/live/hub-count.json",
+      "sha256": "e5db15042e99b4b248e43ee7bf6090b00e593a5082af78dab7187c13ec985d52"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-14-nha-cpt-first-release/live/app-browser.json",
+      "sha256": "dfd8364b475453051a175ae3bf32f161c10b151bd8cc8884417cadae5c3d192d"
+    }
+  ],
+  "linkedinPublication": "Separate REST publisher and published_verified receipt required after this gate."
+}

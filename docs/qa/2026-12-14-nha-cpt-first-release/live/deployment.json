@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "environment": "production",
+  "origin": "https://pathtoscrubs.com",
+  "sourceCommit": "6cf1dc097ec35f141ffb3482fe5a9ae93b2d2773",
+  "versionId": "e2387b4e-faee-4715-b9eb-4061840143b6",
+  "checkedAtUtc": "2026-12-14T20:23:37.990933+00:00",
+  "uploadedAssets": 12,
+  "newAppAssetUploads": 0,
+  "evidence": [
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-14-nha-cpt-first-release/live/deploy.log",
+      "sha256": "823138d1d46f807178d735c8d4a9e3e17b97026293f4fffceecb16b14ef5cc4c",
+      "jsonPointer": ""
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-14-nha-cpt-first-release/live/exact-live-routes.json",
+      "sha256": "cc898caaac6156e2803e304768cfc14cba7c06360f4ad3f9e651beb0681c4e05",
+      "jsonPointer": "/status"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-14-nha-cpt-first-release/live/http-live.json",
+      "sha256": "497e5ee8981ce149244fd99b747d09b02c669aa68789f10b17480eb57b752f16",
+      "jsonPointer": "/status"
+    }
+  ],
+  "appPreservation": "Exact96reviewed31files reused from existing saved release; staged37leftbyte-identical. Shared lock released. First read saw2transitioning edge responses; later exact root/sitemap hashes and full93of93PASS saved separately."
+}

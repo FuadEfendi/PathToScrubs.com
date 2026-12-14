@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "examId": "nha-cpt",
+  "questionCount": 300,
+  "interpretation": "Catalog identity config_exams/nha-cpt plus existing question-index count contract; catalog has no separate static questionCount field. Running Library displays300 from this contract.",
+  "catalog": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/growth-phase1-delivery-20261214/backend-preflight/release-preparation-v1/catalog-readback-v1.json",
+    "sha256": "e81d9599988223363661b05ce59fa6db5f9019b70777597394fa7383ead222c8",
+    "jsonPointer": "/documents/0/data/id"
+  },
+  "index": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/growth-phase1-delivery-20261214/backend-preflight/post-question-publication-v2/question-indices.json",
+    "sha256": "1941593628056d7fda9c549f132fc6d1ede596522195e9b48fd9d80c47ae491a",
+    "jsonPointer": ""
+  },
+  "appLibrary": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-14-nha-cpt-first-release/live/app-browser.json",
+    "sha256": "dfd8364b475453051a175ae3bf32f161c10b151bd8cc8884417cadae5c3d192d",
+    "jsonPointer": "/visibleCount"
+  }
+}

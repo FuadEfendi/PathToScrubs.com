@@ -1,0 +1,71 @@
+{
+  "releaseKey": "qbank:scrubs:nha-cpt:release-2026-12-14",
+  "application": "Scrubs",
+  "examId": "nha-cpt",
+  "author": "urn:li:organization:321641",
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "status": "published_verified",
+  "planSha256": "77fa96da2ebf82c418cbe66a8d45f5d6fda712e6bc7888f046dcaffaed4ec80b",
+  "postSha256": "7f9f07c51d66c8e4b6cafb9a637ef79fcb97cfd0bc25d460e8d2b25135e5724e",
+  "imageSha256": "0d35ea753991d7a1e10837f9513b3803ca8a304bf59426f37bbc0ebf6241f494",
+  "apiVersion": "202610",
+  "feedReconciledAtUtc": "2026-12-14T20:24:38.643307+00:00",
+  "sourceVerification": {
+    "status": "PASS",
+    "checkedAtUtc": "2026-12-14T20:24:38.818460+00:00",
+    "pages": {
+      "hub": {
+        "url": "https://pathtoscrubs.com/exams/nha-cpt/",
+        "sha256": "eb1f716bf872c6a17f3975e4b5760d8b4e0a9536a4c397a4630b2adb911f2f5c"
+      },
+      "update": {
+        "url": "https://pathtoscrubs.com/exams/nha-cpt/updates/#release-2026-12-14",
+        "sha256": "a595bec81af5f92e5f305309d6ca99de1d565c4dea34d2a9b3ee560ae186a65a"
+      },
+      "sample": {
+        "url": "https://pathtoscrubs.com/exams/nha-cpt/free-practice-exam/#question-9",
+        "sha256": "7a476057b90443a3ca8ea0e2f4da611cb9954faf701d51153263f323e516b53d"
+      }
+    },
+    "image": {
+      "url": "https://pathtoscrubs.com/images/social/nha-cpt-02600b652a1b44e2.png",
+      "sha256": "0d35ea753991d7a1e10837f9513b3803ca8a304bf59426f37bbc0ebf6241f494",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "imageUrn": "urn:li:image:D5610AQG0aplugG3ahw",
+  "imageInitializedAtUtc": "2026-12-14T20:24:39.063068+00:00",
+  "imageUploadedAtUtc": "2026-12-14T20:24:39.513432+00:00",
+  "requestedAtUtc": "2026-12-14T20:24:40.949804+00:00",
+  "requestSha256": "ab795767478970d77be9a4d5f53a1a58e8d75d7a9fa55d9796582974f833b8a5",
+  "postUrn": "urn:li:share:7538338195218817024",
+  "createdAtUtc": "2026-12-14T20:24:42.224241+00:00",
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7538338195218817024/",
+  "verifiedAtUtc": "2026-12-14T20:24:43.086789+00:00",
+  "copyVerified": true,
+  "authorVerified": true,
+  "visibilityVerified": true,
+  "articleVerified": true,
+  "imageVerified": true,
+  "postObservation": {
+    "id": "urn:li:share:7538338195218817024",
+    "author": "urn:li:organization:321641",
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "content": {
+      "article": {
+        "description": "See the NHA CPT practice release history, current question counts and feedback routes for Path to Scrubs' independent phlebotomy study resources.",
+        "thumbnail": "urn:li:image:D5610AQG0aplugG3ahw",
+        "source": "https://pathtoscrubs.com/exams/nha-cpt/updates/#release-2026-12-14",
+        "title": "NHA CPT Updates & Feedback"
+      }
+    }
+  },
+  "imageObservation": {
+    "id": "urn:li:image:D5610AQG0aplugG3ahw",
+    "owner": "urn:li:organization:321641",
+    "status": "AVAILABLE"
+  }
+}

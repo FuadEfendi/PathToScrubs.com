@@ -1,0 +1,8 @@
+{
+  "sourceCommit": "6cf1dc097ec35f141ffb3482fe5a9ae93b2d2773",
+  "sourceArchiveSha256": "7794d7bd464abae0e0e540e65fd5f53cb67513e57e21872803ed1e71410aaf89",
+  "source": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/nha-cpt-phase1-delivery-20261214/542cbc02-d728-4717-867d-76518cc69b34/content-release/source",
+  "appVersion": "2.7.9(31)",
+  "ownerStaged37Untouched": true,
+  "sharedDeploymentLock": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-state/website-deploy.lock"
+}

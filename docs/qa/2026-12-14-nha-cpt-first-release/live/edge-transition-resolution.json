@@ -1,0 +1,28 @@
+[
+  {
+    "route": "/",
+    "status": 200,
+    "headers": {
+      "cache-control": "public, max-age=0, must-revalidate, no-transform",
+      "cf-cache-status": "HIT",
+      "date": "Mon, 14 Dec 2026 20:19:54 GMT",
+      "etag": "\"3f9153aff52edf1af0143ce828f61aee\""
+    },
+    "sha256": "22a9ef34e9166043f3fc3940922c3941a5be6ac7332127ab85da3bb31ba6f21a",
+    "buildSha256": "22a9ef34e9166043f3fc3940922c3941a5be6ac7332127ab85da3bb31ba6f21a",
+    "cpt300": true
+  },
+  {
+    "route": "/sitemap.xml",
+    "status": 200,
+    "headers": {
+      "cache-control": "public, max-age=0, must-revalidate, no-transform",
+      "cf-cache-status": "HIT",
+      "date": "Mon, 14 Dec 2026 20:19:54 GMT",
+      "etag": "\"013ee0aac378a747e0a26bac981e1cd4\""
+    },
+    "sha256": "3c0399b1d955a782a36f4cf2db8eaf0efa2b06429e43f2f0fa4e6ddcd14b3c55",
+    "buildSha256": "3c0399b1d955a782a36f4cf2db8eaf0efa2b06429e43f2f0fa4e6ddcd14b3c55",
+    "cpt300": false
+  }
+]

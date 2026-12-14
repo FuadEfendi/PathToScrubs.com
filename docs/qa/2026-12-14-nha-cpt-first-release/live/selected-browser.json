@@ -1,0 +1,449 @@
+{
+  "atUtc": "2026-12-14T20:19:29.722Z",
+  "examId": "nha-cpt",
+  "environment": "production",
+  "checks": [
+    {
+      "surface": "sample",
+      "width": 320,
+      "theme": "light",
+      "answers": 10,
+      "figures": 0,
+      "math": 1,
+      "status": "PASS"
+    },
+    {
+      "surface": "sample",
+      "width": 320,
+      "theme": "dark",
+      "answers": 10,
+      "figures": 0,
+      "math": 1,
+      "status": "PASS"
+    },
+    {
+      "surface": "sample",
+      "width": 390,
+      "theme": "light",
+      "answers": 10,
+      "figures": 0,
+      "math": 1,
+      "status": "PASS"
+    },
+    {
+      "surface": "sampleText200",
+      "theme": "light",
+      "status": "PASS"
+    },
+    {
+      "surface": "sample",
+      "width": 390,
+      "theme": "dark",
+      "answers": 10,
+      "figures": 0,
+      "math": 1,
+      "status": "PASS"
+    },
+    {
+      "surface": "sampleText200",
+      "theme": "dark",
+      "status": "PASS"
+    },
+    {
+      "surface": "sample",
+      "width": 1280,
+      "theme": "light",
+      "answers": 10,
+      "figures": 0,
+      "math": 1,
+      "status": "PASS"
+    },
+    {
+      "surface": "sample",
+      "width": 1280,
+      "theme": "dark",
+      "answers": 10,
+      "figures": 0,
+      "math": 1,
+      "status": "PASS"
+    },
+    {
+      "route": "/",
+      "status": "PASS"
+    },
+    {
+      "route": "/exams/",
+      "status": "PASS"
+    },
+    {
+      "route": "/exams/nha/",
+      "status": "PASS"
+    },
+    {
+      "route": "/exams/nha-cpt/",
+      "status": "PASS"
+    },
+    {
+      "route": "/exams/nha-cpt/exam-blueprint/",
+      "status": "PASS"
+    },
+    {
+      "route": "/exams/nha-cpt/study-plan/",
+      "status": "PASS"
+    },
+    {
+      "route": "/exams/nha-cpt/exam-experience/",
+      "status": "PASS"
+    },
+    {
+      "route": "/exams/nha-cpt/updates/#release-2026-12-14",
+      "status": "PASS"
+    },
+    {
+      "surface": "sitemap",
+      "status": "PASS"
+    }
+  ],
+  "screenshots": [
+    "sample-full-320-light.png",
+    "sample-320-light.png",
+    "sample-full-320-dark.png",
+    "sample-320-dark.png",
+    "sample-full-390-light.png",
+    "sample-390-light.png",
+    "sample-390-light-text200.png",
+    "sample-full-390-dark.png",
+    "sample-390-dark.png",
+    "sample-390-dark-text200.png",
+    "sample-full-1280-light.png",
+    "sample-1280-light.png",
+    "sample-full-1280-dark.png",
+    "sample-1280-dark.png",
+    "sample-10-explanation-390.png",
+    "sample-10-explanation-1280.png",
+    "hub-desktop.png",
+    "downloads-desktop.png"
+  ],
+  "errors": [],
+  "cleanup": {
+    "contextsClosed": 7,
+    "browserClosed": true,
+    "serverClosed": true
+  },
+  "origin": "https://pathtoscrubs.com",
+  "questionBlocks": [
+    {
+      "number": 1,
+      "width": 320,
+      "theme": "light",
+      "fullCapture": "sample-full-320-light.png",
+      "x": 0,
+      "y": 896,
+      "height": 2087,
+      "file": "question1-320-light.png"
+    },
+    {
+      "number": 3,
+      "width": 320,
+      "theme": "light",
+      "fullCapture": "sample-full-320-light.png",
+      "x": 0,
+      "y": 5412,
+      "height": 2229,
+      "file": "question3-320-light.png"
+    },
+    {
+      "number": 6,
+      "width": 320,
+      "theme": "light",
+      "fullCapture": "sample-full-320-light.png",
+      "x": 0,
+      "y": 12216,
+      "height": 1754,
+      "file": "question6-320-light.png"
+    },
+    {
+      "number": 9,
+      "width": 320,
+      "theme": "light",
+      "fullCapture": "sample-full-320-light.png",
+      "x": 0,
+      "y": 17796,
+      "height": 2653,
+      "file": "question9-320-light.png"
+    },
+    {
+      "number": 10,
+      "width": 320,
+      "theme": "light",
+      "fullCapture": "sample-full-320-light.png",
+      "x": 0,
+      "y": 20536,
+      "height": 2961,
+      "file": "question10-320-light.png"
+    },
+    {
+      "number": 1,
+      "width": 320,
+      "theme": "dark",
+      "fullCapture": "sample-full-320-dark.png",
+      "x": 0,
+      "y": 896,
+      "height": 2087,
+      "file": "question1-320-dark.png"
+    },
+    {
+      "number": 3,
+      "width": 320,
+      "theme": "dark",
+      "fullCapture": "sample-full-320-dark.png",
+      "x": 0,
+      "y": 5412,
+      "height": 2229,
+      "file": "question3-320-dark.png"
+    },
+    {
+      "number": 6,
+      "width": 320,
+      "theme": "dark",
+      "fullCapture": "sample-full-320-dark.png",
+      "x": 0,
+      "y": 12216,
+      "height": 1754,
+      "file": "question6-320-dark.png"
+    },
+    {
+      "number": 9,
+      "width": 320,
+      "theme": "dark",
+      "fullCapture": "sample-full-320-dark.png",
+      "x": 0,
+      "y": 17796,
+      "height": 2653,
+      "file": "question9-320-dark.png"
+    },
+    {
+      "number": 10,
+      "width": 320,
+      "theme": "dark",
+      "fullCapture": "sample-full-320-dark.png",
+      "x": 0,
+      "y": 20536,
+      "height": 2961,
+      "file": "question10-320-dark.png"
+    },
+    {
+      "number": 1,
+      "width": 390,
+      "theme": "light",
+      "fullCapture": "sample-full-390-light.png",
+      "x": 0,
+      "y": 738,
+      "height": 1744,
+      "file": "question1-390-light.png"
+    },
+    {
+      "number": 3,
+      "width": 390,
+      "theme": "light",
+      "fullCapture": "sample-full-390-light.png",
+      "x": 0,
+      "y": 4620,
+      "height": 1833,
+      "file": "question3-390-light.png"
+    },
+    {
+      "number": 6,
+      "width": 390,
+      "theme": "light",
+      "fullCapture": "sample-full-390-light.png",
+      "x": 0,
+      "y": 10261,
+      "height": 1490,
+      "file": "question6-390-light.png"
+    },
+    {
+      "number": 9,
+      "width": 390,
+      "theme": "light",
+      "fullCapture": "sample-full-390-light.png",
+      "x": 0,
+      "y": 15049,
+      "height": 2237,
+      "file": "question9-390-light.png"
+    },
+    {
+      "number": 10,
+      "width": 390,
+      "theme": "light",
+      "fullCapture": "sample-full-390-light.png",
+      "x": 0,
+      "y": 17373,
+      "height": 2499,
+      "file": "question10-390-light.png"
+    },
+    {
+      "number": 1,
+      "width": 390,
+      "theme": "dark",
+      "fullCapture": "sample-full-390-dark.png",
+      "x": 0,
+      "y": 738,
+      "height": 1744,
+      "file": "question1-390-dark.png"
+    },
+    {
+      "number": 3,
+      "width": 390,
+      "theme": "dark",
+      "fullCapture": "sample-full-390-dark.png",
+      "x": 0,
+      "y": 4620,
+      "height": 1833,
+      "file": "question3-390-dark.png"
+    },
+    {
+      "number": 6,
+      "width": 390,
+      "theme": "dark",
+      "fullCapture": "sample-full-390-dark.png",
+      "x": 0,
+      "y": 10261,
+      "height": 1490,
+      "file": "question6-390-dark.png"
+    },
+    {
+      "number": 9,
+      "width": 390,
+      "theme": "dark",
+      "fullCapture": "sample-full-390-dark.png",
+      "x": 0,
+      "y": 15049,
+      "height": 2237,
+      "file": "question9-390-dark.png"
+    },
+    {
+      "number": 10,
+      "width": 390,
+      "theme": "dark",
+      "fullCapture": "sample-full-390-dark.png",
+      "x": 0,
+      "y": 17373,
+      "height": 2499,
+      "file": "question10-390-dark.png"
+    },
+    {
+      "number": 1,
+      "width": 1280,
+      "theme": "light",
+      "fullCapture": "sample-full-1280-light.png",
+      "x": 0,
+      "y": 596,
+      "height": 1031,
+      "file": "question1-1280-light.png"
+    },
+    {
+      "number": 3,
+      "width": 1280,
+      "theme": "light",
+      "fullCapture": "sample-full-1280-light.png",
+      "x": 0,
+      "y": 3106,
+      "height": 1147,
+      "file": "question3-1280-light.png"
+    },
+    {
+      "number": 6,
+      "width": 1280,
+      "theme": "light",
+      "fullCapture": "sample-full-1280-light.png",
+      "x": 0,
+      "y": 6648,
+      "height": 1094,
+      "file": "question6-1280-light.png"
+    },
+    {
+      "number": 9,
+      "width": 1280,
+      "theme": "light",
+      "fullCapture": "sample-full-1280-light.png",
+      "x": 0,
+      "y": 9853,
+      "height": 1425,
+      "file": "question9-1280-light.png"
+    },
+    {
+      "number": 10,
+      "width": 1280,
+      "theme": "light",
+      "fullCapture": "sample-full-1280-light.png",
+      "x": 0,
+      "y": 11366,
+      "height": 1544,
+      "file": "question10-1280-light.png"
+    },
+    {
+      "number": 1,
+      "width": 1280,
+      "theme": "dark",
+      "fullCapture": "sample-full-1280-dark.png",
+      "x": 0,
+      "y": 596,
+      "height": 1031,
+      "file": "question1-1280-dark.png"
+    },
+    {
+      "number": 3,
+      "width": 1280,
+      "theme": "dark",
+      "fullCapture": "sample-full-1280-dark.png",
+      "x": 0,
+      "y": 3106,
+      "height": 1147,
+      "file": "question3-1280-dark.png"
+    },
+    {
+      "number": 6,
+      "width": 1280,
+      "theme": "dark",
+      "fullCapture": "sample-full-1280-dark.png",
+      "x": 0,
+      "y": 6648,
+      "height": 1094,
+      "file": "question6-1280-dark.png"
+    },
+    {
+      "number": 9,
+      "width": 1280,
+      "theme": "dark",
+      "fullCapture": "sample-full-1280-dark.png",
+      "x": 0,
+      "y": 9853,
+      "height": 1425,
+      "file": "question9-1280-dark.png"
+    },
+    {
+      "number": 10,
+      "width": 1280,
+      "theme": "dark",
+      "fullCapture": "sample-full-1280-dark.png",
+      "x": 0,
+      "y": 11366,
+      "height": 1544,
+      "file": "question10-1280-dark.png"
+    }
+  ],
+  "downloads": [
+    {
+      "url": "https://pathtoscrubs.com/exams/nha-cpt/cheat-sheet/nha-cpt-cheat-sheet.pdf",
+      "sha256": "3cff61fcfbd7a93c2e0b597a4125f17230693d4098434254a6f604220e1d9e6e",
+      "bytes": 1112999
+    },
+    {
+      "url": "https://pathtoscrubs.com/exams/nha-cpt/cheat-sheet/nha-cpt-cheat-sheet-full.pdf",
+      "sha256": "b0da2dac37f82de03307c61d1f661c8c72bd5c2f8e090fa2a52528cf4d3d0625",
+      "bytes": 879926
+    }
+  ],
+  "status": "PASS"
+}

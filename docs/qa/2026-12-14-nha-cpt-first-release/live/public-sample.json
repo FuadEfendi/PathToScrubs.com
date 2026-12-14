@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "examId": "nha-cpt",
+  "count": 10,
+  "sample": "https://pathtoscrubs.com/exams/nha-cpt/free-practice-exam/#question-9",
+  "update": "https://pathtoscrubs.com/exams/nha-cpt/updates/#release-2026-12-14",
+  "sampleQA": "Tenkeys and40optionrationaleassociations verified; nativeanswerdisclosures; KaTeX+MathML, tables at320/390/1280both themes; exactcanonicalexport sourcebound. q9complete1.50mL workedcalculation.",
+  "fullPdfPages": 32,
+  "compactPdfPages": 6,
+  "evidence": [
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-14-nha-cpt-first-release/live/selected-browser.json",
+      "sha256": "7f4202392625eef4e6ff0b7a654576527423cc3fc6508849d4dc966a8dabc427",
+      "jsonPointer": "/status"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-14-nha-cpt-first-release/live/exact-live-routes.json",
+      "sha256": "cc898caaac6156e2803e304768cfc14cba7c06360f4ad3f9e651beb0681c4e05",
+      "jsonPointer": "/status"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-14-nha-cpt-first-release/local/primary-visual-review.json",
+      "sha256": "5f0ef4da202d40cfbf9b7d70e0e0011cd40554e9ec6efa5b6a03068b781b84d1",
+      "jsonPointer": "/status"
+    }
+  ],
+  "acceptedSource": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/growth-phase1-delivery-20261214/website-preparation/public-sample-export.json",
+    "sha256": "9bc1f575b4d7b7b4f662eeddfe924ed997dc57121ad278502c327b2d22224a84",
+    "jsonPointer": ""
+  }
+}

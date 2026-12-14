@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "environment": "released",
+  "application": "Scrubs",
+  "examId": "nha-cpt",
+  "browser": "connected normal Chrome",
+  "runtimeVersion": "2.7.9(31)",
+  "url": "https://pathtoscrubs.com/app/#/certification-selection",
+  "visibleCount": 300,
+  "checkedAtUtc": "2026-12-14T20:23:37.990933+00:00",
+  "checks": {
+    "libraryFound": true,
+    "exactBankLaunch": true,
+    "questionServing": true,
+    "renderSmoke": true
+  },
+  "observationMethod": "Primary agent operated CUA normalChrome task tab2094050039; visibleAX and screenshots. No paused-bootstrap/Admin evidence substituted. TabclosedafterQA.",
+  "authenticatedIdentity": "Existing owner QA account verified inside app; no sign-in/account/security/preferences changes.",
+  "searches": [
+    {
+      "query": "Certified Phlebotomy Technician",
+      "visibleResult": "NHA CPT Certified Phlebotomy Technician",
+      "visibleCount": 300
+    },
+    {
+      "query": "CPT",
+      "visibleResult": "NHA CPT Certified Phlebotomy Technician",
+      "visibleCount": 300
+    }
+  ],
+  "bankRoute": "https://pathtoscrubs.com/app/#/quiz-setup/nha-cpt",
+  "topicId": "t3",
+  "topic": "Routine Blood Collections",
+  "servedRoute": "https://pathtoscrubs.com/app/#/quiz?examId=nha-cpt&mode=practice&requestId=81629986-ddb1-4919-98fa-8e098979bd95&intent=practice&topicId=t3&questionCount=10",
+  "accessPath": "Ordinary1free10question topic session; actualCPTallowance consumed once, no reset or override.",
+  "servedItems": [
+    {
+      "sessionPosition": 1,
+      "questionId": "nha_nha-cpt_t3_s6_lo7_APPLY-MCQ-P",
+      "idResolution": "Unique exact rendered prompt/answers matched accepted published source",
+      "prompt": "Which dressing and removal instruction are most appropriate for this patient?",
+      "selectedKey": "D",
+      "correctKey": "D",
+      "answerLocked": true,
+      "generalExplanationVisible": true,
+      "allFourOptionRationalesVisible": true
+    },
+    {
+      "sessionPosition": 4,
+      "questionId": "nha_nha-cpt_t3_s5_lo5_APPLY-MCQ-P",
+      "idResolution": "Unique exact rendered prompt/figure description matched accepted published source",
+      "prompt": "Which interpretation and adjustment fit the needle position shown?",
+      "diagram": [
+        {
+          "id": "visual_29f645f5208dc0333b970a04",
+          "renderer": "visual",
+          "format": "svg",
+          "contentType": "image/svg+xml",
+          "sourceHash": "29f645f5208dc0333b970a04c8ae99e6424a916a65e34a2f443703ba9c7e344e",
+          "rendererVersion": "typed-visual-v1",
+          "storagePath": "question-diagrams/v1/visual/visual_29f645f5208dc0333b970a04.svg",
+          "alt": "Unscaled vein section below the skin. The lower lumen boundary meets the slanted needle opening marked A; the tip does not extend below that boundary.",
+          "background": "#FFFFFF",
+          "storageBucket": "tokenizer-mastery-scrubs.firebasestorage.app"
+        }
+      ],
+      "inlineVisualReview": "Readable Skin/Lumen/A labels; slanted opening meetsfarwall; no tip beyondwall.",
+      "enlargedVisualReview": "Completefigure and alternative visible; exactsamegeometry; closecontrolworks."
+    }
+  ],
+  "rawVisibleObservations": {
+    "library": "NHA CPT Certified Phlebotomy Technician;300questions in thebank",
+    "setup": "NHA CPT \u00b7 Phlebotomy NHA \u00b7 UnitedStates; RoutineBloodCollections;1freepractice sessionremaining",
+    "firstAnswer": "D. Secure gauze with a lightly applied self-adherent wrap and advise removing it promptly if the fingers tingle.",
+    "explanation": "The wrap holds the gauze without sticking to fragile skin, and tingling can signal that the wrap is too tight.",
+    "diagram": "Unscaled vein section below the skin. The lower lumen boundary meets the slanted needle opening marked A; the tip does not extend below that boundary. Tap to enlarge",
+    "finalDraft": "Continue NHA CPT \u00b7 Phlebotomy; Practice \u00b71of10answered; Savedonthisdevice"
+  },
+  "preservation": "ExistingCPCT/A1of10draftobservedbeforeCPT; no discard/replacementoperation for thatbank. FinalCPTdraftsavedseparately; no completedresults submitted.",
+  "diagnostic": "Initial guessed/library route unsupported; actualvisible Close navigation resolved certification-selection; correcthubdeep-linkworks. No source workaround."
+}

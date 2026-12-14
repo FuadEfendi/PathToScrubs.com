@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "examId": "nha-cpt",
+  "images": {
+    "site": {
+      "url": "https://pathtoscrubs.com/images/social/site-01ee8cdf32251b31.png",
+      "sha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "width": 1200,
+      "height": 630
+    },
+    "exam": {
+      "url": "https://pathtoscrubs.com/images/social/nha-cpt-02600b652a1b44e2.png",
+      "sha256": "0d35ea753991d7a1e10837f9513b3803ca8a304bf59426f37bbc0ebf6241f494",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "evidence": [
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-14-nha-cpt-first-release/live/social-live.json",
+      "sha256": "e2bc829fd10ae262fd1b818c8d981bbf39e2f40260e3c468ee5a5effcaeb9edd",
+      "jsonPointer": "/status"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-14-nha-cpt-first-release/local/primary-visual-review.json",
+      "sha256": "5f0ef4da202d40cfbf9b7d70e0e0011cd40554e9ec6efa5b6a03068b781b84d1",
+      "jsonPointer": "/status"
+    }
+  ],
+  "visualReview": "Sameexactevergreen cards inspectedfullsize1200x630inlocalQA; headingsclear, usefulphlebotomyfocus, brandandexamcode readable. No newartwork."
+}

@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "reviewedAppFilesExact": 96,
+  "nonAppFiles": 284,
+  "nonAppByteDifferences": [
+    "css/hb.css.map"
+  ],
+  "sourceMapDifference": "Only source path prefixes differ in isolated checkout; mappings and embedded sources/content exact.",
+  "ownerStaged37Preserved": true
+}

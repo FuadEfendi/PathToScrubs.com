@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "examId": "nha-cpt",
+  "count": 300,
+  "indexId": "nha-cpt",
+  "observation": "Exact published index membership300/no duplicates, both exam/allstyle variants; topic78/60/84/36/42.",
+  "evidence": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/growth-phase1-delivery-20261214/backend-preflight/post-question-publication-v2/question-indices.json",
+    "sha256": "1941593628056d7fda9c549f132fc6d1ede596522195e9b48fd9d80c47ae491a",
+    "jsonPointer": ""
+  },
+  "readback": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/growth-phase1-delivery-20261214/backend-preflight/post-question-publication-v2/readback-summary.json",
+    "sha256": "a3df11fc743516019aeb5f2628a23e8b9cbc74aebce4bfe1e8a6750c1fbd879e",
+    "jsonPointer": "/publishedQuestions"
+  }
+}

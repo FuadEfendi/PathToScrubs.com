@@ -1,0 +1,86 @@
+{
+  "checkedAtUtc": "2026-12-14T20:22:39.378Z",
+  "status": "PASS",
+  "rows": [
+    {
+      "route": "/",
+      "httpStatus": 200,
+      "sha256": "22a9ef34e9166043f3fc3940922c3941a5be6ac7332127ab85da3bb31ba6f21a",
+      "bytes": 16021
+    },
+    {
+      "route": "/exams/",
+      "httpStatus": 200,
+      "sha256": "e71c5b00b5bacdd6e68ca660464c39c6ea47e4dea9a03efe04bb68ccb033c5e5",
+      "bytes": 12389
+    },
+    {
+      "route": "/exams/nha/",
+      "httpStatus": 200,
+      "sha256": "eac6529818e30544f4971db761b73dd19d6e4fd089fe816ac5c3b8f427e973fb",
+      "bytes": 10885
+    },
+    {
+      "route": "/exams/nha-cpt/",
+      "httpStatus": 200,
+      "sha256": "eb1f716bf872c6a17f3975e4b5760d8b4e0a9536a4c397a4630b2adb911f2f5c",
+      "bytes": 11581,
+      "examId": "nha-cpt",
+      "visibleCount": 300,
+      "observedText": "300 original single-answer questions"
+    },
+    {
+      "route": "/exams/nha-cpt/exam-blueprint/",
+      "httpStatus": 200,
+      "sha256": "850e9dc8a99e0da3c2cde41b7a8690a4343edf30f9888ab17fcc25d4cf63fd5d",
+      "bytes": 12824
+    },
+    {
+      "route": "/exams/nha-cpt/study-plan/",
+      "httpStatus": 200,
+      "sha256": "130e09cfe4722fb0657374e7037794526ed90f62279bd9c5686fb823b229ae58",
+      "bytes": 11689
+    },
+    {
+      "route": "/exams/nha-cpt/exam-experience/",
+      "httpStatus": 200,
+      "sha256": "8cc8aa3fa4c8506b5820b94fdd2236d75e707253fab856e2c601c78ebd1bbbb6",
+      "bytes": 10282
+    },
+    {
+      "route": "/exams/nha-cpt/free-practice-exam/",
+      "httpStatus": 200,
+      "sha256": "7a476057b90443a3ca8ea0e2f4da611cb9954faf701d51153263f323e516b53d",
+      "bytes": 36041
+    },
+    {
+      "route": "/exams/nha-cpt/cheat-sheet/",
+      "httpStatus": 200,
+      "sha256": "77b774557a2bb4dc09efeff2be56ae8f9ce28a36b44ed7143742c962dcacabb1",
+      "bytes": 130683
+    },
+    {
+      "route": "/exams/nha-cpt/updates/",
+      "httpStatus": 200,
+      "sha256": "a595bec81af5f92e5f305309d6ca99de1d565c4dea34d2a9b3ee560ae186a65a",
+      "bytes": 8565,
+      "og": {
+        "title": "NHA CPT Updates & Feedback",
+        "description": "See the NHA CPT practice release history, current question counts and feedback routes for Path to Scrubs' independent phlebotomy study resources.",
+        "image": "https://pathtoscrubs.com/images/social/nha-cpt-02600b652a1b44e2.png"
+      }
+    },
+    {
+      "route": "/sitemap.xml",
+      "httpStatus": 200,
+      "sha256": "3c0399b1d955a782a36f4cf2db8eaf0efa2b06429e43f2f0fa4e6ddcd14b3c55",
+      "bytes": 6562
+    },
+    {
+      "route": "/app/version.json",
+      "httpStatus": 200,
+      "sha256": "0ddafd1c7c1a2f06e812e8459afd94a65307cc03ed7bfda25193fe4e296da7b4",
+      "bytes": 99
+    }
+  ]
+}
