@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794">
+  <title>NHA CET: Lead landmarks, special views and ST–T changes</title>
+  <desc>Standard 12-lead placement from the patient’s perspective, AHA and IEC limb colors, protocol-directed variants, and regional clues for reporting ST–T changes.</desc>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#173043}
+    .k{font-size:12px;letter-spacing:1.5px;font-weight:700;fill:#135d55}
+    .h{font-size:37px;letter-spacing:-.6px;font-weight:700}
+    .sub{font-size:15px;fill:#3c5564}
+    .sec{font-size:19px;font-weight:700}
+    .b{font-size:13.6px}.p{font-size:13.3px}.bold{font-weight:700}
+    .s{font-size:12px;fill:#385465}.dot{fill:#135d55;stroke:#fff;stroke-width:2}
+    .lab{font-size:15px;font-weight:700;fill:#135d55}
+  </style>
+<rect width="100%" height="100%" fill="#fff"/>
+<g transform="translate(16,5) scale(0.96)">
+  <rect width="1123" height="794" fill="#fff"/>
+  <text class="k" x="38" y="43">NHA CET / EKG ACQUISITION &amp; ANALYSIS</text>
+  <text class="k" x="1085" y="43" text-anchor="end">03 / 06</text>
+  <text class="h" x="38" y="87">Lead landmarks &amp; regional changes</text>
+  <text class="sub" x="40" y="111">10 electrodes → 12 views. Place by anatomy, connect by label, then verify the tracing.</text>
+  <path d="M38 122H1085M448 134V739M770 134V739" stroke="#ccdce0"/>
+
+  <rect x="38" y="132" width="400" height="298" rx="8" fill="#f1f7f7"/>
+  <text class="k" x="51" y="153">FRONT VIEW · LATERAL CHEST UNFOLDED</text>
+  <text class="s bold" x="51" y="174">PATIENT’S RIGHT</text>
+  <text class="s bold" x="424" y="174" text-anchor="end">PATIENT’S LEFT</text>
+  <path d="M68 380L73 280Q75 241 92 216Q108 191 150 185L157 181Q170 199 187 200Q204 199 217 181L226 185Q279 189 302 213Q327 236 344 251Q371 272 401 287L416 380Z" fill="#fff" stroke="#83a7ac" stroke-width="1.8"/>
+  <path d="M173 199L199 199L198 279L187 308L174 279Z" fill="#dae8eb" stroke="#93afb5"/>
+  <path d="M137 219L179 219" stroke="#52788b" stroke-width="1.2"/>
+  <circle cx="185" cy="219" r="3" fill="#52788b"/>
+  <text class="s" x="62" y="223">Sternal angle</text>
+  <path d="M124 263H231M206 263L241 293L276 323M263 323H407" fill="none" stroke="#327d75" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <path d="M276 235V356M335 267V356M393 291V356" fill="none" stroke="#a7bec4" stroke-dasharray="3 4"/>
+  <text class="b bold" x="87" y="267">4th ICS</text>
+  <g>
+    <circle class="dot" cx="166" cy="263" r="7"/>
+    <circle class="dot" cx="206" cy="263" r="7"/>
+    <circle class="dot" cx="241" cy="293" r="7"/>
+    <circle class="dot" cx="276" cy="323" r="7"/>
+    <circle class="dot" cx="335" cy="323" r="7"/>
+    <circle class="dot" cx="393" cy="323" r="7"/>
+  </g>
+  <g class="lab">
+    <text x="151" y="251">V1</text><text x="212" y="251">V2</text><text x="249" y="289">V3</text>
+    <text x="276" y="347" text-anchor="middle">V4</text>
+    <text x="335" y="347" text-anchor="middle">V5</text>
+    <text x="393" y="347" text-anchor="middle">V6</text>
+  </g>
+  <text class="s bold" x="276" y="371" text-anchor="middle">MCL</text>
+  <text class="s bold" x="335" y="371" text-anchor="middle">AAL</text>
+  <text class="s bold" x="393" y="371" text-anchor="middle">MAL</text>
+  <text class="b" x="51" y="402">Sternal angle → 2nd rib → 2nd space below it; count down.</text>
+  <text class="b" x="51" y="419">V5/V6 wrap around the side, level with V4, not along a rib.</text>
+
+  <text class="sec" x="38" y="455">Limb electrodes &amp; cable colors</text>
+  <text class="b" x="38" y="475">RA/LA: comparable arm sites (e.g., forearms or wrists).</text>
+  <text class="b" x="38" y="492">RL/LL: comparable leg sites. RL is ground/reference.</text>
+  <text class="b" x="38" y="509">Use patient sides. Avoid bony or active muscle sites if possible.</text>
+  <rect x="38" y="521" width="400" height="24" rx="4" fill="#dcebe9"/>
+  <path d="M38 545H438V568H38ZM38 591H438V614H38Z" fill="#f2f6f7"/>
+  <path d="M38 568H438M38 591H438M38 614H438M38 637H438" stroke="#cedde1"/>
+  <g class="b">
+    <text class="bold" x="51" y="538">Label</text><text class="bold" x="171" y="538">U.S. AHA</text><text class="bold" x="305" y="538">IEC</text>
+    <text x="51" y="561">RA / R</text><text x="171" y="561">White</text><text x="305" y="561">Red</text>
+    <text x="51" y="584">LA / L</text><text x="171" y="584">Black</text><text x="305" y="584">Yellow</text>
+    <text x="51" y="607">RL / N</text><text x="171" y="607">Green</text><text x="305" y="607">Black</text>
+    <text x="51" y="630">LL / F</text><text x="171" y="630">Red</text><text x="305" y="630">Green</text>
+  </g>
+  <text class="b bold" x="38" y="657">Labels win. U.S. only: white on right; smoke over fire on left.</text>
+  <text class="b" x="38" y="683">
+    <tspan class="bold">Frontal:</tspan>
+    <tspan> I: LA(+) / RA(−) · II: LL(+) / RA(−)</tspan>
+    <tspan x="38" dy="17">III: LL(+) / LA(−) · aVR/aVL/aVF face R arm/L arm/foot.</tspan>
+    <tspan x="38" dy="17"><tspan class="bold">Horizontal:</tspan> V1–V6. Lead II often shows a clear sinus P.</tspan>
+    <tspan x="38" dy="17">aVR is often negative in sinus; polarity alone proves little.</tspan>
+  </text>
+
+  <text class="sec" x="461" y="151">Standard chest landmarks</text>
+  <rect x="457" y="162" width="304" height="180" rx="5" fill="#f1f6f8"/>
+  <path d="M457 192H761M457 222H761M457 252H761M457 282H761M457 312H761" stroke="#c9d8df"/>
+  <g class="b">
+    <text class="bold" x="468" y="182">V1</text><text x="509" y="182">4th space, right sternal border</text>
+    <text class="bold" x="468" y="212">V2</text><text x="509" y="212">4th space, left sternal border</text>
+    <text class="bold" x="468" y="242">V4</text><text x="509" y="242">5th space, left midclavicular line</text>
+    <text class="bold" x="468" y="272">V3</text><text x="509" y="272">Midway between V2 and V4</text>
+    <text class="bold" x="468" y="302">V5</text><text x="509" y="302">Left anterior axillary, level with V4</text>
+    <text class="bold" x="468" y="332">V6</text><text x="509" y="332">Left midaxillary, level with V4/V5</text>
+  </g>
+  <text class="b" x="461" y="364">Find V4 before V3. Use chest wall, not overlying</text>
+  <text class="b" x="461" y="381">breast tissue. Drape; offer help or a chaperone.</text>
+
+  <text class="sec" x="461" y="412">Special setups: label the change</text>
+  <g class="p">
+    <text x="461" y="435"><tspan class="bold">Posterior · level with V6:</tspan> V7 left posterior<tspan x="461" dy="15">axillary, V8 left midscapular, V9 left paraspinal.</tspan><tspan x="461" dy="15">Label actual views if reusing channels.</tspan></text>
+    <text x="461" y="488"><tspan class="bold">Right-sided:</tspan> V4R at 5th right midclavicular.<tspan x="461" dy="15">Use ordered views; label R. Not a full mirror.</tspan></text>
+    <text x="461" y="525"><tspan class="bold">Dextrocardia:</tspan> Inverted I, poor left R progression.<tspan x="461" dy="15">Check RA/LA swap first. If directed, mirror chest</tspan><tspan x="461" dy="15">sites right and reverse arm leads. Label; retain</tspan><tspan x="461" dy="15">standard recording if obtained per protocol.</tspan></text>
+    <text x="461" y="593"><tspan class="bold">Missing limb:</tspan> Approved residual/proximal site;<tspan x="461" dy="15">match opposite side when feasible.</tspan></text>
+    <text x="461" y="630"><tspan class="bold">Pediatric:</tspan> Size electrodes; V4R if requested.<tspan x="461" dy="15">Use age-specific patterns and caregiver support.</tspan></text>
+    <text x="461" y="667"><tspan class="bold">Implant:</tspan> Note device; approved pacing mode<tspan x="461" dy="15">for markers. Standard sites unless directed.</tspan></text>
+    <text x="461" y="704"><tspan class="bold">Stress:</tspan> Torso configuration as ordered.<tspan x="461" dy="15"><tspan class="bold">Can’t lie flat:</tspan> Approved tolerated position.</tspan></text>
+  </g>
+  <text class="b bold" x="461" y="741">Record exact sites, position and deviations.</text>
+
+  <text class="sec" x="783" y="151">Lead groups &amp; ST–T changes</text>
+  <rect x="779" y="162" width="306" height="156" rx="5" fill="#edf5f4"/>
+  <path d="M779 188H1085M779 214H1085M779 240H1085M779 266H1085M779 292H1085" stroke="#ccdedb"/>
+  <g class="b">
+    <text class="bold" x="791" y="180">Inferior</text><text x="927" y="180">II, III, aVF</text>
+    <text class="bold" x="791" y="206">Septal</text><text x="927" y="206">V1, V2</text>
+    <text class="bold" x="791" y="232">Anterior</text><text x="927" y="232">V3, V4</text>
+    <text class="bold" x="791" y="258">Lateral</text><text x="927" y="258">I, aVL, V5, V6</text>
+    <text class="bold" x="791" y="284">Posterior</text><text x="927" y="284">V7–V9</text>
+    <text class="bold" x="791" y="310">Right ventricle</text><text x="927" y="310">V3R, V4R</text>
+  </g>
+  <g class="b">
+    <text x="783" y="340"><tspan class="bold">Contiguous</tspan> = anatomically related, not next<tspan x="783" dy="17">to each other on a page. Region ≠ culprit artery.</tspan></text>
+    <text x="783" y="379">Inferior ST ↑ may have reciprocal ST ↓ in I/aVL.<tspan x="783" dy="17">ST ↓ with tall R in V1–V3 can suggest posterior.</tspan></text>
+    <text x="783" y="419">New ST ↑ may indicate injury. Repolarization<tspan x="783" dy="17">variants, pericarditis, LVH, BBB and pacing can</tspan><tspan x="783" dy="17">mimic it. ST ↓ or new T inversion can be ischemic;</tspan><tspan x="783" dy="17">no ST elevation does not exclude acute ischemia.</tspan></text>
+    <text x="783" y="494">Q waves may reflect scar. Small septal q waves<tspan x="783" dy="17">can be normal. Q waves alone don’t date infarct.</tspan></text>
+  </g>
+  <rect x="779" y="530" width="306" height="165" rx="6" fill="#fff2e7"/>
+  <text class="b bold" x="791" y="552">J-point elevation · teaching reference</text>
+  <text class="p" x="791" y="575">
+    <tspan x="791">1 mm = 0.10 mV at 10 mm/mV gain.</tspan>
+    <tspan x="791" dy="17">Most groups: ≥1 mm in ≥2 contiguous leads.</tspan>
+    <tspan x="791" dy="22">V2–V3: men &lt;40 ≥2.5 mm; men ≥40 ≥2 mm;</tspan>
+    <tspan x="791" dy="17">women ≥1.5 mm. Supplemental views differ.</tspan>
+    <tspan x="791" dy="17">Confounders such as LVH/BBB limit use.</tspan>
+    <tspan class="bold" x="791" dy="23">Below threshold does not mean safe.</tspan>
+  </text>
+  <text class="b bold" x="783" y="718">Report new changes and symptoms promptly.</text>
+  <text class="b" x="783" y="736">Give onset, leads, settings and signal quality.</text>
+
+  <path d="M38 751H1085" stroke="#ccdce0"/>
+  <text class="s bold" x="38" y="770">Extra views only as directed. Verification or repeat recordings must not delay urgent care.</text>
+
+</g>
+<text x="561.5" y="774" text-anchor="middle" style="font-family:Arial,Helvetica,sans-serif;font-size:10.5px;fill:#385465">Reference sheets · Path to Scrubs · 2026-12-14 · pathtoscrubs.com/exams/nha-cet/cheat-sheet/</text>
+</svg>

@@ -5,7 +5,7 @@ description: Check NHA CET's official item count, timing and announced plan tran
 exam_id: nha-cet
 weight: 30
 date: 2026-12-14
-draft: true
+draft: false
 ---
 
 The NHA CET plans describe **100 scored items and 20 pretest items in two hours**. Prepare for the full 120-item appointment rather than treating the scored-domain total as the entire administered test. Use your own confirmation and testing-provider instructions for the rules that apply to your delivery method.

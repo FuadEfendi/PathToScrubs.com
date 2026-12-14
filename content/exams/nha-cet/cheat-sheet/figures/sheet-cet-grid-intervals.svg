@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794">
+  <title>NHA CET: EKG grid, rate, intervals and cardiovascular foundations</title>
+  <desc>Numeric reference for EKG scale, rate and intervals with a schematic marking true measurement endpoints and a compact cardiovascular physiology review.</desc>
+  <defs>
+    <pattern id="cet-grid-small" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M10 0H0V10" fill="none" stroke="#e3edf0" stroke-width="1"/>
+    </pattern>
+    <pattern id="cet-grid-large" width="50" height="50" patternUnits="userSpaceOnUse">
+      <rect width="50" height="50" fill="url(#cet-grid-small)"/>
+      <path d="M50 0H0V50" fill="none" stroke="#ccdee4" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#173043}
+    .k{font-size:12px;letter-spacing:1.5px;font-weight:700;fill:#135d55}
+    .h{font-size:38px;letter-spacing:-.7px;font-weight:700}
+    .sub{font-size:15px;fill:#3c5564}
+    .sec{font-size:20px;font-weight:700}
+    .b{font-size:14px}.p{font-size:13.3px}.bold{font-weight:700}
+    .s{font-size:12.5px;fill:#385465}.white{fill:#fff}
+    .accent{fill:#135d55}
+  </style>
+<rect width="100%" height="100%" fill="#fff"/>
+<g transform="translate(16,5) scale(0.96)">
+  <rect width="1123" height="794" fill="#fff"/>
+  <text class="k" x="38" y="43">NHA CET / EKG MEASUREMENT</text>
+  <text class="k" x="1085" y="43" text-anchor="end">05 / 06</text>
+  <text class="h" x="38" y="87">EKG grid, rate &amp; intervals</text>
+  <text class="sub" x="40" y="111">Horizontal is time. Vertical is voltage. Verify speed, gain and the calibration label before counting.</text>
+  <path d="M38 121H1085M456 130V625" stroke="#cbdadf"/>
+
+  <text class="sec" x="38" y="143">Read the scale</text>
+  <rect x="38" y="151" width="407" height="24" rx="4" fill="#173c50"/>
+  <path d="M38 175H445V197H38ZM38 219H445V241H38Z" fill="#edf5f4"/>
+  <path d="M38 197H445M38 219H445M38 241H445" stroke="#cfdee1"/>
+  <g class="b">
+    <text class="bold white" x="50" y="168">Speed</text>
+    <text class="bold white" x="298" y="168" text-anchor="end">1 small (1 mm)</text>
+    <text class="bold white" x="432" y="168" text-anchor="end">1 large (5 mm)</text>
+    <text class="bold" x="50" y="191">25 mm/s · standard</text><text x="298" y="191" text-anchor="end">0.04 s</text><text x="432" y="191" text-anchor="end">0.20 s</text>
+    <text x="50" y="213">50 mm/s</text><text x="298" y="213" text-anchor="end">0.02 s</text><text x="432" y="213" text-anchor="end">0.10 s</text>
+    <text x="50" y="235">12.5 mm/s</text><text x="298" y="235" text-anchor="end">0.08 s</text><text x="432" y="235" text-anchor="end">0.40 s</text>
+  </g>
+  <rect x="38" y="249" width="407" height="24" rx="4" fill="#173c50"/>
+  <path d="M38 273H445V295H38ZM38 317H445V339H38Z" fill="#edf5f4"/>
+  <path d="M38 295H445M38 317H445M38 339H445" stroke="#cfdee1"/>
+  <g class="b">
+    <text class="bold white" x="50" y="266">Gain</text>
+    <text class="bold white" x="298" y="266" text-anchor="end">1 mV pulse</text>
+    <text class="bold white" x="432" y="266" text-anchor="end">mV per 1 mm</text>
+    <text class="bold" x="50" y="289">10 mm/mV · standard</text><text x="298" y="289" text-anchor="end">10 mm</text><text x="432" y="289" text-anchor="end">0.10 mV</text>
+    <text x="50" y="311">5 mm/mV · half</text><text x="298" y="311" text-anchor="end">5 mm</text><text x="432" y="311" text-anchor="end">0.20 mV</text>
+    <text x="50" y="333">20 mm/mV · double</text><text x="298" y="333" text-anchor="end">20 mm</text><text x="432" y="333" text-anchor="end">0.05 mV</text>
+  </g>
+  <rect x="38" y="349" width="407" height="74" rx="5" fill="#e5f2ee"/>
+  <text class="b" x="50" y="367">
+    <tspan class="bold">Time (s) = horizontal mm ÷ speed (mm/s)</tspan>
+    <tspan x="50" dy="17" class="bold">Amplitude (mV) = vertical mm ÷ gain (mm/mV)</tspan>
+    <tspan x="50" dy="17">6 small boxes at 50 → 0.12 s; 2 mm at gain 5 → 0.40 mV.</tspan>
+    <tspan x="50" dy="17">Use the grid, not a ruler on a resized copy.</tspan>
+  </text>
+
+  <text class="sec" x="38" y="449">Rate: pick a method first</text>
+  <g class="b">
+    <text x="38" y="472"><tspan class="bold">Regular:</tspan> bpm = 60 ÷ R–R in seconds.</text>
+    <text x="38" y="491">At 25 mm/s: <tspan class="bold">300 ÷ large</tspan> or <tspan class="bold">1500 ÷ small boxes</tspan>.</text>
+    <text x="38" y="510">At 50 mm/s: <tspan class="bold">600 ÷ large</tspan> or <tspan class="bold">3000 ÷ small boxes</tspan>.</text>
+    <text x="38" y="529">At 25: 1–6 large boxes → 300 / 150 / 100 / 75 / 60 / 50.</text>
+    <text x="38" y="553"><tspan class="bold">Irregular:</tspan> Mean bpm = QRS count × 60 ÷ verified seconds.</text>
+    <text x="38" y="572">6 s → count ×10 (30 large boxes at 25). 10 s → count ×6.</text>
+    <text x="38" y="591">Examples: 5 large at 50 → 120 bpm; 9 QRS in 10 s → 54 bpm.</text>
+    <text x="38" y="611">Atrial rate: P–P or flutter waves. No QRS? Don’t box-count.</text>
+    <text x="38" y="628">Use one continuous timed view. Don’t add beats across leads.</text>
+  </g>
+
+  <rect x="469" y="130" width="616" height="222" rx="7" fill="#f6f9fa"/>
+  <text class="sec" x="481" y="153">Measure from onset to end</text>
+  <text class="s" x="1072" y="153" text-anchor="end">SCHEMATIC · NOT A TIMED STRIP</text>
+  <rect x="479" y="162" width="596" height="184" fill="url(#cet-grid-large)"/>
+  <path d="M546 245V292M658 245V333M715 245V312M863 245V333" stroke="#6b929b" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <path d="M494 245H546C556 245 559 220 575 220C592 220 599 245 611 245H658L667 253L682 175L697 270L715 245H754C768 245 778 211 805 211C834 211 843 245 863 245H885Q897 226 909 245H928" fill="none" stroke="#123f50" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="715" cy="245" r="3.6" fill="#a45425"/>
+  <g class="b bold">
+    <text x="571" y="212">P</text><text x="653" y="269">Q</text><text x="689" y="183">R</text><text x="698" y="282">S</text>
+    <text x="714" y="234">J</text><text x="732" y="234">ST</text><text x="803" y="204">T</text><text x="892" y="226">U</text>
+  </g>
+  <path d="M546 287v10m0-5H658m0-5v10M658 307v10m0-5H715m0-5v10M658 328v10m0-5H863m0-5v10" fill="none" stroke="#135d55" stroke-width="1.5"/>
+  <g class="s bold" text-anchor="middle">
+    <text x="602" y="307">PR interval</text><text x="686" y="327">QRS</text><text x="760" y="345">QT</text>
+  </g>
+  <text class="p" x="941" y="188">
+    <tspan x="941">Q: initial negative</tspan>
+    <tspan x="941" dy="17">R: first positive</tspan>
+    <tspan x="941" dy="17">S: negative after R</tspan>
+    <tspan x="941" dy="17">QS: all negative</tspan>
+  </text>
+  <path d="M951 319V276l-4 6m4-6 4 6M951 319h97l-6-4m6 4-6 4" fill="none" stroke="#4e7484" stroke-width="1.5"/>
+  <text class="s bold" x="963" y="284">Voltage</text>
+  <text class="s bold" x="1002" y="337">Time</text>
+
+  <path d="M469 361H1085V385H469ZM469 409H1085V433H469ZM469 457H1085V481H469ZM469 505H1085V529H469Z" fill="#edf5f4"/>
+  <path d="M588 361V529M469 385H1085M469 409H1085M469 433H1085M469 457H1085M469 481H1085M469 505H1085M469 529H1085" stroke="#cbdadf"/>
+  <g class="b">
+    <text class="bold" x="481" y="378">P wave</text><text x="599" y="378">Atrial depolarization, usually &lt;0.12 s; upright in II supports sinus.</text>
+    <text class="bold" x="481" y="402">PR interval</text><text x="599" y="402">P onset → QRS onset · 0.12–0.20 s (3–5 small boxes at 25 mm/s).</text>
+    <text class="bold" x="481" y="426">PR segment</text><text x="599" y="426">P end → QRS onset; use as baseline if appropriate TP isn’t visible.</text>
+    <text class="bold" x="481" y="450">QRS</text><text x="599" y="450">Ventricular depolarization: onset → J. Often 0.06–0.10 s; wide ≥0.12 s.</text>
+    <text class="bold" x="481" y="474">ST segment</text><text x="599" y="474">J point → T onset; judge displacement from stable TP if visible.</text>
+    <text class="bold" x="481" y="498">T / U</text><text x="599" y="498">T: ventricular repolarization; a separate U follows T.</text>
+    <text class="bold" x="481" y="522">QT interval</text><text x="599" y="522">QRS onset → T end; exclude a separate U. Rate and pacing matter.</text>
+  </g>
+
+  <rect x="469" y="542" width="301" height="86" rx="5" fill="#eef4f7"/>
+  <rect x="781" y="542" width="304" height="86" rx="5" fill="#eef4f7"/>
+  <text class="b bold" x="481" y="562">QTc (Bazett) = QT ÷ √(R–R)</text>
+  <text class="p" x="481" y="580">In seconds: 0.36 ÷ √0.64 = 0.45 s (450 ms).
+    <tspan x="481" dy="17">≥500 ms generally needs review. Less reliable</tspan>
+    <tspan x="481" dy="17">at rate extremes; half-R–R is only a rough screen.</tspan>
+  </text>
+  <text class="b bold" x="793" y="562">Axis &amp; progression · verify placement first</text>
+  <text class="p" x="793" y="580">I+/aVF+ usual 0° to +90°; +/−: check lead II.
+    <tspan x="793" dy="17">−/+ suggests rightward; −/− suggests extreme.</tspan>
+    <tspan x="793" dy="17">R often grows toward transition around V3–V4.</tspan>
+  </text>
+
+  <rect x="38" y="640" width="1047" height="138" rx="6" fill="#eef6f3"/>
+  <path d="M38 646Q38 640 44 640H1079Q1085 640 1085 646V663H38Z" fill="#135d55"/>
+  <text class="b bold white" x="50" y="657">CORE PHYSIOLOGY · FOLLOW THE BLOOD, THE IMPULSE AND THE PULSE</text>
+  <path d="M380 669V752M738 669V752" stroke="#c4d9d3"/>
+  <g class="p">
+    <text x="50" y="678">
+      <tspan x="50"><tspan class="bold">Flow:</tspan> Body → venae cavae → RA → tricuspid → RV</tspan>
+      <tspan x="50" dy="15">→ pulmonic valve → pulmonary arteries → lungs.</tspan>
+      <tspan x="50" dy="15">Lungs → pulmonary veins → LA → mitral → LV</tspan>
+      <tspan x="50" dy="15">→ aortic valve → aorta → body.</tspan>
+      <tspan x="50" dy="15">Arteries carry blood away. Pulmonary arteries carry</tspan>
+      <tspan x="50" dy="15">lower-O₂ blood; pulmonary veins return oxygenated.</tspan>
+    </text>
+    <text x="392" y="678">
+      <tspan x="392"><tspan class="bold">Impulse:</tspan> SA → atria → AV (delay for filling) → His</tspan>
+      <tspan x="392" dy="15">→ R/L bundles → Purkinje → ventricular muscle.</tspan>
+      <tspan x="392" dy="15">Sympathetic speeds firing/conduction; vagal slows.</tspan>
+      <tspan x="392" dy="15">Automaticity starts; excitability responds.</tspan>
+      <tspan x="392" dy="15">Conductivity propagates; contractility generates force.</tspan>
+      <tspan x="392" dy="15">Systole contracts/ejects; diastole relaxes/fills.</tspan>
+    </text>
+    <text x="750" y="678">
+      <tspan x="750"><tspan class="bold">Output:</tspan> CO = HR × stroke volume.</tspan>
+      <tspan x="750" dy="15">70 bpm × 70 mL/beat = 4.9 L/min.</tspan>
+      <tspan x="750" dy="15">Fast rates may limit filling. A QRS does not prove a pulse.</tspan>
+      <tspan x="750" dy="15">Pulse pressure: 118/76 → 42 mmHg (systolic − diastolic).</tspan>
+      <tspan x="750" dy="15">Coronaries supply myocardium (heart muscle).</tspan>
+      <tspan x="750" dy="15">Endocardium lines; pericardium surrounds the heart.</tspan>
+      <tspan x="750" dy="15">Ischemia: inadequate supply; infarction: tissue death.</tspan>
+    </text>
+  </g>
+
+</g>
+<text x="561.5" y="774" text-anchor="middle" style="font-family:Arial,Helvetica,sans-serif;font-size:10.5px;fill:#385465">Reference sheets · Path to Scrubs · 2026-12-14 · pathtoscrubs.com/exams/nha-cet/cheat-sheet/</text>
+</svg>

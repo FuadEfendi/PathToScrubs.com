@@ -1,15 +1,26 @@
 ---
 title: NHA CET Cheat Sheet and Printable Review
 linkTitle: Cheat Sheet
-description: Review NHA CET patient safety, EKG acquisition, lead placement and rhythm recognition with worked calculations and a full printable PDF. Distinguishes the current and announced exam plans.
+description: Review NHA CET patient care, lead placement, EKG measurement and rhythm recognition with worked examples, a full review PDF and six printable A4 reference sheets.
 exam_id: nha-cet
 weight: 50
 date: 2026-12-14
-draft: true
+draft: false
 math: true
 ---
 
-[Download the full NHA CET review (PDF)](nha-cet-cheat-sheet-full.pdf) (31 pages, 838.4 KiB). See the [blueprint comparison](../exam-blueprint/) and [study plan](../study-plan/).
+[Download the compact Printable reference sheets PDF](nha-cet-cheat-sheet.pdf) (6 A4 pages, 1.38 MiB) · [Download the full NHA CET review PDF](nha-cet-cheat-sheet-full.pdf) (31 pages, 844.5 KiB)
+
+The full review contains every teaching example. Use the separate reference sheets for focused lookup and recall. See the [blueprint comparison](../exam-blueprint/) and [study plan](../study-plan/).
+
+Individual printable SVG reference sheets:
+
+- [NHA CET: Exam plans and first actions (SVG)](figures/sheet-cet-exam-first-actions.svg)
+- [NHA CET: Bedside safety, vital signs and BLS (SVG)](figures/sheet-cet-bedside-bls.svg)
+- [NHA CET: Lead landmarks, special views and ST–T changes (SVG)](figures/sheet-cet-leads-st.svg)
+- [NHA CET: Setup, artifact, monitoring and release (SVG)](figures/sheet-cet-acquire-deliver.svg)
+- [NHA CET: EKG grid, rate, intervals and cardiovascular foundations (SVG)](figures/sheet-cet-grid-intervals.svg)
+- [NHA CET: Adult rhythms, AV blocks, pacing and arrest (SVG)](figures/sheet-cet-rhythm-reference.svg)
 
 Use this cheat sheet to choose the right NHA CET test plan for your exam date, rehearse patient-safety and EKG decisions, and look up lead placement, measurement rules, and rhythm patterns.
 

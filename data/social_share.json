@@ -76,6 +76,21 @@
       "svgSha256": "b8897917e38b8d0d1bd34c99dcf8c2f8707b2673662f008735bb803ec0b6a705",
       "pngSha256": "f9a418baf6fb99cf6c6f6f12eea26dd75569d69efb9631977daf0a33e0fab1ae"
     },
+    "nha-cet": {
+      "examId": "nha-cet",
+      "title": "NHA Certified EKG Technician (CET)",
+      "label": "NHA CET",
+      "route": "/exams/nha-cet/",
+      "source": "content/exams/nha-cet/_index.md",
+      "alt": "NHA Certified EKG Technician (CET) preparation with Path to Scrubs",
+      "image": "/images/social/nha-cet-a090d5e1b07bc799.png",
+      "svg": "/images/social/nha-cet-a090d5e1b07bc799.svg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/png",
+      "svgSha256": "a090d5e1b07bc79964f0b17c4de9e3c99f27c330f31982d21f496a5b261b2fdc",
+      "pngSha256": "36bd3a96ef3670567d120c86b0a20e14a5d399cc08ad337ea2cd4223b9bc0065"
+    },
     "nha-cpct-a": {
       "examId": "nha-cpct-a",
       "title": "NHA Certified Patient Care Technician/Assistant (CPCT/A) Practice Tests",

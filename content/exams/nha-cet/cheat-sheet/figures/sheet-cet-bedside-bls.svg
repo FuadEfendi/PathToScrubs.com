@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123">
+  <title>NHA CET: Bedside safety, vital signs and BLS</title>
+  <desc>A bedside reference for checking vital signs, choosing precautions, moving patients safely, and responding with trained basic life support rather than waiting for a tracing.</desc>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#173043}
+    .k{font-size:12px;letter-spacing:1.5px;font-weight:700;fill:#135d55}
+    .h{font-size:42px;letter-spacing:-.8px;font-weight:700}
+    .sub{font-size:15.5px;fill:#3c5564}
+    .sec{font-size:20px;font-weight:700}
+    .b{font-size:14px}.p{font-size:13.6px}.bold{font-weight:700}
+    .s{font-size:12.5px;fill:#385465}.white{fill:#fff}
+  </style>
+<rect width="100%" height="100%" fill="#fff"/>
+<g transform="translate(16,5) scale(0.96)">
+  <rect width="794" height="1123" fill="#fff"/>
+  <text class="k" x="40" y="48">NHA CET / PATIENT CARE</text>
+  <text class="k" x="754" y="48" text-anchor="end">02 / 06</text>
+  <text class="h" x="40" y="92">Bedside safety &amp; BLS</text>
+  <text class="sub" x="42" y="117">Adult resting values are guides. Symptoms and perfusion determine urgency.</text>
+
+  <rect x="40" y="134" width="714" height="28" rx="4" fill="#173c50"/>
+  <g class="b bold">
+    <text class="white" x="52" y="153">Vital sign</text>
+    <text class="white" x="193" y="153">Usual adult reference</text>
+    <text class="white" x="375" y="153">Measure, verify and document</text>
+  </g>
+  <path d="M40 162H754V202H40ZM40 242H754V282H40ZM40 322H754V362H40Z" fill="#edf5f4"/>
+  <path d="M181 162V402M362 162V402M40 202H754M40 242H754M40 282H754M40 322H754M40 362H754M40 402H754" stroke="#ccdbdf"/>
+  <g class="b">
+    <text class="bold" x="52" y="179">Pulse</text><text x="193" y="179">60–100 bpm</text>
+    <text x="375" y="179">Check rate, regularity and strength; count 60 s if irregular.<tspan x="375" dy="16">A displayed rate can differ from the palpable pulse.</tspan></text>
+    <text class="bold" x="52" y="219">Respirations</text><text x="193" y="219">12–20 breaths/min</text>
+    <text x="375" y="219">Count quietly; use 60 s if irregular. Check depth, effort<tspan x="375" dy="16">and pattern. Labored breathing matters at any rate.</tspan></text>
+    <text class="bold" x="52" y="259">Blood pressure</text>
+    <text x="193" y="259">Normal category:<tspan x="193" dy="16">&lt;120 systolic, &lt;80 diastolic</tspan></text>
+    <text x="375" y="259">Correct cuff on bare arm at heart level. Rest; support<tspan x="375" dy="16">back, feet flat, legs uncrossed; no talking. Chart mmHg.</tspan></text>
+    <text class="bold" x="52" y="299">SpO₂</text>
+    <text x="193" y="299">Often 95–100%<tspan x="193" dy="16">Healthy, room air, sea level</tspan></text>
+    <text x="375" y="299">Probe fit, motion, perfusion and device bias matter.<tspan x="375" dy="16">Chart O₂ support. A normal value doesn’t clear distress.</tspan></text>
+    <text class="bold" x="52" y="339">Temperature</text>
+    <text x="193" y="339">36.5–37.5 °C oral<tspan x="193" dy="16">97.7–99.5 °F</tspan></text>
+    <text x="375" y="339">Record route and unit. Recent intake and site matter.<tspan x="375" dy="16">Convert if asked: °F = (9/5) × °C + 32.</tspan></text>
+    <text class="bold" x="52" y="379">Pain / symptoms</text><text x="193" y="379">Patient-reported</text>
+    <text x="375" y="379">Ask onset, trigger, location/radiation, severity and<tspan x="375" dy="16">associated symptoms as safe. Chart words and time.</tspan></text>
+  </g>
+
+  <rect x="40" y="418" width="350" height="264" rx="7" fill="#f3f7f8"/>
+  <rect x="403" y="418" width="351" height="264" rx="7" fill="#eef6f2"/>
+  <text class="sec" x="53" y="446">BP &amp; safe movement</text>
+  <text class="p" x="53" y="469">
+    <tspan x="53"><tspan class="bold">Cuff:</tspan> Too small reads high; too large can read low.</tspan>
+    <tspan x="53" dy="17">Arm below heart may read high; above may read low.</tspan>
+    <tspan x="53" dy="17">First Korotkoff = systolic; disappearance = diastolic.</tspan>
+    <tspan x="53" dy="17">Deflate ~2–3 mmHg/s; follow arm restrictions.</tspan>
+    <tspan x="53" dy="22"><tspan class="bold">Orthostatics if safe and directed:</tspan> Supine 5 min.</tspan>
+    <tspan x="53" dy="17">BP/pulse supine, then ~1 and 3 min after standing.</tspan>
+    <tspan x="53" dy="17">Drop ≥20 systolic or ≥10 diastolic within 3 min</tspan>
+    <tspan x="53" dy="17">is a common criterion. Report symptoms regardless.</tspan>
+    <tspan x="53" dy="22"><tspan class="bold">Transfers:</tspan> Lock wheels, clear cords, protect lines;</tspan>
+    <tspan x="53" dy="17">use help or a lift. Bend hips/knees; pivot, don’t twist.</tspan>
+    <tspan x="53" dy="17">Dizzy? Support; don’t force standing. After a fall,</tspan>
+    <tspan x="53" dy="17">call for help and avoid unnecessary movement.</tspan>
+  </text>
+  <text class="sec" x="416" y="446">Standard + added precautions</text>
+  <text class="p" x="416" y="469">
+    <tspan x="416"><tspan class="bold">Standard:</tspan> Hand hygiene and exposure-based PPE.</tspan>
+    <tspan x="416" dy="17">Soap and water if visibly soiled; follow organism policy.</tspan>
+    <tspan x="416" dy="17"><tspan class="bold">Contact:</tspan> Gown/gloves as posted; dedicate or disinfect.</tspan>
+    <tspan x="416" dy="17"><tspan class="bold">Droplet:</tspan> Medical mask and other PPE as directed.</tspan>
+    <tspan x="416" dy="17"><tspan class="bold">Airborne:</tspan> Fit-tested N95 or higher as required; room</tspan>
+    <tspan x="416" dy="17">and transport controls. Surgical mask ≠ respirator.</tspan>
+    <tspan x="416" dy="17">Combine protections as posted; clarify before entry.</tspan>
+    <tspan x="416" dy="22">Remove soiled gloves; clean hands before clean supplies.</tspan>
+    <tspan x="416" dy="17">Remove soil as required. Keep disinfectant wet for its</tspan>
+    <tspan x="416" dy="17">specified contact time. Never reuse single-use electrodes.</tspan>
+    <tspan x="416" dy="22"><tspan class="bold">Exposure:</tspan> Wash/flush promptly; report and follow</tspan>
+    <tspan x="416" dy="17">occupational exposure protocol.</tspan>
+  </text>
+
+  <text class="sec" x="40" y="712">BLS: unresponsive and not breathing normally</text>
+  <g fill="#173c50">
+    <rect x="40" y="724" width="228" height="62" rx="5"/>
+    <rect x="279" y="724" width="228" height="62" rx="5"/>
+    <rect x="518" y="724" width="236" height="62" rx="5"/>
+  </g>
+  <g class="b">
+    <text class="white" x="53" y="746"><tspan class="bold">1 · Scene safe; activate help</tspan><tspan x="53" dy="19">Request an AED.</tspan></text>
+    <text class="white" x="292" y="746"><tspan class="bold">2 · Breathing + pulse ≤10 s</tspan><tspan x="292" dy="15">Trained check;</tspan><tspan x="292" dy="15">gasps aren’t normal.</tspan></text>
+    <text class="white" x="531" y="746"><tspan class="bold">3 · No definite pulse? CPR</tspan><tspan x="531" dy="19">Don’t wait for monitor confirmation.</tspan></text>
+  </g>
+  <rect x="40" y="798" width="350" height="144" rx="6" fill="#edf5f4"/>
+  <rect x="403" y="798" width="351" height="144" rx="6" fill="#edf5f4"/>
+  <text class="b bold" x="53" y="820">Adult</text>
+  <text class="b bold" x="416" y="820">Infant / child</text>
+  <g class="p">
+    <text x="53" y="841">
+      <tspan x="53"><tspan class="bold">100–120/min</tspan> · ≥2 in (5 cm); avoid &gt;2.4 in (6 cm).</tspan>
+      <tspan x="53" dy="17">Firm surface, full recoil, few pauses; rotate</tspan>
+      <tspan x="53" dy="17">about every 2 min when feasible.</tspan>
+      <tspan x="53" dy="17">No advanced airway: <tspan class="bold">30:2</tspan>, breaths to chest rise.</tspan>
+      <tspan x="53" dy="17">Pulse but no normal breathing: <tspan class="bold">1 breath/6 s</tspan>;</tspan>
+      <tspan x="53" dy="17">recheck pulse about every 2 min; CPR if pulse lost.</tspan>
+    </text>
+    <text x="416" y="841">
+      <tspan x="416"><tspan class="bold">100–120/min</tspan> · ~⅓ chest depth: infant 1.5 in (4 cm),</tspan>
+      <tspan x="416" dy="17">child 2 in (5 cm). Use age-appropriate technique.</tspan>
+      <tspan x="416" dy="17">No advanced airway: <tspan class="bold">30:2</tspan> solo; <tspan class="bold">15:2</tspan> with two</tspan>
+      <tspan x="416" dy="17">healthcare rescuers. Pulse, inadequate breathing:</tspan>
+      <tspan x="416" dy="17"><tspan class="bold">1 breath/2–3 s</tspan>. HR &lt;60 with poor perfusion despite</tspan>
+      <tspan x="416" dy="17">effective oxygenation/ventilation can indicate CPR.</tspan>
+    </text>
+  </g>
+
+  <rect x="40" y="954" width="714" height="110" rx="6" fill="#fff2e7"/>
+  <text class="b bold" x="53" y="976">AED · Follow prompts and the emergency team</text>
+  <text class="b" x="53" y="996">
+    <tspan x="53">VF and <tspan class="bold">pulseless</tspan> VT are shockable; asystole and PEA are not. VT with a pulse is a different scenario.</tspan>
+    <tspan x="53" dy="17">Bare chest; use pediatric attenuation if indicated and available, without delaying aid.</tspan>
+    <tspan x="53" dy="17">Keep pads apart and off implanted generators; follow patch protocol. Clear for analysis and shock.</tspan>
+    <tspan x="53" dy="17">Resume CPR promptly when directed. Organized electrical activity on screen does not prove circulation.</tspan>
+  </text>
+  <text class="s" x="40" y="1090">Use current BLS training and facility protocol. If stable, verify a suspect value; if unstable, call first.</text>
+
+</g>
+<text x="397" y="1103" text-anchor="middle" style="font-family:Arial,Helvetica,sans-serif;font-size:10.5px;fill:#385465">Reference sheets · Path to Scrubs · 2026-12-14 · pathtoscrubs.com/exams/nha-cet/cheat-sheet/</text>
+</svg>

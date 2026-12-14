@@ -1,13 +1,13 @@
 ---
 title: NHA Certified EKG Technician (CET)
 linkTitle: NHA CET
-description: Prepare for NHA's Certified EKG Technician (CET) exam with planned EKG knowledge practice and guides to patient care, acquisition, calibration and rhythm recognition. Compare the currently offered plan with the published 2026 blueprint for the announced winter 2027–28 update.
+description: Study NHA CET patient care, EKG acquisition and rhythm reasoning with a blueprint comparison, study plan, full review PDF and six printable reference sheets. CET app questions are in preparation.
 layout: single
 exam_id: nha-cet
 app_family: scrubs
 resource_category: clinical-certification
 date: 2026-12-14
-draft: true
+draft: false
 ---
 
 NHA's **Certified EKG Technician (CET)** credential concerns obtaining reliable cardiac electrical recordings, recognizing supported findings and communicating them within the healthcare team. It is a U.S. healthcare certification, distinct from nursing entrance tests, nursing licensure and a cardiologist's diagnostic training.
@@ -20,7 +20,7 @@ Path to Scrubs is preparing independent knowledge practice against the published
 
 ## Practise the work, not just the rhythm names
 
-The planned study package covers three connected tasks:
+Use the study resources to rehearse three connected tasks:
 
 - **Patient care:** identify the patient, explain the procedure, respect consent, obtain valid observations and recognize when the clinical team needs help.
 - **Acquisition:** place electrodes using anatomical landmarks, check calibration and lead labels, resolve interference and preserve the tracing's identity through delivery.
@@ -28,7 +28,7 @@ The planned study package covers three connected tasks:
 
 An electrical pattern and a patient's circulation are different evidence. A technician must recognize when patient assessment takes priority over making a technically perfect recording.
 
-The CET question bank, curated samples and printable review are being prepared. **CET practice is not yet available here.** Existing Path to Scrubs banks are separate offerings; their question counts do not describe CET. The [study plan](study-plan/) and [testing-conditions guide](exam-experience/) explain how to organize preparation without treating this planned product as a complete official simulation.
+Read the [CET Quick Review and Quick Reference](cheat-sheet/), download its full review PDF or six-page reference PDF, and open the six individual A4 SVG sheets. **The CET app question bank and curated free sample are still in preparation.** Existing banks are separate offerings; their question counts do not describe CET. The [study plan](study-plan/) and [testing-conditions guide](exam-experience/) explain how to organize preparation without treating this planned product as a complete official simulation.
 
 ## Check practical eligibility separately
 

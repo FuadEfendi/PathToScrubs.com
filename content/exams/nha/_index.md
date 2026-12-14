@@ -1,7 +1,7 @@
 ---
 title: NHA Certification Study Resources
 linkTitle: NHA Resources
-description: Find NHA CCMA, CPCT/A and CPT practice with 300 questions per bank, plus full study reviews, sample questions and printable reference sheets.
+description: Explore NHA CCMA, CPCT/A and CPT practice with 300 questions per bank, plus CET study guides, full reviews and printable reference sheets.
 layout: single
 resource_category: clinical-certification
 date: 2026-12-12
@@ -44,3 +44,13 @@ The **Certified Phlebotomy Technician (CPT)** is a separate NHA credential focus
 - [Quick Review and Quick Reference](../nha-cpt/cheat-sheet/): read the full article, download the 32-page full PDF or six-page printable reference PDF, and open the six individual A4 SVG sheets.
 
 The CPT bank now has **300 original single-answer questions**. [Try ten free sample questions](../nha-cpt/free-practice-exam/), [open NHA CPT practice](/app/#/quiz-setup/nha-cpt) or read [Updates & Feedback](../nha-cpt/updates/#release-2026-12-14). Studying these resources does not supply documented live collections or supervised practical competency required for certification and clinical work.
+
+## NHA CET EKG study resources
+
+The **Certified EKG Technician (CET)** is a separate credential for cardiac recording and supported rhythm recognition. Its current 2017 test plan remains distinct from the published 2026-job-analysis plan for the announced winter 2027/2028 update; NHA has not announced an exact launch day.
+
+- [NHA CET overview](../nha-cet/): compare plans and check the documented live-EKG eligibility requirement.
+- [Exam blueprint](../nha-cet/exam-blueprint/), [study plan](../nha-cet/study-plan/) and [testing conditions](../nha-cet/exam-experience/): rehearse patient-care, acquisition and interpretation tasks within the technician role.
+- [Quick Review and Quick Reference](../nha-cet/cheat-sheet/): read the complete article, download the full review or six-page compact PDF, and open six printable A4 SVG sheets.
+
+**CET app questions and a curated free sample are in preparation.** Studying these resources does not supply clinical training, the required successful live EKGs or authority to diagnose and treat patients.

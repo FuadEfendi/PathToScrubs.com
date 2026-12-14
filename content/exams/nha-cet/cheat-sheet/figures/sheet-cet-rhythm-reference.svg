@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794">
+  <title>NHA CET: Adult rhythms, AV blocks, pacing and arrest</title>
+  <desc>A rhythm recognition atlas with common adult teaching rates, practical discriminators, a dropped-beat timing diagram, and pacing and arrest reporting cues.</desc>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#173043}
+    .k{font-size:12px;letter-spacing:1.5px;font-weight:700;fill:#135d55}
+    .h{font-size:37px;letter-spacing:-.6px;font-weight:700}
+    .sub{font-size:14.5px;fill:#3c5564}
+    .sec{font-size:19px;font-weight:700}
+    .b{font-size:13.5px}.bold{font-weight:700}
+    .s{font-size:12.5px;fill:#385465}.alarm{fill:#773919}
+  </style>
+<rect width="100%" height="100%" fill="#fff"/>
+<g transform="translate(16,5) scale(0.96)">
+  <rect width="1123" height="794" fill="#fff"/>
+  <text class="k" x="38" y="43">NHA CET / EKG ANALYSIS &amp; INTERPRETATION</text>
+  <text class="k" x="1085" y="43" text-anchor="end">06 / 06</text>
+  <text class="h" x="38" y="87">Adult rhythms: find the deciding clue</text>
+  <text class="sub" x="40" y="110">Check patient and signal → compare R–R and P–P → calculate rate(s) → track P:QRS, PR and width → recognize and report.</text>
+  <rect x="38" y="123" width="1047" height="30" rx="5" fill="#edf5f4"/>
+  <text class="b bold" x="50" y="143">Early = premature. Late after a pause = escape. A wide beat isn’t automatically ventricular. Rates are teaching ranges, not diagnostic cutoffs.</text>
+
+  <rect x="38" y="164" width="340" height="27" rx="4" fill="#dceee9"/>
+  <rect x="390" y="164" width="344" height="27" rx="4" fill="#e4eef3"/>
+  <rect x="746" y="164" width="339" height="27" rx="4" fill="#f8eadf"/>
+  <text class="sec" x="49" y="184">Sinus &amp; atrial</text>
+  <text class="sec" x="401" y="184">Junctional &amp; AV conduction</text>
+  <text class="sec" x="757" y="184">Ventricular &amp; arrest</text>
+  <path d="M384 193V635M740 193V635" stroke="#cbdadf"/>
+  <path d="M49 245H366M49 296H366M49 331H366M49 383H366M49 434H366M49 485H366M49 536H366M49 587H366" stroke="#e1eaed"/>
+  <g class="b">
+    <text x="49" y="206"><tspan class="bold">Normal sinus rhythm</tspan><tspan x="49" dy="16">Regular 60–100 bpm; uniform P before each QRS.</tspan><tspan x="49" dy="16">PR usually 0.12–0.20 s; every P conducts.</tspan></text>
+    <text x="49" y="257"><tspan class="bold">Sinus bradycardia / tachycardia</tspan><tspan x="49" dy="16">Same P:QRS pattern; rate &lt;60 or &gt;100 bpm.</tspan><tspan x="49" dy="16">Gradual change favors sinus tachy over abrupt SVT.</tspan></text>
+    <text x="49" y="308"><tspan class="bold">Sinus arrhythmia</tspan><tspan x="49" dy="16">Consistent P; cyclic R–R, often with breathing.</tspan></text>
+    <text x="49" y="343"><tspan class="bold">Sinus pause</tspan><tspan x="49" dy="16">Missing P–QRS sequence; escape may follow.</tspan><tspan x="49" dy="16">Look for a blocked PAC hidden in the preceding T.</tspan></text>
+    <text x="49" y="395"><tspan class="bold">Premature atrial contraction (PAC)</tspan><tspan x="49" dy="16">Early altered P; QRS usually narrow, but may be</tspan><tspan x="49" dy="16">aberrantly wide or absent if the P is blocked.</tspan></text>
+    <text x="49" y="446"><tspan class="bold">Focal atrial tachy / regular narrow SVT</tspan><tspan x="49" dy="16">Focal: discrete ectopic P. SVT: often 150–250,</tspan><tspan x="49" dy="16">regular, with P hidden/retrograde. Consider flutter.</tspan></text>
+    <text x="49" y="497"><tspan class="bold">Atrial flutter</tspan><tspan x="49" dy="16">Repeating atrial waves, often inferior or V1; atrial</tspan><tspan x="49" dy="16">rate 250–350. 2:1 often near 150; rate alone isn’t proof.</tspan></text>
+    <text x="49" y="548"><tspan class="bold">Atrial fibrillation (AF)</tspan><tspan x="49" dy="16">No discrete P; classically irregularly irregular R–R.</tspan><tspan x="49" dy="16">Pacing or complete block may make R–R regular.</tspan></text>
+    <text x="49" y="599"><tspan class="bold">Wandering atrial pacemaker / MAT</tspan><tspan x="49" dy="16">≥3 P forms, variable PR and R–R, distinct P waves</tspan><tspan x="49" dy="16">with baseline between them. Faster pattern = MAT.</tspan></text>
+  </g>
+
+  <g class="b">
+    <text x="401" y="206"><tspan class="bold">Junctional: timing and retrograde P</tspan><tspan x="401" dy="16">Early = premature; late = escape. Usually narrow.</tspan><tspan x="401" dy="16">P absent, or retrograde before, in or after QRS.</tspan><tspan x="401" dy="16">Escape ~40–60; accelerated ~60–100; tachy &gt;100.</tspan></text>
+    <text x="401" y="276"><tspan class="bold">First degree:</tspan> PR &gt;0.20 s; all P waves conduct.</text>
+    <text x="401" y="299"><tspan class="bold">Mobitz I:</tspan> PR lengthens; QRS drops; PR resets.</text>
+    <text x="401" y="322"><tspan class="bold">Mobitz II:</tspan> Fixed PR; on-time P, no QRS.<tspan x="401" dy="16">QRS may be narrow or wide; escalate promptly.</tspan></text>
+  </g>
+  <rect x="401" y="350" width="322" height="96" rx="6" fill="#edf4f7"/>
+  <text class="s bold" x="411" y="366">P waves stay evenly spaced; watch the PR offset.</text>
+  <path d="M493 383H713M493 413H713" stroke="#a8c1cb"/>
+  <text class="b bold" x="411" y="388">Mobitz I</text>
+  <text class="b bold" x="411" y="418">Mobitz II</text>
+  <g fill="#fff" stroke="#135d55" stroke-width="2">
+    <circle cx="498" cy="383" r="4.3"/><circle cx="544" cy="383" r="4.3"/><circle cx="590" cy="383" r="4.3"/><circle cx="636" cy="383" r="4.3"/><circle cx="682" cy="383" r="4.3"/>
+    <circle cx="498" cy="413" r="4.3"/><circle cx="544" cy="413" r="4.3"/><circle cx="590" cy="413" r="4.3"/><circle cx="636" cy="413" r="4.3"/><circle cx="682" cy="413" r="4.3"/>
+  </g>
+  <path d="M508 374V392M559 374V392M612 374V392M692 374V392M512 404V422M558 404V422M604 404V422M696 404V422" stroke="#173c50" stroke-width="4"/>
+  <path d="M648 379l8 8m0-8-8 8m0 22 8 8m0-8-8 8" fill="none" stroke="#8a4825" stroke-width="1.7"/>
+  <text class="s" x="411" y="439">○ P    | QRS    × no QRS     ·     time → (not to scale)</text>
+  <g class="b">
+    <text x="401" y="465"><tspan class="bold">2:1 / high-grade</tspan><tspan x="401" dy="16">2:1 = one QRS per two P; a short strip usually</tspan><tspan x="401" dy="16">can’t settle subtype. High-grade: ≥2 consecutive</tspan><tspan x="401" dy="16">P waves fail to conduct, but some P still conduct.</tspan></text>
+    <text x="401" y="532"><tspan class="bold">Third-degree / complete AV block</tspan><tspan x="401" dy="16">Independent P and QRS, often faster atrial rate.</tspan><tspan x="401" dy="16">One aligned P–QRS isn’t proof of conduction.</tspan></text>
+    <text x="401" y="585"><tspan class="bold">Complete bundle branch block</tspan><tspan x="401" dy="16">QRS ≥0.12 s despite supraventricular origin.</tspan><tspan x="401" dy="16">RBBB: terminal + in V1, broad S in I or V6.</tspan><tspan x="401" dy="16">LBBB: broad lateral R, mainly negative V1.</tspan></text>
+  </g>
+
+  <path d="M757 245H1073M757 312H1073M757 363H1073M757 430H1073M757 481H1073M757 548H1073" stroke="#e1eaed"/>
+  <g class="b">
+    <text x="757" y="206"><tspan class="bold">Premature ventricular contraction (PVC)</tspan><tspan x="757" dy="16">Early wide/different QRS with no related P. Often</tspan><tspan x="757" dy="16">discordant T and compensatory pause; not proof.</tspan></text>
+    <text x="757" y="257"><tspan class="bold">Ectopy: count the pattern</tspan><tspan x="757" dy="16">Bigeminy: every 2nd; trigeminy: every 3rd beat.</tspan><tspan x="757" dy="16">Couplet: 2 in a row; ≥3 fast ventricular beats:</tspan><tspan x="757" dy="16">VT run. PVC on preceding T? Report R-on-T.</tspan></text>
+    <text x="757" y="324"><tspan class="bold">Ventricular escape / idioventricular</tspan><tspan x="757" dy="16">Late and wide; often 20–40 bpm. An accelerated</tspan><tspan x="757" dy="16">escape rhythm is faster, usually below typical VT.</tspan></text>
+    <text x="757" y="375"><tspan class="bold">Ventricular tachycardia (VT)</tspan><tspan x="757" dy="16">Monomorphic: repeating similar wide complexes.</tspan><tspan x="757" dy="16">Polymorphic: shifting shapes; torsades “twists”</tspan><tspan x="757" dy="16">with long repolarization. Check pulse; get help now.</tspan></text>
+    <text x="757" y="442"><tspan class="bold">Ventricular fibrillation (VF)</tspan><tspan x="757" dy="16">Chaotic, no discrete QRS. VF and pulseless VT:</tspan><tspan x="757" dy="16">arrest response, CPR and AED; shockable.</tspan></text>
+    <text x="757" y="493"><tspan class="bold">Asystole / ventricular standstill</tspan><tspan x="757" dy="16">No QRS; P may persist in standstill. Check patient.</tspan><tspan x="757" dy="16">If pulseless, start CPR; verify leads, gain and another</tspan><tspan x="757" dy="16">view without delaying care (lead failure or fine VF).</tspan></text>
+    <text x="757" y="560"><tspan class="bold">Pulseless electrical activity (PEA)</tspan><tspan x="757" dy="16">Organized EKG + no definite pulse in an unresponsive</tspan><tspan x="757" dy="16">patient → CPR. It isn’t a diagnosis from strip shape.</tspan></text>
+    <text class="bold alarm" x="757" y="618">Asystole / PEA aren’t shockable. Follow AED prompts.</text>
+  </g>
+
+  <rect x="38" y="647" width="1047" height="88" rx="6" fill="#e9f3f1"/>
+  <text class="sec" x="50" y="670">Pacemakers: spike ≠ electrical capture ≠ perfusion</text>
+  <path d="M383 677V727M739 677V727" stroke="#c1d8d4"/>
+  <g class="b">
+    <text x="50" y="690"><tspan class="bold">Capture:</tspan> Spike→P (atrial), spike→QRS (ventricular).<tspan x="50" dy="16">Dual: spike/P, then spike/QRS when both are paced.</tspan><tspan x="50" dy="16">Confirm pulse: electrical capture isn’t circulation.</tspan></text>
+    <text x="395" y="690"><tspan class="bold">Noncapture:</tspan> Spike lacks expected P or QRS.<tspan x="395" dy="16">Check patient; get immediate help if symptomatic.</tspan><tspan x="395" dy="16">Report apparent new failures even if stable.</tspan></text>
+    <text x="751" y="690"><tspan class="bold">Output/sensing:</tspan> Missing spike may mean loss of<tspan x="751" dy="16">output/oversensing; mistimed spike, undersensing.</tspan><tspan x="751" dy="16">Check mode and views; no programming or magnet.</tspan></text>
+  </g>
+  <text class="b" x="38" y="757"><tspan class="bold">Quick drill:</tspan> Every other on-time P has no QRS, with matching PRs. Can you call Mobitz II?</text>
+  <text class="b bold" x="1085" y="757" text-anchor="end">No. Describe 2:1 AV conduction.</text>
+
+</g>
+<text x="561.5" y="774" text-anchor="middle" style="font-family:Arial,Helvetica,sans-serif;font-size:10.5px;fill:#385465">Reference sheets · Path to Scrubs · 2026-12-14 · pathtoscrubs.com/exams/nha-cet/cheat-sheet/</text>
+</svg>

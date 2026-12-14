@@ -5,7 +5,7 @@ description: Compare NHA CET's currently offered 2017 plan with the published 20
 exam_id: nha-cet
 weight: 10
 date: 2026-12-14
-draft: true
+draft: false
 ---
 
 The **NHA Certified EKG Technician (CET)** test plan describes both technical recording work and patient-care responsibilities. Rhythm recognition is one part of the examination, rather than the whole preparation task.

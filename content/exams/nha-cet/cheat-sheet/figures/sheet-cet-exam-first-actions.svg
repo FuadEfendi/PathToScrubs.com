@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123">
+  <title>NHA CET: Exam plans and first actions</title>
+  <desc>Exam weights, rollout and live-EKG requirements, followed by a patient-first decision matrix, bedside preflight checks, and a closed-loop SBAR example.</desc>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#173043}
+    .k{font-size:12px;font-weight:700;letter-spacing:1.5px;fill:#135d55}
+    .h{font-size:42px;font-weight:700;letter-spacing:-.8px}
+    .sub{font-size:15.5px;fill:#3c5564}
+    .sec{font-size:21px;font-weight:700}
+    .stat{font-size:29px;font-weight:700;fill:#104f50}
+    .b{font-size:14px}.bold{font-weight:700}
+    .s{font-size:12.5px;fill:#385465}
+    .white{fill:#fff}.alert{fill:#773919}
+  </style>
+<rect width="100%" height="100%" fill="#fff"/>
+<g transform="translate(16,5) scale(0.96)">
+  <rect width="794" height="1123" fill="#fff"/>
+  <path d="M40 33H754" stroke="#135d55" stroke-width="4"/>
+  <text class="k" x="40" y="57">NHA CET / CERTIFIED EKG TECHNICIAN</text>
+  <text class="k" x="754" y="57" text-anchor="end">01 / 06</text>
+  <text class="h" x="40" y="102">Exam plans &amp; first actions</text>
+  <text class="sub" x="42" y="126">Choose the blueprint by exam date. Choose the first action by patient status.</text>
+
+  <g fill="#eaf5f2">
+    <rect x="40" y="144" width="228" height="67" rx="7"/>
+    <rect x="279" y="144" width="228" height="67" rx="7"/>
+    <rect x="518" y="144" width="236" height="67" rx="7"/>
+  </g>
+  <text class="stat" x="54" y="177">120</text>
+  <text class="stat" x="293" y="177">100 + 20</text>
+  <text class="stat" x="532" y="177">120 min</text>
+  <text class="b" x="54" y="198">Items administered</text>
+  <text class="b" x="293" y="198">Scored items + pretest items</text>
+  <text class="b" x="532" y="198">≈1 min/item; treat all as scored</text>
+
+  <text class="sec" x="40" y="241">Which blueprint applies?</text>
+  <rect x="40" y="254" width="714" height="28" rx="4" fill="#173c50"/>
+  <g class="b bold white">
+    <text class="white" x="52" y="273">Domain · out of 100 scored items</text>
+    <text class="white" x="412" y="273">2017 · before launch</text>
+    <text class="white" x="585" y="273">2026 · at new launch</text>
+  </g>
+  <path d="M40 282H754V314H40ZM40 346H754V378H40Z" fill="#f1f6f8"/>
+  <path d="M40 314H754M40 346H754M40 378H754" stroke="#c9d8df"/>
+  <g fill="#dce8eb">
+    <path d="M412 292h98v12h-98zM412 324h98v12h-98zM412 356h98v12h-98z"/>
+    <path d="M585 292h98v12h-98zM585 324h98v12h-98zM585 356h98v12h-98z"/>
+  </g>
+  <path d="M412 292h64v12h-64zM412 324h88v12h-88zM412 356h48v12h-48z" fill="#327d75"/>
+  <path d="M585 292h68v12h-68zM585 324h80v12h-80zM585 356h52v12h-52z" fill="#52788b"/>
+  <g class="b">
+    <text x="52" y="303">Safety, Compliance, and Coordinated Patient Care</text>
+    <text class="bold" x="52" y="335">EKG Acquisition · largest domain in both plans</text>
+    <text x="52" y="367">EKG Analysis and Interpretation</text>
+    <g class="bold" text-anchor="end">
+      <text x="552" y="303">32%</text><text x="738" y="303">34%</text>
+      <text x="552" y="335">44%</text><text x="738" y="335">40%</text>
+      <text x="552" y="367">24%</text><text x="738" y="367">26%</text>
+    </g>
+  </g>
+
+  <rect x="40" y="391" width="714" height="140" rx="7" fill="#f4f7f8"/>
+  <text class="b bold" x="53" y="413">The published 2026 plan is not the launch date</text>
+  <text class="b bold" x="53" y="436">Fall 2027 · updated study materials</text>
+  <path d="M315 431h39l-6-5m6 5-6 5" fill="none" stroke="#327d75" stroke-width="1.7"/>
+  <text class="b bold" x="370" y="436">Winter 2027/2028 · updated exam</text>
+  <text class="b" x="53" y="458">
+    <tspan x="53">NHA’s announcement gives no exact launch day. Verify your version near the changeover.</tspan>
+    <tspan x="53" dy="19">Retest rule: If you fail within 30 days before launch, you retest on the new exam.</tspan>
+    <tspan x="53" dy="19">All seven new-task rows map to familiar content. CET stays CET; no fourth scored domain.</tspan>
+    <tspan x="53" dy="19">Eligibility: qualifying pathway + ≥10 documented, successful live EKGs. Simulations don’t count.</tspan>
+  </text>
+
+  <text class="sec" x="40" y="562">First action: patient before tracing</text>
+  <rect x="40" y="578" width="714" height="28" rx="4" fill="#173c50"/>
+  <text class="b bold white" x="52" y="597">What the stem gives you</text>
+  <text class="b bold white" x="315" y="597">What to do first</text>
+  <path d="M40 606H754V648H40Z" fill="#fff1e6"/>
+  <path d="M40 690H754V732H40ZM40 774H754V816H40Z" fill="#f1f6f8"/>
+  <path d="M303 606V816M40 648H754M40 690H754M40 732H754M40 774H754M40 816H754" fill="none" stroke="#c9d8df"/>
+  <g class="b">
+    <text x="52" y="623"><tspan class="bold alert">Unresponsive; possible arrest</tspan><tspan x="52" dy="17">No normal breathing or only gasps</tspan></text>
+    <text x="315" y="623"><tspan class="bold">Activate emergency response; request an AED.</tspan><tspan x="315" dy="17">Follow trained BLS. Don’t wait for another EKG.</tspan></text>
+    <text x="52" y="665"><tspan class="bold">New symptoms or instability</tspan><tspan x="52" dy="17">Chest pressure, dyspnea, near-syncope</tspan></text>
+    <text x="315" y="665"><tspan class="bold">Pause safely, call for help and stay with the patient.</tspan><tspan x="315" dy="17">Don’t finish the test or delay the call to complete vitals.</tspan></text>
+    <text x="52" y="707"><tspan class="bold">Stable; prerequisite unresolved</tspan><tspan x="52" dy="17">Order, identity, consent, precautions</tspan></text>
+    <text x="315" y="707"><tspan class="bold">Pause and resolve it through the approved process.</tspan><tspan x="315" dy="17">Don’t record now and reconcile later.</tspan></text>
+    <text x="52" y="749"><tspan class="bold">Stable; plausible artifact</tspan><tspan x="52" dy="17">Noisy or intermittent signal</tspan></text>
+    <text x="315" y="749"><tspan class="bold">Check patient and signal source; correct and repeat.</tspan><tspan x="315" dy="17">Promptly report concerning findings that persist.</tspan></text>
+    <text x="52" y="791"><tspan class="bold">Stable; credible new concern</tspan><tspan x="52" dy="17">Clean trace, potentially serious change</tspan></text>
+    <text x="315" y="791"><tspan class="bold">Report promptly through the designated channel.</tspan><tspan x="315" dy="17">Give onset, symptoms and tracing facts. Don’t diagnose.</tspan></text>
+  </g>
+  <text class="b bold" x="40" y="839">A stable patient gives you time to verify, not permission to dismiss a finding.</text>
+
+  <text class="sec" x="40" y="868">Before contact or exposure</text>
+  <rect x="40" y="878" width="714" height="75" rx="5" fill="#eaf5f2"/>
+  <path d="M397 884V947" stroke="#a8c6bf"/>
+  <g class="b">
+    <text x="52" y="896"><tspan class="bold">Identity + order</tspan><tspan x="52" dy="17">Ask for two approved IDs, e.g., name and DOB.</tspan><tspan x="52" dy="17">Match order and identity source; never use room.</tspan><tspan x="52" dy="17">Use alternate ID per policy; don’t delay needed aid.</tspan></text>
+    <text x="409" y="896"><tspan class="bold">Agreement + dignity</tspan><tspan x="409" dy="17">Explain, drape, use approved interpreter if needed.</tspan><tspan x="409" dy="17">Ask for teach-back. An order isn’t patient consent.</tspan><tspan x="409" dy="17">Refused or withdrawn? Stop, notify and document.</tspan></text>
+    <text x="40" y="973">Use authorized accounts and channels. No personal photos, chart browsing or unauthorized disclosure.</text>
+    <text x="40" y="991">HIPAA: Minimum necessary generally does not apply to provider requests/disclosures for treatment.</text>
+  </g>
+
+  <rect x="40" y="1004" width="714" height="63" rx="6" fill="#eaf0f5"/>
+  <text class="b bold" x="53" y="1023">SBAR · Situation, Background, Assessment observations, Request</text>
+  <text class="b" x="53" y="1041">“New chest pressure at 10:14 during stage two. Exercise stopped. Awake, pale, still symptomatic.”</text>
+  <text class="b" x="53" y="1058">“Need the supervising clinician now.” Confirm receipt or escalate; chart after immediate care.</text>
+  <text class="s" x="40" y="1090">Verify with NHA: 2017 and 2026 plans · crosswalk · launch announcement · CET eligibility at nhanow.com</text>
+
+</g>
+<text x="397" y="1103" text-anchor="middle" style="font-family:Arial,Helvetica,sans-serif;font-size:10.5px;fill:#385465">Reference sheets · Path to Scrubs · 2026-12-14 · pathtoscrubs.com/exams/nha-cet/cheat-sheet/</text>
+</svg>

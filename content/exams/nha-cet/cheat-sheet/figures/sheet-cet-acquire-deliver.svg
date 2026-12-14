@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794">
+  <title>NHA CET: Setup, artifact, monitoring and release</title>
+  <desc>Practical recording workflow: prepare the patient and equipment, match artifact clues to fixes, select the ordered monitor setup, assist with stress testing and deliver a usable EKG to the right record.</desc>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#173043}
+    .k{font-size:12px;letter-spacing:1.5px;font-weight:700;fill:#135d55}
+    .h{font-size:38px;letter-spacing:-.7px;font-weight:700}
+    .sub{font-size:15px;fill:#3c5564}
+    .sec{font-size:20px;font-weight:700}
+    .b{font-size:13.6px}.p{font-size:13.3px}.bold{font-weight:700}.white{fill:#fff}
+    .n{font-size:13px;font-weight:700;fill:#fff;text-anchor:middle}
+  </style>
+<rect width="100%" height="100%" fill="#fff"/>
+<g transform="translate(16,5) scale(0.96)">
+  <rect width="1123" height="794" fill="#fff"/>
+  <text class="k" x="38" y="43">NHA CET / EKG ACQUISITION</text>
+  <text class="k" x="1085" y="43" text-anchor="end">04 / 06</text>
+  <text class="h" x="38" y="87">Acquire, verify &amp; deliver</text>
+  <text class="sub" x="40" y="111">Follow the order, fix the cause of a poor signal and verify delivery into the correct encounter.</text>
+  <path d="M38 122H1085M568 134V645" stroke="#cbdadf"/>
+
+  <text class="sec" x="38" y="147">Set up and capture</text>
+  <path d="M58 175V335" stroke="#7fb2a9" stroke-width="2"/>
+  <g fill="#135d55">
+    <circle cx="58" cy="176" r="11"/><circle cx="58" cy="215" r="11"/><circle cx="58" cy="254" r="11"/>
+    <circle cx="58" cy="293" r="11"/><circle cx="58" cy="332" r="11"/>
+  </g>
+  <text class="n" x="58" y="181">1</text><text class="n" x="58" y="220">2</text><text class="n" x="58" y="259">3</text><text class="n" x="58" y="298">4</text><text class="n" x="58" y="337">5</text>
+  <g class="b">
+    <text x="80" y="177"><tspan class="bold">Order and identity.</tspan> Match the test, requested views, timing and encounter.<tspan x="80" dy="16">Confirm two IDs, precautions and agreement/consent before starting.</tspan></text>
+    <text x="80" y="216"><tspan class="bold">Equipment.</tspan> Check power/battery, cables, fresh electrodes, clock and<tspan x="80" dy="16">paper/storage. Verify mode, speed, gain, calibration and active leads.</tspan></text>
+    <text x="80" y="255"><tspan class="bold">Privacy and position.</tspan> A resting EKG detects signals; it doesn’t shock.<tspan x="80" dy="16">Explain, drape, support limbs; supine if tolerated. Note alternatives.</tspan></text>
+    <text x="80" y="294"><tspan class="bold">Skin and leads.</tspan> Inspect skin, ask about adhesive sensitivity; clean/dry,<tspan x="80" dy="16">clip hair if allowed. Landmark first; verify cable labels and secure slack.</tspan></text>
+    <text x="80" y="333"><tspan class="bold">Capture.</tspan> Relaxed, still, silent and breathing normally if safe. Preview;<tspan x="80" dy="16">fix a defect and repeat as appropriate. Remove damaged gear per policy.</tspan></text>
+  </g>
+
+  <text class="sec" x="38" y="381">Artifact: identify the source before the fix</text>
+  <rect x="38" y="393" width="518" height="24" rx="4" fill="#173c50"/>
+  <text class="b bold white" x="49" y="410">Appearance / likely clue</text>
+  <text class="b bold white" x="235" y="410">Check or correct if the patient is stable</text>
+  <path d="M38 417H556V446H38ZM38 475H556V504H38ZM38 533H556V562H38ZM38 591H556V620H38Z" fill="#eef5f5"/>
+  <path d="M225 417V620M38 446H556M38 475H556M38 504H556M38 533H556M38 562H556M38 591H556M38 620H556" stroke="#cbdadf"/>
+  <g class="p">
+    <text x="49" y="429"><tspan class="bold">Slow drift</tspan><tspan x="49" dy="14">Wandering baseline</tspan></text>
+    <text x="235" y="429">Check moisture, adhesion and cable traction.<tspan x="235" dy="14">Support position; re-prep or replace electrode.</tspan></text>
+    <text x="49" y="458"><tspan class="bold">Jagged fuzz; shivering</tspan><tspan x="49" dy="14">Somatic tremor</tspan></text>
+    <text x="235" y="458">Warm/support as safe; relax the limb, then repeat.<tspan x="235" dy="14">Use and label approved alternate sites if needed.</tspan></text>
+    <text x="49" y="487"><tspan class="bold">Even fine oscillations</tspan><tspan x="49" dy="14">AC interference (U.S. 60 Hz)</tspan></text>
+    <text x="235" y="487">Check contacts, cables, nearby electrical sources.<tspan x="235" dy="14">Use approved fixes; never defeat grounding.</tspan></text>
+    <text x="49" y="516"><tspan class="bold">Jumps or a flat channel</tspan><tspan x="49" dy="14">Lead-off or damaged wire</tspan></text>
+    <text x="235" y="516">Check patient first, then connectors, clips and wires.<tspan x="235" dy="14">Reconnect or replace; verify affected leads.</tspan></text>
+    <text x="49" y="545"><tspan class="bold">Inverted I; positive aVR</tspan><tspan x="49" dy="14">Chest progression preserved</tspan></text>
+    <text x="235" y="545">Check RA/LA labels and sites. Correct proven<tspan x="235" dy="14">reversal and repeat. Polarity alone is not proof.</tspan></text>
+    <text x="49" y="574"><tspan class="bold">Odd V1/V2 or R progression</tspan><tspan x="49" dy="14">Anatomy or true change?</tspan></text>
+    <text x="235" y="574">Re-landmark chest sites and check cable order.<tspan x="235" dy="14">Report changes; don’t move leads to hide them.</tspan></text>
+    <text x="49" y="603"><tspan class="bold">Chaos in one channel</tspan><tspan x="49" dy="14">Organized QRS elsewhere</tspan></text>
+    <text x="235" y="603">Correlate with patient and other views; check motion.<tspan x="235" dy="14">If unresponsive and pulseless, activate arrest care.</tspan></text>
+  </g>
+  <text class="b" x="38" y="640"><tspan class="bold">Filter trap:</tspan> Filters can distort ST or hide pacing spikes. Fix physical causes first.</text>
+
+  <text class="sec" x="582" y="147">Match setup to the ordered test</text>
+  <path d="M582 158H1085V196H582ZM582 234H1085V272H582ZM582 310H1085V348H582Z" fill="#eef5f5"/>
+  <path d="M707 158V386M582 196H1085M582 234H1085M582 272H1085M582 310H1085M582 348H1085M582 386H1085" stroke="#cbdadf"/>
+  <g class="b">
+    <text class="bold" x="593" y="174">Resting 12-lead</text>
+    <text x="719" y="174">Diagnostic snapshot; standard sites and all 12 views.<tspan x="719" dy="16">May miss episodes. No automatic fasting/med hold.</tspan></text>
+    <text class="bold" x="593" y="212">Bedside telemetry</text>
+    <text x="719" y="212">Surveillance and alarms; often 3/5 wires on torso.<tspan x="719" dy="16">Verify transmitter ID, displayed lead, V site and alerts.</tspan></text>
+    <text class="bold" x="593" y="250">Holter</text>
+    <text x="719" y="250">Continuous, often 24–48 h, for frequent episodes.<tspan x="719" dy="16">Check clock, recording and return; may store only.</tspan></text>
+    <text class="bold" x="593" y="288">Extended patch</text>
+    <text x="719" y="288">Days or longer; prep skin, check adhesion and activate.<tspan x="719" dy="16">Fewer views than 12-lead; wear rules vary by device.</tspan></text>
+    <text class="bold" x="593" y="326">Event / loop</text>
+    <text x="719" y="326">Less frequent episodes; manual and/or auto capture.<tspan x="719" dy="16">Loop may save pre-trigger; fainting can prevent a press.</tspan></text>
+    <text class="bold" x="593" y="364">Mobile telemetry</text>
+    <text x="719" y="364">Ambulatory detection/transmission. Verify the link.<tspan x="719" dy="16">A transmitted event may not be reviewed immediately.</tspan></text>
+  </g>
+  <rect x="582" y="392" width="503" height="59" rx="5" fill="#e5f2ee"/>
+  <text class="p" x="594" y="409"><tspan class="bold">Teach-back:</tspan> Explain button, bathing/charging, loose leads and return.
+    <tspan x="594" dy="16">Log exact time, activity, symptoms, even without a trigger. “2:07 pm, stairs,</tspan>
+    <tspan x="594" dy="16">flutter 30 s; button pressed.” Severe symptoms? Seek help; don’t wait.</tspan>
+  </text>
+
+  <text class="sec" x="582" y="477">Stress testing · watch through recovery</text>
+  <path d="M650 485V621" stroke="#cbdadf"/>
+  <g class="p">
+    <text class="bold" x="584" y="498">Before</text>
+    <text x="662" y="498">Verify prep and required consent; baseline EKG/vitals, emergency<tspan x="662" dy="16">readiness and secured leads in the prescribed configuration.</tspan></text>
+    <text class="bold" x="584" y="534">During</text>
+    <text x="662" y="534">Track stage, workload, rhythm, HR, BP, appearance and symptoms.</text>
+    <text class="bold" x="584" y="559">Stop / alert</text>
+    <text x="662" y="559">Stop safely for concerning symptoms, rhythm/ST changes, falling<tspan x="662" dy="16">systolic BP, unreliable monitoring or a patient request to stop.</tspan></text>
+    <text class="bold" x="584" y="599">Recovery</text>
+    <text x="662" y="599">New changes can start after exercise. Record onset/resolution;<tspan x="662" dy="16">continue assigned checks until cleared. CET does not clear.</tspan></text>
+    <text x="582" y="640"><tspan class="bold">85% of (220 − age)</tspan> ≈ 136 bpm at age 60. An estimate, not stop/go authority.</text>
+  </g>
+
+  <rect x="38" y="655" width="1047" height="102" rx="7" fill="#eef4f7"/>
+  <text class="sec" x="51" y="679">Release checklist: can the next clinician use it?</text>
+  <path d="M383 690V747M730 690V747" stroke="#c3d4dc"/>
+  <g class="p">
+    <text x="51" y="702"><tspan class="bold">Patient + completeness</tspan><tspan x="51" dy="16">Two IDs, encounter, test type and time. Check I–III,</tspan><tspan x="51" dy="16">aVR/aVL/aVF, V1–V6 and any extra strips/views.</tspan><tspan x="51" dy="16">A printed lead label doesn’t guarantee usable signal.</tspan></text>
+    <text x="395" y="702"><tspan class="bold">Technical quality + filing</tspan><tspan x="395" dy="16">Verify settings, lead accuracy, baseline and legibility.</tspan><tspan x="395" dy="16">Note symptoms, changes and limits. On paper, retain</tspan><tspan x="395" dy="16">all identifiers, calibration and waveforms when mounting.</tspan></text>
+    <text x="742" y="702"><tspan class="bold">Routing + reset</tspan><tspan x="742" dy="16">Verify correct record/receipt; report urgent findings.</tspan><tspan x="742" dy="16">Wrong chart? Stop, notify clinical and privacy/records</tspan><tspan x="742" dy="16">staff; use audit-safe correction. Disinfect and reset.</tspan></text>
+  </g>
+  <text class="k" x="38" y="778">DOWNTIME: USE THE APPROVED ROUTE, NEVER PERSONAL EMAIL OR STORAGE</text>
+
+</g>
+<text x="561.5" y="774" text-anchor="middle" style="font-family:Arial,Helvetica,sans-serif;font-size:10.5px;fill:#385465">Reference sheets · Path to Scrubs · 2026-12-14 · pathtoscrubs.com/exams/nha-cet/cheat-sheet/</text>
+</svg>

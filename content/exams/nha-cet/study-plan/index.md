@@ -5,7 +5,7 @@ description: Build an NHA CET study routine around patient care, electrode place
 exam_id: nha-cet
 weight: 20
 date: 2026-12-14
-draft: true
+draft: false
 ---
 
 Begin by confirming the [CET test plan for your appointment](../exam-blueprint/). Keep acquisition and patient-care work in the routine alongside rhythm recognition. A learner who can name a familiar strip may still need practice checking its scale, obtaining a complete recording or responding to the patient's condition.
