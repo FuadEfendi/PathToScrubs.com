@@ -1,0 +1,130 @@
+{
+  "examId": "nha-cpt",
+  "workflow": "Growth",
+  "sourceRows": [
+    {
+      "source": "content/exams/nha-cpt/_index.md",
+      "sha256": "3a02a9e9a145c9487fba4a41a1af547c2c0e35468527eac0ea9b0279e239786e",
+      "title": "NHA Certified Phlebotomy Technician (CPT)",
+      "draft": true
+    },
+    {
+      "source": "content/exams/nha-cpt/exam-blueprint/index.md",
+      "sha256": "8c79eb64b099883c6cdf08214531369ecface72c3967ea739f89204a15186312",
+      "title": "NHA CPT Exam Blueprint",
+      "draft": true
+    },
+    {
+      "source": "content/exams/nha-cpt/study-plan/index.md",
+      "sha256": "979b1c95dc663a4ed2332d7e7e54415812c17381037771a97f32e18c912b1023",
+      "title": "NHA CPT Study Plan",
+      "draft": true
+    },
+    {
+      "source": "content/exams/nha-cpt/exam-experience/index.md",
+      "sha256": "6c563e5c2e3cc65b59798a3aa3c3ae250f4af51b5d1908046a4217e99de70750",
+      "title": "NHA CPT Testing Conditions and Preparation",
+      "draft": true
+    },
+    {
+      "source": "content/exams/nha-cpt/free-practice-exam/index.md",
+      "sha256": "5af774890d240486ab0725e8fe642fdc0538b2b98545e66c91f43dd7c46ef99f",
+      "title": "NHA CPT Sample Questions",
+      "draft": true
+    },
+    {
+      "source": "content/exams/nha-cpt/cheat-sheet/index.md",
+      "sha256": "c9d76b800e18635c4f787313e041febdc5b9dcebde6676ad92bd967144c8efb9",
+      "title": "NHA CPT Quick Review and Quick Reference",
+      "draft": true
+    }
+  ],
+  "resourceReview": {
+    "examId": "nha-cpt",
+    "workflow": "Growth",
+    "visit": "growth-article-delivery-20261214",
+    "phase": 1,
+    "route": "/exams/nha-cpt/",
+    "stage": "article acceptance before SVG preparation",
+    "roles": {
+      "hub": {
+        "disposition": "created",
+        "source": "content/exams/nha-cpt/_index.md",
+        "sha256": "3a02a9e9a145c9487fba4a41a1af547c2c0e35468527eac0ea9b0279e239786e",
+        "finding": "Created exact NHA/phlebotomy overview, current official plan, live-collection eligibility distinction and honest in-preparation state. No available bank count or app link."
+      },
+      "exam-blueprint": {
+        "disposition": "created",
+        "source": "content/exams/nha-cpt/exam-blueprint/index.md",
+        "sha256": "8c79eb64b099883c6cdf08214531369ecface72c3967ea739f89204a15186312",
+        "finding": "Created five-domain map with actual tasks, 100 scored versus120 administered, January2026 applicability and integrated core knowledge."
+      },
+      "study-plan": {
+        "disposition": "created",
+        "source": "content/exams/nha-cpt/study-plan/index.md",
+        "sha256": "979b1c95dc663a4ed2332d7e7e54415812c17381037771a97f32e18c912b1023",
+        "finding": "Created error/correction/fresh-check method, six-step specimen walkthrough and explicit09:10-to10:20 processing example:70minutes exceeds the supplied60-minute limit."
+      },
+      "exam-experience": {
+        "disposition": "created",
+        "source": "content/exams/nha-cpt/exam-experience/index.md",
+        "sha256": "6c563e5c2e3cc65b59798a3aa3c3ae250f4af51b5d1908046a4217e99de70750",
+        "finding": "Created distinct official testing-conditions guide: PSI calculator/whiteboard/no-scratch-paper change, route limits, appointment and practical-eligibility distinction. No population difficulty report claimed."
+      },
+      "free-practice-exam": {
+        "disposition": "created",
+        "source": "content/exams/nha-cpt/free-practice-exam/index.md",
+        "sha256": "5af774890d240486ab0725e8fe642fdc0538b2b98545e66c91f43dd7c46ef99f",
+        "finding": "Draft placeholder only. Curate from accepted published Phase1 records, then verify exact IDs, render-time answer shuffling and explanations before release."
+      },
+      "cheat-sheet": {
+        "disposition": "accepted locally",
+        "source": "content/exams/nha-cpt/cheat-sheet/index.md",
+        "sha256": "c9d76b800e18635c4f787313e041febdc5b9dcebde6676ad92bd967144c8efb9",
+        "finding": "Complete approximately 13,000-word article, four semantically and visually accepted immutable diagrams, and 31-page branded full PDF. Both worked examples are expandable for reading and complete for print. Exact article acceptance binds separate SVG preparation; no compact PDF link until reviewed."
+      },
+      "official-resources": {
+        "disposition": "included",
+        "inRole": "hub",
+        "anchor": "official-resources",
+        "finding": "Four direct issuer sources have distinct purposes on the hub; a separate URL would duplicate that useful list."
+      },
+      "scenario-guide": {
+        "disposition": "not_applicable",
+        "finding": "The study plan teaches a repeatable collection walkthrough and a worked timing correction; later bank-derived sample explanations teach their actual scenarios. No separate scenario URL is needed now."
+      }
+    }
+  },
+  "optionalResources": {
+    "version-change": "No distinct later CPT version or transition page needed beyond the blueprint and testing guide.",
+    "handbook": "No handbook offering admitted or generated; official handbook is linked."
+  },
+  "discoveryReview": {
+    "routes": [
+      "/exams/",
+      "/exams/nha/",
+      "/"
+    ],
+    "sourceFiles": [
+      "data/exams.yaml",
+      "content/exams/_index.md",
+      "content/exams/nha/_index.md",
+      "content/_index.md"
+    ],
+    "finding": "Current six released banks and existing titles preserved. Draft CPT is not added to public data/navigation until useful resources support release; add correct planned or published status, provider links and exact counts in that same authorized release.",
+    "pendingRelease": true,
+    "currentVisit": "Reused same-day exact draft hub/leaf/discovery review. Current NHA availability rechecked; no later distinct successor or final sitting found. No published CPT bank/count/sample claims. Discovery activation remains pending the paired release."
+  },
+  "status": "ARTICLE_FULL_PDF_ACCEPTED_SVG_NOT_YET_SUBMITTED",
+  "checkedAtUtc": "2026-12-14T15:28:26.011878+00:00",
+  "articleAcceptance": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/growth-article-delivery-20261214/article-acceptance.json",
+  "sharedJavascriptChanged": false,
+  "appBuild": false,
+  "deployed": false,
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  }
+}
