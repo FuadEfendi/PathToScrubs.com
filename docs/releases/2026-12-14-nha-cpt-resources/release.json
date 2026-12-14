@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "status": "CPT_RESOURCE_RELEASE_VERIFIED",
+  "atUtc": "2026-12-14T16:07:14.154482+00:00",
+  "application": "Scrubs",
+  "workflow": "Growth",
+  "examId": "nha-cpt",
+  "route": "https://pathtoscrubs.com/exams/nha-cpt/",
+  "sourceCommit": "d8dcb42b01b96e6d9acb40a0167669143a340919",
+  "sourcePushed": true,
+  "deployment": {
+    "service": "pathtoscrubs-com",
+    "domain": "pathtoscrubs.com",
+    "versionId": "64d53391-27ab-4454-ba26-f4406304e495",
+    "command": "npm run deploy:site",
+    "sourceTreeCleanBeforeAndAfter": true,
+    "log": "deployment.log"
+  },
+  "publishedPages": [
+    "/exams/nha-cpt/",
+    "/exams/nha-cpt/exam-blueprint/",
+    "/exams/nha-cpt/study-plan/",
+    "/exams/nha-cpt/exam-experience/",
+    "/exams/nha-cpt/cheat-sheet/"
+  ],
+  "cheatSheet": {
+    "articleAccepted": true,
+    "articleSha256": "1b0f80df149d0aaa1b0ea8ca125c2587c3ed8a361dde92a51518ba5708f9aee4",
+    "fullPdf": {
+      "pages": 32,
+      "bytes": 879926,
+      "sha256": "b0da2dac37f82de03307c61d1f661c8c72bd5c2f8e090fa2a52528cf4d3d0625",
+      "url": "https://pathtoscrubs.com/exams/nha-cpt/cheat-sheet/nha-cpt-cheat-sheet-full.pdf"
+    },
+    "compactPdf": {
+      "pages": 6,
+      "bytes": 1112999,
+      "sha256": "3cff61fcfbd7a93c2e0b597a4125f17230693d4098434254a6f604220e1d9e6e",
+      "url": "https://pathtoscrubs.com/exams/nha-cpt/cheat-sheet/nha-cpt-cheat-sheet.pdf"
+    },
+    "sheetCount": 6,
+    "completePrimaryQa": "../sheet-acceptance.json",
+    "articlePublicationReceipt": "docs/cheat-sheets/growth/Scrubs/nha-cpt/delivery/batch_6b1fef1b18ac8190a6603c95a1e18b87/Scrubs/nha-cpt/publication.json",
+    "sheetPublicationReceipt": "docs/cheat-sheets/growth/Scrubs/nha-cpt/sheets/Scrubs/nha-cpt/delivery/batch_6b200b830d30819083e000a8cc47e78c/Scrubs/nha-cpt/publication.json"
+  },
+  "validation": {
+    "repositoryTests": 8,
+    "liveHttpChecks": 93,
+    "selectedExactByteReadbacks": 24,
+    "selectedLiveBrowserCases": 26,
+    "generalLiveBrowserChecks": 16,
+    "socialCards": 8,
+    "liveSocialPages": 60,
+    "allPassed": true,
+    "retainedPrivateSampleHttp": 404
+  },
+  "discovery": {
+    "homepage": true,
+    "examDirectory": true,
+    "nhaFamily": true,
+    "cptResourcesAvailable": true,
+    "cptPracticeAvailable": false,
+    "existingReleasedBanks": 6,
+    "questionCountsChanged": false,
+    "practiceDirectory": "All nine Mastery directories inapplicable; paired site updated."
+  },
+  "app": {
+    "version": "2.7.9 (31)",
+    "stagedFiles": 96,
+    "allMatchPriorReviewedAndBuild": true,
+    "criticalLiveBytesMatch": true,
+    "noAppAssetsChangedInDeploymentUpload": true,
+    "newBuild": false,
+    "sourceOrBuildCounterChanged": false,
+    "scope": "Existing reviewed app reused; this resource-only release does not claim CPT Library practice."
+  },
+  "firebaseInfrastructureChanged": false,
+  "productionCatalogChanged": false,
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  },
+  "newPaidRequests": 0,
+  "providerStatusGets": 1,
+  "scopeBoundary": "Existing ready-delivery branch is delivery-only. No new selected question cohort is created this invocation.",
+  "notification": {
+    "linkedin": "Not triggered without a verified QBank release. Existing posts preserved.",
+    "newsletter": "Not applicable to this Growth resource-only visit."
+  },
+  "browserCleanup": {
+    "ownedResourcesRemaining": 0,
+    "qaServersRemaining": 0,
+    "selectedContextsClosed": 5,
+    "generalContextsClosed": 15,
+    "browserAndServersClosed": true,
+    "proof": "release-live/browser-results.json and general-live/browser-review.json"
+  },
+  "nextAction": "Next explicit owner continuation: keep CPT introduction 7 / prospective Phase 1; reconcile reviewed anatomical/device source prerequisites and exact current configuration, then prepare and submit one 300-question APPLY-MCQ-P addition cohort, zero replacements, under normal exact-input guards and submission stop. Article, six SVG sheets and both PDFs are accepted and verified live; do not replay them. No CET selection.",
+  "tokenizerEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/growth-svg-delivery-20261214/release/resource-release.json"
+}
