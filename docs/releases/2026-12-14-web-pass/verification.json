@@ -1,0 +1,81 @@
+{
+  "source": "e8d0bd115df6074acb3a8b95f19efd1be20f0e16",
+  "worker": "pathtoscrubs-com",
+  "domain": "pathtoscrubs.com",
+  "dnsIPv4": "172.64.80.1",
+  "version": "14452cd5-c7ff-4154-8c06-dde74988cc2f",
+  "publishedUtc": "2026-12-14T22:20:44.943507Z",
+  "changedAssets": {
+    "exams/ati-teas-7/index.html": {
+      "old": "fb93dfb76b5a25ae4167cefb44fb07ecf22e3a5e67a6ea03caff798c4020a608",
+      "new": "33077ed82b7047f7eee5eee532129239204263ace451197b003558c149d39942"
+    },
+    "exams/hesi-a2/index.html": {
+      "old": "43dd95a3654d8102a110e09bc643511a469e5d6d52729cb0f228760d897336d7",
+      "new": "551d2e3becbb20c734feaf70d3ef4c282122a83ef57ee0aa9b2dc7a28dd69e4c"
+    },
+    "exams/nln-nex/index.html": {
+      "old": "32558d3e0d7d74361a932bcaed521425fb5aeef7457a38a03a498895c287661a",
+      "new": "d293d1413cfec22eded447e00fe6b3e8e19a197536ad8aacbf8f5b7d101470b8"
+    },
+    "sitemap.xml": {
+      "old": "3c0399b1d955a782a36f4cf2db8eaf0efa2b06429e43f2f0fa4e6ddcd14b3c55",
+      "new": "a645ebebf327c619e4602499ba3991bdb0c2244cafdf92a4076d84fda688c909"
+    },
+    "terms/index.html": {
+      "old": "8c75c8724e45ed7e9e7e2e91703d301d69f5f3dd391da5c0c2e6540697b31728",
+      "new": "f9cb6997b29a3ae7de820500fb246eb053c111552bb1fa4afdadff1be8b9b52c"
+    }
+  },
+  "unchangedCloudflareAssets": 374,
+  "app": {
+    "app_name": "mastery_scrubs",
+    "version": "2.7.9",
+    "build_number": "37",
+    "package_name": "mastery_scrubs"
+  },
+  "appFilesUnchanged": 96,
+  "appMainSha256": "abb047aa7d8744132fc2b755bf86d2fa392875290c1611de9ef4324c03b3d01b",
+  "manifestHashMethod": "SHA-256 of sorted compact JSON of path-to-SHA-256 for all app/ files",
+  "readback": [
+    {
+      "stage": "pre",
+      "checkedUtc": "2026-12-14T22:20:32.823249+00:00",
+      "checkedLive": 160,
+      "appManifestSha256": "56d10be5fd6e8a65ca1d53a1a6d7a6727e74f30922330595807b192ce703295f",
+      "mismatch": []
+    },
+    {
+      "stage": "post",
+      "checkedUtc": "2026-12-14T22:20:59.424651+00:00",
+      "checkedLive": 160,
+      "appManifestSha256": "56d10be5fd6e8a65ca1d53a1a6d7a6727e74f30922330595807b192ce703295f",
+      "mismatch": []
+    }
+  ],
+  "http": {
+    "checkedAt": "2026-12-14T22:20:56.979Z",
+    "status": "pass",
+    "checks": 93,
+    "errors": []
+  },
+  "browser": {
+    "checkedAt": "2026-12-14T22:20:57.204Z",
+    "status": "pass",
+    "checks": 17,
+    "errors": [],
+    "cleanup": {
+      "contextsClosed": 16,
+      "browserClosed": true,
+      "serverStarted": false,
+      "serverClosed": true
+    }
+  },
+  "social": {
+    "checkedAt": "2026-12-14T22:21:00.332254+00:00",
+    "status": "PASS",
+    "pages": 62,
+    "cards": 8,
+    "manifest": "94e0fa6758395b3010fcae8ccbdf9bb08c037b2624631c5daf83f351c4bc42f1"
+  }
+}
