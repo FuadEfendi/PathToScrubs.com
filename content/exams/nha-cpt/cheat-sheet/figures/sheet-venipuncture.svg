@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="cpt-ven-title cpt-ven-desc">
+  <title id="cpt-ven-title">Routine venipuncture: technique and stop rules</title>
+  <desc id="cpt-ven-desc">A numbered workflow from verification to bedside labeling, paired with vessel selection, equipment choices and a symptom-based troubleshooting matrix.</desc>
+  <style>
+    .s3-title{font-size:40px;font-weight:700;letter-spacing:-1px}
+    .s3-over{font-size:12px;font-weight:700;letter-spacing:1.25px;fill:#254e79}
+    .s3-head{font-size:18px;font-weight:700}
+    .s3-step{font-size:15.2px;font-weight:700;fill:#224d77}
+    .s3-body{font-size:14px}
+    .s3-matrix{font-size:13.6px}
+    .s3-small{font-size:12.4px;fill:#3d5668}
+  </style>
+  <rect width="1123" height="794" fill="#fff"/>
+  <g font-family="Arial, 'Liberation Sans', sans-serif" fill="#172d3b">
+    <text x="34" y="41" class="s3-over">NHA CPT  /  ROUTINE BLOOD COLLECTIONS  ·  28 SCORED</text>
+    <text x="34" y="84" class="s3-title">Routine venipuncture</text>
+    <text x="35" y="109" font-size="15.5">Start with a safe vein and device. Patient safety and sharps control come before filling a tube.</text>
+    <path d="M575 132v607" stroke="#cfdce6" stroke-width="1.5"/>
+
+    <text x="34" y="146" class="s3-head">The draw, in seven steps</text>
+    <path d="M52 174v444" stroke="#9cb8d0" stroke-width="2"/>
+    <g fill="#254e79">
+      <circle cx="52" cy="174" r="12"/><circle cx="52" cy="260" r="12"/>
+      <circle cx="52" cy="328" r="12"/><circle cx="52" cy="396" r="12"/>
+      <circle cx="52" cy="464" r="12"/><circle cx="52" cy="550" r="12"/>
+      <circle cx="52" cy="618" r="12"/>
+    </g>
+    <g fill="#fff" text-anchor="middle" font-size="13" font-weight="700">
+      <text x="52" y="179">1</text><text x="52" y="265">2</text><text x="52" y="333">3</text>
+      <text x="52" y="401">4</text><text x="52" y="469">5</text><text x="52" y="555">6</text>
+      <text x="52" y="623">7</text>
+    </g>
+    <g class="s3-body">
+      <text x="76" y="178" class="s3-step">Verify, position and stage supplies</text>
+      <text x="76" y="198">Verify two IDs, order, consent and prep. Position safely; support arm.</text>
+      <text x="76" y="216">Check sterile pack, expiry, additive, fill target and safety feature.</text>
+      <text x="76" y="234">Stage gauze, PPE and accessible sharps bin. Hand hygiene → gloves.</text>
+
+      <text x="76" y="264" class="s3-step">Apply tourniquet and assess</text>
+      <text x="76" y="284">Commonly 3-4 in (7.5-10 cm) above site; about one minute or less.</text>
+      <text x="76" y="302">Palpate. Gentle fist only, no pumping. Release and reassess if delayed.</text>
+
+      <text x="76" y="332" class="s3-step">Clean and let dry</text>
+      <text x="76" y="352">Use approved antiseptic (often 70% isopropyl alcohol for a routine draw).</text>
+      <text x="76" y="370">Let it dry; don’t blow, wipe it dry or touch the cleaned site.</text>
+
+      <text x="76" y="400" class="s3-step">Anchor and enter</text>
+      <text x="76" y="420">Anchor distal to puncture. Enter bevel up, commonly about 15-30°.</text>
+      <text x="76" y="438">Adjust to vein and device; never probe blindly.</text>
+
+      <text x="76" y="468" class="s3-step">Collect in order; monitor the patient and site</text>
+      <text x="76" y="488">Hit the required fill. Release tourniquet as soon as feasible after flow</text>
+      <text x="76" y="506">starts, and always before needle removal. Let the fist relax.</text>
+      <text x="76" y="524">Gently mix each filled additive tube as directed while maintaining control.</text>
+
+      <text x="76" y="554" class="s3-step">End flow, remove needle and secure the sharp</text>
+      <text x="76" y="574">Disengage per device. After withdrawal, apply direct gauze pressure.</text>
+      <text x="76" y="592">Engage the safety feature and discard promptly; no routine recapping.</text>
+
+      <text x="76" y="622" class="s3-step">Confirm hemostasis, mixing and labels</text>
+      <text x="76" y="642">Support the arm; do not bend the elbow instead of applying pressure.</text>
+      <text x="76" y="660">Dress only once bleeding stops. Label at the site in the patient’s presence:</text>
+      <text x="76" y="678">required IDs, actual date/time, collector, and source/site when required.</text>
+    </g>
+    <rect x="34" y="696" width="524" height="45" rx="7" fill="#e8f1f8"/>
+    <text x="46" y="715" class="s3-matrix"><tspan font-weight="700">Venous order:</tspan> cultures → citrate → serum → heparin → EDTA → inhibitor.</text>
+    <text x="46" y="732" class="s3-small">Use test-specific placement for specialty tubes. Verify all labels before leaving.</text>
+
+    <text x="592" y="146" class="s3-head">Site and device choices</text>
+    <g class="s3-body">
+      <text x="592" y="168"><tspan font-weight="700">Assess:</tspan> median cubital often first; cephalic is a common alternative.</text>
+      <text x="592" y="185">Basilic is a later choice: artery and nerves may be nearby.</text>
+      <text x="592" y="205">Supported dorsal hand may work; avoid routine palmar wrist.</text>
+      <text x="592" y="222">Avoid hematoma, edema, infection, damaged skin and pulsatile sites.</text>
+      <text x="592" y="239">Active IV? Prefer other arm; no self-disconnection or routine line access.</text>
+      <text x="592" y="256">Fistula/graft, foot/ankle or restricted limb? Consult; don’t improvise.</text>
+      <text x="592" y="273">Check patient-specific limits for lymphedema or breast/axillary surgery.</text>
+      <text x="592" y="294"><tspan font-weight="700">Stable vein + multiple tubes:</tspan> evacuated system. Fragile: winged or</text>
+      <text x="592" y="311">low vacuum as approved. Authorized syringe: closed transfer, no forcing.</text>
+      <text x="592" y="328">Higher gauge = smaller bore. A 23 G needle is narrower than 21 G.</text>
+    </g>
+
+    <rect x="592" y="344" width="497" height="29" rx="5" fill="#f7e9e5"/>
+    <text x="603" y="364" font-size="16" font-weight="700" fill="#873a31">Check flow only if the patient has no concerning symptoms</text>
+    <path d="M592 375h497v34H592z M592 443h497v34H592z M592 511h497v34H592z M592 579h497v34H592z" fill="#f0f5f8"/>
+    <path d="M756 375v238" stroke="#d8e2e9"/>
+    <g class="s3-matrix">
+      <text x="601" y="389" font-weight="700">No flow; no symptoms</text>
+      <text x="766" y="389">Check seating/vacuum first. Only a minimal</text>
+      <text x="766" y="405">permitted adjustment; no blind probing.</text>
+      <text x="601" y="423" font-weight="700">Swelling / bruise</text>
+      <text x="766" y="423">Suspect hematoma. Stop, release tourniquet,</text>
+      <text x="766" y="439">remove and secure needle; apply direct pressure.</text>
+      <text x="601" y="457" font-weight="700">Electric pain / tingling</text>
+      <text x="766" y="457">Stop immediately, even with good flow. Remove;</text>
+      <text x="766" y="473">do not redirect. Get follow-up and document.</text>
+      <text x="601" y="491" font-weight="700">Pulsatile / forceful flow</text>
+      <text x="766" y="491">Possible arterial puncture; color alone isn’t proof.</text>
+      <text x="766" y="507">Stop, secure sharp, apply pressure and notify.</text>
+      <text x="601" y="525" font-weight="700">Pallor / dizzy / faint</text>
+      <text x="766" y="525">End safely, prevent a fall, summon help.</text>
+      <text x="766" y="541">Position and monitor; do not leave patient alone.</text>
+      <text x="601" y="559" font-weight="700">Persistent bleeding</text>
+      <text x="766" y="559">Maintain firm direct pressure. Escalate persistent</text>
+      <text x="766" y="575">or severe bleeding; don’t dress active bleeding.</text>
+      <text x="601" y="593" font-weight="700">Attempts exhausted</text>
+      <text x="766" y="593">Stop at local limit and get help. Use a new sterile</text>
+      <text x="766" y="609">device for any new puncture.</text>
+    </g>
+
+    <path d="M592 629h497" stroke="#9cb8d0"/>
+    <text x="592" y="648" class="s3-head">Circulation &amp; hemostasis</text>
+    <g class="s3-body">
+      <text x="592" y="669">Pulmonary: RV → lungs → LA. Systemic: LV → body → RA.</text>
+      <text x="592" y="687">Arteries carry away; veins return (many have valves); capillaries exchange.</text>
+      <text x="592" y="705">Primary: constriction + platelet plug. Secondary: fibrin stabilizes the plug.</text>
+      <text x="592" y="723">Petechiae can flag a bleeding tendency: observe, don’t diagnose.</text>
+    </g>
+    <path d="M34 751h1055" stroke="#cfdce6"/>
+    <text x="34" y="769" class="s3-small">Before leaving: sharp disposed, bleeding stopped, patient safe, tubes mixed as directed, labels checked and complications reported as required.</text>
+  </g>
+</svg>

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="cpt-prep-title cpt-prep-desc">
+  <title id="cpt-prep-title">Patient preparation and patient-collected specimens</title>
+  <desc id="cpt-prep-desc">Four gates to clear before a draw, communication and interview decisions, and a patient instruction table with a timeline for a 24-hour urine collection.</desc>
+  <style>
+    .s2-title{font-size:39px;font-weight:700;letter-spacing:-.9px}
+    .s2-over{font-size:12.3px;font-weight:700;letter-spacing:1.2px;fill:#1a6256}
+    .s2-head{font-size:18px;font-weight:700}
+    .s2-body{font-size:13.8px}
+    .s2-key{font-size:13.8px;font-weight:700}
+    .s2-small{font-size:12.3px;fill:#3e575d}
+    .s2-gate{font-size:12.8px;font-weight:700;letter-spacing:.45px;fill:#145d51}
+  </style>
+  <rect width="794" height="1123" fill="#fff"/>
+  <g font-family="Arial, 'Liberation Sans', sans-serif" fill="#172d3b">
+    <text x="34" y="41" class="s2-over">NHA CPT  /  PATIENT PREPARATION  ·  20 SCORED</text>
+    <text x="34" y="84" class="s2-title">Before the puncture</text>
+    <text x="35" y="110" font-size="15.5">Clear all four gates. If something does not match, stop and resolve it.</text>
+
+    <rect x="34" y="133" width="726" height="232" rx="8" fill="#eef6f2"/>
+    <path d="M57 157v176" stroke="#82ae9f" stroke-width="2"/>
+    <path d="M78 191h670m-670 58h670m-670 58h670" stroke="#c7dfd6"/>
+    <g fill="#176558">
+      <circle cx="57" cy="162" r="12"/><circle cx="57" cy="220" r="12"/>
+      <circle cx="57" cy="278" r="12"/><circle cx="57" cy="336" r="12"/>
+    </g>
+    <g fill="#fff" font-size="13" font-weight="700" text-anchor="middle">
+      <text x="57" y="167">1</text><text x="57" y="225">2</text>
+      <text x="57" y="283">3</text><text x="57" y="341">4</text>
+    </g>
+    <g>
+      <text x="79" y="157" class="s2-gate">ORDER &amp; ENCOUNTER</text>
+      <text x="79" y="177" class="s2-small">Resolve; do not guess.</text>
+      <text x="233" y="151" class="s2-body">Verify authorized order, correct chart/encounter, test, source/laterality,</text>
+      <text x="233" y="168" class="s2-body">priority and destination. Resolve duplicate records and missing fields.</text>
+      <text x="233" y="185" class="s2-body">Use documented diagnoses for ICD-10-CM; never invent one for coverage.</text>
+
+      <text x="79" y="215" class="s2-gate">TWO IDENTIFIERS</text>
+      <text x="79" y="235" class="s2-small">Room or bed never counts.</text>
+      <text x="233" y="209" class="s2-body">Ask actively for full name and date of birth when possible. Match two</text>
+      <text x="233" y="226" class="s2-body">approved identifiers against the order and required band/record.</text>
+      <text x="233" y="243" class="s2-body">Stop for a mismatch, missing required band or conflicting barcode.</text>
+
+      <text x="79" y="273" class="s2-gate">CONSENT</text>
+      <text x="79" y="293" class="s2-small">Pause if uncertain.</text>
+      <text x="233" y="267" class="s2-body">Introduce name/role; explain the draw, what to expect and aftercare.</text>
+      <text x="233" y="284" class="s2-body">Implied: voluntary arm offer after explanation, if policy permits.</text>
+      <text x="233" y="301" class="s2-body">Expressed: spoken or written. Refusal/withdrawal: stop safely, notify, log.</text>
+
+      <text x="79" y="331" class="s2-gate">TIMING &amp; PREP</text>
+      <text x="79" y="351" class="s2-small">Due time ≠ actual time.</text>
+      <text x="233" y="325" class="s2-body">STAT sets priority, not an exception to ID/QC. Timed = event + interval.</text>
+      <text x="233" y="342" class="s2-body">Verify fasting, rest/posture, dose, meal or load. Record actual conditions</text>
+      <text x="233" y="359" class="s2-body">and draw time. If off protocol, ask whether to proceed or defer.</text>
+    </g>
+
+    <path d="M397 389v255" stroke="#cddbd7"/>
+    <text x="34" y="399" class="s2-head">Adapt the conversation</text>
+    <text x="416" y="399" class="s2-head">Interview → collection plan</text>
+    <g class="s2-body">
+      <text x="34" y="423"><tspan font-weight="700">Cannot state ID?</tspan> Use approved alternative verification,</text>
+      <text x="34" y="440">assigned band or temporary ID. For newborns/twins,</text>
+      <text x="34" y="457">shared surname and birth date are not enough.</text>
+      <text x="34" y="480"><tspan font-weight="700">Authority unclear?</tspan> Verify guardian/proxy; seek assent</text>
+      <text x="34" y="497">as appropriate. Informed consent requires relevant</text>
+      <text x="34" y="514">information, understanding and a voluntary decision.</text>
+      <text x="34" y="537"><tspan font-weight="700">Communication barrier?</tspan> Arrange qualified interpretation</text>
+      <text x="34" y="554">or accommodations. Speak to the patient. Use their stated</text>
+      <text x="34" y="571">name/pronouns; verify specimen IDs with the record.</text>
+      <text x="34" y="594"><tspan font-weight="700">Fear, pulling away or guarding?</tspan> Pause. Acknowledge</text>
+      <text x="34" y="611">concerns; avoid false reassurance. Use teach-back</text>
+      <text x="34" y="628">to check your explanation, not to test the patient.</text>
+
+      <text x="416" y="423"><tspan font-weight="700">Fainting history</tspan> → recline/supine if feasible.</text>
+      <text x="416" y="440">Support the arm; do not draw from a standing patient.</text>
+      <text x="416" y="463"><tspan font-weight="700">Latex, adhesive or prep reaction</tspan> → check the</text>
+      <text x="416" y="480">whole kit and use approved alternatives.</text>
+      <text x="416" y="503"><tspan font-weight="700">Bleeding risk</tspan> → plan pressure and observation.</text>
+      <text x="416" y="520">Never advise stopping prescribed medication.</text>
+      <text x="416" y="543"><tspan font-weight="700">IV, pain, swelling or limb restriction</tspan> → support</text>
+      <text x="416" y="560">the limb, choose a safe site and consult if limited.</text>
+      <text x="416" y="583"><tspan font-weight="700">Fasting</tspan> has no universal hours; confirm water.</text>
+      <text x="416" y="600"><tspan font-weight="700">Basal</tspan> often adds morning/rest. <tspan font-weight="700">Trough</tspan> is usually</text>
+      <text x="416" y="617">just before next dose; <tspan font-weight="700">peak</tspan> is drug-specific.</text>
+      <text x="416" y="634">Verify actual dose time; don’t move the dose yourself.</text>
+    </g>
+    <path d="M34 650h726" stroke="#cddbd7"/>
+    <text x="34" y="671" class="s2-small">Verify demographics and billing privately. Don’t promise coverage or let payment questions delay an emergency.</text>
+
+    <text x="34" y="702" class="s2-head">Instructions for patient-collected specimens</text>
+    <text x="34" y="722" class="s2-body">Explain the container, method, timing, label, storage and return location before the patient leaves.</text>
+    <rect x="34" y="734" width="726" height="64" rx="7" fill="#e4f1eb"/>
+    <text x="47" y="757" class="s2-gate">24-HOUR URINE</text>
+    <text x="174" y="757" class="s2-key">Start: discard first void</text>
+    <text x="327" y="757" font-size="17" fill="#176558">→</text>
+    <text x="350" y="757" class="s2-key">Collect every void</text>
+    <text x="478" y="757" font-size="17" fill="#176558">→</text>
+    <text x="502" y="757" class="s2-key">End: include scheduled final void</text>
+    <text x="47" y="780" class="s2-body">Document start/end; follow storage and preservative rules. Missed void? Call the lab; don’t replace it.</text>
+
+    <rect x="34" y="809" width="726" height="25" fill="#176558"/>
+    <g font-size="12" font-weight="700" letter-spacing=".8" fill="#fff">
+      <text x="46" y="826">ORDER</text><text x="244" y="826">WHAT TO TELL THE PATIENT</text>
+    </g>
+    <path d="M34 834h726v28H34z M34 890h726v28H34z M34 946h726v34H34z M34 1014h726v34H34z" fill="#f0f6f3"/>
+    <path d="M232 834v214 M34 1048h726" stroke="#cddbd7"/>
+    <g class="s2-body">
+      <text x="46" y="853" class="s2-key">Random urine</text>
+      <text x="244" y="853">Use the issued container; follow volume, cleanliness and return directions.</text>
+      <text x="46" y="881" class="s2-key">First-morning urine</text>
+      <text x="244" y="881">Use the first void on waking. Timing does not specify the catch method.</text>
+      <text x="46" y="909" class="s2-key">First-catch urine</text>
+      <text x="244" y="909">Collect the initial stream. Check volume and time since last void.</text>
+      <text x="46" y="937" class="s2-key">Clean-catch midstream</text>
+      <text x="244" y="937">Clean as directed; start voiding, collect midstream and cap without touching inside.</text>
+      <text x="46" y="960" class="s2-key">Stool</text>
+      <text x="244" y="960">Use the test kit and a clean surface: no urine, toilet water or cleaner.</text>
+      <text x="244" y="976">Confirm preservative, number of samples and return conditions.</text>
+      <text x="46" y="994" class="s2-key">Semen</text>
+      <text x="244" y="994">Use the approved container; follow abstinence and delivery instructions.</text>
+      <text x="244" y="1010">Report a missed portion. No ordinary condom or lubricant.</text>
+      <text x="46" y="1028" class="s2-key">Sputum</text>
+      <text x="244" y="1028">Collect lower-respiratory material, not saliva; use the approved setting,</text>
+      <text x="244" y="1044">container and precautions. Do not independently induce sputum.</text>
+    </g>
+    <text x="34" y="1071" class="s2-key">Custody urine is a separate procedure, not routine urine with a different label.</text>
+    <text x="34" y="1093" class="s2-small">NHA CPT study aid  ·  Use current test instructions, facility procedures and authorized verification methods.</text>
+  </g>
+</svg>

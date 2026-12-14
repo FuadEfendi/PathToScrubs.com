@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="cpt-safety-title cpt-safety-desc">
+  <title id="cpt-safety-title">NHA CPT exam map, safety and compliance</title>
+  <desc id="cpt-safety-desc">A weighted exam map above three columns on governing rules, precautions, and sharps and quality control. A bottom panel compares occupational exposure first aid with patient emergency response.</desc>
+  <style>
+    .s1-title{font-size:38px;font-weight:700;letter-spacing:-.8px}
+    .s1-over{font-size:12px;font-weight:700;letter-spacing:1.25px;fill:#8b392f}
+    .s1-head{font-size:18px;font-weight:700}
+    .s1-body{font-size:13.6px}
+    .s1-key{font-size:13.6px;font-weight:700}
+    .s1-small{font-size:12px;fill:#405360}
+    .s1-map{font-size:12.6px;font-weight:700}
+  </style>
+  <rect width="1123" height="794" fill="#fff"/>
+  <g font-family="Arial, 'Liberation Sans', sans-serif" fill="#172d3b">
+    <text x="34" y="41" class="s1-over">NHA CPT  /  QUICK REVIEW + QUICK REFERENCE</text>
+    <text x="34" y="83" class="s1-title">Safety &amp; compliance</text>
+    <text x="35" y="107" font-size="15">100 scored + 20 pretest items  ·  2 hours ≈ 1 min per presented item  ·  Recall + critical thinking</text>
+    <path d="M837 40v48" stroke="#a54f43" stroke-width="3"/>
+    <text x="850" y="53" class="s1-key">UPDATED EXAM  ·  JANUARY 7, 2026</text>
+    <text x="850" y="73" class="s1-body">Based on the 2024 job analysis</text>
+
+    <g>
+      <rect x="34" y="124" width="274" height="49" fill="#8c3c33"/>
+      <rect x="308" y="124" width="211" height="49" fill="#e1efe9"/>
+      <rect x="519" y="124" width="295" height="49" fill="#deebf6"/>
+      <rect x="814" y="124" width="127" height="49" fill="#f4e9d5"/>
+      <rect x="941" y="124" width="148" height="49" fill="#e8ebf4"/>
+      <path d="M308 124v49m211-49v49m295-49v49m127-49v49" stroke="#fff"/>
+      <g class="s1-map">
+        <text x="46" y="144" fill="#fff">Safety and Compliance<tspan x="46" y="162">26 scored</tspan></text>
+        <text x="320" y="144">Patient Preparation<tspan x="320" y="162">20 scored</tspan></text>
+        <text x="531" y="144">Routine Blood Collections<tspan x="531" y="162">28 scored</tspan></text>
+        <text x="823" y="144">Special Collections<tspan x="823" y="162">12 scored</tspan></text>
+        <text x="953" y="144">Processing<tspan x="953" y="162">14 scored</tspan></text>
+      </g>
+    </g>
+    <text x="34" y="193" class="s1-body"><tspan font-weight="700">Study first: Routine + Safety = 54 scored items.</tspan> Core knowledge is integrated across the five domains.</text>
+    <text x="1089" y="193" text-anchor="end" class="s1-small">Treat every item as scored.</text>
+
+    <path d="M34 207h333m31 0h327m31 0h333" stroke="#a54f43" stroke-width="2"/>
+    <path d="M382 220v326m358-326v326" stroke="#d5dfe3"/>
+    <text x="34" y="232" class="s1-head">Which rule applies?</text>
+    <g class="s1-body">
+      <text x="34" y="254" class="s1-key">OSHA · Bloodborne Pathogens</text>
+      <text x="34" y="271">Plan, safer devices, PPE, training, Hep B vaccination.</text>
+      <text x="34" y="292" class="s1-key">OSHA · Hazard Communication</text>
+      <text x="34" y="309">Chemical labels, safety data sheets and training.</text>
+      <text x="34" y="330" class="s1-key">NIOSH · Worker-safety research</text>
+      <text x="34" y="347">Recommendations, not OSHA enforcement.</text>
+      <text x="34" y="368" class="s1-key">CDC + facility · Infection control</text>
+      <text x="34" y="385">Standard Precautions plus posted isolation measures.</text>
+      <text x="34" y="406" class="s1-key">CLIA · Laboratory quality</text>
+      <text x="34" y="423">Waived ≠ unregulated; verify certificate/device use.</text>
+      <text x="34" y="444" class="s1-key">HIPAA · Protected health information (PHI)</text>
+      <text x="34" y="461">Limit access; verify recipient/channel. Lock screens.</text>
+      <text x="34" y="482" class="s1-key">CLSI / lab SOP / manufacturer instructions</text>
+      <text x="34" y="499">Use test- and product-specific collection and handling.</text>
+      <text x="34" y="520" class="s1-key">Accreditation / scope / competency</text>
+      <text x="34" y="537">Use local processes (e.g., CAP or Joint Commission).</text>
+      <text x="34" y="554">Certification ≠ permission for line or arterial access.</text>
+    </g>
+
+    <text x="398" y="232" class="s1-head">Standard Precautions + isolation</text>
+    <g class="s1-body">
+      <text x="398" y="254"><tspan font-weight="700">All patients:</tspan> clean gloves, aseptic draw, safe sharps.</text>
+      <text x="398" y="271">Clean hands before contact and gloving, after glove</text>
+      <text x="398" y="288">removal, and between dirty and clean tasks. Soap</text>
+      <text x="398" y="305">and water if visibly soiled or required for spores.</text>
+      <text x="398" y="329"><tspan font-weight="700">Splash:</tspan> protect eyes, nose and mouth; add a gown</text>
+      <text x="398" y="346">if skin or clothing could be contaminated.</text>
+      <text x="398" y="370"><tspan font-weight="700">Contact:</tspan> gown/gloves; manage shared equipment.</text>
+      <text x="398" y="392"><tspan font-weight="700">Droplet:</tspan> medical mask; eye protection as indicated.</text>
+      <text x="398" y="414"><tspan font-weight="700">Airborne:</tspan> fit-tested respirator and clearance;</text>
+      <text x="398" y="431">generally remove after exiting and closing the door.</text>
+      <text x="398" y="455"><tspan font-weight="700">Don:</tspan> gown → mask/respirator → eyes → gloves.</text>
+      <text x="398" y="472">Doff per policy. If gloves are torn or contaminated,</text>
+      <text x="398" y="489">stop safely; remove, clean hands, replace as needed.</text>
+      <text x="398" y="513">Clean gloves ≠ sterile needle. Protect critical parts.</text>
+      <text x="398" y="530">Skin antisepsis ≠ surface disinfection.</text>
+    </g>
+
+    <text x="756" y="232" class="s1-head">Sharps, spills &amp; quality</text>
+    <g class="s1-body">
+      <text x="756" y="254"><tspan font-weight="700">Engineering:</tspan> safety device + point-of-use sharps bin.</text>
+      <text x="756" y="271"><tspan font-weight="700">Work practice:</tspan> activate and discard; no routine recap.</text>
+      <text x="756" y="288">PPE is a barrier, not puncture protection.</text>
+      <text x="756" y="311"><tspan font-weight="700">Full bin:</tspan> replace; never reach in or compress contents.</text>
+      <text x="756" y="328"><tspan font-weight="700">Broken glass:</tspan> Tools; sort regulated waste per SOP.</text>
+      <text x="756" y="345"><tspan font-weight="700">Blood spill:</tspan> isolate; PPE/kit + approved product;</text>
+      <text x="756" y="362">keep surface wet for the required contact time.</text>
+      <text x="756" y="379"><tspan font-weight="700">Damaged device:</tspan> remove from service and report.</text>
+      <text x="756" y="403"><tspan font-weight="700">QC fails → stop testing; hold results (even STAT).</tspan></text>
+      <text x="756" y="420">Check control/range, expiry, lot, method and storage.</text>
+      <text x="756" y="437">Notify, correct, log; resume only with acceptable QC.</text>
+      <text x="756" y="454">Calibration ≠ QC. Lab reviews results already reported.</text>
+      <text x="756" y="478"><tspan font-weight="700">Temperature excursion →</tspan> log actual reading, time,</text>
+      <text x="756" y="495">equipment ID and duration. Hold affected items; notify.</text>
+      <text x="756" y="512">Log disposition and verify recovery. A normal reading</text>
+      <text x="756" y="529">now does not clear material previously out of range.</text>
+    </g>
+
+    <rect x="34" y="568" width="1055" height="150" rx="9" fill="#faeee9"/>
+    <path d="M557 582v122" stroke="#d8b6ad"/>
+    <text x="48" y="593" class="s1-head">Occupational blood exposure</text>
+    <text x="48" y="616" font-size="15" font-weight="700" fill="#8b392f">Make safe → Wash or flush → Report → Urgent evaluation</text>
+    <text x="48" y="637" class="s1-body">Needlestick/cut: soap + water. Do not squeeze or use caustics.</text>
+    <text x="48" y="654" class="s1-body">Eye: water/saline. Mouth or nose: flush with water. Skin: wash.</text>
+    <text x="48" y="671" class="s1-body">Do not wait for source testing or shift end. Report time, task, route,</text>
+    <text x="48" y="688" class="s1-body">device and first aid confidentially; the medical team decides follow-up.</text>
+
+    <text x="573" y="593" class="s1-head">Patient emergency: care before the specimen</text>
+    <g class="s1-body">
+      <text x="573" y="615"><tspan font-weight="700">Pale, sweaty, dizzy:</tspan> stop safely, secure sharp, prevent fall, recline, call help.</text>
+      <text x="573" y="632"><tspan font-weight="700">Unresponsive + not breathing normally or gasping:</tspan> activate help + AED.</text>
+      <text x="573" y="649">Trained pulse check ≤10 s. No definite pulse? Start CPR. Adult: 30:2 before</text>
+      <text x="573" y="666">advanced airway; 100-120/min, 5-6 cm depth, full recoil, minimal pauses.</text>
+      <text x="573" y="683">Use AED promptly. Bleeding: firm pressure. Seizure: protect; no restraint</text>
+      <text x="573" y="700">or objects in mouth. Breathing/swelling reaction: stop exposure; get help.</text>
+    </g>
+
+    <text x="34" y="735" class="s1-small">Incidents and near misses: report as required. Record objective facts, actions, notifications and disposition; protect PHI and use minimum necessary where applicable.</text>
+    <text x="34" y="751" class="s1-small">Eligibility is separate: applicable pathway plus ≥30 venipunctures and ≥10 capillary/finger sticks on live individuals. This aid does not replace supervised training.</text>
+    <text x="34" y="767" class="s1-small">Independent review for the NHA Certified Phlebotomy Technician exam  ·  Exam map: NHA detailed test plan  ·  Adult BLS cues: AHA 2025</text>
+  </g>
+</svg>

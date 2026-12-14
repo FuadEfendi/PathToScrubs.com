@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="cpt-tubes-title cpt-tubes-desc">
+  <title id="cpt-tubes-title">Tube selection, order of draw and capillary collection</title>
+  <desc id="cpt-tubes-desc">Side-by-side venous and capillary sequences, a thirteen-row table of common cap cues, an infant plantar heel illustration, and ABO and Rh identification reminders.</desc>
+  <style>
+    .s4-title{font-size:37px;font-weight:700;letter-spacing:-.9px}
+    .s4-over{font-size:12px;font-weight:700;letter-spacing:1.2px;fill:#4f407b}
+    .s4-head{font-size:17.5px;font-weight:700}
+    .s4-body{font-size:13.7px}
+    .s4-cell{font-size:13.3px}
+    .s4-key{font-size:13.3px;font-weight:700}
+    .s4-small{font-size:12px;fill:#435369}
+  </style>
+  <rect width="794" height="1123" fill="#fff"/>
+  <g font-family="Arial, 'Liberation Sans', sans-serif" fill="#182b3d">
+    <text x="34" y="41" class="s4-over">NHA CPT  /  ROUTINE BLOOD COLLECTIONS  ·  BENCH REFERENCE</text>
+    <text x="34" y="83" class="s4-title">Tube choices &amp; capillary draws</text>
+    <text x="35" y="108" font-size="15.5">Exact test → required matrix → additive and tube → fill/mix → handling.</text>
+
+    <rect x="34" y="127" width="726" height="110" rx="8" fill="#eeebf6"/>
+    <path d="M396 138v67M47 207h700" stroke="#d3c9e8"/>
+    <text x="47" y="151" class="s4-head" fill="#4f407b">Venous: limit additive carryover</text>
+    <text x="47" y="175" font-size="14.2" font-weight="700">1 Cultures/sterile → 2 Citrate → 3 Serum</text>
+    <text x="47" y="196" font-size="14.2" font-weight="700">4 Heparin → 5 EDTA → 6 Glycolysis inhibitor</text>
+    <text x="411" y="151" class="s4-head" fill="#4f407b">Capillary: collect EDTA early</text>
+    <text x="411" y="175" font-size="14.2" font-weight="700">1 Blood gases (if ordered) → 2 EDTA</text>
+    <text x="411" y="196" font-size="14.2" font-weight="700">3 Other additives → 4 Serum</text>
+    <text x="47" y="225" class="s4-small">Specialty tubes follow validated placement. Newborn screening filter paper has its own procedure.</text>
+
+    <rect x="34" y="247" width="726" height="84" rx="7" fill="#edf5fb"/>
+    <path d="M36 255v68" stroke="#426f9d" stroke-width="4"/>
+    <text x="47" y="269" class="s4-head">Citrate: correct fill is not optional</text>
+    <text x="47" y="289" class="s4-body">Citrate first + unprimed winged tubing? Use the approved discard to prime. No extra if already primed;</text>
+    <text x="47" y="306" class="s4-body">a straight needle does not automatically need a discard. Target 9:1 blood:citrate (e.g., 2.7 mL : 0.3 mL).</text>
+    <text x="47" y="323" class="s4-body">Short fill may falsely prolong clot times. Hct &gt;55%? Ask the lab about an adjusted tube; don’t alter it.</text>
+
+    <text x="34" y="357" class="s4-head">Common U.S. cap cues</text>
+    <text x="760" y="357" text-anchor="end" class="s4-small">Color is a cue, not proof. Read the label and test directory.</text>
+    <rect x="34" y="374" width="726" height="26" fill="#4f407b"/>
+    <g font-size="12" font-weight="700" letter-spacing=".65" fill="#fff">
+      <text x="46" y="392">CAP / CONTAINER</text>
+      <text x="221" y="392">ADDITIVE OR PRODUCT</text>
+      <text x="453" y="392">WHEN TO USE IT / WHAT TO CHECK</text>
+    </g>
+    <path d="M34 400h726v31H34z M34 462h726v31H34z M34 524h726v31H34z M34 586h726v31H34z M34 648h726v31H34z M34 710h726v31H34z M34 772h726v31H34z" fill="#f4f2f8"/>
+    <path d="M210 400v403m232-403v403 M34 803h726" stroke="#dcd6e8"/>
+    <g stroke="#6e6478" stroke-width=".65">
+      <rect x="46" y="405" width="12" height="10" rx="2" fill="#e9bb64"/>
+      <rect x="46" y="436" width="12" height="10" rx="2" fill="#a8d3ec"/>
+      <rect x="46" y="467" width="12" height="10" rx="2" fill="#c74850"/>
+      <rect x="46" y="498" width="12" height="10" rx="2" fill="#e4b540"/>
+      <rect x="46" y="529" width="12" height="10" rx="2" fill="#ed9651"/>
+      <rect x="46" y="560" width="12" height="10" rx="2" fill="#438a67"/>
+      <rect x="46" y="591" width="12" height="10" rx="2" fill="#abd39a"/>
+      <rect x="46" y="622" width="12" height="10" rx="2" fill="#a08dc7"/>
+      <rect x="46" y="653" width="12" height="10" rx="2" fill="#e9a6bb"/>
+      <rect x="46" y="684" width="12" height="10" rx="2" fill="#a9afb7"/>
+      <rect x="46" y="715" width="12" height="10" rx="2" fill="#f4d562"/>
+      <rect x="46" y="746" width="12" height="10" rx="2" fill="#4469b4"/>
+      <rect x="46" y="777" width="12" height="10" rx="2" fill="#c4a987"/>
+    </g>
+    <g class="s4-cell">
+      <text x="66" y="413" class="s4-key">Cultures / yellow SPS</text>
+      <text x="221" y="413">Culture bottle or SPS if specified</text>
+      <text x="453" y="413">Microbiology: verify bottle type and sequence.</text>
+      <text x="66" y="444" class="s4-key">Light blue</text>
+      <text x="221" y="444">Usually sodium citrate</text>
+      <text x="453" y="444">PT/INR, aPTT: fill to target; check tubing and Hct.</text>
+      <text x="66" y="475" class="s4-key">Red</text>
+      <text x="221" y="475">Plain or clot activator</text>
+      <text x="453" y="475">Serum: verify formulation and clot time.</text>
+      <text x="66" y="506" class="s4-key">Gold / tiger-top</text>
+      <text x="221" y="506">Clot activator + serum separator gel</text>
+      <text x="453" y="506">Serum: confirm gel is acceptable for the assay.</text>
+      <text x="66" y="537" class="s4-key">Orange</text>
+      <text x="221" y="537">Rapid serum; often thrombin-based</text>
+      <text x="453" y="537">Use only if approved; clot time differs.</text>
+      <text x="66" y="568" class="s4-key">Green</text>
+      <text x="221" y="568">Heparin; salt varies (e.g., Li or Na)</text>
+      <text x="453" y="568">Specified plasma or whole blood. No lithium</text>
+      <text x="453" y="582">heparin for a lithium measurement.</text>
+      <text x="66" y="599" class="s4-key">Light green</text>
+      <text x="221" y="599">Usually lithium heparin + plasma gel</text>
+      <text x="453" y="599">Plasma chemistry: verify matrix and gel.</text>
+      <text x="66" y="630" class="s4-key">Lavender / purple</text>
+      <text x="221" y="630">Usually EDTA</text>
+      <text x="453" y="630">CBC/diff: whole blood. Clots can invalidate it.</text>
+      <text x="66" y="661" class="s4-key">Pink</text>
+      <text x="221" y="661">Usually EDTA for blood bank</text>
+      <text x="453" y="661">Type/screen: dedicated ID and labeling rules;</text>
+      <text x="453" y="675">separate verification specimen if required.</text>
+      <text x="66" y="692" class="s4-key">Gray</text>
+      <text x="221" y="692">Often fluoride + an anticoagulant</text>
+      <text x="221" y="706">(e.g., potassium oxalate); varies</text>
+      <text x="453" y="692">Selected glucose, lactate or ethanol tests.</text>
+      <text x="453" y="706">Fluoride does not stop glycolysis instantly.</text>
+      <text x="66" y="723" class="s4-key">Yellow ACD</text>
+      <text x="221" y="723">Acid citrate dextrose</text>
+      <text x="453" y="723">Specialty tests; not yellow SPS or routine citrate.</text>
+      <text x="66" y="754" class="s4-key">Royal blue</text>
+      <text x="221" y="754">Trace elements: EDTA, heparin,</text>
+      <text x="221" y="768">or serum-compatible formulation</text>
+      <text x="453" y="754">Match exact additive and approved transfer tools.</text>
+      <text x="66" y="785" class="s4-key">Tan</text>
+      <text x="221" y="785">Usually lead-testing EDTA</text>
+      <text x="453" y="785">Use the lead-approved tube, not ordinary EDTA.</text>
+    </g>
+
+    <text x="34" y="830" class="s4-head">Capillary: select the site and protect drop quality</text>
+    <path d="M98 847 C81 844 69 855 70 867 C71 878 80 886 79 900 C78 913 70 920 75 934 C80 949 111 949 119 936 C125 925 116 916 116 901 C116 886 122 879 126 868 C130 854 115 846 98 847Z" fill="#f6eee8" stroke="#947c71" stroke-width="1.4"/>
+    <ellipse cx="84" cy="925" rx="5" ry="9" fill="#76b9a6" stroke="#28685a"/>
+    <ellipse cx="109" cy="925" rx="5" ry="9" fill="#76b9a6" stroke="#28685a"/>
+    <path d="M95 913v21 M81 938Q97 946 114 938" fill="none" stroke="#aa7062" stroke-dasharray="3 2"/>
+    <path d="M111 894h19m-16 30h16" stroke="#667785"/>
+    <text x="134" y="898" class="s4-small">Arch: avoid</text>
+    <text x="134" y="921" class="s4-key">Medial / lateral</text>
+    <text x="134" y="937" class="s4-small">plantar heel pads</text>
+    <text x="43" y="962" class="s4-small">Avoid center, arch and rear curve.</text>
+    <g class="s4-body">
+      <text x="249" y="855"><tspan font-weight="700">Finger:</tspan> off-center middle/ring pad; puncture across fingerprint lines.</text>
+      <text x="249" y="873">Avoid thumb, index, little finger, callused or poorly perfused sites.</text>
+      <text x="249" y="891"><tspan font-weight="700">Infant:</tspan> approved heel zone, size/depth-matched single-use safety lancet.</text>
+      <text x="249" y="909">Clean and dry. Wipe first drop if directed; meter instructions can differ.</text>
+      <text x="249" y="927">Gentle pressure only. Poor flow/perfusion? Reassess method; don’t milk.</text>
+      <text x="249" y="945">Excess squeezing can dilute or hemolyze. Apply pressure until bleeding stops;</text>
+      <text x="249" y="963">follow age-specific dressing rules. Capillary and venous are not equivalent.</text>
+    </g>
+
+    <rect x="34" y="981" width="726" height="93" rx="7" fill="#eeebf6"/>
+    <text x="46" y="1002" class="s4-head">Blood bank: RBC antigens / usual antibodies in plasma</text>
+    <g class="s4-key">
+      <text x="46" y="1025">A: A / anti-B</text>
+      <text x="179" y="1025">B: B / anti-A</text>
+      <text x="316" y="1025">AB: A + B / neither</text>
+      <text x="512" y="1025">O: neither / anti-A + anti-B</text>
+    </g>
+    <text x="46" y="1046" class="s4-body">Rh+ usually means D antigen; an Rh− person can form anti-D after exposure.</text>
+    <text x="46" y="1064" class="s4-body">RBC and plasma compatibility rules differ. Your role: identify, collect and label, not select units.</text>
+    <text x="34" y="1093" class="s4-small">Mix promptly by gentle inversion per product. Never shake, top off, pool short fills or transfer between primary tubes.</text>
+  </g>
+</svg>

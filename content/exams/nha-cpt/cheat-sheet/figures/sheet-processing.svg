@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="cpt-processing-title cpt-processing-desc">
+  <title id="cpt-processing-title">Processing, specimen integrity and critical results</title>
+  <desc id="cpt-processing-desc">Annotated centrifuged tubes distinguish plasma from serum. Other sections cover centrifuge calculations, sample suitability, handling exceptions, shipment and custody, and four steps to close a critical result handoff.</desc>
+  <style>
+    .s6-title{font-size:39px;font-weight:700;letter-spacing:-.9px}
+    .s6-over{font-size:12px;font-weight:700;letter-spacing:1.25px;fill:#2d566d}
+    .s6-head{font-size:17.8px;font-weight:700}
+    .s6-body{font-size:13.65px}
+    .s6-key{font-size:13.65px;font-weight:700}
+    .s6-small{font-size:12.2px;fill:#40596a}
+    .s6-mini{font-size:12.8px}
+  </style>
+  <rect width="1123" height="794" fill="#fff"/>
+  <g font-family="Arial, 'Liberation Sans', sans-serif" fill="#172d3b">
+    <text x="34" y="41" class="s6-over">NHA CPT  /  PROCESSING  ·  14 SCORED</text>
+    <text x="34" y="83" class="s6-title">Process, transport &amp; report</text>
+    <text x="35" y="108" font-size="15.5">Check identity first. Use the matrix, handling and reporting path validated for the exact test.</text>
+    <path d="M34 125h1055" stroke="#7da4b7" stroke-width="2"/>
+    <path d="M378 138v496m373-496v496" stroke="#d5e1e7"/>
+
+    <text x="34" y="148" class="s6-head">Choose the right matrix</text>
+    <text x="34" y="172" class="s6-body">Whole blood = cells + liquid. A CBC uses mixed EDTA</text>
+    <text x="34" y="189" class="s6-body">whole blood, not serum. Leave unspun as required.</text>
+    <rect x="34" y="202" width="332" height="116" rx="7" fill="#f2f6f8"/>
+    <text x="44" y="220" class="s6-key">Anticoagulated + spun</text>
+    <text x="210" y="220" class="s6-key">Clotted + spun</text>
+    <path d="M47 233h29v61q0 15-14.5 15T47 294Z" fill="#fffdf1"/>
+    <path d="M48 241h27v24H48z" fill="#efdc8f"/>
+    <path d="M48 265h27v5H48z" fill="#f8f3dd"/>
+    <path d="M48 270h27v24q0 14-13.5 14T48 294Z" fill="#ae5058"/>
+    <path d="M47 233h29v61q0 15-14.5 15T47 294Z" fill="none" stroke="#6e8292" stroke-width="1.4"/>
+    <rect x="44" y="229" width="35" height="7" rx="2" fill="#6c8191"/>
+    <path d="M76 249h13m-13 18h13m-13 24h13" stroke="#6e8292" fill="none"/>
+    <g class="s6-mini">
+      <text x="93" y="253">Plasma</text>
+      <text x="93" y="271">Buffy coat</text>
+      <text x="93" y="295">Packed RBCs</text>
+    </g>
+    <path d="M213 233h29v61q0 15-14.5 15T213 294Z" fill="#fffdf1"/>
+    <path d="M214 241h27v31h-27z" fill="#efdc8f"/>
+    <path d="M214 272h27v22q0 14-13.5 14T214 294Z" fill="#7e3942"/>
+    <path d="M213 233h29v61q0 15-14.5 15T213 294Z" fill="none" stroke="#6e8292" stroke-width="1.4"/>
+    <rect x="210" y="229" width="35" height="7" rx="2" fill="#6c8191"/>
+    <path d="M242 252h13m-13 37h13" stroke="#6e8292" fill="none"/>
+    <text x="259" y="256" class="s6-mini">Serum</text>
+    <text x="259" y="293" class="s6-mini">Clot</text>
+
+    <g class="s6-body">
+      <text x="34" y="337">Plasma retains fibrinogen; serum follows clotting.</text>
+      <text x="34" y="354">Identify by additive and clot state, not the layer’s hue.</text>
+      <text x="34" y="371">RBC hemoglobin carries oxygen. WBCs aid immunity;</text>
+      <text x="34" y="388">a differential shows the distribution of WBC types.</text>
+      <text x="34" y="405">Buffy coat: WBCs/platelets; clumps may lower counts.</text>
+    </g>
+    <text x="34" y="430" class="s6-head">Centrifuge &amp; aliquot</text>
+    <g class="s6-body">
+      <text x="34" y="451">Let serum clot fully; balance mass per rotor design;</text>
+      <text x="34" y="468">use validated force/speed and time; open at full stop.</text>
+      <text x="34" y="485">Vibration or breakage? Stop use; don’t open at once.</text>
+      <text x="34" y="502">Use compatible aliquot tube; keep primary accession,</text>
+      <text x="34" y="519">source and original draw time. Don’t disturb cell layers.</text>
+    </g>
+    <text x="34" y="544" class="s6-head">Bench math</text>
+    <text x="34" y="564" class="s6-key">RCF ≈ 1.118 × 10⁻⁵ × r(cm) × RPM²</text>
+    <text x="34" y="581" class="s6-body">10 cm, 3,000 RPM → ≈1,006 × g, not 1,006 RPM.</text>
+    <text x="34" y="601" class="s6-key">Hct (%) = 100 × packed RBC height / total height</text>
+    <text x="34" y="618" class="s6-body">18 mm ÷ 40 mm = 45%; omit buffy coat from RBCs.</text>
+    <text x="34" y="635" class="s6-body">°C = (°F − 32) × 5/9. Compare with validated range.</text>
+
+    <text x="390" y="148" class="s6-head">Hold or process? Run these checks</text>
+    <g class="s6-body">
+      <text x="390" y="172"><tspan font-weight="700">Identity mismatch/unlabeled</tspan> → hold, notify and follow</text>
+      <text x="390" y="189">recollection or authorized exception. Never guess.</text>
+      <text x="390" y="211"><tspan font-weight="700">Wrong matrix/fill</tspan> → verify; no top-off or additive fixes.</text>
+      <text x="390" y="233"><tspan font-weight="700">Leak, clot or hemolysis</tspan> → contain; assess per assay.</text>
+      <text x="390" y="255"><tspan font-weight="700">Time, temp, light off-spec</tspan> → log and hold for stability</text>
+      <text x="390" y="272">decision. Rechilling can’t undo a prior excursion.</text>
+      <text x="390" y="294"><tspan font-weight="700">Add-on</tspan> → lab verifies ID, matrix, volume, stability</text>
+      <text x="390" y="311">and authorization before use.</text>
+    </g>
+    <text x="390" y="337" class="s6-head">Look up before drawing</text>
+    <g class="s6-body">
+      <text x="390" y="359"><tspan font-weight="700">Bilirubin:</tspan> protect from light; keep ID traceable.</text>
+      <text x="390" y="378"><tspan font-weight="700">Ammonia:</tspan> meet time limits; chill only when validated.</text>
+      <text x="390" y="397"><tspan font-weight="700">Cryoglobulins:</tspan> may need warmth until separation.</text>
+      <text x="390" y="416"><tspan font-weight="700">Blood gas:</tspan> approved device, air limits, rapid transport.</text>
+      <text x="390" y="435"><tspan font-weight="700">Frozen aliquot:</tspan> separate per test; avoid thaw/refreeze.</text>
+      <text x="390" y="454"><tspan font-weight="700">Blood culture:</tspan> prompt per bottle system, no spinning/ice.</text>
+      <text x="390" y="473"><tspan font-weight="700">Pneumatic tube:</tspan> approved specimens only.</text>
+    </g>
+    <text x="390" y="502" class="s6-head">Error clues do not establish a diagnosis</text>
+    <g class="s6-body">
+      <text x="390" y="523">Prolonged stasis → hemoconcentration; pumping → ↑ K⁺.</text>
+      <text x="390" y="541">K-EDTA carryover → ↑ K⁺, ↓ calcium/magnesium.</text>
+      <text x="390" y="559">Short citrate → potentially prolonged clotting times.</text>
+      <text x="390" y="577">Hemolysis → K⁺/LDH interference; assay dependent.</text>
+      <text x="390" y="595">IV admixture → dilution or ↑ infused analyte.</text>
+      <text x="390" y="613">Delayed separation → ↓ glucose; early spin → fibrin.</text>
+      <text x="390" y="631">Forceful milking → tissue-fluid dilution or hemolysis.</text>
+    </g>
+
+    <text x="763" y="148" class="s6-head">Transport &amp; traceability</text>
+    <g class="s6-body">
+      <text x="763" y="172"><tspan font-weight="700">Routine:</tspan> closed, leak-resistant transport. Protect</text>
+      <text x="763" y="189">paperwork from contamination; log handoff.</text>
+      <text x="763" y="212"><tspan font-weight="700">Referral/research:</tspan> check protocol/kit, code, visit or</text>
+      <text x="763" y="229">time point, storage and actual receiving laboratory.</text>
+      <text x="763" y="246">Air waybill: verify destination and receiving hours.</text>
+      <text x="763" y="263">A tracking number does not document custody.</text>
+      <text x="763" y="286"><tspan font-weight="700">Shipping:</tspan> trained procedure; primary container,</text>
+      <text x="763" y="303">secondary containment, appropriate outer package;</text>
+      <text x="763" y="320">absorbent material for liquids when required.</text>
+      <text x="763" y="343"><tspan font-weight="700">Custody:</tspan> record parties, date/time, signatures and</text>
+      <text x="763" y="360">seal condition at each transfer. Broken seal? Secure,</text>
+      <text x="763" y="377">log and notify; do not reseal as if it were intact.</text>
+    </g>
+    <text x="763" y="405" class="s6-head">LIS &amp; recollection</text>
+    <g class="s6-body">
+      <text x="763" y="427">LIS: verify IDs, encounter, accession, test, source and</text>
+      <text x="763" y="444">actual times. Preserve an audit trail for corrections.</text>
+      <text x="763" y="467">Recollection: verify recipient and approved channel.</text>
+      <text x="763" y="484">Explain recollection/prep; log attempts. Escalate</text>
+      <text x="763" y="501">if delay puts care at risk.</text>
+      <text x="763" y="524">Agree on handoff, deadline and who is responsible.</text>
+      <text x="763" y="541">Keep or discard per retention and waste policy.</text>
+    </g>
+    <text x="763" y="568" class="s6-head">Three phases of testing</text>
+    <g class="s6-body">
+      <text x="763" y="589"><tspan font-weight="700">Preanalytical:</tspan> order/preparation through processing.</text>
+      <text x="763" y="606"><tspan font-weight="700">Analytical:</tspan> measurement and QC.</text>
+      <text x="763" y="623"><tspan font-weight="700">Postanalytical:</tspan> report, notify and document.</text>
+    </g>
+
+    <text x="34" y="654" class="s6-small">Routing cues: hematology-CBC  ·  coagulation-PT/INR, aPTT  ·  chemistry-glucose  ·  microbiology-cultures  ·  immunohematology-type and screen</text>
+    <rect x="34" y="666" width="1055" height="83" rx="7" fill="#e6f0f5"/>
+    <text x="46" y="687" font-size="16" font-weight="700">Critical results: use local limits and reporting windows</text>
+    <text x="1077" y="687" text-anchor="end" class="s6-key" fill="#8b392f">Unstable patient? Activate the care response now.</text>
+    <path d="M46 695h1031" stroke="#b2cbd8"/>
+    <g class="s6-mini">
+      <text x="46" y="714" font-weight="700">1  Validate result and patient</text>
+      <text x="46" y="733">Resolve flags or QC; never invent a value.</text>
+      <text x="308" y="714" font-weight="700">2  Notify authorized clinician</text>
+      <text x="308" y="733">Give IDs, test, value, units and time.</text>
+      <text x="571" y="714" font-weight="700">3  Confirm receipt</text>
+      <text x="571" y="733">Read back if required; escalate no answer.</text>
+      <text x="833" y="714" font-weight="700">4  Document and close</text>
+      <text x="833" y="733">Log recipient, time, attempts and receipt.</text>
+    </g>
+    <path d="M281 713h15m-6-4 6 4-6 4m254-4h15m-6-4 6 4-6 4m254-4h15m-6-4 6 4-6 4" fill="none" stroke="#38677e" stroke-width="1.5"/>
+    <text x="34" y="769" class="s6-small">A critical result is not just an abnormal result. A voicemail or chart entry alone does not complete a required critical notification.</text>
+  </g>
+</svg>

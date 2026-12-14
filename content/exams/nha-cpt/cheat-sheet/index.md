@@ -1,7 +1,7 @@
 ---
 title: NHA CPT Quick Review and Quick Reference
 linkTitle: Cheat Sheet
-description: Review all five NHA CPT domains with specimen and tube tables, collection sequences, worked calculations and a full printable PDF. Separate SVG reference sheets are in preparation.
+description: Review all five NHA CPT domains with specimen and tube tables, collection sequences, worked calculations and a full printable PDF. Includes six printable A4 reference sheets.
 layout: single
 exam_id: nha-cpt
 app_family: scrubs
@@ -13,7 +13,7 @@ math: true
 lastmod: 2026-12-14
 ---
 
-[Download the full Cheat Sheet PDF](nha-cpt-cheat-sheet-full.pdf) (31 pages, 0.87 MB)
+[Download the compact Printable reference sheets PDF](nha-cpt-cheat-sheet.pdf) (6 A4 pages, 1.11 MB) · [Download the full Cheat Sheet PDF](nha-cpt-cheat-sheet-full.pdf) (32 pages, 0.88 MB)
 
 Use this cheat sheet to review all five NHA CPT exam domains and connect patient preparation, collection and processing decisions to safe, reliable specimens.
 
@@ -39,6 +39,17 @@ This guide follows the **National Healthcareer Association Certified Phlebotomy 
 **Study priority:** Routine Blood Collections and Safety and Compliance account for 54 scored items together. Learn their decision rules first, then apply those rules to timed draws, special specimens, and processing exceptions.
 
 **Eligibility is separate from exam knowledge.** NHA’s CPT requirements include evidence of at least **30 venipunctures and 10 capillary or finger sticks on live individuals**, alongside the applicable education or work-experience pathway. This guide does not provide live collections, clinical authorization, or a substitute for supervised training. In practice, follow governing requirements, your scope and competency, the facility’s procedures, and the current instructions for the specimen, test, and device.
+
+## Printable reference sheets
+
+Use the compact PDF for printing, or open an individual A4 SVG at full size to zoom or print it. The six sheets use portrait or landscape orientation to suit their content.
+
+- [NHA CPT exam map, safety and compliance (SVG)](figures/sheet-safety.svg)
+- [Patient preparation and patient-collected specimens (SVG)](figures/sheet-preparation.svg)
+- [Routine venipuncture: technique and stop rules (SVG)](figures/sheet-venipuncture.svg)
+- [Tube selection, order of draw and capillary collection (SVG)](figures/sheet-tubes-capillary.svg)
+- [Special collections and point-of-care testing (SVG)](figures/sheet-special-collections.svg)
+- [Processing, specimen integrity and critical results (SVG)](figures/sheet-processing.svg)
 
 ## Quick Review
 

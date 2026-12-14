@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="cpt-special-title cpt-special-desc">
+  <title id="cpt-special-title">Special collections and point-of-care testing</title>
+  <desc id="cpt-special-desc">Three columns distinguish culture and blood-volume constraints, timed and assisted collections, and newborn screening and point-of-care checks. A final band summarizes forensic collection and the DOT urine example.</desc>
+  <style>
+    .s5-title{font-size:39px;font-weight:700;letter-spacing:-.9px}
+    .s5-over{font-size:12.2px;font-weight:700;letter-spacing:1.25px;fill:#80501e}
+    .s5-head{font-size:17.8px;font-weight:700}
+    .s5-body{font-size:13.7px}
+    .s5-key{font-size:13.7px;font-weight:700}
+    .s5-small{font-size:12.2px;fill:#485968}
+  </style>
+  <rect width="1123" height="794" fill="#fff"/>
+  <g font-family="Arial, 'Liberation Sans', sans-serif" fill="#172d3b">
+    <text x="34" y="41" class="s5-over">NHA CPT  /  SPECIAL COLLECTIONS  ·  12 SCORED</text>
+    <text x="34" y="83" class="s5-title">Special collections</text>
+    <text x="35" y="108" font-size="15.5">Identify what changes the routine: device, volume, timing, source, controls or custody.</text>
+
+    <rect x="34" y="127" width="342" height="34" rx="6" fill="#e9f2ee"/>
+    <rect x="390" y="127" width="343" height="34" rx="6" fill="#f6efdf"/>
+    <rect x="747" y="127" width="342" height="34" rx="6" fill="#edf0f7"/>
+    <path d="M383 174v460m357-460v460" stroke="#d9e0e3"/>
+    <text x="46" y="150" class="s5-head">Blood cultures</text>
+    <text x="402" y="150" class="s5-head">Timed protocols</text>
+    <text x="759" y="150" class="s5-head">Newborn screening</text>
+
+    <g class="s5-body">
+      <text x="46" y="184" class="s5-key">Sets &amp; timing</text>
+      <text x="46" y="202">Use ordered times, sites and sets. Often collect at</text>
+      <text x="46" y="219">peripheral sites before antibiotics, if feasible.</text>
+      <text x="46" y="236">Never independently delay urgent treatment.</text>
+      <text x="46" y="258" class="s5-key">Prepare skin and septum</text>
+      <text x="46" y="276">Use approved prep, application and drying time;</text>
+      <text x="46" y="293">check age/allergy limits. Disinfect after cap removal.</text>
+      <text x="46" y="315" class="s5-key">Which bottle first? Method decides.</text>
+      <text x="46" y="333">Winged tubing with air → aerobic first if specified.</text>
+      <text x="46" y="350">Syringe + closed transfer → often anaerobic first.</text>
+      <text x="46" y="367">Follow the system; cultures precede routine tubes.</text>
+      <text x="46" y="389" class="s5-key">Volume &amp; traceability</text>
+      <text x="46" y="407">Many adult bottles: 8-10 mL each; verify the target.</text>
+      <text x="46" y="424">Log exact source/site, time and set. Keep barcode</text>
+      <text x="46" y="441">clear. Send promptly as directed; no spinning/ice.</text>
+    </g>
+    <path d="M46 453h317" stroke="#b7cfc5"/>
+    <text x="46" y="476" class="s5-head">Pediatric / low-mass volume</text>
+    <text x="46" y="495" class="s5-body">Patient maximum ≠ tube fill ≠ analyzer minimum.</text>
+    <text x="46" y="512" class="s5-body">Use authorized mL/kg, limit and window; count prior</text>
+    <text x="46" y="529" class="s5-body">draws + discard. Adapt to fragile veins and skin.</text>
+    <rect x="34" y="541" width="342" height="98" rx="6" fill="#e9f2ee"/>
+    <g class="s5-body">
+      <text x="46" y="559" class="s5-key">Worked budget: example inputs, not limits</text>
+      <text x="46" y="577">22 lb ÷ 2.2 ≈ 10 kg; 10 kg × 80 mL/kg = 800 mL.</text>
+      <text x="46" y="594">2% of 800 = 16 mL; 16 − 9 already drawn = 7 mL.</text>
+      <text x="46" y="611">6.5 mL + 1 mL discard = 7.5 mL: exceeds budget.</text>
+      <text x="46" y="628">Ask team about priorities or validated smaller tubes.</text>
+    </g>
+
+    <g class="s5-body">
+      <text x="402" y="184" class="s5-key">Due time = verified event + ordered interval</text>
+      <text x="402" y="202">Record actual event and draw times separately.</text>
+      <text x="402" y="225" class="s5-key">Gestational glucose challenge (screen)</text>
+      <text x="402" y="243">Often 50 g, one-hour draw; may be nonfasting.</text>
+      <text x="402" y="260">Don’t add unrequested fasting or baseline draws.</text>
+      <text x="402" y="283" class="s5-key">Diagnostic OGTT (gestational or other)</text>
+      <text x="402" y="301">May need fasting baseline + timed series. Verify</text>
+      <text x="402" y="318">load, clock start, timing, activity and allowed intake.</text>
+      <text x="402" y="341" class="s5-key">Lactose vs. postprandial</text>
+      <text x="402" y="359">Blood lactose: baseline, then timed draws after load.</text>
+      <text x="402" y="376">Not breath testing. Postprandial: 2 h after a meal;</text>
+      <text x="402" y="393">not always glucose. Verify anchor, often meal start.</text>
+      <text x="402" y="416" class="s5-key">Vomiting, missed draw or wrong intake?</text>
+      <text x="402" y="434">Log actual time/deviation and notify. Do not restart,</text>
+      <text x="402" y="451">redose, backdate or rename the next sample.</text>
+    </g>
+    <path d="M402 464h319" stroke="#ddcfad"/>
+    <text x="402" y="486" class="s5-head">Authorized line draw &amp; donation</text>
+    <g class="s5-body">
+      <text x="402" y="507"><tspan font-weight="700">Line:</tspan> authorized clinician manages infusion, flush</text>
+      <text x="402" y="524">and discard. Assist within scope; log exact source.</text>
+      <text x="402" y="548"><tspan font-weight="700">Donation:</tspan> verify consent, eligibility, bag/sample IDs,</text>
+      <text x="402" y="565">verify fill/mixing; monitor donor for reactions.</text>
+      <text x="402" y="582">Use center criteria; do not invent Hb/Hct cutoffs.</text>
+    </g>
+    <rect x="390" y="596" width="343" height="43" rx="6" fill="#f6efdf"/>
+    <text x="402" y="614" class="s5-key">Equal targets: sets × bottles/set × mL/bottle.</text>
+    <text x="402" y="631" class="s5-body">If targets differ, add each bottle volume individually.</text>
+
+    <g class="s5-body">
+      <text x="759" y="184">Use approved card and timing. Verify IDs, age and</text>
+      <text x="759" y="201">transfusion history. Examples: PKU, galactosemia;</text>
+      <text x="759" y="218">an abnormal screen is not a diagnosis.</text>
+      <text x="759" y="242"><tspan font-weight="700">One side:</tspan> free-flow drop soaks through; don’t layer,</text>
+      <text x="759" y="259">touch, blot or patch. Dry flat, away from heat, sun</text>
+      <text x="759" y="276">and moisture. Package dry; use repeat criteria.</text>
+    </g>
+    <path d="M759 291h318" stroke="#c7cfe2"/>
+    <text x="759" y="315" class="s5-head">Swabs &amp; point-of-care tests</text>
+    <g class="s5-body">
+      <text x="759" y="337"><tspan font-weight="700">Strep swab:</tspan> tonsillar pillars/posterior pharynx, not</text>
+      <text x="759" y="354">tongue or cheeks. Use ordered nasal site/device.</text>
+      <text x="759" y="371">Wound: exact site/laterality. A surface swab is not</text>
+      <text x="759" y="388">a substitute for an ordered deep specimen.</text>
+      <text x="759" y="411"><tspan font-weight="700">Glucose:</tspan> verify QC, matrix and perfusion limits.</text>
+      <text x="759" y="428">HI/LO is not a value; follow confirmation/escalation.</text>
+      <text x="759" y="450"><tspan font-weight="700">Hb:</tspan> concentration. <tspan font-weight="700">Hct:</tspan> RBC volume fraction.</text>
+      <text x="759" y="472"><tspan font-weight="700">Urine hCG:</tspan> no required control = invalid. Negative</text>
+      <text x="759" y="489">doesn’t always rule out pregnancy. <tspan font-weight="700">UA:</tspan> verify strip</text>
+      <text x="759" y="506">storage/expiry; read each pad at the specified time.</text>
+      <text x="759" y="529"><tspan font-weight="700">QC triggers:</tspan> new lot, shipment, service or errors</text>
+      <text x="759" y="546">as required. A self-check may not replace controls.</text>
+      <text x="759" y="569" class="s5-key">Assisted glucose monitoring</text>
+      <text x="759" y="587">Use single-use auto-disabling fingerstick devices.</text>
+      <text x="759" y="604">Never share a fingerstick device. If sharing a meter,</text>
+      <text x="759" y="621">use a multi-patient model. Clean and</text>
+      <text x="759" y="638">disinfect after every use per its instructions.</text>
+    </g>
+
+    <rect x="34" y="650" width="1055" height="84" rx="7" fill="#f6efdf"/>
+    <path d="M566 660v64" stroke="#ddcfad"/>
+    <text x="46" y="672" class="s5-head">Forensic: blood alcohol &amp; drug screening</text>
+    <text x="46" y="692" class="s5-body">Ethanol: approved nonalcoholic skin prep, kit/tube, seals and handling.</text>
+    <text x="46" y="709" class="s5-body">Drug screen: verify ID, privacy, volume, integrity, split and seals per rules.</text>
+    <text x="46" y="726" class="s5-body">Observe only if authorized. Route consent/legal disputes; log transfers.</text>
+    <text x="580" y="672" class="s5-head">U.S. DOT urine example only</text>
+    <text x="580" y="692" class="s5-body">≥45 mL total: ≥30 mL primary + ≥15 mL split.</text>
+    <text x="580" y="709" class="s5-body">Check within 4 min of receipt: 90-100°F (32-38°C).</text>
+    <text x="580" y="726" class="s5-body">Out of range? Follow the program; do not improvise. See §§40.65, 40.71.</text>
+
+    <text x="34" y="760" class="s5-small">Use the current protocol and device instructions. POCT still requires order, identity, QC and reporting. Glucose-monitoring precautions: CDC.</text>
+  </g>
+</svg>
