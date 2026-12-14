@@ -61,3 +61,18 @@
   focus: 300 single-answer practice questions, a full review article, a 40-page full PDF, six A4 SVG reference sheets and a six-page compact PDF
   guidance: Confirm your NHA eligibility pathway, appointment instructions and approved accommodations directly with the issuer.
   official: https://www.nhanow.com/certification/nha-certifications/certified-clinical-medical-assistant-(ccma)
+- key: cpcta
+  title: NHA CPCT/A
+  full_name: NHA Certified Patient Care Technician/Assistant (CPCT/A)
+  url: /exams/nha-cpct-a/
+  category: clinical-certification
+  resources_available: true
+  provider_url: /exams/nha/
+  status: Practice available
+  practice_available: true
+  short: Practise patient-care technician decisions.
+  description: Prepare for NHA's January 2027 CPCT/A update with 300 original single-answer questions, explanations and five-domain study resources.
+  subjects: [Patient Care, "Compliance, Safety, and Professional Responsibility", Infection Control, Phlebotomy and Nonblood Specimen Collection, EKG]
+  focus: 300 single-answer practice questions, a full review article, a 42-page full PDF, six A4 SVG reference sheets and a six-page compact PDF
+  guidance: Confirm your NHA eligibility pathway, applicable exam plan, appointment instructions and practical-training requirements.
+  official: https://www.nhanow.com/certification/nha-certifications/certified-patient-care-technician-assistant-%28cpct-a%29

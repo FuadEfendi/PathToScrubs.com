@@ -1,0 +1,22 @@
+{
+  "status": "LOCAL_CONTENT_AND_PRESENTATION_QA_PASS",
+  "examId": "nha-cpct-a",
+  "publishedQuestions": 300,
+  "sampleQuestions": 10,
+  "sourceValidation": "../../../../tokenizer-db/mastery-scrubs/nha/nha-cpct-a/qa/growth-phase1-delivery-20261213/website/resource-review.json",
+  "acceptance": "../../../../tokenizer-db/mastery-scrubs/nha/nha-cpct-a/qa/growth-phase1-delivery-20261213/website/primary-website-acceptance.json",
+  "tests": 8,
+  "selectedSiteChecks": 73,
+  "focusedChecks": 13,
+  "fullPdfPages": 42,
+  "compactPdfPages": 6,
+  "allExistingTitlesPreserved": true,
+  "existingAppBundleReused": true,
+  "newQuestionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  },
+  "deploymentAndReleasedApp": "pending separate liveevidence"
+}

@@ -51,3 +51,12 @@ The December 13 source-only recheck retains the provider-linked CCMA 3.0 scope b
 The first question release now has 300 accepted and published original single-answer questions, with exact catalog and question readback. Topic counts are 30, 16, 168, 24, 24, 24 and 14 across the seven scored domains. The primary curated ten-question website sample touches every domain, including four Clinical Patient Care examples; it is a compact overview, not a blueprint-proportional mock. The accepted study resources, 40-page full PDF, six A4 SVG sheets and six-page compact PDF remain unchanged.
 
 This entry records backend release and website source preparation. Website deployment and live/released-client verification are separate. Source evidence: `../../tokenizer-db/mastery-scrubs/nha/nha-ccma/qa/growth-phase1-delivery-20261213/official-recheck.json`, `release/publication-readback.json` and `release/primary-sample-curation.json` in that same bank QA directory.
+
+
+## December 14 NHA CPCT/A first question release
+
+The December 13 official delivery recheck retains the CPCT/A identity and the published 2025 job-analysis plan for updated examinations beginning January 13, 2027. Updated study materials became available October 7, 2026. Those are separate dates. The outgoing plan's exact last appointment across all candidate windows is not established; candidates must confirm the plan for their own appointment. No distinct successor identity or Archive transfer is inferred.
+
+The first phase has 300 accepted and published original single-answer questions: 129 Patient Care, 57 Compliance, Safety, and Professional Responsibility, 48 Infection Control, 36 Phlebotomy and Nonblood Specimen Collection, and 30 EKG. Exact question, index, asset and catalog readback passes. The ten-question public sample covers all five domains in a 4/2/2/1/1 mix, with four actual-source diagrams. It is a compact overview; practical competency requires separate assessment. Existing titles, the accepted full article, 42-page full PDF, six SVGs and six-page compact PDF are preserved.
+
+Evidence: `../../tokenizer-db/mastery-scrubs/nha/nha-cpct-a/qa/growth-phase1-delivery-20261213/official-recheck.json`, `release/publication-readback.json`, `release/primary-sample-curation.json` and `website-preparation/`. This source entry precedes separate deployment, live and running-app verification. No new question submission: 0 phases, 0 questions, 0 additions, 0 replacements.

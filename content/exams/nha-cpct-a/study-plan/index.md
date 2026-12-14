@@ -8,7 +8,7 @@ app_family: scrubs
 resource_category: clinical-certification
 weight: 30
 date: 2026-12-13
-draft: true
+draft: false
 ---
 
 ## Start with the exam you will take
@@ -43,6 +43,6 @@ For a **role or urgency error**, state the assignment, patient stability, permis
 
 Patient Care is 43% of the scored blueprint, so it deserves substantial attention. Still practise all five domains: the smaller EKG and specimen sections contain distinct skills. Use your observed errors to direct extra time rather than applying a universal calendar or assuming that experience in one job covers every part of the examination.
 
-When a mixed set is available, use it to check whether you can switch among domains without losing accuracy. Record both the decision error and any avoidable time spent. A short study set is not an official-length examination or evidence that you have met hands-on competency requirements.
+Use a mixed practice set to check whether you can switch among domains without losing accuracy. Record both the decision error and any avoidable time spent. A short study set is not an official-length examination or evidence that you have met hands-on competency requirements.
 
-Return to the [overview](../) for resource availability. Use the [Quick Review article and full-article PDF](../cheat-sheet/) for lookup tables and worked examples. The six printable reference sheets and their compact PDF provide a shorter lookup edition. The bank-derived sample remains in preparation.
+Return to the [overview](../) for resource availability. Use the [Quick Review article and full-article PDF](../cheat-sheet/) for lookup tables and worked examples. The six printable reference sheets and their compact PDF provide a shorter lookup edition. Try the [ten-question sample](../free-practice-exam/) or [open NHA CPCT/A practice](/app/#/quiz-setup/nha-cpct-a).

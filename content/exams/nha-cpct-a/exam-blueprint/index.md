@@ -8,7 +8,7 @@ app_family: scrubs
 resource_category: clinical-certification
 weight: 20
 date: 2026-12-13
-draft: true
+draft: false
 ---
 
 ## Use the published plan for your sitting
@@ -42,4 +42,4 @@ The plan specifies **100 scored items, 20 pretest items and two hours**. That is
 
 The plan's task statements describe work; its knowledge statements explain what supports that work. For example, “obtain a weight” may require understanding scale capacity, accessories and tare, not merely reading a displayed number. “Perform an EKG” involves preparation, electrode locations, settings and quality checks, as well as knowing waveform components.
 
-For each area, explain the deciding evidence, the appropriate action and the limit of that conclusion. Then use the [study plan](../study-plan/) to choose a fresh check. The future [sample](../free-practice-exam/) and practice inventory will be labeled separately from this official outline.
+For each area, explain the deciding evidence, the appropriate action and the limit of that conclusion. Then use the [study plan](../study-plan/) to choose a fresh check. Try the [ten-question sample](../free-practice-exam/) or [open the released 300-question practice bank](/app/#/quiz-setup/nha-cpct-a). Product inventory is separate from the official outline above.

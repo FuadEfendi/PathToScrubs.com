@@ -1,14 +1,14 @@
 ---
 title: NHA Certification Study Resources
 linkTitle: NHA Resources
-description: Find NHA CCMA practice with 300 original questions, medical assisting study guides and full and compact printable reviews from Path to Scrubs.
+description: Find NHA CCMA and CPCT/A practice with 300 original questions per bank, study guides and full and compact printable reviews from Path to Scrubs.
 layout: single
 resource_category: clinical-certification
 date: 2026-12-12
 draft: false
 ---
 
-## Medical assisting certification resources
+## NHA certification resources
 
 The National Healthcareer Association (NHA) offers the **Certified Clinical Medical Assistant (CCMA)** certification. Use the [NHA CCMA overview](../nha-ccma/) to identify the current test plan, official candidate sources and the distinction between professional certification and nursing entrance testing.
 
@@ -22,3 +22,15 @@ The National Healthcareer Association (NHA) offers the **Certified Clinical Medi
 [Open NHA CCMA practice](/app/#/quiz-setup/nha-ccma) for 300 original questions with worked explanations. [Try ten free CCMA sample questions](../nha-ccma/free-practice-exam/) with answers and explanations. The review's original teaching checks remain separate from any bank-derived sample; none of these resources is an official NHA examination.
 
 [Explore the NHA CCMA study overview](../nha-ccma/).
+
+
+## NHA CPCT/A study resources
+
+The **Certified Patient Care Technician/Assistant (CPCT/A)** is a separate credential from CCMA. Its 300-question bank follows the 2025 job-analysis plan for updated examinations beginning January 13, 2027. Confirm the plan for your appointment with NHA.
+
+- [NHA CPCT/A overview](../nha-cpct-a/): explore the five-domain coverage and released practice counts.
+- [Ten free sample questions](../nha-cpct-a/free-practice-exam/): try care sequencing, consent, infection control, specimen quality and calibrated EKG tasks with explanations.
+- [Exam blueprint](../nha-cpct-a/exam-blueprint/), [study plan](../nha-cpct-a/study-plan/) and [exam experience](../nha-cpct-a/exam-experience/): choose the next useful study task and check official conditions.
+- [Quick Review and Quick Reference](../nha-cpct-a/cheat-sheet/): read the article or download its 42-page full PDF and separate six-page reference PDF.
+
+[Open NHA CPCT/A practice](/app/#/quiz-setup/nha-cpct-a). See [Updates & Feedback](../nha-cpct-a/updates/#release-2026-12-14) for the first-release details.

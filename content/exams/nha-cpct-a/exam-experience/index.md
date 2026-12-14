@@ -8,7 +8,7 @@ app_family: scrubs
 resource_category: clinical-certification
 weight: 40
 date: 2026-12-13
-draft: true
+draft: false
 ---
 
 ## Keep three different requirements separate
@@ -27,4 +27,4 @@ Read the instructions for your delivery arrangement. Confirm accepted identifica
 
 A useful practice task may ask you to interpret a fluid record, identify an equipment problem, read a calibrated tracing or choose an authorized care step. Review why the deciding condition changes the outcome. Original questions with explanations support this work; an unsourced claim about the difficulty of the real examination does not establish what will appear on it.
 
-The planned Path to Scrubs bank uses original single-answer knowledge questions. It does not reproduce NHA examination items, provide hands-on certification or promise a passing result. See the [study plan](../study-plan/) for a way to turn a specific error into the next useful exercise.
+The released Path to Scrubs bank has 300 original single-answer knowledge questions with explanations. It does not reproduce NHA examination items, provide hands-on certification or promise a passing result. See the [study plan](../study-plan/) for a way to turn a specific error into the next useful exercise.

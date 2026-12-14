@@ -1,0 +1,127 @@
+{
+  "sampleStandard": "2026-11-21",
+  "application": "Scrubs",
+  "examId": "nha-cpct-a",
+  "format": "questions",
+  "selectionMode": "initial",
+  "seed": "scrubs:nha-cpct-a:initial:2026-12-14",
+  "pagePath": "content/exams/nha-cpct-a/free-practice-exam",
+  "sourcePath": "../tokenizer-db/mastery-scrubs/nha/nha-cpct-a/questions/nha_nha-cpct-a_questions.json",
+  "sourceSha256": "b8b9ef5cee025986de6f054d8315fc68f4a3a2b6589476b121dec5558d400b04",
+  "qaEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpct-a/qa/growth-phase1-delivery-20261213/question-acceptance.json",
+  "acceptanceEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpct-a/qa/growth-phase1-delivery-20261213/question-acceptance.json",
+  "publicationEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpct-a/qa/growth-phase1-delivery-20261213/release/publication-readback.json",
+  "curationEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpct-a/qa/growth-phase1-delivery-20261213/release/primary-sample-curation.json",
+  "questions": [
+    {
+      "number": 1,
+      "questionId": "nha_nha-cpct-a_t1_s3_lo3_APPLY-MCQ-P",
+      "sourceHash": "9e3262b1b18a40850428cde11b49e17574e8155327ec47fbcb594ee6e75f729e",
+      "topicId": "t1",
+      "sectionId": "s3",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Patient Care",
+      "interaction": "single-select",
+      "reason": "Interpret an orthostatic record, including symptom and timing criteria."
+    },
+    {
+      "number": 2,
+      "questionId": "nha_nha-cpct-a_t1_s5_lo1_APPLY-MCQ-P",
+      "sourceHash": "ab79003c8f7b02fc3b564d3c50950a7e8e4b7a025c18214d564a65f9d54ceedc",
+      "topicId": "t1",
+      "sectionId": "s5",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Patient Care",
+      "interaction": "single-select",
+      "reason": "Protect an infusing line while sequencing an occupied-bed sheet change."
+    },
+    {
+      "number": 3,
+      "questionId": "nha_nha-cpct-a_t1_s9_lo4_APPLY-MCQ-P",
+      "sourceHash": "e8f3b6b1e822d8340e7e5318b3f6333943210c9138b2f9a937c776718fd8ad4e",
+      "topicId": "t1",
+      "sectionId": "s9",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Patient Care",
+      "interaction": "single-select",
+      "reason": "Interpret an ordered step-to walker cycle from current foot positions."
+    },
+    {
+      "number": 4,
+      "questionId": "nha_nha-cpct-a_t1_s14_lo6_APPLY-MCQ-P",
+      "sourceHash": "d271e8c62d39cbbf6c7a5c77b018a6df7dd68d738f75d10b5b02861b98a53315",
+      "topicId": "t1",
+      "sectionId": "s14",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Patient Care",
+      "interaction": "single-select",
+      "reason": "Resume CPR promptly after no-shock AED analysis while handing compressions to the ready relief technician; give the update without prolonging the pause."
+    },
+    {
+      "number": 5,
+      "questionId": "nha_nha-cpct-a_t2_s2_lo4_APPLY-MCQ-P",
+      "sourceHash": "7f0231eea292357fa8f15f67cd0a7c289c0e5aa240aa2bd8f1042291fe38dd71",
+      "topicId": "t2",
+      "sectionId": "s2",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Compliance, Safety, and Professional Responsibility",
+      "interaction": "single-select",
+      "reason": "Respect current withdrawal of consent during a delegated procedure."
+    },
+    {
+      "number": 6,
+      "questionId": "nha_nha-cpct-a_t2_s7_lo1_APPLY-MCQ-P",
+      "sourceHash": "2ea6ee227c58b0af78f4d83079fe2da4058572c1764e7bda38152a17ed7f95f4",
+      "topicId": "t2",
+      "sectionId": "s7",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Compliance, Safety, and Professional Responsibility",
+      "interaction": "single-select",
+      "reason": "Select the assigned patient and exact shift window for a minimum-necessary task."
+    },
+    {
+      "number": 7,
+      "questionId": "nha_nha-cpct-a_t3_s2_lo1_APPLY-MCQ-P",
+      "sourceHash": "0cc4de862eb1b3bd731bd8fb5e47b3aba1193b4794b506311cd3ea5e8075f43f",
+      "topicId": "t3",
+      "sectionId": "s2",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Infection Control",
+      "interaction": "single-select",
+      "reason": "Distinguish before-care and after-care hand hygiene during a norovirus outbreak."
+    },
+    {
+      "number": 8,
+      "questionId": "nha_nha-cpct-a_t3_s5_lo3_APPLY-MCQ-P",
+      "sourceHash": "7d98833675706bfaff94dc73d07e89282801c2a6e26ff80b3353184cc1c79c4c",
+      "topicId": "t3",
+      "sectionId": "s5",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Infection Control",
+      "interaction": "single-select",
+      "reason": "Interpret a sterile-field margin rather than mistake a fold crease for contamination."
+    },
+    {
+      "number": 9,
+      "questionId": "nha_nha-cpct-a_t4_s4_lo2_APPLY-MCQ-P",
+      "sourceHash": "80e9995e4f416bd7b5ae320ad6932593e9162b39944ed697eff8a45bc156fc42",
+      "topicId": "t4",
+      "sectionId": "s4",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Phlebotomy and Nonblood Specimen Collection",
+      "interaction": "single-select",
+      "reason": "Check blood-culture volume and timing as separate specimen-quality requirements."
+    },
+    {
+      "number": 10,
+      "questionId": "nha_nha-cpct-a_t5_s1_lo3_APPLY-MCQ-P",
+      "sourceHash": "68b19b7878ecea7fb7461051c789674092fba529466f2c147919f2bbffaf6a7f",
+      "topicId": "t5",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "EKG",
+      "interaction": "single-select",
+      "reason": "Calculate a PR interval from actual ECG marker positions and stated calibration."
+    }
+  ]
+}

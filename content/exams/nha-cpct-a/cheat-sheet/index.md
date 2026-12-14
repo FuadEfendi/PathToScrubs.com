@@ -8,7 +8,7 @@ app_family: scrubs
 resource_category: clinical-certification
 weight: 50
 date: 2026-12-13
-draft: true
+draft: false
 math: true
 lastmod: 2026-12-13
 ---

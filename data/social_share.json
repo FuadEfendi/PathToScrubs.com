@@ -76,6 +76,21 @@
       "svgSha256": "b8897917e38b8d0d1bd34c99dcf8c2f8707b2673662f008735bb803ec0b6a705",
       "pngSha256": "f9a418baf6fb99cf6c6f6f12eea26dd75569d69efb9631977daf0a33e0fab1ae"
     },
+    "nha-cpct-a": {
+      "examId": "nha-cpct-a",
+      "title": "NHA Certified Patient Care Technician/Assistant (CPCT/A) Practice Tests",
+      "label": "NHA CPCT/A",
+      "route": "/exams/nha-cpct-a/",
+      "source": "content/exams/nha-cpct-a/_index.md",
+      "alt": "NHA Certified Patient Care Technician/Assistant (CPCT/A) Practice Tests preparation with Path to Scrubs",
+      "image": "/images/social/nha-cpct-a-8ab5bdab850b2ce4.png",
+      "svg": "/images/social/nha-cpct-a-8ab5bdab850b2ce4.svg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/png",
+      "svgSha256": "8ab5bdab850b2ce40bddc3964cdc1fda2a473e9ec41afa0bccfb3491641d24e5",
+      "pngSha256": "6c46b94c2284c8e3b9d60664805997ed7d1aa80ce8ea217de269ada23f94af32"
+    },
     "nln-nex": {
       "examId": "nln-nex",
       "title": "NLN Nursing Entrance Exam (NEX)",
