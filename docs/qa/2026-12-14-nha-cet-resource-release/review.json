@@ -1,5 +1,5 @@
 {
-  "status": "READY_FOR_RESOURCE_RELEASE",
+  "status": "LIVE_VERIFIED",
   "examId": "nha-cet",
   "sourceQA": "mastery-scrubs/nha/nha-cet/qa/growth-svg-delivery-20261214",
   "articleSha256": "8e25ae2843fa7cbe22c69673850194fd0bf3c9cce7c173311e7263b9361faa5a",
@@ -18,7 +18,7 @@
     "pages": 31,
     "bytes": 864772,
     "outline": 42,
-    "visualReview": "New pages1\u20137 inspected in this visit; pages8\u201331 reuse exact pixel-identical complete primary visual review, proven in full-pdf/exact-page-review-reuse.json. All current pages rendered; no out-of-page text. A4fit30pages verified mechanically; prior full A4clinicalbody/layout review remains applicable.",
+    "visualReview": "New pages1–7 inspected in this visit; pages8–31 reuse exact pixel-identical complete primary visual review, proven in full-pdf/exact-page-review-reuse.json. All current pages rendered; no out-of-page text. A4fit30pages verified mechanically; prior full A4clinicalbody/layout review remains applicable.",
     "proof": "full-pdf/pdf-checks.json"
   },
   "publishedPages": 5,
@@ -32,5 +32,12 @@
     "questions": 0,
     "additions": 0,
     "replacements": 0
-  }
+  },
+  "liveRelease": "docs/releases/2026-12-14-nha-cet-resources/release.json",
+  "workerVersion": "2f462421-ada7-407d-9f7f-d8bfeae6722e",
+  "sourcePushVerified": true,
+  "liveHttpChecks": 93,
+  "liveEditorialViewportChecks": 24,
+  "liveDownloadChecks": 8,
+  "all96AppFilesUnchanged": true
 }
