@@ -1,7 +1,7 @@
 ---
 title: NHA Certification Study Resources
 linkTitle: NHA Resources
-description: Find NHA CCMA and CPCT/A practice with 300 questions per bank, plus CPT phlebotomy study guides and full and compact printable reviews.
+description: Find NHA CCMA, CPCT/A and CPT practice with 300 questions per bank, plus full study reviews, sample questions and printable reference sheets.
 layout: single
 resource_category: clinical-certification
 date: 2026-12-12
@@ -43,4 +43,4 @@ The **Certified Phlebotomy Technician (CPT)** is a separate NHA credential focus
 - [Exam blueprint](../nha-cpt/exam-blueprint/), [study plan](../nha-cpt/study-plan/) and [testing conditions](../nha-cpt/exam-experience/): connect the five domains to a useful review routine and your appointment instructions.
 - [Quick Review and Quick Reference](../nha-cpt/cheat-sheet/): read the full article, download the 32-page full PDF or six-page printable reference PDF, and open the six individual A4 SVG sheets.
 
-CPT question practice is **in preparation**. Studying these resources does not supply the documented live collections or supervised practical competency required for certification and clinical work.
+The CPT bank now has **300 original single-answer questions**. [Try ten free sample questions](../nha-cpt/free-practice-exam/), [open NHA CPT practice](/app/#/quiz-setup/nha-cpt) or read [Updates & Feedback](../nha-cpt/updates/#release-2026-12-14). Studying these resources does not supply documented live collections or supervised practical competency required for certification and clinical work.

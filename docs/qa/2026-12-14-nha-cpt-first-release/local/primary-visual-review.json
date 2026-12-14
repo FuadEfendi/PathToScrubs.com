@@ -1,0 +1,19 @@
+{
+  "checkedAtUtc": "2026-12-14T20:17:53.437798+00:00",
+  "status": "PASS",
+  "inspectedImages": {
+    "question9-phones.png": "2cd8733103ef1fce93bd9d1c1a71903574f5b7c2542e6da38e2c8456fb7b2445",
+    "question9-wide.png": "14d8eb719ccb50f029a25d6c4d0b57117caee30574a90655bf978b56dcc2a91c",
+    "question10-phones.png": "90742dea489427383d2ab4ab337d43afb07b6de299f745919d51c762232462a8",
+    "question10-wide.png": "2ff901e552f4b2104e12b6768d9fac7f4d5d3f512f7b3bb17699184595ba8572",
+    "question1-phones.png": "66fcb371f14eccbcdf0f2ad4ec9105739192d54b5891255dc9bc3e980003dac0",
+    "question3-wide.png": "4a2510e212d2cbdd8d13c3ddb5eff8f8d971d2d0cf10ce9bfbafd4b04e5d9540",
+    "question6-phones.png": "30a255992d9e6ba3b9f676e3c26c495d4aa3567cd2f672a4a7dddbf5a16f2ac4"
+  },
+  "socialCards": {
+    "site-01ee8cdf32251b31.png": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+    "nha-cpt-02600b652a1b44e2.png": "0d35ea753991d7a1e10837f9513b3803ca8a304bf59426f37bbc0ebf6241f494"
+  },
+  "finding": "Actual DOM crops inspected across phone/wide and both themes: q9 complete1.50mL equation/table, q10 traceable code IDs and handling tables, q1policy/rationale, q3quotes and q6ABO/Rh reaction table readable. Exact local sample has10 keys/40per-option rationale associations, native disclosures, MathML and no page-width overflow at320/390/1280 and3902xtext. Existing site table theme behavior readable. Full1200x630 site/exam cards inspected. CLI checks pause Flutter bootstrap and do not establish running-app QA.",
+  "inspectedMediaArchiveSha256": "48fd36b25b54d6ce787d5fc54bcad99846b080681c45b2f6e7cea810ed9b5310"
+}

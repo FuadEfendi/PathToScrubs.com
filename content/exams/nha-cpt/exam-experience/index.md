@@ -29,7 +29,7 @@ The [NHA Candidate Handbook](https://www.nhanow.com/docs/default-source/test-pla
 
 NHA's [CPT credential page](https://www.nhanow.com/certification/nha-certifications/certified-phlebotomy-technician-%28cpt%29) describes documented live-collection requirements alongside its education or work-experience pathways. A knowledge bank cannot perform or document those collections for you. Facility permission, competency and supervised training also govern what you may do in practice.
 
-Path to Scrubs is preparing independent single-answer knowledge practice. No claim of official NHA simulation, published CPT inventory, practical sign-off or guaranteed outcome is made during preparation.
+Path to Scrubs offers **300 original single-answer knowledge questions** with worked explanations. Start with the [ten-question public sample](../free-practice-exam/) or [open CPT practice](/app/#/quiz-setup/nha-cpt). These independent resources do not establish practical competency, NHA endorsement or a guaranteed outcome.
 
 Official information checked December 14, 2026. This page reports official conditions and a study implication. It is not a population study of candidate experiences. The bounded community review did not support a reliable difficulty or wording estimate.
 

@@ -20,7 +20,7 @@
   </section>
   {{ with where (where site.Data.exams "category" "clinical-certification") "resources_available" true }}
   <section class="pts-section pts-container pts-clinical-resources" aria-labelledby="clinical-resources-heading">
-    <div class="pts-section-heading"><div><p class="pts-eyebrow">Professional certification</p><h2 id="clinical-resources-heading">Clinical certification study resources</h2></div><p>Explore medical assisting, patient-care technician and phlebotomy study resources. CCMA and CPCT/A practice are available; CPT question practice is in preparation. These credentials are separate from nursing entrance testing.</p></div>
+    <div class="pts-section-heading"><div><p class="pts-eyebrow">Professional certification</p><h2 id="clinical-resources-heading">Clinical certification study resources</h2></div><p>Explore medical assisting, patient-care technician and phlebotomy study resources. CCMA, CPCT/A and CPT each offer 300 original practice questions with worked explanations. These credentials are separate from nursing entrance testing.</p></div>
     {{ range . }}<article class="pts-exam-row">
       <div class="pts-exam-row__identity"><span class="pts-tag">{{ .status }}</span><h3><a href="{{ .url }}">{{ .title }}</a></h3><p>{{ .full_name }}</p></div>
       <div class="pts-exam-row__copy"><p>{{ .description }}</p><p>{{ .focus }}.</p><p><a href="{{ .provider_url }}">NHA certification resources</a></p></div>

@@ -83,11 +83,11 @@
   category: clinical-certification
   resources_available: true
   provider_url: /exams/nha/
-  status: Study resources available
-  practice_available: false
+  status: 300 questions available
+  practice_available: true
   short: Review phlebotomy collection and processing decisions.
-  description: Study NHA CPT phlebotomy knowledge with a five-domain blueprint, study plan, testing-conditions guide and full review. Question practice is in preparation.
+  description: Practise NHA CPT phlebotomy knowledge with 300 original single-answer questions, explanations and resources across five domains.
   subjects: [Safety and Compliance, Patient Preparation, Routine Blood Collections, Special Collections, Processing]
-  focus: A full review article, a 32-page full PDF, six A4 SVG reference sheets and a six-page compact PDF
+  focus: 300 single-answer practice questions, a full review article, a 32-page full PDF, six A4 SVG reference sheets and a six-page compact PDF
   guidance: Confirm NHA eligibility, documented live collections, appointment instructions and supervised clinical-training requirements separately.
   official: https://www.nhanow.com/certification/nha-certifications/certified-phlebotomy-technician-%28cpt%29

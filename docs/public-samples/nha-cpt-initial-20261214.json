@@ -1,0 +1,127 @@
+{
+  "sampleStandard": "2026-11-21",
+  "application": "Scrubs",
+  "examId": "nha-cpt",
+  "format": "questions",
+  "selectionMode": "initial",
+  "seed": "scrubs:nha-cpt:initial:2026-12-14",
+  "pagePath": "content/exams/nha-cpt/free-practice-exam",
+  "sourcePath": "../tokenizer-db/mastery-scrubs/nha/nha-cpt/questions/nha_nha-cpt_questions.json",
+  "sourceSha256": "134b41dbee3c95fd92ca8c4c7a513c6e30c3d7baed88efbd11282b7291caa171",
+  "qaEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/growth-phase1-delivery-20261214/question-acceptance.json",
+  "acceptanceEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/growth-phase1-delivery-20261214/question-acceptance.json",
+  "publicationEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/growth-phase1-delivery-20261214/release/publication-readback.json",
+  "curationEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/growth-phase1-delivery-20261214/release/primary-sample-curation.json",
+  "questions": [
+    {
+      "number": 1,
+      "questionId": "nha_nha-cpt_t1_s2_lo6_APPLY-MCQ-P",
+      "sourceHash": "c01867914eadd93148b9c0c6f3ad756470fc777be595b7d4ae76dc6f94be9b47",
+      "topicId": "t1",
+      "sectionId": "s2",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Safety and Compliance",
+      "interaction": "single-select",
+      "reason": "Respect the stated name/pronouns while applying an explicit verified specimen-label policy."
+    },
+    {
+      "number": 2,
+      "questionId": "nha_nha-cpt_t1_s3_lo1_APPLY-MCQ-P",
+      "sourceHash": "4a401c3f8ae024af3dc3806d1d98714f4d348907ab6c54e38fc01c29890d5fd3",
+      "topicId": "t1",
+      "sectionId": "s3",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Safety and Compliance",
+      "interaction": "single-select",
+      "reason": "Match a temperature excursion interval to actual specimen storage times rather than the current refrigerator reading."
+    },
+    {
+      "number": 3,
+      "questionId": "nha_nha-cpt_t1_s9_lo7_APPLY-MCQ-P",
+      "sourceHash": "282360f11f8da63704286d467fa62da5b9febef8afcddc41ada1604cb131ad82",
+      "topicId": "t1",
+      "sectionId": "s9",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Safety and Compliance",
+      "interaction": "single-select",
+      "reason": "Keep a documented refusal, collection outcome and still-active order distinct."
+    },
+    {
+      "number": 4,
+      "questionId": "nha_nha-cpt_t2_s1_lo1_APPLY-MCQ-P",
+      "sourceHash": "c6fe491952953a4f58f6d4215786bf8f685c0992c21eb2f6c7f01b14cd2084d9",
+      "topicId": "t2",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Patient Preparation",
+      "interaction": "single-select",
+      "reason": "Explain a CBC honestly to an anxious patient without promising a diagnosis."
+    },
+    {
+      "number": 5,
+      "questionId": "nha_nha-cpt_t2_s2_lo8_APPLY-MCQ-P",
+      "sourceHash": "88b2e648162e71718b217686b02dfe45002e5917db9d186ea47d9fde2847c07d",
+      "topicId": "t2",
+      "sectionId": "s2",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Patient Preparation",
+      "interaction": "single-select",
+      "reason": "Check specimen type, testing deadline and remaining volume before an avoidable redraw."
+    },
+    {
+      "number": 6,
+      "questionId": "nha_nha-cpt_t3_s1_lo7_APPLY-MCQ-P",
+      "sourceHash": "8acb95c658b7dbe2f8821215e3b63f85da11daf462c4022f2d880496aa6c79c1",
+      "topicId": "t3",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Routine Blood Collections",
+      "interaction": "single-select",
+      "reason": "Interpret anti-A/anti-B/anti-D results from the actual accepted reaction table."
+    },
+    {
+      "number": 7,
+      "questionId": "nha_nha-cpt_t3_s5_lo8_APPLY-MCQ-P",
+      "sourceHash": "62faa72f9a922e389f38396ac94a56814c6201f101a1698a3cf4945228f41d54",
+      "topicId": "t3",
+      "sectionId": "s5",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Routine Blood Collections",
+      "interaction": "single-select",
+      "reason": "Apply both collector and total skin-puncture limits during an authorized handoff."
+    },
+    {
+      "number": 8,
+      "questionId": "nha_nha-cpt_t3_s8_lo5_APPLY-MCQ-P",
+      "sourceHash": "34190f3c88ed040f1a77ce4ba284a7a09cf55fe8be8c89aa47049e5360627419",
+      "topicId": "t3",
+      "sectionId": "s8",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Routine Blood Collections",
+      "interaction": "single-select",
+      "reason": "Follow separate supplied glucose-meter and HemoCue collection instructions rather than a universal first-drop rule."
+    },
+    {
+      "number": 9,
+      "questionId": "nha_nha-cpt_t4_s2_lo5_APPLY-MCQ-P",
+      "sourceHash": "4f5bf3bca4e85032579cd7bfaceae727ad56cd9c35c0f60e7ca0fd35191cc90e",
+      "topicId": "t4",
+      "sectionId": "s2",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Special Collections",
+      "interaction": "single-select",
+      "reason": "Distinguish required blood fill from usable plasma and calculate the least-blood valid pediatric tube set."
+    },
+    {
+      "number": 10,
+      "questionId": "nha_nha-cpt_t5_s2_lo6_APPLY-MCQ-P",
+      "sourceHash": "cad13a04c7c4b010cda701f2f256762c20c3cd20efad2478d3bd76bd68b63ca5",
+      "topicId": "t5",
+      "sectionId": "s2",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Processing",
+      "interaction": "single-select",
+      "reason": "Reconcile traceable aliquot IDs with volume, refrigeration and light-protection requirements."
+    }
+  ]
+}

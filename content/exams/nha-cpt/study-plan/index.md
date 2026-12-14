@@ -51,3 +51,7 @@ After reviewing a missed concept, answer a fresh question that changes the evide
 Later, rehearse sustained attention against the official **120 administered items in two hours**. That averages one minute per item for planning, not an individual item limit or a claim about this product's current timed modes. Check your appointment's tools and conditions in the [testing-conditions guide](../exam-experience/).
 
 [Return to NHA CPT](../).
+
+## Use the released practice bank
+
+[Open the 300-question NHA CPT bank](/app/#/quiz-setup/nha-cpt) and choose a domain that matches your current error pattern. The [ten-question public sample](../free-practice-exam/) shows how the explanations distinguish close alternatives before you begin an app session.

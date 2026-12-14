@@ -69,3 +69,12 @@ The current NHA CPT offering and product-change notices were rechecked December 
 The overview, blueprint, study plan, testing-conditions guide and complete Quick Review are ready for publication. The article has four reviewed diagrams, a refreshed 32-page full PDF, six fully reviewed A4 SVG reference sheets and a six-page vector compact PDF. Current clinical protocol facts reuse the exact accepted article's dated primary-source review; all six sheets and both print editions have complete local QA. The question bank and public sample remain in preparation, with no CPT practice-start link or available question count. Existing six banks remain unchanged.
 
 Evidence: `../../tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/growth-svg-delivery-20261214/sheet-acceptance.json`, `official-recheck.json` and the resource-release receipt in that same directory. This entry records source readiness; deployment and live readback are separate. Question submission: 0 phases, 0 questions, 0 replacements, 0 additions.
+
+
+## December 14 NHA CPT first question release
+
+The same-visit official check confirms the current CPT offering and its 2024 job-analysis plan for the update released January 7, 2026:100scored plus20pretest items in two hours. No final sitting or later distinct successor was found in the bounded issuer check. The preceding resource-release findings and their exact accepted article/PDF/SVG assets are reused without replaying paid work.
+
+The initial phase now has300fully reviewed, accepted and published original single-answer questions, with78/60/84/36/42 across the five official domains. Exact backend readback covers300IDs, answer order, all12serving index sets,44SVG assets and3new catalog/discovery documents. Six shared pools have150distinct fully accepted members. The primary-selected ten-question sample covers all five domains in a3/2/3/1/1mix, including complete tables and a worked volume calculation. It is a compact overview, not a full-length test or practical competency assessment. The32-page full review and six-page compact PDF remain exact and unchanged.
+
+Evidence: `../../tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/growth-phase1-delivery-20261214/official-recheck.json`, `question-acceptance.json`, `release/publication-readback.json` and `release/primary-sample-curation.json`. This source entry precedes separate website deployment and running released-app verification. New question submission this visit:0phases,0questions,0additions,0replacements; delivered1phase/300additions/0replacements.

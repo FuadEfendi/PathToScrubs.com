@@ -1,0 +1,194 @@
+{
+  "examId": "nha-cpt",
+  "workflow": "Growth",
+  "sourceRows": [
+    {
+      "source": "content/exams/nha-cpt/_index.md",
+      "sha256": "c06db0e8a9afe111f6a84032fd23aefcc202ed1feed1a62bf56ebec5815cc350",
+      "title": "NHA Certified Phlebotomy Technician (CPT)",
+      "draft": false
+    },
+    {
+      "source": "content/exams/nha-cpt/exam-blueprint/index.md",
+      "sha256": "976a5270c2eb8933f4d34bf4e0fbe75105f4fcd58a71701f51668f0928ca42bd",
+      "title": "NHA CPT Exam Blueprint",
+      "draft": false
+    },
+    {
+      "source": "content/exams/nha-cpt/study-plan/index.md",
+      "sha256": "5bd5dbe0a453aefe26fca50c38fd8ad4dcb6ec055f64570cf5b9eccf5295ef37",
+      "title": "NHA CPT Study Plan",
+      "draft": false
+    },
+    {
+      "source": "content/exams/nha-cpt/exam-experience/index.md",
+      "sha256": "535636a002f1592fdf947eaf99411d60b202c126027a1c9a866cd79b9274752e",
+      "title": "NHA CPT Testing Conditions and Preparation",
+      "draft": false
+    },
+    {
+      "source": "content/exams/nha-cpt/free-practice-exam/index.md",
+      "sha256": "d0d1a88ee4de847e430eedb07cd57355dc105c3cf960bb14a794409965fd108a",
+      "title": "NHA CPT Sample Questions",
+      "draft": false
+    },
+    {
+      "source": "content/exams/nha-cpt/cheat-sheet/index.md",
+      "sha256": "1b0f80df149d0aaa1b0ea8ca125c2587c3ed8a361dde92a51518ba5708f9aee4",
+      "title": "NHA CPT Quick Review and Quick Reference",
+      "draft": false
+    },
+    {
+      "source": "content/exams/nha-cpt/updates/index.md",
+      "sha256": "a82953d4d6c60c71c654928590c6d0719f3119287c6b4ef7b878577fe00facfb",
+      "title": "NHA CPT Updates & Feedback",
+      "draft": false
+    }
+  ],
+  "resourceReview": {
+    "examId": "nha-cpt",
+    "workflow": "Growth",
+    "visit": "2c8d5967-ca5d-4055-818d-713f50d81aca",
+    "phase": 1,
+    "route": "/exams/nha-cpt/",
+    "stage": "release",
+    "roles": {
+      "hub": {
+        "disposition": "reviewed",
+        "source": "content/exams/nha-cpt/_index.md",
+        "sha256": "c06db0e8a9afe111f6a84032fd23aefcc202ed1feed1a62bf56ebec5815cc350",
+        "finding": "Published backend300 accepted questions, exact78/60/84/36/42domain counts and direct nha-cpt app entry; all six child resources discoverable. Official facts preserved.",
+        "draft": false
+      },
+      "exam-blueprint": {
+        "disposition": "reviewed",
+        "source": "content/exams/nha-cpt/exam-blueprint/index.md",
+        "sha256": "976a5270c2eb8933f4d34bf4e0fbe75105f4fcd58a71701f51668f0928ca42bd",
+        "finding": "Official100scored plus20pretest,120minutes and five-domain plan preserved; truthful current300practice count.",
+        "draft": false
+      },
+      "study-plan": {
+        "disposition": "reviewed",
+        "source": "content/exams/nha-cpt/study-plan/index.md",
+        "sha256": "5bd5dbe0a453aefe26fca50c38fd8ad4dcb6ec055f64570cf5b9eccf5295ef37",
+        "finding": "Existing six-step specimen walkthrough and worked70-minute exception preserved; added actual300question practice path.",
+        "draft": false
+      },
+      "exam-experience": {
+        "disposition": "reviewed",
+        "source": "content/exams/nha-cpt/exam-experience/index.md",
+        "sha256": "535636a002f1592fdf947eaf99411d60b202c126027a1c9a866cd79b9274752e",
+        "finding": "Official testing and practical-eligibility distinctions preserved; current300practice availability and learner app link.",
+        "draft": false
+      },
+      "free-practice-exam": {
+        "disposition": "reviewed",
+        "source": "content/exams/nha-cpt/free-practice-exam/index.md",
+        "sha256": "d0d1a88ee4de847e430eedb07cd57355dc105c3cf960bb14a794409965fd108a",
+        "finding": "Ten primary-selected accepted/published questions, topic mix3/2/3/1/1; all keys, general and40per-option rationales retained. Website-only answer-object shuffle; canonical order unchanged. Math and tables locally rendered/reviewed. Draft released.",
+        "draft": false
+      },
+      "cheat-sheet": {
+        "disposition": "reviewed",
+        "source": "content/exams/nha-cpt/cheat-sheet/index.md",
+        "sha256": "1b0f80df149d0aaa1b0ea8ca125c2587c3ed8a361dde92a51518ba5708f9aee4",
+        "finding": "Exact accepted article/full32pagePDF/sixSVGs/6pagecompactPDF unchanged; prior full visual QA reused. Local actual GETs compare both PDF bytes; all links accessible.",
+        "fullPdf": {
+          "file": "nha-cpt-cheat-sheet-full.pdf",
+          "sha256": "b0da2dac37f82de03307c61d1f661c8c72bd5c2f8e090fa2a52528cf4d3d0625",
+          "pages": 32,
+          "bytes": 879926
+        },
+        "compactPdf": "nha-cpt-cheat-sheet.pdf",
+        "sheetExport": "mastery-scrubs/nha/nha-cpt/qa/growth-svg-delivery-20261214/sheet-export.json",
+        "sheetReview": "mastery-scrubs/nha/nha-cpt/qa/growth-svg-delivery-20261214/sheet-acceptance.json",
+        "draft": false
+      },
+      "official-resources": {
+        "disposition": "included",
+        "inRole": "hub",
+        "anchor": "official-resources",
+        "finding": "Four direct issuer sources have distinct purposes on the hub; a separate URL would duplicate that useful list."
+      },
+      "scenario-guide": {
+        "disposition": "not_applicable",
+        "finding": "The study plan teaches a repeatable collection walkthrough and a worked timing correction; later bank-derived sample explanations teach their actual scenarios. No separate scenario URL is needed now."
+      },
+      "updates": {
+        "disposition": "reviewed",
+        "source": "content/exams/nha-cpt/updates/index.md",
+        "finding": "Dated first release300additions,0replacements/removals; exact app handoff and ordinary feedback route; stable release-2026-12-14 anchor.",
+        "sha256": "a82953d4d6c60c71c654928590c6d0719f3119287c6b4ef7b878577fe00facfb",
+        "draft": false
+      }
+    }
+  },
+  "optionalResources": {
+    "version-change": "No distinct later CPT version or transition page needed beyond the blueprint and testing guide.",
+    "handbook": "No handbook offering admitted or generated; official handbook is linked."
+  },
+  "discoveryReview": {
+    "routes": [
+      "/",
+      "/exams/",
+      "/exams/nha/"
+    ],
+    "finding": "CPT300questions live-ready in directory, NHA family, homepage clinical section and exact hub; data practice_available/resources_available true. Existing six banks/counts and all titles preserved.",
+    "sourceHashes": {
+      "data/exams.yaml": "d19a327e4d7ad0e4b9503566d62bb9be3f311d6b70d07927ca06177dfb53a94c",
+      "content/exams/_index.md": "1cbc95118ec4c5d1e3f0c8765d355b030879a6589cd37a66b6a1a8785df6593e",
+      "content/exams/nha/_index.md": "ee0370cf434e94433ec2a0584bd2ac28553bb77a71c372017a1f2d0c687d4236",
+      "layouts/home.html": "d8f9bb5212746eaf9fea44aa2618fb299e2de6c232509dbbebfb93c5a4936774",
+      "layouts/_default/exams.html": "3bfdca5f16e9838c971154ec0d0bbf2c0635c44a193638aff9748384e840fe02"
+    }
+  },
+  "status": "PASS_RELEASE_SOURCE_LOCAL",
+  "checkedAtUtc": "2026-12-14T20:17:53.437798+00:00",
+  "articleAcceptance": "mastery-scrubs/nha/nha-cpt/qa/growth-svg-delivery-20261214/sheet-acceptance.json",
+  "sharedJavascriptChanged": false,
+  "appBuild": false,
+  "deployed": false,
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  },
+  "pending_release": "Commit/push source, content-only deployment reusing reviewed31, live website/running-app/count/social/LinkedIn verification; glossary missing-only after accepted source.",
+  "practiceDirectory": {
+    "status": "inapplicable",
+    "finding": "All nine Mastery practice-directory sites are outside Scrubs. This release updates paired PathToScrubs.com discovery and accepted PDF links."
+  },
+  "notification": {
+    "linkedin": "Pending verified paired live gate.",
+    "newsletter": "Not applicable to Growth."
+  },
+  "scopeReconciliation": {
+    "selectedExamId": "nha-cpt",
+    "phase": 1,
+    "newModelRequests": 0,
+    "nextBankStarted": false
+  },
+  "appPreservation": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-14-nha-cpt-first-release/staged-app-preservation.json",
+  "validation": {
+    "repositoryTestsPassed": 8,
+    "generalBrowserChecks": 16,
+    "selectedLocalChecks": 17,
+    "socialCards": 8,
+    "socialPages": 62,
+    "appFilesMatchedReviewedSnapshot": 96,
+    "evidence": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-14-nha-cpt-first-release/local",
+    "sourceBuildAppVersion": "37",
+    "isolatedReleaseAppVersion": "31",
+    "initialHarnessFailure": "selected-local clip outside image fixed only in QA helper; successful selected-local-v2 retained."
+  },
+  "evidenceReuse": "mastery-scrubs/nha/nha-cpt/qa/growth-svg-delivery-20261214/release/source-review.json",
+  "websiteChangedThisVisit": true,
+  "questionDelivery": {
+    "phases": 1,
+    "questions": 300,
+    "additions": 300,
+    "replacements": 0,
+    "deletions": 0
+  }
+}
