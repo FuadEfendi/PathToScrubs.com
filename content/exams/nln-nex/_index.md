@@ -42,6 +42,6 @@ The NEX bank has **300 original four-option, single-answer questions** with work
 
 These are academic practice questions, not an official NEX administration or a prediction of your admissions score. A short set does not reproduce a complete official subject test.
 
-Use the [Cheat Sheet](cheat-sheet/) for worked examples, the full 39-page PDF and six printable reference sheets. The [study plan](study-plan/) turns errors into a next exercise. ATI TEAS 7 and HESI A2 have their own reviewed banks. One web purchase covers every published exam bank, including new exams added during your active access. [See the 90-day access terms](/terms/).
+Use the [Cheat Sheet](cheat-sheet/) for worked examples, the full 39-page PDF and six printable reference sheets. The [study plan](study-plan/) turns errors into a next exercise. ATI TEAS 7 and HESI A2 have their own reviewed banks. One web purchase covers every published exam bank, including new exams added during your active access. [See the 365-day access terms](/terms/).
 
 Use the [school requirements checklist](/getting-started/) to collect the details you need before registering.

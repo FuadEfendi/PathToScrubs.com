@@ -2,9 +2,10 @@
 title: Terms of Service
 description: Terms for using Path to Scrubs, including personal study access, fixed-length web passes, billing, refunds and support.
 date: 2026-12-06
+lastmod: 2026-12-14
 ---
 
-Effective December 6, 2026.
+Effective December 14, 2026.
 
 Path to Scrubs is operated by [Tokenizer Inc.](https://tokenizer.ca/), Ontario, Canada. These terms cover our website and practice apps. By using the service, you agree to these terms. If you do not agree, please do not use it. Contact [support@pathtoscrubs.com](mailto:support@pathtoscrubs.com) with questions.
 
@@ -24,7 +25,7 @@ Access is for your own study. Do not share account access, resell it or allow ot
 
 ## Fixed-length web passes
 
-Our web offer is **US$24.99 once for 90 days of access**. One purchase includes every exam bank currently published in the Library and every new exam bank published while your access is active. There is no separate purchase for each exam. The checkout displays the product, price, currency and applicable charges before payment.
+Our web offer is **US$24.99 once for 365 days of access**. One purchase includes every exam bank currently published in the Library and every new exam bank published while your access is active. There is no separate purchase for each exam. The checkout displays the product, price, currency and applicable charges before payment.
 
 A web pass is a **one-time purchase**. It does not automatically renew or charge again when it expires. Access begins after the payment is successfully processed. The app shows the access end date. Purchasing a pass does not create lifetime access or a claim to content released after that access expires.
 
