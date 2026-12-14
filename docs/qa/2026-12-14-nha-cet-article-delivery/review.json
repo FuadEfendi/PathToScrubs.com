@@ -1,0 +1,54 @@
+{
+  "atUtc": "2026-12-14T23:18:49.994826+00:00",
+  "examId": "nha-cet",
+  "articleAcceptance": "mastery-scrubs/nha/nha-cet/qa/growth-article-delivery-20261214/article-acceptance.json",
+  "articleSha256": "18d58ce91d1f84bddf81d474840b90cd0314582c984279ab27b845821d3e0bf2",
+  "pdf": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/content/exams/nha-cet/cheat-sheet/nha-cet-cheat-sheet-full.pdf",
+    "sha256": "39eaf5589261b86782955da8b17cbdd7e5ec9196c6436f1548206cc9ab51f380",
+    "pages": 31,
+    "bytes": 858525,
+    "status": "PASS",
+    "checks": "pdf-final/pdf-checks.json",
+    "visualReview": "All33first-passpagesinspected;numberwidthrepair finalpages13\u201331 inspected,1\u201312 exactbodylayout reuse proven in first12-layout-reuse.json. All30A4fitpages inspected. Fourfigures,mathematics,completeworkednotes,all20practiceanswersandfinalsourcespresent.",
+    "outline": 42,
+    "articleBodySha256": "2881b505e9604116b5592b9763acde30d6f6d915e227f46d7f6b8f693e7e984c",
+    "download": "200; exact858525bytes/hash confirmed from builtpage."
+  },
+  "selectedHubReview": {
+    "hubDescription": "Existing revieweddescription retained; currentandannouncedplansdistinct.",
+    "leaves": {
+      "exam-blueprint": "Reuse currentversioncomparison;unchanged",
+      "study-plan": "Reuse stagedworked-rateQA;unchanged",
+      "exam-experience": "Reuse sourcedcontextanddifficultyboundaries;unchanged",
+      "free-practice-exam": "Unreleasedplaceholderpreserved;zeroquestionsinvented",
+      "cheat-sheet": "Completeacceptedarticle/fourfigures/fullPDF;compactPDFpending"
+    }
+  },
+  "builds": {
+    "production": "PASS: draftCETexcluded",
+    "draft": "PASS: actualCETconsumerwithprivatecardoverlay",
+    "appBundleCopied": false
+  },
+  "browser": {
+    "status": "PASS",
+    "cases": 24,
+    "evidence": "browser-accepted/browser-results.json",
+    "notes": "Three native blocks: mouse/keyboard,fragmentopen, browserprint opensall andrestoresclosedstate. Fullprintedexamples confirmed separately. Rate table preservescontextthrough existing horizontal scroll at320/390; no pageoverflow.",
+    "sharedCodeChanged": false,
+    "appChanges": false,
+    "cleanup": "All isolatedcontexts/browser/server closed andverified byrunner."
+  },
+  "publication": "Sourceonly;all6CETpagesremaindrafts.SVGsubmissionstopretained;nodeployment.",
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  },
+  "tests": {
+    "command": "npm test",
+    "passed": 15,
+    "failed": 0
+  }
+}
