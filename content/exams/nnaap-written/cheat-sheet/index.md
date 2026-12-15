@@ -1,20 +1,35 @@
 ---
 title: NNAAP Written Knowledge Cheat Sheet and Printable Review
 linkTitle: Cheat Sheet
-description: Review NNAAP's nine written-knowledge domains with care-decision tables, worked measurements, four diagrams and 18 study checks. Includes a full printable review PDF.
+description: Download six printable NNAAP written-knowledge reference sheets and the full review PDF. Study nine domains with care-decision tables, worked measurements, four diagrams and 18 checks with explanations.
 exam_id: nnaap-written
+app_family: scrubs
+resource_category: clinical-certification
 weight: 50
 date: 2026-12-15
-draft: true
+draft: false
 math: true
 lastmod: 2026-12-15
 ---
 
-[Download the full Cheat Sheet PDF](nnaap-written-cheat-sheet-full.pdf) (35 pages, 1.00 MB)
+[Download the compact Printable reference sheets PDF](nnaap-written-cheat-sheet.pdf) (6 A4 pages, 1.42 MB) · [Download the full Cheat Sheet PDF](nnaap-written-cheat-sheet-full.pdf) (35 pages, 1.02 MB)
 
 Use this cheat sheet to review all nine NNAAP written-exam domains, practice choosing the safest nurse-aide response, and look up high-yield facts before test day.
 
 **Edition:** Common 2024 English written-knowledge outline from Credentia Nurse Aide LLC. The reviewed handbooks identify an April 2024 rollout in Pennsylvania and an October 2024 rollout in Alabama and Washington. This is a study guide for the written exam, not a clinical skills checklist or a substitute for resident-specific instructions, facility policy, or state scope-of-practice rules.
+
+## Printable reference sheets
+
+Use the full article for explanations and worked examples; use these six A4 sheets to recall the same decisions during a short review. The compact PDF contains these sheets in order. Open an individual SVG below for a scalable, full-size print view. Choose the matching portrait or landscape paper orientation and check your printer preview.
+
+1. [Exam map and first-action decisions](figures/sheet-nnaap-exam-map.svg) — nine domains, scored-item counts, state checks and response priorities (portrait).
+2. [Daily care](figures/sheet-nnaap-daily-care.svg) — hygiene, dressing, eating, elimination and comfort within the care plan (portrait).
+3. [Infection prevention and emergencies](figures/sheet-nnaap-infection-emergencies.svg) — precautions, reporting, emergency cues and adult choking (landscape).
+4. [Mobility, positioning and independence](figures/sheet-nnaap-mobility-independence.svg) — planned assistance, safe transfers, pressure prevention and range of motion (portrait).
+5. [Measurements, calculations and reporting](figures/sheet-nnaap-measurements-reporting.svg) — contextual vital signs, fluid calculations and factual communication (landscape).
+6. [Rights, psychosocial care and the team](figures/sheet-nnaap-rights-psychosocial-team.svg) — choice, communication, safeguarding and professional roles (landscape).
+
+These are independent written-knowledge study aids. Follow resident-specific instructions and your jurisdiction's requirements for clinical work and skills testing.
 
 ## Quick Review
 

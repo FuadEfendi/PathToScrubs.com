@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" class="nn-map" role="img" aria-labelledby="nn-map-title nn-map-desc">
+  <title id="nn-map-title">NNAAP written exam map and first-action decisions</title>
+  <desc id="nn-map-desc">A map of the common 2024 written outline, with official weights and scored items, a timing example, and a fork that distinguishes emergency action from routine care decisions.</desc>
+  <style>
+    .nn-map .k{font-size:12.5px;font-weight:700;letter-spacing:1px;fill:#16555b}
+    .nn-map .b{font-weight:700}
+    .nn-map .muted{fill:#3d5059}
+  </style>
+  <rect width="794" height="1123" fill="#fff"/>
+  <g font-family="Arial, 'Liberation Sans', sans-serif" font-size="14" fill="#192e38">
+    <path d="M36 36H88" stroke="#16555b" stroke-width="5"/>
+    <text x="36" y="59" class="k">NNAAP / WRITTEN KNOWLEDGE</text>
+    <text x="758" y="59" class="k" text-anchor="end">01 / EXAM MAP</text>
+    <text x="36" y="104" font-size="37" class="b">Exam map &amp; first-action choices</text>
+    <text x="36" y="130" font-size="15" class="muted">Common 2024 English outline · Credentia Nurse Aide LLC</text>
+
+    <rect x="36" y="146" width="722" height="85" rx="6" fill="#eef5f4" stroke="#b6cbca"/>
+    <path d="M275 157V220M514 157V220" stroke="#b6cbca"/>
+    <g font-size="28" font-weight="700" fill="#16555b">
+      <text x="51" y="179">70</text>
+      <text x="290" y="179">120 min</text>
+      <text x="529" y="179">34 of 60</text>
+    </g>
+    <g font-size="13.5">
+      <text x="51" y="201" class="b">Single-answer multiple choice</text>
+      <text x="51" y="219">60 scored + 10 unmarked pretest</text>
+      <text x="290" y="201" class="b">Pennsylvania written time limit</text>
+      <text x="290" y="219">Check your own state handbook.</text>
+      <text x="529" y="201" class="b">Basic Nursing Skills + ADL</text>
+      <text x="529" y="219">Start your review with these two.</text>
+    </g>
+    <text x="36" y="253"><tspan class="b">120-min pacing drill:</tspan> 35 answers by 50 min → 70 by 100 min → 20 min to review, if allowed.</text>
+
+    <text x="36" y="284" font-size="21" class="b">Nine domains · 60 scored items</text>
+    <rect x="36" y="294" width="722" height="25" fill="#233e47"/>
+    <rect x="36" y="319" width="176" height="66" fill="#e7f1ef"/>
+    <rect x="36" y="385" width="176" height="44" fill="#f4efe3"/>
+    <rect x="36" y="429" width="176" height="88" fill="#eaf0f6"/>
+    <path d="M212 341H758V363H212ZM212 407H758V429H212ZM212 451H758V473H212ZM212 495H758V517H212Z" fill="#f4f7f8"/>
+    <path d="M36 319V517H758V319M212 319V517M609 319V517M684 319V517M36 385H758M36 429H758" fill="none" stroke="#a8b9bd"/>
+    <path d="M212 341H758M212 363H758M212 407H758M212 451H758M212 473H758M212 495H758" stroke="#d8e1e3"/>
+    <g font-size="12.5" font-weight="700" fill="#fff">
+      <text x="47" y="311">GROUP / SCORED TOTAL</text>
+      <text x="225" y="311">OFFICIAL DOMAIN</text>
+      <text x="647" y="311" text-anchor="middle">WEIGHT</text>
+      <text x="721" y="311" text-anchor="middle">ITEMS</text>
+    </g>
+    <g font-size="13.5">
+      <text x="47" y="346" class="b">Physical Care Skills</text>
+      <text x="47" y="365">38 / 60</text>
+      <text x="47" y="402" class="b">Psychosocial Care Skills</text>
+      <text x="47" y="420">6 / 60</text>
+      <text x="47" y="469" class="b">Role of the Nurse Aide</text>
+      <text x="47" y="489">16 / 60</text>
+    </g>
+    <text x="225" y="335"><tspan x="225">Basic Nursing Skills</tspan><tspan x="225" dy="22">Activities of Daily Living</tspan><tspan x="225" dy="22">Self-Care and Independence</tspan><tspan x="225" dy="22">Emotional and Mental Health Needs</tspan><tspan x="225" dy="22">Spiritual and Cultural Needs</tspan><tspan x="225" dy="22">Communication</tspan><tspan x="225" dy="22" class="b">Client Rights</tspan><tspan x="225" dy="22">Legal and Ethical Behavior</tspan><tspan x="225" dy="22">Member of the Health Care Team</tspan></text>
+    <g text-anchor="middle" font-weight="700">
+      <text x="647" y="335"><tspan x="647">35%</tspan><tspan x="647" dy="22">22%</tspan><tspan x="647" dy="22">7%</tspan><tspan x="647" dy="22">8%</tspan><tspan x="647" dy="22">2%</tspan><tspan x="647" dy="22">7%</tspan><tspan x="647" dy="22">8%</tspan><tspan x="647" dy="22">5%</tspan><tspan x="647" dy="22">6%</tspan></text>
+      <text x="721" y="335"><tspan x="721">21</tspan><tspan x="721" dy="22">13</tspan><tspan x="721" dy="22">4</tspan><tspan x="721" dy="22">5</tspan><tspan x="721" dy="22">1</tspan><tspan x="721" dy="22">4</tspan><tspan x="721" dy="22">5</tspan><tspan x="721" dy="22">3</tspan><tspan x="721" dy="22">4</tspan></text>
+    </g>
+    <text x="36" y="539" font-size="13.5" class="muted"><tspan x="36">Use the published weights and counts; don’t round one to get the other.</tspan><tspan x="36" dy="17">Client Rights is 8%, 5 items in the complete PA table; reviewed AL and WA tables repeat Communication there.</tspan></text>
+
+    <text x="36" y="590" font-size="22" class="b">Pick the action that comes first</text>
+    <text x="36" y="611" class="muted">Read the exact question: what you do, what you report and what you record can be different answers.</text>
+    <rect x="237" y="623" width="320" height="32" rx="16" fill="#233e47"/>
+    <text x="397" y="644" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Is there an immediate threat?</text>
+    <path d="M397 655V663H211V674M397 663H583V674" fill="none" stroke="#526971" stroke-width="1.7"/>
+    <path d="M207 669L211 675L215 669ZM579 669L583 675L587 669Z" fill="#526971"/>
+    <rect x="36" y="675" width="351" height="83" rx="5" fill="#faf0ec" stroke="#b56f63"/>
+    <rect x="407" y="675" width="351" height="83" rx="5" fill="#edf5f2" stroke="#83a69d"/>
+    <text x="51" y="698" font-size="14.5" font-weight="700" fill="#842f29">YES · PROTECT + SUMMON HELP</text>
+    <text x="51" y="720"><tspan x="51">Stay if safe; call from the bedside if possible.</tspan><tspan x="51" dy="18">Take the trained and authorized action now.</tspan></text>
+    <text x="422" y="698" font-size="14.5" font-weight="700" fill="#16555b">NO · CHECK THE PLAN AND CONDITION</text>
+    <text x="422" y="720"><tspan x="422">Identify, clean hands, explain and give privacy</tspan><tspan x="422" dy="18">as needed. Pause if unsafe, unclear or refused.</tspan></text>
+    <path d="M211 758V765H583V758M397 765V774" fill="none" stroke="#526971" stroke-width="1.5"/>
+    <rect x="36" y="774" width="722" height="32" rx="4" fill="#e7eef1"/>
+    <text x="397" y="795" text-anchor="middle"><tspan class="b">Then:</tspan> report promptly as indicated → record facts and care after the immediate response.</text>
+
+    <text x="36" y="833" font-size="19" class="b">Question cue → what to choose</text>
+    <path d="M36 843H758M36 865H758M36 887H758M36 909H758M36 931H758M36 953H758M36 975H758M36 997H758" stroke="#c6d2d5"/>
+    <g font-size="13.5">
+      <text x="45" y="859" class="b"><tspan x="45">New, sudden or different</tspan><tspan x="45" dy="22">Plan conflicts with condition</tspan><tspan x="45" dy="22">Resident refuses</tspan><tspan x="45" dy="22">Can do part of the task</tspan><tspan x="45" dy="22">Unfamiliar task / missing help</tspan><tspan x="45" dy="22">Visitor wants an exception</tspan><tspan x="45" dy="22">Two answers sound right</tspan></text>
+      <text x="252" y="859"><tspan x="252">Make safe. Compare with baseline, report promptly and escalate severe signs.</tspan><tspan x="252" dy="22">Stop and seek reassessment. Yesterday’s safe task may not be safe now.</tspan><tspan x="252" dy="22">Pause, ask why, offer allowed choices; report and document as required.</tspan><tspan x="252" dy="22">Set up, cue or supervise; give only the help needed for safety.</tspan><tspan x="252" dy="22">Verify scope, training and assignment. Wait for required help or equipment.</tspan><tspan x="252" dy="22">Protect choice and privacy; check with the nurse, not the visitor.</tspan><tspan x="252" dy="22">Choose the one that protects now, respects rights and stays in scope.</tspan></text>
+    </g>
+    <text x="36" y="1021" font-size="13" class="muted">
+      <tspan x="36"><tspan class="b">2024 rollout:</tspan> April in PA; October in AL and WA. Give every item your best answer.</tspan>
+      <tspan x="36" dy="16">Oral/audio is an alternative. The observed skills evaluation is separate from written knowledge.</tspan>
+      <tspan x="36" dy="16">Check your state’s Credentia Candidate Handbook for timing, registration and navigation rules.</tspan>
+      <tspan x="36" dy="16">WA: Credentia tests knowledge; confirm skills arrangements with the nursing board and your program.</tspan>
+      <tspan x="36" dy="16">Written review only. In care, follow resident-specific instructions, facility policy and state scope.</tspan>
+    </text>
+  </g>
+  <text x="36" y="1106" font-family="Arial, sans-serif" font-size="11.5" fill="#40545d">Path to Scrubs · pathtoscrubs.com · Independent written-knowledge review.</text>
+</svg>

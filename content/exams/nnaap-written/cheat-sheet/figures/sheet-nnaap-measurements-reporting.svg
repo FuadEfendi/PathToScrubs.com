@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" class="nn-data" role="img" aria-labelledby="nn-data-title nn-data-desc">
+  <title id="nn-data-title">NNAAP measurements, intake math, and reporting</title>
+  <desc id="nn-data-desc">Look up how to collect and report common measurements, what to clarify for technical tasks, how to count actual intake and net fluid balance, and how to report an unsafe transfer without guessing the cause.</desc>
+  <style>
+    .nn-data .k{font-size:12.5px;font-weight:700;letter-spacing:1px;fill:#2f5170}
+    .nn-data .b{font-weight:700}
+    .nn-data .muted{fill:#40545d}
+  </style>
+  <rect width="1123" height="794" fill="#fff"/>
+  <g font-family="Arial, 'Liberation Sans', sans-serif" font-size="13.6" fill="#192e38">
+    <path d="M36 36H1087" stroke="#2f5170" stroke-width="3"/>
+    <text x="36" y="57" class="k">NNAAP WRITTEN / BASIC NURSING SKILLS</text>
+    <text x="1087" y="57" class="k" text-anchor="end">05 / DATA, PROCEDURES &amp; REPORTING</text>
+    <text x="36" y="99" font-size="38" class="b">Measurements, intake math &amp; reporting</text>
+    <path d="M562 119V719" stroke="#c3cfd5"/>
+
+    <text x="36" y="134" font-size="21" class="b">Adult resting vital signs &amp; observations</text>
+    <rect x="36" y="147" width="515" height="23" fill="#2f5170"/>
+    <text x="46" y="163" font-size="12.5" font-weight="700" fill="#fff">MEASURE</text>
+    <text x="150" y="163" font-size="12.5" font-weight="700" fill="#fff">STUDY REFERENCES, NOT UNIVERSAL REPORT LIMITS</text>
+    <path d="M36 210H551V247H36ZM36 284H551V321H36ZM36 372H551V409H36Z" fill="#eff4f8"/>
+    <path d="M36 170V446H551V170M140 170V446M36 210H551M36 247H551M36 284H551M36 321H551M36 372H551M36 409H551" fill="none" stroke="#bfccd4"/>
+    <g font-weight="700">
+      <text x="46" y="193">Temperature</text>
+      <text x="46" y="233">Pulse</text>
+      <text x="46" y="270">Respirations</text>
+      <text x="46" y="307">Blood pressure</text>
+      <text x="46" y="350">Pulse ox (SpO₂)</text>
+      <text x="46" y="395">Pain</text>
+      <text x="46" y="432">Weight</text>
+    </g>
+    <text x="150" y="186"><tspan x="150">98.6°F = 37°C; 100.4°F = 38°C is a common fever cue.</tspan><tspan x="150" dy="16">Use assigned route; report value, unit, route, time and symptoms.</tspan></text>
+    <text x="150" y="225"><tspan x="150">60–100 beats/min. Use assigned site; don’t use your thumb.</tspan><tspan x="150" dy="16">Full minute if irregular or required; report rhythm change.</tspan></text>
+    <text x="150" y="262"><tspan x="150">12–20 breaths/min. One rise and fall = one breath.</tspan><tspan x="150" dy="16">Count unobtrusively; report rate, effort and pattern.</tspan></text>
+    <text x="150" y="299"><tspan x="150">Normal adult category: &lt;120 systolic AND &lt;80 diastolic (mm Hg).</tspan><tspan x="150" dy="16">Correct cuff; approved arm at heart level; report both.</tspan></text>
+    <text x="150" y="335"><tspan x="150">Often 95–100% in healthy adults at sea level.</tspan><tspan x="150" dy="16">Motion, circulation, skin temp or pigmentation affect readings.</tspan><tspan x="150" dy="16">Report value and symptoms; normal display ≠ safe breathing.</tspan></text>
+    <text x="150" y="387"><tspan x="150">0–10 if assigned: 0 no pain, 10 worst pain on that scale.</tspan><tspan x="150" dy="16">Quote resident; include time, location and observed behavior.</tspan></text>
+    <text x="150" y="424"><tspan x="150">Similar time, clothing, scale and conditions for trends.</tspan><tspan x="150" dy="16">Use safe supports; record measured value and correct unit.</tspan></text>
+
+    <text x="36" y="477" font-size="21" class="b">Technical tasks · observe and report</text>
+    <path d="M36 489H551M36 525H551M36 561H551M36 597H551M36 633H551M36 683H551M36 719H551M140 489V719" stroke="#bfccd4"/>
+    <g font-size="13.5">
+      <text x="46" y="511" class="b">Wounds</text>
+      <text x="150" y="504"><tspan x="150">Protect during ADLs; report drainage, bleeding or pain.</tspan><tspan x="150" dy="16">Don’t remove a dressing to inspect, stage or treat a wound.</tspan></text>
+      <text x="46" y="547" class="b">O₂ / IV / tubes</text>
+      <text x="150" y="540"><tspan x="150">Protect lines; report alarms, leaks, swelling or displacement.</tspan><tspan x="150" dy="16">No independent flushing, restarting or flow/pump changes.</tspan></text>
+      <text x="46" y="583" class="b">Packs / aids</text>
+      <text x="150" y="576"><tspan x="150">Use prescribed packs, braces or compression only as assigned.</tspan><tspan x="150" dy="16">Report numbness, color change, pain or poor fit.</tspan></text>
+      <text x="46" y="619" class="b">Glucose</text>
+      <text x="150" y="612"><tspan x="150">Measure only if trained, assigned and authorized. Report</tspan><tspan x="150" dy="16">the value; don’t treat the number as a medication or diet order.</tspan></text>
+      <text x="46" y="656" class="b">Specimens</text>
+      <text x="150" y="647"><tspan x="150">Verify ID; label at collection, note time and deliver as directed.</tspan><tspan x="150" dy="15">Clean-catch: cleanse, collect midstream. Stool: keep urine out.</tspan><tspan x="150" dy="15">Sputum isn’t saliva. Don’t take a culture from a catheter bag.</tspan></text>
+      <text x="46" y="705" class="b">Transitions</text>
+      <text x="150" y="698"><tspan x="150">Orient to room and call system. Handle belongings with</tspan><tspan x="150" dy="16">consent; give the approved handoff within your role.</tspan></text>
+    </g>
+
+    <text x="575" y="134" font-size="21" class="b">Calculations &amp; actual intake</text>
+    <rect x="575" y="147" width="512" height="186" rx="4" fill="#f4f7f9" stroke="#bfccd4"/>
+    <path d="M702 148V332M575 171H1087M575 194H1087M575 217H1087M575 240H1087M575 263H1087M575 286H1087M575 309H1087" stroke="#d3dde2"/>
+    <g font-size="13.5">
+      <text x="585" y="164" class="b"><tspan x="585">Rate / min</tspan><tspan x="585" dy="23">US fl oz → mL</tspan><tspan x="585" dy="23">Liters → mL</tspan><tspan x="585" dy="23">Ice chips</tspan><tspan x="585" dy="23">Consumed (%)</tspan><tspan x="585" dy="23">Net I/O</tspan><tspan x="585" dy="23">lb ↔ kg</tspan><tspan x="585" dy="23">°F ↔ °C</tspan></text>
+      <text x="714" y="164"><tspan x="714">Count × 60 ÷ seconds. 36 beats in 30 s → 72/min.</tspan><tspan x="714" dy="23">1 fl oz ≈ 30 mL; 8 fl oz (1 cup) ≈ 240 mL.</tspan><tspan x="714" dy="23">1 L = 1,000 mL; 0.75 L = 750 mL.</tspan><tspan x="714" dy="23">If instructed: half the consumed unmelted volume.</tspan><tspan x="714" dy="23">Consumed ÷ offered × 100%. A meal % isn’t mL.</tspan><tspan x="714" dy="23">Intake − output for the same interval.</tspan><tspan x="714" dy="23">kg ≈ lb ÷ 2.2; lb ≈ kg × 2.2. 154 lb ≈ 70 kg.</tspan><tspan x="714" dy="23">°F = (°C × 9/5) + 32; °C = (°F − 32) × 5/9.</tspan></text>
+    </g>
+    <text x="575" y="351" font-size="13.4" class="muted">Use the question’s conversions. Use shorter timed counts only if allowed.</text>
+    <text x="575" y="368" font-size="13.4" class="muted">Read a graduated container at eye level. “Not measured” is not 0 mL.</text>
+
+    <text x="575" y="391" font-size="14.7" font-weight="700" fill="#16555b">Liquid intake = served − left in the cup − known spills</text>
+    <rect x="575" y="399" width="341" height="28" fill="#d9ece7" stroke="#6a9388"/>
+    <rect x="916" y="399" width="171" height="28" fill="#f4f5f5" stroke="#6a9388"/>
+    <text x="745" y="418" text-anchor="middle" font-weight="700">160 mL consumed → record</text>
+    <text x="1001" y="418" text-anchor="middle">80 mL left</text>
+    <text x="575" y="446" font-size="13.4">240 mL offered; none spilled. If unsure, document what wasn’t measured.</text>
+    <text x="575" y="471" font-size="15" class="b">Worked shift total · count only what was consumed</text>
+    <text x="575" y="490" font-size="13.5"><tspan x="575">4 fl oz juice + 5 fl oz milk + 120 mL unmelted ice (use the half rule).</tspan><tspan x="575" dy="17">Intake: 120 + 150 + 60 = <tspan class="b">330 mL.</tspan> Urine: 300 + 120 = <tspan class="b">420 mL.</tspan></tspan><tspan x="575" dy="17">Net if asked: 330 − 420 = <tspan class="b">−90 mL.</tspan></tspan></text>
+
+    <text x="575" y="553" font-size="21" class="b">Report now; chart facts after care</text>
+    <text x="575" y="573"><tspan class="b">SBAR:</tspan> Situation now · Background/baseline · Assessment (observations)</text>
+    <text x="575" y="590">· Recommendation or request. In an emergency, call with location and problem first.</text>
+    <rect x="575" y="599" width="512" height="65" rx="4" fill="#edf2f7" stroke="#a7bacd"/>
+    <text x="587" y="618" font-size="13.5"><tspan x="587">“At 2:10, Mr. Ruiz’s knee buckled. He said, ‘My left leg won’t hold me.’</tspan><tspan x="587" dy="17">He normally stands with one assist. I helped him sit and stopped the</tspan><tspan x="587" dy="17">transfer. Please assess before we try again.”</tspan></text>
+    <text x="575" y="684" font-size="13.5"><tspan class="b">Subjective:</tspan> resident’s words. <tspan class="b">Objective:</tspan> what you observed or measured.</text>
+    <text x="575" y="701" font-size="13.5">Record who was notified, when, actions, instructions and follow-up.</text>
+    <text x="575" y="718" font-size="13.5">Chart refusals and missed care honestly; correct errors by approved process.</text>
+
+    <path d="M36 732H1087" stroke="#a7bacd"/>
+    <text x="36" y="753" font-size="13.4" font-weight="700" fill="#2f5170">Serious symptoms outrank a normal reading. Use the resident’s baseline, orders and escalation rules.</text>
+    <text x="1087" y="753" font-size="12.6" class="muted" text-anchor="end">Study references: AHA · MedlinePlus · FDA</text>
+  </g>
+  <text x="36" y="778" font-family="Arial, sans-serif" font-size="11.5" fill="#40545d">Path to Scrubs · pathtoscrubs.com · Independent written-knowledge review.</text>
+</svg>

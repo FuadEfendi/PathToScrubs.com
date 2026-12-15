@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" class="nn-role" role="img" aria-labelledby="nn-role-title nn-role-desc">
+  <title id="nn-role-title">NNAAP psychosocial care, resident rights, and team roles</title>
+  <desc id="nn-role-desc">Three columns show how to respond to changes in mood or cognition, accommodate beliefs, communicate accessibly, honor rights, report suspected harm, and clarify scope and delegation with the team.</desc>
+  <style>
+    .nn-role .k{font-size:12.5px;font-weight:700;letter-spacing:1px;fill:#5c4469}
+    .nn-role .b{font-weight:700}
+    .nn-role .muted{fill:#40545d}
+  </style>
+  <rect width="1123" height="794" fill="#fff"/>
+  <g font-family="Arial, 'Liberation Sans', sans-serif" font-size="13.7" fill="#192e38">
+    <text x="36" y="49" class="k">NNAAP WRITTEN / PSYCHOSOCIAL CARE &amp; AIDE ROLE</text>
+    <text x="1087" y="49" class="k" text-anchor="end">06 / PEOPLE, RIGHTS &amp; TEAM</text>
+    <text x="36" y="91" font-size="37" class="b">Person-centered care, rights &amp; scope</text>
+    <text x="36" y="116" font-size="15" class="muted">Psychosocial Care Skills: 6 scored items · Role of the Nurse Aide: 16 scored items</text>
+
+    <path d="M36 130H375M393 130H731M749 130H1087" stroke="#795e88" stroke-width="3"/>
+    <path d="M384 143V727M740 143V727" stroke="#d0c6d6"/>
+
+    <text x="36" y="155" font-size="20" class="b">Emotional &amp; Mental Health</text>
+    <text x="375" y="154" class="k" text-anchor="end">5 ITEMS</text>
+    <text x="36" y="180"><tspan x="36" font-weight="700">Baseline is the clue.</tspan><tspan x="36" dy="17">A sudden change in attention, alertness or ability</tspan><tspan x="36" dy="17">isn’t “just dementia.” Protect and report the change.</tspan></text>
+    <text x="36" y="238"><tspan x="36"><tspan class="b">Fear or anger:</tspan> give space and speak calmly.</tspan><tspan x="36" dy="17">Ask about pain, noise, toileting or other triggers.</tspan></text>
+    <text x="36" y="278"><tspan x="36"><tspan class="b">Grief or loneliness:</tspan> listen; offer desired company</tspan><tspan x="36" dy="17">or quiet. Don’t expect a fixed sequence of grief.</tspan></text>
+    <text x="36" y="318"><tspan x="36"><tspan class="b">Depression clues:</tspan> report lasting withdrawal or</tspan><tspan x="36" dy="17">eating/sleep changes. For self-harm intent, get help</tspan><tspan x="36" dy="17">immediately; stay if safe and don’t promise secrecy.</tspan></text>
+    <text x="36" y="375"><tspan x="36"><tspan class="b">Dementia:</tspan> simple choices, one-step cues and time.</tspan><tspan x="36" dy="17">Acknowledge feelings, then redirect; don’t quiz.</tspan></text>
+    <text x="36" y="415"><tspan x="36"><tspan class="b">Hallucination:</tspan> acknowledge distress, not the belief.</tspan><tspan x="36" dy="17">Check safety; report new or significant changes.</tspan></text>
+    <text x="36" y="455"><tspan x="36"><tspan class="b">Exit-seeking:</tspan> redirect respectfully per plan. If the</tspan><tspan x="36" dy="17">resident is missing, activate the procedure promptly.</tspan></text>
+    <text x="36" y="495"><tspan x="36"><tspan class="b">End of life:</tspan> follow the comfort plan; report distress.</tspan><tspan x="36" dy="17">Offer privacy and mouth care; don’t force food.</tspan></text>
+
+    <path d="M36 534H375" stroke="#c4b5ce"/>
+    <text x="36" y="559" font-size="20" class="b">Spiritual &amp; Cultural Needs</text>
+    <text x="375" y="558" class="k" text-anchor="end">1 ITEM</text>
+    <text x="36" y="584"><tspan x="36"><tspan class="b">Ask, don’t assume.</tspan> Arrange desired prayer, quiet</tspan><tspan x="36" dy="17">or visitors. Respect a decline of spiritual support.</tspan></text>
+    <text x="36" y="637"><tspan x="36"><tspan class="b">Fasting or meal timing:</tspan> ask what they want;</tspan><tspan x="36" dy="17">coordinate with the nurse and dietary team.</tspan></text>
+    <text x="36" y="678"><tspan x="36"><tspan class="b">Intimate care:</tspan> cover the resident and relay privacy</tspan><tspan x="36" dy="17">or caregiver preferences. Ask whom to involve.</tspan></text>
+    <text x="36" y="708"><tspan x="36"><tspan class="b">Unsafe practice?</tspan> Seek an alternative, such as a</tspan><tspan x="36" dy="17">flameless candle instead of an open flame near O₂.</tspan></text>
+
+    <text x="393" y="155" font-size="20" class="b">Communication</text>
+    <text x="731" y="154" class="k" text-anchor="end">4 ITEMS</text>
+    <text x="393" y="180"><tspan x="393"><tspan class="b">Hearing:</tspan> face the resident in good light. Reduce</tspan><tspan x="393" dy="17">noise, check the device; speak without shouting.</tspan></text>
+    <text x="393" y="221"><tspan x="393"><tspan class="b">Vision:</tspan> identify yourself; describe care and where</tspan><tspan x="393" dy="17">items are. Ask how they prefer to be guided.</tspan></text>
+    <text x="393" y="262"><tspan x="393"><tspan class="b">Aphasia:</tspan> give time, gestures or reliable yes/no.</tspan><tspan x="393" dy="17">Confirm meaning; speech difficulty isn’t incapacity.</tspan></text>
+    <text x="393" y="303"><tspan x="393"><tspan class="b">Comprehension:</tspan> give one concrete step. Show it</tspan><tspan x="393" dy="17">if useful and confirm what was understood.</tspan></text>
+    <text x="393" y="344"><tspan x="393"><tspan class="b">Language:</tspan> qualified interpreter; speak to resident.</tspan><tspan x="393" dy="17">No child or unqualified family interpretation.</tspan></text>
+    <text x="393" y="385"><tspan x="393"><tspan class="b">Complaint:</tspan> listen, reflect, clarify and relay. Don’t</tspan><tspan x="393" dy="17">promise an outcome you can’t deliver.</tspan></text>
+
+    <path d="M393 422H731" stroke="#c4b5ce"/>
+    <text x="393" y="449" font-size="20" class="b">Client Rights</text>
+    <text x="731" y="448" class="k" text-anchor="end">5 ITEMS</text>
+    <text x="393" y="474"><tspan x="393"><tspan class="b">Dignity &amp; privacy:</tspan> knock, ask permission, use the</tspan><tspan x="393" dy="17">preferred name; cover up. Curtains aren’t soundproof.</tspan></text>
+    <text x="393" y="515"><tspan x="393"><tspan class="b">Choice &amp; refusal:</tspan> pause, ask why, offer alternatives;</tspan><tspan x="393" dy="17">notify and record as required. No force or deception.</tspan></text>
+    <text x="393" y="556"><tspan x="393"><tspan class="b">Information &amp; visits:</tspan> use the proper records process.</tspan><tspan x="393" dy="17">Family presence doesn’t authorize disclosure.</tspan></text>
+    <text x="393" y="597"><tspan x="393"><tspan class="b">Property &amp; grievance:</tspan> safeguard belongings. Offer</tspan><tspan x="393" dy="17">grievance or ombudsman access; no retaliation.</tspan></text>
+    <rect x="393" y="633" width="338" height="94" rx="5" fill="#f5eff7" stroke="#b9a6c4"/>
+    <text x="405" y="654" font-size="15" font-weight="700" fill="#5c4469">Family asks for all the bed rails?</text>
+    <text x="405" y="675" font-size="13.5"><tspan x="405">Rails, trays or belts can function as restraints.</tspan><tspan x="405" dy="17">Family preference isn’t authorization. Keep call</tspan><tspan x="405" dy="17">access and ask the nurse to review alternatives.</tspan></text>
+
+    <text x="749" y="155" font-size="20" class="b">Legal &amp; Ethical Behavior</text>
+    <text x="1087" y="154" class="k" text-anchor="end">3 ITEMS</text>
+    <text x="749" y="180"><tspan x="749"><tspan class="b">Abuse:</tspan> threats, humiliation or harmful conduct.</tspan><tspan x="749" dy="17"><tspan class="b">Neglect:</tspan> failure to provide needed care or supervision.</tspan><tspan x="749" dy="17"><tspan class="b">Exploitation:</tspan> pressure for gifts, theft or misuse.</tspan></text>
+    <rect x="749" y="231" width="338" height="101" rx="5" fill="#faeeeb" stroke="#b87971"/>
+    <text x="760" y="251" font-size="14.8" font-weight="700" fill="#842f29">Suspected harm? Don’t wait for proof.</text>
+    <text x="760" y="271" font-size="13.5"><tspan x="760">Protect, get help and report promptly via required</tspan><tspan x="760" dy="16">internal and external channels. If blocked, use</tspan><tspan x="760" dy="16">alternate routes. Record time, place, words and</tspan><tspan x="760" dy="16">actions. Don’t investigate or promise secrecy.</tspan></text>
+    <text x="749" y="352"><tspan x="749"><tspan class="b">Confidentiality:</tspan> authorized people and channels only.</tspan><tspan x="749" dy="17">No resident social posts. Follow gift and contact</tspan><tspan x="749" dy="17">policies. Report errors; correct records properly.</tspan></text>
+    <text x="749" y="413"><tspan x="749"><tspan class="b">Legal cues:</tspan> negligence = lack of reasonable care;</tspan><tspan x="749" dy="17">assault = threat of unwanted physical contact;</tspan><tspan x="749" dy="17">battery = unwanted contact; false imprisonment =</tspan><tspan x="749" dy="17">confinement without proper authority.</tspan></text>
+
+    <path d="M749 471H1087" stroke="#c4b5ce"/>
+    <text x="749" y="495" font-size="20" class="b">Health Care Team</text>
+    <text x="1087" y="494" class="k" text-anchor="end">4 ITEMS</text>
+    <text x="749" y="518"><tspan x="749"><tspan class="b">Nurse:</tspan> new findings, assignments or plan conflicts;</tspan><tspan x="749" dy="17">summon emergency help for immediate danger.</tspan></text>
+    <text x="749" y="559"><tspan x="749"><tspan class="b">Provider:</tspan> diagnoses and orders. <tspan class="b">PT:</tspan> gait/transfers.</tspan><tspan x="749" dy="17"><tspan class="b">OT:</tspan> daily tasks and aids. <tspan class="b">SLP:</tspan> swallowing/speech.</tspan><tspan x="749" dy="17"><tspan class="b">Dietary:</tspan> diet and preferences. <tspan class="b">Social services:</tspan></tspan><tspan x="749" dy="17">adjustment, resources and discharge support.</tspan></text>
+    <text x="749" y="637"><tspan x="749"><tspan class="b">Delegation:</tspan> right task, circumstances, person,</tspan><tspan x="749" dy="17">directions/communication, supervision/evaluation.</tspan></text>
+    <text x="749" y="678"><tspan x="749"><tspan class="b">Stop</tspan> if untrained or unauthorized, the plan conflicts,</tspan><tspan x="749" dy="17">status changes or help/device is missing. Keep safe,</tspan><tspan x="749" dy="17">state the conflict and contact the responsible nurse.</tspan></text>
+    <text x="749" y="729" font-size="13.5" font-weight="700" fill="#5c4469">Carry out the plan; don’t rewrite it on your own.</text>
+
+    <path d="M36 737H1087" stroke="#c4b5ce"/>
+    <text x="36" y="756" font-size="13.4" font-weight="700" fill="#5c4469">Protect immediate safety, preserve resident choices and communicate to the right person.</text>
+    <text x="1087" y="756" text-anchor="end" font-size="12.6" class="muted">Resident rights and protections: 42 CFR §§ 483.10 and 483.12</text>
+  </g>
+  <text x="36" y="778" font-family="Arial, sans-serif" font-size="11.5" fill="#40545d">Path to Scrubs · pathtoscrubs.com · Independent written-knowledge review.</text>
+</svg>

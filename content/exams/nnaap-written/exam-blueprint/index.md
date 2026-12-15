@@ -3,9 +3,11 @@ title: NNAAP Written Exam Blueprint and Care Domains
 linkTitle: Exam Blueprint
 description: Understand NNAAP's nine written-knowledge domains, official weights and scored-item counts, then connect each domain to a practical study task.
 exam_id: nnaap-written
+app_family: scrubs
+resource_category: clinical-certification
 weight: 10
 date: 2026-12-15
-draft: true
+draft: false
 ---
 
 The **2024 NNAAP knowledge outline** covers personal care, basic nursing skills, independence, psychosocial support and the nurse aide's professional role. It is based on a nurse-aide job analysis, not a nursing-school entrance syllabus.

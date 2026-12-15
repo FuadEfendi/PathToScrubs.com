@@ -106,3 +106,19 @@
   focus: 300 single-answer practice questions, a full review article, a 31-page full PDF, six A4 SVG reference sheets and a six-page compact PDF
   guidance: Confirm NHA eligibility, documented live EKGs, appointment instructions and your applicable test plan separately.
   official: https://www.nhanow.com/certification/nha-certifications/certified-ekg-technician-%28cet%29
+- key: nnaap
+  title: NNAAP Written
+  full_name: NNAAP Nurse Aide Written Knowledge
+  url: /exams/nnaap-written/
+  category: clinical-certification
+  resources_available: true
+  provider_url: /exams/credentia/
+  provider_label: Credentia nurse aide resources
+  status: Study resources available
+  practice_available: false
+  short: Review resident-centered nurse aide decisions.
+  description: Review NNAAP written knowledge across nine care domains with worked measurements, care-decision tables and original study checks. The question bank is in preparation.
+  subjects: [Activities of Daily Living, Basic Nursing Skills, Self-Care and Independence, Emotional and Mental Health Needs, Spiritual and Cultural Needs, Communication, Client Rights, Legal and Ethical Behavior, Member of the Health Care Team]
+  focus: A full review article, six A4 SVG reference sheets and separate full and six-page compact PDFs
+  guidance: Confirm your state's knowledge examination, eligibility, timing and separate skills-testing requirements with Credentia and your state authority.
+  official: https://help.credentia.com/en/article/candidate-handbook

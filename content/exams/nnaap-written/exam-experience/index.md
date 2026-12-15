@@ -3,9 +3,11 @@ title: NNAAP Written Exam Format and Testing Conditions
 linkTitle: Exam Experience
 description: Check NNAAP's written question count, timing and single-answer format, and distinguish oral alternatives, practical skills and state-specific testing arrangements.
 exam_id: nnaap-written
+app_family: scrubs
+resource_category: clinical-certification
 weight: 30
 date: 2026-12-15
-draft: true
+draft: false
 ---
 
 The NNAAP written knowledge examination uses **70 multiple-choice questions with one answer selected for each question**. Ten questions are unscored pretest items. Pennsylvania's [current written-exam guide](https://kb-pa.credentia.com/en/article/the-nnaap-written-examination) specifies **two hours** and explains the answer-recording process for its testing options.

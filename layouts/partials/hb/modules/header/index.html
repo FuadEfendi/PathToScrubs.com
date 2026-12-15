@@ -7,7 +7,7 @@
     <button class="pts-menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="primary-navigation" hidden><span>Menu</span><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
     <nav id="primary-navigation" aria-label="Main navigation" class="pts-nav">
       <a href="/exams/" {{ if and (hasPrefix .Page.RelPermalink "/exams/") (not $isClinicalResource) }}aria-current="true"{{ end }}>Entrance exams</a>
-      <a href="/exams/nha/" {{ if $isClinicalResource }}aria-current="true"{{ end }}>Clinical resources</a>
+      <a href="/exams/clinical-resources/" {{ if $isClinicalResource }}aria-current="true"{{ end }}>Clinical resources</a>
       <a href="/getting-started/" {{ if eq .Page.RelPermalink "/getting-started/" }}aria-current="page"{{ end }}>Getting started</a>
       <a href="/about/" {{ if eq .Page.RelPermalink "/about/" }}aria-current="page"{{ end }}>Our approach</a>
       {{ if site.Params.flutterpreview }}<a class="pts-nav__cta" href="/app/">Open web app</a>{{ else }}<a class="pts-nav__cta" href="/exams/ati-teas-7/">Explore TEAS 7</a>{{ end }}

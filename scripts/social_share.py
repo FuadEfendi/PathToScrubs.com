@@ -67,9 +67,12 @@ def published_hubs():
                 prefix = re.match(r"^((?:[A-Z]{2,8} ){1,3})", label)
                 brand = prefix[1].strip() if prefix else ""
                 label = " ".join(x for x in [brand, acronym[1]] if x)
-        hubs.append({"examId": exam_id, "title": row["title"],
-                     "label": label,
-                     "route": urlparse(row["permalink"]).path, "source": source})
+        hub = {"examId": exam_id, "title": row["title"], "label": label,
+               "route": urlparse(row["permalink"]).path, "source": source}
+        subtitle = re.search(r"^social_subtitle:\s*(.+?)\s*$", raw, re.M)
+        if subtitle:
+            hub["subtitle"] = subtitle[1].strip("\"'")
+        hubs.append(hub)
     if len({x["examId"] for x in hubs}) != len(hubs):
         raise ValueError("Published exam hubs have duplicate exam_id values")
     return sorted(hubs, key=lambda x: x["examId"])
@@ -102,7 +105,7 @@ def svg_card(card):
 {text_node('Path to Scrubs', 145, 100, 33, weight=700)}
 {text_node('NURSING & HEALTHCARE EXAM PREP', 72, 165, 15, fill='#12645e', weight=700)}
 {title}
-{text_node('Original practice. Clear explanations.', 73, subtitle_y, 25, fill='#50636c')}
+{text_node(card.get('subtitle', 'Original practice. Clear explanations.'), 73, subtitle_y, 25, fill='#50636c')}
 <path d="M74 518H613" stroke="#cadbdc" stroke-width="2"/>
 {text_node('pathtoscrubs.com', 74, 565, 24, fill='#0a4b47', weight=700)}
 <g fill="none" transform="translate(713 121) scale(.72)">{art}</g>

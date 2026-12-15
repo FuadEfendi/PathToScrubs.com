@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" class="nn-move" role="img" aria-labelledby="nn-move-title nn-move-desc">
+  <title id="nn-move-title">NNAAP mobility, positioning, and independence</title>
+  <desc id="nn-move-desc">Choose the least amount of assistance that is safe. Use device and position tables, a Semi-Fowler head-of-bed diagram, and comparisons of pressure, friction, shear, and range of motion.</desc>
+  <style>
+    .nn-move .k{font-size:12.5px;font-weight:700;letter-spacing:1px;fill:#315374}
+    .nn-move .b{font-weight:700}
+    .nn-move .muted{fill:#40545d}
+  </style>
+  <rect width="794" height="1123" fill="#fff"/>
+  <g font-family="Arial, 'Liberation Sans', sans-serif" font-size="14" fill="#192e38">
+    <text x="36" y="53" class="k">NNAAP WRITTEN / PHYSICAL CARE SKILLS</text>
+    <text x="758" y="53" class="k" text-anchor="end">04 / MOBILITY &amp; INDEPENDENCE</text>
+    <text x="36" y="95" font-size="36" class="b">Mobility, positioning &amp; self-care</text>
+    <text x="36" y="120" font-size="15" class="muted">Self-Care and Independence · 4 scored items | Also review transfer safety for Basic Nursing Skills.</text>
+
+    <rect x="36" y="137" width="722" height="100" rx="6" fill="#edf2f7" stroke="#a7bacd"/>
+    <text x="50" y="160" class="k">CHOOSE THE LEAST ASSISTANCE THAT IS SAFE UNDER THE PLAN</text>
+    <g font-size="15" font-weight="700" fill="#315374">
+      <text x="50" y="184">Offer choices</text>
+      <text x="229" y="184">Cue one step</text>
+      <text x="408" y="184">Supervise</text>
+      <text x="587" y="184">Assist hands-on</text>
+    </g>
+    <g font-size="13.5">
+      <text x="50" y="203">Set up items in reach.</text>
+      <text x="229" y="203">Wait for a response.</text>
+      <text x="408" y="203">Stay as the plan requires.</text>
+      <text x="587" y="203">Help only as needed.</text>
+    </g>
+    <path d="M191 180H212M206 175L212 180L206 185M370 180H391M385 175L391 180L385 185M549 180H570M564 175L570 180L564 185" fill="none" stroke="#315374" stroke-width="1.6"/>
+    <text x="50" y="223">Full physical help does not take away the resident’s right to decide.</text>
+
+    <path d="M394 253V715" stroke="#c4cfd5"/>
+    <text x="36" y="274" font-size="22" class="b">Transfers &amp; devices</text>
+    <text x="36" y="301" font-size="14.2" font-weight="700" fill="#315374"><tspan x="36">Verify → set up → explain → position → assist</tspan><tspan x="36" dy="18">→ settle and recheck comfort and call access.</tspan></text>
+    <text x="36" y="341"><tspan x="36">Verify weight-bearing, help count and device.</tspan><tspan x="36" dy="17">Get close, use a stable base and pivot, not twist.</tspan><tspan x="36" dy="17">Body mechanics don’t replace mechanical help.</tspan></text>
+    <rect x="36" y="385" width="346" height="60" rx="4" fill="#faeeeb" stroke="#bc847a"/>
+    <text x="46" y="404" font-size="13.5"><tspan x="46"><tspan font-weight="700" fill="#842f29">STOP:</tspan> dizziness, pain, buckling, equipment mismatch,</tspan><tspan x="46" dy="17">or can’t bear expected weight or follow needed cues.</tspan><tspan x="46" dy="17">Support safely, call for help and report.</tspan></text>
+
+    <path d="M36 456H382V493H36ZM36 530H382V567H36ZM36 604H382V641H36ZM36 678H382V715H36Z" fill="#f0f4f8"/>
+    <path d="M36 456H382M36 493H382M36 530H382M36 567H382M36 604H382M36 641H382M36 678H382M36 715H382M139 456V715" stroke="#bfccd4"/>
+    <g font-size="13.5">
+      <text x="44" y="478" class="b">Wheelchair</text>
+      <text x="149" y="472"><tspan x="149">Lock and clear footrests for transfer;</tspan><tspan x="149" dy="16">support feet for transport.</tspan></text>
+      <text x="44" y="515" class="b">Gait belt</text>
+      <text x="149" y="509"><tspan x="149">Use as trained to guide or guard,</tspan><tspan x="149" dy="16">not to suspend or lift the resident.</tspan></text>
+      <text x="44" y="552" class="b">Cane</text>
+      <text x="149" y="546"><tspan x="149">Usually held on stronger side. Cane</tspan><tspan x="149" dy="16">and weaker leg before stronger leg.</tspan></text>
+      <text x="44" y="589" class="b">Walker</text>
+      <text x="149" y="583"><tspan x="149">Often walker → weaker leg → stronger.</tspan><tspan x="149" dy="16">Follow taught gait and weight limits.</tspan></text>
+      <text x="44" y="626" class="b">Stand-assist</text>
+      <text x="149" y="620"><tspan x="149">Use only if the resident meets device</tspan><tspan x="149" dy="16">participation and weight requirements.</tspan></text>
+      <text x="44" y="663" class="b">Full-body lift</text>
+      <text x="149" y="657"><tspan x="149">Use compatible sling, trained staff</tspan><tspan x="149" dy="16">and all required helpers; no shortcuts.</tspan></text>
+      <text x="44" y="700" class="b">Slide aid</text>
+      <text x="149" y="694"><tspan x="149">Use prescribed aid and help count.</tspan><tspan x="149" dy="16">Don’t drag skin or pull on limbs.</tspan></text>
+    </g>
+
+    <text x="407" y="274" font-size="22" class="b">Positions &amp; alignment</text>
+    <text x="407" y="300" class="muted">Position names describe alignment, not orders.</text>
+    <path d="M407 312H758V356H407ZM407 400H758V444H407ZM407 488H758V532H407ZM407 576H758V620H407Z" fill="#f0f4f8"/>
+    <path d="M407 312H758M407 356H758M407 400H758M407 444H758M407 488H758M407 532H758M407 576H758M407 620H758" stroke="#bfccd4"/>
+    <g font-size="13.8">
+      <text x="417" y="330" class="b">Supine · on the back</text>
+      <text x="417" y="347">Protect heels; not safe for oral intake by default.</text>
+      <text x="417" y="374" class="b">Lateral · on one side</text>
+      <text x="417" y="391">Support head and limbs; avoid a restricted side.</text>
+      <text x="417" y="418" class="b">Sims’ · partly side-lying, partly prone</text>
+      <text x="417" y="435">Upper leg usually flexed; use only as assigned.</text>
+      <text x="417" y="462" class="b">Prone · face down</text>
+      <text x="417" y="479">Check breathing, comfort and lines.</text>
+      <text x="417" y="506" class="b">Semi-Fowler’s · head of bed about 30–45°</text>
+      <text x="417" y="523">Limit sliding; not necessarily upright for meals.</text>
+      <text x="417" y="550" class="b">High Fowler’s or seated upright</text>
+      <text x="417" y="567">Well elevated; follow meal angle and support feet.</text>
+      <text x="417" y="594" class="b">Sitting at bed edge · legs over the side</text>
+      <text x="417" y="611">Support feet if possible; don’t stand if dizzy.</text>
+    </g>
+
+    <rect x="407" y="630" width="351" height="85" rx="5" fill="#f5f8fa" stroke="#a7bacd"/>
+    <path d="M419 689H487" stroke="#778a95" stroke-dasharray="4 3"/>
+    <path d="M423 650L486 689H553M490 690V703M547 690V703" fill="none" stroke="#526a7a" stroke-width="2.3" stroke-linecap="round"/>
+    <circle cx="431" cy="641" r="6" fill="none" stroke="#315374" stroke-width="2.2"/>
+    <path d="M441 648L484 678L514 682H539" fill="none" stroke="#315374" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M459 689Q459 682 463 675M453 702L460 686" fill="none" stroke="#315374" stroke-width="1.2"/>
+    <text x="416" y="705" font-size="12.8" font-weight="700" fill="#315374">30–45°</text>
+    <text x="564" y="654" font-size="13.5" class="b">Semi-Fowler’s angle</text>
+    <text x="564" y="674" font-size="13.5"><tspan x="564">Measure from flat.</tspan><tspan x="564" dy="17">Feeding angle is prescribed.</tspan></text>
+
+    <text x="36" y="738" font-size="13.5"><tspan class="b">As taught:</tspan> often guard slightly behind on the weaker side. If cleared for stairs: up stronger, down weaker.</text>
+    <text x="36" y="755" font-size="13.5">Transfer toward the stronger side only if it fits the taught plan and the setting.</text>
+    <path d="M36 766H758" stroke="#a7bacd" stroke-width="1.3"/>
+
+    <text x="36" y="790" font-size="20" class="b">Protect skin from immobility</text>
+    <text x="407" y="790" font-size="20" class="b">Range of motion (ROM)</text>
+    <g font-size="13.8">
+      <text x="36" y="812"><tspan x="36"><tspan class="b">Pressure</tspan> · sustained load at heels or bony areas.</tspan><tspan x="36" dy="17">Offload and reposition on the individualized schedule.</tspan></text>
+      <text x="36" y="851"><tspan x="36"><tspan class="b">Friction</tspan> · skin rubs on linen. Use aids; don’t drag.</tspan><tspan x="36" dy="17"><tspan class="b">Shear</tspan> · tissue shifts while skin stays fixed. Support</tspan><tspan x="36" dy="17">alignment and prevent sliding in bed.</tspan></text>
+      <text x="36" y="907"><tspan x="36">Use approved cushions and moisture management.</tspan><tspan x="36" dy="17">Report persistent discoloration, warmth, firmness,</tspan><tspan x="36" dy="17">tenderness, blisters or broken skin. Do not massage.</tspan></text>
+      <text x="36" y="963"><tspan x="36"><tspan class="b">If a fall starts:</tspan> guide to a safer landing as trained.</tspan><tspan x="36" dy="17">Don’t try to hold all their weight or yank an arm.</tspan></text>
+      <text x="407" y="812"><tspan x="407"><tspan class="b">Active:</tspan> resident moves the joint.</tspan><tspan x="407" dy="17"><tspan class="b">Active-assisted:</tspan> resident moves with prescribed help.</tspan><tspan x="407" dy="17"><tspan class="b">Passive:</tspan> helper moves the joint as directed.</tspan></text>
+      <text x="407" y="872"><tspan x="407">Support the limb. Stop for new pain or unexpected</tspan><tspan x="407" dy="17">resistance; never force a joint or prescribe exercise.</tspan></text>
+      <text x="407" y="914"><tspan x="407"><tspan class="b">Flexion / extension:</tspan> bend / straighten.</tspan><tspan x="407" dy="17"><tspan class="b">Abduction / adduction:</tspan> away from / toward midline.</tspan><tspan x="407" dy="17"><tspan class="b">Rotation:</tspan> turn around an axis.</tspan><tspan x="407" dy="17"><tspan class="b">Dorsiflexion / plantar flexion:</tspan> toes up / point down.</tspan></text>
+    </g>
+    <rect x="36" y="998" width="722" height="68" rx="5" fill="#edf2f7" stroke="#a7bacd"/>
+    <text x="49" y="1020" font-size="15" class="b">Changes to report during immobility</text>
+    <text x="49" y="1039" font-size="13.6"><tspan x="49">Report new loss of motion, unusual fatigue or bowel changes. Escalate new labored breathing, chest pain,</tspan><tspan x="49" dy="17">or one-sided leg swelling, warmth or pain. Do not massage a newly swollen, painful leg.</tspan></text>
+    <text x="36" y="1088" font-size="13" class="muted">Prevent falls: clear dry paths, planned footwear, bed low and locked as appropriate, and call light within reach.</text>
+  </g>
+  <text x="36" y="1106" font-family="Arial, sans-serif" font-size="11.5" fill="#40545d">Path to Scrubs · pathtoscrubs.com · Independent written-knowledge review.</text>
+</svg>

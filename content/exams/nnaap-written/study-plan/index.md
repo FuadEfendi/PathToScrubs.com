@@ -3,9 +3,11 @@ title: NNAAP Written Knowledge Study Plan
 linkTitle: Study Plan
 description: Build an NNAAP study routine around care decisions, measurements, resident rights and error review. Use each missed distinction to choose a focused next exercise.
 exam_id: nnaap-written
+app_family: scrubs
+resource_category: clinical-certification
 weight: 20
 date: 2026-12-15
-draft: true
+draft: false
 math: true
 ---
 

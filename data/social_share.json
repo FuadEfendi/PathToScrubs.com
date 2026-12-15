@@ -135,6 +135,22 @@
       "type": "image/png",
       "svgSha256": "9e8c7ef2437fed1ae65e33f3b801b947c3f981ef33cf028d5fc4b4f0653f73e8",
       "pngSha256": "b0a6bca9c079fe58b335fc34a5fc36012257d86dc4463542eb6318caced38ed3"
+    },
+    "nnaap-written": {
+      "examId": "nnaap-written",
+      "title": "NNAAP Nurse Aide Written Knowledge Practice",
+      "label": "NNAAP Written",
+      "route": "/exams/nnaap-written/",
+      "source": "content/exams/nnaap-written/_index.md",
+      "subtitle": "Study guides. Printable reviews.",
+      "alt": "NNAAP Nurse Aide Written Knowledge Practice preparation with Path to Scrubs",
+      "image": "/images/social/nnaap-written-a2c4f48df49b23a8.png",
+      "svg": "/images/social/nnaap-written-a2c4f48df49b23a8.svg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/png",
+      "svgSha256": "a2c4f48df49b23a81f241d7d890e410a042d6ebc5992ef2645d20ac440f0c143",
+      "pngSha256": "8cebaa368ea1545507b9f4724efa14f43f517783c99df7a4bb01332ee45a5304"
     }
   }
 }

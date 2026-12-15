@@ -20,10 +20,10 @@
   </section>
   {{ with where (where site.Data.exams "category" "clinical-certification") "resources_available" true }}
   <section class="pts-section pts-container pts-clinical-resources" aria-labelledby="clinical-resources-heading">
-    <div class="pts-section-heading"><div><p class="pts-eyebrow">Professional certification</p><h2 id="clinical-resources-heading">Clinical certification study resources</h2></div><p>Explore medical assisting, patient-care technician, phlebotomy and EKG study resources. CCMA, CPCT/A and CPT each offer 300 original practice questions; CET app questions are in preparation. These credentials are separate from nursing entrance testing.</p></div>
+    <div class="pts-section-heading"><div><p class="pts-eyebrow">Professional certification</p><h2 id="clinical-resources-heading">Clinical certification study resources</h2></div><p>Explore clinical certification and nurse aide study resources. NHA CCMA, CPCT/A, CPT and CET each offer 300 original practice questions. NNAAP written-knowledge guides and printable reviews are available; its question bank is in preparation. These assessments are separate from nursing entrance testing.</p></div>
     {{ range . }}<article class="pts-exam-row">
       <div class="pts-exam-row__identity"><span class="pts-tag">{{ .status }}</span><h3><a href="{{ .url }}">{{ .title }}</a></h3><p>{{ .full_name }}</p></div>
-      <div class="pts-exam-row__copy"><p>{{ .description }}</p><p>{{ .focus }}.</p><p><a href="{{ .provider_url }}">NHA certification resources</a></p></div>
+      <div class="pts-exam-row__copy"><p>{{ .description }}</p><p>{{ .focus }}.</p><p><a href="{{ .provider_url }}">{{ .provider_label | default "NHA certification resources" }}</a></p></div>
       <a class="pts-outline-button" href="{{ .url }}">{{ if .practice_available }}Explore {{ .title }} practice{{ else }}Read {{ .title }} study resources{{ end }}</a>
     </article>{{ end }}
   </section>

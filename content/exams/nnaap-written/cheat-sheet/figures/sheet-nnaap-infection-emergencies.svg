@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" class="nn-safe" role="img" aria-labelledby="nn-safe-title nn-safe-desc">
+  <title id="nn-safe-title">NNAAP infection prevention and emergency response</title>
+  <desc id="nn-safe-desc">A chain-of-infection diagram and a precautions lookup sit beside immediate priorities for serious changes. Three adult choking cards distinguish effective coughing, severe obstruction while responsive, and loss of responsiveness.</desc>
+  <style>
+    .nn-safe .k{font-size:12.5px;font-weight:700;letter-spacing:1px;fill:#16555b}
+    .nn-safe .b{font-weight:700}
+    .nn-safe .muted{fill:#40545d}
+  </style>
+  <rect width="1123" height="794" fill="#fff"/>
+  <g font-family="Arial, 'Liberation Sans', sans-serif" font-size="13.6" fill="#192e38">
+    <text x="36" y="49" class="k">NNAAP WRITTEN / PHYSICAL CARE SKILLS</text>
+    <text x="1087" y="49" class="k" text-anchor="end">03 / INFECTION &amp; EMERGENCIES</text>
+    <text x="36" y="91" font-size="37" class="b">Infection prevention &amp; emergency response</text>
+    <text x="36" y="116" font-size="15" class="muted">Basic Nursing Skills · 21 scored items across the domain | Immediate danger: protect, summon help and act within training.</text>
+
+    <path d="M548 135V553" stroke="#becbce"/>
+    <text x="36" y="146" font-size="21" class="b">Break the chain of infection</text>
+    <g fill="#edf5f2" stroke="#9ab6ad">
+      <rect x="36" y="157" width="76" height="35" rx="4"/>
+      <rect x="121" y="157" width="76" height="35" rx="4"/>
+      <rect x="206" y="157" width="76" height="35" rx="4"/>
+      <rect x="291" y="157" width="76" height="35" rx="4"/>
+      <rect x="376" y="157" width="76" height="35" rx="4"/>
+      <rect x="461" y="157" width="76" height="35" rx="4"/>
+    </g>
+    <path d="M113 171L120 175L113 179ZM198 171L205 175L198 179ZM283 171L290 175L283 179ZM368 171L375 175L368 179ZM453 171L460 175L453 179Z" fill="#16555b"/>
+    <g text-anchor="middle" font-size="12.3">
+      <text x="74" y="171"><tspan x="74">Infectious</tspan><tspan x="74" dy="14">agent</tspan></text>
+      <text x="159" y="179">Reservoir</text>
+      <text x="244" y="171"><tspan x="244">Portal</tspan><tspan x="244" dy="14">of exit</tspan></text>
+      <text x="329" y="171"><tspan x="329">Mode of</tspan><tspan x="329" dy="14">transmission</tspan></text>
+      <text x="414" y="171"><tspan x="414">Portal</tspan><tspan x="414" dy="14">of entry</tspan></text>
+      <text x="499" y="171"><tspan x="499">Susceptible</tspan><tspan x="499" dy="14">person</tspan></text>
+    </g>
+    <text x="36" y="209" class="muted">Hand hygiene interrupts transfer; splash barriers protect a portal of entry.</text>
+
+    <rect x="36" y="218" width="501" height="22" fill="#16555b"/>
+    <path d="M36 275H537V310H36ZM36 345H537V380H36Z" fill="#f0f5f4"/>
+    <path d="M36 240V415H537V240M147 240V415M36 275H537M36 310H537M36 345H537M36 380H537" fill="none" stroke="#beccce"/>
+    <g fill="#fff" font-size="12.5" font-weight="700">
+      <text x="46" y="233">PRECAUTION</text><text x="157" y="233">STANDARD FOR ALL; ADD POSTED PRECAUTIONS</text>
+    </g>
+    <g font-weight="700">
+      <text x="46" y="262">Standard</text>
+      <text x="46" y="297">Contact</text>
+      <text x="46" y="332">Droplet</text>
+      <text x="46" y="367">Airborne</text>
+      <text x="46" y="402">Splash risk</text>
+    </g>
+    <text x="157" y="254"><tspan x="157">For every resident. Gloves for expected contact with fluids,</tspan><tspan x="157" dy="16">mucosa, broken skin or soiled items; add PPE by exposure.</tspan></text>
+    <text x="157" y="289"><tspan x="157">Follow gown/glove rules. Use dedicated or disinfected</tspan><tspan x="157" dy="16">equipment. Honor the disinfectant’s wet contact time.</tspan></text>
+    <text x="157" y="324"><tspan x="157">Use the specified medical mask. Check transport and</tspan><tspan x="157" dy="16">added eye-protection instructions.</tspan></text>
+    <text x="157" y="359"><tspan x="157">Follow door rules and fit-tested respirator procedures.</tspan><tspan x="157" dy="16">Remove after leaving and closing the door, as posted.</tspan></text>
+    <text x="157" y="394"><tspan x="157">Protect eyes, nose, mouth, hands and clothing as needed.</tspan><tspan x="157" dy="16">A mask alone does not protect the eyes.</tspan></text>
+
+    <text x="36" y="434"><tspan class="b">Don:</tspan> clean hands → gown → mask/respirator → eye protection → gloves.</text>
+    <text x="36" y="451"><tspan class="b">Doff example:</tspan> gloves → eye protection → gown → mask/respirator.</text>
+    <text x="36" y="468">Follow posted steps and location. Clean hands after or if contaminated.</text>
+    <text x="36" y="487"><tspan class="b">Clean hands</tspan> before/after care, after gloves and when going dirty → clean.</text>
+    <text x="36" y="504">Alcohol hand rub if unsoiled; wash if visibly dirty, after the toilet,</text>
+    <text x="36" y="521">before eating or per outbreak rules. Change gloves by task.</text>
+    <text x="36" y="540">Don’t shake soiled linen or recap needles. Wash skin or flush mucosa</text>
+    <text x="36" y="556">after an exposure and report it immediately.</text>
+
+    <text x="559" y="146" font-size="21" class="b">Recognize the signs and act</text>
+    <rect x="559" y="157" width="528" height="24" fill="#233e47"/>
+    <path d="M559 223H1087V265H559ZM559 307H1087V349H559ZM559 391H1087V433H559ZM559 475H1087V517H559Z" fill="#f3f6f7"/>
+    <path d="M559 181V517H1087V181M718 181V517M559 223H1087M559 265H1087M559 307H1087M559 349H1087M559 391H1087M559 433H1087M559 475H1087" fill="none" stroke="#beccce"/>
+    <g fill="#fff" font-size="12.5" font-weight="700">
+      <text x="569" y="174">SIGN OR EVENT</text><text x="728" y="174">IMMEDIATE PRIORITY</text>
+    </g>
+    <g font-weight="700" font-size="13.5">
+      <text x="569" y="198"><tspan x="569">Unresponsive</tspan><tspan x="569" dy="16">not breathing / gasps</tspan></text>
+      <text x="569" y="240"><tspan x="569">New chest pressure</tspan><tspan x="569" dy="16">or breathing distress</tspan></text>
+      <text x="569" y="282"><tspan x="569">Possible stroke</tspan><tspan x="569" dy="16">Face · Arm · Speech</tspan></text>
+      <text x="569" y="332">Seizure</text>
+      <text x="569" y="374">Serious bleeding</text>
+      <text x="569" y="408"><tspan x="569">Sudden sweating,</tspan><tspan x="569" dy="16">shaking or confusion</tspan></text>
+      <text x="569" y="458">Found on the floor</text>
+      <text x="569" y="500">Fire or smoke</text>
+    </g>
+    <text x="728" y="198"><tspan x="728">Activate emergency help; CPR/AED in your trained role.</tspan><tspan x="728" dy="16">Follow resuscitation orders; flag uncertainty at once.</tspan></text>
+    <text x="728" y="240"><tspan x="728">Stop activity, make safe and call emergency help. Stay</tspan><tspan x="728" dy="16">if safe. Don’t make them walk or delay for a reading.</tspan></text>
+    <text x="728" y="282"><tspan x="728"><tspan font-weight="700">FAST:</tspan> face droop, weak arm or speech change? Call now.</tspan><tspan x="728" dy="16">Note onset/last baseline if able. Nothing by mouth.</tspan></text>
+    <text x="728" y="324"><tspan x="728">Call; clear hazards, protect head if safe and note start.</tspan><tspan x="728" dy="16">Side when safe and directed; no restraint or item in mouth.</tspan></text>
+    <text x="728" y="366"><tspan x="728">Get help, use protection and apply direct pressure if</tspan><tspan x="728" dy="16">trained and appropriate. Report what you did.</tspan></text>
+    <text x="728" y="408"><tspan x="728">Make safe; notify urgently, emergency help if severe.</tspan><tspan x="728" dy="16">No oral intake if too drowsy to swallow or unresponsive.</tspan></text>
+    <text x="728" y="450"><tspan x="728">Stay, summon help and follow post-fall procedure.</tspan><tspan x="728" dy="16">Don’t lift or move unless immediate danger requires it.</tspan></text>
+    <text x="728" y="492"><tspan x="728"><tspan font-weight="700">RACE:</tspan> Rescue/Remove if safe, Alarm, Contain/Confine,</tspan><tspan x="728" dy="16">Extinguish/Evacuate as directed. Follow the facility plan.</tspan></text>
+    <text x="559" y="538"><tspan class="b">DNR:</tspan> applies to resuscitation, not comfort or calling for help.</text>
+    <text x="559" y="555"><tspan class="b">Oxygen:</tspan> keep ignition sources away. Never change the flow on your own.</text>
+
+    <path d="M36 568H1087" stroke="#aabdc0" stroke-width="1.2"/>
+    <text x="36" y="591" font-size="21" class="b">Adult choking · match the response to the signs</text>
+    <text x="1087" y="590" font-size="13" text-anchor="end" class="muted">2025 AHA adult foreign-body airway obstruction algorithm</text>
+    <text x="36" y="609" class="muted">These are different conditions, not three steps that every choking resident goes through.</text>
+    <rect x="36" y="619" width="311" height="88" rx="5" fill="#edf5f2" stroke="#8da9a0"/>
+    <rect x="359" y="619" width="405" height="88" rx="5" fill="#fbf2e5" stroke="#b38a58"/>
+    <rect x="776" y="619" width="311" height="88" rx="5" fill="#faeeeb" stroke="#b56f63"/>
+    <text x="49" y="641" font-size="14.7" font-weight="700" fill="#16555b">EFFECTIVE COUGH</text>
+    <text x="372" y="641" font-size="14.7" font-weight="700" fill="#744718">SEVERE OBSTRUCTION · STILL RESPONSIVE</text>
+    <text x="789" y="641" font-size="14.7" font-weight="700" fill="#842f29">BECOMES UNRESPONSIVE</text>
+    <text x="49" y="660"><tspan x="49">Can cough effectively: encourage coughing</tspan><tspan x="49" dy="17">and monitor. Be ready to escalate if the</tspan><tspan x="49" dy="17">cough weakens or other signs worsen.</tspan></text>
+    <text x="372" y="660"><tspan x="372">Weak/absent cough or unable to speak: activate help.</tspan><tspan x="372" dy="17" font-weight="700">Alternate 5 back blows → 5 abdominal thrusts*</tspan><tspan x="372" dy="17">until the obstruction clears or the resident is unresponsive.</tspan></text>
+    <text x="789" y="660"><tspan x="789" font-weight="700">Begin CPR with compressions.</tspan><tspan x="789" dy="17">When opening the airway for breaths, remove</tspan><tspan x="789" dy="17">only a visible object. Never sweep blindly.</tspan></text>
+    <text x="36" y="728"><tspan class="b">* Late pregnancy or can’t encircle the abdomen:</tspan> substitute 5 chest thrusts for the 5 abdominal thrusts; keep the 5 back blows.</text>
+    <text x="36" y="751" font-size="13" class="muted">If the obstruction clears, monitor and get nurse/emergency follow-up; don’t restart the meal. Use current training and facility protocols.</text>
+  </g>
+  <text x="36" y="778" font-family="Arial, sans-serif" font-size="11.5" fill="#40545d">Path to Scrubs · pathtoscrubs.com · Independent written-knowledge review.</text>
+</svg>
