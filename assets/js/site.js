@@ -55,3 +55,18 @@ if (checklist) {
   window.addEventListener('pageshow', clear);
   update();
 }
+
+// Keep reference notes accessible on screen and complete in browser printing.
+const referenceNotes = [...document.querySelectorAll('details.cheat-sheet-notes, details.cheat-sheet-walkthrough')];
+if (referenceNotes.length) {
+  referenceNotes.filter((note) => note.classList.contains('cheat-sheet-notes')).forEach((note) => { note.open = true; });
+  let readingState;
+  window.addEventListener('beforeprint', () => {
+    if (!readingState) readingState = referenceNotes.map((note) => note.open);
+    referenceNotes.forEach((note) => { note.open = true; });
+  });
+  window.addEventListener('afterprint', () => {
+    if (readingState) referenceNotes.forEach((note, index) => { note.open = readingState[index]; });
+    readingState = undefined;
+  });
+}

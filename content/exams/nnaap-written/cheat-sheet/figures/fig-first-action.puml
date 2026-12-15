@@ -1,0 +1,25 @@
+@startuml
+skinparam backgroundColor transparent
+skinparam shadowing false
+skinparam defaultFontColor #111827
+skinparam defaultFontSize 17
+skinparam ArrowColor #181818
+skinparam activity {
+  BackgroundColor #F1F1F1
+  BorderColor #181818
+  FontColor #111827
+  DiamondBackgroundColor #F1F1F1
+  DiamondBorderColor #181818
+  DiamondFontColor #111827
+  StartColor #181818
+  EndColor #181818
+}
+start
+if (Danger now?) then (Yes)
+  :Protect.\nCall for help.;
+else (No)
+  :Check plan.\nClarify.;
+endif
+:Report and record\nas appropriate.;
+stop
+@enduml

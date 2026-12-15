@@ -1,0 +1,24 @@
+{
+  "atUtc": "2026-12-15T15:39:07.551908+00:00",
+  "examId": "nnaap-written",
+  "status": "ARTICLE_FULL_PDF_LOCALLY_ACCEPTED_SVG_SUBMITTED",
+  "articleSha256": "95b6a866942e2b1e4f8d44884ce51a96163e7c051108dde61a24e5beafd2e85c",
+  "fullPdf": {
+    "pages": 35,
+    "bytes": 1004369,
+    "sha256": "d69874f4f2b0b189e36b5b4eee63ab3a26145ea1707b756e00f1623bdf41e865"
+  },
+  "reviewReceipt": "../tokenizer-db/mastery-scrubs/credentia/nnaap-written/qa/growth-article-pickup-20261215-1521z/article-acceptance.json",
+  "browserQa": "../tokenizer-db/mastery-scrubs/credentia/nnaap-written/qa/growth-article-pickup-20261215-1521z/browser-qa.json",
+  "svgBatchId": "batch_6b215ec967ec8190a96e43840d7dc755",
+  "allSixPagesDraft": true,
+  "websiteDeployment": false,
+  "appBuild": false,
+  "notesBehavior": "Native reference notes open on first load; all notes print, then each reading state restores. Existing menu/checklist preserved.",
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  }
+}

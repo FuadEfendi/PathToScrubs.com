@@ -1,0 +1,11 @@
+<svg data-diagram-type="TYPED" data-diagram-style="neutral-white-v1" data-diagram-source-hash="dbccf5ac91fac1914f5e019380dd2b2b84d4d4088e6d1421ed128af79442c5db" xmlns="http://www.w3.org/2000/svg" width="320" height="128" viewBox="0 0 320 128">
+  <title>Actual fluid intake</title>
+  <desc>A bar representing 240 milliliters offered is split proportionally into 160 milliliters consumed and 80 milliliters left.</desc>
+  <text x="160" y="27" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#111827" stroke="none">240 mL offered</text>
+  <rect x="16" y="43" width="192" height="39" fill="#fed7aa" stroke="#181818"/>
+  <rect x="208" y="43" width="96" height="39" fill="#E2E8F0" stroke="#181818"/>
+  <text x="112" y="69" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#111827" stroke="none">160 mL</text>
+  <text x="256" y="69" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#111827" stroke="none">80 mL</text>
+  <text x="112" y="109" text-anchor="middle" font-family="sans-serif" font-size="19" font-weight="bold" fill="#111827" stroke="none">Drank</text>
+  <text x="256" y="109" text-anchor="middle" font-family="sans-serif" font-size="19" fill="#111827" stroke="none">Left</text>
+</svg>
