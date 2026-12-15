@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "status": "verified",
+  "releaseKey": "qbank:scrubs:nln-nex:update-2026-12-12-current-practice",
+  "postUrn": "urn:li:share:7537550738390949888",
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537550738390949888/",
+  "application": "Scrubs",
+  "sourceEvidence": "PathToScrubs.com/docs/linkedin/qbank/341578ba2d13b5a248048e4e726a6a83871d51ed215ceb6e39dad4053671172c/publication.json and the verified original caption, sample and release record",
+  "publication": "PathToScrubs.com/docs/linkedin/qbank/341578ba2d13b5a248048e4e726a6a83871d51ed215ceb6e39dad4053671172c/publication.json",
+  "publicationSha256": "6348a1ae73ddf9c5333a5ec3f46d1568ee78fed18346dace9042a58b174390ca",
+  "originalPost": "PathToScrubs.com/docs/linkedin/qbank/341578ba2d13b5a248048e4e726a6a83871d51ed215ceb6e39dad4053671172c/post.txt",
+  "originalPostSha256": "dc7631afbe663446353e80fe405d0c4a35967118bf86e164d8b4c3bcc38c05cf",
+  "predecessorRevisionSha256": "784bc2e4b2ccb0fbc813115437bbd32df53377b58e09906fb952da3f378d27bb",
+  "predecessorRevision": "PathToScrubs.com/docs/linkedin/qbank/341578ba2d13b5a248048e4e726a6a83871d51ed215ceb6e39dad4053671172c/caption-revision.json",
+  "approvedCaption": "The December 12 NLN Nursing Entrance Exam (NEX) release offered 300 questions in Path to Scrubs across Verbal, Mathematics and Science. Use context to interpret a word or estimate a quantity, then compare your reasoning with the explanation.\n\nChoose a topic in Path to Scrubs\nhttps://pathtoscrubs.com/app/#/topic-selection/nln-nex\n\nA task calls for approximately 30 meters, and both 29 and 31 meters are accepted. What does \u201capproximately\u201d mean in that context?\n\nTry the free question and check the explanation\nhttps://pathtoscrubs.com/exams/nln-nex/free-practice-exam/#question-nln_nln-nex_t1_s1_lo4_APPLY-MCQ-P\n\nRelease details and study resources\nhttps://pathtoscrubs.com/exams/nln-nex/updates/#update-2026-12-12-current-practice\n\n#NLN #NEX #Nursing",
+  "captionSha256": "d0df71898231f846ceef1dc0326e8e93072c1d7713eb8165bb81a80fc15ccff7",
+  "hashtags": [
+    "NLN",
+    "NEX",
+    "Nursing"
+  ],
+  "originalCommentarySha256": "8b7411ad18b76dfc43aa4f7cdc0a84c39effcec27c408cb8691d15cd4f168f51",
+  "originalContentSha256": "8cab7442f08d6d3db5859f566d66f9b15d0383325de951ba4f11f29945c050bc",
+  "baselineObservedAtUtc": "2026-12-15T14:54:03.386989+00:00",
+  "before": {
+    "id": "urn:li:share:7537550738390949888",
+    "createdAt": 1797092137110,
+    "lastModifiedAt": 1797312055383,
+    "publishedAt": 1797092137110,
+    "lifecycleState": "PUBLISHED",
+    "visibility": "PUBLIC",
+    "author": "urn:li:organization:321641",
+    "commentary": "A task calls for approximately 30 meters, and both 29 and 31 meters are accepted. What does \u201capproximately\u201d mean in that context?\n\nOpen NLN NEX in the Web App and choose a topic:\nhttps://lnkd.in/gbDzhsJy\n\nThe free NLN NEX example asks you to use the surrounding information to choose the meaning of a word. Its explanation distinguishes an estimate from an exact value, minimum or maximum.\n\nPath to Scrubs offers 300 original NLN Nursing Entrance Exam practice questions across Verbal, Mathematics and Science. Practice connecting language, numbers and evidence, then check the reasoning behind your answer.\n\nTry the vocabulary example: https://lnkd.in/gUhVXr9M\n\nCurrent practice and resources: https://lnkd.in/gDNiZZa9\n\n{hashtag|\\#|NLN} {hashtag|\\#|NEX} {hashtag|\\#|Nursing}",
+    "content": {
+      "article": {
+        "description": "See the current NLN NEX practice collection: 300 original questions, free explained samples and a way to report feedback.",
+        "thumbnail": "urn:li:image:D5610AQHSNKO27Y-VnA",
+        "source": "https://pathtoscrubs.com/exams/nln-nex/updates/#update-2026-12-12-current-practice",
+        "title": "NLN Nursing Entrance Exam (NEX) Updates & Feedback"
+      }
+    },
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "thirdPartyDistributionChannels": []
+    }
+  },
+  "originalDestinations": [
+    "https://pathtoscrubs.com/app/#/topic-selection/nln-nex",
+    "https://pathtoscrubs.com/exams/nln-nex/free-practice-exam/#question-nln_nln-nex_t1_s1_lo4_APPLY-MCQ-P",
+    "https://pathtoscrubs.com/exams/nln-nex/updates/#update-2026-12-12-current-practice"
+  ],
+  "destinations": [
+    "https://pathtoscrubs.com/app/#/topic-selection/nln-nex",
+    "https://pathtoscrubs.com/exams/nln-nex/free-practice-exam/#question-nln_nln-nex_t1_s1_lo4_APPLY-MCQ-P",
+    "https://pathtoscrubs.com/exams/nln-nex/updates/#update-2026-12-12-current-practice"
+  ],
+  "request": {
+    "patch": {
+      "$set": {
+        "commentary": "The December 12 NLN Nursing Entrance Exam \\(NEX\\) release offered 300 questions in Path to Scrubs across Verbal, Mathematics and Science. Use context to interpret a word or estimate a quantity, then compare your reasoning with the explanation.\n\nChoose a topic in Path to Scrubs\nhttps://pathtoscrubs.com/app/\\#/topic-selection/nln-nex\n\nA task calls for approximately 30 meters, and both 29 and 31 meters are accepted. What does \u201capproximately\u201d mean in that context?\n\nTry the free question and check the explanation\nhttps://pathtoscrubs.com/exams/nln-nex/free-practice-exam/\\#question-nln\\_nln-nex\\_t1\\_s1\\_lo4\\_APPLY-MCQ-P\n\nRelease details and study resources\nhttps://pathtoscrubs.com/exams/nln-nex/updates/\\#update-2026-12-12-current-practice\n\n{hashtag|\\#|NLN} {hashtag|\\#|NEX} {hashtag|\\#|Nursing}"
+      }
+    }
+  },
+  "requestSha256": "5e5a5a180b69862568ab7deeadb256b3b14333b9e1ddae1bc5454ec3533e6d98",
+  "sampleIdentity": {
+    "url": "https://pathtoscrubs.com/exams/nln-nex/free-practice-exam/#question-nln_nln-nex_t1_s1_lo4_APPLY-MCQ-P",
+    "itemAnchor": "question-nln_nln-nex_t1_s1_lo4_APPLY-MCQ-P",
+    "sourceId": "nln_nln-nex_t1_s1_lo4_APPLY-MCQ-P",
+    "sourceHash": "bdda107332ed338a57185708f9bbc5f0e00527eeeed7925f38d3896a17e0af03",
+    "renderedSha256": "fd0e1a1f4615a660ce36ad8646b2cca46d540ca61f21ff27ee06cc1bb246a530"
+  },
+  "archivedPredecessor": "PathToScrubs.com/docs/linkedin/marketing/reconciliation-20261215/previous-revisions/7537550738390949888.json",
+  "preWrite": {
+    "id": "urn:li:share:7537550738390949888",
+    "author": "urn:li:organization:321641",
+    "publishedAt": 1797092137110,
+    "createdAt": 1797092137110,
+    "content": {
+      "article": {
+        "description": "See the current NLN NEX practice collection: 300 original questions, free explained samples and a way to report feedback.",
+        "thumbnail": "urn:li:image:D5610AQHSNKO27Y-VnA",
+        "source": "https://pathtoscrubs.com/exams/nln-nex/updates/#update-2026-12-12-current-practice",
+        "title": "NLN Nursing Entrance Exam (NEX) Updates & Feedback"
+      }
+    },
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "thirdPartyDistributionChannels": []
+    },
+    "isReshareDisabledByAuthor": false,
+    "lastModifiedAt": 1797312055383,
+    "commentary": "A task calls for approximately 30 meters, and both 29 and 31 meters are accepted. What does \u201capproximately\u201d mean in that context?\n\nOpen NLN NEX in the Web App and choose a topic:\nhttps://lnkd.in/gbDzhsJy\n\nThe free NLN NEX example asks you to use the surrounding information to choose the meaning of a word. Its explanation distinguishes an estimate from an exact value, minimum or maximum.\n\nPath to Scrubs offers 300 original NLN Nursing Entrance Exam practice questions across Verbal, Mathematics and Science. Practice connecting language, numbers and evidence, then check the reasoning behind your answer.\n\nTry the vocabulary example: https://lnkd.in/gUhVXr9M\n\nCurrent practice and resources: https://lnkd.in/gDNiZZa9\n\n{hashtag|\\#|NLN} {hashtag|\\#|NEX} {hashtag|\\#|Nursing}"
+  },
+  "preWriteAtUtc": "2026-12-15T15:05:58.803859+00:00",
+  "acceptedAtUtc": "2026-12-15T15:05:59.354797+00:00",
+  "readback": {
+    "id": "urn:li:share:7537550738390949888",
+    "author": "urn:li:organization:321641",
+    "publishedAt": 1797092137110,
+    "createdAt": 1797092137110,
+    "content": {
+      "article": {
+        "description": "See the current NLN NEX practice collection: 300 original questions, free explained samples and a way to report feedback.",
+        "thumbnail": "urn:li:image:D5610AQHSNKO27Y-VnA",
+        "source": "https://pathtoscrubs.com/exams/nln-nex/updates/#update-2026-12-12-current-practice",
+        "title": "NLN Nursing Entrance Exam (NEX) Updates & Feedback"
+      }
+    },
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "thirdPartyDistributionChannels": []
+    },
+    "isReshareDisabledByAuthor": false,
+    "lastModifiedAt": 1797347159432,
+    "commentary": "The December 12 NLN Nursing Entrance Exam \\(NEX\\) release offered 300 questions in Path to Scrubs across Verbal, Mathematics and Science. Use context to interpret a word or estimate a quantity, then compare your reasoning with the explanation.\n\nChoose a topic in Path to Scrubs\nhttps://lnkd.in/gbDzhsJy\n\nA task calls for approximately 30 meters, and both 29 and 31 meters are accepted. What does \u201capproximately\u201d mean in that context?\n\nTry the free question and check the explanation\nhttps://lnkd.in/gUhVXr9M\n\nRelease details and study resources\nhttps://lnkd.in/gDNiZZa9\n\n{hashtag|\\#|NLN} {hashtag|\\#|NEX} {hashtag|\\#|Nursing}"
+  },
+  "verifiedAtUtc": "2026-12-15T15:05:59.568580+00:00",
+  "readbackLinks": {
+    "https://lnkd.in/gbDzhsJy": "https://pathtoscrubs.com/app/#/topic-selection/nln-nex",
+    "https://lnkd.in/gUhVXr9M": "https://pathtoscrubs.com/exams/nln-nex/free-practice-exam/#question-nln_nln-nex_t1_s1_lo4_APPLY-MCQ-P",
+    "https://lnkd.in/gDNiZZa9": "https://pathtoscrubs.com/exams/nln-nex/updates/#update-2026-12-12-current-practice"
+  },
+  "revision": "PathToScrubs.com/docs/linkedin/qbank/341578ba2d13b5a248048e4e726a6a83871d51ed215ceb6e39dad4053671172c/caption-revision.json",
+  "revisionSha256": "3e81fb2b8e7c60a6d664b3b8e67a83a5f5ab5c5b71aa64d57bff9c77b2c164ad"
+}

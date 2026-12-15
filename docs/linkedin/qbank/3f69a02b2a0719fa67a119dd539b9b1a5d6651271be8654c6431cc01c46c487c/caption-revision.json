@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "status": "verified",
+  "releaseKey": "qbank:scrubs:nha-cet:release-2026-12-15",
+  "postUrn": "urn:li:share:7538493838043095040",
+  "author": "urn:li:organization:321641",
+  "originalPostSha256": "02f804adcf6b0c46371ecdccf42b4e85543bc30efbecff127be3a092030f9531",
+  "approvedCaption": "Path to Scrubs launched NHA CET practice with 300 single-answer questions on patient care, electrode placement, EKG acquisition and rhythm interpretation. Use calibrated strips to check the baseline, polarity and gain before calculating an amplitude.\n\nChoose a topic in Path to Scrubs\nhttps://pathtoscrubs.com/app/#/topic-selection/nha-cet\n\nA teaching ECG shows an S-wave trough 2.50 mm below its local baseline at a gain of 10 mm/mV. What is its signed amplitude?\n\nTry the free question and check the explanation\nhttps://pathtoscrubs.com/exams/nha-cet/free-practice-exam/#question-9\n\nThis bank uses NHA\u2019s 2026 job-analysis plan announced for winter 2027/2028. Check which plan applies to your exam. The free review includes a full PDF, six printable reference sheets and a compact PDF.\n\nRelease details and study resources\nhttps://pathtoscrubs.com/exams/nha-cet/updates/#release-2026-12-15\n\n#NHA #CET #EKG",
+  "captionSha256": "75e2190303033c7385edc6875a5ec924a4df3d52be53e62374c30e1a0333cc29",
+  "hashtags": [
+    "NHA",
+    "CET",
+    "EKG"
+  ],
+  "originalContent": {
+    "article": {
+      "description": "Practise NHA CET patient care, EKG acquisition and rhythm reasoning with 300 original questions, explanations, ten free samples, a full review PDF and six printable reference sheets.",
+      "thumbnail": "urn:li:image:D5610AQEYC-4RO-sxEA",
+      "source": "https://pathtoscrubs.com/app/#/topic-selection/nha-cet",
+      "title": "NHA Certified EKG Technician (CET)"
+    }
+  },
+  "originalContentSha256": "77037687265ca56ff0d07e865f350b6ec4eb241d6bb7c06d5734214b8d5e5f3a",
+  "verifiedAtUtc": "2026-12-15T15:05:59.563924+00:00",
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7538493838043095040/",
+  "readbackCommentarySha256": "9f914273a33074aa57e8b2c810b3bf768457ba55968202978b5d65db84019457",
+  "readbackEvidence": "PathToScrubs.com/docs/linkedin/marketing/reconciliation-20261215/posts/7538493838043095040.json",
+  "requestSha256": "24a5b9fa97fa54fa0a6743a4211487873496574afbabc2fe3def33e495ad9dc5",
+  "application": "Scrubs",
+  "examId": "nha-cet",
+  "appUrl": "https://pathtoscrubs.com/app/#/topic-selection/nha-cet",
+  "sampleIdentity": {
+    "url": "https://pathtoscrubs.com/exams/nha-cet/free-practice-exam/#question-9",
+    "itemAnchor": "question-9",
+    "sourceId": "nha_nha-cet_t3_s4_lo5_APPLY-MCQ-P",
+    "sourceHash": "7a7034927a11dac2b8209c8a9cb780326bee89744ab35d0e49765a474c0d28c3",
+    "renderedSha256": "9f6fe0796b993ea56a96d48a862daacba2117a66e3b744039470b1213ff2731d"
+  }
+}

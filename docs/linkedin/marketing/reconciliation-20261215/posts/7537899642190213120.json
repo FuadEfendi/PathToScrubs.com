@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "status": "verified",
+  "releaseKey": "qbank:scrubs:nha-ccma:update-2026-12-13",
+  "postUrn": "urn:li:share:7537899642190213120",
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537899642190213120/",
+  "application": "Scrubs",
+  "sourceEvidence": "PathToScrubs.com/docs/linkedin/qbank/8597997de2cceb131ad41d038f2a689f055e5a549fc6a6884c6adbb83fcfaf0f/publication.json and the verified original caption, sample and release record",
+  "publication": "PathToScrubs.com/docs/linkedin/qbank/8597997de2cceb131ad41d038f2a689f055e5a549fc6a6884c6adbb83fcfaf0f/publication.json",
+  "publicationSha256": "a0111e448a746c3907d5ff1ae87bef0b77f64bf861ebb4f6d2341d6533412d41",
+  "originalPost": "PathToScrubs.com/docs/linkedin/qbank/8597997de2cceb131ad41d038f2a689f055e5a549fc6a6884c6adbb83fcfaf0f/post.txt",
+  "originalPostSha256": "8bc5204d1b7e149c128532b8f83e2465ec777625547c9fac5445dac50257635d",
+  "predecessorRevisionSha256": "15246dfdb4874653d24d30374a7b37d13485a3f3e5e3e6fb40b7244ff6129d18",
+  "predecessorRevision": "PathToScrubs.com/docs/linkedin/qbank/8597997de2cceb131ad41d038f2a689f055e5a549fc6a6884c6adbb83fcfaf0f/caption-revision.json",
+  "approvedCaption": "Path to Scrubs released 300 NHA CCMA questions on December 13. Practise clinical and administrative decisions, then use the worked explanations to compare methods such as measuring R-R intervals and counting beats on an ECG.\n\nChoose a topic in Path to Scrubs\nhttps://pathtoscrubs.com/app/#/topic-selection/nha-ccma\n\nThree beats appear in a three-second ECG strip. What ventricular rate does the mean of the complete R-R intervals support?\n\nTry the free question and check the explanation\nhttps://pathtoscrubs.com/exams/nha-ccma/free-practice-exam/#question-6\n\nRelease details and study resources\nhttps://pathtoscrubs.com/exams/nha-ccma/updates/#update-2026-12-13\n\n#NHA #CCMA #MedicalAssisting",
+  "captionSha256": "0945ca00712e57e804f770809a6038163ad8e52b4687f44c6da15a410d1265f8",
+  "hashtags": [
+    "NHA",
+    "CCMA",
+    "MedicalAssisting"
+  ],
+  "originalCommentarySha256": "c48c042dd57634e034ce01b3da2611c21919b0d11025f05af40501565b071ebf",
+  "originalContentSha256": "5aa9317a712979002a69b69cb431acf392d5baa123b2cc32dcf364043895fb41",
+  "baselineObservedAtUtc": "2026-12-15T14:54:03.386989+00:00",
+  "before": {
+    "id": "urn:li:share:7537899642190213120",
+    "createdAt": 1797175322274,
+    "lastModifiedAt": 1797312059020,
+    "publishedAt": 1797175322274,
+    "lifecycleState": "PUBLISHED",
+    "visibility": "PUBLIC",
+    "author": "urn:li:organization:321641",
+    "commentary": "Three beats appear in a three-second ECG strip. What ventricular rate does the mean of the complete R-R intervals support?\n\nOpen NHA CCMA in the Web App and choose a topic:\nhttps://lnkd.in/gXrx8KcX\n\nWork through the calibrated strip, then open the explanation to compare the interval method with a simple beat-count shortcut.\n\nPath to Scrubs now offers 300 original NHA CCMA practice questions with worked explanations. Practise clinical and administrative decisions, check your reasoning and use missed questions to focus your next study session.\n\nTry the ECG question and nine more free samples:\nhttps://lnkd.in/gUCkYDy5\n\nRelease details and printable review resources:\nhttps://lnkd.in/gD6Nfkp9\n\n{hashtag|\\#|NHA} {hashtag|\\#|CCMA} {hashtag|\\#|MedicalAssisting}",
+    "content": {
+      "article": {
+        "description": "Read the NHA CCMA practice release record and find out how to share feedback on a question or explanation.",
+        "thumbnail": "urn:li:image:D5610AQEsKGXLIfKHZQ",
+        "source": "https://pathtoscrubs.com/exams/nha-ccma/updates/#update-2026-12-13",
+        "title": "NHA CCMA Updates & Feedback"
+      }
+    },
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "thirdPartyDistributionChannels": []
+    }
+  },
+  "originalDestinations": [
+    "https://pathtoscrubs.com/app/#/topic-selection/nha-ccma",
+    "https://pathtoscrubs.com/exams/nha-ccma/free-practice-exam/#question-6",
+    "https://pathtoscrubs.com/exams/nha-ccma/updates/#update-2026-12-13"
+  ],
+  "destinations": [
+    "https://pathtoscrubs.com/app/#/topic-selection/nha-ccma",
+    "https://pathtoscrubs.com/exams/nha-ccma/free-practice-exam/#question-6",
+    "https://pathtoscrubs.com/exams/nha-ccma/updates/#update-2026-12-13"
+  ],
+  "request": {
+    "patch": {
+      "$set": {
+        "commentary": "Path to Scrubs released 300 NHA CCMA questions on December 13. Practise clinical and administrative decisions, then use the worked explanations to compare methods such as measuring R-R intervals and counting beats on an ECG.\n\nChoose a topic in Path to Scrubs\nhttps://pathtoscrubs.com/app/\\#/topic-selection/nha-ccma\n\nThree beats appear in a three-second ECG strip. What ventricular rate does the mean of the complete R-R intervals support?\n\nTry the free question and check the explanation\nhttps://pathtoscrubs.com/exams/nha-ccma/free-practice-exam/\\#question-6\n\nRelease details and study resources\nhttps://pathtoscrubs.com/exams/nha-ccma/updates/\\#update-2026-12-13\n\n{hashtag|\\#|NHA} {hashtag|\\#|CCMA} {hashtag|\\#|MedicalAssisting}"
+      }
+    }
+  },
+  "requestSha256": "ecbba6f82e76a7a2cdcd46a1144cf2890889b32f021b8e779b24c151802a29db",
+  "sampleIdentity": {
+    "url": "https://pathtoscrubs.com/exams/nha-ccma/free-practice-exam/#question-6",
+    "itemAnchor": "question-6",
+    "sourceId": "nha_nha-ccma_t3_s25_lo1_APPLY-MCQ-P",
+    "sourceHash": "1ae17b3a8f14cfeefe2bf8878d1edf41ec8b888ee19c32f7a5c0326d4ca506c0",
+    "renderedSha256": "cc367f7997abbc05476b975a5dd085cd87aceb94f32f71760c9ffa3ea19e9f79"
+  },
+  "archivedPredecessor": "PathToScrubs.com/docs/linkedin/marketing/reconciliation-20261215/previous-revisions/7537899642190213120.json",
+  "preWrite": {
+    "id": "urn:li:share:7537899642190213120",
+    "author": "urn:li:organization:321641",
+    "publishedAt": 1797175322274,
+    "createdAt": 1797175322274,
+    "content": {
+      "article": {
+        "description": "Read the NHA CCMA practice release record and find out how to share feedback on a question or explanation.",
+        "thumbnail": "urn:li:image:D5610AQEsKGXLIfKHZQ",
+        "source": "https://pathtoscrubs.com/exams/nha-ccma/updates/#update-2026-12-13",
+        "title": "NHA CCMA Updates & Feedback"
+      }
+    },
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "thirdPartyDistributionChannels": []
+    },
+    "isReshareDisabledByAuthor": false,
+    "lastModifiedAt": 1797312059020,
+    "commentary": "Three beats appear in a three-second ECG strip. What ventricular rate does the mean of the complete R-R intervals support?\n\nOpen NHA CCMA in the Web App and choose a topic:\nhttps://lnkd.in/gXrx8KcX\n\nWork through the calibrated strip, then open the explanation to compare the interval method with a simple beat-count shortcut.\n\nPath to Scrubs now offers 300 original NHA CCMA practice questions with worked explanations. Practise clinical and administrative decisions, check your reasoning and use missed questions to focus your next study session.\n\nTry the ECG question and nine more free samples:\nhttps://lnkd.in/gUCkYDy5\n\nRelease details and printable review resources:\nhttps://lnkd.in/gD6Nfkp9\n\n{hashtag|\\#|NHA} {hashtag|\\#|CCMA} {hashtag|\\#|MedicalAssisting}"
+  },
+  "preWriteAtUtc": "2026-12-15T15:05:56.258935+00:00",
+  "acceptedAtUtc": "2026-12-15T15:05:56.958139+00:00",
+  "readback": {
+    "id": "urn:li:share:7537899642190213120",
+    "author": "urn:li:organization:321641",
+    "publishedAt": 1797175322274,
+    "createdAt": 1797175322274,
+    "content": {
+      "article": {
+        "description": "Read the NHA CCMA practice release record and find out how to share feedback on a question or explanation.",
+        "thumbnail": "urn:li:image:D5610AQEsKGXLIfKHZQ",
+        "source": "https://pathtoscrubs.com/exams/nha-ccma/updates/#update-2026-12-13",
+        "title": "NHA CCMA Updates & Feedback"
+      }
+    },
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "thirdPartyDistributionChannels": []
+    },
+    "isReshareDisabledByAuthor": false,
+    "lastModifiedAt": 1797347156911,
+    "commentary": "Path to Scrubs released 300 NHA CCMA questions on December 13. Practise clinical and administrative decisions, then use the worked explanations to compare methods such as measuring R-R intervals and counting beats on an ECG.\n\nChoose a topic in Path to Scrubs\nhttps://lnkd.in/gXrx8KcX\n\nThree beats appear in a three-second ECG strip. What ventricular rate does the mean of the complete R-R intervals support?\n\nTry the free question and check the explanation\nhttps://lnkd.in/gUCkYDy5\n\nRelease details and study resources\nhttps://lnkd.in/gD6Nfkp9\n\n{hashtag|\\#|NHA} {hashtag|\\#|CCMA} {hashtag|\\#|MedicalAssisting}"
+  },
+  "verifiedAtUtc": "2026-12-15T15:05:57.202743+00:00",
+  "readbackLinks": {
+    "https://lnkd.in/gXrx8KcX": "https://pathtoscrubs.com/app/#/topic-selection/nha-ccma",
+    "https://lnkd.in/gUCkYDy5": "https://pathtoscrubs.com/exams/nha-ccma/free-practice-exam/#question-6",
+    "https://lnkd.in/gD6Nfkp9": "https://pathtoscrubs.com/exams/nha-ccma/updates/#update-2026-12-13"
+  },
+  "revision": "PathToScrubs.com/docs/linkedin/qbank/8597997de2cceb131ad41d038f2a689f055e5a549fc6a6884c6adbb83fcfaf0f/caption-revision.json",
+  "revisionSha256": "588211cc814ca9a966149e09eead0e0a7b4efe0b7ba2e7d407c5ff816462e710"
+}

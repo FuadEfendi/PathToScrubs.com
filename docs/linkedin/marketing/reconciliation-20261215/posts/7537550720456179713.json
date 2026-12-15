@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "status": "verified",
+  "releaseKey": "qbank:scrubs:hesi-a2:update-2026-12-12-current-practice",
+  "postUrn": "urn:li:share:7537550720456179713",
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537550720456179713/",
+  "application": "Scrubs",
+  "sourceEvidence": "PathToScrubs.com/docs/linkedin/qbank/c1a39b7c854d12281598c764ed42133d8dc0e1ab866308a5ce3b8bd7343f2560/publication.json and the verified original caption, sample and release record",
+  "publication": "PathToScrubs.com/docs/linkedin/qbank/c1a39b7c854d12281598c764ed42133d8dc0e1ab866308a5ce3b8bd7343f2560/publication.json",
+  "publicationSha256": "3e8226f1546cc3001932cdd476cb4d0f222777d6ac4292b4131a9a3cfde11efa",
+  "originalPost": "PathToScrubs.com/docs/linkedin/qbank/c1a39b7c854d12281598c764ed42133d8dc0e1ab866308a5ce3b8bd7343f2560/post.txt",
+  "originalPostSha256": "a1ada6800657a4721d302c072866f8f6280f87a2ac509589c55a6043c743dd7d",
+  "predecessorRevisionSha256": "0522bca485de11ff13f1a50e3b80e0bda8a6c6c59569132dd477765b1bf782fa",
+  "predecessorRevision": "PathToScrubs.com/docs/linkedin/qbank/c1a39b7c854d12281598c764ed42133d8dc0e1ab866308a5ce3b8bd7343f2560/caption-revision.json",
+  "approvedCaption": "The December 12 HESI A2 release offered 300 questions in Path to Scrubs. Practise the modules your school requires and use the worked explanations to spot errors such as regrouping a whole number when subtracting fractions.\n\nChoose a topic in Path to Scrubs\nhttps://pathtoscrubs.com/app/#/topic-selection/hesi-a2\n\nYou have 9 yards of ribbon and use 2\u215d yards. How much remains?\n\nTry the free question and check the explanation\nhttps://pathtoscrubs.com/exams/hesi-a2/free-practice-exam/#question-elsevier_hesi-a2_t1_s2_lo6_APPLY-MCQ-P\n\nThe bank covers Math, Reading, Vocabulary, Grammar, Biology, Chemistry, and Anatomy and Physiology.\n\nRelease details and study resources\nhttps://pathtoscrubs.com/exams/hesi-a2/updates/#update-2026-12-12-current-practice\n\n#Elsevier #HESIA2 #Nursing",
+  "captionSha256": "591a545f0a068922c7491893822079670fa4ff18c560247454c3b66075177241",
+  "hashtags": [
+    "Elsevier",
+    "HESIA2",
+    "Nursing"
+  ],
+  "originalCommentarySha256": "f04c21029b089b01808848fdece7f84b821e5dde92787d82109d27c7092d9f57",
+  "originalContentSha256": "a549629037300d3b891a7447831e7f838b36985b188c2e4c34d0c3aef4b12805",
+  "baselineObservedAtUtc": "2026-12-15T14:54:03.386989+00:00",
+  "before": {
+    "id": "urn:li:share:7537550720456179713",
+    "createdAt": 1797092132864,
+    "lastModifiedAt": 1797312070129,
+    "publishedAt": 1797092132864,
+    "lifecycleState": "PUBLISHED",
+    "visibility": "PUBLIC",
+    "author": "urn:li:organization:321641",
+    "commentary": "You have 9 yards of ribbon and use 2\u215d yards. How much remains?\n\nOpen HESI A2 in the Web App and choose a topic:\nhttps://lnkd.in/gAdpFryB\n\nTry the free HESI A2 example, then follow the worked subtraction. The explanation shows how regrouping the whole number makes the fraction calculation possible\u2014and where the alternatives go wrong.\n\nPath to Scrubs has 300 original HESI A2 practice questions across Math, Reading, Vocabulary, Grammar, Biology, Chemistry, and Anatomy and Physiology. Check which modules your school requires, then use practice and explanations to focus your preparation.\n\nTry the fraction question: https://lnkd.in/g7gNawFi\n\nCurrent practice and resources: https://lnkd.in/gpF4F\\_vc\n\n{hashtag|\\#|Elsevier} {hashtag|\\#|HESIA2} {hashtag|\\#|Nursing}",
+    "content": {
+      "article": {
+        "description": "See the current HESI A2 practice collection: 300 original questions, free explained samples and a way to report feedback.",
+        "thumbnail": "urn:li:image:D5610AQEeKsx84fvTGA",
+        "source": "https://pathtoscrubs.com/exams/hesi-a2/updates/#update-2026-12-12-current-practice",
+        "title": "HESI Admission Assessment (A2) Updates & Feedback"
+      }
+    },
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "thirdPartyDistributionChannels": []
+    }
+  },
+  "originalDestinations": [
+    "https://pathtoscrubs.com/app/#/topic-selection/hesi-a2",
+    "https://pathtoscrubs.com/exams/hesi-a2/free-practice-exam/#question-elsevier_hesi-a2_t1_s2_lo6_APPLY-MCQ-P",
+    "https://pathtoscrubs.com/exams/hesi-a2/updates/#update-2026-12-12-current-practice"
+  ],
+  "destinations": [
+    "https://pathtoscrubs.com/app/#/topic-selection/hesi-a2",
+    "https://pathtoscrubs.com/exams/hesi-a2/free-practice-exam/#question-elsevier_hesi-a2_t1_s2_lo6_APPLY-MCQ-P",
+    "https://pathtoscrubs.com/exams/hesi-a2/updates/#update-2026-12-12-current-practice"
+  ],
+  "request": {
+    "patch": {
+      "$set": {
+        "commentary": "The December 12 HESI A2 release offered 300 questions in Path to Scrubs. Practise the modules your school requires and use the worked explanations to spot errors such as regrouping a whole number when subtracting fractions.\n\nChoose a topic in Path to Scrubs\nhttps://pathtoscrubs.com/app/\\#/topic-selection/hesi-a2\n\nYou have 9 yards of ribbon and use 2\u215d yards. How much remains?\n\nTry the free question and check the explanation\nhttps://pathtoscrubs.com/exams/hesi-a2/free-practice-exam/\\#question-elsevier\\_hesi-a2\\_t1\\_s2\\_lo6\\_APPLY-MCQ-P\n\nThe bank covers Math, Reading, Vocabulary, Grammar, Biology, Chemistry, and Anatomy and Physiology.\n\nRelease details and study resources\nhttps://pathtoscrubs.com/exams/hesi-a2/updates/\\#update-2026-12-12-current-practice\n\n{hashtag|\\#|Elsevier} {hashtag|\\#|HESIA2} {hashtag|\\#|Nursing}"
+      }
+    }
+  },
+  "requestSha256": "2c90065bfa8083d2998e2fdc8b358b08090e12da1417710f12ba9bb8de2975ba",
+  "sampleIdentity": {
+    "url": "https://pathtoscrubs.com/exams/hesi-a2/free-practice-exam/#question-elsevier_hesi-a2_t1_s2_lo6_APPLY-MCQ-P",
+    "itemAnchor": "question-elsevier_hesi-a2_t1_s2_lo6_APPLY-MCQ-P",
+    "sourceId": "elsevier_hesi-a2_t1_s2_lo6_APPLY-MCQ-P",
+    "sourceHash": "82433c16a4809170977c283939aac0f4f5f3afba86db61f539f6af41c882f2a0",
+    "renderedSha256": "f9e512cc5b18f945d044e52101acab88704e9f6e544c645220a8f59dd4748f98"
+  },
+  "archivedPredecessor": "PathToScrubs.com/docs/linkedin/marketing/reconciliation-20261215/previous-revisions/7537550720456179713.json",
+  "preWrite": {
+    "id": "urn:li:share:7537550720456179713",
+    "author": "urn:li:organization:321641",
+    "publishedAt": 1797092132864,
+    "createdAt": 1797092132864,
+    "content": {
+      "article": {
+        "description": "See the current HESI A2 practice collection: 300 original questions, free explained samples and a way to report feedback.",
+        "thumbnail": "urn:li:image:D5610AQEeKsx84fvTGA",
+        "source": "https://pathtoscrubs.com/exams/hesi-a2/updates/#update-2026-12-12-current-practice",
+        "title": "HESI Admission Assessment (A2) Updates & Feedback"
+      }
+    },
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "thirdPartyDistributionChannels": []
+    },
+    "isReshareDisabledByAuthor": false,
+    "lastModifiedAt": 1797312070129,
+    "commentary": "You have 9 yards of ribbon and use 2\u215d yards. How much remains?\n\nOpen HESI A2 in the Web App and choose a topic:\nhttps://lnkd.in/gAdpFryB\n\nTry the free HESI A2 example, then follow the worked subtraction. The explanation shows how regrouping the whole number makes the fraction calculation possible\u2014and where the alternatives go wrong.\n\nPath to Scrubs has 300 original HESI A2 practice questions across Math, Reading, Vocabulary, Grammar, Biology, Chemistry, and Anatomy and Physiology. Check which modules your school requires, then use practice and explanations to focus your preparation.\n\nTry the fraction question: https://lnkd.in/g7gNawFi\n\nCurrent practice and resources: https://lnkd.in/gpF4F\\_vc\n\n{hashtag|\\#|Elsevier} {hashtag|\\#|HESIA2} {hashtag|\\#|Nursing}"
+  },
+  "preWriteAtUtc": "2026-12-15T15:05:55.335355+00:00",
+  "acceptedAtUtc": "2026-12-15T15:05:55.804161+00:00",
+  "readback": {
+    "id": "urn:li:share:7537550720456179713",
+    "author": "urn:li:organization:321641",
+    "publishedAt": 1797092132864,
+    "createdAt": 1797092132864,
+    "content": {
+      "article": {
+        "description": "See the current HESI A2 practice collection: 300 original questions, free explained samples and a way to report feedback.",
+        "thumbnail": "urn:li:image:D5610AQEeKsx84fvTGA",
+        "source": "https://pathtoscrubs.com/exams/hesi-a2/updates/#update-2026-12-12-current-practice",
+        "title": "HESI Admission Assessment (A2) Updates & Feedback"
+      }
+    },
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "thirdPartyDistributionChannels": []
+    },
+    "isReshareDisabledByAuthor": false,
+    "lastModifiedAt": 1797347155929,
+    "commentary": "The December 12 HESI A2 release offered 300 questions in Path to Scrubs. Practise the modules your school requires and use the worked explanations to spot errors such as regrouping a whole number when subtracting fractions.\n\nChoose a topic in Path to Scrubs\nhttps://lnkd.in/gAdpFryB\n\nYou have 9 yards of ribbon and use 2\u215d yards. How much remains?\n\nTry the free question and check the explanation\nhttps://lnkd.in/g7gNawFi\n\nThe bank covers Math, Reading, Vocabulary, Grammar, Biology, Chemistry, and Anatomy and Physiology.\n\nRelease details and study resources\nhttps://lnkd.in/gpF4F\\_vc\n\n{hashtag|\\#|Elsevier} {hashtag|\\#|HESIA2} {hashtag|\\#|Nursing}"
+  },
+  "verifiedAtUtc": "2026-12-15T15:05:57.199975+00:00",
+  "readbackLinks": {
+    "https://lnkd.in/gAdpFryB": "https://pathtoscrubs.com/app/#/topic-selection/hesi-a2",
+    "https://lnkd.in/g7gNawFi": "https://pathtoscrubs.com/exams/hesi-a2/free-practice-exam/#question-elsevier_hesi-a2_t1_s2_lo6_APPLY-MCQ-P",
+    "https://lnkd.in/gpF4F_vc": "https://pathtoscrubs.com/exams/hesi-a2/updates/#update-2026-12-12-current-practice"
+  },
+  "revision": "PathToScrubs.com/docs/linkedin/qbank/c1a39b7c854d12281598c764ed42133d8dc0e1ab866308a5ce3b8bd7343f2560/caption-revision.json",
+  "revisionSha256": "19b8489182a345a4a6d3eb8dcc5a327ee9e90d95c12666b9c8c0da6eb677beb9"
+}

@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "status": "verified",
+  "releaseKey": "qbank:scrubs:kaplan-knat:update-2026-12-12-current-practice",
+  "postUrn": "urn:li:share:7537550758376849408",
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537550758376849408/",
+  "application": "Scrubs",
+  "sourceEvidence": "PathToScrubs.com/docs/linkedin/qbank/918bd7b0647dda1ba8ed1e67f71d2953f91d3292a115ce0eb2320e6601e14be8/publication.json and the verified original caption, sample and release record",
+  "publication": "PathToScrubs.com/docs/linkedin/qbank/918bd7b0647dda1ba8ed1e67f71d2953f91d3292a115ce0eb2320e6601e14be8/publication.json",
+  "publicationSha256": "709d17701bd872afd6b0b92ecc5f1a8821cbb0b31359b78850dffec99ddb2194",
+  "originalPost": "PathToScrubs.com/docs/linkedin/qbank/918bd7b0647dda1ba8ed1e67f71d2953f91d3292a115ce0eb2320e6601e14be8/post.txt",
+  "originalPostSha256": "a9cc4deab9ea69d97b9d2e07849000568f32ad04225098ed0aa416e3f5c2e239",
+  "predecessorRevisionSha256": "663b9533edc9ea0af9a6492f7d54b80d57c22a948d31f942c8de8c5ec7436af0",
+  "predecessorRevision": "PathToScrubs.com/docs/linkedin/qbank/918bd7b0647dda1ba8ed1e67f71d2953f91d3292a115ce0eb2320e6601e14be8/caption-revision.json",
+  "approvedCaption": "The December 12 Kaplan Nursing Admission Test (KNAT) release offered 300 questions in Path to Scrubs across Reading, Mathematics, Writing and physiology. Practise separating an observation from a prediction and tracing it to the passage.\n\nChoose a topic in Path to Scrubs\nhttps://pathtoscrubs.com/app/#/topic-selection/kaplan-knat\n\nStaff predicted that moving a museum directory would leave newcomers asking for directions. Volunteers later observed visitors following wall arrows. Which claim does the passage actually support?\n\nTry the free question and check the explanation\nhttps://pathtoscrubs.com/exams/kaplan-knat/free-practice-exam/#question-kaplan_kaplan-knat_t1_s1_lo1_APPLY-MCQ-P\n\nConfirm the sections and testing conditions your nursing program requires.\n\nRelease details and study resources\nhttps://pathtoscrubs.com/exams/kaplan-knat/updates/#update-2026-12-12-current-practice\n\n#Kaplan #KNAT #Nursing",
+  "captionSha256": "e62941e4ccd9650ac4f1cc471d4700f97aa27b32492d20c78a4ffcf6ad4e7d14",
+  "hashtags": [
+    "Kaplan",
+    "KNAT",
+    "Nursing"
+  ],
+  "originalCommentarySha256": "92266a80174712d520b345fb23a5b5029dbdac6428825bf9f90cc83b5c0e8d94",
+  "originalContentSha256": "2c4425ca587b7378fce6e7a929bd194121e8c3cf0f8ae593a8d4505314cf30a2",
+  "baselineObservedAtUtc": "2026-12-15T14:54:03.386989+00:00",
+  "before": {
+    "id": "urn:li:share:7537550758376849408",
+    "createdAt": 1797092141868,
+    "lastModifiedAt": 1797312128482,
+    "publishedAt": 1797092141868,
+    "lifecycleState": "PUBLISHED",
+    "visibility": "PUBLIC",
+    "author": "urn:li:organization:321641",
+    "commentary": "Staff predicted that moving a museum directory would leave newcomers asking for directions. Volunteers later observed visitors following wall arrows. Which claim does the passage actually support?\n\nOpen Kaplan KNAT in the Web App and choose a topic:\nhttps://lnkd.in/gQ3CSuQ4\n\nThe free Kaplan Nursing Admission Test example asks you to distinguish a prediction from an observation and track exactly which visitors were studied. The explanation points back to the passage.\n\nPath to Scrubs has 300 original Kaplan KNAT practice questions covering Reading, Mathematics, Writing and physiology. Confirm your nursing program\u2019s required sections and testing conditions, then use focused practice and explanations to work on the gaps.\n\nRead the sample: https://lnkd.in/gA2q\\_t-4\n\nCurrent practice and resources: https://lnkd.in/gGG6JXjv\n\n{hashtag|\\#|Kaplan} {hashtag|\\#|KNAT} {hashtag|\\#|Nursing}",
+    "content": {
+      "article": {
+        "description": "See the current Kaplan KNAT practice collection: 300 original questions, free explained samples and a way to report feedback.",
+        "thumbnail": "urn:li:image:D5610AQGsPhFHm1_PYQ",
+        "source": "https://pathtoscrubs.com/exams/kaplan-knat/updates/#update-2026-12-12-current-practice",
+        "title": "Kaplan Nursing Admission Test (KNAT) Updates & Feedback"
+      }
+    },
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "thirdPartyDistributionChannels": []
+    }
+  },
+  "originalDestinations": [
+    "https://pathtoscrubs.com/app/#/topic-selection/kaplan-knat",
+    "https://pathtoscrubs.com/exams/kaplan-knat/free-practice-exam/#question-kaplan_kaplan-knat_t1_s1_lo1_APPLY-MCQ-P",
+    "https://pathtoscrubs.com/exams/kaplan-knat/updates/#update-2026-12-12-current-practice"
+  ],
+  "destinations": [
+    "https://pathtoscrubs.com/app/#/topic-selection/kaplan-knat",
+    "https://pathtoscrubs.com/exams/kaplan-knat/free-practice-exam/#question-kaplan_kaplan-knat_t1_s1_lo1_APPLY-MCQ-P",
+    "https://pathtoscrubs.com/exams/kaplan-knat/updates/#update-2026-12-12-current-practice"
+  ],
+  "request": {
+    "patch": {
+      "$set": {
+        "commentary": "The December 12 Kaplan Nursing Admission Test \\(KNAT\\) release offered 300 questions in Path to Scrubs across Reading, Mathematics, Writing and physiology. Practise separating an observation from a prediction and tracing it to the passage.\n\nChoose a topic in Path to Scrubs\nhttps://pathtoscrubs.com/app/\\#/topic-selection/kaplan-knat\n\nStaff predicted that moving a museum directory would leave newcomers asking for directions. Volunteers later observed visitors following wall arrows. Which claim does the passage actually support?\n\nTry the free question and check the explanation\nhttps://pathtoscrubs.com/exams/kaplan-knat/free-practice-exam/\\#question-kaplan\\_kaplan-knat\\_t1\\_s1\\_lo1\\_APPLY-MCQ-P\n\nConfirm the sections and testing conditions your nursing program requires.\n\nRelease details and study resources\nhttps://pathtoscrubs.com/exams/kaplan-knat/updates/\\#update-2026-12-12-current-practice\n\n{hashtag|\\#|Kaplan} {hashtag|\\#|KNAT} {hashtag|\\#|Nursing}"
+      }
+    }
+  },
+  "requestSha256": "339ea3f7dc011af76cd54f01293a72c6422d7d7c17811fb85aefde00d3f8d9c7",
+  "sampleIdentity": {
+    "url": "https://pathtoscrubs.com/exams/kaplan-knat/free-practice-exam/#question-kaplan_kaplan-knat_t1_s1_lo1_APPLY-MCQ-P",
+    "itemAnchor": "question-kaplan_kaplan-knat_t1_s1_lo1_APPLY-MCQ-P",
+    "sourceId": "kaplan_kaplan-knat_t1_s1_lo1_APPLY-MCQ-P",
+    "sourceHash": "f19b1f8fcebdfcdd25161616073ec78fedd34fa7e62f40de7c75b573aa6194ca",
+    "renderedSha256": "89baf42e5923391bf328ecdf0d5f0fe0e3250914b5246c34251af95ea7df40af"
+  },
+  "archivedPredecessor": "PathToScrubs.com/docs/linkedin/marketing/reconciliation-20261215/previous-revisions/7537550758376849408.json",
+  "preWrite": {
+    "id": "urn:li:share:7537550758376849408",
+    "author": "urn:li:organization:321641",
+    "publishedAt": 1797092141868,
+    "createdAt": 1797092141868,
+    "content": {
+      "article": {
+        "description": "See the current Kaplan KNAT practice collection: 300 original questions, free explained samples and a way to report feedback.",
+        "thumbnail": "urn:li:image:D5610AQGsPhFHm1_PYQ",
+        "source": "https://pathtoscrubs.com/exams/kaplan-knat/updates/#update-2026-12-12-current-practice",
+        "title": "Kaplan Nursing Admission Test (KNAT) Updates & Feedback"
+      }
+    },
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "thirdPartyDistributionChannels": []
+    },
+    "isReshareDisabledByAuthor": false,
+    "lastModifiedAt": 1797312128482,
+    "commentary": "Staff predicted that moving a museum directory would leave newcomers asking for directions. Volunteers later observed visitors following wall arrows. Which claim does the passage actually support?\n\nOpen Kaplan KNAT in the Web App and choose a topic:\nhttps://lnkd.in/gQ3CSuQ4\n\nThe free Kaplan Nursing Admission Test example asks you to distinguish a prediction from an observation and track exactly which visitors were studied. The explanation points back to the passage.\n\nPath to Scrubs has 300 original Kaplan KNAT practice questions covering Reading, Mathematics, Writing and physiology. Confirm your nursing program\u2019s required sections and testing conditions, then use focused practice and explanations to work on the gaps.\n\nRead the sample: https://lnkd.in/gA2q\\_t-4\n\nCurrent practice and resources: https://lnkd.in/gGG6JXjv\n\n{hashtag|\\#|Kaplan} {hashtag|\\#|KNAT} {hashtag|\\#|Nursing}"
+  },
+  "preWriteAtUtc": "2026-12-15T15:05:55.810235+00:00",
+  "acceptedAtUtc": "2026-12-15T15:05:56.253478+00:00",
+  "readback": {
+    "id": "urn:li:share:7537550758376849408",
+    "author": "urn:li:organization:321641",
+    "publishedAt": 1797092141868,
+    "createdAt": 1797092141868,
+    "content": {
+      "article": {
+        "description": "See the current Kaplan KNAT practice collection: 300 original questions, free explained samples and a way to report feedback.",
+        "thumbnail": "urn:li:image:D5610AQGsPhFHm1_PYQ",
+        "source": "https://pathtoscrubs.com/exams/kaplan-knat/updates/#update-2026-12-12-current-practice",
+        "title": "Kaplan Nursing Admission Test (KNAT) Updates & Feedback"
+      }
+    },
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "thirdPartyDistributionChannels": []
+    },
+    "isReshareDisabledByAuthor": false,
+    "lastModifiedAt": 1797347156406,
+    "commentary": "The December 12 Kaplan Nursing Admission Test \\(KNAT\\) release offered 300 questions in Path to Scrubs across Reading, Mathematics, Writing and physiology. Practise separating an observation from a prediction and tracing it to the passage.\n\nChoose a topic in Path to Scrubs\nhttps://lnkd.in/gQ3CSuQ4\n\nStaff predicted that moving a museum directory would leave newcomers asking for directions. Volunteers later observed visitors following wall arrows. Which claim does the passage actually support?\n\nTry the free question and check the explanation\nhttps://lnkd.in/gA2q\\_t-4\n\nConfirm the sections and testing conditions your nursing program requires.\n\nRelease details and study resources\nhttps://lnkd.in/gGG6JXjv\n\n{hashtag|\\#|Kaplan} {hashtag|\\#|KNAT} {hashtag|\\#|Nursing}"
+  },
+  "verifiedAtUtc": "2026-12-15T15:05:57.201310+00:00",
+  "readbackLinks": {
+    "https://lnkd.in/gQ3CSuQ4": "https://pathtoscrubs.com/app/#/topic-selection/kaplan-knat",
+    "https://lnkd.in/gA2q_t-4": "https://pathtoscrubs.com/exams/kaplan-knat/free-practice-exam/#question-kaplan_kaplan-knat_t1_s1_lo1_APPLY-MCQ-P",
+    "https://lnkd.in/gGG6JXjv": "https://pathtoscrubs.com/exams/kaplan-knat/updates/#update-2026-12-12-current-practice"
+  },
+  "revision": "PathToScrubs.com/docs/linkedin/qbank/918bd7b0647dda1ba8ed1e67f71d2953f91d3292a115ce0eb2320e6601e14be8/caption-revision.json",
+  "revisionSha256": "db30b5ca202ed46920eacf62a999184c0d7900d7da6ecb97447aa59ea51135e2"
+}

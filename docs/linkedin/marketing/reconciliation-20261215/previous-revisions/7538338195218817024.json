@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "status": "verified",
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "author": "urn:li:organization:321641",
+  "examId": "nha-cpt",
+  "releaseKey": "qbank:scrubs:nha-cpt:release-2026-12-14",
+  "postUrn": "urn:li:share:7538338195218817024",
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7538338195218817024/",
+  "startedAtUtc": "2026-12-15T05:20:24.630925+00:00",
+  "originalPostSha256": "57a5545182c729bc8a101bd542d811db5510f2b55f4f022db68a5442fcf3d784",
+  "originalCaption": "A child has 2.20 mL left in the facility's blood-draw allowance. The CBC needs whole blood; potassium and creatinine each need a separate plasma aliquot. Which available tube set meets every requirement with the smallest draw?\n\nOpen NHA CPT in the Web App and choose a topic:\nhttps://pathtoscrubs.com/app/#/topic-selection/nha-cpt\n\nTry the full NHA CPT sample, including its tube-fill and usable-plasma table:\nhttps://pathtoscrubs.com/exams/nha-cpt/free-practice-exam/#question-9\n\nPath to Scrubs now offers 300 original questions for the National Healthcareer Association Certified Phlebotomy Technician exam. Work through safety, patient preparation, routine and special collections, and specimen processing, with explanations for the best answer and every alternative. The sample shows how to distinguish blood collected from plasma available for testing.\n\nExplore ten free sample questions, the full review and printable reference sheets. Release details and feedback:\nhttps://pathtoscrubs.com/exams/nha-cpt/updates/#release-2026-12-14\n\n#NHACPT #Phlebotomy #PathToScrubs #TokenizerInc",
+  "originalContent": {
+    "article": {
+      "description": "See the NHA CPT practice release history, current question counts and feedback routes for Path to Scrubs' independent phlebotomy study resources.",
+      "thumbnail": "urn:li:image:D5610AQG0aplugG3ahw",
+      "source": "https://pathtoscrubs.com/exams/nha-cpt/updates/#release-2026-12-14",
+      "title": "NHA CPT Updates & Feedback"
+    }
+  },
+  "originalContentSha256": "546041aede0b3fa7994009d09ae08f233daa4cc1e1cacfd994f992f73556da18",
+  "approvedCaption": "A child has 2.20 mL left in the facility's blood-draw allowance. The CBC needs whole blood; potassium and creatinine each need a separate plasma aliquot. Which available tube set meets every requirement with the smallest draw?\n\nOpen NHA CPT in the Web App and choose a topic:\nhttps://pathtoscrubs.com/app/#/topic-selection/nha-cpt\n\nTry the full NHA CPT sample, including its tube-fill and usable-plasma table:\nhttps://pathtoscrubs.com/exams/nha-cpt/free-practice-exam/#question-9\n\nPath to Scrubs now offers 300 original questions for the National Healthcareer Association Certified Phlebotomy Technician exam. Work through safety, patient preparation, routine and special collections, and specimen processing, with explanations for the best answer and every alternative. The sample shows how to distinguish blood collected from plasma available for testing.\n\nExplore ten free sample questions, the full review and printable reference sheets. Release details and feedback:\nhttps://pathtoscrubs.com/exams/nha-cpt/updates/#release-2026-12-14\n\n#NHA #CPT #Phlebotomy",
+  "captionSha256": "12cf44c8206c7f45de5e6004cce615f303cba41035d0e473e4fabb87d438b508",
+  "captionFileSha256": "3f846faa6689f9018d403184c9c403ad65466484703fc16ee224c90bdcd3843a",
+  "hashtags": [
+    "NHA",
+    "CPT",
+    "Phlebotomy"
+  ],
+  "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/nha-cpt",
+  "browserProof": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/docs/qa/growth-social-reconciliation-20261214/webapp-topic-landings.json",
+    "sha256": "92ae582333f083b0795b5395a4bb56f74b199c81c3193f79eb372713a8087190"
+  },
+  "reviewFinding": "Preserved exact reviewed source copy and supporting links; first CTA opens verified exam topic selection. Reviewed vendor/exam/field tags replace publisher and website brands.",
+  "reviewedPlanSha256": "f221ac8829dffc21852e4d396ae7e1edaee47bd04cfdfcc3240552a61d72f6c7",
+  "requestSha256": "f5bbe005ee7d82717d0135bd0af2fcb9809dabf2d26c87fcc51ebf5b256dec82",
+  "request": {
+    "patch": {
+      "$set": {
+        "commentary": "A child has 2.20 mL left in the facility's blood-draw allowance. The CBC needs whole blood; potassium and creatinine each need a separate plasma aliquot. Which available tube set meets every requirement with the smallest draw?\n\nOpen NHA CPT in the Web App and choose a topic:\nhttps://pathtoscrubs.com/app/\\#/topic-selection/nha-cpt\n\nTry the full NHA CPT sample, including its tube-fill and usable-plasma table:\nhttps://pathtoscrubs.com/exams/nha-cpt/free-practice-exam/\\#question-9\n\nPath to Scrubs now offers 300 original questions for the National Healthcareer Association Certified Phlebotomy Technician exam. Work through safety, patient preparation, routine and special collections, and specimen processing, with explanations for the best answer and every alternative. The sample shows how to distinguish blood collected from plasma available for testing.\n\nExplore ten free sample questions, the full review and printable reference sheets. Release details and feedback:\nhttps://pathtoscrubs.com/exams/nha-cpt/updates/\\#release-2026-12-14\n\n{hashtag|\\#|NHA} {hashtag|\\#|CPT} {hashtag|\\#|Phlebotomy}"
+      }
+    }
+  },
+  "updatedFields": [
+    "commentary"
+  ],
+  "newPosts": 0,
+  "imageUploads": 0,
+  "deletions": 0,
+  "ads": 0,
+  "legacyCreationPackagePreserved": true,
+  "verifiedAtUtc": "2026-12-15T05:20:26.073126+00:00",
+  "samePost": true,
+  "sameAttachment": true,
+  "captionVerified": true,
+  "imageVerified": true,
+  "publicPublishedVerified": true,
+  "postObservation": {
+    "id": "urn:li:share:7538338195218817024",
+    "author": "urn:li:organization:321641",
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "content": {
+      "article": {
+        "description": "See the NHA CPT practice release history, current question counts and feedback routes for Path to Scrubs' independent phlebotomy study resources.",
+        "thumbnail": "urn:li:image:D5610AQG0aplugG3ahw",
+        "source": "https://pathtoscrubs.com/exams/nha-cpt/updates/#release-2026-12-14",
+        "title": "NHA CPT Updates & Feedback"
+      }
+    }
+  },
+  "imageObservation": {
+    "id": "urn:li:image:D5610AQG0aplugG3ahw",
+    "owner": "urn:li:organization:321641",
+    "status": "AVAILABLE"
+  }
+}

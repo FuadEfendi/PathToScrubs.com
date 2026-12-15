@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "status": "verified",
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "author": "urn:li:organization:321641",
+  "examId": "ati-teas-7",
+  "releaseKey": "qbank:scrubs:ati-teas-7:update-2026-12-12-current-practice",
+  "postUrn": "urn:li:share:7537550701242073090",
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537550701242073090/",
+  "startedAtUtc": "2026-12-15T05:20:51.123128+00:00",
+  "originalPostSha256": "21e6f967409424f6dfe8e6abb6f4b6d5434220e84d4ef4c7fa40a59102ef7244",
+  "originalCaption": "A table lists appointment counts by service, day and center. Which center handled the most bus-pass appointments on Saturday?\n\nThe free ATI TEAS 7 example asks you to select the right rows and column before comparing the numbers. Read the explanation to see why a larger total from another day or service does not answer the question.\n\nPath to Scrubs offers 300 original TEAS 7 practice questions across Reading, Math, Science, and English and Language Usage. Use focused practice and worked explanations to find the skill that needs another look.\n\nTry the table question: https://pathtoscrubs.com/exams/ati-teas-7/free-practice-exam/#question-ati_ati-teas-7_t1_s1_lo20_APPLY-MCQ-P\n\nCurrent practice and resources: https://pathtoscrubs.com/exams/ati-teas-7/updates/#update-2026-12-12-current-practice\n\n#TEAS7 #NursingSchool #PathToScrubs #TokenizerInc",
+  "originalContent": {
+    "article": {
+      "description": "See the current ATI TEAS 7 practice collection: 300 original questions, free explained samples and a way to report feedback.",
+      "thumbnail": "urn:li:image:D5610AQFxvLQ_pR2IBw",
+      "source": "https://pathtoscrubs.com/exams/ati-teas-7/updates/#update-2026-12-12-current-practice",
+      "title": "ATI TEAS 7 Updates & Feedback"
+    }
+  },
+  "originalContentSha256": "072d2b0b6817ca3e24db53a6f812ec17b114e22a625993b609007bc63364149f",
+  "approvedCaption": "A table lists appointment counts by service, day and center. Which center handled the most bus-pass appointments on Saturday?\n\nOpen ATI TEAS 7 in the Web App and choose a topic:\nhttps://pathtoscrubs.com/app/#/topic-selection/ati-teas-7\n\nThe free ATI TEAS 7 example asks you to select the right rows and column before comparing the numbers. Read the explanation to see why a larger total from another day or service does not answer the question.\n\nPath to Scrubs offers 300 original TEAS 7 practice questions across Reading, Math, Science, and English and Language Usage. Use focused practice and worked explanations to find the skill that needs another look.\n\nTry the table question: https://pathtoscrubs.com/exams/ati-teas-7/free-practice-exam/#question-ati_ati-teas-7_t1_s1_lo20_APPLY-MCQ-P\n\nCurrent practice and resources: https://pathtoscrubs.com/exams/ati-teas-7/updates/#update-2026-12-12-current-practice\n\n#ATI #TEAS7 #Nursing",
+  "captionSha256": "6bbcb5b48dd01b85766f32f9a5db001b44c70354cca2d07ebbc3951429184c43",
+  "captionFileSha256": "510f00f1c1d628abe4cb6cdc4acc63f8f3aa4a51b5f2454a475e272ea5ad5d64",
+  "hashtags": [
+    "ATI",
+    "TEAS7",
+    "Nursing"
+  ],
+  "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/ati-teas-7",
+  "browserProof": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/docs/qa/growth-social-reconciliation-20261214/webapp-topic-landings.json",
+    "sha256": "92ae582333f083b0795b5395a4bb56f74b199c81c3193f79eb372713a8087190"
+  },
+  "reviewFinding": "Preserved exact reviewed source copy and supporting links; first CTA opens verified exam topic selection. Reviewed vendor/exam/field tags replace publisher and website brands.",
+  "reviewedPlanSha256": "f221ac8829dffc21852e4d396ae7e1edaee47bd04cfdfcc3240552a61d72f6c7",
+  "requestSha256": "ea785e2d561917b9b3703777adba7eeea5ac2830a6698e0b5e96d3136e7e879c",
+  "request": {
+    "patch": {
+      "$set": {
+        "commentary": "A table lists appointment counts by service, day and center. Which center handled the most bus-pass appointments on Saturday?\n\nOpen ATI TEAS 7 in the Web App and choose a topic:\nhttps://pathtoscrubs.com/app/\\#/topic-selection/ati-teas-7\n\nThe free ATI TEAS 7 example asks you to select the right rows and column before comparing the numbers. Read the explanation to see why a larger total from another day or service does not answer the question.\n\nPath to Scrubs offers 300 original TEAS 7 practice questions across Reading, Math, Science, and English and Language Usage. Use focused practice and worked explanations to find the skill that needs another look.\n\nTry the table question: https://pathtoscrubs.com/exams/ati-teas-7/free-practice-exam/\\#question-ati\\_ati-teas-7\\_t1\\_s1\\_lo20\\_APPLY-MCQ-P\n\nCurrent practice and resources: https://pathtoscrubs.com/exams/ati-teas-7/updates/\\#update-2026-12-12-current-practice\n\n{hashtag|\\#|ATI} {hashtag|\\#|TEAS7} {hashtag|\\#|Nursing}"
+      }
+    }
+  },
+  "updatedFields": [
+    "commentary"
+  ],
+  "newPosts": 0,
+  "imageUploads": 0,
+  "deletions": 0,
+  "ads": 0,
+  "legacyCreationPackagePreserved": true,
+  "verifiedAtUtc": "2026-12-15T05:20:52.678063+00:00",
+  "samePost": true,
+  "sameAttachment": true,
+  "captionVerified": true,
+  "imageVerified": true,
+  "publicPublishedVerified": true,
+  "postObservation": {
+    "id": "urn:li:share:7537550701242073090",
+    "author": "urn:li:organization:321641",
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "content": {
+      "article": {
+        "description": "See the current ATI TEAS 7 practice collection: 300 original questions, free explained samples and a way to report feedback.",
+        "thumbnail": "urn:li:image:D5610AQFxvLQ_pR2IBw",
+        "source": "https://pathtoscrubs.com/exams/ati-teas-7/updates/#update-2026-12-12-current-practice",
+        "title": "ATI TEAS 7 Updates & Feedback"
+      }
+    }
+  },
+  "imageObservation": {
+    "id": "urn:li:image:D5610AQFxvLQ_pR2IBw",
+    "owner": "urn:li:organization:321641",
+    "status": "AVAILABLE"
+  }
+}

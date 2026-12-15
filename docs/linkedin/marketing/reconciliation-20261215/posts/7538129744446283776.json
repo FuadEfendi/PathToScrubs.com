@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "status": "verified",
+  "releaseKey": "qbank:scrubs:nha-cpct-a:release-2026-12-14",
+  "postUrn": "urn:li:share:7538129744446283776",
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7538129744446283776/",
+  "application": "Scrubs",
+  "sourceEvidence": "PathToScrubs.com/docs/linkedin/qbank/9f490d998962841ddfbfae3c27f13f0740cb9375f210f1ea0db4dd218ea149da/publication.json and the verified original caption, sample and release record",
+  "publication": "PathToScrubs.com/docs/linkedin/qbank/9f490d998962841ddfbfae3c27f13f0740cb9375f210f1ea0db4dd218ea149da/publication.json",
+  "publicationSha256": "515e7eb6d84aca2e91c25b9750c37388bf7eca30e332700325e94aff60702b3a",
+  "originalPost": "PathToScrubs.com/docs/linkedin/qbank/9f490d998962841ddfbfae3c27f13f0740cb9375f210f1ea0db4dd218ea149da/post.txt",
+  "originalPostSha256": "a33c60a6bb8718fd32289c923e7832d9af28740a58651093e3de2989bb2dbe46",
+  "predecessorRevisionSha256": "9f58a118e225e085f0ee048f1ecd165b9de973e7fc36fbd18e7160898916099f",
+  "predecessorRevision": "PathToScrubs.com/docs/linkedin/qbank/9f490d998962841ddfbfae3c27f13f0740cb9375f210f1ea0db4dd218ea149da/caption-revision.json",
+  "approvedCaption": "Path to Scrubs launched NHA CPCT/A practice with 300 single-answer questions across all five domains. Practise weighing a patient\u2019s symptoms alongside measurements, care instructions, specimen records and EKG findings.\n\nChoose a topic in Path to Scrubs\nhttps://pathtoscrubs.com/app/#/topic-selection/nha-cpct-a\n\nA patient becomes dizzy during a standing blood-pressure check, even though the numerical fall is below the usual cutoffs. What should the patient care technician do next?\n\nTry the free question and check the explanation\nhttps://pathtoscrubs.com/exams/nha-cpct-a/free-practice-exam/#question-1\n\nThis bank follows NHA\u2019s 2025 job-analysis plan for examinations beginning January 13, 2027. The study resources include a 42-page review PDF and six printable reference sheets with a separate compact PDF.\n\nRelease details and study resources\nhttps://pathtoscrubs.com/exams/nha-cpct-a/updates/#release-2026-12-14\n\n#NHA #CPCTA #PatientCare",
+  "captionSha256": "26fc671b38d468eb7e65f246756737d114eddbcccf3abbdf438ca8435aefadd8",
+  "hashtags": [
+    "NHA",
+    "CPCTA",
+    "PatientCare"
+  ],
+  "originalCommentarySha256": "b3be18d62d35da20ca5ee6ede60f5d49aeb3db43c221e54e4b9396c9c6d9155e",
+  "originalContentSha256": "a814a1f026a2843789b0b57a2fd7f7fc73f62ba1d02bca075af61edcfdbba7f8",
+  "baselineObservedAtUtc": "2026-12-15T14:54:03.386989+00:00",
+  "before": {
+    "id": "urn:li:share:7538129744446283776",
+    "createdAt": 1797230182978,
+    "lastModifiedAt": 1797312066346,
+    "publishedAt": 1797230182978,
+    "lifecycleState": "PUBLISHED",
+    "visibility": "PUBLIC",
+    "author": "urn:li:organization:321641",
+    "commentary": "A patient becomes dizzy during a standing blood-pressure check, even though the numerical fall is below the usual cutoffs. What should the patient care technician do next?\n\nOpen NHA CPCT/A in the Web App and choose a topic:\nhttps://lnkd.in/gfyPuQHK\n\nTry this original NHA CPCT/A question and compare your reasoning with the explanation:\nhttps://lnkd.in/gJ7cRzMB\n\nPath to Scrubs now offers 300 original single-answer questions across all five CPCT/A domains, with explanations for each choice. Practise interpreting patient observations, care instructions, specimen records and EKG evidence, then use a missed decision to choose what to review next.\n\nThe bank follows NHA's 2025 job-analysis plan for examinations beginning January 13, 2027. The study resources also include a full review article, a 42-page PDF and six printable reference sheets with a separate compact PDF.\n\nSee the release and open the practice bank:\nhttps://lnkd.in/gz7M5u-g\n\n{hashtag|\\#|NHA} {hashtag|\\#|CPCTA} {hashtag|\\#|PatientCare}",
+    "content": {
+      "article": {
+        "description": "See NHA CPCT/A practice-bank release details and how to report a specific question or study-resource concern to Path to Scrubs.",
+        "thumbnail": "urn:li:image:D5610AQFcKjvk7xXYyA",
+        "source": "https://pathtoscrubs.com/exams/nha-cpct-a/updates/#release-2026-12-14",
+        "title": "NHA CPCT/A Updates & Feedback"
+      }
+    },
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "thirdPartyDistributionChannels": []
+    }
+  },
+  "originalDestinations": [
+    "https://pathtoscrubs.com/app/#/topic-selection/nha-cpct-a",
+    "https://pathtoscrubs.com/exams/nha-cpct-a/free-practice-exam/#question-1",
+    "https://pathtoscrubs.com/exams/nha-cpct-a/updates/#release-2026-12-14"
+  ],
+  "destinations": [
+    "https://pathtoscrubs.com/app/#/topic-selection/nha-cpct-a",
+    "https://pathtoscrubs.com/exams/nha-cpct-a/free-practice-exam/#question-1",
+    "https://pathtoscrubs.com/exams/nha-cpct-a/updates/#release-2026-12-14"
+  ],
+  "request": {
+    "patch": {
+      "$set": {
+        "commentary": "Path to Scrubs launched NHA CPCT/A practice with 300 single-answer questions across all five domains. Practise weighing a patient\u2019s symptoms alongside measurements, care instructions, specimen records and EKG findings.\n\nChoose a topic in Path to Scrubs\nhttps://pathtoscrubs.com/app/\\#/topic-selection/nha-cpct-a\n\nA patient becomes dizzy during a standing blood-pressure check, even though the numerical fall is below the usual cutoffs. What should the patient care technician do next?\n\nTry the free question and check the explanation\nhttps://pathtoscrubs.com/exams/nha-cpct-a/free-practice-exam/\\#question-1\n\nThis bank follows NHA\u2019s 2025 job-analysis plan for examinations beginning January 13, 2027. The study resources include a 42-page review PDF and six printable reference sheets with a separate compact PDF.\n\nRelease details and study resources\nhttps://pathtoscrubs.com/exams/nha-cpct-a/updates/\\#release-2026-12-14\n\n{hashtag|\\#|NHA} {hashtag|\\#|CPCTA} {hashtag|\\#|PatientCare}"
+      }
+    }
+  },
+  "requestSha256": "d39dc4ab33110aeef272a0428aa712e2d2d40b5a008b2291d589502baa9a3f0a",
+  "sampleIdentity": {
+    "url": "https://pathtoscrubs.com/exams/nha-cpct-a/free-practice-exam/#question-1",
+    "itemAnchor": "question-1",
+    "sourceId": "nha_nha-cpct-a_t1_s3_lo3_APPLY-MCQ-P",
+    "sourceHash": "9e3262b1b18a40850428cde11b49e17574e8155327ec47fbcb594ee6e75f729e",
+    "renderedSha256": "4023fb62e982035011b4aea991bd1f9878f1c64f964295b299ec7e85542b5adb"
+  },
+  "archivedPredecessor": "PathToScrubs.com/docs/linkedin/marketing/reconciliation-20261215/previous-revisions/7538129744446283776.json",
+  "preWrite": {
+    "id": "urn:li:share:7538129744446283776",
+    "author": "urn:li:organization:321641",
+    "publishedAt": 1797230182978,
+    "createdAt": 1797230182978,
+    "content": {
+      "article": {
+        "description": "See NHA CPCT/A practice-bank release details and how to report a specific question or study-resource concern to Path to Scrubs.",
+        "thumbnail": "urn:li:image:D5610AQFcKjvk7xXYyA",
+        "source": "https://pathtoscrubs.com/exams/nha-cpct-a/updates/#release-2026-12-14",
+        "title": "NHA CPCT/A Updates & Feedback"
+      }
+    },
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "thirdPartyDistributionChannels": []
+    },
+    "isReshareDisabledByAuthor": false,
+    "lastModifiedAt": 1797312066346,
+    "commentary": "A patient becomes dizzy during a standing blood-pressure check, even though the numerical fall is below the usual cutoffs. What should the patient care technician do next?\n\nOpen NHA CPCT/A in the Web App and choose a topic:\nhttps://lnkd.in/gfyPuQHK\n\nTry this original NHA CPCT/A question and compare your reasoning with the explanation:\nhttps://lnkd.in/gJ7cRzMB\n\nPath to Scrubs now offers 300 original single-answer questions across all five CPCT/A domains, with explanations for each choice. Practise interpreting patient observations, care instructions, specimen records and EKG evidence, then use a missed decision to choose what to review next.\n\nThe bank follows NHA's 2025 job-analysis plan for examinations beginning January 13, 2027. The study resources also include a full review article, a 42-page PDF and six printable reference sheets with a separate compact PDF.\n\nSee the release and open the practice bank:\nhttps://lnkd.in/gz7M5u-g\n\n{hashtag|\\#|NHA} {hashtag|\\#|CPCTA} {hashtag|\\#|PatientCare}"
+  },
+  "preWriteAtUtc": "2026-12-15T15:05:57.901604+00:00",
+  "acceptedAtUtc": "2026-12-15T15:05:58.364332+00:00",
+  "readback": {
+    "id": "urn:li:share:7538129744446283776",
+    "author": "urn:li:organization:321641",
+    "publishedAt": 1797230182978,
+    "createdAt": 1797230182978,
+    "content": {
+      "article": {
+        "description": "See NHA CPCT/A practice-bank release details and how to report a specific question or study-resource concern to Path to Scrubs.",
+        "thumbnail": "urn:li:image:D5610AQFcKjvk7xXYyA",
+        "source": "https://pathtoscrubs.com/exams/nha-cpct-a/updates/#release-2026-12-14",
+        "title": "NHA CPCT/A Updates & Feedback"
+      }
+    },
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "thirdPartyDistributionChannels": []
+    },
+    "isReshareDisabledByAuthor": false,
+    "lastModifiedAt": 1797347158387,
+    "commentary": "Path to Scrubs launched NHA CPCT/A practice with 300 single-answer questions across all five domains. Practise weighing a patient\u2019s symptoms alongside measurements, care instructions, specimen records and EKG findings.\n\nChoose a topic in Path to Scrubs\nhttps://lnkd.in/gfyPuQHK\n\nA patient becomes dizzy during a standing blood-pressure check, even though the numerical fall is below the usual cutoffs. What should the patient care technician do next?\n\nTry the free question and check the explanation\nhttps://lnkd.in/gJ7cRzMB\n\nThis bank follows NHA\u2019s 2025 job-analysis plan for examinations beginning January 13, 2027. The study resources include a 42-page review PDF and six printable reference sheets with a separate compact PDF.\n\nRelease details and study resources\nhttps://lnkd.in/gz7M5u-g\n\n{hashtag|\\#|NHA} {hashtag|\\#|CPCTA} {hashtag|\\#|PatientCare}"
+  },
+  "verifiedAtUtc": "2026-12-15T15:05:59.565576+00:00",
+  "readbackLinks": {
+    "https://lnkd.in/gfyPuQHK": "https://pathtoscrubs.com/app/#/topic-selection/nha-cpct-a",
+    "https://lnkd.in/gJ7cRzMB": "https://pathtoscrubs.com/exams/nha-cpct-a/free-practice-exam/#question-1",
+    "https://lnkd.in/gz7M5u-g": "https://pathtoscrubs.com/exams/nha-cpct-a/updates/#release-2026-12-14"
+  },
+  "revision": "PathToScrubs.com/docs/linkedin/qbank/9f490d998962841ddfbfae3c27f13f0740cb9375f210f1ea0db4dd218ea149da/caption-revision.json",
+  "revisionSha256": "5d2bdccbe15efe1084e3407b1f1555f1d1ef8a46e09f8717d4f3d31c894cf559"
+}

@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "status": "verified",
+  "releaseKey": "qbank:scrubs:nha-cet:release-2026-12-15",
+  "postUrn": "urn:li:share:7538493838043095040",
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7538493838043095040/",
+  "application": "Scrubs",
+  "sourceEvidence": "PathToScrubs.com/docs/linkedin/qbank/3f69a02b2a0719fa67a119dd539b9b1a5d6651271be8654c6431cc01c46c487c/publication.json and the verified original caption, sample and release record",
+  "publication": "PathToScrubs.com/docs/linkedin/qbank/3f69a02b2a0719fa67a119dd539b9b1a5d6651271be8654c6431cc01c46c487c/publication.json",
+  "publicationSha256": "b42b49102653131ac7098c03512bbd4b8866aba07ef4e7bf26c134652fb2b6df",
+  "originalPost": "PathToScrubs.com/docs/linkedin/qbank/3f69a02b2a0719fa67a119dd539b9b1a5d6651271be8654c6431cc01c46c487c/post.txt",
+  "originalPostSha256": "02f804adcf6b0c46371ecdccf42b4e85543bc30efbecff127be3a092030f9531",
+  "predecessorRevisionSha256": null,
+  "predecessorRevision": null,
+  "approvedCaption": "Path to Scrubs launched NHA CET practice with 300 single-answer questions on patient care, electrode placement, EKG acquisition and rhythm interpretation. Use calibrated strips to check the baseline, polarity and gain before calculating an amplitude.\n\nChoose a topic in Path to Scrubs\nhttps://pathtoscrubs.com/app/#/topic-selection/nha-cet\n\nA teaching ECG shows an S-wave trough 2.50 mm below its local baseline at a gain of 10 mm/mV. What is its signed amplitude?\n\nTry the free question and check the explanation\nhttps://pathtoscrubs.com/exams/nha-cet/free-practice-exam/#question-9\n\nThis bank uses NHA\u2019s 2026 job-analysis plan announced for winter 2027/2028. Check which plan applies to your exam. The free review includes a full PDF, six printable reference sheets and a compact PDF.\n\nRelease details and study resources\nhttps://pathtoscrubs.com/exams/nha-cet/updates/#release-2026-12-15\n\n#NHA #CET #EKG",
+  "captionSha256": "75e2190303033c7385edc6875a5ec924a4df3d52be53e62374c30e1a0333cc29",
+  "hashtags": [
+    "NHA",
+    "CET",
+    "EKG"
+  ],
+  "originalCommentarySha256": "bdb09800e2dc706402d45459ea70e2578ce96ad6e46f5b6f543a8d043a3b2421",
+  "originalContentSha256": "77037687265ca56ff0d07e865f350b6ec4eb241d6bb7c06d5734214b8d5e5f3a",
+  "baselineObservedAtUtc": "2026-12-15T14:54:03.386989+00:00",
+  "before": {
+    "id": "urn:li:share:7538493838043095040",
+    "createdAt": 1797316989620,
+    "lastModifiedAt": 1797316994022,
+    "publishedAt": 1797316989620,
+    "lifecycleState": "PUBLISHED",
+    "visibility": "PUBLIC",
+    "author": "urn:li:organization:321641",
+    "commentary": "A teaching ECG shows an S-wave trough 2.50 mm below its local baseline at a gain of 10 mm/mV. What is its signed amplitude?\n\nOpen NHA CET in the Web App and choose a topic:\nhttps://lnkd.in/gtD\\_89tH\n\nPractise patient care, electrode placement, EKG acquisition and rhythm interpretation in Path to Scrubs with 300 original single-answer questions and worked explanations. Use the calibrated strip and measurement table in the free sample to check the baseline, polarity and gain before calculating.\n\nTry the full sample question and its explanation:\nhttps://lnkd.in/gZC3zyqZ\n\nThe bank uses NHA\u2019s published 2026 job-analysis plan announced for winter 2027/2028. Confirm the applicable exam plan with NHA. The study resources include a full review article and PDF, six printable reference sheets and a compact PDF.\n\nRelease details and feedback:\nhttps://lnkd.in/gEFgzrsV\n\n{hashtag|\\#|NHA} {hashtag|\\#|CET} {hashtag|\\#|EKG}",
+    "content": {
+      "article": {
+        "description": "Practise NHA CET patient care, EKG acquisition and rhythm reasoning with 300 original questions, explanations, ten free samples, a full review PDF and six printable reference sheets.",
+        "thumbnail": "urn:li:image:D5610AQEYC-4RO-sxEA",
+        "source": "https://pathtoscrubs.com/app/#/topic-selection/nha-cet",
+        "title": "NHA Certified EKG Technician (CET)"
+      }
+    },
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "thirdPartyDistributionChannels": []
+    }
+  },
+  "originalDestinations": [
+    "https://pathtoscrubs.com/app/#/topic-selection/nha-cet",
+    "https://pathtoscrubs.com/exams/nha-cet/free-practice-exam/#question-9",
+    "https://pathtoscrubs.com/exams/nha-cet/updates/#release-2026-12-15"
+  ],
+  "destinations": [
+    "https://pathtoscrubs.com/app/#/topic-selection/nha-cet",
+    "https://pathtoscrubs.com/exams/nha-cet/free-practice-exam/#question-9",
+    "https://pathtoscrubs.com/exams/nha-cet/updates/#release-2026-12-15"
+  ],
+  "request": {
+    "patch": {
+      "$set": {
+        "commentary": "Path to Scrubs launched NHA CET practice with 300 single-answer questions on patient care, electrode placement, EKG acquisition and rhythm interpretation. Use calibrated strips to check the baseline, polarity and gain before calculating an amplitude.\n\nChoose a topic in Path to Scrubs\nhttps://pathtoscrubs.com/app/\\#/topic-selection/nha-cet\n\nA teaching ECG shows an S-wave trough 2.50 mm below its local baseline at a gain of 10 mm/mV. What is its signed amplitude?\n\nTry the free question and check the explanation\nhttps://pathtoscrubs.com/exams/nha-cet/free-practice-exam/\\#question-9\n\nThis bank uses NHA\u2019s 2026 job-analysis plan announced for winter 2027/2028. Check which plan applies to your exam. The free review includes a full PDF, six printable reference sheets and a compact PDF.\n\nRelease details and study resources\nhttps://pathtoscrubs.com/exams/nha-cet/updates/\\#release-2026-12-15\n\n{hashtag|\\#|NHA} {hashtag|\\#|CET} {hashtag|\\#|EKG}"
+      }
+    }
+  },
+  "requestSha256": "24a5b9fa97fa54fa0a6743a4211487873496574afbabc2fe3def33e495ad9dc5",
+  "sampleIdentity": {
+    "url": "https://pathtoscrubs.com/exams/nha-cet/free-practice-exam/#question-9",
+    "itemAnchor": "question-9",
+    "sourceId": "nha_nha-cet_t3_s4_lo5_APPLY-MCQ-P",
+    "sourceHash": "7a7034927a11dac2b8209c8a9cb780326bee89744ab35d0e49765a474c0d28c3",
+    "renderedSha256": "9f6fe0796b993ea56a96d48a862daacba2117a66e3b744039470b1213ff2731d"
+  },
+  "preWrite": {
+    "id": "urn:li:share:7538493838043095040",
+    "author": "urn:li:organization:321641",
+    "publishedAt": 1797316989620,
+    "createdAt": 1797316989620,
+    "content": {
+      "article": {
+        "description": "Practise NHA CET patient care, EKG acquisition and rhythm reasoning with 300 original questions, explanations, ten free samples, a full review PDF and six printable reference sheets.",
+        "thumbnail": "urn:li:image:D5610AQEYC-4RO-sxEA",
+        "source": "https://pathtoscrubs.com/app/#/topic-selection/nha-cet",
+        "title": "NHA Certified EKG Technician (CET)"
+      }
+    },
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "thirdPartyDistributionChannels": []
+    },
+    "isReshareDisabledByAuthor": false,
+    "lastModifiedAt": 1797316994022,
+    "commentary": "A teaching ECG shows an S-wave trough 2.50 mm below its local baseline at a gain of 10 mm/mV. What is its signed amplitude?\n\nOpen NHA CET in the Web App and choose a topic:\nhttps://lnkd.in/gtD\\_89tH\n\nPractise patient care, electrode placement, EKG acquisition and rhythm interpretation in Path to Scrubs with 300 original single-answer questions and worked explanations. Use the calibrated strip and measurement table in the free sample to check the baseline, polarity and gain before calculating.\n\nTry the full sample question and its explanation:\nhttps://lnkd.in/gZC3zyqZ\n\nThe bank uses NHA\u2019s published 2026 job-analysis plan announced for winter 2027/2028. Confirm the applicable exam plan with NHA. The study resources include a full review article and PDF, six printable reference sheets and a compact PDF.\n\nRelease details and feedback:\nhttps://lnkd.in/gEFgzrsV\n\n{hashtag|\\#|NHA} {hashtag|\\#|CET} {hashtag|\\#|EKG}"
+  },
+  "preWriteAtUtc": "2026-12-15T15:05:57.440060+00:00",
+  "acceptedAtUtc": "2026-12-15T15:05:57.900002+00:00",
+  "readback": {
+    "id": "urn:li:share:7538493838043095040",
+    "author": "urn:li:organization:321641",
+    "publishedAt": 1797316989620,
+    "createdAt": 1797316989620,
+    "content": {
+      "article": {
+        "description": "Practise NHA CET patient care, EKG acquisition and rhythm reasoning with 300 original questions, explanations, ten free samples, a full review PDF and six printable reference sheets.",
+        "thumbnail": "urn:li:image:D5610AQEYC-4RO-sxEA",
+        "source": "https://pathtoscrubs.com/app/#/topic-selection/nha-cet",
+        "title": "NHA Certified EKG Technician (CET)"
+      }
+    },
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "distribution": {
+      "feedDistribution": "MAIN_FEED",
+      "thirdPartyDistributionChannels": []
+    },
+    "isReshareDisabledByAuthor": false,
+    "lastModifiedAt": 1797347157946,
+    "commentary": "Path to Scrubs launched NHA CET practice with 300 single-answer questions on patient care, electrode placement, EKG acquisition and rhythm interpretation. Use calibrated strips to check the baseline, polarity and gain before calculating an amplitude.\n\nChoose a topic in Path to Scrubs\nhttps://lnkd.in/gtD\\_89tH\n\nA teaching ECG shows an S-wave trough 2.50 mm below its local baseline at a gain of 10 mm/mV. What is its signed amplitude?\n\nTry the free question and check the explanation\nhttps://lnkd.in/gZC3zyqZ\n\nThis bank uses NHA\u2019s 2026 job-analysis plan announced for winter 2027/2028. Check which plan applies to your exam. The free review includes a full PDF, six printable reference sheets and a compact PDF.\n\nRelease details and study resources\nhttps://lnkd.in/gEFgzrsV\n\n{hashtag|\\#|NHA} {hashtag|\\#|CET} {hashtag|\\#|EKG}"
+  },
+  "verifiedAtUtc": "2026-12-15T15:05:59.563924+00:00",
+  "readbackLinks": {
+    "https://lnkd.in/gtD_89tH": "https://pathtoscrubs.com/app/#/topic-selection/nha-cet",
+    "https://lnkd.in/gZC3zyqZ": "https://pathtoscrubs.com/exams/nha-cet/free-practice-exam/#question-9",
+    "https://lnkd.in/gEFgzrsV": "https://pathtoscrubs.com/exams/nha-cet/updates/#release-2026-12-15"
+  },
+  "revision": "PathToScrubs.com/docs/linkedin/qbank/3f69a02b2a0719fa67a119dd539b9b1a5d6651271be8654c6431cc01c46c487c/caption-revision.json",
+  "revisionSha256": "4810c77dbd837cea9dfe11464ed43ed585297fa204e68e1861568bee8c4148e8"
+}
