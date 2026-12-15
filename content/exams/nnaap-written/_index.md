@@ -1,0 +1,44 @@
+---
+title: NNAAP Nurse Aide Written Knowledge Practice
+linkTitle: NNAAP Written
+description: Prepare for Credentia's National Nurse Aide Assessment Program (NNAAP) written knowledge with care-domain guides and study exercises. Check your state's handbook for skills testing and eligibility.
+layout: single
+exam_id: nnaap-written
+app_family: scrubs
+resource_category: clinical-certification
+date: 2026-12-15
+draft: true
+---
+
+The **National Nurse Aide Assessment Program (NNAAP)** tests entry-level nursing-assistant knowledge and practical skills. This section concerns **English written knowledge**: understanding routine care, recognizing meaningful observations, respecting residents and working within the nurse-aide role.
+
+Credentia Nurse Aide LLC develops and manages the examination. Passing knowledge practice here does not supply state eligibility, place you on a registry or demonstrate hands-on competence. The question bank and printable review editions are in preparation.
+
+## Start with your state's handbook
+
+The common 2024 knowledge outline is the basis of this planned practice. Current sources were reviewed for **Alabama, Pennsylvania and Washington**. This is a checked jurisdiction set, not a claim that every U.S. CNA examination uses NNAAP or identical administrative rules.
+
+Use [Credentia's state handbook directory](https://help.credentia.com/en/article/candidate-handbook) to confirm your own assessment and appointment. The written examination has **70 single-answer multiple-choice questions**, including **10 unscored pretest questions**. Pennsylvania's current handbook specifies **two hours**. Its [knowledge-exam guide](https://kb-pa.credentia.com/en/article/the-nnaap-written-examination) explains how answers are recorded.
+
+The oral alternative and observed skills evaluation are separate experiences. Washington also has its own [skills and knowledge testing arrangements](https://nursing.wa.gov/education/nursing-assistant-training/na-program-student-info/nursing-assistant-certification-nac-information): Credentia provides knowledge testing, while the state's approved programs and nursing board manage the separate skills pathway. Follow your jurisdiction's instructions rather than transferring another state's procedure to your appointment.
+
+## Practise decisions that connect knowledge with care
+
+For each exercise, identify the resident's actual need, the relevant evidence and the action the aide is authorized to take. Routine assistance often belongs within the aide's assignment. A new concerning change, an unclear instruction or an immediate threat changes what help is needed.
+
+- **Personal care:** connect hygiene, eating, elimination and comfort with privacy, safe assistance and the resident's remaining ability.
+- **Observation and safety:** interpret measurements, equipment arrangements and changes from baseline; communicate useful facts promptly.
+- **Rights and relationships:** support choices, accessible communication, dignity and professional boundaries.
+
+The [blueprint guide](exam-blueprint/) shows all nine weighted domains. The [study plan](study-plan/) turns errors into a specific next exercise, and the [exam-experience guide](exam-experience/) separates written knowledge from oral and practical testing.
+
+## Official resources
+
+- [Pennsylvania's complete 2024 content outline](https://kb-pa.credentia.com/en/article/the-2024-national-nurse-aide-assessment-program-nnaap): the nine domains, weights and scored-item counts.
+- [Alabama's NNAAP introduction](https://kb-al.credentia.com/en/article/introduction): the state's examination and certification context.
+- [Washington NNAAP handbook](https://kb-wa.credentia.com/en/article/the-2024-national-nurse-aide-assessment-program-nnaap): current knowledge-outline information for Washington candidates.
+- [Credentia handbook directory](https://help.credentia.com/en/article/candidate-handbook): the route to state-specific eligibility, scheduling, accommodations and registry information.
+
+Official information checked December 15, 2026. Path to Scrubs is an independent preparation publisher.
+
+[Explore the exam directory](/exams/).

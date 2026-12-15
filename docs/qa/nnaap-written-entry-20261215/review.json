@@ -1,0 +1,56 @@
+{
+  "atUtc": "2026-12-15T15:10:35.806652+00:00",
+  "examId": "nnaap-written",
+  "status": "PRIVATE_DRAFTS_PREPARED_ARTICLE_SUBMITTED",
+  "sourceRows": {
+    "path": "mastery-scrubs/credentia/nnaap-written/qa/growth-entry-20261215/website/review.json",
+    "sha256": "5f1d9ecc59ecb4664b3277b3f3dee8050c76d7043e8a54bcf08ec7181f9b1f24",
+    "encoding": "identity"
+  },
+  "dbEvidence": "../tokenizer-db/mastery-scrubs/credentia/nnaap-written/qa/growth-entry-20261215",
+  "articleRun": "docs/cheat-sheets/growth/Scrubs/nnaap-written",
+  "batchId": "batch_6b2157fe159481909a4e9e8a2a8f7dea",
+  "draftSources": [
+    {
+      "source": "content/exams/nnaap-written/_index.md",
+      "sha256": "ca34c7115b5b92bd7774f98fd935a8d93e9a7084d231c188f261425fec0736d5"
+    },
+    {
+      "source": "content/exams/nnaap-written/cheat-sheet/index.md",
+      "sha256": "2093f7230bed3afa7837e680c8811705e2eec177fe5c77aefba2ddded5bf4f97"
+    },
+    {
+      "source": "content/exams/nnaap-written/exam-blueprint/index.md",
+      "sha256": "b97311cae6c62f5893adbf21e78d531d1661a4d91ca7193c616f63774ef76fe1"
+    },
+    {
+      "source": "content/exams/nnaap-written/exam-experience/index.md",
+      "sha256": "a75f0e7071ee37cc6e11c3773c401629dd5f64db9e44920e02e384de7d264641"
+    },
+    {
+      "source": "content/exams/nnaap-written/free-practice-exam/index.md",
+      "sha256": "484cb9b4ad4d83b5916176a4d3b7d5071e76fc4ab36e1f13923fb73476df6f19"
+    },
+    {
+      "source": "content/exams/nnaap-written/study-plan/index.md",
+      "sha256": "3cec830adfee9cd077f2625a59dc11dad6985187803f875b2284aabc654c3dba"
+    }
+  ],
+  "productionExcludedPages": 6,
+  "pageViewportChecks": 18,
+  "privateCardOnly": true,
+  "deployment": false,
+  "appBuild": false,
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  },
+  "pendingRelease": [
+    "Accepted article/fullPDF",
+    "Accepted-article SVG sheets/compactPDF",
+    "Reviewed question/sample/count/catalog and released-client evidence",
+    "Credentia family and affected directory/navigation followed by paired deployment and launch post"
+  ]
+}
