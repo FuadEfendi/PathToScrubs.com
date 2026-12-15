@@ -14,13 +14,15 @@ The NNAAP written knowledge examination uses **70 multiple-choice questions with
 
 ## Separate the components
 
-| Component | What the candidate does | What this planned practice covers |
+| Component | What the candidate does | What this practice covers |
 | --- | --- | --- |
 | English written knowledge | Reads and answers single-answer multiple-choice questions | Knowledge interpretation and original selected-response exercises |
 | Oral alternative | Uses the provider's audio and word-recognition arrangements | No oral or audio simulation is offered here |
 | Skills evaluation | Performs required practical tasks under the jurisdiction's assessment arrangements | Reading about a skill does not demonstrate practical competence |
 
 Alabama's [NNAAP introduction](https://kb-al.credentia.com/en/article/introduction) distinguishes its knowledge and skills requirements. Washington's [nursing-board guide](https://nursing.wa.gov/education/nursing-assistant-training/na-program-student-info/nursing-assistant-certification-nac-information) describes a different organization of skills and online knowledge testing. Do not assume that the skills administrator, sequence, location or procedure in another state applies to you.
+
+The independent [300-question practice bank](/app/#/topic-selection/nnaap-written) offers single-answer knowledge exercises with explanations. Its question count is separate from the official 70-question examination; the [ten-question website sample](../free-practice-exam/) is a compact teaching overview.
 
 ## What to practise in a written exercise
 

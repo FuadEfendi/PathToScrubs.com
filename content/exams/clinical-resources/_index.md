@@ -1,6 +1,6 @@
 ---
 title: Clinical Certification and Nurse Aide Study Resources
-description: Find NHA CCMA, CPCT/A, CPT and CET practice banks and Credentia NNAAP nurse aide written-knowledge guides, full review PDFs and printable reference sheets.
+description: Find NHA CCMA, CPCT/A, CPT and CET and Credentia NNAAP written-knowledge practice, with 300 questions per bank, free samples, study guides and full and compact printable reviews.
 layout: single
 app_family: scrubs
 resource_category: clinical-certification
@@ -25,7 +25,7 @@ Study does not supply the separate eligibility, training or documented clinical 
 
 The [Credentia resource directory](/exams/credentia/) leads to the [NNAAP written-knowledge overview](/exams/nnaap-written/), blueprint, study plan and testing-conditions guide. The [Cheat Sheet](/exams/nnaap-written/cheat-sheet/) provides worked care decisions, a full review PDF and six A4 reference sheets in a separate compact PDF.
 
-These NNAAP study resources are available; its question bank is in preparation. Confirm your state's assessment and separate skills-testing requirements through the official handbook.
+The NNAAP bank now offers **300 original single-answer questions**. [Try ten free samples](/exams/nnaap-written/free-practice-exam/) or [open its exact app topic selection](/app/#/topic-selection/nnaap-written). Confirm your state's assessment and separate skills-testing requirements through the official handbook.
 
 ## Looking for an entrance exam?
 

@@ -98,3 +98,14 @@ The NNAAP overview, blueprint, study plan, exam-experience guide and complete Ch
 Clinical discovery now separates NHA allied-health certification from Credentia nurse aide resources. Existing titles and the eight released exam cards are preserved; the NNAAP card describes study guides and printable reviews. Deployment and live readback are recorded separately from this source review. No app build or Firebase infrastructure change occurs.
 
 Evidence: `../../tokenizer-db/mastery-scrubs/credentia/nnaap-written/qa/growth-svg-delivery-20261215-1603z/website-review.json`, `official-recheck.json`, `sheet-acceptance.json`, `article-acceptance.json` and the release receipt in that same directory. Question submission/publication:0phases,0questions,0additions,0replacements.
+
+
+## December 15 NNAAP written-knowledge first question release
+
+The current common 2024 outline and Credentia offering remain verified for the reviewed Alabama, Pennsylvania and Washington scope. The 70 administered items include 60 scored and 10 pretest questions. No newer common outline, distinct successor or exact final sitting was found in the bounded same-day official check. State eligibility, timing, oral alternatives and skills assessment retain their separate qualifications.
+
+The first phase has 300 fully reviewed, accepted and published original single-answer questions:66/105/21/24/6/21/24/15/18 across the nine domains. Exact readback verifies all IDs, answer order, 20 index sets, 38 immutable SVGs and two create-only catalog documents with the existing Patient Care category reused unchanged. Ten recreated shared free pools contain 133 distinct accepted questions. The separately curated ten-question website sample touches all nine domains, with two measurement/progress tables and one transfer-setup diagram. Its static answer order is shuffled without changing the source bank.
+
+Existing page titles, the accepted complete article, 35-page full review PDF, six SVG sheets and six-page compact PDF are preserved. Hub, leaf, discovery, count, Updates and share-card copy now describe the released bank; no full mock or skills competency claim is made. Deployment, released-client QA, LinkedIn and required missing-only glossary delivery remain separate stages.
+
+Evidence: `../../tokenizer-db/mastery-scrubs/credentia/nnaap-written/qa/growth-phase1-delivery-20261215/official-recheck.json`, `question-acceptance.json`, `release/publication-readback.json`, `release/primary-sample-curation.json` and `website-preparation/website-role-release.json`. No new question submission:0 phases,0 questions,0 replacements and0 additions. Delivered one phase with300 additions and0 replacements.

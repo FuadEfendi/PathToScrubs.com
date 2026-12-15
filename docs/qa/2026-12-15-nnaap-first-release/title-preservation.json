@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "startingCommit": "5dc0e6964b6a6ace3449761124b678fc58b8ce18",
+  "existingTitles": [
+    {
+      "path": "content/exams/nnaap-written/_index.md",
+      "title": "title: NNAAP Nurse Aide Written Knowledge Practice"
+    },
+    {
+      "path": "content/exams/nnaap-written/cheat-sheet/index.md",
+      "title": "title: NNAAP Written Knowledge Cheat Sheet and Printable Review"
+    },
+    {
+      "path": "content/exams/nnaap-written/exam-experience/index.md",
+      "title": "title: NNAAP Written Exam Format and Testing Conditions"
+    },
+    {
+      "path": "content/exams/nnaap-written/free-practice-exam/index.md",
+      "title": "title: NNAAP Written Knowledge Free Practice Questions"
+    },
+    {
+      "path": "content/exams/nnaap-written/study-plan/index.md",
+      "title": "title: NNAAP Written Knowledge Study Plan"
+    },
+    {
+      "path": "content/exams/nnaap-written/exam-blueprint/index.md",
+      "title": "title: NNAAP Written Exam Blueprint and Care Domains"
+    }
+  ],
+  "newLeaf": "content/exams/nnaap-written/updates/index.md"
+}

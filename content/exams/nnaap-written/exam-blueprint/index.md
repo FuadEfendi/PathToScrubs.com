@@ -14,7 +14,7 @@ The **2024 NNAAP knowledge outline** covers personal care, basic nursing skills,
 
 ## Read the denominator correctly
 
-The written examination contains **70 questions**. Ten are unscored pretest items, leaving **60 scored items**. The percentages and item counts below describe the official scored blueprint; they do not describe this website's practice inventory.
+The written examination contains **70 questions**. Ten are unscored pretest items, leaving **60 scored items**. The percentages and item counts below describe the official scored blueprint. The separate released practice bank has **300 questions**, with domain counts of66/105/21/24/6/21/24/15/18 in the same row order; see the [practice inventory](../#practise-written-knowledge).
 
 | Official domain | Weight | Scored items |
 | --- | ---: | ---: |

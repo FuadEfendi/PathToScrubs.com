@@ -17,7 +17,7 @@ A useful study session ends with a distinction you can explain and apply. Begin 
 
 Use the [blueprint](../exam-blueprint/) to distribute attention. Give substantial practice time to personal care and basic nursing skills, while returning deliberately to communication, rights, ethical behavior and teamwork.
 
-For each topic, alternate a short knowledge check with a situation where one fact changes the decision. Knowing a position's name is useful; interpreting why a particular position conflicts with a supplied care instruction is a different exercise.
+Use [NNAAP topic selection](/app/#/topic-selection/nnaap-written) for the 300-question bank, or begin with the [ten free website samples](../free-practice-exam/). For each topic, alternate a short knowledge check with a situation where one fact changes the decision. Knowing a position's name is useful; interpreting why a particular position conflicts with a supplied care instruction is a different exercise.
 
 ## Review the reason for an error
 

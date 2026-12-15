@@ -1,6 +1,6 @@
 ---
 title: Credentia NNAAP Written Knowledge Study Resources
-description: Review Credentia NNAAP nurse aide written knowledge with nine-domain guides, a full review PDF and six printable reference sheets. Check state-specific eligibility and testing arrangements.
+description: Practise Credentia NNAAP written knowledge with 300 original nurse aide questions, worked answers and ten free samples, plus nine-domain guides and full and compact printable reviews.
 layout: single
 app_family: scrubs
 resource_category: clinical-certification
@@ -18,7 +18,7 @@ Credentia Nurse Aide LLC develops and manages the **National Nurse Aide Assessme
 - [Exam experience](/exams/nnaap-written/exam-experience/): distinguish written knowledge, the oral alternative and observed skills testing.
 - [Cheat Sheet and printable reviews](/exams/nnaap-written/cheat-sheet/): read the full article, download the full review or six-page compact PDF, and open six individual A4 SVG sheets.
 
-The NNAAP question bank is in preparation. The article's 18 original teaching checks are study exercises, not an official examination or a released question-bank sample. Written preparation does not supply clinical training, state eligibility or practical competency.
+The NNAAP written-knowledge bank now has **300 original questions** across nine domains, with explanations for every choice. [Open NNAAP topic selection](/app/#/topic-selection/nnaap-written), [try ten free samples](/exams/nnaap-written/free-practice-exam/), or read [Updates & Feedback](/exams/nnaap-written/updates/#release-2026-12-15). The article's 18 original teaching checks remain separate study exercises. Written preparation does not supply clinical training, state eligibility or practical competency.
 
 ## Check your own state
 

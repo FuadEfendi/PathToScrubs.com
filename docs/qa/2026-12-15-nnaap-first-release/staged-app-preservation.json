@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "existingBundleReused": true,
+  "appBuild": false,
+  "appCopiesIntoStatic": false,
+  "files": [
+    {
+      "name": "index.html",
+      "bytes": 5435,
+      "sha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "exactBuildMount": true
+    },
+    {
+      "name": "flutter_bootstrap.js",
+      "bytes": 16182,
+      "sha256": "ca4eac92c79cb0ae6cc9fefa4b03db7621542cfca76c7768e4681a2cc4181a27",
+      "exactBuildMount": true
+    },
+    {
+      "name": "main.dart.js",
+      "bytes": 7213503,
+      "sha256": "c7a5d7b1e6e789fc6bfc603b71425e02089cf1e6437566c15da57adb45eb6140",
+      "exactBuildMount": true
+    },
+    {
+      "name": "version.json",
+      "bytes": 99,
+      "sha256": "65a582469471f4269f7cdeeb04d2fc7abd4de3057fa74ce555028ce7dc812b97",
+      "exactBuildMount": true
+    }
+  ]
+}

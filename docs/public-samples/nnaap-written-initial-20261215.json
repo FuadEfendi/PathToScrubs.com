@@ -1,0 +1,127 @@
+{
+  "sampleStandard": "2026-11-21",
+  "application": "Scrubs",
+  "examId": "nnaap-written",
+  "format": "questions",
+  "selectionMode": "initial",
+  "seed": "scrubs:nnaap-written:initial:2026-12-15",
+  "pagePath": "content/exams/nnaap-written/free-practice-exam",
+  "sourcePath": "../tokenizer-db/mastery-scrubs/credentia/nnaap-written/questions/credentia_nnaap-written_questions.json",
+  "sourceSha256": "a6793aca94299c97e35a00fbce43b77afa38cceb4176498be14600962af4a457",
+  "qaEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/credentia/nnaap-written/qa/growth-phase1-delivery-20261215/question-acceptance.json",
+  "acceptanceEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/credentia/nnaap-written/qa/growth-phase1-delivery-20261215/question-acceptance.json",
+  "publicationEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/credentia/nnaap-written/qa/growth-phase1-delivery-20261215/release/publication-readback.json",
+  "curationEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/credentia/nnaap-written/qa/growth-phase1-delivery-20261215/release/primary-sample-curation.json",
+  "questions": [
+    {
+      "number": 1,
+      "questionId": "credentia_nnaap-written_t1_s4_lo9_APPLY-MCQ-P",
+      "sourceHash": "deea79792ee8bc7887d2184d21df839818bd315f6573a722cb31cb1aef42dca3",
+      "topicId": "t1",
+      "sectionId": "s4",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Activities of Daily Living",
+      "interaction": "single-select",
+      "reason": "Compute food percentage and actual fluid consumption from measured leftovers."
+    },
+    {
+      "number": 2,
+      "questionId": "credentia_nnaap-written_t2_s1_lo1_APPLY-MCQ-P",
+      "sourceHash": "9e648e7009e9a731629ec018348b6c090088be8f091cc98d547a7c13e111eb71",
+      "topicId": "t2",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Basic Nursing Skills",
+      "interaction": "single-select",
+      "reason": "Apply norovirus-outbreak soap-and-water exception after care despite clean-looking hands."
+    },
+    {
+      "number": 3,
+      "questionId": "credentia_nnaap-written_t2_s6_lo2_APPLY-MCQ-P",
+      "sourceHash": "f6d1402b8773eed286f3095ea22c06367302bf8aaa2895bc837d87ed766eb2db",
+      "topicId": "t2",
+      "sectionId": "s6",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Basic Nursing Skills",
+      "interaction": "single-select",
+      "reason": "Read resident-facing orientation, clear the actual pivot obstruction and engage the missing wheelchair brake."
+    },
+    {
+      "number": 4,
+      "questionId": "credentia_nnaap-written_t3_s1_lo7_APPLY-MCQ-P",
+      "sourceHash": "e7c0baa39d2c8d3caf1fed41f66342e0de31e1e3d1c1abb4e00725ab8db5a604",
+      "topicId": "t3",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Self-Care and Independence",
+      "interaction": "single-select",
+      "reason": "Evaluate consecutive-day restorative goal with both independence and cue limits."
+    },
+    {
+      "number": 5,
+      "questionId": "credentia_nnaap-written_t4_s1_lo1_APPLY-MCQ-P",
+      "sourceHash": "f755d63fd2b5f8fb4248fce6da53f86dbb901f7f2aa6344cc1ddaa46c043213c",
+      "topicId": "t4",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Emotional and Mental Health Needs",
+      "interaction": "single-select",
+      "reason": "Agree on a visible shower-break signal that meets the resident's expressed concern."
+    },
+    {
+      "number": 6,
+      "questionId": "credentia_nnaap-written_t5_s1_lo2_APPLY-MCQ-P",
+      "sourceHash": "2b8a23c053cfbd1634423db702ea70835519f905f9e45413df82fb81f9444bd8",
+      "topicId": "t5",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Spiritual and Cultural Needs",
+      "interaction": "single-select",
+      "reason": "Honor the resident's religious food restriction within the prescribed pureed texture."
+    },
+    {
+      "number": 7,
+      "questionId": "credentia_nnaap-written_t6_s1_lo7_APPLY-MCQ-P",
+      "sourceHash": "ae575bcae1783a2fc174cca6c1d978dfb39a9676d0c33bd83b767b53a0946f8d",
+      "topicId": "t6",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Communication",
+      "interaction": "single-select",
+      "reason": "Use the available approved interpreter while addressing the resident directly."
+    },
+    {
+      "number": 8,
+      "questionId": "credentia_nnaap-written_t7_s1_lo7_APPLY-MCQ-P",
+      "sourceHash": "231efe3ce713875d85059d643ab0d106834e53bb0e7111e2cc1eded076edfb46",
+      "topicId": "t7",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Client Rights",
+      "interaction": "single-select",
+      "reason": "Identify an unremovable tray used for staff convenience as a restraint concern."
+    },
+    {
+      "number": 9,
+      "questionId": "credentia_nnaap-written_t8_s1_lo4_APPLY-MCQ-P",
+      "sourceHash": "4e82df13c7d2e7026ace4b0194f43e19f8bf2899db2a10d8628b6a42e9d3646c",
+      "topicId": "t8",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Legal and Ethical Behavior",
+      "interaction": "single-select",
+      "reason": "Stop an ongoing wrong-liquid error, notify promptly and correct the record without double counting."
+    },
+    {
+      "number": 10,
+      "questionId": "credentia_nnaap-written_t9_s2_lo1_APPLY-MCQ-P",
+      "sourceHash": "0129beb1c6128c2a50668ab447a611655fc73126c428ee69a7b0a63fa0cfeb46",
+      "topicId": "t9",
+      "sectionId": "s2",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Member of the Health Care Team",
+      "interaction": "single-select",
+      "reason": "Sequence three stable care tasks to satisfy actual durations and resident deadlines."
+    }
+  ]
+}
