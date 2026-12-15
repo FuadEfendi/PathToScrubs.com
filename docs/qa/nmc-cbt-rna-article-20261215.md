@@ -1,0 +1,15 @@
+# NMC CBT RNA article and full PDF — 15 December 2026
+
+The one paid article completed successfully and was fully read locally against the same-day NMC outline, Code, current clinical references and original source archive. The existing title/date/route remain; the article is still a private draft. All other seven private pages remain unchanged. The full 37-page PDF and four immutable SVG teaching figures are now ready locally. The separate compact reference-sheet set is pending.
+
+Local editorial changes add the 18+ advance-decision qualification for England/Wales, current NG253 risk/timing qualifications including the September 2026 edition, and missing evidence/digital, genomic/physiology, leadership and coordination distinctions. All 15 numeracy answers and worked calculations were recomputed. All 20 clinical foundation checks retain their reviewed decisions/keys; their options and presentation were improved together. They are article study exercises, separate from the original QBank and its future sample. No QBank questions were submitted or published.
+
+The full PDF passed all 37 page layouts, detailed reading of arithmetic/NEWS2 and complete answers,58outline entries and four figure reviews. A compact authored flow replaces a print rendering with 7.51 pt labels; its labels now print at 10.5 pt. Complete raw paid sources and the initial rendered asset are retained in tokenizer-db. All 37 pages are text/pixel identical after reserving the figures' intrinsic dimensions.
+
+Isolated `npm run build` and draft builds pass; production omits the NMC pages and downloads. Connected Chrome checks desktop, 320/390 px phones,32 px text, native notes/answer controls, raw/embedded figures and the exact full PDF download. Both system colour preferences retain this site's actual fixed white surface. Browser printing opened all 24 notes and restored the 3 open reading notes. No dark-theme support is claimed.
+
+Deep-link QA found shifts from smooth initial scrolling and deferred math/font/image layout. The page now reserves image dimensions, and the own-site math initializer reconciles its one incoming heading after layout/font readiness with instant scrolling, yielding to reader input or a newer hash. Four focused regression tests pass. NMC deep links are visible at390px,320px/32 px text and 1440 px; an existing NNAAP Quick Reference bookmark also passes. No app/shared-framework, Firebase, learner or staged-app-bundle changes.
+
+Detailed hashes, exact source/current findings, before/after repair evidence and browser/PDF receipts: `../tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-article-delivery-20261215-2307z/`. Owned Chrome tabs 2094050952/2094050956/2094050960 are closed and verified; the localhost 8793 server is stopped. Source commit/push is separate from deployment; no deployment in this visit.
+
+Question submissions: **0 phases, 0 questions, 0 additions, 0 replacements**. Next authorised production step: one SVG-sheet request from the exact accepted article, followed by its mandatory submission stop.

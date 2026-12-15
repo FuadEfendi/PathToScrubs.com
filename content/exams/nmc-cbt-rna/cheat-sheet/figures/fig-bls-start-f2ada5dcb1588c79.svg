@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="240" viewBox="0 0 256 240">
+  <title>Adult basic life support decision</title>
+  <desc>After finding an unresponsive adult, call for help immediately. Check breathing. Absent or abnormal breathing leads to CPR and AED use; normal breathing leads to airway protection and close monitoring.</desc>
+  <rect x="38" y="8" width="180" height="34" rx="6" fill="#E2E8F0" stroke="#181818"/>
+  <text x="128" y="30" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#111827">Unresponsive adult</text>
+  <path d="M128 42V56" fill="none" stroke="#181818" stroke-width="1.5"/>
+  <path d="M124 51H132L128 57Z" fill="#181818"/>
+  <rect x="38" y="57" width="180" height="42" rx="6" fill="#DBEAFE" stroke="#181818"/>
+  <text x="128" y="74" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#111827">Call immediately:</text>
+  <text x="128" y="91" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#111827">999 or arrest team</text>
+  <path d="M128 99V113" fill="none" stroke="#181818" stroke-width="1.5"/>
+  <path d="M124 108H132L128 114Z" fill="#181818"/>
+  <rect x="38" y="114" width="180" height="34" rx="6" fill="#E2E8F0" stroke="#181818"/>
+  <text x="128" y="136" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#111827">Check breathing</text>
+  <path d="M128 148V161H64V174 M128 161H192V174" fill="none" stroke="#181818" stroke-width="1.5"/>
+  <path d="M60 169H68L64 175Z M188 169H196L192 175Z" fill="#181818"/>
+  <rect x="8" y="175" width="112" height="55" rx="6" fill="#FEF3C7" stroke="#181818"/>
+  <rect x="136" y="175" width="112" height="55" rx="6" fill="#E2E8F0" stroke="#181818"/>
+  <text x="64" y="195" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">Absent / abnormal</text>
+  <text x="64" y="214" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#111827">CPR + AED</text>
+  <text x="192" y="192" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">Normal</text>
+  <text x="192" y="207" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">Protect airway</text>
+  <text x="192" y="222" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">and monitor</text>
+</svg>

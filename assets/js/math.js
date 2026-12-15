@@ -36,4 +36,28 @@ document.addEventListener('DOMContentLoaded', () => {
   } else {
     window.addEventListener('resize', updateScrollAccess);
   }
+
+  // Math and its fonts can move a heading after the browser's initial hash jump.
+  // Reconcile that one incoming destination after layout, unless the reader acts.
+  const incomingHash = window.location.hash;
+  if (incomingHash) {
+    let interrupted = false;
+    const interrupt = () => { interrupted = true; };
+    const inputEvents = ['wheel', 'touchstart', 'pointerdown', 'keydown'];
+    inputEvents.forEach((name) => window.addEventListener(name, interrupt, {passive: true}));
+    requestAnimationFrame(() => {
+      Promise.resolve(document.fonts?.ready).then(() => requestAnimationFrame(() => {
+        inputEvents.forEach((name) => window.removeEventListener(name, interrupt));
+        if (interrupted || window.location.hash !== incomingHash) return;
+        let id;
+        try { id = decodeURIComponent(incomingHash.slice(1)); } catch { return; }
+        const target = document.getElementById(id);
+        if (!target) return;
+        for (let node = target.parentElement; node; node = node.parentElement) {
+          if (node.tagName === 'DETAILS') node.open = true;
+        }
+        target.scrollIntoView({block: 'start', behavior: 'instant'});
+      }));
+    });
+  }
 });

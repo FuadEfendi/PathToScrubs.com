@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="116" viewBox="0 0 256 116">
+  <title>Reading a graduated volume scale</title>
+  <desc>Ten equal divisions span one millilitre. A blue pointer marks the sixth interval from zero.</desc>
+  <rect x="18" y="43" width="220" height="38" rx="5" fill="#E2E8F0" stroke="#181818"/>
+  <path d="M28 70H228 M28 50V70 M128 50V70 M228 50V70" fill="none" stroke="#181818" stroke-width="2"/>
+  <path d="M48 58V70 M68 58V70 M88 58V70 M108 58V70 M148 58V70 M168 58V70 M188 58V70 M208 58V70" fill="none" stroke="#181818" stroke-width="1.5"/>
+  <path d="M148 39L141 27H155Z" fill="#93C5FD" stroke="#181818"/>
+  <path d="M148 39V55" fill="none" stroke="#181818" stroke-width="1.5"/>
+  <text x="148" y="20" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#111827">6 intervals</text>
+  <text x="28" y="101" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#111827">0</text>
+  <text x="128" y="101" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#111827">0.5</text>
+  <text x="228" y="101" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#111827">1 mL</text>
+</svg>
