@@ -1,0 +1,7 @@
+{
+  "finding": "Immediate post-deployment readback saw two old paths and one sheet404 while rollout converged. Node exact18route check then passed; subsequent standard93checks and both publication verifiers passed without another deployment or infrastructure change.",
+  "initialStandardReceipt": "live-initial.json",
+  "finalStandardReceipt": "live-review.json",
+  "sheetInitialError": "First SVG verifier raised404 for exam-map SVG; final invocation succeeded, exact six SVGs/compact PDF match reviewed bytes.",
+  "localDownloadTool": "Connected Chrome localhost downloadMedia timed out; browser remained on article and owned tab was later closed. No exported browser file claimed. Live compact link was activated; no extra preview tab appeared. Live bytes independently verified by the ordinary verifier and exact HTTP readback."
+}

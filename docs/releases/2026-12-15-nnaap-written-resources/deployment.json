@@ -1,0 +1,17 @@
+{
+  "status": "DEPLOYED_AND_VERIFIED",
+  "atUtc": "2026-12-15T16:29:14.505295+00:00",
+  "command": "npm run deploy:site",
+  "repository": "/Users/fe/Projects/flutter/PathToScrubs.com",
+  "sourceCommit": "e54104491500a9a9820cc619d662e1b1931d197a",
+  "sourcePush": "Verified normal main push before upload",
+  "versionId": "2865856e-6946-44c6-8aa4-683b3be2b552",
+  "domain": "pathtoscrubs.com",
+  "uploadedAssets": 94,
+  "existingAssetsReused": 338,
+  "log": "deploy.log.gz",
+  "logRawSha256": "3b786ba103195c8815f9778074d7424f4dff487e7b7ce2e93198872bacb1dbd1",
+  "appBuild": false,
+  "stagedAppFilesUnchanged": 96,
+  "liveReadback": "resource-release.json"
+}

@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "checkedAtUtc": "2026-12-15T16:29:14.505295+00:00",
+  "browser": "Connected normal Chrome",
+  "ownedTab": "2094050678",
+  "route": "https://pathtoscrubs.com/exams/nnaap-written/cheat-sheet/",
+  "checks": {
+    "liveArticleAndNamedDownloads": true,
+    "mobileWidth": 390,
+    "mobileHeight": 844,
+    "documentWidth": 375,
+    "sheetLinks": 6,
+    "mathErrors": 0,
+    "notesDefaultOpen": [
+      true,
+      true,
+      true
+    ],
+    "walkthroughDefaultOpen": false,
+    "printedCounts": "35full/6compact",
+    "newDownloadListWraps": true,
+    "shareCardReviewed": "../nnaap-social-card.png"
+  },
+  "reusedExactArticleDiagramEvidence": "../../growth-article-pickup-20261215-1521z/browser-qa.json; clinical content and four diagrams unchanged",
+  "qualification": "Public website resource QA only; no NNAAP app bank or full-client practice release claimed. Compact link activation did not open another tab; bytes/MIME established separately by exact HTTP readback.",
+  "cleanup": {
+    "viewportReset": true,
+    "ownedTabClosed": true,
+    "freshClosureVerified": true,
+    "retainedTabs": 0
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "status": "RESOURCE_RELEASE_VERIFIED",
+  "verified": true,
+  "checkedAtUtc": "2026-12-15T16:25:54.840Z",
+  "website": "https://pathtoscrubs.com",
+  "sourceCommit": "e54104491500a9a9820cc619d662e1b1931d197a",
+  "evidenceCommit": "f574480ff048fab1d4f88f9e4125cb88dee616d5",
+  "versionId": "2865856e-6946-44c6-8aa4-683b3be2b552",
+  "checks": [
+    {
+      "route": "/",
+      "status": 200,
+      "mime": "text/html",
+      "sha256": "853c6637a54b7397b4dc623a3287f9f46ef57310862882fc7f3828237af45129",
+      "bytes": 19733
+    },
+    {
+      "route": "/exams/",
+      "status": 200,
+      "mime": "text/html",
+      "sha256": "16d8cf9206d5ae741a75d1a26190a520423073a76774864d3bea097a1f0a71fb",
+      "bytes": 16143
+    },
+    {
+      "route": "/exams/clinical-resources/",
+      "status": 200,
+      "mime": "text/html",
+      "sha256": "5b377772ac25f3fa5e351d47e09bca9ae72fc6208837ad63d4b036aaabc353cb",
+      "bytes": 11145
+    },
+    {
+      "route": "/exams/credentia/",
+      "status": 200,
+      "mime": "text/html",
+      "sha256": "ca9f43c85200d79d1c698bb62c74a3edd1cdee27dd1a1d56678be2110e94e7e1",
+      "bytes": 11307
+    },
+    {
+      "route": "/exams/nha/",
+      "status": 200,
+      "mime": "text/html",
+      "sha256": "6c3ff6928d4e9a97a1daf7a372a4132e9b8dbb14b1e5ee5c10d1e2d44adda9a9",
+      "bytes": 14441
+    },
+    {
+      "route": "/exams/nnaap-written/",
+      "status": 200,
+      "mime": "text/html",
+      "sha256": "03ee091098faa93d0668a38ddb87f9499cb1d9f91f807775826b97b7eb4608eb",
+      "bytes": 14404
+    },
+    {
+      "route": "/exams/nnaap-written/exam-blueprint/",
+      "status": 200,
+      "mime": "text/html",
+      "sha256": "5405ce9173bfd3a0b87995127de0ffc2b6233548019e96b7af5956eba62c71ef",
+      "bytes": 13904
+    },
+    {
+      "route": "/exams/nnaap-written/study-plan/",
+      "status": 200,
+      "mime": "text/html",
+      "sha256": "85929d04fb86301412c443070c3202667774ec27875075d860546f60471cbbf9",
+      "bytes": 13956
+    },
+    {
+      "route": "/exams/nnaap-written/exam-experience/",
+      "status": 200,
+      "mime": "text/html",
+      "sha256": "f492820703b888528ec347a3f7216420ddd2830d23328170fe60f949fc58e62c",
+      "bytes": 12929
+    },
+    {
+      "route": "/exams/nnaap-written/cheat-sheet/",
+      "status": 200,
+      "mime": "text/html",
+      "sha256": "9a3f84ab1d74db42aa43ec42680043dd490503f40efb4084ba0db02a3b4fceb3",
+      "bytes": 137933
+    },
+    {
+      "route": "/exams/nnaap-written/cheat-sheet/figures/sheet-nnaap-daily-care.svg",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "sha256": "580cf1fe9e273b16cf0ac20a10d5eb4e06fbdb0e4bb1522ef38157e355010ec1",
+      "bytes": 9785
+    },
+    {
+      "route": "/exams/nnaap-written/cheat-sheet/figures/sheet-nnaap-exam-map.svg",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "sha256": "c42d6eb802c0de6cfd24418ea62c71bad8cba4d19d240fe10e5049de259b42db",
+      "bytes": 9060
+    },
+    {
+      "route": "/exams/nnaap-written/cheat-sheet/figures/sheet-nnaap-infection-emergencies.svg",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "sha256": "574549b65830322a736bb9d6e14663087e10f547deeccb037e876e5061a85165",
+      "bytes": 10874
+    },
+    {
+      "route": "/exams/nnaap-written/cheat-sheet/figures/sheet-nnaap-measurements-reporting.svg",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "sha256": "ff1c6f4b186be92d8e0754ebdd2c2733d240946ea77a0edc9679e68ea02abbe3",
+      "bytes": 10055
+    },
+    {
+      "route": "/exams/nnaap-written/cheat-sheet/figures/sheet-nnaap-mobility-independence.svg",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "sha256": "f106993da14ce7c4819f2c667a360cd3be788692595489a1379c9d3de1bcdeea",
+      "bytes": 10919
+    },
+    {
+      "route": "/exams/nnaap-written/cheat-sheet/figures/sheet-nnaap-rights-psychosocial-team.svg",
+      "status": 200,
+      "mime": "image/svg+xml",
+      "sha256": "02f0b1ab652b04980a2f9442453ab9b6faa68758bf7df23c6c379a32159cdf2f",
+      "bytes": 11121
+    },
+    {
+      "route": "/exams/nnaap-written/cheat-sheet/nnaap-written-cheat-sheet.pdf",
+      "status": 200,
+      "mime": "application/pdf",
+      "sha256": "12a48440f458e0bc4671a824394ad52c1d6faca29f8797717ca2db882c13ff4b",
+      "bytes": 1421496
+    },
+    {
+      "route": "/exams/nnaap-written/cheat-sheet/nnaap-written-cheat-sheet-full.pdf",
+      "status": 200,
+      "mime": "application/pdf",
+      "sha256": "8065f1f062bb3930f427225664a81ab242a59b76647d759ae9282607c61c1391",
+      "bytes": 1016132
+    }
+  ],
+  "questionSample": {
+    "published": false,
+    "status": 404
+  },
+  "app": {
+    "newBuild": false,
+    "existingVersion": "2.7.9(59)",
+    "stagedAndBuiltFilesUnchanged": 96,
+    "liveCriticalFilesUnchanged": 4,
+    "runningNnaapClientQa": "Not applicable; no NNAAP QBank released"
+  },
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  },
+  "questionPublication": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  },
+  "linkedin": "QBank-release trigger not reached; no post created for this resource-only release",
+  "firebaseInfrastructureChanged": false
+}
