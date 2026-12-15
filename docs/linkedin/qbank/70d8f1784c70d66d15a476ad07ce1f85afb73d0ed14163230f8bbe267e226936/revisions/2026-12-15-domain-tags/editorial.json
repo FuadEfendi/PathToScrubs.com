@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "postSha256": "57a5545182c729bc8a101bd542d811db5510f2b55f4f022db68a5442fcf3d784",
+  "imageSha256": "0d35ea753991d7a1e10837f9513b3803ca8a304bf59426f37bbc0ebf6241f494",
+  "captionReviewed": true,
+  "imageReviewed": true,
+  "sourceLinksReviewed": true,
+  "primaryAppRouteReviewed": true,
+  "browserProof": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/docs/qa/growth-social-reconciliation-20261214/webapp-topic-landings.json",
+    "sha256": "92ae582333f083b0795b5395a4bb56f74b199c81c3193f79eb372713a8087190"
+  },
+  "finding": "Primary reviewed exact original caption plus inserted exam-specific Web App topic CTA. Original factual copy, hashtags, source sample and dated release links preserved. Main app route confirmed in released normal Chrome. Existing seven feed-preview graphics already reviewed and unchanged.",
+  "samePostAndAttachment": true,
+  "originalPackage": "revisions/2026-12-15-direct-app/"
+}

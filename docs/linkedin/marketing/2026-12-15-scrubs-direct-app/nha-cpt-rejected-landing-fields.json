@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "examId": "nha-cpt",
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "releaseKey": "qbank:scrubs:nha-cpt:release-2026-12-14",
+  "postUrn": "urn:li:share:7538338195218817024",
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7538338195218817024/",
+  "startedAtUtc": "2026-12-15T05:09:08.004750+00:00",
+  "status": "rejected_no_changes_verified",
+  "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/nha-cpt",
+  "newCaptionSha256": "6ccaae9f4106c9d24e042568919c05cada896d0aeff5b1fc855edfd46b3c000a",
+  "originalPostSha256": "7f9f07c51d66c8e4b6cafb9a637ef79fcb97cfd0bc25d460e8d2b25135e5724e",
+  "originalContent": {
+    "article": {
+      "description": "See the NHA CPT practice release history, current question counts and feedback routes for Path to Scrubs' independent phlebotomy study resources.",
+      "thumbnail": "urn:li:image:D5610AQG0aplugG3ahw",
+      "source": "https://pathtoscrubs.com/exams/nha-cpt/updates/#release-2026-12-14",
+      "title": "NHA CPT Updates & Feedback"
+    }
+  },
+  "originalContentSha256": "57b2b415492040a549c96da5b2dc8819ce250e8349f0ade5d2b4c2eee66471b7",
+  "requestSha256": "81f76f936fda2b7c50f25b7b98a788859f486b1febc77fca4036e3b6933966b3",
+  "updatedFields": [
+    "commentary",
+    "contentLandingPage",
+    "contentCallToActionLabel"
+  ],
+  "newPosts": 0,
+  "deletions": 0,
+  "imageUploads": 0,
+  "ads": 0,
+  "error": "LinkedIn POST request returned HTTP 400; reconcile the saved stage",
+  "reconciledAtUtc": "2026-12-15T05:09:52.507690+00:00",
+  "originalCaptionUnchanged": true,
+  "originalContentUnchanged": true,
+  "newPostCreated": false
+}

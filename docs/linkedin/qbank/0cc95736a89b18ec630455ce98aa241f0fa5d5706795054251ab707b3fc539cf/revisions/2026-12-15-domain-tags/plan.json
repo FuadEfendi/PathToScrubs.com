@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "application": "Scrubs",
+  "examId": "ati-teas-7",
+  "author": "urn:li:organization:321641",
+  "owner": "codex-scrubs-launch-20261212",
+  "releaseKey": "qbank:scrubs:ati-teas-7:update-2026-12-12-current-practice",
+  "releaseDate": "2026-12-12",
+  "releaseKind": "first_launch",
+  "announcementScope": "Explicit owner-authorized first public announcement of an already-published bank; no new generation/publication claim.",
+  "hubUrl": "https://pathtoscrubs.com/exams/ati-teas-7/",
+  "sampleUrl": "https://pathtoscrubs.com/exams/ati-teas-7/free-practice-exam/#question-ati_ati-teas-7_t1_s1_lo20_APPLY-MCQ-P",
+  "updateUrl": "https://pathtoscrubs.com/exams/ati-teas-7/updates/#update-2026-12-12-current-practice",
+  "publishedItemCount": 300,
+  "itemUnit": "questions",
+  "card": {
+    "title": "ATI TEAS 7 Updates & Feedback",
+    "description": "See the current ATI TEAS 7 practice collection: 300 original questions, free explained samples and a way to report feedback.",
+    "imageUrl": "https://pathtoscrubs.com/images/social/ati-teas-7-1a6d2935dda41ae0.png",
+    "imagePath": "docs/qa/2026-12-12-announcement-baseline/images/ati-teas-7.png",
+    "imageSha256": "7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424",
+    "width": 1200,
+    "height": 630
+  },
+  "postPath": "docs/linkedin/qbank/0cc95736a89b18ec630455ce98aa241f0fa5d5706795054251ab707b3fc539cf/post.txt",
+  "postSha256": "21e6f967409424f6dfe8e6abb6f4b6d5434220e84d4ef4c7fa40a59102ef7244",
+  "hashtags": [
+    "TEAS7",
+    "NursingSchool",
+    "PathToScrubs",
+    "TokenizerInc"
+  ],
+  "releaseEvidence": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/ati/ati-teas-7/qa/growth-first-release-20261206/publication-readback.json",
+    "sha256": "2851849ea05a007bbca23cddbd9afc493f226e8f86326f39b1bd3f0d938f9f24"
+  },
+  "releaseVerification": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/docs/reviews/2026-12-12-scrubs-linkedin-launch/verified/ati-teas-7/live-verified.json",
+    "sha256": "4f290543225bc277bb40fd6801c3f464971209cd76a1d44d838de5de9eee98c8"
+  }
+}

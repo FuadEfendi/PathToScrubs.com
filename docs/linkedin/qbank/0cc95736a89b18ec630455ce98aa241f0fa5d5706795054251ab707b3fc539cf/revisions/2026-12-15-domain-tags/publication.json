@@ -1,0 +1,71 @@
+{
+  "releaseKey": "qbank:scrubs:ati-teas-7:update-2026-12-12-current-practice",
+  "application": "Scrubs",
+  "examId": "ati-teas-7",
+  "author": "urn:li:organization:321641",
+  "owner": "codex-scrubs-launch-20261212",
+  "status": "published_verified",
+  "planSha256": "c6de5b08c9c7886e60914b85c8444738411cae851ea13aae3e5d91da991fc274",
+  "postSha256": "21e6f967409424f6dfe8e6abb6f4b6d5434220e84d4ef4c7fa40a59102ef7244",
+  "imageSha256": "7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424",
+  "apiVersion": "202610",
+  "feedReconciledAtUtc": "2026-12-12T16:15:26.999452+00:00",
+  "sourceVerification": {
+    "status": "PASS",
+    "checkedAtUtc": "2026-12-12T16:15:27.139921+00:00",
+    "pages": {
+      "hub": {
+        "url": "https://pathtoscrubs.com/exams/ati-teas-7/",
+        "sha256": "c4cfd96646e27d431c0e54eea7307d4b7d6ad0ece7e84f22250db7adc07ee5d5"
+      },
+      "update": {
+        "url": "https://pathtoscrubs.com/exams/ati-teas-7/updates/#update-2026-12-12-current-practice",
+        "sha256": "1639a931625a2d7e91ac43ecab924efb7a128f86812d409b79bce72eb043083c"
+      },
+      "sample": {
+        "url": "https://pathtoscrubs.com/exams/ati-teas-7/free-practice-exam/#question-ati_ati-teas-7_t1_s1_lo20_APPLY-MCQ-P",
+        "sha256": "63ee149dc822564f896770b37151a702bb733f03161b5e57bc9c664472ec5830"
+      }
+    },
+    "image": {
+      "url": "https://pathtoscrubs.com/images/social/ati-teas-7-1a6d2935dda41ae0.png",
+      "sha256": "7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "imageUrn": "urn:li:image:D5610AQFxvLQ_pR2IBw",
+  "imageInitializedAtUtc": "2026-12-12T16:15:27.354970+00:00",
+  "imageUploadedAtUtc": "2026-12-12T16:15:27.589468+00:00",
+  "requestedAtUtc": "2026-12-12T16:15:27.963053+00:00",
+  "requestSha256": "76d11a26f289cdaa11d5ad8ea07320956a443b1398e14b6de8345d94ceb9fbfd",
+  "postUrn": "urn:li:share:7537550701242073090",
+  "createdAtUtc": "2026-12-12T16:15:28.574921+00:00",
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537550701242073090/",
+  "verifiedAtUtc": "2026-12-12T16:15:29.276270+00:00",
+  "copyVerified": true,
+  "authorVerified": true,
+  "visibilityVerified": true,
+  "articleVerified": true,
+  "imageVerified": true,
+  "postObservation": {
+    "id": "urn:li:share:7537550701242073090",
+    "author": "urn:li:organization:321641",
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "content": {
+      "article": {
+        "description": "See the current ATI TEAS 7 practice collection: 300 original questions, free explained samples and a way to report feedback.",
+        "thumbnail": "urn:li:image:D5610AQFxvLQ_pR2IBw",
+        "source": "https://pathtoscrubs.com/exams/ati-teas-7/updates/#update-2026-12-12-current-practice",
+        "title": "ATI TEAS 7 Updates & Feedback"
+      }
+    }
+  },
+  "imageObservation": {
+    "id": "urn:li:image:D5610AQFxvLQ_pR2IBw",
+    "owner": "urn:li:organization:321641",
+    "status": "AVAILABLE"
+  }
+}

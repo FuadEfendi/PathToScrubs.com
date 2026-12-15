@@ -1,5 +1,8 @@
 A child has 2.20 mL left in the facility's blood-draw allowance. The CBC needs whole blood; potassium and creatinine each need a separate plasma aliquot. Which available tube set meets every requirement with the smallest draw?
 
+Open NHA CPT in the Web App and choose a topic:
+https://pathtoscrubs.com/app/#/topic-selection/nha-cpt
+
 Try the full NHA CPT sample, including its tube-fill and usable-plasma table:
 https://pathtoscrubs.com/exams/nha-cpt/free-practice-exam/#question-9
 

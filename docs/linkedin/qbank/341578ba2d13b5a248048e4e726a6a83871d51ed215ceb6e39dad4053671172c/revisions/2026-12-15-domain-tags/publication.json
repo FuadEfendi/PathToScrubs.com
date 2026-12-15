@@ -1,0 +1,71 @@
+{
+  "releaseKey": "qbank:scrubs:nln-nex:update-2026-12-12-current-practice",
+  "application": "Scrubs",
+  "examId": "nln-nex",
+  "author": "urn:li:organization:321641",
+  "owner": "codex-scrubs-launch-20261212",
+  "status": "published_verified",
+  "planSha256": "aded2bf529998e99014fe50018f1cd276ed9361292f94a182beb960f8ff13051",
+  "postSha256": "dc7631afbe663446353e80fe405d0c4a35967118bf86e164d8b4c3bcc38c05cf",
+  "imageSha256": "b0a6bca9c079fe58b335fc34a5fc36012257d86dc4463542eb6318caced38ed3",
+  "apiVersion": "202610",
+  "feedReconciledAtUtc": "2026-12-12T16:15:35.221633+00:00",
+  "sourceVerification": {
+    "status": "PASS",
+    "checkedAtUtc": "2026-12-12T16:15:35.381586+00:00",
+    "pages": {
+      "hub": {
+        "url": "https://pathtoscrubs.com/exams/nln-nex/",
+        "sha256": "b059a53eef7bd6b9343b215b0a485c779a37e7624418994fe7f335240fde7843"
+      },
+      "update": {
+        "url": "https://pathtoscrubs.com/exams/nln-nex/updates/#update-2026-12-12-current-practice",
+        "sha256": "d0571c110bf993a5b1bb0f1b41e1721214d534479cb8fa3d2e6a599657a51f7d"
+      },
+      "sample": {
+        "url": "https://pathtoscrubs.com/exams/nln-nex/free-practice-exam/#question-nln_nln-nex_t1_s1_lo4_APPLY-MCQ-P",
+        "sha256": "db6d5cc71861f71a52eb82866fad172523ac5a097316937e0ba002d867c61c23"
+      }
+    },
+    "image": {
+      "url": "https://pathtoscrubs.com/images/social/nln-nex-9e8c7ef2437fed1a.png",
+      "sha256": "b0a6bca9c079fe58b335fc34a5fc36012257d86dc4463542eb6318caced38ed3",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "imageUrn": "urn:li:image:D5610AQHSNKO27Y-VnA",
+  "imageInitializedAtUtc": "2026-12-12T16:15:35.711223+00:00",
+  "imageUploadedAtUtc": "2026-12-12T16:15:36.117673+00:00",
+  "requestedAtUtc": "2026-12-12T16:15:36.689563+00:00",
+  "requestSha256": "48051a7aa139117a530fdb1f9009bb666b48cabc1320ae6d17eea93e6d690eae",
+  "postUrn": "urn:li:share:7537550738390949888",
+  "createdAtUtc": "2026-12-12T16:15:37.318311+00:00",
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537550738390949888/",
+  "verifiedAtUtc": "2026-12-12T16:15:38.068838+00:00",
+  "copyVerified": true,
+  "authorVerified": true,
+  "visibilityVerified": true,
+  "articleVerified": true,
+  "imageVerified": true,
+  "postObservation": {
+    "id": "urn:li:share:7537550738390949888",
+    "author": "urn:li:organization:321641",
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "content": {
+      "article": {
+        "description": "See the current NLN NEX practice collection: 300 original questions, free explained samples and a way to report feedback.",
+        "thumbnail": "urn:li:image:D5610AQHSNKO27Y-VnA",
+        "source": "https://pathtoscrubs.com/exams/nln-nex/updates/#update-2026-12-12-current-practice",
+        "title": "NLN Nursing Entrance Exam (NEX) Updates & Feedback"
+      }
+    }
+  },
+  "imageObservation": {
+    "id": "urn:li:image:D5610AQHSNKO27Y-VnA",
+    "owner": "urn:li:organization:321641",
+    "status": "AVAILABLE"
+  }
+}

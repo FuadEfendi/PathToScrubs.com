@@ -5,8 +5,8 @@
   "author": "urn:li:organization:321641",
   "owner": "542cbc02-d728-4717-867d-76518cc69b34",
   "status": "published_verified",
-  "planSha256": "77fa96da2ebf82c418cbe66a8d45f5d6fda712e6bc7888f046dcaffaed4ec80b",
-  "postSha256": "7f9f07c51d66c8e4b6cafb9a637ef79fcb97cfd0bc25d460e8d2b25135e5724e",
+  "planSha256": "17e988c13cb2ef30e4223ed7ad9c44ee9b4843c8d924ac262cac0b5daf74e839",
+  "postSha256": "57a5545182c729bc8a101bd542d811db5510f2b55f4f022db68a5442fcf3d784",
   "imageSha256": "0d35ea753991d7a1e10837f9513b3803ca8a304bf59426f37bbc0ebf6241f494",
   "apiVersion": "202610",
   "feedReconciledAtUtc": "2026-12-14T20:24:38.643307+00:00",
@@ -43,7 +43,7 @@
   "postUrn": "urn:li:share:7538338195218817024",
   "createdAtUtc": "2026-12-14T20:24:42.224241+00:00",
   "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7538338195218817024/",
-  "verifiedAtUtc": "2026-12-14T20:24:43.086789+00:00",
+  "verifiedAtUtc": "2026-12-15T05:20:27.004259+00:00",
   "copyVerified": true,
   "authorVerified": true,
   "visibilityVerified": true,
@@ -67,5 +67,17 @@
     "id": "urn:li:image:D5610AQG0aplugG3ahw",
     "owner": "urn:li:organization:321641",
     "status": "AVAILABLE"
-  }
+  },
+  "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/nha-cpt",
+  "captionRevision": {
+    "path": "caption-revision.json",
+    "sha256": "716a675fc810c7cd8a2f49c287f6a912ebca6312d46e81a86c7da95511d383b6"
+  },
+  "activeCaptionSha256": "12cf44c8206c7f45de5e6004cce615f303cba41035d0e473e4fabb87d438b508",
+  "activeCaptionVerifiedAtUtc": "2026-12-15T05:20:26.073126+00:00",
+  "activeHashtags": [
+    "NHA",
+    "CPT",
+    "Phlebotomy"
+  ]
 }

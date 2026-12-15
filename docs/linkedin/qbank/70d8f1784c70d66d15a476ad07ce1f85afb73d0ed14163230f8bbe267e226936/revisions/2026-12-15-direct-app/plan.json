@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "application": "Scrubs",
+  "examId": "nha-cpt",
+  "author": "urn:li:organization:321641",
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "releaseKey": "qbank:scrubs:nha-cpt:release-2026-12-14",
+  "releaseDate": "2026-12-14",
+  "releaseKind": "first_launch",
+  "hubUrl": "https://pathtoscrubs.com/exams/nha-cpt/",
+  "updateUrl": "https://pathtoscrubs.com/exams/nha-cpt/updates/#release-2026-12-14",
+  "sampleUrl": "https://pathtoscrubs.com/exams/nha-cpt/free-practice-exam/#question-9",
+  "publishedItemCount": 300,
+  "itemUnit": "questions",
+  "postPath": "docs/linkedin/qbank/70d8f1784c70d66d15a476ad07ce1f85afb73d0ed14163230f8bbe267e226936/post.txt",
+  "postSha256": "7f9f07c51d66c8e4b6cafb9a637ef79fcb97cfd0bc25d460e8d2b25135e5724e",
+  "hashtags": [
+    "NHACPT",
+    "Phlebotomy",
+    "PathToScrubs",
+    "TokenizerInc"
+  ],
+  "card": {
+    "title": "NHA CPT Updates & Feedback",
+    "description": "See the NHA CPT practice release history, current question counts and feedback routes for Path to Scrubs' independent phlebotomy study resources.",
+    "imageUrl": "https://pathtoscrubs.com/images/social/nha-cpt-02600b652a1b44e2.png",
+    "imagePath": "static/images/social/nha-cpt-02600b652a1b44e2.png",
+    "imageSha256": "0d35ea753991d7a1e10837f9513b3803ca8a304bf59426f37bbc0ebf6241f494"
+  },
+  "releaseEvidence": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/growth-phase1-delivery-20261214/release/publication-readback.json",
+    "sha256": "c6a37dd6173bc11b108b27e342ca896f0bfdaf8a53106d9442b800384272fbaa"
+  },
+  "releaseVerification": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/growth-phase1-delivery-20261214/release/live-release-verified.json",
+    "sha256": "25fbc36c45b8da5a517ff3e69dc96a32383f924014b3d43c59f03993114000e2"
+  }
+}

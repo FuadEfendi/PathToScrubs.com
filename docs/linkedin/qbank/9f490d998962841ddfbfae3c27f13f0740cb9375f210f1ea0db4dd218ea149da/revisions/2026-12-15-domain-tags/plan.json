@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "application": "Scrubs",
+  "examId": "nha-cpct-a",
+  "author": "urn:li:organization:321641",
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "releaseKey": "qbank:scrubs:nha-cpct-a:release-2026-12-14",
+  "releaseDate": "2026-12-14",
+  "releaseKind": "first_launch",
+  "hubUrl": "https://pathtoscrubs.com/exams/nha-cpct-a/",
+  "updateUrl": "https://pathtoscrubs.com/exams/nha-cpct-a/updates/#release-2026-12-14",
+  "sampleUrl": "https://pathtoscrubs.com/exams/nha-cpct-a/free-practice-exam/#question-1",
+  "publishedItemCount": 300,
+  "itemUnit": "questions",
+  "postPath": "docs/linkedin/qbank/9f490d998962841ddfbfae3c27f13f0740cb9375f210f1ea0db4dd218ea149da/post.txt",
+  "postSha256": "a33c60a6bb8718fd32289c923e7832d9af28740a58651093e3de2989bb2dbe46",
+  "hashtags": [
+    "PatientCareTechnician",
+    "NHACPCTA",
+    "PathToScrubs",
+    "TokenizerInc"
+  ],
+  "card": {
+    "title": "NHA CPCT/A Updates & Feedback",
+    "description": "See NHA CPCT/A practice-bank release details and how to report a specific question or study-resource concern to Path to Scrubs.",
+    "imageUrl": "https://pathtoscrubs.com/images/social/nha-cpct-a-8ab5bdab850b2ce4.png",
+    "imagePath": "static/images/social/nha-cpct-a-8ab5bdab850b2ce4.png",
+    "imageSha256": "6c46b94c2284c8e3b9d60664805997ed7d1aa80ce8ea217de269ada23f94af32"
+  },
+  "releaseEvidence": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpct-a/qa/growth-phase1-delivery-20261213/release/publication-readback.json",
+    "sha256": "f9cf14b0da7be9c26b5599e9a87b57482c3087e555489c221c82b741da88c3eb"
+  },
+  "releaseVerification": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpct-a/qa/growth-phase1-delivery-20261213/release/paired-release-verified.json",
+    "sha256": "cc54119a7d54565023197454102fb49061cfeff8a463ad643e0358c40764471e"
+  }
+}

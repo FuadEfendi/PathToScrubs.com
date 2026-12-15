@@ -1,0 +1,71 @@
+{
+  "releaseKey": "qbank:scrubs:hesi-a2:update-2026-12-12-current-practice",
+  "application": "Scrubs",
+  "examId": "hesi-a2",
+  "author": "urn:li:organization:321641",
+  "owner": "codex-scrubs-launch-20261212",
+  "status": "published_verified",
+  "planSha256": "82b29ad2bfe2f6a338da168b7b83a6efaae3a4223ab5441738a01269020a7ad8",
+  "postSha256": "a1ada6800657a4721d302c072866f8f6280f87a2ac509589c55a6043c743dd7d",
+  "imageSha256": "98c190f0a42713073e583c1676afcb89c563390d8e12fd9a3cf04cd643bea30f",
+  "apiVersion": "202610",
+  "feedReconciledAtUtc": "2026-12-12T16:15:30.533576+00:00",
+  "sourceVerification": {
+    "status": "PASS",
+    "checkedAtUtc": "2026-12-12T16:15:30.685301+00:00",
+    "pages": {
+      "hub": {
+        "url": "https://pathtoscrubs.com/exams/hesi-a2/",
+        "sha256": "154ce6d7aa484f52f88c714e69209948b8b34cbce249175138da4f3f5fae7dfa"
+      },
+      "update": {
+        "url": "https://pathtoscrubs.com/exams/hesi-a2/updates/#update-2026-12-12-current-practice",
+        "sha256": "38bcec434cd707746c5e98a07a2d33efa48b34ccd83156610910a143ea036b99"
+      },
+      "sample": {
+        "url": "https://pathtoscrubs.com/exams/hesi-a2/free-practice-exam/#question-elsevier_hesi-a2_t1_s2_lo6_APPLY-MCQ-P",
+        "sha256": "d68d5aff6677cd03191fa1757e90d999586ff819ff88046c60e91114f77baa3b"
+      }
+    },
+    "image": {
+      "url": "https://pathtoscrubs.com/images/social/hesi-a2-139e843deccb7d0a.png",
+      "sha256": "98c190f0a42713073e583c1676afcb89c563390d8e12fd9a3cf04cd643bea30f",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "imageUrn": "urn:li:image:D5610AQEeKsx84fvTGA",
+  "imageInitializedAtUtc": "2026-12-12T16:15:30.888364+00:00",
+  "imageUploadedAtUtc": "2026-12-12T16:15:31.101279+00:00",
+  "requestedAtUtc": "2026-12-12T16:15:32.548420+00:00",
+  "requestSha256": "77dc29d532f9ce2396f6248225b4818e244fef3b5db841c96ed92316c55ad6dd",
+  "postUrn": "urn:li:share:7537550720456179713",
+  "createdAtUtc": "2026-12-12T16:15:33.041171+00:00",
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537550720456179713/",
+  "verifiedAtUtc": "2026-12-12T16:15:33.805188+00:00",
+  "copyVerified": true,
+  "authorVerified": true,
+  "visibilityVerified": true,
+  "articleVerified": true,
+  "imageVerified": true,
+  "postObservation": {
+    "id": "urn:li:share:7537550720456179713",
+    "author": "urn:li:organization:321641",
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "content": {
+      "article": {
+        "description": "See the current HESI A2 practice collection: 300 original questions, free explained samples and a way to report feedback.",
+        "thumbnail": "urn:li:image:D5610AQEeKsx84fvTGA",
+        "source": "https://pathtoscrubs.com/exams/hesi-a2/updates/#update-2026-12-12-current-practice",
+        "title": "HESI Admission Assessment (A2) Updates & Feedback"
+      }
+    }
+  },
+  "imageObservation": {
+    "id": "urn:li:image:D5610AQEeKsx84fvTGA",
+    "owner": "urn:li:organization:321641",
+    "status": "AVAILABLE"
+  }
+}

@@ -43,7 +43,7 @@
   "postUrn": "urn:li:share:7537550738390949888",
   "createdAtUtc": "2026-12-12T16:15:37.318311+00:00",
   "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537550738390949888/",
-  "verifiedAtUtc": "2026-12-12T16:15:38.068838+00:00",
+  "verifiedAtUtc": "2026-12-15T05:20:57.036270+00:00",
   "copyVerified": true,
   "authorVerified": true,
   "visibilityVerified": true,
@@ -67,5 +67,17 @@
     "id": "urn:li:image:D5610AQHSNKO27Y-VnA",
     "owner": "urn:li:organization:321641",
     "status": "AVAILABLE"
-  }
+  },
+  "captionRevision": {
+    "path": "caption-revision.json",
+    "sha256": "784bc2e4b2ccb0fbc813115437bbd32df53377b58e09906fb952da3f378d27bb"
+  },
+  "activeCaptionSha256": "8a0f084975e826bef90f081e49544d808b9e9109a14de18ed83d35436dd643cc",
+  "activeCaptionVerifiedAtUtc": "2026-12-15T05:20:56.162529+00:00",
+  "activeHashtags": [
+    "NLN",
+    "NEX",
+    "Nursing"
+  ],
+  "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/nln-nex"
 }

@@ -1,0 +1,132 @@
+{
+  "preparedAtUtc": "2026-12-15T05:13:11.891881+00:00",
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "editorialStatus": "PASS",
+  "ownerInstruction": "Direct exam Web App topic-selection primary CTA; no company or website hashtags, use simple vendor/exam/field tags.",
+  "browserProof": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/docs/qa/growth-social-reconciliation-20261214/webapp-topic-landings.json",
+    "sha256": "92ae582333f083b0795b5395a4bb56f74b199c81c3193f79eb372713a8087190"
+  },
+  "entries": [
+    {
+      "examId": "ati-teas-7",
+      "canonicalPlan": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/0cc95736a89b18ec630455ce98aa241f0fa5d5706795054251ab707b3fc539cf/plan.json",
+      "canonicalPlanSha256": "c6de5b08c9c7886e60914b85c8444738411cae851ea13aae3e5d91da991fc274",
+      "originalPostSha256": "21e6f967409424f6dfe8e6abb6f4b6d5434220e84d4ef4c7fa40a59102ef7244",
+      "draftCaption": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/marketing/2026-12-15-scrubs-domain-tags/ati-teas-7-post.txt",
+      "draftCaptionSha256": "510f00f1c1d628abe4cb6cdc4acc63f8f3aa4a51b5f2454a475e272ea5ad5d64",
+      "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/ati-teas-7",
+      "postUrn": "urn:li:share:7537550701242073090",
+      "hashtags": [
+        "ATI",
+        "TEAS7",
+        "Nursing"
+      ],
+      "reviewed": true,
+      "reviewFinding": "Preserved exact reviewed source copy and supporting links; first CTA opens verified exam topic selection. Reviewed vendor/exam/field tags replace publisher and website brands."
+    },
+    {
+      "examId": "nln-nex",
+      "canonicalPlan": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/341578ba2d13b5a248048e4e726a6a83871d51ed215ceb6e39dad4053671172c/plan.json",
+      "canonicalPlanSha256": "aded2bf529998e99014fe50018f1cd276ed9361292f94a182beb960f8ff13051",
+      "originalPostSha256": "dc7631afbe663446353e80fe405d0c4a35967118bf86e164d8b4c3bcc38c05cf",
+      "draftCaption": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/marketing/2026-12-15-scrubs-domain-tags/nln-nex-post.txt",
+      "draftCaptionSha256": "07003f9051ee48d2719cb9683f730cf04cfed01dee8754f9a3ddf28c3582cb3b",
+      "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/nln-nex",
+      "postUrn": "urn:li:share:7537550738390949888",
+      "hashtags": [
+        "NLN",
+        "NEX",
+        "Nursing"
+      ],
+      "reviewed": true,
+      "reviewFinding": "Preserved exact reviewed source copy and supporting links; first CTA opens verified exam topic selection. Reviewed vendor/exam/field tags replace publisher and website brands."
+    },
+    {
+      "examId": "nha-cpt",
+      "canonicalPlan": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/70d8f1784c70d66d15a476ad07ce1f85afb73d0ed14163230f8bbe267e226936/plan.json",
+      "canonicalPlanSha256": "17e988c13cb2ef30e4223ed7ad9c44ee9b4843c8d924ac262cac0b5daf74e839",
+      "originalPostSha256": "57a5545182c729bc8a101bd542d811db5510f2b55f4f022db68a5442fcf3d784",
+      "draftCaption": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/marketing/2026-12-15-scrubs-domain-tags/nha-cpt-post.txt",
+      "draftCaptionSha256": "3f846faa6689f9018d403184c9c403ad65466484703fc16ee224c90bdcd3843a",
+      "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/nha-cpt",
+      "postUrn": "urn:li:share:7538338195218817024",
+      "hashtags": [
+        "NHA",
+        "CPT",
+        "Phlebotomy"
+      ],
+      "reviewed": true,
+      "reviewFinding": "Preserved exact reviewed source copy and supporting links; first CTA opens verified exam topic selection. Reviewed vendor/exam/field tags replace publisher and website brands."
+    },
+    {
+      "examId": "nha-ccma",
+      "canonicalPlan": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/8597997de2cceb131ad41d038f2a689f055e5a549fc6a6884c6adbb83fcfaf0f/plan.json",
+      "canonicalPlanSha256": "e3e3d873c38b1bab2fdbd247ad6d4e49483e87ad7243da22e077bec3014ca155",
+      "originalPostSha256": "8bc5204d1b7e149c128532b8f83e2465ec777625547c9fac5445dac50257635d",
+      "draftCaption": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/marketing/2026-12-15-scrubs-domain-tags/nha-ccma-post.txt",
+      "draftCaptionSha256": "c6f9029e561c0f808f95035aaf9091b88b2200ae7299789ae8dd57ab722e8ee0",
+      "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/nha-ccma",
+      "postUrn": "urn:li:share:7537899642190213120",
+      "hashtags": [
+        "NHA",
+        "CCMA",
+        "MedicalAssisting"
+      ],
+      "reviewed": true,
+      "reviewFinding": "Preserved exact reviewed source copy and supporting links; first CTA opens verified exam topic selection. Reviewed vendor/exam/field tags replace publisher and website brands."
+    },
+    {
+      "examId": "kaplan-knat",
+      "canonicalPlan": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/918bd7b0647dda1ba8ed1e67f71d2953f91d3292a115ce0eb2320e6601e14be8/plan.json",
+      "canonicalPlanSha256": "11195d379b4ec0a62fd2845d58731a2441d2514887136830c1e71e4e46f91eed",
+      "originalPostSha256": "a9cc4deab9ea69d97b9d2e07849000568f32ad04225098ed0aa416e3f5c2e239",
+      "draftCaption": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/marketing/2026-12-15-scrubs-domain-tags/kaplan-knat-post.txt",
+      "draftCaptionSha256": "4deaf9f9d04584f0adc0dae6af5a663b0f91524ce11e35da80eb585090fbb8c3",
+      "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/kaplan-knat",
+      "postUrn": "urn:li:share:7537550758376849408",
+      "hashtags": [
+        "Kaplan",
+        "KNAT",
+        "Nursing"
+      ],
+      "reviewed": true,
+      "reviewFinding": "Preserved exact reviewed source copy and supporting links; first CTA opens verified exam topic selection. Reviewed vendor/exam/field tags replace publisher and website brands."
+    },
+    {
+      "examId": "nha-cpct-a",
+      "canonicalPlan": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/9f490d998962841ddfbfae3c27f13f0740cb9375f210f1ea0db4dd218ea149da/plan.json",
+      "canonicalPlanSha256": "ab525adc3442a915908595e1cb6bca51a5d6ab53a3819a2e48b60f2c8b24a108",
+      "originalPostSha256": "a33c60a6bb8718fd32289c923e7832d9af28740a58651093e3de2989bb2dbe46",
+      "draftCaption": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/marketing/2026-12-15-scrubs-domain-tags/nha-cpct-a-post.txt",
+      "draftCaptionSha256": "c7788033c44e35fbcf07b246c067950bd21a49c1b82191c7e67458037dd1d015",
+      "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/nha-cpct-a",
+      "postUrn": "urn:li:share:7538129744446283776",
+      "hashtags": [
+        "NHA",
+        "CPCTA",
+        "PatientCare"
+      ],
+      "reviewed": true,
+      "reviewFinding": "Preserved exact reviewed source copy and supporting links; first CTA opens verified exam topic selection. Reviewed vendor/exam/field tags replace publisher and website brands."
+    },
+    {
+      "examId": "hesi-a2",
+      "canonicalPlan": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/c1a39b7c854d12281598c764ed42133d8dc0e1ab866308a5ce3b8bd7343f2560/plan.json",
+      "canonicalPlanSha256": "82b29ad2bfe2f6a338da168b7b83a6efaae3a4223ab5441738a01269020a7ad8",
+      "originalPostSha256": "a1ada6800657a4721d302c072866f8f6280f87a2ac509589c55a6043c743dd7d",
+      "draftCaption": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/marketing/2026-12-15-scrubs-domain-tags/hesi-a2-post.txt",
+      "draftCaptionSha256": "f0f046897fe99e56f193c24b12ac0c982aea62771734df73885075fcc495d07c",
+      "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/hesi-a2",
+      "postUrn": "urn:li:share:7537550720456179713",
+      "hashtags": [
+        "Elsevier",
+        "HESIA2",
+        "Nursing"
+      ],
+      "reviewed": true,
+      "reviewFinding": "Preserved exact reviewed source copy and supporting links; first CTA opens verified exam topic selection. Reviewed vendor/exam/field tags replace publisher and website brands."
+    }
+  ],
+  "publishedUpdates": 0
+}

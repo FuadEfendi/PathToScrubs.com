@@ -1,0 +1,71 @@
+{
+  "releaseKey": "qbank:scrubs:nha-cpct-a:release-2026-12-14",
+  "application": "Scrubs",
+  "examId": "nha-cpct-a",
+  "author": "urn:li:organization:321641",
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "status": "published_verified",
+  "planSha256": "ab525adc3442a915908595e1cb6bca51a5d6ab53a3819a2e48b60f2c8b24a108",
+  "postSha256": "a33c60a6bb8718fd32289c923e7832d9af28740a58651093e3de2989bb2dbe46",
+  "imageSha256": "6c46b94c2284c8e3b9d60664805997ed7d1aa80ce8ea217de269ada23f94af32",
+  "apiVersion": "202610",
+  "feedReconciledAtUtc": "2026-12-14T06:36:20.018652+00:00",
+  "sourceVerification": {
+    "status": "PASS",
+    "checkedAtUtc": "2026-12-14T06:36:20.175730+00:00",
+    "pages": {
+      "hub": {
+        "url": "https://pathtoscrubs.com/exams/nha-cpct-a/",
+        "sha256": "5790d1f8b3a95ecdddc6ee07ac4acc3d98634978ae35376229529e0aa0aad241"
+      },
+      "update": {
+        "url": "https://pathtoscrubs.com/exams/nha-cpct-a/updates/#release-2026-12-14",
+        "sha256": "e97d8ebfc94054dce2034a784d8b5645e09c3d31fc98d2d07f358ac9b1deef98"
+      },
+      "sample": {
+        "url": "https://pathtoscrubs.com/exams/nha-cpct-a/free-practice-exam/#question-1",
+        "sha256": "ab8df290a25af54ad9ff2861ea109a7df4569e27a033c00f1ae257b053441522"
+      }
+    },
+    "image": {
+      "url": "https://pathtoscrubs.com/images/social/nha-cpct-a-8ab5bdab850b2ce4.png",
+      "sha256": "6c46b94c2284c8e3b9d60664805997ed7d1aa80ce8ea217de269ada23f94af32",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "imageUrn": "urn:li:image:D5610AQFcKjvk7xXYyA",
+  "imageInitializedAtUtc": "2026-12-14T06:36:20.394968+00:00",
+  "imageUploadedAtUtc": "2026-12-14T06:36:20.617127+00:00",
+  "requestedAtUtc": "2026-12-14T06:36:22.417802+00:00",
+  "requestSha256": "5f9c9425cac5c464435dc6c42bf6463792dff46cf7c5f95977492741031a7d55",
+  "postUrn": "urn:li:share:7538129744446283776",
+  "createdAtUtc": "2026-12-14T06:36:23.160695+00:00",
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7538129744446283776/",
+  "verifiedAtUtc": "2026-12-14T06:36:23.874016+00:00",
+  "copyVerified": true,
+  "authorVerified": true,
+  "visibilityVerified": true,
+  "articleVerified": true,
+  "imageVerified": true,
+  "postObservation": {
+    "id": "urn:li:share:7538129744446283776",
+    "author": "urn:li:organization:321641",
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "content": {
+      "article": {
+        "description": "See NHA CPCT/A practice-bank release details and how to report a specific question or study-resource concern to Path to Scrubs.",
+        "thumbnail": "urn:li:image:D5610AQFcKjvk7xXYyA",
+        "source": "https://pathtoscrubs.com/exams/nha-cpct-a/updates/#release-2026-12-14",
+        "title": "NHA CPCT/A Updates & Feedback"
+      }
+    }
+  },
+  "imageObservation": {
+    "id": "urn:li:image:D5610AQFcKjvk7xXYyA",
+    "owner": "urn:li:organization:321641",
+    "status": "AVAILABLE"
+  }
+}

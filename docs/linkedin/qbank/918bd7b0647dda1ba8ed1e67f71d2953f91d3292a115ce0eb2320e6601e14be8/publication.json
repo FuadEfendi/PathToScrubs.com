@@ -43,7 +43,7 @@
   "postUrn": "urn:li:share:7537550758376849408",
   "createdAtUtc": "2026-12-12T16:15:42.067110+00:00",
   "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537550758376849408/",
-  "verifiedAtUtc": "2026-12-12T16:15:42.824685+00:00",
+  "verifiedAtUtc": "2026-12-15T05:21:04.110378+00:00",
   "copyVerified": true,
   "authorVerified": true,
   "visibilityVerified": true,
@@ -67,5 +67,17 @@
     "id": "urn:li:image:D5610AQGsPhFHm1_PYQ",
     "owner": "urn:li:organization:321641",
     "status": "AVAILABLE"
-  }
+  },
+  "captionRevision": {
+    "path": "caption-revision.json",
+    "sha256": "663b9533edc9ea0af9a6492f7d54b80d57c22a948d31f942c8de8c5ec7436af0"
+  },
+  "activeCaptionSha256": "3b3b0f196e8ce993ec893ca6c3e7ece43b6a855c30ba0d2b42f091a2bc3f8973",
+  "activeCaptionVerifiedAtUtc": "2026-12-15T05:21:03.296689+00:00",
+  "activeHashtags": [
+    "Kaplan",
+    "KNAT",
+    "Nursing"
+  ],
+  "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/kaplan-knat"
 }

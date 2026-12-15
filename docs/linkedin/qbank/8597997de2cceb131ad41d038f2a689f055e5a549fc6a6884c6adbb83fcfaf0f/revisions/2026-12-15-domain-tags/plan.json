@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "application": "Scrubs",
+  "examId": "nha-ccma",
+  "author": "urn:li:organization:321641",
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "releaseKey": "qbank:scrubs:nha-ccma:update-2026-12-13",
+  "releaseDate": "2026-12-13",
+  "releaseKind": "first_launch",
+  "hubUrl": "https://pathtoscrubs.com/exams/nha-ccma/",
+  "updateUrl": "https://pathtoscrubs.com/exams/nha-ccma/updates/#update-2026-12-13",
+  "sampleUrl": "https://pathtoscrubs.com/exams/nha-ccma/free-practice-exam/#question-6",
+  "publishedItemCount": 300,
+  "itemUnit": "questions",
+  "postPath": "docs/linkedin/qbank/8597997de2cceb131ad41d038f2a689f055e5a549fc6a6884c6adbb83fcfaf0f/post.txt",
+  "postSha256": "8bc5204d1b7e149c128532b8f83e2465ec777625547c9fac5445dac50257635d",
+  "hashtags": [
+    "NHACCMA",
+    "MedicalAssisting",
+    "PathToScrubs",
+    "TokenizerInc"
+  ],
+  "card": {
+    "title": "NHA CCMA Updates & Feedback",
+    "description": "Read the NHA CCMA practice release record and find out how to share feedback on a question or explanation.",
+    "imageUrl": "https://pathtoscrubs.com/images/social/nha-ccma-b8897917e38b8d0d.png",
+    "imagePath": "static/images/social/nha-ccma-b8897917e38b8d0d.png",
+    "imageSha256": "f9a418baf6fb99cf6c6f6f12eea26dd75569d69efb9631977daf0a33e0fab1ae"
+  },
+  "releaseEvidence": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-ccma/qa/growth-phase1-delivery-20261213/release/publication-readback.json",
+    "sha256": "bff72fd467217aba291da88b399688332f9b3efa7a07b07dd043e6382e994351"
+  },
+  "releaseVerification": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-ccma/qa/growth-phase1-delivery-20261213/release/live-release-verified.json",
+    "sha256": "c4d09c08bdb4e3c5358d8d0d4d6ca90011e223d3ded9f58d76d0e7f32ef11fb2"
+  }
+}

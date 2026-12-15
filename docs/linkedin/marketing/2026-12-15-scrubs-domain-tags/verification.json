@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "status": "PASS",
+  "checkedAtUtc": "2026-12-15T05:21:46.866497+00:00",
+  "updatedExistingPosts": 7,
+  "newPosts": 0,
+  "imageUploads": 0,
+  "deletions": 0,
+  "entries": [
+    {
+      "examId": "ati-teas-7",
+      "hashtags": [
+        "ATI",
+        "TEAS7",
+        "Nursing"
+      ],
+      "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/ati-teas-7",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537550701242073090/",
+      "verifiedAtUtc": "2026-12-15T05:20:52.678063+00:00",
+      "receipt": "docs/linkedin/marketing/2026-12-15-scrubs-domain-tags/ati-teas-7-revision.json",
+      "sha256": "802063d8d230d92e9111ccc4c337a9d638216b1e05c12bcedc1032bd2427d693"
+    },
+    {
+      "examId": "nln-nex",
+      "hashtags": [
+        "NLN",
+        "NEX",
+        "Nursing"
+      ],
+      "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/nln-nex",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537550738390949888/",
+      "verifiedAtUtc": "2026-12-15T05:20:56.162529+00:00",
+      "receipt": "docs/linkedin/marketing/2026-12-15-scrubs-domain-tags/nln-nex-revision.json",
+      "sha256": "784bc2e4b2ccb0fbc813115437bbd32df53377b58e09906fb952da3f378d27bb"
+    },
+    {
+      "examId": "nha-cpt",
+      "hashtags": [
+        "NHA",
+        "CPT",
+        "Phlebotomy"
+      ],
+      "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/nha-cpt",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7538338195218817024/",
+      "verifiedAtUtc": "2026-12-15T05:20:26.073126+00:00",
+      "receipt": "docs/linkedin/marketing/2026-12-15-scrubs-domain-tags/nha-cpt-revision.json",
+      "sha256": "716a675fc810c7cd8a2f49c287f6a912ebca6312d46e81a86c7da95511d383b6"
+    },
+    {
+      "examId": "nha-ccma",
+      "hashtags": [
+        "NHA",
+        "CCMA",
+        "MedicalAssisting"
+      ],
+      "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/nha-ccma",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537899642190213120/",
+      "verifiedAtUtc": "2026-12-15T05:20:59.726580+00:00",
+      "receipt": "docs/linkedin/marketing/2026-12-15-scrubs-domain-tags/nha-ccma-revision.json",
+      "sha256": "15246dfdb4874653d24d30374a7b37d13485a3f3e5e3e6fb40b7244ff6129d18"
+    },
+    {
+      "examId": "kaplan-knat",
+      "hashtags": [
+        "Kaplan",
+        "KNAT",
+        "Nursing"
+      ],
+      "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/kaplan-knat",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537550758376849408/",
+      "verifiedAtUtc": "2026-12-15T05:21:03.296689+00:00",
+      "receipt": "docs/linkedin/marketing/2026-12-15-scrubs-domain-tags/kaplan-knat-revision.json",
+      "sha256": "663b9533edc9ea0af9a6492f7d54b80d57c22a948d31f942c8de8c5ec7436af0"
+    },
+    {
+      "examId": "nha-cpct-a",
+      "hashtags": [
+        "NHA",
+        "CPCTA",
+        "PatientCare"
+      ],
+      "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/nha-cpct-a",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7538129744446283776/",
+      "verifiedAtUtc": "2026-12-15T05:21:07.347435+00:00",
+      "receipt": "docs/linkedin/marketing/2026-12-15-scrubs-domain-tags/nha-cpct-a-revision.json",
+      "sha256": "9f58a118e225e085f0ee048f1ecd165b9de973e7fc36fbd18e7160898916099f"
+    },
+    {
+      "examId": "hesi-a2",
+      "hashtags": [
+        "Elsevier",
+        "HESIA2",
+        "Nursing"
+      ],
+      "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/hesi-a2",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537550720456179713/",
+      "verifiedAtUtc": "2026-12-15T05:21:10.855852+00:00",
+      "receipt": "docs/linkedin/marketing/2026-12-15-scrubs-domain-tags/hesi-a2-revision.json",
+      "sha256": "0522bca485de11ff13f1a50e3b80e0bda8a6c6c59569132dd477765b1bf782fa"
+    }
+  ],
+  "qa": "Each same-post commentary-only API update followed by exact decoded-caption, author, public/PUBLISHED, unchanged article and AVAILABLE image readback; canonical QBank publisher revision verifier also passed.",
+  "articleCards": "Existing article cards retain their reviewed release-page destination. The first explicit caption link opens the direct exam topic-selection page. Future new QBank cards follow the current direct-app schema.",
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  }
+}

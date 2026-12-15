@@ -43,7 +43,7 @@
   "postUrn": "urn:li:share:7537899642190213120",
   "createdAtUtc": "2026-12-13T15:22:02.443490+00:00",
   "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537899642190213120/",
-  "verifiedAtUtc": "2026-12-13T15:22:03.161883+00:00",
+  "verifiedAtUtc": "2026-12-15T05:21:00.543490+00:00",
   "copyVerified": true,
   "authorVerified": true,
   "visibilityVerified": true,
@@ -67,5 +67,17 @@
     "id": "urn:li:image:D5610AQEsKGXLIfKHZQ",
     "owner": "urn:li:organization:321641",
     "status": "AVAILABLE"
-  }
+  },
+  "captionRevision": {
+    "path": "caption-revision.json",
+    "sha256": "15246dfdb4874653d24d30374a7b37d13485a3f3e5e3e6fb40b7244ff6129d18"
+  },
+  "activeCaptionSha256": "d3122755ee90f5b8d7df211d76689744fe90dd2ffd102bae66928183bf0994c5",
+  "activeCaptionVerifiedAtUtc": "2026-12-15T05:20:59.726580+00:00",
+  "activeHashtags": [
+    "NHA",
+    "CCMA",
+    "MedicalAssisting"
+  ],
+  "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/nha-ccma"
 }

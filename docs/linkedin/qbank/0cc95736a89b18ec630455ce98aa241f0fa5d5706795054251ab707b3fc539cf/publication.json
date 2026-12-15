@@ -43,7 +43,7 @@
   "postUrn": "urn:li:share:7537550701242073090",
   "createdAtUtc": "2026-12-12T16:15:28.574921+00:00",
   "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537550701242073090/",
-  "verifiedAtUtc": "2026-12-12T16:15:29.276270+00:00",
+  "verifiedAtUtc": "2026-12-15T05:20:53.511219+00:00",
   "copyVerified": true,
   "authorVerified": true,
   "visibilityVerified": true,
@@ -67,5 +67,17 @@
     "id": "urn:li:image:D5610AQFxvLQ_pR2IBw",
     "owner": "urn:li:organization:321641",
     "status": "AVAILABLE"
-  }
+  },
+  "captionRevision": {
+    "path": "caption-revision.json",
+    "sha256": "802063d8d230d92e9111ccc4c337a9d638216b1e05c12bcedc1032bd2427d693"
+  },
+  "activeCaptionSha256": "6bbcb5b48dd01b85766f32f9a5db001b44c70354cca2d07ebbc3951429184c43",
+  "activeCaptionVerifiedAtUtc": "2026-12-15T05:20:52.678063+00:00",
+  "activeHashtags": [
+    "ATI",
+    "TEAS7",
+    "Nursing"
+  ],
+  "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/ati-teas-7"
 }

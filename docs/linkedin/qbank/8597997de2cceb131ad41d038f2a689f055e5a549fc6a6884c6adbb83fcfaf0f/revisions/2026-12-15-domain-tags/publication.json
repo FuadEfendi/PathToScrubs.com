@@ -1,0 +1,71 @@
+{
+  "releaseKey": "qbank:scrubs:nha-ccma:update-2026-12-13",
+  "application": "Scrubs",
+  "examId": "nha-ccma",
+  "author": "urn:li:organization:321641",
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "status": "published_verified",
+  "planSha256": "e3e3d873c38b1bab2fdbd247ad6d4e49483e87ad7243da22e077bec3014ca155",
+  "postSha256": "8bc5204d1b7e149c128532b8f83e2465ec777625547c9fac5445dac50257635d",
+  "imageSha256": "f9a418baf6fb99cf6c6f6f12eea26dd75569d69efb9631977daf0a33e0fab1ae",
+  "apiVersion": "202610",
+  "feedReconciledAtUtc": "2026-12-13T15:21:59.610318+00:00",
+  "sourceVerification": {
+    "status": "PASS",
+    "checkedAtUtc": "2026-12-13T15:21:59.815153+00:00",
+    "pages": {
+      "hub": {
+        "url": "https://pathtoscrubs.com/exams/nha-ccma/",
+        "sha256": "a567ba80a79a6d914fd70c895f2ce5bd49f85b4e297ac3ecc011aa79d224776d"
+      },
+      "update": {
+        "url": "https://pathtoscrubs.com/exams/nha-ccma/updates/#update-2026-12-13",
+        "sha256": "f6232aa00f265050d9428ae7332aa8420e89a80b561abecef818f52c69e3e899"
+      },
+      "sample": {
+        "url": "https://pathtoscrubs.com/exams/nha-ccma/free-practice-exam/#question-6",
+        "sha256": "cab558da5d05c59cc6d5d7f002ae94c5af8bf2562277e6278f13bdaf2724135d"
+      }
+    },
+    "image": {
+      "url": "https://pathtoscrubs.com/images/social/nha-ccma-b8897917e38b8d0d.png",
+      "sha256": "f9a418baf6fb99cf6c6f6f12eea26dd75569d69efb9631977daf0a33e0fab1ae",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "imageUrn": "urn:li:image:D5610AQEsKGXLIfKHZQ",
+  "imageInitializedAtUtc": "2026-12-13T15:22:00.035502+00:00",
+  "imageUploadedAtUtc": "2026-12-13T15:22:00.399840+00:00",
+  "requestedAtUtc": "2026-12-13T15:22:01.936797+00:00",
+  "requestSha256": "c050e3aca7213cb48ac7ae2c2893967c42d3a85c20962bb954fa748c664d6223",
+  "postUrn": "urn:li:share:7537899642190213120",
+  "createdAtUtc": "2026-12-13T15:22:02.443490+00:00",
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537899642190213120/",
+  "verifiedAtUtc": "2026-12-13T15:22:03.161883+00:00",
+  "copyVerified": true,
+  "authorVerified": true,
+  "visibilityVerified": true,
+  "articleVerified": true,
+  "imageVerified": true,
+  "postObservation": {
+    "id": "urn:li:share:7537899642190213120",
+    "author": "urn:li:organization:321641",
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "content": {
+      "article": {
+        "description": "Read the NHA CCMA practice release record and find out how to share feedback on a question or explanation.",
+        "thumbnail": "urn:li:image:D5610AQEsKGXLIfKHZQ",
+        "source": "https://pathtoscrubs.com/exams/nha-ccma/updates/#update-2026-12-13",
+        "title": "NHA CCMA Updates & Feedback"
+      }
+    }
+  },
+  "imageObservation": {
+    "id": "urn:li:image:D5610AQEsKGXLIfKHZQ",
+    "owner": "urn:li:organization:321641",
+    "status": "AVAILABLE"
+  }
+}

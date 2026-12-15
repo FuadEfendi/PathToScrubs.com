@@ -43,7 +43,7 @@
   "postUrn": "urn:li:share:7537550720456179713",
   "createdAtUtc": "2026-12-12T16:15:33.041171+00:00",
   "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7537550720456179713/",
-  "verifiedAtUtc": "2026-12-12T16:15:33.805188+00:00",
+  "verifiedAtUtc": "2026-12-15T05:21:11.664531+00:00",
   "copyVerified": true,
   "authorVerified": true,
   "visibilityVerified": true,
@@ -67,5 +67,17 @@
     "id": "urn:li:image:D5610AQEeKsx84fvTGA",
     "owner": "urn:li:organization:321641",
     "status": "AVAILABLE"
-  }
+  },
+  "captionRevision": {
+    "path": "caption-revision.json",
+    "sha256": "0522bca485de11ff13f1a50e3b80e0bda8a6c6c59569132dd477765b1bf782fa"
+  },
+  "activeCaptionSha256": "cadefb30fc93f30996269667fa56e0f9c2a6dc4e0909ac1db17e760cc74f3d9b",
+  "activeCaptionVerifiedAtUtc": "2026-12-15T05:21:10.855852+00:00",
+  "activeHashtags": [
+    "Elsevier",
+    "HESIA2",
+    "Nursing"
+  ],
+  "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/hesi-a2"
 }

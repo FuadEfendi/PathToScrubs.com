@@ -1,0 +1,139 @@
+{
+  "preparedAtUtc": "2026-12-15T05:08:15.965217+00:00",
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "scope": "Update existing Scrubs company-post primary CTA to exact verified exam topic-selection link. Preserve post identities, graphics, original sample/release links and all learner/product claims. No new post or ad.",
+  "browserProof": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/docs/qa/growth-social-reconciliation-20261214/webapp-topic-landings.json",
+    "sha256": "92ae582333f083b0795b5395a4bb56f74b199c81c3193f79eb372713a8087190"
+  },
+  "entries": [
+    {
+      "examId": "ati-teas-7",
+      "canonicalPlan": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/0cc95736a89b18ec630455ce98aa241f0fa5d5706795054251ab707b3fc539cf/plan.json",
+      "canonicalPlanSha256": "c6de5b08c9c7886e60914b85c8444738411cae851ea13aae3e5d91da991fc274",
+      "originalPostSha256": "21e6f967409424f6dfe8e6abb6f4b6d5434220e84d4ef4c7fa40a59102ef7244",
+      "draftCaption": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/marketing/2026-12-15-scrubs-direct-app/ati-teas-7-post.txt",
+      "draftCaptionSha256": "c39f620a58004651d8efcdb7a2db4860c0a025a2a7a3410f07ef8f1f2d3465ca",
+      "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/ati-teas-7",
+      "postUrn": "urn:li:share:7537550701242073090",
+      "hashtags": [
+        "TEAS7",
+        "NursingSchool",
+        "PathToScrubs",
+        "TokenizerInc"
+      ],
+      "reviewed": true,
+      "reviewFinding": "Primary reviewed exact original caption plus inserted exam-specific Web App topic CTA. Original factual copy, hashtags, source sample and dated release links preserved. Main app route confirmed in released normal Chrome. Existing seven feed-preview graphics already reviewed and unchanged."
+    },
+    {
+      "examId": "nln-nex",
+      "canonicalPlan": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/341578ba2d13b5a248048e4e726a6a83871d51ed215ceb6e39dad4053671172c/plan.json",
+      "canonicalPlanSha256": "aded2bf529998e99014fe50018f1cd276ed9361292f94a182beb960f8ff13051",
+      "originalPostSha256": "dc7631afbe663446353e80fe405d0c4a35967118bf86e164d8b4c3bcc38c05cf",
+      "draftCaption": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/marketing/2026-12-15-scrubs-direct-app/nln-nex-post.txt",
+      "draftCaptionSha256": "d54e2190cabbcff68d18d90328c4230ce0178d47aae88fcb2b276d682230d4e4",
+      "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/nln-nex",
+      "postUrn": "urn:li:share:7537550738390949888",
+      "hashtags": [
+        "NLNNEX",
+        "NursingSchool",
+        "PathToScrubs",
+        "TokenizerInc"
+      ],
+      "reviewed": true,
+      "reviewFinding": "Primary reviewed exact original caption plus inserted exam-specific Web App topic CTA. Original factual copy, hashtags, source sample and dated release links preserved. Main app route confirmed in released normal Chrome. Existing seven feed-preview graphics already reviewed and unchanged."
+    },
+    {
+      "examId": "nha-cpt",
+      "canonicalPlan": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/70d8f1784c70d66d15a476ad07ce1f85afb73d0ed14163230f8bbe267e226936/plan.json",
+      "canonicalPlanSha256": "77fa96da2ebf82c418cbe66a8d45f5d6fda712e6bc7888f046dcaffaed4ec80b",
+      "originalPostSha256": "7f9f07c51d66c8e4b6cafb9a637ef79fcb97cfd0bc25d460e8d2b25135e5724e",
+      "draftCaption": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/marketing/2026-12-15-scrubs-direct-app/nha-cpt-post.txt",
+      "draftCaptionSha256": "57a5545182c729bc8a101bd542d811db5510f2b55f4f022db68a5442fcf3d784",
+      "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/nha-cpt",
+      "postUrn": "urn:li:share:7538338195218817024",
+      "hashtags": [
+        "NHACPT",
+        "Phlebotomy",
+        "PathToScrubs",
+        "TokenizerInc"
+      ],
+      "reviewed": true,
+      "reviewFinding": "Primary reviewed exact original caption plus inserted exam-specific Web App topic CTA. Original factual copy, hashtags, source sample and dated release links preserved. Main app route confirmed in released normal Chrome. Existing seven feed-preview graphics already reviewed and unchanged."
+    },
+    {
+      "examId": "nha-ccma",
+      "canonicalPlan": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/8597997de2cceb131ad41d038f2a689f055e5a549fc6a6884c6adbb83fcfaf0f/plan.json",
+      "canonicalPlanSha256": "e3e3d873c38b1bab2fdbd247ad6d4e49483e87ad7243da22e077bec3014ca155",
+      "originalPostSha256": "8bc5204d1b7e149c128532b8f83e2465ec777625547c9fac5445dac50257635d",
+      "draftCaption": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/marketing/2026-12-15-scrubs-direct-app/nha-ccma-post.txt",
+      "draftCaptionSha256": "4cd1f90844c265b3604d60731d733edf3f050018f5852ed42e19fad402841942",
+      "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/nha-ccma",
+      "postUrn": "urn:li:share:7537899642190213120",
+      "hashtags": [
+        "NHACCMA",
+        "MedicalAssisting",
+        "PathToScrubs",
+        "TokenizerInc"
+      ],
+      "reviewed": true,
+      "reviewFinding": "Primary reviewed exact original caption plus inserted exam-specific Web App topic CTA. Original factual copy, hashtags, source sample and dated release links preserved. Main app route confirmed in released normal Chrome. Existing seven feed-preview graphics already reviewed and unchanged."
+    },
+    {
+      "examId": "kaplan-knat",
+      "canonicalPlan": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/918bd7b0647dda1ba8ed1e67f71d2953f91d3292a115ce0eb2320e6601e14be8/plan.json",
+      "canonicalPlanSha256": "11195d379b4ec0a62fd2845d58731a2441d2514887136830c1e71e4e46f91eed",
+      "originalPostSha256": "a9cc4deab9ea69d97b9d2e07849000568f32ad04225098ed0aa416e3f5c2e239",
+      "draftCaption": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/marketing/2026-12-15-scrubs-direct-app/kaplan-knat-post.txt",
+      "draftCaptionSha256": "d5255e2a9fb61e8aa97093f2d9f46e084aafb340054517d4b6e7d16fc21f7122",
+      "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/kaplan-knat",
+      "postUrn": "urn:li:share:7537550758376849408",
+      "hashtags": [
+        "KNAT",
+        "NursingAdmissions",
+        "PathToScrubs",
+        "TokenizerInc"
+      ],
+      "reviewed": true,
+      "reviewFinding": "Primary reviewed exact original caption plus inserted exam-specific Web App topic CTA. Original factual copy, hashtags, source sample and dated release links preserved. Main app route confirmed in released normal Chrome. Existing seven feed-preview graphics already reviewed and unchanged."
+    },
+    {
+      "examId": "nha-cpct-a",
+      "canonicalPlan": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/9f490d998962841ddfbfae3c27f13f0740cb9375f210f1ea0db4dd218ea149da/plan.json",
+      "canonicalPlanSha256": "ab525adc3442a915908595e1cb6bca51a5d6ab53a3819a2e48b60f2c8b24a108",
+      "originalPostSha256": "a33c60a6bb8718fd32289c923e7832d9af28740a58651093e3de2989bb2dbe46",
+      "draftCaption": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/marketing/2026-12-15-scrubs-direct-app/nha-cpct-a-post.txt",
+      "draftCaptionSha256": "fe5365f2dc07ca01f0be3ae15ac41c5af031436cd01075a07365c668a92fbc2b",
+      "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/nha-cpct-a",
+      "postUrn": "urn:li:share:7538129744446283776",
+      "hashtags": [
+        "PatientCareTechnician",
+        "NHACPCTA",
+        "PathToScrubs",
+        "TokenizerInc"
+      ],
+      "reviewed": true,
+      "reviewFinding": "Primary reviewed exact original caption plus inserted exam-specific Web App topic CTA. Original factual copy, hashtags, source sample and dated release links preserved. Main app route confirmed in released normal Chrome. Existing seven feed-preview graphics already reviewed and unchanged."
+    },
+    {
+      "examId": "hesi-a2",
+      "canonicalPlan": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/c1a39b7c854d12281598c764ed42133d8dc0e1ab866308a5ce3b8bd7343f2560/plan.json",
+      "canonicalPlanSha256": "82b29ad2bfe2f6a338da168b7b83a6efaae3a4223ab5441738a01269020a7ad8",
+      "originalPostSha256": "a1ada6800657a4721d302c072866f8f6280f87a2ac509589c55a6043c743dd7d",
+      "draftCaption": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/marketing/2026-12-15-scrubs-direct-app/hesi-a2-post.txt",
+      "draftCaptionSha256": "c85b19825e1f6182bd98b13b56a642aeaeeff158e112bd59818eff04866d8cf7",
+      "primaryAppUrl": "https://pathtoscrubs.com/app/#/topic-selection/hesi-a2",
+      "postUrn": "urn:li:share:7537550720456179713",
+      "hashtags": [
+        "HESIA2",
+        "NursingSchool",
+        "PathToScrubs",
+        "TokenizerInc"
+      ],
+      "reviewed": true,
+      "reviewFinding": "Primary reviewed exact original caption plus inserted exam-specific Web App topic CTA. Original factual copy, hashtags, source sample and dated release links preserved. Main app route confirmed in released normal Chrome. Existing seven feed-preview graphics already reviewed and unchanged."
+    }
+  ],
+  "publishedUpdates": 0,
+  "editorialStatus": "PASS"
+}

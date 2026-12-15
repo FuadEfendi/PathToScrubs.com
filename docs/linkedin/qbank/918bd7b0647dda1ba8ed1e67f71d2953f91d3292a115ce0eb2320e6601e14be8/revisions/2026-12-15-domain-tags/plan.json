@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "application": "Scrubs",
+  "examId": "kaplan-knat",
+  "author": "urn:li:organization:321641",
+  "owner": "codex-scrubs-launch-20261212",
+  "releaseKey": "qbank:scrubs:kaplan-knat:update-2026-12-12-current-practice",
+  "releaseDate": "2026-12-12",
+  "releaseKind": "first_launch",
+  "announcementScope": "Explicit owner-authorized first public announcement of an already-published bank; no new generation/publication claim.",
+  "hubUrl": "https://pathtoscrubs.com/exams/kaplan-knat/",
+  "sampleUrl": "https://pathtoscrubs.com/exams/kaplan-knat/free-practice-exam/#question-kaplan_kaplan-knat_t1_s1_lo1_APPLY-MCQ-P",
+  "updateUrl": "https://pathtoscrubs.com/exams/kaplan-knat/updates/#update-2026-12-12-current-practice",
+  "publishedItemCount": 300,
+  "itemUnit": "questions",
+  "card": {
+    "title": "Kaplan Nursing Admission Test (KNAT) Updates & Feedback",
+    "description": "See the current Kaplan KNAT practice collection: 300 original questions, free explained samples and a way to report feedback.",
+    "imageUrl": "https://pathtoscrubs.com/images/social/kaplan-knat-662073807d5ecc22.png",
+    "imagePath": "docs/qa/2026-12-12-announcement-baseline/images/kaplan-knat.png",
+    "imageSha256": "6d5ccfecfd46774a0adb2f0b00630de43685caf2788b70d9b65eef2fa707f39a",
+    "width": 1200,
+    "height": 630
+  },
+  "postPath": "docs/linkedin/qbank/918bd7b0647dda1ba8ed1e67f71d2953f91d3292a115ce0eb2320e6601e14be8/post.txt",
+  "postSha256": "a9cc4deab9ea69d97b9d2e07849000568f32ad04225098ed0aa416e3f5c2e239",
+  "hashtags": [
+    "KNAT",
+    "NursingAdmissions",
+    "PathToScrubs",
+    "TokenizerInc"
+  ],
+  "releaseEvidence": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/kaplan/kaplan-knat/qa/growth-phase1-delivery-20261211/release/publication-readback.json",
+    "sha256": "3dbcf9fad5c26ec013d583747cecf879e744c01f1556409f5ca9ac285a1f606e"
+  },
+  "releaseVerification": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/docs/reviews/2026-12-12-scrubs-linkedin-launch/verified/kaplan-knat/live-verified.json",
+    "sha256": "06598e6aadb23054599f30d062ce7385019651ceb794138138d6c5dbd599c520"
+  }
+}

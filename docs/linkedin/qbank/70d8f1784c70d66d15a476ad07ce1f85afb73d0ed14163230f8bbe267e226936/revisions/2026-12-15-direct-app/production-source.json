@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "checkedAtUtc": "2026-12-14T20:24:32.821058+00:00",
+  "pages": {
+    "hub": {
+      "url": "https://pathtoscrubs.com/exams/nha-cpt/",
+      "sha256": "eb1f716bf872c6a17f3975e4b5760d8b4e0a9536a4c397a4630b2adb911f2f5c"
+    },
+    "update": {
+      "url": "https://pathtoscrubs.com/exams/nha-cpt/updates/#release-2026-12-14",
+      "sha256": "a595bec81af5f92e5f305309d6ca99de1d565c4dea34d2a9b3ee560ae186a65a"
+    },
+    "sample": {
+      "url": "https://pathtoscrubs.com/exams/nha-cpt/free-practice-exam/#question-9",
+      "sha256": "7a476057b90443a3ca8ea0e2f4da611cb9954faf701d51153263f323e516b53d"
+    }
+  },
+  "image": {
+    "url": "https://pathtoscrubs.com/images/social/nha-cpt-02600b652a1b44e2.png",
+    "sha256": "0d35ea753991d7a1e10837f9513b3803ca8a304bf59426f37bbc0ebf6241f494",
+    "mime": "image/png",
+    "width": 1200,
+    "height": 630
+  }
+}
