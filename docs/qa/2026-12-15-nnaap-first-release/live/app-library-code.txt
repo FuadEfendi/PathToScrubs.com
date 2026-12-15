@@ -1,0 +1,33 @@
+Browser tab: 2094050787, Title: "Path to Scrubs", URL: "https://pathtoscrubs.com/app/#/certification-selection".
+0 AXWebArea Path to Scrubs, URL: pathtoscrubs.com/app/#/certification-selection
+	1 container
+		2 button Submit
+		3 container Description: Path to Scrubs, ID: flt-semantic-node-42
+			4 button Menu Version 2.7.9 (59) © 2026 Tokenizer Inc. (Canada), ID: flt-semantic-node-43
+			5 button Refresh exam catalog, ID: flt-semantic-node-57
+			6 button Switch to dark theme, ID: flt-semantic-node-58
+			7 button flt-semantic-node-56
+			8 tab group flt-semantic-node-64
+				9 tab (selected, settable, boolean) Description: Library, Value: 1, ID: flt-semantic-node-65
+			10 container flt-semantic-node-90
+				11 container flt-semantic-node-74
+					12 text field (settable) NNAAP
+					13 button flt-semantic-node-146
+				14 container Description: Category filters Swipe for more filters, ID: flt-semantic-node-75
+					15 container flt-semantic-node-89
+						16 checkbox Description: All Categories, Value: 1, ID: flt-semantic-node-78
+						17 checkbox Description: Nursing Entrance, Value: 0, ID: flt-semantic-node-80
+						18 checkbox Description: Medical Assisting, Value: 0, ID: flt-semantic-node-82
+						19 checkbox Description: Patient Care, Value: 0, ID: flt-semantic-node-84
+						20 checkbox Description: Phlebotomy, Value: 0, ID: flt-semantic-node-86
+						21 checkbox Description: Electrocardiography, Value: 0, ID: flt-semantic-node-88
+				22 container Description: Patient Care, ID: flt-semantic-node-73
+					23 container Description: NNAAP Written Nurse Aide Knowledge, ID: flt-semantic-node-163
+						24 container ID: flt-semantic-node-164, Description: NNAAP · Written Knowledge Credentia · AL, PA, WA · 2024 outline Independent English written-knowledge practice for the National Nurse Aide Assessment Program (NNAAP), using the common 2024 outline verified for Alabama, Pennsylvania and Washington. Personal care, safe observations, independence, psychosocial support and the nurse-aide role; oral and hands-on skills assessments remain separate.
+							25 button Add favorite, ID: flt-semantic-node-165
+							26 text 300 questions in the bank
+							30 text Overall accuracy: 0%
+							28 button About overall accuracy, ID: flt-semantic-node-168
+			29 button flt-semantic-node-59
+
+The focused UI element is 12 text field (settable) NNAAP

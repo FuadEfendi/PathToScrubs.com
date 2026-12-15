@@ -1,0 +1,191 @@
+Browser tab: 2094050801, Title: "NNAAP Nurse Aide Written Knowledge Practice | Path to Scrubs", URL: "https://pathtoscrubs.com/exams/nnaap-written/".
+0 AXWebArea NNAAP Nurse Aide Written Knowledge Practice | Path to Scrubs, URL: pathtoscrubs.com/exams/nnaap-written/
+	1 container
+		2 link Description: Skip to content, Value: pathtoscrubs.com/exams/nnaap-written/#main-content
+		3 text A new home for nursing entrance prep
+		4 link Description: Explore available practice, Value: pathtoscrubs.com/exams/
+		5 link Description: Path to Scrubs home, Value: pathtoscrubs.com/
+		6 container Description: Main navigation, ID: primary-navigation
+			7 link Description: Entrance exams, Value: pathtoscrubs.com/exams/
+			8 link Description: Clinical resources, Value: pathtoscrubs.com/exams/clinical-resources/
+			9 link Description: Getting started, Value: pathtoscrubs.com/getting-started/
+			10 link Description: Our approach, Value: pathtoscrubs.com/about/
+			11 link Description: Open web app, Value: pathtoscrubs.com/app/
+		12 container main-content
+			13 link Description: Path to Scrubs, Value: pathtoscrubs.com/
+			14 heading NNAAP Nurse Aide Written Knowledge Practice, Value: 1
+				15 text NNAAP Nurse Aide Written Knowledge Practice
+			16 container
+				17 text The  National Nurse Aide Assessment Program (NNAAP)  tests entry-level nursing-assistant knowledge and practical skills. This section concerns  English written knowledge : understanding routine care, recognizing meaningful observations, respecting residents and working within the nurse-aide role.
+			18 container
+				19 text Credentia Nurse Aide LLC develops and manages the examination. Passing knowledge practice here does not supply state eligibility, place you on a registry or demonstrate hands-on competence. The written-knowledge bank now provides  300 original single-answer questions with worked explanations . The study guides and printable review editions remain available below.
+			20 heading Practise written knowledge, Value: 2, ID: practise-written-knowledge
+				21 text Practise written knowledge
+			22 container
+				23 link Description: Open NNAAP topic selection, Value: pathtoscrubs.com/app/?landing_exam_id=nnaap-written&landing_app_family=scrubs&landing_page=%2Fexams%2Fnnaap-written%2F#/topic-selection/nnaap-written
+				24 text  to practise the released bank, or 
+				25 link Description: try ten free sample questions, Value: pathtoscrubs.com/exams/nnaap-written/free-practice-exam/
+				26 text  with worked answers on this website.
+			27 table
+				28 row
+					29 cell
+						30 text Practice domain
+					31 cell
+						32 text Published questions
+				33 row
+					34 cell
+						35 text Activities of Daily Living
+					36 cell
+						37 text 66
+				38 row
+					39 cell
+						40 text Basic Nursing Skills
+					41 cell
+						42 text 105
+				43 row
+					44 cell
+						45 text Self-Care and Independence
+					46 cell
+						47 text 21
+				48 row
+					49 cell
+						50 text Emotional and Mental Health Needs
+					51 cell
+						52 text 24
+				53 row
+					54 cell
+						55 text Spiritual and Cultural Needs
+					56 cell
+						57 text 6
+				58 row
+					59 cell
+						60 text Communication
+					61 cell
+						62 text 21
+				63 row
+					64 cell
+						65 text Client Rights
+					66 cell
+						67 text 24
+				68 row
+					69 cell
+						70 text Legal and Ethical Behavior
+					71 cell
+						72 text 15
+				73 row
+					74 cell
+						75 text Member of the Health Care Team
+					76 cell
+						77 text 18
+				78 row
+					79 cell
+						80 text Total
+					81 cell
+						82 text 300
+			83 container
+				84 text Read care plans, measurements, equipment arrangements and resident preferences before choosing an action. Relevant questions include original diagrams or tables; every choice has an explanation. This initial practice phase has further planned depth remaining. It is not an official examination or a measure of practical competency. See 
+				85 link Description: Updates & Feedback, Value: pathtoscrubs.com/exams/nnaap-written/updates/#release-2026-12-15
+				86 text  for the release details.
+			87 heading Start with your state’s handbook, Value: 2, ID: start-with-your-states-handbook
+				88 text Start with your state’s handbook
+			89 container
+				90 text The common 2024 knowledge outline is the basis of these study resources. Current sources were reviewed for  Alabama, Pennsylvania and Washington . This is a checked jurisdiction set, not a claim that every U.S. CNA examination uses NNAAP or identical administrative rules.
+			91 container
+				92 text Use 
+				93 link Description: Credentia’s state handbook directory, Value: help.credentia.com/en/article/candidate-handbook
+				94 text  to confirm your own assessment and appointment. The written examination has  70 single-answer multiple-choice questions , including  10 unscored pretest questions . Pennsylvania’s current handbook specifies  two hours . Its 
+				95 link Description: knowledge-exam guide, Value: kb-pa.credentia.com/en/article/the-nnaap-written-examination
+				96 text  explains how answers are recorded.
+			97 container
+				98 text The oral alternative and observed skills evaluation are separate experiences. Washington also has its own 
+				99 link Description: skills and knowledge testing arrangements, Value: nursing.wa.gov/education/nursing-assistant-training/na-program-student-info/nursing-assistant-certification-nac-information
+				100 text : Credentia provides knowledge testing, while the state’s approved programs and nursing board manage the separate skills pathway. Follow your jurisdiction’s instructions rather than transferring another state’s procedure to your appointment.
+			101 heading Practise decisions that connect knowledge with care, Value: 2, ID: practise-decisions-that-connect-knowledge-with-care
+				102 text Practise decisions that connect knowledge with care
+			103 text For each exercise, identify the resident’s actual need, the relevant evidence and the action the aide is authorized to take. Routine assistance often belongs within the aide’s assignment. A new concerning change, an unclear instruction or an immediate threat changes what help is needed.
+			104 content list
+				105 container
+					106 AXListMarker • 
+					107 text Personal care:  connect hygiene, eating, elimination and comfort with privacy, safe assistance and the resident’s remaining ability.
+				108 container
+					109 AXListMarker • 
+					110 text Observation and safety:  interpret measurements, equipment arrangements and changes from baseline; communicate useful facts promptly.
+				111 container
+					112 AXListMarker • 
+					113 text Rights and relationships:  support choices, accessible communication, dignity and professional boundaries.
+			114 container
+				115 text The 
+				116 link Description: blueprint guide, Value: pathtoscrubs.com/exams/nnaap-written/exam-blueprint/
+				117 text  shows all nine weighted domains. The 
+				118 link Description: study plan, Value: pathtoscrubs.com/exams/nnaap-written/study-plan/
+				119 text  turns errors into a specific next exercise, and the 
+				120 link Description: exam-experience guide, Value: pathtoscrubs.com/exams/nnaap-written/exam-experience/
+				121 text  separates written knowledge from oral and practical testing.
+			122 heading Printable review, Value: 2, ID: printable-review
+				123 text Printable review
+			124 container
+				125 text Read the 
+				126 link Description: complete Cheat Sheet, Value: pathtoscrubs.com/exams/nnaap-written/cheat-sheet/
+				127 text , download its 
+				128 link Description: full review PDF, Value: pathtoscrubs.com/exams/nnaap-written/cheat-sheet/nnaap-written-cheat-sheet-full.pdf
+				129 text , or use the 
+				130 link Description: six-page printable reference PDF, Value: pathtoscrubs.com/exams/nnaap-written/cheat-sheet/nnaap-written-cheat-sheet.pdf
+				131 text . The review includes worked measurements, four teaching diagrams and 18 original study checks with explanations. Each of the six A4 reference sheets can also be opened separately. These article study checks are separate from the released 300-question bank and its curated ten-question sample.
+			132 heading Official resources, Value: 2, ID: official-resources
+				133 text Official resources
+			134 content list
+				135 container
+					136 AXListMarker • 
+					137 link Description: Pennsylvania’s complete 2024 content outline, Value: kb-pa.credentia.com/en/article/the-2024-national-nurse-aide-assessment-program-nnaap
+					138 text : the nine domains, weights and scored-item counts.
+				139 container
+					140 AXListMarker • 
+					141 link Description: Alabama’s NNAAP introduction, Value: kb-al.credentia.com/en/article/introduction
+					142 text : the state’s examination and certification context.
+				143 container
+					144 AXListMarker • 
+					145 link Description: Washington NNAAP handbook, Value: kb-wa.credentia.com/en/article/the-2024-national-nurse-aide-assessment-program-nnaap
+					146 text : current knowledge-outline information for Washington candidates.
+				147 container
+					148 AXListMarker • 
+					149 link Description: Credentia handbook directory, Value: help.credentia.com/en/article/candidate-handbook
+					150 text : the route to state-specific eligibility, scheduling, accommodations and registry information.
+			151 text Official information checked December 15, 2026. Path to Scrubs is an independent preparation publisher.
+			152 container
+				153 link Description: Explore the exam directory, Value: pathtoscrubs.com/exams/
+				154 text .
+		155 link Description: Path to Scrubs., Value: pathtoscrubs.com/
+		156 text For the chapter before nursing school.
+		157 text Reviewed practice for your next step.
+		158 container Exam navigation
+			159 text ENTRANCE EXAMS
+			160 link Description: ATI TEAS 7, Value: pathtoscrubs.com/exams/ati-teas-7/
+			161 link Description: HESI A2, Value: pathtoscrubs.com/exams/hesi-a2/
+			162 link Description: NLN NEX, Value: pathtoscrubs.com/exams/nln-nex/
+			163 link Description: Kaplan KNAT, Value: pathtoscrubs.com/exams/kaplan-knat/
+		164 container Clinical certification resources
+			165 text CLINICAL STUDY RESOURCES
+			166 link Description: All clinical resources, Value: pathtoscrubs.com/exams/clinical-resources/
+			167 link Description: NHA resources, Value: pathtoscrubs.com/exams/nha/
+			168 link Description: Credentia nurse aide resources, Value: pathtoscrubs.com/exams/credentia/
+			169 link Description: NHA CCMA, Value: pathtoscrubs.com/exams/nha-ccma/
+			170 link Description: NHA CPCT/A, Value: pathtoscrubs.com/exams/nha-cpct-a/
+			171 link Description: NHA CPT, Value: pathtoscrubs.com/exams/nha-cpt/
+			172 link Description: NHA CET, Value: pathtoscrubs.com/exams/nha-cet/
+			173 link Description: NNAAP Written, Value: pathtoscrubs.com/exams/nnaap-written/
+		174 container Footer navigation
+			175 text FIND YOUR FOOTING
+			176 link Description: Getting started, Value: pathtoscrubs.com/getting-started/
+			177 link Description: About & contact, Value: pathtoscrubs.com/about/
+			178 link Description: Open web app, Value: pathtoscrubs.com/app/
+			179 link Description: Privacy, Value: pathtoscrubs.com/privacy/
+			180 link Description: Terms, Value: pathtoscrubs.com/terms/
+		181 container
+			182 text © 2026 
+			183 link Description: Tokenizer Inc., Value: tokenizer.ca/
+			184 text  · From the team behind 
+			185 link Description: Mastery Exam Prep, Value: masteryexamprep.com/
+			186 text .
+		187 text Independent preparation. Not affiliated with or endorsed by ATI, Elsevier, the National League for Nursing, Kaplan, the National Healthcareer Association, or Credentia. Exam names belong to their respective owners.
+
+The focused UI element is 0 AXWebArea NNAAP Nurse Aide Written Knowledge Practice | Path to Scrubs, URL: pathtoscrubs.com/exams/nnaap-written/

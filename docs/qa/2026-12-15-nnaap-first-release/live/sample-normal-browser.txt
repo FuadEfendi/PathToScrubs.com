@@ -1,0 +1,408 @@
+Browser tab: 2094050801, Title: "NNAAP Written Knowledge Free Practice Questions | Path to Scrubs", URL: "https://pathtoscrubs.com/exams/nnaap-written/free-practice-exam/".
+1 AXWebArea NNAAP Written Knowledge Free Practice Questions | Path to Scrubs, URL: pathtoscrubs.com/exams/nnaap-written/free-practice-exam/
+	2 container
+		3 link Description: Skip to content, Value: pathtoscrubs.com/exams/nnaap-written/free-practice-exam/#main-content
+		4 text A new home for nursing entrance prep
+		5 link Description: Explore available practice, Value: pathtoscrubs.com/exams/
+		6 link Description: Path to Scrubs home, Value: pathtoscrubs.com/
+		7 container Description: Main navigation, ID: primary-navigation
+			8 link Description: Entrance exams, Value: pathtoscrubs.com/exams/
+			9 link Description: Clinical resources, Value: pathtoscrubs.com/exams/clinical-resources/
+			10 link Description: Getting started, Value: pathtoscrubs.com/getting-started/
+			11 link Description: Our approach, Value: pathtoscrubs.com/about/
+			12 link Description: Open web app, Value: pathtoscrubs.com/app/
+		13 container main-content
+			14 link Description: NNAAP Written, Value: pathtoscrubs.com/exams/nnaap-written/
+			15 heading NNAAP Written Knowledge Free Practice Questions, Value: 1
+				16 text NNAAP Written Knowledge Free Practice Questions
+			17 container
+				18 text Try  ten original single-answer questions  from the released  300-question NNAAP written-knowledge bank . Open each answer for the reasoning and an explanation of every alternative. This selection touches all nine domains, including care measurements, infection control, transfer setup, resident choice and objective reporting.
+			19 text The bank uses the common 2024 knowledge outline checked for Alabama, Pennsylvania and Washington. Confirm your state’s handbook and appointment. This compact teaching sample is separate from the app’s free-practice pool; it is not a full-length examination or a practical skills assessment.
+			20 heading Activities of Daily Living, Value: 2, ID: activities-of-daily-living
+				21 text Activities of Daily Living
+			22 heading Question 1, Value: 3, ID: question-credentia_nnaap-written_t1_s4_lo9_APPLY-MCQ-P
+				23 text Question 1
+			24 text After lunch, a nurse aide checks a resident’s tray. Nothing was spilled or shared, and no extra food or water was served.
+			25 table
+				26 row
+					27 cell
+						28 text Item
+					29 cell
+						30 text Amount served
+					31 cell
+						32 text Amount left
+				33 row
+					34 cell
+						35 text Diced turkey
+					36 cell
+						37 text 1/2 cup
+					38 cell
+						39 text None
+				40 row
+					41 cell
+						42 text Mashed potatoes
+					43 cell
+						44 text 1/2 cup
+					45 cell
+						46 text About 1/4 of the serving
+				47 row
+					48 cell
+						49 text Green beans
+					50 cell
+						51 text 1/2 cup
+					52 cell
+						53 text About 3/4 of the serving
+				54 row
+					55 cell
+						56 text Water
+					57 cell
+						58 text 180 mL
+					59 cell
+						60 text 60 mL
+			61 text The facility records the percentage of the total food volume eaten, rounded to the nearest multiple of 25%. It records beverages separately in milliliters consumed.
+			62 text What should the nurse aide record for this meal?
+			63 content list
+				64 container
+					65 AXListMarker • 
+					66 text A. Food intake: 25%; fluid intake: 60 mL.
+				67 container
+					68 AXListMarker • 
+					69 text B. Food intake: 75%; fluid intake: 60 mL.
+				70 container
+					71 AXListMarker • 
+					72 text C. Food intake: 25%; fluid intake: 120 mL.
+				73 container
+					74 AXListMarker • 
+					75 text D. Food intake: 75%; fluid intake: 120 mL.
+			76 button (collapsed) Show answer and explanation, Secondary Actions: Expand
+				77 text Show answer and explanation
+			78 heading Basic Nursing Skills, Value: 2, ID: basic-nursing-skills
+				79 text Basic Nursing Skills
+			80 heading Question 2, Value: 3, ID: question-credentia_nnaap-written_t2_s1_lo1_APPLY-MCQ-P
+				81 text Question 2
+			82 text A long-term care facility is following CDC guidance during a norovirus outbreak. After helping a resident with norovirus use the toilet, a nurse aide removes the gown and gloves as directed. The aide’s hands are not visibly soiled, and a sink is available.
+			83 text What should the aide do before handling clean linens?
+			84 content list
+				85 container
+					86 AXListMarker • 
+					87 text A. Clean the hands with alcohol-based hand rub.
+				88 container
+					89 AXListMarker • 
+					90 text B. Wash the hands with soap and running water.
+				91 container
+					92 AXListMarker • 
+					93 text C. Clean the hands with a disposable antiseptic hand wipe.
+				94 container
+					95 AXListMarker • 
+					96 text D. Put on a fresh pair of disposable gloves.
+			97 button (collapsed) Show answer and explanation, Secondary Actions: Expand
+				98 text Show answer and explanation
+			99 heading Question 3, Value: 3, ID: question-credentia_nnaap-written_t2_s6_lo2_APPLY-MCQ-P
+				100 text Question 3
+			101 text The care plan calls for a stand-pivot transfer with a gait belt and assistance from one nurse aide. The wheelchair is to be placed on the resident’s stronger side. The resident’s right leg is stronger.
+			102 container
+				103 text Illustrative plan view (not to scale):  The arrow shows which way the resident will face when sitting at the bed edge. The dashed outline shows an alternate wheelchair position at the same angle and distance from the bed. The wheelchair footrests are swung out of the way.
+			104 container
+				105 image The bed’s head end is at the top and its foot end is at the bottom. The sitting point is on the right edge of the bed, and the facing arrow points to the right of the page. The wheelchair is toward the foot end, with a hamper between it and the sitting point. The dashed alternate spot is toward the head end, with a table between it and the sitting point. The bed brakes and the wheelchair’s bed-side brake are set. The wheelchair’s aisle-side brake is released.
+				106 container
+					107 text Scroll sideways if needed. 
+					108 link Description: Open full-size diagram in a new tab, Value: pathtoscrubs.com/exams/nnaap-written/free-practice-exam/diagrams/question-diagram-9e4463c37012106fc42b20da46f0a26dc72e0429aa4b58cd01b778dce86e9fe0.svg
+				109 button (collapsed) Text description, Secondary Actions: Expand
+					110 text Text description
+			111 text What should the aide do to finish setting up before helping the resident stand?
+			112 content list
+				113 container
+					114 AXListMarker • 
+					115 text A. Move the table out of the way, shift the wheelchair to the head-end spot, and set both wheelchair brakes.
+				116 container
+					117 AXListMarker • 
+					118 text B. Move the hamper out of the way, keep the wheelchair in place, and set the aisle-side wheelchair brake.
+				119 container
+					120 AXListMarker • 
+					121 text C. Move the hamper out of the way, keep the wheelchair in place, and set the bed-side wheelchair brake.
+				122 container
+					123 AXListMarker • 
+					124 text D. Move the table out of the way, keep the wheelchair in place, and set the aisle-side wheelchair brake.
+			392 container
+				393 button (expanded) Show answer and explanation, Secondary Actions: Collapse
+					394 text Show answer and explanation
+				395 text Best answer:
+				396 text  B
+				397 text Explanation:
+				398 text  Use the direction the resident will face to identify their right and left. From the sitting point shown, the resident’s right is toward the foot of the bed, where the wheelchair is already positioned. Move the hamper clear so it does not interfere with the pivot. The bed brakes and the bed-side wheelchair brake are already set. Set the aisle-side brake so both wheelchair brakes are engaged before the resident stands. Once the setup is ready, provide the gait belt assistance specified in the care plan.
+				399 text Answer choices explained:
+				400 text A — Incorrect:
+				401 text  The head-end spot is on the resident’s left when seated as shown, so it is on the weaker side.
+				402 text B — Correct:
+				403 text  The wheelchair is already on the resident’s stronger side, and these changes clear the pivot space and secure the wheelchair.
+				404 text C — Incorrect:
+				405 text  The bed-side brake is already set; the aisle-side brake would still be released.
+				406 text D — Incorrect:
+				407 text  Moving the table leaves the hamper between the resident’s sitting point and the wheelchair.
+			127 heading Self-Care and Independence, Value: 2, ID: self-care-and-independence
+				128 text Self-Care and Independence
+			129 heading Question 4, Value: 3, ID: question-credentia_nnaap-written_t3_s1_lo7_APPLY-MCQ-P
+				130 text Question 4
+			131 text A resident’s dressing goal is to fasten all four shirt buttons without hands-on help and with no more than one verbal cue on two mornings in a row. The nurse aide sets out the same shirt each morning and gives cues or hands-on help as needed under the care plan.
+			132 text The table counts only buttons the resident fastened without hands-on help.
+			133 table
+				134 row
+					135 cell
+						136 text Morning
+					137 cell
+						138 text Buttons fastened
+					139 cell
+						140 text Verbal cues
+				141 row
+					142 cell
+						143 text Monday
+					144 cell
+						145 text 2
+					146 cell
+						147 text 3
+				148 row
+					149 cell
+						150 text Tuesday
+					151 cell
+						152 text 3
+					153 cell
+						154 text 1
+				155 row
+					156 cell
+						157 text Wednesday
+					158 cell
+						159 text 4
+					160 cell
+						161 text 1
+				162 row
+					163 cell
+						164 text Thursday
+					165 cell
+						166 text 4
+					167 cell
+						168 text 2
+				169 row
+					170 cell
+						171 text Friday
+					172 cell
+						173 text 4
+					174 cell
+						175 text 0
+			176 text Which report to the nurse accurately describes the resident’s progress toward the goal?
+			177 content list
+				178 container
+					179 AXListMarker • 
+					180 text A. The resident fastened all four buttons within the cue limit on Wednesday and Friday, so the goal is still in progress.
+				181 container
+					182 AXListMarker • 
+					183 text B. The resident needed one cue on Tuesday and Wednesday, so the two-morning goal was met on Wednesday.
+				184 container
+					185 AXListMarker • 
+					186 text C. The resident fastened all four buttons with no cues on Friday, so Friday was the first morning that counted toward the goal.
+				187 container
+					188 AXListMarker • 
+					189 text D. The resident fastened all four buttons on Thursday and Friday, so the two-morning goal was met on Friday.
+			190 button (collapsed) Show answer and explanation, Secondary Actions: Expand
+				191 text Show answer and explanation
+			192 heading Emotional and Mental Health Needs, Value: 2, ID: emotional-and-mental-health-needs
+				193 text Emotional and Mental Health Needs
+			194 heading Question 5, Value: 3, ID: question-credentia_nnaap-written_t4_s1_lo1_APPLY-MCQ-P
+				195 text Question 5
+			196 text Before an assisted shower, a resident tells the nurse aide, “I want to shower, but I’m nervous. Last time I asked for a break, and the aide couldn’t hear me over the water.” The resident can speak or use hand gestures, and the care plan calls for the aide to stay with the resident throughout the shower.
+			197 text Which response best addresses the resident’s concern before the shower begins?
+			198 content list
+				199 container
+					200 AXListMarker • 
+					201 text A. “I can see why you’re worried. Let’s plan for me to turn off the water between steps and ask if you need a break.”
+				202 container
+					203 AXListMarker • 
+					204 text B. “I can see why you’re worried. Let’s go over when I’ll turn the water on and off so you know what to expect.”
+				205 container
+					206 AXListMarker • 
+					207 text C. “I can see why you’re worried. Let’s pick a short word you can call out when you want me to turn off the water.”
+				208 container
+					209 AXListMarker • 
+					210 text D. “I can see why you’re worried. Let’s agree on a hand signal you can use when you want me to turn off the water.”
+			211 button (collapsed) Show answer and explanation, Secondary Actions: Expand
+				212 text Show answer and explanation
+			213 heading Spiritual and Cultural Needs, Value: 2, ID: spiritual-and-cultural-needs
+				214 text Spiritual and Cultural Needs
+			215 heading Question 6, Value: 3, ID: question-credentia_nnaap-written_t5_s1_lo2_APPLY-MCQ-P
+				216 text Question 6
+			217 text At lunch, a resident on a prescribed pureed diet receives pureed chicken and tells the nurse aide:
+			218 text For religious reasons, I don’t eat meat or foods cooked in meat broth.
+			219 text Available kitchen dishes:
+			220 content list
+				221 container
+					222 AXListMarker • 
+					223 text Pureed squash soup made with chicken broth, approved for the pureed diet.
+				224 container
+					225 AXListMarker • 
+					226 text Soft scrambled eggs made without meat or meat broth, listed on the regular menu.
+				227 container
+					228 AXListMarker • 
+					229 text Pureed lentils made with vegetable broth, approved for the pureed diet.
+			230 text Facility procedure allows the aide to request a substitute approved for the prescribed diet once the resident agrees. What should the aide do to arrange a replacement for this lunch?
+			231 content list
+				232 container
+					233 AXListMarker • 
+					234 text A. Offer the pureed squash soup and request it from the kitchen if the resident accepts.
+				235 container
+					236 AXListMarker • 
+					237 text B. Offer the scrambled eggs and request a finely chopped serving if the resident accepts.
+				238 container
+					239 AXListMarker • 
+					240 text C. Offer the pureed lentils and wait for the nurse to obtain a new diet order before requesting them.
+				241 container
+					242 AXListMarker • 
+					243 text D. Offer the pureed lentils and request them from the kitchen if the resident accepts.
+			244 button (collapsed) Show answer and explanation, Secondary Actions: Expand
+				245 text Show answer and explanation
+			246 heading Communication, Value: 2, ID: communication
+				247 text Communication
+			248 heading Question 7, Value: 3, ID: question-credentia_nnaap-written_t6_s1_lo7_APPLY-MCQ-P
+				249 text Question 7
+			250 text A nurse aide is preparing to help a resident with a shower. The care plan calls for help with washing and drying as needed. The aide can greet the resident in the resident’s preferred language, but the resident indicates that they do not understand the aide’s explanation. The resident’s 13-year-old granddaughter offers to interpret. The facility’s approved video interpreter is available now.
+			251 text How should the aide explain the care and find out what help the resident wants?
+			252 content list
+				253 container
+					254 AXListMarker • 
+					255 text A. Use the granddaughter to interpret while explaining the care to the resident and asking what help they want.
+				256 container
+					257 AXListMarker • 
+					258 text B. Use the approved interpreter while speaking directly to the resident about the care and asking what help they want.
+				259 container
+					260 AXListMarker • 
+					261 text C. Use familiar phrases and gestures to explain the care, then ask the resident to show what help they want.
+				262 container
+					263 AXListMarker • 
+					264 text D. Give the approved interpreter the care details and ask the interpreter to lead the discussion about what help the resident wants.
+			265 button (collapsed) Show answer and explanation, Secondary Actions: Expand
+				266 text Show answer and explanation
+			267 heading Client Rights, Value: 2, ID: client-rights
+				268 text Client Rights
+			269 heading Question 8, Value: 3, ID: question-credentia_nnaap-written_t7_s1_lo7_APPLY-MCQ-P
+				270 text Question 8
+			271 text A resident uses a wheelchair tray during lunch. As lunch ends, a coworker suggests leaving the tray attached:
+			272 text If we leave it on until rounds are done, we won’t need anyone nearby in case the resident wants to get up.
+			273 content list
+				274 container
+					275 AXListMarker • 
+					276 text Tray: It blocks the resident from standing, and the resident cannot remove it.
+				277 container
+					278 AXListMarker • 
+					279 text Care plan: Use the tray at meals and have an aide stand by when the resident gets up.
+				280 container
+					281 AXListMarker • 
+					282 text Family: The resident’s daughter agrees with the proposal.
+			283 text How should the nurse aide describe the proposed use when asking the nurse to review it?
+			284 content list
+				285 container
+					286 AXListMarker • 
+					287 text A. A family-authorized change in care, because the resident’s daughter agreed to leave the tray attached.
+				288 container
+					289 AXListMarker • 
+					290 text B. A routine fall precaution, because the resident needs an aide nearby when getting up.
+				291 container
+					292 AXListMarker • 
+					293 text C. A restraint used for convenience, because the tray would keep the resident seated while staff finish rounds.
+				294 container
+					295 AXListMarker • 
+					296 text D. A continuation of meal setup, because the care plan already lists the tray for meals.
+			297 button (collapsed) Show answer and explanation, Secondary Actions: Expand
+				298 text Show answer and explanation
+			299 heading Legal and Ethical Behavior, Value: 2, ID: legal-and-ethical-behavior
+				300 text Legal and Ethical Behavior
+			301 heading Question 9, Value: 3, ID: question-credentia_nnaap-written_t8_s1_lo4_APPLY-MCQ-P
+				302 text Question 9
+			303 text At breakfast, you save an intake entry saying a resident drank thickened water. You then realize you served plain water. The resident’s care plan allows only thickened liquids.
+			304 text The resident has taken several sips and still has the cup. The resident is alert, is breathing normally, and is not coughing. The nurse is nearby. The facility has an approved process for correcting saved entries.
+			305 text What should you do?
+			306 content list
+				307 container
+					308 AXListMarker • 
+					309 text A. Remove the cup, correct the saved entry through the approved process, and report the error to the nurse at the next routine check-in.
+				310 container
+					311 AXListMarker • 
+					312 text B. Remove the cup, report the error to the nurse right away, and record the plain water as a separate intake event.
+				313 container
+					314 AXListMarker • 
+					315 text C. Remove the cup, report the error to the nurse right away, and correct the saved entry through the approved process.
+				316 container
+					317 AXListMarker • 
+					318 text D. Report the error to the nurse right away, leave the cup for the nurse to remove, and correct the saved entry through the approved process.
+			319 button (collapsed) Show answer and explanation, Secondary Actions: Expand
+				320 text Show answer and explanation
+			321 heading Member of the Health Care Team, Value: 2, ID: member-of-the-health-care-team
+				322 text Member of the Health Care Team
+			323 heading Question 10, Value: 3, ID: question-credentia_nnaap-written_t9_s2_lo1_APPLY-MCQ-P
+				324 text Question 10
+			325 text At 8:40 a.m., a nurse aide is organizing care for three residents. All three are stable and ready for care. The aide can start now and do one task at a time. The times below include travel.
+			326 content list
+				327 container
+					328 AXListMarker • 
+					329 text Ms. Chen:  Escorting her to the activity room takes 5 minutes. She wants to arrive by 9:00 a.m. for her book group and is comfortable arriving early.
+				330 container
+					331 AXListMarker • 
+					332 text Mr. Grant:  Scheduled toileting assistance takes 10 minutes. He needs to finish by 8:55 a.m., when his in-room therapy begins.
+				333 container
+					334 AXListMarker • 
+					335 text Ms. Ortiz:  Her breakfast tray has arrived. Her care plan calls for tray setup by 8:50 a.m. Setup takes 5 minutes, and then she can eat independently.
+			336 text In which order should the aide complete the tasks to meet all three residents’ needs on time?
+			337 content list
+				338 container
+					339 AXListMarker • 
+					340 text A. Set up Ms. Ortiz’s tray, help Mr. Grant with toileting, then escort Ms. Chen.
+				341 container
+					342 AXListMarker • 
+					343 text B. Set up Ms. Ortiz’s tray, escort Ms. Chen, then help Mr. Grant with toileting.
+				344 container
+					345 AXListMarker • 
+					346 text C. Escort Ms. Chen, set up Ms. Ortiz’s tray, then help Mr. Grant with toileting.
+				347 container
+					348 AXListMarker • 
+					349 text D. Help Mr. Grant with toileting, set up Ms. Ortiz’s tray, then escort Ms. Chen.
+			350 button (collapsed) Show answer and explanation, Secondary Actions: Expand
+				351 text Show answer and explanation
+			352 container
+				353 link Description: Open NNAAP topic selection, Value: pathtoscrubs.com/app/?landing_exam_id=nnaap-written&landing_app_family=scrubs&landing_page=%2Fexams%2Fnnaap-written%2Ffree-practice-exam%2F#/topic-selection/nnaap-written
+				354 text , read the 
+				355 link Description: complete review and printable PDFs, Value: pathtoscrubs.com/exams/nnaap-written/cheat-sheet/
+				356 text , or 
+				357 link Description: return to the NNAAP overview, Value: pathtoscrubs.com/exams/nnaap-written/
+				358 text .
+		359 link Description: Path to Scrubs., Value: pathtoscrubs.com/
+		360 text For the chapter before nursing school.
+		361 text Reviewed practice for your next step.
+		362 container Exam navigation
+			363 text ENTRANCE EXAMS
+			364 link Description: ATI TEAS 7, Value: pathtoscrubs.com/exams/ati-teas-7/
+			365 link Description: HESI A2, Value: pathtoscrubs.com/exams/hesi-a2/
+			366 link Description: NLN NEX, Value: pathtoscrubs.com/exams/nln-nex/
+			367 link Description: Kaplan KNAT, Value: pathtoscrubs.com/exams/kaplan-knat/
+		368 container Clinical certification resources
+			369 text CLINICAL STUDY RESOURCES
+			370 link Description: All clinical resources, Value: pathtoscrubs.com/exams/clinical-resources/
+			371 link Description: NHA resources, Value: pathtoscrubs.com/exams/nha/
+			372 link Description: Credentia nurse aide resources, Value: pathtoscrubs.com/exams/credentia/
+			373 link Description: NHA CCMA, Value: pathtoscrubs.com/exams/nha-ccma/
+			374 link Description: NHA CPCT/A, Value: pathtoscrubs.com/exams/nha-cpct-a/
+			375 link Description: NHA CPT, Value: pathtoscrubs.com/exams/nha-cpt/
+			376 link Description: NHA CET, Value: pathtoscrubs.com/exams/nha-cet/
+			377 link Description: NNAAP Written, Value: pathtoscrubs.com/exams/nnaap-written/
+		378 container Footer navigation
+			379 text FIND YOUR FOOTING
+			380 link Description: Getting started, Value: pathtoscrubs.com/getting-started/
+			381 link Description: About & contact, Value: pathtoscrubs.com/about/
+			382 link Description: Open web app, Value: pathtoscrubs.com/app/
+			383 link Description: Privacy, Value: pathtoscrubs.com/privacy/
+			384 link Description: Terms, Value: pathtoscrubs.com/terms/
+		385 container
+			386 text © 2026 
+			387 link Description: Tokenizer Inc., Value: tokenizer.ca/
+			388 text  · From the team behind 
+			389 link Description: Mastery Exam Prep, Value: masteryexamprep.com/
+			390 text .
+		391 text Independent preparation. Not affiliated with or endorsed by ATI, Elsevier, the National League for Nursing, Kaplan, the National Healthcareer Association, or Credentia. Exam names belong to their respective owners.
+
+The focused UI element is 393 button (expanded) Show answer and explanation, Secondary Actions: Collapse

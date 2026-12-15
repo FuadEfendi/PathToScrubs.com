@@ -12,7 +12,7 @@ draft: false
 
 ## December 15, 2026 — First 300-question release {#release-2026-12-15}
 
-The first NNAAP written-knowledge release adds **300 original single-answer questions**, with **300 additions and 0 replacements**. It covers all nine domains: 66 Activities of Daily Living, 105 Basic Nursing Skills, 21 Self-Care and Independence, 24 Emotional and Mental Health Needs, 6 Spiritual and Cultural Needs, 21 Communication, 24 Client Rights, 15 Legal and Ethical Behavior, and18 Member of the Health Care Team questions.
+The first NNAAP written-knowledge release adds **300 original single-answer questions**, with **300 additions and 0 replacements**. It covers all nine domains: 66 Activities of Daily Living, 105 Basic Nursing Skills, 21 Self-Care and Independence, 24 Emotional and Mental Health Needs, 6 Spiritual and Cultural Needs, 21 Communication, 24 Client Rights, 15 Legal and Ethical Behavior, and 18 Member of the Health Care Team questions.
 
 Practise reading care instructions, interpreting measurements and equipment arrangements, supporting resident choice and reporting meaningful observations. Every choice has a worked explanation; relevant questions include original diagrams or tables. This is an initial practice phase, with further planned depth remaining.
 

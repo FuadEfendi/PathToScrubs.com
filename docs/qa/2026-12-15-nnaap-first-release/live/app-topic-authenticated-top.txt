@@ -1,0 +1,29 @@
+Browser tab: 2094050787, Title: "Path to Scrubs", URL: "https://pathtoscrubs.com/app/#/topic-selection/nnaap-written".
+0 AXWebArea Path to Scrubs, URL: pathtoscrubs.com/app/#/topic-selection/nnaap-written
+	1 container
+		2 container flt-semantic-node-397
+			3 container flt-semantic-node-427
+				4 button Close, ID: flt-semantic-node-428
+				5 heading NNAAP · Written Knowledge Credentia · AL, PA, WA · 2024 outline, Value: 2, ID: flt-semantic-node-429
+					6 text NNAAP · Written Knowledge Credentia · AL, PA, WA · 2024 outline
+				7 button Switch to dark theme, ID: flt-semantic-node-430
+			8 container flt-semantic-node-426
+				9 text Your free allowance for this exam 1 practice session remaining Mock exams require full access. Saved sessions and results remain available.
+				10 container ID: flt-semantic-node-403, Description: Activities of Daily Living Exam weighting: 22% QUESTIONS 66 questions in this topic 0 questions practiced No overall topic accuracy yet No recent saved attempts
+					11 button About cumulative topic progress, ID: flt-semantic-node-404
+					12 button About latest topic result, ID: flt-semantic-node-405
+				13 container ID: flt-semantic-node-407, Description: Basic Nursing Skills Exam weighting: 35% QUESTIONS 105 questions in this topic 0 questions practiced No overall topic accuracy yet No recent saved attempts
+					14 button About cumulative topic progress, ID: flt-semantic-node-408
+					15 button About latest topic result, ID: flt-semantic-node-409
+				16 container ID: flt-semantic-node-411, Description: Self-Care and Independence Exam weighting: 7% QUESTIONS 21 questions in this topic 0 questions practiced No overall topic accuracy yet No recent saved attempts
+					17 button About cumulative topic progress, ID: flt-semantic-node-412
+					18 button About latest topic result, ID: flt-semantic-node-413
+				19 container ID: flt-semantic-node-415, Description: Emotional and Mental Health Needs Exam weighting: 8% QUESTIONS 24 questions in this topic 0 questions practiced No overall topic accuracy yet No recent saved attempts
+					20 button About cumulative topic progress, ID: flt-semantic-node-416
+					21 button About latest topic result, ID: flt-semantic-node-417
+				22 container ID: flt-semantic-node-419, Description: Spiritual and Cultural Needs Exam weighting: 2% QUESTIONS 6 questions in this topic 0 questions practiced No overall topic accuracy yet No recent saved attempts
+					23 button About cumulative topic progress, ID: flt-semantic-node-420
+					24 button About latest topic result, ID: flt-semantic-node-421
+				25 button ID: flt-semantic-node-423, Communication Exam weighting: 7% QUESTIONS 21 questions in this topic 0 questions practiced No overall topic accuracy yet No recent saved attempts
+
+The focused UI element is 4 button Close, ID: flt-semantic-node-428

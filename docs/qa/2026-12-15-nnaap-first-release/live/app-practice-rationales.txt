@@ -1,0 +1,36 @@
+Browser tab: 2094050787, Title: "Path to Scrubs", URL: "https://pathtoscrubs.com/app/#/quiz?examId=nnaap-written&mode=practice&requestId=395bdb11-a45f-44e9-963d-a424060e1bc8&intent=practice&topicId=t2&questionCount=10".
+0 AXWebArea Path to Scrubs, URL: pathtoscrubs.com/app/#/quiz?examId=nnaap-written&mode=practice&requestId=395bdb11-a45f-44e9-963d-a424060e1bc8&intent=practice&topicId=t2&questionCount=10
+	1 container
+		2 container Description: NNAAP · Written Knowledge Credentia · AL, PA, WA · 2024 outline, ID: flt-semantic-node-461
+			3 container flt-semantic-node-466
+				4 container Description: Open question overview, ID: flt-semantic-node-467
+					5 button Question 1 of 10, ID: flt-semantic-node-468
+				6 button Use split layout, ID: flt-semantic-node-469
+				7 button Keyboard shortcuts, ID: flt-semantic-node-470
+				8 button (collapsed) Translation: Off, ID: flt-semantic-node-471, Secondary Actions: Expand
+				9 button Reading settings, ID: flt-semantic-node-472
+				10 button Switch to dark theme, ID: flt-semantic-node-473
+				11 button Mark for Review, ID: flt-semantic-node-474
+				12 button Flag a possible error, ID: flt-semantic-node-475
+			13 container flt-semantic-node-476
+				14 text A nurse aide is assigned to take a resident's scheduled blood pressure using an automatic monitor. The resident can use shared equipment, but the unit's usual monitor is in use. In a nearby room under Contact Precautions, a monitor labeled Room 12 only has been wiped after use and looks clean.
+				15 text Supply desk record:
+				16 text •
+				17 text Monitor 26: Disinfection signed off; release not recorded.
+				18 text •
+				19 text What should the aide do to take the scheduled reading?
+				20 text Monitor 31: Returned to shared inventory by equipment staff.
+				21 text Facility procedure: Aides may borrow monitors from shared inventory. Before a resident-dedicated monitor can return to shared inventory, equipment staff must clean and disinfect it and record its release.
+				32 text Answer revealed. Your response is locked for this practice session.
+				33 container flt-semantic-node-505
+					34 text A. Use monitor 31 from the supply desk. Equipment staff have returned monitor 31 to shared inventory, so the aide may borrow it for the reading.
+					35 text B. Use the Room 12 monitor after cleaning and disinfecting it. Cleaning and disinfecting the monitor does not replace the release that equipment staff must record.
+					36 text C. Use the Room 12 monitor after fitting a clean cuff. Replacing the cuff does not change the dedicated-use status of the Room 12 monitor.
+					37 text D. Use monitor 26 after checking the disinfection entry. The signed disinfection entry does not release monitor 26 for shared use.
+			27 button Exit, ID: flt-semantic-node-491
+			28 button Explanation Guide, ID: flt-semantic-node-492
+			29 button Hide Answer Rationales, ID: flt-semantic-node-493
+			30 button Glossary Terms, ID: flt-semantic-node-494
+			31 button Next, ID: flt-semantic-node-495
+
+The focused UI element is 2 container Description: NNAAP · Written Knowledge Credentia · AL, PA, WA · 2024 outline, ID: flt-semantic-node-461

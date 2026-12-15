@@ -1,0 +1,31 @@
+Browser tab: 2094050787, Title: "Path to Scrubs", URL: "https://pathtoscrubs.com/app/#/quiz?examId=nnaap-written&mode=practice&requestId=395bdb11-a45f-44e9-963d-a424060e1bc8&intent=practice&topicId=t2&questionCount=10".
+0 AXWebArea Path to Scrubs, URL: pathtoscrubs.com/app/#/quiz?examId=nnaap-written&mode=practice&requestId=395bdb11-a45f-44e9-963d-a424060e1bc8&intent=practice&topicId=t2&questionCount=10
+	1 container
+		2 container Description: NNAAP · Written Knowledge Credentia · AL, PA, WA · 2024 outline, ID: flt-semantic-node-461
+			3 container flt-semantic-node-466
+				4 container Description: Open question overview, ID: flt-semantic-node-467
+					5 button Question 2 of 10, ID: flt-semantic-node-468
+				6 button Use split layout, ID: flt-semantic-node-469
+				7 button Keyboard shortcuts, ID: flt-semantic-node-470
+				8 button (collapsed) Translation: Off, ID: flt-semantic-node-471, Secondary Actions: Expand
+				9 button Reading settings, ID: flt-semantic-node-472
+				10 button Switch to dark theme, ID: flt-semantic-node-473
+				11 button Mark for Review, ID: flt-semantic-node-474
+				12 button Flag a possible error, ID: flt-semantic-node-475
+			13 container flt-semantic-node-516
+				14 text A resident with left-sided hemiparesis is preparing to transfer from the bed to a wheelchair. The resident can bear weight and follow cues but cannot hold the left arm in position during the transfer. The care plan calls for a two-aide stand-pivot transfer. Your partner will steady the resident's trunk with the gait belt.
+				27 button ID: flt-semantic-node-528, Description: Illustrative left-side view of the resident sitting at the bed edge, with a gait belt at the waist and the left forearm resting on the thigh. Tap to enlarge
+					28 image ID: flt-semantic-node-529, Description: Illustrative left-side view of the resident sitting at the bed edge, with a gait belt at the waist and the left forearm resting on the thigh.
+				15 text How should you support the resident's left arm as the resident rises?
+				17 container flt-semantic-node-525
+					18 button A. Cup the left elbow and draw it forward to help shift the resident's weight., ID: flt-semantic-node-521
+					19 button B. Cradle the left elbow and forearm so the arm moves with the resident's trunk., ID: flt-semantic-node-522
+					20 button C. Hold the left hand at waist height while the upper arm hangs at the side., ID: flt-semantic-node-523
+					21 button D. Place a hand under the left armpit and lift there as the resident rises., ID: flt-semantic-node-524
+			22 button Prev, ID: flt-semantic-node-491
+			23 button Explanation Guide, ID: flt-semantic-node-492
+			24 button Show Answer Rationales, ID: flt-semantic-node-493
+			25 button Glossary Terms, ID: flt-semantic-node-494
+			26 button Next, ID: flt-semantic-node-495
+
+The focused UI element is 26 button Next, ID: flt-semantic-node-495

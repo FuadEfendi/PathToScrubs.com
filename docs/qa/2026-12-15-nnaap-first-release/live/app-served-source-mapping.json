@@ -1,0 +1,26 @@
+{
+  "checkedAtUtc": "2026-12-15T19:10:47.484130+00:00",
+  "examId": "nnaap-written",
+  "canonicalSourceSha256": "a6793aca94299c97e35a00fbce43b77afa38cceb4176498be14600962af4a457",
+  "mapping": [
+    {
+      "questionId": "credentia_nnaap-written_t2_s2_lo7_APPLY-MCQ-P",
+      "position": 1,
+      "matchedStem": "A nurse aide is assigned to take a resident's scheduled blood pressure using an automatic monitor.",
+      "exactUniqueCanonicalMatch": true,
+      "withinPinnedTopicPool": true,
+      "diagramIds": []
+    },
+    {
+      "questionId": "credentia_nnaap-written_t2_s6_lo9_APPLY-MCQ-P",
+      "position": 2,
+      "matchedStem": "A resident with left-sided hemiparesis is preparing to transfer from the bed to a wheelchair.",
+      "exactUniqueCanonicalMatch": true,
+      "withinPinnedTopicPool": true,
+      "diagramIds": [
+        "visual_62b83a93a15a8021080292a9"
+      ]
+    }
+  ],
+  "method": "Primary observed exact rendered stems; local unique match to published canonical records, not a hidden client-state lookup."
+}

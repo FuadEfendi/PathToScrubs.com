@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "environment": "released",
+  "application": "Scrubs",
+  "examId": "nnaap-written",
+  "url": "https://pathtoscrubs.com/app/#/topic-selection/nnaap-written",
+  "browser": "Connected normal Chrome extension, profile tokenizer.ca",
+  "checkedAt": "2026-12-15T19:09:55.837Z",
+  "topicSelectionVerified": true,
+  "evidence": "app-topic-authenticated-top.txt and app-topic-authenticated-bottom.txt; all nine current domain counts observed"
+}

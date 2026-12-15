@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-15T19:09:55.838Z",
+  "hubAndCounts": true,
+  "sampleSourceId": "credentia_nnaap-written_t2_s6_lo2_APPLY-MCQ-P",
+  "sampleAnswer": "B",
+  "sampleExplanationOpened": true,
+  "datedUpdatesAnchor": "release-2026-12-15",
+  "fullPdfPagesObserved": 35,
+  "compactPdfPagesObserved": 6,
+  "pdfViewerOpened": true,
+  "pdfExport": "Unsupported cache export; actual Chrome PDF viewers opened, exact HTTP byte verification separate.",
+  "noticedCosmeticFix": "Updates leaf has and18; repair before final announcement."
+}

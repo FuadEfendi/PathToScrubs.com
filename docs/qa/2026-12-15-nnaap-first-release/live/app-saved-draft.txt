@@ -1,0 +1,35 @@
+Browser tab: 2094050787, Title: "Path to Scrubs", URL: "https://pathtoscrubs.com/app/#/certification-selection".
+0 AXWebArea Path to Scrubs, URL: pathtoscrubs.com/app/#/certification-selection
+	1 container
+		2 container Description: Path to Scrubs, ID: flt-semantic-node-568
+			3 button Fuad Efendi [designated QA account] Version 2.7.9 (59) © 2026 Tokenizer Inc. (Canada), ID: flt-semantic-node-569
+			4 button Refresh exam catalog, ID: flt-semantic-node-586
+			5 button Switch to dark theme, ID: flt-semantic-node-587
+			6 button flt-semantic-node-585
+			7 container ID: flt-semantic-node-623, Description: Continue NNAAP · Written Knowledge Practice · 1 of 10 answered · Saved on this device Resume to keep these answers. A new session for this exam replaces the draft.
+				8 button Discard, ID: flt-semantic-node-624
+				9 button Resume session, ID: flt-semantic-node-625
+			10 tab group flt-semantic-node-592
+				11 tab (selected, settable, boolean) Description: Library, Value: 1, ID: flt-semantic-node-593
+			12 button flt-semantic-node-588
+			13 container flt-semantic-node-621
+				14 container flt-semantic-node-604
+					15 text field (settable)
+					16 button flt-semantic-node-605
+				17 container Description: Category filters Swipe for more filters, ID: flt-semantic-node-606
+					18 container flt-semantic-node-620
+						19 checkbox Description: All Categories, Value: 1, ID: flt-semantic-node-609
+						20 checkbox Description: Nursing Entrance, Value: 0, ID: flt-semantic-node-611
+						21 checkbox Description: Medical Assisting, Value: 0, ID: flt-semantic-node-613
+						22 checkbox Description: Patient Care, Value: 0, ID: flt-semantic-node-615
+						23 checkbox Description: Phlebotomy, Value: 0, ID: flt-semantic-node-617
+						24 checkbox Description: Electrocardiography, Value: 0, ID: flt-semantic-node-619
+				25 container Description: Patient Care, ID: flt-semantic-node-597
+					26 container Description: NNAAP Written Nurse Aide Knowledge, ID: flt-semantic-node-598
+						27 container ID: flt-semantic-node-599, Description: NNAAP · Written Knowledge Credentia · AL, PA, WA · 2024 outline Independent English written-knowledge practice for the National Nurse Aide Assessment Program (NNAAP), using the common 2024 outline verified for Alabama, Pennsylvania and Washington. Personal care, safe observations, independence, psychosocial support and the nurse-aide role; oral and hands-on skills assessments remain separate.
+							28 button Add favorite, ID: flt-semantic-node-600
+							29 text 300 questions in the bank
+							32 text Overall accuracy: 0%
+							31 button About overall accuracy, ID: flt-semantic-node-603
+
+The focused UI element is 0 AXWebArea Path to Scrubs, URL: pathtoscrubs.com/app/#/certification-selection

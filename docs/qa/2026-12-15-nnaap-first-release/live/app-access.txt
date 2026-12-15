@@ -1,0 +1,26 @@
+Browser tab: 2094050787, Title: "Path to Scrubs", URL: "https://pathtoscrubs.com/app/#/certification-selection".
+0 AXWebArea Path to Scrubs, URL: pathtoscrubs.com/app/#/certification-selection
+	1 container
+		2 container flt-semantic-node-355
+			3 container flt-semantic-node-371
+				4 button Back, ID: flt-semantic-node-372
+				5 heading My Profile & Stats, Value: 2, ID: flt-semantic-node-373
+					6 text My Profile & Stats
+				7 button Switch to dark theme, ID: flt-semantic-node-374
+				8 button Refresh profile, ID: flt-semantic-node-375
+			9 container flt-semantic-node-356
+				10 text Pull down to refresh access and report updates.
+				11 image flt-semantic-node-358
+				12 text Fuad Efendi
+				13 text App sign-in email: [designated QA account]
+				14 container ID: flt-semantic-node-361, Description: Unlock Premium Choose an access option in this app or a supported mobile app, then sign in here with the same account to unlock your access everywhere.
+					15 button View Access Options, ID: flt-semantic-node-362
+				16 container Description: My reports View your submissions and review status., ID: flt-semantic-node-364
+					17 button View my reports, ID: flt-semantic-node-365
+				18 text My Performance by Exam
+				19 text You haven't completed any quizzes yet.
+				20 container flt-semantic-node-368
+					21 button Manage subscriptions, ID: flt-semantic-node-369
+					22 button Log Out, ID: flt-semantic-node-370
+
+The focused UI element is 4 button Back, ID: flt-semantic-node-372

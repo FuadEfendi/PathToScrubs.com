@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "environment": "released",
+  "application": "Scrubs",
+  "examId": "nnaap-written",
+  "browser": "Connected normal Chrome extension, profile tokenizer.ca",
+  "runtimeVersion": "2.7.9 (59)",
+  "checkedAt": "2026-12-15T19:09:55.837Z",
+  "url": "https://pathtoscrubs.com/app/#/topic-selection/nnaap-written",
+  "visibleCount": 300,
+  "topicCounts": [
+    66,
+    105,
+    21,
+    24,
+    6,
+    21,
+    24,
+    15,
+    18
+  ],
+  "checks": {
+    "libraryFound": true,
+    "fullNameSearch": true,
+    "codeSearch": true,
+    "exactBankLaunch": true,
+    "questionServing": true,
+    "answerRationales": true,
+    "generalExplanation": true,
+    "renderSmoke": true,
+    "diagramInlineAndEnlarged": true
+  },
+  "qaAccountVerifiedInApplication": true,
+  "accessPath": "Existing designated QA account; ordinary free NNAAP topic practice. No premium entitlement was asserted or changed.",
+  "servedContent": [
+    {
+      "position": 1,
+      "stemStart": "A nurse aide is assigned to take a resident's scheduled blood pressure using an automatic monitor.",
+      "observedKey": "A. Use monitor 31 from the supply desk.",
+      "answered": true,
+      "rationalesAndGeneralExplanationReviewed": true
+    },
+    {
+      "position": 2,
+      "stemStart": "A resident with left-sided hemiparesis is preparing to transfer from the bed to a wheelchair.",
+      "answered": false,
+      "diagram": "Illustrative left-side view: gait belt, left forearm and bed edge labels visible inline and enlarged."
+    }
+  ],
+  "savedDraft": "NNAAP Practice \u00b7 1 of 10 answered \u00b7 Saved on this device",
+  "priorCetDraft": "Not opened or modified",
+  "allowanceResets": 0,
+  "completedQuizSubmissions": 0,
+  "favoriteChange": "Initial direct entry auto-added NNAAP; Undo restored Add favorite before practice.",
+  "infraOrPermissionChanges": 0,
+  "servedQuestionIds": [
+    "credentia_nnaap-written_t2_s2_lo7_APPLY-MCQ-P",
+    "credentia_nnaap-written_t2_s6_lo9_APPLY-MCQ-P"
+  ],
+  "sourceMappingEvidence": "app-served-source-mapping.json"
+}
