@@ -1,4 +1,4 @@
-{{ $isClinicalResource := eq (.Page.Params.resource_category | default "") "clinical-certification" }}
+{{ $isClinicalResource := in (slice "clinical-certification" "nursing-registration") (.Page.Params.resource_category | default "") }}
 <a class="pts-skip" href="#main-content">Skip to content</a>
 <div class="pts-announcement"><div class="pts-container"><span>A new home for nursing entrance prep</span><a href="/exams/">Explore available practice</a></div></div>
 <header class="pts-header">
