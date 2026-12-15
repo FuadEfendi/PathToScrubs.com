@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "environment": "released",
+  "application": "Scrubs",
+  "examId": "nha-cet",
+  "url": "https://pathtoscrubs.com/app/#/topic-selection/nha-cet",
+  "browser": "connected normal Chrome",
+  "checkedAt": "2026-12-15T06:42:00.518413+00:00",
+  "topicSelectionVerified": true,
+  "topicCounts": [
+    102,
+    120,
+    78
+  ],
+  "evidence": [
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/app-topic-selection.txt",
+      "sha256": "84844a97647e129a80d9d502cc150afe6ecc7beda5ab43ff7c861bc5e3550395"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/app-topic-selection.jpg",
+      "sha256": "cbe7d70a2cf14509788f5a7a29db3ef66e9ea24d768c17fdbc7f2a2c48b37f8d"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/app-browser-observations.json",
+      "sha256": "fd9e890218c21f71db1ca3d03e5b82939dda738d87789624c4cae2a135442dbe"
+    }
+  ]
+}

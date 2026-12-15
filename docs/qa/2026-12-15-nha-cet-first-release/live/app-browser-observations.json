@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "status": "PASS",
+  "environment": "released",
+  "application": "Scrubs",
+  "examId": "nha-cet",
+  "version": "2.7.9 (59)",
+  "designatedQaAccountVerified": true,
+  "primaryLanding": "https://pathtoscrubs.com/app/#/topic-selection/nha-cet",
+  "observations": [
+    {
+      "stage": "code-search",
+      "atUtc": "2026-12-15T06:34:17.543Z",
+      "url": "https://pathtoscrubs.com/app/#/certification-selection",
+      "observation": "CET returns NHA CET · EKG Technician with300questions. Addfavorite button confirms automatic favorite was undone. Signed-in designated QA account and2.7.9(59) verified in application header; existing CPT1/10draft preserved."
+    },
+    {
+      "stage": "full-name-search",
+      "atUtc": "2026-12-15T06:34:34.107Z",
+      "query": "Certified EKG Technician",
+      "visibleCount": 300,
+      "examId": "nha-cet",
+      "screenshot": "app-library-full-name.jpg"
+    },
+    {
+      "stage": "topic-selection",
+      "atUtc": "2026-12-15T06:34:50.337Z",
+      "url": "https://pathtoscrubs.com/app/#/topic-selection/nha-cet",
+      "examId": "nha-cet",
+      "topicCounts": [
+        102,
+        120,
+        78
+      ],
+      "topicSelectionVerified": true,
+      "practiceRemainingBefore": 1,
+      "favoriteUndoVerified": true
+    },
+    {
+      "stage": "ordinary-topic-practice",
+      "checkedAt": "2026-12-15T06:38:20.671Z",
+      "url": "https://pathtoscrubs.com/app/#/quiz?examId=nha-cet&mode=practice&requestId=a1432c96-68d9-46e8-80a3-99bd3ddb3748&intent=practice&topicId=t3&questionCount=10",
+      "topicId": "t3",
+      "questionNumber": 1,
+      "questionCount": 10,
+      "stem": "This six-second lead II tracing is an original teaching model. The lower row continues the upper row at 3.0 s.",
+      "visibleAnswer": "A. A 1.60-second R-R interval with no visible P wave, QRS complex, or T wave for the expected beat.",
+      "answerRationalesVerified": true,
+      "explanationVerified": true,
+      "diagramVerified": true,
+      "numericTimingVerified": true,
+      "observations": "Tracing, grid, peaks, wrap timing and explanation readable. Ordinary free admission; no premium override or counter reset.",
+      "screenshots": [
+        "app-practice-question.jpg",
+        "app-practice-explanation.jpg"
+      ]
+    },
+    {
+      "stage": "practice-draft-preserved",
+      "checkedAt": "2026-12-15T06:38:32.197Z",
+      "observation": "CET Practice draft 1 of 10 answered, Saved on this device. No final quiz submission; no discard, allowance reset, history or security change."
+    },
+    {
+      "stage": "allowance-after-practice",
+      "checkedAt": "2026-12-15T06:38:45.437Z",
+      "practiceRemainingAfter": 0,
+      "observation": "Ordinary free session consumed once; saved CET draft remains available. No allowance/ticket reset."
+    }
+  ]
+}

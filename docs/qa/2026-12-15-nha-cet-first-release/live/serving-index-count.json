@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "examId": "nha-cet",
+  "count": 300,
+  "indexId": "nha-cet",
+  "evidence": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cet/qa/growth-phase1-delivery-20261214/backend-preflight/post-question-publication-v2/question-indices.json",
+    "sha256": "473b63bede3e80666735256830048a99d9dc7b94ead998d820df21206303bc8e"
+  },
+  "readback": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cet/qa/growth-phase1-delivery-20261214/backend-preflight/post-question-publication-v2/readback-summary.json",
+    "sha256": "1a07afc6e27dac5ba41114def697265e4ed844ae9e5e8067d542e8049a71f8d0"
+  },
+  "topicCounts": [
+    102,
+    120,
+    78
+  ]
+}

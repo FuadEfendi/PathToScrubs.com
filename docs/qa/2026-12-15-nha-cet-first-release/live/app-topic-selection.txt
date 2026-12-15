@@ -1,0 +1,3 @@
+Browser tab: 2094050448, Title: "Path to Scrubs", URL: "https://pathtoscrubs.com/app/#/topic-selection/nha-cet".
+There has been no change in the accessibility tree.
+The focused UI element is 7 button Close, ID: flt-semantic-node-242

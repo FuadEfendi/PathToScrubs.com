@@ -1,0 +1,33 @@
+- button "Submit"
+- textbox "Search nursing and healthcare exams": Certified EKG Technician
+- group "NHA CET · EKG Technician NHA · United States":
+  - banner "Open question overview":
+    - button "Question 1 of 10"
+  - button "Use split layout"
+  - button "Keyboard shortcuts"
+  - 'button "Translation: Off"'
+  - button "Reading settings"
+  - button "Switch to dark theme"
+  - button "Mark for Review"
+  - button "Flag a possible error"
+  - generic: This six-second lead II tracing is an original teaching model. The lower row continues the upper row at 3.0 s.
+  - button "Lead II teaching tracing at 25 mm/s and 10 mm/mV, displayed in rows from 0 to 3 s and 3 to 6 s. Sharp upward peaks occur at 0.60, 1.40, 2.20, 3.80, 4.60, and 5.40 s. Each peak is preceded by a small rounded rise and followed by a broader rounded rise. The trace is horizontal from 2.56 to 3.60 s. Tap to enlarge":
+    - img "Lead II teaching tracing at 25 mm/s and 10 mm/mV, displayed in rows from 0 to 3 s and 3 to 6 s. Sharp upward peaks occur at 0.60, 1.40, 2.20, 3.80, 4.60, and 5.40 s. Each peak is preceded by a small rounded rise and followed by a broader rounded rise. The trace is horizontal from 2.56 to 3.60 s."
+  - generic: Which description of the interval from the last R peak on the upper row to the first R peak on the lower row is supported by the tracing?
+  - generic: Answer revealed. Your response is locked for this practice session.
+  - generic: A. A 1.60-second R-R interval with no visible P wave, QRS complex, or T wave for the expected beat. The R peaks at 2.20 s and 3.80 s are 1.60 s apart, with no visible deflections for the intervening expected cycle.
+  - generic: B. A 1.04-second R-R interval with no visible P wave, QRS complex, or T wave for the expected beat. The 1.04 s span runs from the end of the preceding T wave to the start of the next P wave, not from R peak to R peak.
+  - generic: C. A 1.60-second R-R interval with a visible on-time P wave and no corresponding QRS complex. The tracing is flat where the on-time P wave would be expected, so it does not show a P wave without a corresponding QRS complex.
+  - generic: D. A 1.60-second R-R interval with a visible premature P wave and no corresponding QRS complex. The preceding T wave matches the other T waves in shape, and no additional deflection consistent with a premature P wave is visible.
+  - generic: Answer explanation
+  - button "Expand explanation"
+  - button "Close"
+  - heading "Correct choice" [level=2]
+  - generic: A. A 1.60-second R-R interval with no visible P wave, QRS complex, or T wave for the expected beat. The R peaks at 2.20 s and 3.80 s are 1.60 s apart, with no visible deflections for the intervening expected cycle.
+  - generic: Measure an R-R interval from one R peak to the next, even when the tracing wraps to a new row. The surrounding R-R intervals are 0.80 s. Across the row break, the peaks at 2.20 s and 3.80 s are 1.60 s apart. If the surrounding pattern had continued, an R peak would have appeared at 3.00 s.
+  - generic: The T wave after the 2.20 s peak returns to baseline. The next visible deflection is the P wave preceding the QRS complex with its R peak at 3.80 s. No P wave, QRS complex, or T wave is visible for the intervening expected cycle. The tracing shows a pause in the visible sequence, but the timing alone does not establish its cause.
+  - button "Exit"
+  - button "Explanation Guide"
+  - button "Hide Answer Rationales"
+  - button "Glossary Terms"
+  - button "Next"

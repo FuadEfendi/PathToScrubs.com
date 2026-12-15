@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "examId": "nha-cet",
+  "visibleCount": 300,
+  "observedText": "300 original single-answer questions",
+  "evidence": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/exact-live-routes.json",
+    "sha256": "8f087a5a276342c27e26f4667d723f937ca068c7041f81c8919d0ccce1688444",
+    "jsonPointer": "/rows/4"
+  }
+}

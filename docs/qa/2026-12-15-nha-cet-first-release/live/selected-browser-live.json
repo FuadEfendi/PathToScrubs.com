@@ -1,0 +1,2819 @@
+{
+  "atUtc": "2026-12-15T06:32:13.499Z",
+  "examId": "nha-cet",
+  "environment": "production",
+  "checks": [
+    {
+      "surface": "actualScroll",
+      "figure": 1,
+      "width": 320,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 329.03125,
+        "width": 304,
+        "height": 321.6875
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 1,
+      "width": 320,
+      "theme": "light",
+      "sizes": {
+        "width": 298,
+        "scrollWidth": 298
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 2,
+      "width": 320,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 578.71875,
+        "width": 304,
+        "height": 321.6875
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 2,
+      "width": 320,
+      "theme": "light",
+      "sizes": {
+        "width": 298,
+        "scrollWidth": 298
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 3,
+      "width": 320,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 20,
+        "y": 314.65625,
+        "width": 280,
+        "height": 350
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 3,
+      "width": 320,
+      "theme": "light",
+      "ratio": 0.5,
+      "scrollLeft": 8,
+      "box": {
+        "x": 20,
+        "y": 314.65625,
+        "width": 280,
+        "height": 350
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 3,
+      "width": 320,
+      "theme": "light",
+      "ratio": 1,
+      "scrollLeft": 16,
+      "box": {
+        "x": 20,
+        "y": 314.65625,
+        "width": 280,
+        "height": 350
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 3,
+      "width": 320,
+      "theme": "light",
+      "sizes": {
+        "width": 254,
+        "scrollWidth": 270
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 4,
+      "width": 320,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 512.65625,
+        "width": 304,
+        "height": 387.421875
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 4,
+      "width": 320,
+      "theme": "light",
+      "sizes": {
+        "width": 298,
+        "scrollWidth": 298
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 5,
+      "width": 320,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 314.078125,
+        "width": 304,
+        "height": 351.5
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 5,
+      "width": 320,
+      "theme": "light",
+      "sizes": {
+        "width": 298,
+        "scrollWidth": 298
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 6,
+      "width": 320,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 289.640625,
+        "width": 304,
+        "height": 401.15625
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 6,
+      "width": 320,
+      "theme": "light",
+      "sizes": {
+        "width": 298,
+        "scrollWidth": 298
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 7,
+      "width": 320,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 329.171875,
+        "width": 304,
+        "height": 321.6875
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 7,
+      "width": 320,
+      "theme": "light",
+      "sizes": {
+        "width": 298,
+        "scrollWidth": 298
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 8,
+      "width": 320,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 322.359375,
+        "width": 304,
+        "height": 335.734375
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 8,
+      "width": 320,
+      "theme": "light",
+      "sizes": {
+        "width": 298,
+        "scrollWidth": 298
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 9,
+      "width": 320,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 329.515625,
+        "width": 304,
+        "height": 321.6875
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 9,
+      "width": 320,
+      "theme": "light",
+      "sizes": {
+        "width": 298,
+        "scrollWidth": 298
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 10,
+      "width": 320,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 328.890625,
+        "width": 304,
+        "height": 321.6875
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 10,
+      "width": 320,
+      "theme": "light",
+      "sizes": {
+        "width": 298,
+        "scrollWidth": 298
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "sample",
+      "width": 320,
+      "theme": "light",
+      "answers": 10,
+      "figures": 10,
+      "math": 0,
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 1,
+      "width": 320,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 329.03125,
+        "width": 304,
+        "height": 321.6875
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 1,
+      "width": 320,
+      "theme": "dark",
+      "sizes": {
+        "width": 298,
+        "scrollWidth": 298
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 2,
+      "width": 320,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 578.71875,
+        "width": 304,
+        "height": 321.6875
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 2,
+      "width": 320,
+      "theme": "dark",
+      "sizes": {
+        "width": 298,
+        "scrollWidth": 298
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 3,
+      "width": 320,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 20,
+        "y": 314.65625,
+        "width": 280,
+        "height": 350
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 3,
+      "width": 320,
+      "theme": "dark",
+      "ratio": 0.5,
+      "scrollLeft": 8,
+      "box": {
+        "x": 20,
+        "y": 314.65625,
+        "width": 280,
+        "height": 350
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 3,
+      "width": 320,
+      "theme": "dark",
+      "ratio": 1,
+      "scrollLeft": 16,
+      "box": {
+        "x": 20,
+        "y": 314.65625,
+        "width": 280,
+        "height": 350
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 3,
+      "width": 320,
+      "theme": "dark",
+      "sizes": {
+        "width": 254,
+        "scrollWidth": 270
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 4,
+      "width": 320,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 512.65625,
+        "width": 304,
+        "height": 387.421875
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 4,
+      "width": 320,
+      "theme": "dark",
+      "sizes": {
+        "width": 298,
+        "scrollWidth": 298
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 5,
+      "width": 320,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 314.078125,
+        "width": 304,
+        "height": 351.5
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 5,
+      "width": 320,
+      "theme": "dark",
+      "sizes": {
+        "width": 298,
+        "scrollWidth": 298
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 6,
+      "width": 320,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 289.640625,
+        "width": 304,
+        "height": 401.15625
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 6,
+      "width": 320,
+      "theme": "dark",
+      "sizes": {
+        "width": 298,
+        "scrollWidth": 298
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 7,
+      "width": 320,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 329.171875,
+        "width": 304,
+        "height": 321.6875
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 7,
+      "width": 320,
+      "theme": "dark",
+      "sizes": {
+        "width": 298,
+        "scrollWidth": 298
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 8,
+      "width": 320,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 322.359375,
+        "width": 304,
+        "height": 335.734375
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 8,
+      "width": 320,
+      "theme": "dark",
+      "sizes": {
+        "width": 298,
+        "scrollWidth": 298
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 9,
+      "width": 320,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 329.515625,
+        "width": 304,
+        "height": 321.6875
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 9,
+      "width": 320,
+      "theme": "dark",
+      "sizes": {
+        "width": 298,
+        "scrollWidth": 298
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 10,
+      "width": 320,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 328.890625,
+        "width": 304,
+        "height": 321.6875
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 10,
+      "width": 320,
+      "theme": "dark",
+      "sizes": {
+        "width": 298,
+        "scrollWidth": 298
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "sample",
+      "width": 320,
+      "theme": "dark",
+      "answers": 10,
+      "figures": 10,
+      "math": 0,
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 1,
+      "width": 390,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 316.640625,
+        "width": 374,
+        "height": 346.1875
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 1,
+      "width": 390,
+      "theme": "light",
+      "sizes": {
+        "width": 368,
+        "scrollWidth": 368
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 2,
+      "width": 390,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 553.828125,
+        "width": 374,
+        "height": 346.1875
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 2,
+      "width": 390,
+      "theme": "light",
+      "sizes": {
+        "width": 368,
+        "scrollWidth": 368
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 3,
+      "width": 390,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 20,
+        "y": 325.046875,
+        "width": 343.859375,
+        "height": 329
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 3,
+      "width": 390,
+      "theme": "light",
+      "sizes": {
+        "width": 318,
+        "scrollWidth": 318
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 4,
+      "width": 390,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 473.046875,
+        "width": 374,
+        "height": 427.375
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 4,
+      "width": 390,
+      "theme": "light",
+      "sizes": {
+        "width": 368,
+        "scrollWidth": 368
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 5,
+      "width": 390,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 298.421875,
+        "width": 374,
+        "height": 383
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 5,
+      "width": 390,
+      "theme": "light",
+      "sizes": {
+        "width": 368,
+        "scrollWidth": 368
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 6,
+      "width": 390,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 271.578125,
+        "width": 366,
+        "height": 437
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 6,
+      "width": 390,
+      "theme": "light",
+      "sizes": {
+        "width": 360,
+        "scrollWidth": 360
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 7,
+      "width": 390,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 316.484375,
+        "width": 374,
+        "height": 346.1875
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 7,
+      "width": 390,
+      "theme": "light",
+      "sizes": {
+        "width": 368,
+        "scrollWidth": 368
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 8,
+      "width": 390,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 314.09375,
+        "width": 356,
+        "height": 351
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 8,
+      "width": 390,
+      "theme": "light",
+      "sizes": {
+        "width": 350,
+        "scrollWidth": 350
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 9,
+      "width": 390,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 317.21875,
+        "width": 374,
+        "height": 346.1875
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 9,
+      "width": 390,
+      "theme": "light",
+      "sizes": {
+        "width": 368,
+        "scrollWidth": 368
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 10,
+      "width": 390,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 317,
+        "width": 374,
+        "height": 346.1875
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 10,
+      "width": 390,
+      "theme": "light",
+      "sizes": {
+        "width": 368,
+        "scrollWidth": 368
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "sample",
+      "width": 390,
+      "theme": "light",
+      "answers": 10,
+      "figures": 10,
+      "math": 0,
+      "status": "PASS"
+    },
+    {
+      "surface": "sampleText200",
+      "theme": "light",
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 1,
+      "width": 390,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 316.640625,
+        "width": 374,
+        "height": 346.1875
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 1,
+      "width": 390,
+      "theme": "dark",
+      "sizes": {
+        "width": 368,
+        "scrollWidth": 368
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 2,
+      "width": 390,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 553.828125,
+        "width": 374,
+        "height": 346.1875
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 2,
+      "width": 390,
+      "theme": "dark",
+      "sizes": {
+        "width": 368,
+        "scrollWidth": 368
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 3,
+      "width": 390,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 20,
+        "y": 325.046875,
+        "width": 343.859375,
+        "height": 329
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 3,
+      "width": 390,
+      "theme": "dark",
+      "sizes": {
+        "width": 318,
+        "scrollWidth": 318
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 4,
+      "width": 390,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 473.046875,
+        "width": 374,
+        "height": 427.375
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 4,
+      "width": 390,
+      "theme": "dark",
+      "sizes": {
+        "width": 368,
+        "scrollWidth": 368
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 5,
+      "width": 390,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 298.421875,
+        "width": 374,
+        "height": 383
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 5,
+      "width": 390,
+      "theme": "dark",
+      "sizes": {
+        "width": 368,
+        "scrollWidth": 368
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 6,
+      "width": 390,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 271.578125,
+        "width": 366,
+        "height": 437
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 6,
+      "width": 390,
+      "theme": "dark",
+      "sizes": {
+        "width": 360,
+        "scrollWidth": 360
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 7,
+      "width": 390,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 316.484375,
+        "width": 374,
+        "height": 346.1875
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 7,
+      "width": 390,
+      "theme": "dark",
+      "sizes": {
+        "width": 368,
+        "scrollWidth": 368
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 8,
+      "width": 390,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 314.09375,
+        "width": 356,
+        "height": 351
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 8,
+      "width": 390,
+      "theme": "dark",
+      "sizes": {
+        "width": 350,
+        "scrollWidth": 350
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 9,
+      "width": 390,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 317.21875,
+        "width": 374,
+        "height": 346.1875
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 9,
+      "width": 390,
+      "theme": "dark",
+      "sizes": {
+        "width": 368,
+        "scrollWidth": 368
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 10,
+      "width": 390,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 8,
+        "y": 317,
+        "width": 374,
+        "height": 346.1875
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 10,
+      "width": 390,
+      "theme": "dark",
+      "sizes": {
+        "width": 368,
+        "scrollWidth": 368
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "sample",
+      "width": 390,
+      "theme": "dark",
+      "answers": 10,
+      "figures": 10,
+      "math": 0,
+      "status": "PASS"
+    },
+    {
+      "surface": "sampleText200",
+      "theme": "dark",
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 1,
+      "width": 1280,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 208,
+        "y": 143.953125,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 1,
+      "width": 1280,
+      "theme": "light",
+      "ratio": 0.5,
+      "scrollLeft": 95,
+      "box": {
+        "x": 208,
+        "y": 143.953125,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 1,
+      "width": 1280,
+      "theme": "light",
+      "ratio": 1,
+      "scrollLeft": 190,
+      "box": {
+        "x": 208,
+        "y": 143.953125,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 1,
+      "width": 1280,
+      "theme": "light",
+      "sizes": {
+        "width": 710,
+        "scrollWidth": 900
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 2,
+      "width": 1280,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 208,
+        "y": 207.953125,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 2,
+      "width": 1280,
+      "theme": "light",
+      "ratio": 0.5,
+      "scrollLeft": 95,
+      "box": {
+        "x": 208,
+        "y": 207.953125,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 2,
+      "width": 1280,
+      "theme": "light",
+      "ratio": 1,
+      "scrollLeft": 190,
+      "box": {
+        "x": 208,
+        "y": 207.953125,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 2,
+      "width": 1280,
+      "theme": "light",
+      "sizes": {
+        "width": 710,
+        "scrollWidth": 900
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 3,
+      "width": 1280,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 208,
+        "y": 325.125,
+        "width": 343.859375,
+        "height": 329
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 3,
+      "width": 1280,
+      "theme": "light",
+      "sizes": {
+        "width": 318,
+        "scrollWidth": 318
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 4,
+      "width": 1280,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 208,
+        "y": 80.125,
+        "width": 736,
+        "height": 847
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 4,
+      "width": 1280,
+      "theme": "light",
+      "ratio": 0.5,
+      "scrollLeft": 70,
+      "box": {
+        "x": 208,
+        "y": 80.125,
+        "width": 736,
+        "height": 847
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 4,
+      "width": 1280,
+      "theme": "light",
+      "ratio": 1,
+      "scrollLeft": 140,
+      "box": {
+        "x": 208,
+        "y": 80.125,
+        "width": 736,
+        "height": 847
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 4,
+      "width": 1280,
+      "theme": "light",
+      "sizes": {
+        "width": 710,
+        "scrollWidth": 850
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 5,
+      "width": 1280,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 208,
+        "y": 204.125,
+        "width": 646,
+        "height": 572
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 5,
+      "width": 1280,
+      "theme": "light",
+      "sizes": {
+        "width": 620,
+        "scrollWidth": 620
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 6,
+      "width": 1280,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 208,
+        "y": 271.171875,
+        "width": 386,
+        "height": 437
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 6,
+      "width": 1280,
+      "theme": "light",
+      "sizes": {
+        "width": 360,
+        "scrollWidth": 360
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 7,
+      "width": 1280,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 208,
+        "y": 144.09375,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 7,
+      "width": 1280,
+      "theme": "light",
+      "ratio": 0.5,
+      "scrollLeft": 95,
+      "box": {
+        "x": 208,
+        "y": 144.09375,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 7,
+      "width": 1280,
+      "theme": "light",
+      "ratio": 1,
+      "scrollLeft": 190,
+      "box": {
+        "x": 208,
+        "y": 144.09375,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 7,
+      "width": 1280,
+      "theme": "light",
+      "sizes": {
+        "width": 710,
+        "scrollWidth": 900
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 8,
+      "width": 1280,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 208,
+        "y": 314.21875,
+        "width": 376,
+        "height": 351
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 8,
+      "width": 1280,
+      "theme": "light",
+      "sizes": {
+        "width": 350,
+        "scrollWidth": 350
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 9,
+      "width": 1280,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 208,
+        "y": 144.140625,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 9,
+      "width": 1280,
+      "theme": "light",
+      "ratio": 0.5,
+      "scrollLeft": 95,
+      "box": {
+        "x": 208,
+        "y": 144.140625,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 9,
+      "width": 1280,
+      "theme": "light",
+      "ratio": 1,
+      "scrollLeft": 190,
+      "box": {
+        "x": 208,
+        "y": 144.140625,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 9,
+      "width": 1280,
+      "theme": "light",
+      "sizes": {
+        "width": 710,
+        "scrollWidth": 900
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 10,
+      "width": 1280,
+      "theme": "light",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 208,
+        "y": 144.234375,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 10,
+      "width": 1280,
+      "theme": "light",
+      "ratio": 0.5,
+      "scrollLeft": 95,
+      "box": {
+        "x": 208,
+        "y": 144.234375,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 10,
+      "width": 1280,
+      "theme": "light",
+      "ratio": 1,
+      "scrollLeft": 190,
+      "box": {
+        "x": 208,
+        "y": 144.234375,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 10,
+      "width": 1280,
+      "theme": "light",
+      "sizes": {
+        "width": 710,
+        "scrollWidth": 900
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "sample",
+      "width": 1280,
+      "theme": "light",
+      "answers": 10,
+      "figures": 10,
+      "math": 0,
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 1,
+      "width": 1280,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 208,
+        "y": 143.953125,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 1,
+      "width": 1280,
+      "theme": "dark",
+      "ratio": 0.5,
+      "scrollLeft": 95,
+      "box": {
+        "x": 208,
+        "y": 143.953125,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 1,
+      "width": 1280,
+      "theme": "dark",
+      "ratio": 1,
+      "scrollLeft": 190,
+      "box": {
+        "x": 208,
+        "y": 143.953125,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 1,
+      "width": 1280,
+      "theme": "dark",
+      "sizes": {
+        "width": 710,
+        "scrollWidth": 900
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 2,
+      "width": 1280,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 208,
+        "y": 207.953125,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 2,
+      "width": 1280,
+      "theme": "dark",
+      "ratio": 0.5,
+      "scrollLeft": 95,
+      "box": {
+        "x": 208,
+        "y": 207.953125,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 2,
+      "width": 1280,
+      "theme": "dark",
+      "ratio": 1,
+      "scrollLeft": 190,
+      "box": {
+        "x": 208,
+        "y": 207.953125,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 2,
+      "width": 1280,
+      "theme": "dark",
+      "sizes": {
+        "width": 710,
+        "scrollWidth": 900
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 3,
+      "width": 1280,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 208,
+        "y": 325.125,
+        "width": 343.859375,
+        "height": 329
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 3,
+      "width": 1280,
+      "theme": "dark",
+      "sizes": {
+        "width": 318,
+        "scrollWidth": 318
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 4,
+      "width": 1280,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 208,
+        "y": 80.125,
+        "width": 736,
+        "height": 847
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 4,
+      "width": 1280,
+      "theme": "dark",
+      "ratio": 0.5,
+      "scrollLeft": 70,
+      "box": {
+        "x": 208,
+        "y": 80.125,
+        "width": 736,
+        "height": 847
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 4,
+      "width": 1280,
+      "theme": "dark",
+      "ratio": 1,
+      "scrollLeft": 140,
+      "box": {
+        "x": 208,
+        "y": 80.125,
+        "width": 736,
+        "height": 847
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 4,
+      "width": 1280,
+      "theme": "dark",
+      "sizes": {
+        "width": 710,
+        "scrollWidth": 850
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 5,
+      "width": 1280,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 208,
+        "y": 204.125,
+        "width": 646,
+        "height": 572
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 5,
+      "width": 1280,
+      "theme": "dark",
+      "sizes": {
+        "width": 620,
+        "scrollWidth": 620
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 6,
+      "width": 1280,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 208,
+        "y": 271.171875,
+        "width": 386,
+        "height": 437
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 6,
+      "width": 1280,
+      "theme": "dark",
+      "sizes": {
+        "width": 360,
+        "scrollWidth": 360
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 7,
+      "width": 1280,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 208,
+        "y": 144.09375,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 7,
+      "width": 1280,
+      "theme": "dark",
+      "ratio": 0.5,
+      "scrollLeft": 95,
+      "box": {
+        "x": 208,
+        "y": 144.09375,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 7,
+      "width": 1280,
+      "theme": "dark",
+      "ratio": 1,
+      "scrollLeft": 190,
+      "box": {
+        "x": 208,
+        "y": 144.09375,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 7,
+      "width": 1280,
+      "theme": "dark",
+      "sizes": {
+        "width": 710,
+        "scrollWidth": 900
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 8,
+      "width": 1280,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 208,
+        "y": 314.21875,
+        "width": 376,
+        "height": 351
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 8,
+      "width": 1280,
+      "theme": "dark",
+      "sizes": {
+        "width": 350,
+        "scrollWidth": 350
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 9,
+      "width": 1280,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 208,
+        "y": 144.140625,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 9,
+      "width": 1280,
+      "theme": "dark",
+      "ratio": 0.5,
+      "scrollLeft": 95,
+      "box": {
+        "x": 208,
+        "y": 144.140625,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 9,
+      "width": 1280,
+      "theme": "dark",
+      "ratio": 1,
+      "scrollLeft": 190,
+      "box": {
+        "x": 208,
+        "y": 144.140625,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 9,
+      "width": 1280,
+      "theme": "dark",
+      "sizes": {
+        "width": 710,
+        "scrollWidth": 900
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 10,
+      "width": 1280,
+      "theme": "dark",
+      "ratio": 0,
+      "scrollLeft": 0,
+      "box": {
+        "x": 208,
+        "y": 144.234375,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 10,
+      "width": 1280,
+      "theme": "dark",
+      "ratio": 0.5,
+      "scrollLeft": 95,
+      "box": {
+        "x": 208,
+        "y": 144.234375,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "actualScroll",
+      "figure": 10,
+      "width": 1280,
+      "theme": "dark",
+      "ratio": 1,
+      "scrollLeft": 190,
+      "box": {
+        "x": 208,
+        "y": 144.234375,
+        "width": 736,
+        "height": 692
+      }
+    },
+    {
+      "surface": "sampleFigure",
+      "figure": 10,
+      "width": 1280,
+      "theme": "dark",
+      "sizes": {
+        "width": 710,
+        "scrollWidth": 900
+      },
+      "status": "PASS"
+    },
+    {
+      "surface": "sample",
+      "width": 1280,
+      "theme": "dark",
+      "answers": 10,
+      "figures": 10,
+      "math": 0,
+      "status": "PASS"
+    },
+    {
+      "route": "/",
+      "status": "PASS"
+    },
+    {
+      "route": "/exams/",
+      "status": "PASS"
+    },
+    {
+      "route": "/exams/nha/",
+      "status": "PASS"
+    },
+    {
+      "route": "/exams/nha-cet/",
+      "status": "PASS"
+    },
+    {
+      "route": "/exams/nha-cet/exam-blueprint/",
+      "status": "PASS"
+    },
+    {
+      "route": "/exams/nha-cet/study-plan/",
+      "status": "PASS"
+    },
+    {
+      "route": "/exams/nha-cet/exam-experience/",
+      "status": "PASS"
+    },
+    {
+      "route": "/exams/nha-cet/updates/#release-2026-12-15",
+      "status": "PASS"
+    },
+    {
+      "surface": "rawSVG",
+      "url": "https://pathtoscrubs.com/exams/nha-cet/free-practice-exam/diagrams/question-diagram-ca9f72fe5694f159d0084ac9d0451ef778aa7b7ff96680ac5a7723cfd44efbd6.svg",
+      "sha256": "ca9f72fe5694f159d0084ac9d0451ef778aa7b7ff96680ac5a7723cfd44efbd6",
+      "status": "PASS"
+    },
+    {
+      "surface": "rawSVG",
+      "url": "https://pathtoscrubs.com/exams/nha-cet/free-practice-exam/diagrams/question-diagram-75b52efc571c7f779906ff343a2be1c99fbb9bbd1a0cffada6c05321f44e871a.svg",
+      "sha256": "75b52efc571c7f779906ff343a2be1c99fbb9bbd1a0cffada6c05321f44e871a",
+      "status": "PASS"
+    },
+    {
+      "surface": "rawSVG",
+      "url": "https://pathtoscrubs.com/exams/nha-cet/free-practice-exam/diagrams/question-diagram-4e58b4f4b704c208054a1f8ca71684edb74b8320ac4cc58f3d6da637804fd840.svg",
+      "sha256": "4e58b4f4b704c208054a1f8ca71684edb74b8320ac4cc58f3d6da637804fd840",
+      "status": "PASS"
+    },
+    {
+      "surface": "rawSVG",
+      "url": "https://pathtoscrubs.com/exams/nha-cet/free-practice-exam/diagrams/question-diagram-0e9bb27cb8eb0f267818a15208a32e8ae0b1be437ba9b3cc76b3345fbeae475d.svg",
+      "sha256": "0e9bb27cb8eb0f267818a15208a32e8ae0b1be437ba9b3cc76b3345fbeae475d",
+      "status": "PASS"
+    },
+    {
+      "surface": "rawSVG",
+      "url": "https://pathtoscrubs.com/exams/nha-cet/free-practice-exam/diagrams/question-diagram-72a2178e9eedf6fa9dd94c120d5a52647b22ace68be09b87e2443be056e7762d.svg",
+      "sha256": "72a2178e9eedf6fa9dd94c120d5a52647b22ace68be09b87e2443be056e7762d",
+      "status": "PASS"
+    },
+    {
+      "surface": "rawSVG",
+      "url": "https://pathtoscrubs.com/exams/nha-cet/free-practice-exam/diagrams/question-diagram-01be92fe30eff4b983b66772b435966d923191c1b4ddcc1fa47ab0bd2932b8c3.svg",
+      "sha256": "01be92fe30eff4b983b66772b435966d923191c1b4ddcc1fa47ab0bd2932b8c3",
+      "status": "PASS"
+    },
+    {
+      "surface": "rawSVG",
+      "url": "https://pathtoscrubs.com/exams/nha-cet/free-practice-exam/diagrams/question-diagram-2dc30b463fc3760659ce084adaf1254f09f314343ff90d3a41b50744988838eb.svg",
+      "sha256": "2dc30b463fc3760659ce084adaf1254f09f314343ff90d3a41b50744988838eb",
+      "status": "PASS"
+    },
+    {
+      "surface": "rawSVG",
+      "url": "https://pathtoscrubs.com/exams/nha-cet/free-practice-exam/diagrams/question-diagram-d9beaf4a2b65cf654c0b2cece5d7fc31cd31e750de7e41cb5dd1a77d99c94825.svg",
+      "sha256": "d9beaf4a2b65cf654c0b2cece5d7fc31cd31e750de7e41cb5dd1a77d99c94825",
+      "status": "PASS"
+    },
+    {
+      "surface": "rawSVG",
+      "url": "https://pathtoscrubs.com/exams/nha-cet/free-practice-exam/diagrams/question-diagram-ca9f72fe5694f159d0084ac9d0451ef778aa7b7ff96680ac5a7723cfd44efbd6.svg",
+      "sha256": "ca9f72fe5694f159d0084ac9d0451ef778aa7b7ff96680ac5a7723cfd44efbd6",
+      "status": "PASS"
+    },
+    {
+      "surface": "rawSVG",
+      "url": "https://pathtoscrubs.com/exams/nha-cet/free-practice-exam/diagrams/question-diagram-6a2d6e0e2ae63b65e816ad1c13f2c66acfc66f1f0486c35353b6442f40e842ce.svg",
+      "sha256": "6a2d6e0e2ae63b65e816ad1c13f2c66acfc66f1f0486c35353b6442f40e842ce",
+      "status": "PASS"
+    },
+    {
+      "surface": "sitemap",
+      "status": "PASS"
+    }
+  ],
+  "screenshots": [
+    "figure1-320-light-scroll0.png",
+    "figure2-320-light-scroll0.png",
+    "figure3-320-light-scroll0.png",
+    "figure3-320-light-scroll0.5.png",
+    "figure3-320-light-scroll1.png",
+    "figure4-320-light-scroll0.png",
+    "figure5-320-light-scroll0.png",
+    "figure6-320-light-scroll0.png",
+    "figure7-320-light-scroll0.png",
+    "figure8-320-light-scroll0.png",
+    "figure9-320-light-scroll0.png",
+    "figure10-320-light-scroll0.png",
+    "sample-full-320-light.png",
+    "sample-320-light.png",
+    "figure1-320-dark-scroll0.png",
+    "figure2-320-dark-scroll0.png",
+    "figure3-320-dark-scroll0.png",
+    "figure3-320-dark-scroll0.5.png",
+    "figure3-320-dark-scroll1.png",
+    "figure4-320-dark-scroll0.png",
+    "figure5-320-dark-scroll0.png",
+    "figure6-320-dark-scroll0.png",
+    "figure7-320-dark-scroll0.png",
+    "figure8-320-dark-scroll0.png",
+    "figure9-320-dark-scroll0.png",
+    "figure10-320-dark-scroll0.png",
+    "sample-full-320-dark.png",
+    "sample-320-dark.png",
+    "figure1-390-light-scroll0.png",
+    "figure2-390-light-scroll0.png",
+    "figure3-390-light-scroll0.png",
+    "figure4-390-light-scroll0.png",
+    "figure5-390-light-scroll0.png",
+    "figure6-390-light-scroll0.png",
+    "figure7-390-light-scroll0.png",
+    "figure8-390-light-scroll0.png",
+    "figure9-390-light-scroll0.png",
+    "figure10-390-light-scroll0.png",
+    "sample-full-390-light.png",
+    "sample-390-light.png",
+    "sample-390-light-text200.png",
+    "figure1-390-light-text200.png",
+    "figure2-390-light-text200.png",
+    "figure3-390-light-text200.png",
+    "figure4-390-light-text200.png",
+    "figure5-390-light-text200.png",
+    "figure6-390-light-text200.png",
+    "figure7-390-light-text200.png",
+    "figure8-390-light-text200.png",
+    "figure9-390-light-text200.png",
+    "figure10-390-light-text200.png",
+    "figure1-390-dark-scroll0.png",
+    "figure2-390-dark-scroll0.png",
+    "figure3-390-dark-scroll0.png",
+    "figure4-390-dark-scroll0.png",
+    "figure5-390-dark-scroll0.png",
+    "figure6-390-dark-scroll0.png",
+    "figure7-390-dark-scroll0.png",
+    "figure8-390-dark-scroll0.png",
+    "figure9-390-dark-scroll0.png",
+    "figure10-390-dark-scroll0.png",
+    "sample-full-390-dark.png",
+    "sample-390-dark.png",
+    "sample-390-dark-text200.png",
+    "figure1-390-dark-text200.png",
+    "figure2-390-dark-text200.png",
+    "figure3-390-dark-text200.png",
+    "figure4-390-dark-text200.png",
+    "figure5-390-dark-text200.png",
+    "figure6-390-dark-text200.png",
+    "figure7-390-dark-text200.png",
+    "figure8-390-dark-text200.png",
+    "figure9-390-dark-text200.png",
+    "figure10-390-dark-text200.png",
+    "figure1-1280-light-scroll0.png",
+    "figure1-1280-light-scroll0.5.png",
+    "figure1-1280-light-scroll1.png",
+    "figure2-1280-light-scroll0.png",
+    "figure2-1280-light-scroll0.5.png",
+    "figure2-1280-light-scroll1.png",
+    "figure3-1280-light-scroll0.png",
+    "figure4-1280-light-scroll0.png",
+    "figure4-1280-light-scroll0.5.png",
+    "figure4-1280-light-scroll1.png",
+    "figure5-1280-light-scroll0.png",
+    "figure6-1280-light-scroll0.png",
+    "figure7-1280-light-scroll0.png",
+    "figure7-1280-light-scroll0.5.png",
+    "figure7-1280-light-scroll1.png",
+    "figure8-1280-light-scroll0.png",
+    "figure9-1280-light-scroll0.png",
+    "figure9-1280-light-scroll0.5.png",
+    "figure9-1280-light-scroll1.png",
+    "figure10-1280-light-scroll0.png",
+    "figure10-1280-light-scroll0.5.png",
+    "figure10-1280-light-scroll1.png",
+    "sample-full-1280-light.png",
+    "sample-1280-light.png",
+    "figure1-1280-dark-scroll0.png",
+    "figure1-1280-dark-scroll0.5.png",
+    "figure1-1280-dark-scroll1.png",
+    "figure2-1280-dark-scroll0.png",
+    "figure2-1280-dark-scroll0.5.png",
+    "figure2-1280-dark-scroll1.png",
+    "figure3-1280-dark-scroll0.png",
+    "figure4-1280-dark-scroll0.png",
+    "figure4-1280-dark-scroll0.5.png",
+    "figure4-1280-dark-scroll1.png",
+    "figure5-1280-dark-scroll0.png",
+    "figure6-1280-dark-scroll0.png",
+    "figure7-1280-dark-scroll0.png",
+    "figure7-1280-dark-scroll0.5.png",
+    "figure7-1280-dark-scroll1.png",
+    "figure8-1280-dark-scroll0.png",
+    "figure9-1280-dark-scroll0.png",
+    "figure9-1280-dark-scroll0.5.png",
+    "figure9-1280-dark-scroll1.png",
+    "figure10-1280-dark-scroll0.png",
+    "figure10-1280-dark-scroll0.5.png",
+    "figure10-1280-dark-scroll1.png",
+    "sample-full-1280-dark.png",
+    "sample-1280-dark.png",
+    "sample-10-explanation-390.png",
+    "sample-10-explanation-1280.png",
+    "hub-desktop.png",
+    "downloads-desktop.png",
+    "raw-visual_bb250c0416650722b674329e.png",
+    "raw-visual_ae1c46a302271741a9eeb138.png",
+    "raw-puml_6988595a27cf26ddb637c0f9.png",
+    "raw-visual_31b4cd6257dd7791790b3a64.png",
+    "raw-visual_d98fc8615a7013443dc3a390.png",
+    "raw-visual_ab8eb7996bb298fe4baa680b.png",
+    "raw-visual_13a063e45afadca6cf512802.png",
+    "raw-visual_11132b26e371043646f86aa2.png",
+    "raw-visual_bb250c0416650722b674329e.png",
+    "raw-visual_811c60b1647e05a29c3b7c8a.png"
+  ],
+  "errors": [],
+  "cleanup": {
+    "contextsClosed": 7,
+    "browserClosed": true,
+    "serverClosed": true
+  },
+  "origin": "https://pathtoscrubs.com",
+  "questionBlocks": [
+    {
+      "number": 1,
+      "width": 320,
+      "theme": "light",
+      "fullCapture": "sample-full-320-light.png",
+      "x": 0,
+      "y": 1099,
+      "height": 2124,
+      "file": "question1-320-light.png"
+    },
+    {
+      "number": 2,
+      "width": 320,
+      "theme": "light",
+      "fullCapture": "sample-full-320-light.png",
+      "x": 0,
+      "y": 3261,
+      "height": 2160,
+      "file": "question2-320-light.png"
+    },
+    {
+      "number": 3,
+      "width": 320,
+      "theme": "light",
+      "fullCapture": "sample-full-320-light.png",
+      "x": 0,
+      "y": 5459,
+      "height": 2279,
+      "file": "question3-320-light.png"
+    },
+    {
+      "number": 4,
+      "width": 320,
+      "theme": "light",
+      "fullCapture": "sample-full-320-light.png",
+      "x": 0,
+      "y": 7825,
+      "height": 2413,
+      "file": "question4-320-light.png"
+    },
+    {
+      "number": 5,
+      "width": 320,
+      "theme": "light",
+      "fullCapture": "sample-full-320-light.png",
+      "x": 0,
+      "y": 10277,
+      "height": 3118,
+      "file": "question5-320-light.png"
+    },
+    {
+      "number": 6,
+      "width": 320,
+      "theme": "light",
+      "fullCapture": "sample-full-320-light.png",
+      "x": 0,
+      "y": 13433,
+      "height": 2689,
+      "file": "question6-320-light.png"
+    },
+    {
+      "number": 7,
+      "width": 320,
+      "theme": "light",
+      "fullCapture": "sample-full-320-light.png",
+      "x": 0,
+      "y": 16160,
+      "height": 2762,
+      "file": "question7-320-light.png"
+    },
+    {
+      "number": 8,
+      "width": 320,
+      "theme": "light",
+      "fullCapture": "sample-full-320-light.png",
+      "x": 0,
+      "y": 19043,
+      "height": 2439,
+      "file": "question8-320-light.png"
+    },
+    {
+      "number": 9,
+      "width": 320,
+      "theme": "light",
+      "fullCapture": "sample-full-320-light.png",
+      "x": 0,
+      "y": 21519,
+      "height": 2075,
+      "file": "question9-320-light.png"
+    },
+    {
+      "number": 10,
+      "width": 320,
+      "theme": "light",
+      "fullCapture": "sample-full-320-light.png",
+      "x": 0,
+      "y": 23632,
+      "height": 2023,
+      "file": "question10-320-light.png"
+    },
+    {
+      "number": 1,
+      "width": 320,
+      "theme": "dark",
+      "fullCapture": "sample-full-320-dark.png",
+      "x": 0,
+      "y": 1099,
+      "height": 2124,
+      "file": "question1-320-dark.png"
+    },
+    {
+      "number": 2,
+      "width": 320,
+      "theme": "dark",
+      "fullCapture": "sample-full-320-dark.png",
+      "x": 0,
+      "y": 3261,
+      "height": 2160,
+      "file": "question2-320-dark.png"
+    },
+    {
+      "number": 3,
+      "width": 320,
+      "theme": "dark",
+      "fullCapture": "sample-full-320-dark.png",
+      "x": 0,
+      "y": 5459,
+      "height": 2279,
+      "file": "question3-320-dark.png"
+    },
+    {
+      "number": 4,
+      "width": 320,
+      "theme": "dark",
+      "fullCapture": "sample-full-320-dark.png",
+      "x": 0,
+      "y": 7825,
+      "height": 2413,
+      "file": "question4-320-dark.png"
+    },
+    {
+      "number": 5,
+      "width": 320,
+      "theme": "dark",
+      "fullCapture": "sample-full-320-dark.png",
+      "x": 0,
+      "y": 10277,
+      "height": 3118,
+      "file": "question5-320-dark.png"
+    },
+    {
+      "number": 6,
+      "width": 320,
+      "theme": "dark",
+      "fullCapture": "sample-full-320-dark.png",
+      "x": 0,
+      "y": 13433,
+      "height": 2689,
+      "file": "question6-320-dark.png"
+    },
+    {
+      "number": 7,
+      "width": 320,
+      "theme": "dark",
+      "fullCapture": "sample-full-320-dark.png",
+      "x": 0,
+      "y": 16160,
+      "height": 2762,
+      "file": "question7-320-dark.png"
+    },
+    {
+      "number": 8,
+      "width": 320,
+      "theme": "dark",
+      "fullCapture": "sample-full-320-dark.png",
+      "x": 0,
+      "y": 19043,
+      "height": 2439,
+      "file": "question8-320-dark.png"
+    },
+    {
+      "number": 9,
+      "width": 320,
+      "theme": "dark",
+      "fullCapture": "sample-full-320-dark.png",
+      "x": 0,
+      "y": 21519,
+      "height": 2075,
+      "file": "question9-320-dark.png"
+    },
+    {
+      "number": 10,
+      "width": 320,
+      "theme": "dark",
+      "fullCapture": "sample-full-320-dark.png",
+      "x": 0,
+      "y": 23632,
+      "height": 2023,
+      "file": "question10-320-dark.png"
+    },
+    {
+      "number": 1,
+      "width": 390,
+      "theme": "light",
+      "fullCapture": "sample-full-390-light.png",
+      "x": 0,
+      "y": 870,
+      "height": 1781,
+      "file": "question1-390-light.png"
+    },
+    {
+      "number": 2,
+      "width": 390,
+      "theme": "light",
+      "fullCapture": "sample-full-390-light.png",
+      "x": 0,
+      "y": 2689,
+      "height": 1712,
+      "file": "question2-390-light.png"
+    },
+    {
+      "number": 3,
+      "width": 390,
+      "theme": "light",
+      "fullCapture": "sample-full-390-light.png",
+      "x": 0,
+      "y": 4438,
+      "height": 1936,
+      "file": "question3-390-light.png"
+    },
+    {
+      "number": 4,
+      "width": 390,
+      "theme": "light",
+      "fullCapture": "sample-full-390-light.png",
+      "x": 0,
+      "y": 6461,
+      "height": 2068,
+      "file": "question4-390-light.png"
+    },
+    {
+      "number": 5,
+      "width": 390,
+      "theme": "light",
+      "fullCapture": "sample-full-390-light.png",
+      "x": 0,
+      "y": 8567,
+      "height": 2958,
+      "file": "question5-390-light.png"
+    },
+    {
+      "number": 6,
+      "width": 390,
+      "theme": "light",
+      "fullCapture": "sample-full-390-light.png",
+      "x": 0,
+      "y": 11563,
+      "height": 2329,
+      "file": "question6-390-light.png"
+    },
+    {
+      "number": 7,
+      "width": 390,
+      "theme": "light",
+      "fullCapture": "sample-full-390-light.png",
+      "x": 0,
+      "y": 13930,
+      "height": 2443,
+      "file": "question7-390-light.png"
+    },
+    {
+      "number": 8,
+      "width": 390,
+      "theme": "light",
+      "fullCapture": "sample-full-390-light.png",
+      "x": 0,
+      "y": 16494,
+      "height": 2111,
+      "file": "question8-390-light.png"
+    },
+    {
+      "number": 9,
+      "width": 390,
+      "theme": "light",
+      "fullCapture": "sample-full-390-light.png",
+      "x": 0,
+      "y": 18643,
+      "height": 1916,
+      "file": "question9-390-light.png"
+    },
+    {
+      "number": 10,
+      "width": 390,
+      "theme": "light",
+      "fullCapture": "sample-full-390-light.png",
+      "x": 0,
+      "y": 20598,
+      "height": 1757,
+      "file": "question10-390-light.png"
+    },
+    {
+      "number": 1,
+      "width": 390,
+      "theme": "dark",
+      "fullCapture": "sample-full-390-dark.png",
+      "x": 0,
+      "y": 870,
+      "height": 1781,
+      "file": "question1-390-dark.png"
+    },
+    {
+      "number": 2,
+      "width": 390,
+      "theme": "dark",
+      "fullCapture": "sample-full-390-dark.png",
+      "x": 0,
+      "y": 2689,
+      "height": 1712,
+      "file": "question2-390-dark.png"
+    },
+    {
+      "number": 3,
+      "width": 390,
+      "theme": "dark",
+      "fullCapture": "sample-full-390-dark.png",
+      "x": 0,
+      "y": 4438,
+      "height": 1936,
+      "file": "question3-390-dark.png"
+    },
+    {
+      "number": 4,
+      "width": 390,
+      "theme": "dark",
+      "fullCapture": "sample-full-390-dark.png",
+      "x": 0,
+      "y": 6461,
+      "height": 2068,
+      "file": "question4-390-dark.png"
+    },
+    {
+      "number": 5,
+      "width": 390,
+      "theme": "dark",
+      "fullCapture": "sample-full-390-dark.png",
+      "x": 0,
+      "y": 8567,
+      "height": 2958,
+      "file": "question5-390-dark.png"
+    },
+    {
+      "number": 6,
+      "width": 390,
+      "theme": "dark",
+      "fullCapture": "sample-full-390-dark.png",
+      "x": 0,
+      "y": 11563,
+      "height": 2329,
+      "file": "question6-390-dark.png"
+    },
+    {
+      "number": 7,
+      "width": 390,
+      "theme": "dark",
+      "fullCapture": "sample-full-390-dark.png",
+      "x": 0,
+      "y": 13930,
+      "height": 2443,
+      "file": "question7-390-dark.png"
+    },
+    {
+      "number": 8,
+      "width": 390,
+      "theme": "dark",
+      "fullCapture": "sample-full-390-dark.png",
+      "x": 0,
+      "y": 16494,
+      "height": 2111,
+      "file": "question8-390-dark.png"
+    },
+    {
+      "number": 9,
+      "width": 390,
+      "theme": "dark",
+      "fullCapture": "sample-full-390-dark.png",
+      "x": 0,
+      "y": 18643,
+      "height": 1916,
+      "file": "question9-390-dark.png"
+    },
+    {
+      "number": 10,
+      "width": 390,
+      "theme": "dark",
+      "fullCapture": "sample-full-390-dark.png",
+      "x": 0,
+      "y": 20598,
+      "height": 1757,
+      "file": "question10-390-dark.png"
+    },
+    {
+      "number": 1,
+      "width": 1280,
+      "theme": "light",
+      "fullCapture": "sample-full-1280-light.png",
+      "x": 0,
+      "y": 691,
+      "height": 1042,
+      "file": "question1-1280-light.png"
+    },
+    {
+      "number": 2,
+      "width": 1280,
+      "theme": "light",
+      "fullCapture": "sample-full-1280-light.png",
+      "x": 0,
+      "y": 1770,
+      "height": 1026,
+      "file": "question2-1280-light.png"
+    },
+    {
+      "number": 3,
+      "width": 1280,
+      "theme": "light",
+      "fullCapture": "sample-full-1280-light.png",
+      "x": 0,
+      "y": 2834,
+      "height": 1210,
+      "file": "question3-1280-light.png"
+    },
+    {
+      "number": 4,
+      "width": 1280,
+      "theme": "light",
+      "fullCapture": "sample-full-1280-light.png",
+      "x": 0,
+      "y": 4131,
+      "height": 2417,
+      "file": "question4-1280-light.png"
+    },
+    {
+      "number": 5,
+      "width": 1280,
+      "theme": "light",
+      "fullCapture": "sample-full-1280-light.png",
+      "x": 0,
+      "y": 6586,
+      "height": 2880,
+      "file": "question5-1280-light.png"
+    },
+    {
+      "number": 6,
+      "width": 1280,
+      "theme": "light",
+      "fullCapture": "sample-full-1280-light.png",
+      "x": 0,
+      "y": 9504,
+      "height": 1590,
+      "file": "question6-1280-light.png"
+    },
+    {
+      "number": 7,
+      "width": 1280,
+      "theme": "light",
+      "fullCapture": "sample-full-1280-light.png",
+      "x": 0,
+      "y": 11132,
+      "height": 1946,
+      "file": "question7-1280-light.png"
+    },
+    {
+      "number": 8,
+      "width": 1280,
+      "theme": "light",
+      "fullCapture": "sample-full-1280-light.png",
+      "x": 0,
+      "y": 13165,
+      "height": 1477,
+      "file": "question8-1280-light.png"
+    },
+    {
+      "number": 9,
+      "width": 1280,
+      "theme": "light",
+      "fullCapture": "sample-full-1280-light.png",
+      "x": 0,
+      "y": 14680,
+      "height": 1792,
+      "file": "question9-1280-light.png"
+    },
+    {
+      "number": 10,
+      "width": 1280,
+      "theme": "light",
+      "fullCapture": "sample-full-1280-light.png",
+      "x": 0,
+      "y": 16511,
+      "height": 1549,
+      "file": "question10-1280-light.png"
+    },
+    {
+      "number": 1,
+      "width": 1280,
+      "theme": "dark",
+      "fullCapture": "sample-full-1280-dark.png",
+      "x": 0,
+      "y": 691,
+      "height": 1042,
+      "file": "question1-1280-dark.png"
+    },
+    {
+      "number": 2,
+      "width": 1280,
+      "theme": "dark",
+      "fullCapture": "sample-full-1280-dark.png",
+      "x": 0,
+      "y": 1770,
+      "height": 1026,
+      "file": "question2-1280-dark.png"
+    },
+    {
+      "number": 3,
+      "width": 1280,
+      "theme": "dark",
+      "fullCapture": "sample-full-1280-dark.png",
+      "x": 0,
+      "y": 2834,
+      "height": 1210,
+      "file": "question3-1280-dark.png"
+    },
+    {
+      "number": 4,
+      "width": 1280,
+      "theme": "dark",
+      "fullCapture": "sample-full-1280-dark.png",
+      "x": 0,
+      "y": 4131,
+      "height": 2417,
+      "file": "question4-1280-dark.png"
+    },
+    {
+      "number": 5,
+      "width": 1280,
+      "theme": "dark",
+      "fullCapture": "sample-full-1280-dark.png",
+      "x": 0,
+      "y": 6586,
+      "height": 2880,
+      "file": "question5-1280-dark.png"
+    },
+    {
+      "number": 6,
+      "width": 1280,
+      "theme": "dark",
+      "fullCapture": "sample-full-1280-dark.png",
+      "x": 0,
+      "y": 9504,
+      "height": 1590,
+      "file": "question6-1280-dark.png"
+    },
+    {
+      "number": 7,
+      "width": 1280,
+      "theme": "dark",
+      "fullCapture": "sample-full-1280-dark.png",
+      "x": 0,
+      "y": 11132,
+      "height": 1946,
+      "file": "question7-1280-dark.png"
+    },
+    {
+      "number": 8,
+      "width": 1280,
+      "theme": "dark",
+      "fullCapture": "sample-full-1280-dark.png",
+      "x": 0,
+      "y": 13165,
+      "height": 1477,
+      "file": "question8-1280-dark.png"
+    },
+    {
+      "number": 9,
+      "width": 1280,
+      "theme": "dark",
+      "fullCapture": "sample-full-1280-dark.png",
+      "x": 0,
+      "y": 14680,
+      "height": 1792,
+      "file": "question9-1280-dark.png"
+    },
+    {
+      "number": 10,
+      "width": 1280,
+      "theme": "dark",
+      "fullCapture": "sample-full-1280-dark.png",
+      "x": 0,
+      "y": 16511,
+      "height": 1549,
+      "file": "question10-1280-dark.png"
+    }
+  ],
+  "downloads": [
+    {
+      "url": "https://pathtoscrubs.com/exams/nha-cet/cheat-sheet/nha-cet-cheat-sheet.pdf",
+      "sha256": "3f8df1fb10f523a71d10a80c9143f96c38ebc34fa4ec6503d452a4dd55ad9f3f",
+      "bytes": 1445077
+    },
+    {
+      "url": "https://pathtoscrubs.com/exams/nha-cet/cheat-sheet/nha-cet-cheat-sheet-full.pdf",
+      "sha256": "434d89027a86ea90e808539a8d77bd1046c231c59a2c79fcfd9520f59f833b52",
+      "bytes": 864772
+    }
+  ],
+  "status": "PASS"
+}

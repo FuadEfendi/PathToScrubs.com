@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "reviewedAtUtc": "2026-12-15T06:42:41.269820+00:00",
+  "postSha256": "02f804adcf6b0c46371ecdccf42b4e85543bc30efbecff127be3a092030f9531",
+  "imageSha256": "36bd3a96ef3670567d120c86b0a20e14a5d399cc08ad337ea2cd4223b9bc0065",
+  "captionReviewed": true,
+  "imageReviewed": true,
+  "sourceLinksReviewed": true,
+  "findings": [
+    "Faithful signed-amplitude sample9 teaser:2.50mm below baseline at10mm/mV gives\u22120.25mV; sample explanation/key reviewed.",
+    "Primary caption and article destination use exact released CET topic-selection route; invitation does not promise this exact app item.",
+    "300 original single-answer questions and three domains verified on five release surfaces. Future2026 exam-plan deployment qualifier matches live catalog/site.",
+    "Full review PDF and six-sheet compact PDF verified live; no practical certification or pass guarantee claim.",
+    "Hashtags identify issuer/exam/field only: #NHA #CET #EKG.",
+    "Current exam PNG actually reviewed600x315; name, benefit line and website readable. Distinct site/exam images verified live."
+  ],
+  "visualEvidence": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/primary-visual-review.json",
+    "sha256": "6943319a6e977ec084b51871e6282b2f66d5d9ec6e6b69d32b31ff60625dc5f2"
+  },
+  "liveEvidence": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cet/qa/growth-phase1-delivery-20261214/release/live-release-verified.json",
+    "sha256": "a7261376d40892190f6645e8272131f3d0033452988bfe36631b663f29d1d380"
+  }
+}

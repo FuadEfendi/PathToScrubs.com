@@ -1,0 +1,16 @@
+A teaching ECG shows an S-wave trough 2.50 mm below its local baseline at a gain of 10 mm/mV. What is its signed amplitude?
+
+Open NHA CET in the Web App and choose a topic:
+https://pathtoscrubs.com/app/#/topic-selection/nha-cet
+
+Practise patient care, electrode placement, EKG acquisition and rhythm interpretation in Path to Scrubs with 300 original single-answer questions and worked explanations. Use the calibrated strip and measurement table in the free sample to check the baseline, polarity and gain before calculating.
+
+Try the full sample question and its explanation:
+https://pathtoscrubs.com/exams/nha-cet/free-practice-exam/#question-9
+
+The bank uses NHA’s published 2026 job-analysis plan announced for winter 2027/2028. Confirm the applicable exam plan with NHA. The study resources include a full review article and PDF, six printable reference sheets and a compact PDF.
+
+Release details and feedback:
+https://pathtoscrubs.com/exams/nha-cet/updates/#release-2026-12-15
+
+#NHA #CET #EKG

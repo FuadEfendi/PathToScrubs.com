@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "checkedAtUtc": "2026-12-15T06:42:50.272762+00:00",
+  "pages": {
+    "hub": {
+      "url": "https://pathtoscrubs.com/exams/nha-cet/",
+      "sha256": "2186e595076dcdab9ff6243217033e566b372a9034202caf9e8eaa6caa06f722"
+    },
+    "update": {
+      "url": "https://pathtoscrubs.com/exams/nha-cet/updates/#release-2026-12-15",
+      "sha256": "b9da7879ce9b2f6e8a189ca559e8ee06eaef2f36b72e0e61f2e89d86d0521361"
+    },
+    "sample": {
+      "url": "https://pathtoscrubs.com/exams/nha-cet/free-practice-exam/#question-9",
+      "sha256": "c22750344f9a5307329914c26eaaec5c63ddd79ae0953488fe0aff3df5b7ab74"
+    },
+    "app": {
+      "url": "https://pathtoscrubs.com/app/#/topic-selection/nha-cet",
+      "sha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "qualification": "HTTP entry only; route execution requires bound released-browser QA"
+    }
+  },
+  "image": {
+    "url": "https://pathtoscrubs.com/images/social/nha-cet-a090d5e1b07bc799.png",
+    "sha256": "36bd3a96ef3670567d120c86b0a20e14a5d399cc08ad337ea2cd4223b9bc0065",
+    "mime": "image/png",
+    "width": 1200,
+    "height": 630
+  }
+}

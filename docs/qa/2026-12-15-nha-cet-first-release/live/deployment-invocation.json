@@ -1,0 +1,17 @@
+{
+  "startedAtUtc": "2026-12-15T06:31:44.531101+00:00",
+  "completedAtUtc": "2026-12-15T06:31:53.837984+00:00",
+  "command": [
+    "npm",
+    "run",
+    "deploy:site"
+  ],
+  "sourceCommit": "33c8b54773e310a5b9f38848f122f3df3070b520",
+  "origin": "https://pathtoscrubs.com",
+  "exitCode": 0,
+  "log": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/deploy.log",
+  "logSha256": "ff9ff1e707ad4c440ba820ad69b7eb5e26e4bb884fca8200d2342d5725b07a62",
+  "all96StagedAppFilesStillExact": true,
+  "appBuilds": 0,
+  "newAppBundleCopies": 0
+}

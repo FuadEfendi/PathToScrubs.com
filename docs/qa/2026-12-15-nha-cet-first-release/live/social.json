@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "examId": "nha-cet",
+  "images": {
+    "site": {
+      "url": "https://pathtoscrubs.com/images/social/site-01ee8cdf32251b31.png",
+      "sha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "width": 1200,
+      "height": 630
+    },
+    "exam": {
+      "url": "https://pathtoscrubs.com/images/social/nha-cet-a090d5e1b07bc799.png",
+      "sha256": "36bd3a96ef3670567d120c86b0a20e14a5d399cc08ad337ea2cd4223b9bc0065",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "evidence": [
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/social-live.json",
+      "sha256": "868c764162c76252879e7f6da44350099013e8e6be22614dfd4e3cd176be23ac"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/primary-visual-review.json",
+      "sha256": "6943319a6e977ec084b51871e6282b2f66d5d9ec6e6b69d32b31ff60625dc5f2"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/cet-social-feed-preview.png",
+      "sha256": "c3b0a655e44b6c1d97b58c223a3aef91937998bef5f2f5fa4df8324654f79787"
+    }
+  ]
+}

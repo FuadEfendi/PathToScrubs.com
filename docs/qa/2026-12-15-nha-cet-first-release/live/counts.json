@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "examId": "nha-cet",
+  "count": 300,
+  "unit": "questions",
+  "observations": {
+    "backendInventory": {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cet/qa/growth-phase1-delivery-20261214/backend-preflight/post-question-publication-v2/readback-summary.json",
+      "sha256": "1a07afc6e27dac5ba41114def697265e4ed844ae9e5e8067d542e8049a71f8d0",
+      "jsonPointer": "/publishedQuestions",
+      "examIdPointer": "/examId",
+      "value": 300,
+      "unit": "questions"
+    },
+    "catalog": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/catalog-count.json",
+      "sha256": "6ebfb7a1410ce8082142bdb08bedbfd6047801b7358982e044e587fd2783631f",
+      "jsonPointer": "/questionCount",
+      "examIdPointer": "/examId",
+      "value": 300,
+      "unit": "questions"
+    },
+    "servingIndex": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/serving-index-count.json",
+      "sha256": "fe18e788366e03e429259409a304beec0b560b486babd3b587138cf9e907f17a",
+      "jsonPointer": "/count",
+      "examIdPointer": "/examId",
+      "value": 300,
+      "unit": "questions"
+    },
+    "websiteHub": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/hub-count.json",
+      "sha256": "37091834879e918485bcb8b727737dd6a596d8af0405676e6a113fe55372b37a",
+      "jsonPointer": "/visibleCount",
+      "examIdPointer": "/examId",
+      "value": 300,
+      "unit": "questions"
+    },
+    "appLibrary": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/app-browser.json",
+      "sha256": "9c719a947f4a4c5391cc09581df9d55283c2d32a78c6ee87f68ba298a48c06ba",
+      "jsonPointer": "/visibleCount",
+      "examIdPointer": "/examId",
+      "value": 300,
+      "unit": "questions"
+    }
+  }
+}

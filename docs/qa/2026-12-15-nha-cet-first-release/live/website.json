@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "environment": "production",
+  "origin": "https://pathtoscrubs.com",
+  "sourceCommit": "33c8b54773e310a5b9f38848f122f3df3070b520",
+  "versionId": "108651e7-5516-4a21-8934-dd9315fee760",
+  "checkedAt": "2026-12-15T06:42:00.518413+00:00",
+  "evidence": [
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/deployment-invocation.json",
+      "sha256": "0a9878bcfa580cec1081bea53ed0fe13c3ebd842f16b0654b4745e9de0868e72"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/deploy.log",
+      "sha256": "ff9ff1e707ad4c440ba820ad69b7eb5e26e4bb884fca8200d2342d5725b07a62"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/exact-live-routes.json",
+      "sha256": "8f087a5a276342c27e26f4667d723f937ca068c7041f81c8919d0ccce1688444"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/http-live.json",
+      "sha256": "74d0d751fdebc3a57a8cc54721c6e43f8de23a874aae8ac942b3e94801cde6d9"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/selected-browser-live.json",
+      "sha256": "15d3a9db3c303523f5cfd6a2d5282d18d839af75abd7c210af059c49c6fec099"
+    }
+  ],
+  "appBuilds": 0,
+  "newAppBundleCopies": 0
+}

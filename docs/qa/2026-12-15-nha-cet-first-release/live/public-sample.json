@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "examId": "nha-cet",
+  "sampleCount": 10,
+  "sampleUrl": "https://pathtoscrubs.com/exams/nha-cet/free-practice-exam/#question-9",
+  "updateUrl": "https://pathtoscrubs.com/exams/nha-cet/updates/#release-2026-12-15",
+  "downloadReadbacks": [
+    {
+      "url": "https://pathtoscrubs.com/exams/nha-cet/cheat-sheet/nha-cet-cheat-sheet.pdf",
+      "sha256": "3f8df1fb10f523a71d10a80c9143f96c38ebc34fa4ec6503d452a4dd55ad9f3f",
+      "bytes": 1445077
+    },
+    {
+      "url": "https://pathtoscrubs.com/exams/nha-cet/cheat-sheet/nha-cet-cheat-sheet-full.pdf",
+      "sha256": "434d89027a86ea90e808539a8d77bd1046c231c59a2c79fcfd9520f59f833b52",
+      "bytes": 864772
+    }
+  ],
+  "evidence": [
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/selected-browser-live.json",
+      "sha256": "15d3a9db3c303523f5cfd6a2d5282d18d839af75abd7c210af059c49c6fec099"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/exact-live-routes.json",
+      "sha256": "8f087a5a276342c27e26f4667d723f937ca068c7041f81c8919d0ccce1688444"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/primary-visual-review.json",
+      "sha256": "6943319a6e977ec084b51871e6282b2f66d5d9ec6e6b69d32b31ff60625dc5f2"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cet/qa/growth-phase1-delivery-20261214/release/primary-sample-curation.json",
+      "sha256": "5d10bd68c846645174500ee7ca61c6e57a2859c698c6841d49225405504e1c41"
+    }
+  ]
+}

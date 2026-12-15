@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "environment": "released",
+  "application": "Scrubs",
+  "examId": "nha-cet",
+  "browser": "connected normal Chrome",
+  "runtimeVersion": "2.7.9 (59)",
+  "url": "https://pathtoscrubs.com/app/#/topic-selection/nha-cet",
+  "visibleCount": 300,
+  "checkedAt": "2026-12-15T06:42:00.518413+00:00",
+  "checks": {
+    "libraryFound": true,
+    "exactBankLaunch": true,
+    "questionServing": true,
+    "renderSmoke": true
+  },
+  "searches": [
+    "CET",
+    "Certified EKG Technician"
+  ],
+  "topicCounts": [
+    102,
+    120,
+    78
+  ],
+  "servedItems": [
+    {
+      "questionId": "nha_nha-cet_t3_s3_lo6_APPLY-MCQ-P",
+      "idResolution": "Unique rendered stem, decision, answer and rationale matched the accepted published source; ID was not exposed by the UI.",
+      "sessionPosition": 1,
+      "topicId": "t3",
+      "diagram": [
+        {
+          "id": "visual_933bf002ba61d1a7e01c752a",
+          "renderer": "visual",
+          "format": "svg",
+          "contentType": "image/svg+xml",
+          "sourceHash": "933bf002ba61d1a7e01c752ad16a32fc84f001e97e7b00b3583d17b7c03d1944",
+          "rendererVersion": "typed-visual-v1",
+          "storagePath": "question-diagrams/v1/visual/visual_933bf002ba61d1a7e01c752a.svg",
+          "alt": "Lead II teaching tracing at 25 mm/s and 10 mm/mV, displayed in rows from 0 to 3 s and 3 to 6 s. Sharp upward peaks occur at 0.60, 1.40, 2.20, 3.80, 4.60, and 5.40 s. Each peak is preceded by a small rounded rise and followed by a broader rounded rise. The trace is horizontal from 2.56 to 3.60 s.",
+          "background": "#FFFFFF",
+          "storageBucket": "tokenizer-mastery-scrubs.firebasestorage.app"
+        }
+      ],
+      "correctKeyInShuffledClient": "A",
+      "generalExplanationVisible": true,
+      "allFourOptionRationalesVisible": true
+    }
+  ],
+  "accessPath": "Ordinary free10-question t3 session; remaining allowance1\u21920. CET1/10 draft saved, no results submission or allowance reset. Earlier CPT draft not discarded.",
+  "designatedQaAccountVerified": true,
+  "evidence": [
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/app-browser-observations.json",
+      "sha256": "fd9e890218c21f71db1ca3d03e5b82939dda738d87789624c4cae2a135442dbe"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/app-practice-dom.txt",
+      "sha256": "5307b632773396355f776fdc8026440580a522183431223b4d80e9cb31ea5ba7"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/app-library-full-name.jpg",
+      "sha256": "d9b46e35e7227aa616fc80e7fc5919921a7c5b43e51d98f3a0b3ec52f1b97066"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/app-topic-selection.jpg",
+      "sha256": "cbe7d70a2cf14509788f5a7a29db3ef66e9ea24d768c17fdbc7f2a2c48b37f8d"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/app-practice-question.jpg",
+      "sha256": "5e42e1cee444aec12fdd18f5d17db1dea9e07c86ee853def6b458a5196cc161a"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/app-practice-explanation.jpg",
+      "sha256": "3ad92200cf8bb4ba8792f728cc955bb66081ac33c5acf48872d30a7754486103"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/browser-cleanup.json",
+      "sha256": "11c1c9a149cac0cf55d2ab90d85f1882f52be14a1a477c098968addf490cbdc1"
+    }
+  ]
+}

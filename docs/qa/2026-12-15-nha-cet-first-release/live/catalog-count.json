@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "examId": "nha-cet",
+  "questionCount": 300,
+  "interpretation": "Exact catalog identity plus existing question-index count contract. Catalog has no separate static questionCount field; running Library displays300 from this contract.",
+  "catalog": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cet/qa/growth-phase1-delivery-20261214/backend-preflight/release-preparation-v1/catalog-readback-v1.json",
+    "sha256": "a48f86e5fc00f88de04c7c187ad6d032390531e99993a2d13ad943f2bb850c73"
+  },
+  "index": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cet/qa/growth-phase1-delivery-20261214/backend-preflight/post-question-publication-v2/question-indices.json",
+    "sha256": "473b63bede3e80666735256830048a99d9dc7b94ead998d820df21206303bc8e"
+  },
+  "appLibrary": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/app-browser.json",
+    "sha256": "9c719a947f4a4c5391cc09581df9d55283c2d32a78c6ee87f68ba298a48c06ba",
+    "jsonPointer": "/visibleCount"
+  }
+}

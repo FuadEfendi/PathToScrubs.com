@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "examId": "nha-cet",
+  "routes": [
+    "/",
+    "/exams/",
+    "/exams/nha/",
+    "/sitemap.xml"
+  ],
+  "libraryQueries": [
+    "CET",
+    "Certified EKG Technician"
+  ],
+  "evidence": [
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/exact-live-routes.json",
+      "sha256": "8f087a5a276342c27e26f4667d723f937ca068c7041f81c8919d0ccce1688444"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/selected-browser-live.json",
+      "sha256": "15d3a9db3c303523f5cfd6a2d5282d18d839af75abd7c210af059c49c6fec099"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/app-browser.json",
+      "sha256": "9c719a947f4a4c5391cc09581df9d55283c2d32a78c6ee87f68ba298a48c06ba"
+    }
+  ]
+}

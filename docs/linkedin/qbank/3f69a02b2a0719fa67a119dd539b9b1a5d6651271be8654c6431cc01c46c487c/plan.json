@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "application": "Scrubs",
+  "examId": "nha-cet",
+  "author": "urn:li:organization:321641",
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "releaseKey": "qbank:scrubs:nha-cet:release-2026-12-15",
+  "releaseDate": "2026-12-15",
+  "releaseKind": "first_launch",
+  "hubUrl": "https://pathtoscrubs.com/exams/nha-cet/",
+  "updateUrl": "https://pathtoscrubs.com/exams/nha-cet/updates/#release-2026-12-15",
+  "sampleUrl": "https://pathtoscrubs.com/exams/nha-cet/free-practice-exam/#question-9",
+  "appUrl": "https://pathtoscrubs.com/app/#/topic-selection/nha-cet",
+  "appEntryVerification": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/live/app-entry.json",
+    "sha256": "8487a75e9c6203b6afc7b7818da79b2506da5dc1ac288e73b53c2b0f91fec0d8"
+  },
+  "publishedItemCount": 300,
+  "itemUnit": "questions",
+  "postPath": "docs/linkedin/qbank/3f69a02b2a0719fa67a119dd539b9b1a5d6651271be8654c6431cc01c46c487c/post.txt",
+  "postSha256": "02f804adcf6b0c46371ecdccf42b4e85543bc30efbecff127be3a092030f9531",
+  "hashtags": [
+    "NHA",
+    "CET",
+    "EKG"
+  ],
+  "card": {
+    "title": "NHA Certified EKG Technician (CET)",
+    "description": "Practise NHA CET patient care, EKG acquisition and rhythm reasoning with 300 original questions, explanations, ten free samples, a full review PDF and six printable reference sheets.",
+    "imageUrl": "https://pathtoscrubs.com/images/social/nha-cet-a090d5e1b07bc799.png",
+    "imagePath": "static/images/social/nha-cet-a090d5e1b07bc799.png",
+    "imageSha256": "36bd3a96ef3670567d120c86b0a20e14a5d399cc08ad337ea2cd4223b9bc0065"
+  },
+  "releaseEvidence": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cet/qa/growth-phase1-delivery-20261214/release/publication-readback.json",
+    "sha256": "8fbf9aefe7c0d03381250722cd934e47b04a72d497930757e9185ddd86398e39"
+  },
+  "releaseVerification": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cet/qa/growth-phase1-delivery-20261214/release/live-release-verified.json",
+    "sha256": "a7261376d40892190f6645e8272131f3d0033452988bfe36631b663f29d1d380"
+  }
+}
