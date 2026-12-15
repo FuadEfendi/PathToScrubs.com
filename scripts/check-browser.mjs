@@ -547,7 +547,9 @@ try {
           if (url.origin !== baseURL || url.pathname.endsWith('.pdf')) assert(!url.search.includes('scrubs_qa'));
         }
         const target = links.map(h => new URL(h)).find(url => url.origin === baseURL && url.pathname === destination &&
-          (destination === '/app/' ? url.hash === '#/quiz-setup/' + examId : !url.hash));
+          (destination === '/app/'
+            ? ['#/quiz-setup/' + examId, '#/topic-selection/' + examId].includes(url.hash)
+            : !url.hash));
         assert(target, source + ' must link to ' + destination);
         assert.deepEqual(Object.fromEntries(target.searchParams), destination === '/app/'
           ? { ...expected, landing_app_family: 'scrubs', landing_exam_id: examId, landing_page: sample } : expected);

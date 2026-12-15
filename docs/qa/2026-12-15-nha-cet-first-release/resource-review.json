@@ -1,0 +1,87 @@
+{
+  "resourceReview": {
+    "workflow": "Growth",
+    "examId": "nha-cet",
+    "phase": 1,
+    "visit": "f140b116-3670-4f39-b407-2806f169c343",
+    "route": "/exams/nha-cet/",
+    "stage": "release_source_qa_complete",
+    "roles": {
+      "hub": {
+        "disposition": "reviewed",
+        "source": "content/exams/nha-cet/_index.md",
+        "sha256": "a74d8049fc3c4f5f118e4921a9e473b24ca8a32764dfbd9546eb503c56ab0f37",
+        "finding": "Updated hub description first, then actual300count/domain102/120/78table, direct topic link, sample, initial-phase limits and dated Updates; official transition/practical distinctions preserved.",
+        "draft": false
+      },
+      "exam-blueprint": {
+        "disposition": "reviewed",
+        "source": "content/exams/nha-cet/exam-blueprint/index.md",
+        "sha256": "2dd1397cbab443c9eba421eb9508227ca17dff90260c263c0d17d418ee1f1e63",
+        "finding": "Preserved current2017/new2026domain comparison and100scored+20pretest facts; separates actual300practice allocation and unannounced winter2027/28launch day.",
+        "draft": false
+      },
+      "study-plan": {
+        "disposition": "reviewed",
+        "source": "content/exams/nha-cet/study-plan/index.md",
+        "sha256": "68f31e4e56b96193381aef5189c53d735c4289bc6bb7f81fc3d7585843acd3a3",
+        "finding": "Retained error-to-exercise routine and worked rate check; added released300bank/topicselection without equating inventory to official sampling.",
+        "draft": false
+      },
+      "exam-experience": {
+        "disposition": "reviewed",
+        "source": "content/exams/nha-cet/exam-experience/index.md",
+        "sha256": "c5d6afccde1d79fe6a04def4e680dfbf5489d1bf505f5ca4a2f6cb9e260ecdae",
+        "finding": "Retained appointment-specific rules, transition cohort and clinical limits; now states actual300single-answer format.",
+        "draft": false
+      },
+      "free-practice-exam": {
+        "disposition": "reviewed",
+        "source": "content/exams/nha-cet/free-practice-exam/index.md",
+        "sha256": "5ba16816dfd76e358dc5890ec56fceac2adfd4ee910e484bb80c0924538c79f6",
+        "finding": "Published-source10question selection3/4/3acrossallthree domains,9uniqueSVGs/10references, exactsource manifest/export and render-onlycomplete-answer shuffling; all10renderedexplanations actuallyinspected. Existing longer title preserved.",
+        "draft": false
+      },
+      "cheat-sheet": {
+        "disposition": "reviewed",
+        "source": "content/exams/nha-cet/cheat-sheet/index.md",
+        "sha256": "8e25ae2843fa7cbe22c69673850194fd0bf3c9cce7c173311e7263b9361faa5a",
+        "finding": "Complete accepted article,31pagefullPDF,6SVGs and6pagecompactPDF preserved byte-for-byte; no regeneration needed. All downloads checked by selected local runner; live readback remains separate.",
+        "draft": false
+      },
+      "official-resources": {
+        "disposition": "included",
+        "inRole": "hub",
+        "anchor": "official-resources",
+        "finding": "Five distinct issuer sources retained on hub, current official recheck reused with actual date."
+      },
+      "scenario-guide": {
+        "disposition": "not_applicable",
+        "finding": "Study plan already teaches error classification and a worked scale/rate method; eventual accepted-sample explanations will teach actual item reasoning. No separate scenario URL justified."
+      },
+      "updates": {
+        "disposition": "created",
+        "source": "content/exams/nha-cet/updates/index.md",
+        "sha256": "913342512d55ad7920927cac72489bf2ea04da180fbed685023828d74aa91752",
+        "finding": "Created required dated release anchor2026-12-15with300additions/0replacements and exactresources/remaining-depth limits.",
+        "draft": false
+      }
+    }
+  },
+  "reviewedAtUtc": "2026-12-15T06:29:17.921773+00:00",
+  "officialEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cet/qa/growth-phase1-delivery-20261214/official-recheck.json",
+  "publishedEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cet/qa/growth-phase1-delivery-20261214/release/publication-readback.json",
+  "allApplicableChildrenPresent": true,
+  "discoveryFollowThrough": [
+    "data/exams.yaml",
+    "content/exams/_index.md",
+    "content/exams/nha/_index.md",
+    "content/_index.md"
+  ],
+  "livePublication": "pending",
+  "appBundle": "Current owner-staged2.7.9(59),96mounted files exact; fourcriticalentries alreadymatchlive. No app build/bundle update by this task.",
+  "practiceDirectory": {
+    "status": "inapplicable",
+    "pairedSite": "PathToScrubs.com"
+  }
+}

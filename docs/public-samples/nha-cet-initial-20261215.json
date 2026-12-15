@@ -1,0 +1,127 @@
+{
+  "sampleStandard": "2026-11-21",
+  "application": "Scrubs",
+  "examId": "nha-cet",
+  "format": "questions",
+  "selectionMode": "initial",
+  "seed": "scrubs:nha-cet:initial:2026-12-15",
+  "pagePath": "content/exams/nha-cet/free-practice-exam",
+  "sourcePath": "../tokenizer-db/mastery-scrubs/nha/nha-cet/questions/nha_nha-cet_questions.json",
+  "sourceSha256": "5ee6ccbd6fdf843052c0c2a962ff4bb99cf5843801d58f9de74783537c834f52",
+  "qaEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cet/qa/growth-phase1-delivery-20261214/question-acceptance.json",
+  "acceptanceEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cet/qa/growth-phase1-delivery-20261214/question-acceptance.json",
+  "publicationEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cet/qa/growth-phase1-delivery-20261214/release/publication-readback.json",
+  "curationEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cet/qa/growth-phase1-delivery-20261214/release/primary-sample-curation.json",
+  "questions": [
+    {
+      "number": 1,
+      "questionId": "nha_nha-cet_t1_s1_lo8_APPLY-MCQ-P",
+      "sourceHash": "ba50e4876bc2900cb5c14113be618f2e205c09dd84024eefb2f1c3813f7ffa40",
+      "topicId": "t1",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Safety, Compliance, and Coordinated Patient Care",
+      "interaction": "single-select",
+      "reason": "Reverify the patient and the repeat order independently instead of inheriting a completed order number."
+    },
+    {
+      "number": 2,
+      "questionId": "nha_nha-cet_t1_s5_lo4_APPLY-MCQ-P",
+      "sourceHash": "6f244a08b098cc0f42701563006c6430e060445ccebffa0759fd0265884c6be8",
+      "topicId": "t1",
+      "sectionId": "s5",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Safety, Compliance, and Coordinated Patient Care",
+      "interaction": "single-select",
+      "reason": "Give a requested complete verbal preview before changing the position of a patient with low vision."
+    },
+    {
+      "number": 3,
+      "questionId": "nha_nha-cet_t1_s11_lo7_APPLY-MCQ-P",
+      "sourceHash": "6328712d55e6dddc7243ba04074d8e0ac5c7bfa415a0d3d78477cfc40585049d",
+      "topicId": "t1",
+      "sectionId": "s11",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Safety, Compliance, and Coordinated Patient Care",
+      "interaction": "single-select",
+      "reason": "Honor the patient’s tolerable position while resolving an order-specific comparison requirement with the ordering clinician."
+    },
+    {
+      "number": 4,
+      "questionId": "nha_nha-cet_t2_s2_lo1_APPLY-MCQ-P",
+      "sourceHash": "90525fae25804802a6312957b42bc42a18dcf951a5d48dd5a5a15acd95982b07",
+      "topicId": "t2",
+      "sectionId": "s2",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "EKG Acquisition",
+      "interaction": "single-select",
+      "reason": "Convert paper travel using each actual speed; equal physiological intervals occupy different numbers of grid boxes."
+    },
+    {
+      "number": 5,
+      "questionId": "nha_nha-cet_t2_s5_lo1_APPLY-MCQ-P",
+      "sourceHash": "34c23405383622ad4ad1109618995fb279714a0deb602891e0ead58468d80d85",
+      "topicId": "t2",
+      "sectionId": "s5",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "EKG Acquisition",
+      "interaction": "single-select",
+      "reason": "Trace an electrode signal through the limb lead and chest-lead reference using connected cable and placement models."
+    },
+    {
+      "number": 6,
+      "questionId": "nha_nha-cet_t2_s7_lo4_APPLY-MCQ-P",
+      "sourceHash": "aa391c956b5e851a5424e48dbac62cedb1d99c76e59c57c3363bb067adc73b83",
+      "topicId": "t2",
+      "sectionId": "s7",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "EKG Acquisition",
+      "interaction": "single-select",
+      "reason": "Apply the permitted assisted tilt and partial posterior-tracing protocol without inventing a displaced standard V9."
+    },
+    {
+      "number": 7,
+      "questionId": "nha_nha-cet_t2_s13_lo1_APPLY-MCQ-P",
+      "sourceHash": "e3192cbf4966367b036fe60a7b8eff9a9d0f21306f14b7fe3123a24767e77038",
+      "topicId": "t2",
+      "sectionId": "s13",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "EKG Acquisition",
+      "interaction": "single-select",
+      "reason": "Distinguish baseline motion from a sustained ST shift using matched PR/ST samples and restore contact before filtering."
+    },
+    {
+      "number": 8,
+      "questionId": "nha_nha-cet_t3_s1_lo6_APPLY-MCQ-P",
+      "sourceHash": "532a71679e90ca570f2986c0e461e7e4069135354a189500972c6551958b7495",
+      "topicId": "t3",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "EKG Analysis and Interpretation",
+      "interaction": "single-select",
+      "reason": "Relate exertional demand to limited coronary flow reserve using matched calibrated rest/exertion strips."
+    },
+    {
+      "number": 9,
+      "questionId": "nha_nha-cet_t3_s4_lo5_APPLY-MCQ-P",
+      "sourceHash": "7a7034927a11dac2b8209c8a9cb780326bee89744ab35d0e49765a474c0d28c3",
+      "topicId": "t3",
+      "sectionId": "s4",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "EKG Analysis and Interpretation",
+      "interaction": "single-select",
+      "reason": "Subtract the local baseline before applying gain and retain the negative S-wave amplitude."
+    },
+    {
+      "number": 10,
+      "questionId": "nha_nha-cet_t3_s9_lo2_APPLY-MCQ-P",
+      "sourceHash": "a0563ad3016b36ac28f70bd9d2352ad2d1987404e874a691239fdf40045796f8",
+      "topicId": "t3",
+      "sectionId": "s9",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "EKG Analysis and Interpretation",
+      "interaction": "single-select",
+      "reason": "Distinguish ventricular pacing with repeated electrical capture from atrial, intermittent or sequential capture."
+    }
+  ]
+}

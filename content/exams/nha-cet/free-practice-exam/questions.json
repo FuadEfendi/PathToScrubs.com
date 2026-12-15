@@ -1,0 +1,584 @@
+[
+  {
+    "questionText": "An EKG technician returns 30 minutes after obtaining a 12-lead EKG. The first order is complete, and the verified repeat order has a different order number. The cart can copy the demographics and order number from the first tracing into the new record.\n\nThe first tracing and the repeat order list the same full name and date of birth, the facility's two approved patient identifiers. The patient can state both.\n\nHow should the technician prepare the repeat recording?",
+    "answers": [
+      {
+        "text": "Match the first tracing's name and date of birth to the repeat order, then reuse the demographics and enter the repeat order number.",
+        "isCorrect": false,
+        "explanation": "Using the repeat order number links the new tracing correctly, but comparing two records does not verify who is at the bedside."
+      },
+      {
+        "text": "Match the patient's stated name and date of birth to the repeat order, then reuse the demographics and retain the first order number.",
+        "isCorrect": false,
+        "explanation": "The bedside check verifies the patient's identity, but retaining the first order number links the new tracing to a completed order."
+      },
+      {
+        "text": "Match the patient's stated name and date of birth to the repeat order, then reuse the demographics and enter the repeat order number.",
+        "isCorrect": true,
+        "explanation": "The bedside check confirms that the demographics still match the patient, and the repeat order number links the new tracing to the active order."
+      },
+      {
+        "text": "Match the first tracing's name and date of birth to the repeat order, then reuse the demographics and retain the first order number.",
+        "isCorrect": false,
+        "explanation": "The record comparison does not verify the patient at the bedside, and the first order number belongs to the completed test."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "Verify the patient's identity with two approved identifiers before each EKG acquisition, even if you recorded the first tracing yourself. In this case, ask the patient to state their full name and date of birth and match both to the repeat order. Agreement between the two records is useful for checking the data, but it does not establish who is at the bedside. Once the patient and order match, the technician can reuse the confirmed demographic fields. The order number identifies the requested test, not the patient, so the new tracing must be linked to the repeat order.",
+      "relatedTerms": [
+        "Two patient identifiers",
+        "Order reconciliation",
+        "Patient demographics"
+      ]
+    },
+    "id": "nha_nha-cet_t1_s1_lo8_APPLY-MCQ-P",
+    "customId": "t1_s1_lo8_APPLY-MCQ-P",
+    "version": "2026-12-14-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "nha",
+    "examId": "nha-cet",
+    "topicId": "t1",
+    "sectionId": "s1",
+    "loId": "lo8",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 1510616369
+  },
+  {
+    "questionText": "A patient with low vision is seated on the exam table for a resting 12-lead EKG. The patient cannot see the technician's gestures and can lie back with verbal guidance. The patient asks, \"Please tell me where you will touch and the order before I lie back.\" The technician plans to place electrodes on the arms and legs first, then on the chest, and will use a drape.\n\nHow should the technician explain electrode placement and prepare the patient to lie back?",
+    "answers": [
+      {
+        "text": "Ask permission and verbally guide the patient to lie back, then explain the touch locations and placement order before moving the drape.",
+        "isCorrect": false,
+        "explanation": "The patient hears what contact to expect before the drape is moved, but only after changing position, contrary to the patient's request for an earlier preview."
+      },
+      {
+        "text": "Explain the touch locations and placement order, then ask permission to proceed before verbally guiding the patient to lie back.",
+        "isCorrect": true,
+        "explanation": "The patient learns where and in what order to expect contact and can give permission before changing position."
+      },
+      {
+        "text": "Explain the touch locations and ask permission to proceed, then announce the placement sequence one site at a time during electrode application.",
+        "isCorrect": false,
+        "explanation": "Cues at each site are useful during placement, but they do not provide the full advance sequence the patient requested before lying back."
+      },
+      {
+        "text": "Explain the touch locations and placement order, then uncover the chest as needed and ask permission before applying the chest electrodes.",
+        "isCorrect": false,
+        "explanation": "Explaining the sequence does not replace asking permission before uncovering the chest."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "Honor the patient's request for a verbal preview before changing position. When the patient cannot see gestures, explain the locations and sequence in words. While the patient is still seated and covered, explain that you will touch the arms and legs first to place the electrodes, then the front of the chest. Ask permission to proceed and give clear verbal directions so the patient can lie back without being moved unexpectedly. During placement, let the patient know before touching a new area and keep the chest covered except where access is needed. These cues reinforce the advance explanation rather than replacing it.",
+      "relatedTerms": [
+        "Verbal orientation",
+        "Visual impairment accommodations",
+        "Patient consent",
+        "Patient draping"
+      ]
+    },
+    "id": "nha_nha-cet_t1_s5_lo4_APPLY-MCQ-P",
+    "customId": "t1_s5_lo4_APPLY-MCQ-P",
+    "version": "2026-12-14-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "nha",
+    "examId": "nha-cet",
+    "topicId": "t1",
+    "sectionId": "s5",
+    "loId": "lo4",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 1493714438
+  },
+  {
+    "questionText": "A technician is preparing a nonurgent follow-up 12-lead EKG. The current order states:\n\n> Record today's EKG in the same position as the previous tracing for comparison.\n\nThe previous tracing documents that the patient was lying on their back with the bed flat. Today, the patient reports their usual shortness of breath when the bed is lowered flat. Their breathing returns to baseline at 40 degrees of head-of-bed elevation, and they can rest comfortably with their arms supported.\n\nThe facility permits this semi-Fowler's position for routine resting EKGs when patients cannot tolerate lying flat. The ordering clinician is available.\n\nHow should the technician proceed?",
+    "answers": [
+      {
+        "text": "Record at 40 degrees under the routine positioning protocol and label the tracing with the actual head-of-bed angle.",
+        "isCorrect": false,
+        "explanation": "Labeling the angle helps the clinician interpret the tracing, but routine approval does not override the order to match the previous position."
+      },
+      {
+        "text": "Let the patient rest at 40 degrees, then gradually lower the bed again, stopping if shortness of breath returns.",
+        "isCorrect": false,
+        "explanation": "Relief with head elevation does not show that another attempt at lying flat will be tolerated."
+      },
+      {
+        "text": "Keep the patient at 40 degrees, ask the ordering clinician whether to record there, and label any tracing with the position used.",
+        "isCorrect": true,
+        "explanation": "The ordering clinician can decide whether an elevated recording will meet the comparison need while the patient remains comfortable."
+      },
+      {
+        "text": "Keep the patient at 40 degrees, defer the EKG to another visit, and report that the previous position was not tolerated.",
+        "isCorrect": false,
+        "explanation": "The clinician is available to decide whether a modified recording can be obtained today, so rescheduling is premature."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "Semi-Fowler's positioning can make a resting EKG feasible when lying flat causes breathlessness. In this case, the patient can breathe comfortably and rest with their arms supported at 40 degrees. However, body position can affect the appearance of a tracing, and the order specifically calls for matching the earlier recording, which was obtained with the bed flat.\n\nKeep the patient elevated and clarify whether the ordering clinician accepts a tracing in that position. If authorized, document the actual position and head-of-bed angle on the recording so it is not mistaken for a flat supine tracing.",
+      "relatedTerms": [
+        "Semi-Fowler's position",
+        "Orthopnea",
+        "Serial EKG comparison",
+        "Position documentation"
+      ]
+    },
+    "id": "nha_nha-cet_t1_s11_lo7_APPLY-MCQ-P",
+    "customId": "t1_s11_lo7_APPLY-MCQ-P",
+    "version": "2026-12-14-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "nha",
+    "examId": "nha-cet",
+    "topicId": "t1",
+    "sectionId": "s11",
+    "loId": "lo7",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 934606892
+  },
+  {
+    "questionText": "An EKG technician compares the interval between the first two R peaks in the upper row of each lead II teaching display.\n\n![Lead II teaching tracing at 25 mm/s and 10 mm/mV. The upper grid runs from 0 to 3 s and the lower grid continues from 3 to 6 s. Each row has a calibration pulse labeled 1 mV and 0.2 s.](diagram://visual_bb250c0416650722b674329e)\n\n![Lead II teaching tracing at 50 mm/s and 10 mm/mV. The upper grid runs from 0 to 1.5 s and the lower grid continues from 1.5 to 3 s. Each row has a calibration pulse labeled 1 mV and 0.2 s.](diagram://visual_ae1c46a302271741a9eeb138)\n\nEach large grid box represents 5 mm of paper travel. The measured spans are shown below.\n\n| Paper speed | Distance between R peaks |\n| --- | --- |\n| 25 mm/s | 4 large boxes |\n| 50 mm/s | 8 large boxes |\n\nWhat elapsed time does the measured R-R interval represent at each paper speed?",
+    "answers": [
+      {
+        "text": "At 25 mm/s: 0.80 s; at 50 mm/s: 1.60 s.",
+        "isCorrect": false,
+        "explanation": "The 1.60 s value applies the 25 mm/s time per large box to the 50 mm/s display."
+      },
+      {
+        "text": "At 25 mm/s: 0.16 s; at 50 mm/s: 0.16 s.",
+        "isCorrect": false,
+        "explanation": "These values use the time per small box for each large box, understating both intervals by a factor of five."
+      },
+      {
+        "text": "At 25 mm/s: 0.80 s; at 50 mm/s: 0.80 s.",
+        "isCorrect": true,
+        "explanation": "Dividing 20 mm by 25 mm/s and 40 mm by 50 mm/s gives 0.80 s in each display."
+      },
+      {
+        "text": "At 25 mm/s: 0.40 s; at 50 mm/s: 0.80 s.",
+        "isCorrect": false,
+        "explanation": "The 0.40 s value applies the 50 mm/s time per large box to the 25 mm/s display."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "To convert horizontal distance to elapsed time, divide the distance in millimeters by the stated paper speed in millimeters per second. At 25 mm/s, four large boxes span 20 mm, giving 0.80 s. At 50 mm/s, eight large boxes span 40 mm, also giving 0.80 s.\n\nDoubling the paper speed doubles the horizontal distance occupied by the same interval. Each large box therefore represents 0.20 s at 25 mm/s and 0.10 s at 50 mm/s. The gain of 10 mm/mV sets the vertical voltage scale, not the horizontal time scale.",
+      "relatedTerms": [
+        "EKG paper speed",
+        "R-R interval",
+        "Time calibration"
+      ]
+    },
+    "id": "nha_nha-cet_t2_s2_lo1_APPLY-MCQ-P",
+    "customId": "t2_s2_lo1_APPLY-MCQ-P",
+    "version": "2026-12-14-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "nha",
+    "examId": "nha-cet",
+    "topicId": "t2",
+    "sectionId": "s2",
+    "loId": "lo1",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 933914066,
+    "diagrams": [
+      {
+        "id": "visual_bb250c0416650722b674329e",
+        "renderer": "visual",
+        "format": "svg",
+        "contentType": "image/svg+xml",
+        "sourceHash": "bb250c0416650722b674329edb4e703e310007bc668bbbd0d4330f159b4010d7",
+        "rendererVersion": "typed-visual-v1",
+        "storagePath": "question-diagrams/v1/visual/visual_bb250c0416650722b674329e.svg",
+        "alt": "Lead II teaching tracing at 25 mm/s and 10 mm/mV. The upper grid runs from 0 to 3 s and the lower grid continues from 3 to 6 s. Each row has a calibration pulse labeled 1 mV and 0.2 s.",
+        "background": "#FFFFFF",
+        "storageBucket": "tokenizer-mastery-scrubs.firebasestorage.app"
+      },
+      {
+        "id": "visual_ae1c46a302271741a9eeb138",
+        "renderer": "visual",
+        "format": "svg",
+        "contentType": "image/svg+xml",
+        "sourceHash": "ae1c46a302271741a9eeb1386a4c1444602d0f29c78174c2fbc3afdf73badd9a",
+        "rendererVersion": "typed-visual-v1",
+        "storagePath": "question-diagrams/v1/visual/visual_ae1c46a302271741a9eeb138.svg",
+        "alt": "Lead II teaching tracing at 50 mm/s and 10 mm/mV. The upper grid runs from 0 to 1.5 s and the lower grid continues from 1.5 to 3 s. Each row has a calibration pulse labeled 1 mV and 0.2 s.",
+        "background": "#FFFFFF",
+        "storageBucket": "tokenizer-mastery-scrubs.firebasestorage.app"
+      }
+    ]
+  },
+  {
+    "questionText": "A technician is showing a trainee how electrode signals are used in a standard diagnostic 12-lead EKG. The connection diagram shows the recorder's cable labels. The letters on the two placement models label sites, not cables or recorded leads.\n\n![Four labeled limb inputs and six chest inputs feed the EKG recorder. The limb cable labels are RA for right arm, LA for left arm, RL for right leg, and LL for left leg. The chest cables are labeled V1 through V6.](diagram://puml_6988595a27cf26ddb637c0f9)\n\n![Anterior limb model with patient right on the viewer’s left. A and B mark distal arm sites on the viewer’s left and right, respectively. C and D mark distal leg sites on the viewer’s left and right, respectively. Cable colors are not shown.](diagram://visual_31b4cd6257dd7791790b3a64)\n\n![Anterior chest model with patient right on the viewer’s left. A and B flank the sternum between ribs 4 and 5, with A on the viewer’s left. C lies midway between B and D. D, E, and F align horizontally between ribs 5 and 6 at the left midclavicular, anterior axillary, and midaxillary lines, respectively. The model is not to scale.](diagram://visual_d98fc8615a7013443dc3a390)\n\nWhich description correctly traces the signal from one limb electrode into both lead II and lead V4?",
+    "answers": [
+      {
+        "text": "Lead II uses limb site B as its positive input, and V4 compares chest site D with a reference that includes the same limb signal.",
+        "isCorrect": false,
+        "explanation": "Limb site B is the left arm, which contributes to the V4 reference but is not the positive input for lead II."
+      },
+      {
+        "text": "Lead II uses limb site D as its positive input, and V4 compares chest site E with a reference that includes the same limb signal.",
+        "isCorrect": false,
+        "explanation": "Limb site D supplies the positive input for lead II, but chest site E is on the left anterior axillary line at the V5 position."
+      },
+      {
+        "text": "Lead II uses limb site D as its positive input, and V4 compares chest site D with a reference that includes the same limb signal.",
+        "isCorrect": true,
+        "explanation": "The left-leg electrode at limb site D supplies the positive input for lead II and contributes to the reference for V4 at chest site D."
+      },
+      {
+        "text": "Lead II uses limb site B as its positive input, and V4 compares chest site E with a reference that includes the same limb signal.",
+        "isCorrect": false,
+        "explanation": "Limb site B is the left arm, not the positive input for lead II, and chest site E is the V5 position."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "An electrode senses electrical potential at one site; a lead is an electrical view formed by comparing potentials. A standard diagnostic 12-lead EKG uses ten electrodes: four on the limbs and six on the chest.\n\nLead II compares the left leg (positive, limb site D) with the right arm (negative, limb site A). Lead V4 compares the electrode in the fifth intercostal space at the left midclavicular line (chest site D) with a reference formed from the right-arm, left-arm, and left-leg signals. The left-leg electrode therefore contributes to both views. The right-leg electrode helps reduce electrical interference and does not contribute to the V4 reference.\n\nThe placement models are original Path to Scrubs artwork.",
+      "relatedTerms": [
+        "Limb electrodes",
+        "Bipolar limb leads",
+        "Precordial leads",
+        "Wilson central terminal"
+      ]
+    },
+    "id": "nha_nha-cet_t2_s5_lo1_APPLY-MCQ-P",
+    "customId": "t2_s5_lo1_APPLY-MCQ-P",
+    "version": "2026-12-14-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "nha",
+    "examId": "nha-cet",
+    "topicId": "t2",
+    "sectionId": "s5",
+    "loId": "lo1",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 1951397022,
+    "diagrams": [
+      {
+        "id": "puml_6988595a27cf26ddb637c0f9",
+        "renderer": "plantuml",
+        "format": "svg",
+        "contentType": "image/svg+xml",
+        "sourceHash": "6988595a27cf26ddb637c0f97780fefc408b94b6780aca0901d2281a0bc9119d",
+        "rendererVersion": "1.2026.8",
+        "storagePath": "question-diagrams/v1/plantuml/puml_6988595a27cf26ddb637c0f9.svg",
+        "alt": "Four labeled limb inputs and six chest inputs feed the EKG recorder. The limb cable labels are RA for right arm, LA for left arm, RL for right leg, and LL for left leg. The chest cables are labeled V1 through V6.",
+        "background": "#FFFFFF",
+        "storageBucket": "tokenizer-mastery-scrubs.firebasestorage.app"
+      },
+      {
+        "id": "visual_31b4cd6257dd7791790b3a64",
+        "renderer": "visual",
+        "format": "svg",
+        "contentType": "image/svg+xml",
+        "sourceHash": "31b4cd6257dd7791790b3a64e87c3b851cfaaff41abebd98c6ff35aec2ae1107",
+        "rendererVersion": "typed-visual-v1",
+        "storagePath": "question-diagrams/v1/visual/visual_31b4cd6257dd7791790b3a64.svg",
+        "alt": "Anterior limb model with patient right on the viewer’s left. A and B mark distal arm sites on the viewer’s left and right, respectively. C and D mark distal leg sites on the viewer’s left and right, respectively. Cable colors are not shown.",
+        "background": "#FFFFFF",
+        "storageBucket": "tokenizer-mastery-scrubs.firebasestorage.app"
+      },
+      {
+        "id": "visual_d98fc8615a7013443dc3a390",
+        "renderer": "visual",
+        "format": "svg",
+        "contentType": "image/svg+xml",
+        "sourceHash": "d98fc8615a7013443dc3a390a929f84aded5d24a22aef101a0f0a6206686747d",
+        "rendererVersion": "typed-visual-v1",
+        "storagePath": "question-diagrams/v1/visual/visual_d98fc8615a7013443dc3a390.svg",
+        "alt": "Anterior chest model with patient right on the viewer’s left. A and B flank the sternum between ribs 4 and 5, with A on the viewer’s left. C lies midway between B and D. D, E, and F align horizontally between ribs 5 and 6 at the left midclavicular, anterior axillary, and midaxillary lines, respectively. The model is not to scale.",
+        "background": "#FFFFFF",
+        "storageBucket": "tokenizer-mastery-scrubs.firebasestorage.app"
+      }
+    ]
+  },
+  {
+    "questionText": "After a standard 12-lead EKG, the clinician orders supplemental posterior leads V7-V9 and asks for as many standard posterior leads as can be obtained now.\n\n**Positioning restrictions:** The patient must remain in bed and cannot sit up. Only a slight tilt toward the patient's right is permitted. Two trained staff members are at the bedside to support that tilt while the technician places the electrodes.\n\n**Recording protocol:** A partial tracing is permitted if the technician identifies the missing lead, documents the limitation, and notifies the ordering clinician. The diagram shows the area that remains out of reach during the permitted tilt.\n\n![Back view with patient left on the viewer’s left and patient right on the viewer’s right. At the horizontal level of V6, the left paraspinal line is inside the outlined area marked out of reach. The left midscapular and posterior axillary lines cross that level outside the outlined area.](diagram://visual_ab8eb7996bb298fe4baa680b)\n\nWhich acquisition and reporting plan should the technician use?",
+    "answers": [
+      {
+        "text": "Record V7 and V8 at their standard sites and V9 just lateral to the blocked area at the same level; document and report the shift.",
+        "isCorrect": false,
+        "explanation": "Keeping V9 at the height of V6 does not make it a standard recording if the electrode is moved off the left paraspinal line."
+      },
+      {
+        "text": "Record V7-V9 at a higher reachable level, keeping all three electrodes in the same horizontal plane; document and report the change in level.",
+        "isCorrect": false,
+        "explanation": "The electrodes must align horizontally with V6, so shifting the entire row higher would change all three standard sites."
+      },
+      {
+        "text": "Record V7 and V8 at their standard sites; document and report that the positioning restriction prevented recording V9.",
+        "isCorrect": true,
+        "explanation": "At the level of V6, the posterior axillary and midscapular sites are reachable, while the left paraspinal site is out of reach."
+      },
+      {
+        "text": "Defer V7-V9 until all three standard sites can be reached; document and report why the posterior tracing was deferred.",
+        "isCorrect": false,
+        "explanation": "Deferring the full tracing withholds two reachable standard leads even though the clinician requested the available leads now and the protocol permits partial acquisition."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "Place the standard posterior electrodes on the patient's left at the same horizontal level as V6: V7 at the posterior axillary line, V8 at the midscapular line, and V9 at the paraspinal line. Use the approved rightward tilt with both trained staff members supporting the patient. In this position, V7 and V8 can be placed correctly, but V9 cannot. Label the tracing as partial, document that V9 was not obtained because of the positioning restriction, and notify the ordering clinician. Do not increase the tilt or treat a nearby electrode site as equivalent to standard V9.",
+      "relatedTerms": [
+        "Posterior EKG leads",
+        "Posterior axillary line",
+        "Midscapular line",
+        "Left paraspinal line"
+      ]
+    },
+    "id": "nha_nha-cet_t2_s7_lo4_APPLY-MCQ-P",
+    "customId": "t2_s7_lo4_APPLY-MCQ-P",
+    "version": "2026-12-14-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "nha",
+    "examId": "nha-cet",
+    "topicId": "t2",
+    "sectionId": "s7",
+    "loId": "lo4",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 932462117,
+    "diagrams": [
+      {
+        "id": "visual_ab8eb7996bb298fe4baa680b",
+        "renderer": "visual",
+        "format": "svg",
+        "contentType": "image/svg+xml",
+        "sourceHash": "ab8eb7996bb298fe4baa680bcd79fbd93a20174be3674b427a3cce28770e5092",
+        "rendererVersion": "typed-visual-v1",
+        "storagePath": "question-diagrams/v1/visual/visual_ab8eb7996bb298fe4baa680b.svg",
+        "alt": "Back view with patient left on the viewer’s left and patient right on the viewer’s right. At the horizontal level of V6, the left paraspinal line is inside the outlined area marked out of reach. The left midscapular and posterior axillary lines cross that level outside the outlined area.",
+        "background": "#FFFFFF",
+        "storageBucket": "tokenizer-mastery-scrubs.firebasestorage.app"
+      }
+    ]
+  },
+  {
+    "questionText": "In a simulated EKG acquisition, the patient is resting comfortably, reports no symptoms, and takes a breath about every 4 seconds. A limb lead wire tugs with each breath, and the edge of its electrode lifts. The strip is an original teaching model, not a patient recording.\n\n![Original lead II teaching strip at 25 mm/s and 10 mm/mV. The first row shows 0 to 3 seconds and the second shows 3 to 6 seconds. Between the regularly spaced complexes, the trace lies higher on the grid near 1 and 5 seconds and lower near 3 seconds.](diagram://visual_13a063e45afadca6cf512802)\n\nThe PR and ST samples below are measured in millivolts from the same fixed gridline. Positive values are above the line. Each PR sample is 0.08 s before its R peak, and each ST sample is 0.08 s after it. Model values are rounded to 0.001 mV.\n\n| R peak time | PR sample (mV) | ST sample (mV) |\n|---|---:|---:|\n| 0.60 s | +0.145 | +0.175 |\n| 2.20 s | -0.037 | -0.085 |\n\nWhich interpretation and first acquisition step best fit these observations?",
+    "answers": [
+      {
+        "text": "Suspect a sustained ST shift; restore electrode contact and repeat the tracing.",
+        "isCorrect": false,
+        "explanation": "Restoring contact is appropriate, but the ST level follows the movement of the nearby PR reference rather than staying displaced from it in one direction."
+      },
+      {
+        "text": "Suspect respiratory baseline wander; increase baseline filtering and repeat the tracing.",
+        "isCorrect": false,
+        "explanation": "Filtering may make the drift less visible, but it does not correct the lifting electrode and is not the first step when poor contact is evident."
+      },
+      {
+        "text": "Suspect respiratory baseline wander; restore electrode contact and repeat the tracing.",
+        "isCorrect": true,
+        "explanation": "The PR and ST levels move together on the grid, and the electrode that lifts with breathing gives the technician a specific contact problem to correct."
+      },
+      {
+        "text": "Suspect respiratory variation in QRS voltage; support the lead wire and repeat the tracing.",
+        "isCorrect": false,
+        "explanation": "The QRS peaks change position on the grid, but their height relative to the nearby PR level is nearly unchanged."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "Judge the ST segment against a nearby isoelectric reference, such as the PR segment, rather than against a fixed gridline. Around the R peak at 0.60 s, both samples are above the gridline; around the R peak at 2.20 s, both are below it. The small ST-to-PR difference reverses direction, rather than showing a sustained shift.\n\nIn the undisturbed 75-beat/min model, the sampled PR and ST points are at the same voltage. The displayed model adds a slow vertical displacement to the whole waveform, with a 0.20 mV amplitude and a 4-second cycle (0.25 Hz). That cycle fits the observed breathing, and the lifting electrode provides a reason to check contact and relieve wire tension before repeating the tracing. The shape alone does not prove the cause or rule out a clinical ST change.",
+      "relatedTerms": [
+        "Baseline wander",
+        "Isoelectric reference",
+        "ST segment",
+        "Electrode-skin contact"
+      ]
+    },
+    "id": "nha_nha-cet_t2_s13_lo1_APPLY-MCQ-P",
+    "customId": "t2_s13_lo1_APPLY-MCQ-P",
+    "version": "2026-12-14-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "nha",
+    "examId": "nha-cet",
+    "topicId": "t2",
+    "sectionId": "s13",
+    "loId": "lo1",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 1574555744,
+    "diagrams": [
+      {
+        "id": "visual_13a063e45afadca6cf512802",
+        "renderer": "visual",
+        "format": "svg",
+        "contentType": "image/svg+xml",
+        "sourceHash": "13a063e45afadca6cf512802fb56cbbff8120eede7e031b93f31410f254cbe46",
+        "rendererVersion": "typed-visual-v1",
+        "storagePath": "question-diagrams/v1/visual/visual_13a063e45afadca6cf512802.svg",
+        "alt": "Original lead II teaching strip at 25 mm/s and 10 mm/mV. The first row shows 0 to 3 seconds and the second shows 3 to 6 seconds. Between the regularly spaced complexes, the trace lies higher on the grid near 1 and 5 seconds and lower near 3 seconds.",
+        "background": "#FFFFFF",
+        "storageBucket": "tokenizer-mastery-scrubs.firebasestorage.app"
+      }
+    ]
+  },
+  {
+    "questionText": "An adult with a known fixed coronary artery narrowing undergoes a supervised treadmill test. The technician records lead V5 at rest and at a higher workload. Both strips are free of artifact. Assume arterial oxygen content is unchanged.\n\n**Recording settings:** 25 mm/s and 10 mm/mV. Each grid interval represents 0.20 s horizontally and 0.50 mV vertically.\n\n![Two 3-second lead V5 strips share the same time and voltage scales. Beats are closer together during exertion. After each QRS, the trace runs along the baseline at rest and below it during exertion before rising into the T wave.](diagram://visual_11132b26e371043646f86aa2)\n\nWhich relationship between myocardial oxygen demand and coronary blood supply could explain the ST-segment change during exertion?",
+    "answers": [
+      {
+        "text": "Demand rises, and oxygen delivery falls because blood loses oxygen as it passes through the narrowing.",
+        "isCorrect": false,
+        "explanation": "A coronary narrowing limits blood flow; it does not lower the oxygen content of blood passing through it."
+      },
+      {
+        "text": "Demand rises, and oxygen delivery falls short only if coronary flow drops below its resting level.",
+        "isCorrect": false,
+        "explanation": "Coronary flow can rise above its resting level and still deliver too little oxygen for the higher workload."
+      },
+      {
+        "text": "Demand rises, and the narrowing prevents coronary flow from increasing enough to meet the higher demand.",
+        "isCorrect": true,
+        "explanation": "The heart needs more oxygen as it works harder, but the narrowing can limit the additional blood flow needed to supply it."
+      },
+      {
+        "text": "Demand stays near its resting level, and oxygen delivery falls short because diastole is shorter.",
+        "isCorrect": false,
+        "explanation": "Shorter diastole can limit coronary perfusion, but the faster heart rate and greater cardiac work also raise myocardial oxygen demand."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "During exertion, the heart beats faster and works harder, so the myocardium needs more oxygen. When arterial oxygen content stays the same, the heart meets that extra demand mainly by increasing coronary blood flow. A fixed narrowing can allow enough flow at rest while limiting how much flow can increase during exercise.\n\nAn oxygen supply-demand mismatch can alter ventricular electrical activity and appear as ST depression, as seen here during exertion. This finding should be reported as an exercise-related ST change. Lead V5 alone does not establish that a particular artery is occluded, and the absence of ST depression on the resting strip does not rule out ischemia.",
+      "relatedTerms": [
+        "Coronary flow reserve",
+        "Myocardial oxygen demand",
+        "Myocardial ischemia",
+        "ST-segment depression"
+      ]
+    },
+    "id": "nha_nha-cet_t3_s1_lo6_APPLY-MCQ-P",
+    "customId": "t3_s1_lo6_APPLY-MCQ-P",
+    "version": "2026-12-14-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "nha",
+    "examId": "nha-cet",
+    "topicId": "t3",
+    "sectionId": "s1",
+    "loId": "lo6",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 1162626528,
+    "diagrams": [
+      {
+        "id": "visual_11132b26e371043646f86aa2",
+        "renderer": "visual",
+        "format": "svg",
+        "contentType": "image/svg+xml",
+        "sourceHash": "11132b26e371043646f86aa2f006aaa450618be54cdbdc77509084867976f5fc",
+        "rendererVersion": "typed-visual-v1",
+        "storagePath": "question-diagrams/v1/visual/visual_11132b26e371043646f86aa2.svg",
+        "alt": "Two 3-second lead V5 strips share the same time and voltage scales. Beats are closer together during exertion. After each QRS, the trace runs along the baseline at rest and below it during exertion before rising into the T wave.",
+        "background": "#FFFFFF",
+        "storageBucket": "tokenizer-mastery-scrubs.firebasestorage.app"
+      }
+    ]
+  },
+  {
+    "questionText": "This original lead II teaching strip has a gain of 10 mm/mV.\n\n![Original lead II teaching strip at 25 mm/s and 10 mm/mV. The two gridded rows show 0 to 3 seconds and 3 to 6 seconds, with a 1 mV calibration pulse at the left of each row. The first complete complex on the upper row follows a flat segment and shows a small downward notch, a tall upward tip, and a trough immediately after the tip.](diagram://visual_bb250c0416650722b674329e)\n\nThe table lists heights above the bottom grid line in and around the first complete QRS complex on the upper row. Each small vertical grid box is 1 mm high.\n\n| Trace location | Height (mm) |\n|---|---:|\n| Flat segment just before the QRS | 4.58 |\n| Tip of the tall upward deflection | 14.58 |\n| Trough immediately after the tall tip | 2.08 |\n\nWhat is the signed amplitude of the S wave in this complex?",
+    "answers": [
+      {
+        "text": "+0.25 mV",
+        "isCorrect": false,
+        "explanation": "The magnitude is 0.25 mV, but the trough is below the flat baseline, so its sign is negative."
+      },
+      {
+        "text": "-1.25 mV",
+        "isCorrect": false,
+        "explanation": "This measures the downward excursion from the R tip to the S trough rather than from the baseline to the S trough."
+      },
+      {
+        "text": "-0.25 mV",
+        "isCorrect": true,
+        "explanation": "The S trough is 2.50 mm below the baseline, which gives a signed amplitude of -0.25 mV at 10 mm/mV."
+      },
+      {
+        "text": "+1.25 mV",
+        "isCorrect": false,
+        "explanation": "This is the unsigned peak-to-peak height from the R tip to the S trough, not the amplitude of the S wave alone."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "Measure a single deflection vertically from the isoelectric baseline. Here, the flat segment just before the QRS is the reference. Its height is 4.58 mm, while the S trough is at 2.08 mm: the trough is 2.50 mm below baseline. Dividing by the gain of 10 mm/mV gives a magnitude of 0.25 mV. Because the trough is below baseline, its signed amplitude is **-0.25 mV**. Measuring from the R tip at 14.58 mm to the S trough instead gives 12.50 mm, the full peak-to-peak height of 1.25 mV.",
+      "relatedTerms": [
+        "Isoelectric baseline",
+        "EKG gain",
+        "S wave",
+        "Peak-to-peak amplitude"
+      ]
+    },
+    "id": "nha_nha-cet_t3_s4_lo5_APPLY-MCQ-P",
+    "customId": "t3_s4_lo5_APPLY-MCQ-P",
+    "version": "2026-12-14-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "nha",
+    "examId": "nha-cet",
+    "topicId": "t3",
+    "sectionId": "s4",
+    "loId": "lo5",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 986130123,
+    "diagrams": [
+      {
+        "id": "visual_bb250c0416650722b674329e",
+        "renderer": "visual",
+        "format": "svg",
+        "contentType": "image/svg+xml",
+        "sourceHash": "bb250c0416650722b674329edb4e703e310007bc668bbbd0d4330f159b4010d7",
+        "rendererVersion": "typed-visual-v1",
+        "storagePath": "question-diagrams/v1/visual/visual_bb250c0416650722b674329e.svg",
+        "alt": "Original lead II teaching strip at 25 mm/s and 10 mm/mV. The two gridded rows show 0 to 3 seconds and 3 to 6 seconds, with a 1 mV calibration pulse at the left of each row. The first complete complex on the upper row follows a flat segment and shows a small downward notch, a tall upward tip, and a trough immediately after the tip.",
+        "background": "#FFFFFF",
+        "storageBucket": "tokenizer-mastery-scrubs.firebasestorage.app"
+      }
+    ]
+  },
+  {
+    "questionText": "An EKG technician reviews this lead II teaching model. The thin spikes represent pacing markers.\n\n![Lead II teaching strip at 25 mm/s and 10 mm/mV. The first row spans 0 to 3 seconds and the second spans 3 to 6 seconds. Each row shows three repetitions of a thin upright spike, a closely following angular deflection about four small boxes wide, and a later rounded dip below the baseline.](diagram://visual_811c60b1647e05a29c3b7c8a)\n\nWhich electrical finding is supported by the sequence of markers and waveforms?",
+    "answers": [
+      {
+        "text": "Atrial pacing with electrical capture and subsequent ventricular conduction.",
+        "isCorrect": false,
+        "explanation": "Atrial capture would be supported by a P wave after the marker; here, the first visible response is a broad QRS complex."
+      },
+      {
+        "text": "Ventricular pacing with intermittent electrical capture across the strip.",
+        "isCorrect": false,
+        "explanation": "Intermittent capture would leave some markers without an immediate QRS response, but every marker on this strip is followed by one."
+      },
+      {
+        "text": "Ventricular pacing with electrical capture after each visible marker.",
+        "isCorrect": true,
+        "explanation": "Each marker is followed almost immediately by a broad QRS complex, supporting ventricular depolarization in response to each displayed stimulus."
+      },
+      {
+        "text": "Sequential atrial and ventricular pacing with electrical capture in both chambers.",
+        "isCorrect": false,
+        "explanation": "There is no separate marker followed by a P wave before the marker associated with each QRS complex."
+      }
+    ],
+    "explanation": {
+      "generalExplanation": "Electrical capture means a pacing stimulus produces depolarization. To identify which chamber responds, look at the waveform immediately after the marker. In this model, all six markers are followed by a broad QRS complex with no intervening P wave. Each QRS spans about four small boxes at 25 mm/s, or 0.16 s. The rounded deflection after the QRS is the T wave. This sequence supports ventricular electrical capture on the beats shown. The drawn width of a pacing marker does not measure the duration of the stimulus, and electrical capture on an EKG does not prove a palpable pulse or adequate perfusion.",
+      "relatedTerms": [
+        "Ventricular pacing",
+        "Electrical capture",
+        "Pacing spike",
+        "QRS duration"
+      ]
+    },
+    "id": "nha_nha-cet_t3_s9_lo2_APPLY-MCQ-P",
+    "customId": "t3_s9_lo2_APPLY-MCQ-P",
+    "version": "2026-12-14-gpt-6.2-sol-xhigh-phase1",
+    "vendorId": "nha",
+    "examId": "nha-cet",
+    "topicId": "t3",
+    "sectionId": "s9",
+    "loId": "lo2",
+    "styleId": "APPLY-MCQ-P",
+    "difficulty": 1,
+    "shuffleKey": 1850467314,
+    "diagrams": [
+      {
+        "id": "visual_811c60b1647e05a29c3b7c8a",
+        "renderer": "visual",
+        "format": "svg",
+        "contentType": "image/svg+xml",
+        "sourceHash": "811c60b1647e05a29c3b7c8aa6eb0b24cf5ab7d9007f3c1a20d14fd51c897720",
+        "rendererVersion": "typed-visual-v1",
+        "storagePath": "question-diagrams/v1/visual/visual_811c60b1647e05a29c3b7c8a.svg",
+        "alt": "Lead II teaching strip at 25 mm/s and 10 mm/mV. The first row spans 0 to 3 seconds and the second spans 3 to 6 seconds. Each row shows three repetitions of a thin upright spike, a closely following angular deflection about four small boxes wide, and a later rounded dip below the baseline.",
+        "background": "#FFFFFF",
+        "storageBucket": "tokenizer-mastery-scrubs.firebasestorage.app"
+      }
+    ]
+  }
+]

@@ -1,7 +1,7 @@
 ---
 title: NHA Certified EKG Technician (CET)
 linkTitle: NHA CET
-description: Study NHA CET patient care, EKG acquisition and rhythm reasoning with a blueprint comparison, study plan, full review PDF and six printable reference sheets. CET app questions are in preparation.
+description: Practise NHA CET patient care, EKG acquisition and rhythm reasoning with 300 original questions, explanations, ten free samples, a full review PDF and six printable reference sheets.
 layout: single
 exam_id: nha-cet
 app_family: scrubs
@@ -16,7 +16,7 @@ NHA's **Certified EKG Technician (CET)** credential concerns obtaining reliable 
 
 NHA currently offers CET and has also published the next test plan, based on its **2026 job analysis**. Its [update announcement](https://info.nhanow.com/mediacenter/updated-cet-certification-exam-study-materials-coming) places new study materials in **fall 2027** and the updated examination in **winter 2027/2028**. An exact launch day is not yet announced. These are separate dates; publication of the blueprint does not mean the updated examination is already being administered.
 
-Path to Scrubs is preparing independent knowledge practice against the published new blueprint. The [blueprint guide](exam-blueprint/) compares it with the currently offered 2017 plan. Use NHA's appointment information to confirm which plan governs your own sitting, especially if you may retest near the transition.
+The 300-question Path to Scrubs bank provides independent knowledge practice against the published new blueprint. The [blueprint guide](exam-blueprint/) compares it with the currently offered 2017 plan. Use NHA's appointment information to confirm which plan governs your own sitting, especially if you may retest near the transition.
 
 ## Practise the work, not just the rhythm names
 
@@ -28,7 +28,18 @@ Use the study resources to rehearse three connected tasks:
 
 An electrical pattern and a patient's circulation are different evidence. A technician must recognize when patient assessment takes priority over making a technically perfect recording.
 
-Read the [CET Quick Review and Quick Reference](cheat-sheet/), download its full review PDF or six-page reference PDF, and open the six individual A4 SVG sheets. **The CET app question bank and curated free sample are still in preparation.** Existing banks are separate offerings; their question counts do not describe CET. The [study plan](study-plan/) and [testing-conditions guide](exam-experience/) explain how to organize preparation without treating this planned product as a complete official simulation.
+[Open NHA CET practice](/app/#/topic-selection/nha-cet) for **300 original single-answer questions** with worked explanations. The first release covers all three domains:
+
+| Practice domain | Published questions |
+| --- | ---: |
+| Safety, Compliance, and Coordinated Patient Care | 102 |
+| EKG Acquisition | 120 |
+| EKG Analysis and Interpretation | 78 |
+| **Total** | **300** |
+
+Try [ten free CET sample questions](free-practice-exam/) for patient care, calibrated measurements, lead placement and rhythm evidence. The full bank includes original teaching diagrams and attributed clinical waveform excerpts; the explanations connect each choice to the supplied evidence. This is an initial practice phase, with further planned depth remaining, rather than a complete official simulation or a prediction of exam readiness.
+
+Read the [CET Quick Review and Quick Reference](cheat-sheet/), download its **31-page full review PDF** or **six-page reference PDF**, and open the six individual A4 SVG sheets. Use the [study plan](study-plan/) and [testing-conditions guide](exam-experience/) to choose a useful next exercise. See [Updates & Feedback](updates/#release-2026-12-15) for this release's additions.
 
 ## Check practical eligibility separately
 

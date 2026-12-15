@@ -1,0 +1,53 @@
+{
+  "checkedAtUtc": "2026-12-15T06:27:23.554Z",
+  "currentStagedVersion": {
+    "app_name": "mastery_scrubs",
+    "version": "2.7.9",
+    "build_number": "59",
+    "package_name": "mastery_scrubs"
+  },
+  "files": [
+    {
+      "file": "version.json",
+      "status": 200,
+      "localSha256": "65a582469471f4269f7cdeeb04d2fc7abd4de3057fa74ce555028ce7dc812b97",
+      "liveSha256": "65a582469471f4269f7cdeeb04d2fc7abd4de3057fa74ce555028ce7dc812b97",
+      "exact": true,
+      "bytes": 99,
+      "liveVersion": {
+        "app_name": "mastery_scrubs",
+        "version": "2.7.9",
+        "build_number": "59",
+        "package_name": "mastery_scrubs"
+      }
+    },
+    {
+      "file": "index.html",
+      "status": 200,
+      "localSha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "liveSha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "exact": true,
+      "bytes": 5435
+    },
+    {
+      "file": "flutter_bootstrap.js",
+      "status": 200,
+      "localSha256": "ca4eac92c79cb0ae6cc9fefa4b03db7621542cfca76c7768e4681a2cc4181a27",
+      "liveSha256": "ca4eac92c79cb0ae6cc9fefa4b03db7621542cfca76c7768e4681a2cc4181a27",
+      "exact": true,
+      "bytes": 16182
+    },
+    {
+      "file": "main.dart.js",
+      "status": 200,
+      "localSha256": "c7a5d7b1e6e789fc6bfc603b71425e02089cf1e6437566c15da57adb45eb6140",
+      "liveSha256": "c7a5d7b1e6e789fc6bfc603b71425e02089cf1e6437566c15da57adb45eb6140",
+      "exact": true,
+      "bytes": 7213503
+    }
+  ],
+  "sameAsLive": true,
+  "appBuilds": 0,
+  "bundleCopies": 0,
+  "interpretation": "Fresh comparison to currently released owner-staged app; historical31/37snapshots not treated as current."
+}

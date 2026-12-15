@@ -1,0 +1,95 @@
+{
+  "reviewedAtUtc": "2026-12-15T06:28:25.684998+00:00",
+  "examId": "nha-cet",
+  "decision": "PASS",
+  "actualManualScope": "Primary actually inspected all10 complete390px rendered question/answer/rationale blocks, hubdesktop,6SVGposterior at200%text,detailed signed-amplitudeSVG at200%text and200%body-text viewport. Broader320/390/1280 Light/Dark,10figures/9unique rawSVGs,allanswerkeys and horizontal endpoints have actual automated checks; no claim every automated screenshot was manually read.",
+  "finding": "Canonical answers/rationales remain paired after render-only shuffling. Table signs/precision, ECG scales, posterior labels and pacing markers remain readable. No page overflow; native-size links and text descriptions remain available.",
+  "screenshots": [
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/visual/hub-desktop.png",
+      "sha256": "0ca6001313dd394a2778d3e819d203d7e5d069fe50508caa9b825ce730e05d3e"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/visual/question1-390-light.png",
+      "sha256": "032cd3b659ef4fee47438f7c809a2b6b8ad0244438941788d2109c58dd3e2159"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/visual/question2-390-light.png",
+      "sha256": "4300feeb377bf872fa6894366e6c3e9119e19a44183ae40c716bb6ffcaa9da3c"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/visual/question3-390-light.png",
+      "sha256": "2d7c02d731f33dcee05bba7c7dc12c1380891761b51b7ce4f8dfaae0114017f7"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/visual/question4-390-light.png",
+      "sha256": "ee9f965851d0bd09fce58ff1e82d70175166f258550ab44a5c9e9b472560b85c"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/visual/question5-390-light.png",
+      "sha256": "4d0c914e0dc3d0c65a772b68d7857717a83bda21e522987fef58450fee4064f2"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/visual/question6-390-dark.png",
+      "sha256": "619a03766bcd554d59bd5b182d23f77cf154d3e52d24a087b15ebd93e4929851"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/visual/question7-390-dark.png",
+      "sha256": "ce33da732d505d7305338254903e9bf8f2b5747c87ebee39205ee3f1ca97913a"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/visual/question8-390-light.png",
+      "sha256": "68c91d499cdb28fdabce2d6ca413913083428a330f4d129f367a3ad416f50ca2"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/visual/question9-390-light.png",
+      "sha256": "961d6b659941717745f2fd18116826cb76b1e3c78fbc496d9aa6a787e70b923d"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/visual/question10-390-dark.png",
+      "sha256": "212a829c6394c595206b7858e16ef48b899ba5aac97fee12593d2806f2ec9495"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/visual/figure6-390-dark-text200.png",
+      "sha256": "f3fd590541824ee233113543b4c5fca9568ad161be722fe1c046c9c81d4b97c4"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/visual/figure9-390-light-text200.png",
+      "sha256": "0b4982bdbd246e07effb74362fccd279142f60a03e962cf460691b07a9006afa"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nha-cet-first-release/visual/sample-390-light-text200.png",
+      "sha256": "d0d694c998644254677c3fad47a9e4f3c423da2d31eefa19d0101cb7cd4e009d"
+    }
+  ],
+  "socialCard": {
+    "image": "/images/social/nha-cet-a090d5e1b07bc799.png",
+    "dimensions": [
+      1200,
+      630
+    ],
+    "preview": "cet-social-feed-preview.png",
+    "actuallyReviewedAt600x315": true,
+    "finding": "NHA CET, benefit line, domain and teal brand remain readable at feed size."
+  },
+  "priorGenericFailure": "Expected quiz-setup only. Site checker now accepts both supported same-exam quiz-setup andtopic-selection routes; repeat general browserPASS. No routing/app or Analytics behavior change.",
+  "testSummary": {
+    "npmTest": {
+      "exitCode": 0,
+      "passed": 15,
+      "failed": 0
+    },
+    "buildRequireApp": {
+      "exitCode": 0,
+      "pages": 73,
+      "newAppBuild": false
+    },
+    "selectedChecks": 175,
+    "socialCards": 9,
+    "pagesWithMetadata": 69
+  },
+  "practiceDirectory": {
+    "status": "inapplicable",
+    "reason": "Scrubs uses PathToScrubs.com paired domain. The nine Mastery finance/IT/PM directories do not select Scrubs offerings."
+  }
+}

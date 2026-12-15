@@ -20,7 +20,7 @@ NHA's [credential page](https://www.nhanow.com/certification/nha-certifications/
 
 A useful acquisition question may require you to identify a landmark, evaluate contact or settings, preserve privacy, or detect a mismatch between a tracing and its destination chart. A rhythm task may depend on several recorded cycles, a visible atrial relationship and the actual speed. Recognizing a familiar picture without those checks is fragile preparation.
 
-The published outline supports both recall and critical thinking. Path to Scrubs plans concise single-answer knowledge practice with explanations. That editorial choice is not evidence of an exact official format percentage, a psychometrically matched difficulty level or a complete simulator of every official interaction.
+The published outline supports both recall and critical thinking. Path to Scrubs provides 300 original single-answer knowledge questions with explanations, including calibrated diagrams and waveform tasks. That editorial choice is not evidence of an exact official format percentage, a psychometrically matched difficulty level or a complete simulator of every official interaction.
 
 ## Check the announced transition
 

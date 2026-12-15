@@ -37,7 +37,7 @@ The units explain why the method works. If the paper speed changes, rederive the
 
 Use a short block to identify the exact mistake, another to practise the underlying skill, and a later check with changed evidence. Record the error as something you can act on: “I measured from the P-wave peak” is more useful than “intervals are difficult.” Explain why a competing answer would fit a nearby case and what evidence rules it out here.
 
-When preparing for timed work, use the official **120 administered items in 120 minutes** as a broad pacing reference. That averages one minute per item, but a quick recognition item and a measured strip need not take the same time. This arithmetic is a study cue, not a claim about the duration or sampling of an unreleased practice product.
+When preparing for timed work, use the official **120 administered items in 120 minutes** as a broad pacing reference. That averages one minute per item, but a quick recognition item and a measured strip need not take the same time. This arithmetic is a study cue. The independent 300-question bank is a study resource; its inventory does not establish the sampling or difficulty of the official examination. Use [CET topic selection](/app/#/topic-selection/nha-cet) to practise a domain, then review the explanation before choosing another exercise.
 
 ## Keep practical training separate
 

@@ -1,7 +1,7 @@
 ---
 title: NHA Certification Study Resources
 linkTitle: NHA Resources
-description: Explore NHA CCMA, CPCT/A and CPT practice with 300 questions per bank, plus CET study guides, full reviews and printable reference sheets.
+description: Explore NHA CCMA, CPCT/A, CPT and CET practice with 300 questions per bank, free samples, study guides, full reviews and printable reference sheets.
 layout: single
 resource_category: clinical-certification
 date: 2026-12-12
@@ -53,4 +53,4 @@ The **Certified EKG Technician (CET)** is a separate credential for cardiac reco
 - [Exam blueprint](../nha-cet/exam-blueprint/), [study plan](../nha-cet/study-plan/) and [testing conditions](../nha-cet/exam-experience/): rehearse patient-care, acquisition and interpretation tasks within the technician role.
 - [Quick Review and Quick Reference](../nha-cet/cheat-sheet/): read the complete article, download the full review or six-page compact PDF, and open six printable A4 SVG sheets.
 
-**CET app questions and a curated free sample are in preparation.** Studying these resources does not supply clinical training, the required successful live EKGs or authority to diagnose and treat patients.
+The CET bank now has **300 original single-answer questions** across patient care, acquisition and analysis. [Open CET topic selection](/app/#/topic-selection/nha-cet), [try ten free samples](../nha-cet/free-practice-exam/), or read [Updates & Feedback](../nha-cet/updates/#release-2026-12-15). Studying these resources does not supply clinical training, the required successful live EKGs or authority to diagnose and treat patients.

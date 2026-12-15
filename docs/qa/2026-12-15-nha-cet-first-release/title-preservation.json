@@ -1,0 +1,50 @@
+{
+  "existingTitles": [
+    {
+      "path": "content/_index.md",
+      "title": "title: Path to Scrubs",
+      "preserved": true
+    },
+    {
+      "path": "content/exams/_index.md",
+      "title": "title: Find your entrance exam",
+      "preserved": true
+    },
+    {
+      "path": "content/exams/nha/_index.md",
+      "title": "title: NHA Certification Study Resources",
+      "preserved": true
+    },
+    {
+      "path": "content/exams/nha-cet/_index.md",
+      "title": "title: NHA Certified EKG Technician (CET)",
+      "preserved": true
+    },
+    {
+      "path": "content/exams/nha-cet/cheat-sheet/index.md",
+      "title": "title: NHA CET Cheat Sheet and Printable Review",
+      "preserved": true
+    },
+    {
+      "path": "content/exams/nha-cet/exam-experience/index.md",
+      "title": "title: NHA CET Testing Conditions and Preparation Limits",
+      "preserved": true
+    },
+    {
+      "path": "content/exams/nha-cet/free-practice-exam/index.md",
+      "title": "title: NHA CET Sample Questions and Worked Reasoning",
+      "preserved": true
+    },
+    {
+      "path": "content/exams/nha-cet/study-plan/index.md",
+      "title": "title: NHA CET Study Plan for Acquisition and Rhythm Reasoning",
+      "preserved": true
+    },
+    {
+      "path": "content/exams/nha-cet/exam-blueprint/index.md",
+      "title": "title: NHA CET Exam Blueprint and 2026 Plan Update",
+      "preserved": true
+    }
+  ],
+  "newPage": "content/exams/nha-cet/updates/index.md"
+}

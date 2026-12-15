@@ -98,11 +98,11 @@
   category: clinical-certification
   resources_available: true
   provider_url: /exams/nha/
-  status: Study resources available
-  practice_available: false
+  status: 300 questions available
+  practice_available: true
   short: Review EKG acquisition and patient-first rhythm reasoning.
-  description: Study patient care, electrode placement, calibrated EKG measurement and rhythm recognition. Compare the current CET plan with the announced winter 2027–28 update; app questions are in preparation.
+  description: Practise patient care, electrode placement, calibrated EKG measurement and rhythm recognition with 300 original questions and explanations. Compare the current CET plan with the announced winter 2027–28 update.
   subjects: [Safety and Patient Care, EKG Acquisition, EKG Analysis and Interpretation]
-  focus: A full review article and PDF, six A4 SVG reference sheets and a six-page compact PDF
+  focus: 300 single-answer practice questions, a full review article, a 31-page full PDF, six A4 SVG reference sheets and a six-page compact PDF
   guidance: Confirm NHA eligibility, documented live EKGs, appointment instructions and your applicable test plan separately.
   official: https://www.nhanow.com/certification/nha-certifications/certified-ekg-technician-%28cet%29
