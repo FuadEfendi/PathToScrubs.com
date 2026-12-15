@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "examId": "nnaap-written",
+  "visibleCount": 300,
+  "topicCounts": [
+    66,
+    105,
+    21,
+    24,
+    6,
+    21,
+    24,
+    15,
+    18
+  ],
+  "observedText": "300 original single-answer questions",
+  "evidence": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nnaap-first-release/live/exact-live-routes.json",
+    "sha256": "02dc1edb208fb367f3b2bd9c54dfcfd9ea59cca59093fded1ae5447fa326ada2"
+  }
+}

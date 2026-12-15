@@ -1,0 +1,98 @@
+{
+  "status": "PASS",
+  "environment": "released",
+  "application": "Scrubs",
+  "examId": "nnaap-written",
+  "browser": "Connected normal Chrome extension, profile tokenizer.ca",
+  "runtimeVersion": "2.7.9 (59)",
+  "checkedAt": "2026-12-15T19:09:55.837Z",
+  "url": "https://pathtoscrubs.com/app/#/topic-selection/nnaap-written",
+  "visibleCount": 300,
+  "topicCounts": [
+    66,
+    105,
+    21,
+    24,
+    6,
+    21,
+    24,
+    15,
+    18
+  ],
+  "checks": {
+    "libraryFound": true,
+    "exactBankLaunch": true,
+    "questionServing": true,
+    "renderSmoke": true
+  },
+  "qaAccountVerifiedInApplication": true,
+  "accessPath": "Existing designated QA account; ordinary free NNAAP topic practice. No premium entitlement was asserted or changed.",
+  "servedContent": [
+    {
+      "position": 1,
+      "stemStart": "A nurse aide is assigned to take a resident's scheduled blood pressure using an automatic monitor.",
+      "observedKey": "A. Use monitor 31 from the supply desk.",
+      "answered": true,
+      "rationalesAndGeneralExplanationReviewed": true
+    },
+    {
+      "position": 2,
+      "stemStart": "A resident with left-sided hemiparesis is preparing to transfer from the bed to a wheelchair.",
+      "answered": false,
+      "diagram": "Illustrative left-side view: gait belt, left forearm and bed edge labels visible inline and enlarged."
+    }
+  ],
+  "savedDraft": "NNAAP Practice \u00b7 1 of 10 answered \u00b7 Saved on this device",
+  "priorCetDraft": "Not opened or modified",
+  "allowanceResets": 0,
+  "completedQuizSubmissions": 0,
+  "favoriteChange": "Initial direct entry auto-added NNAAP; Undo restored Add favorite before practice.",
+  "infraOrPermissionChanges": 0,
+  "servedQuestionIds": [
+    "credentia_nnaap-written_t2_s2_lo7_APPLY-MCQ-P",
+    "credentia_nnaap-written_t2_s6_lo9_APPLY-MCQ-P"
+  ],
+  "sourceMappingEvidence": "app-served-source-mapping.json",
+  "rawObservations": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nnaap-first-release/live/app-browser-observations.json",
+    "sha256": "a2ef160252e66a33175639a9470345e7e0cf84386ebb8ffc9ba18d9d0c8c3755"
+  },
+  "sameBundleReadback": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nnaap-first-release/live/released-client-evidence-adoption.json",
+    "sha256": "3afe4773efc9465246c6365740c25c7a113727e2c2e066b8c8f1f5adb1508495"
+  },
+  "captures": [
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nnaap-first-release/live/app-diagram-enlarged.png",
+      "sha256": "454ad1cc3d27398c885450450cea84c558376d74d2c43c9f739b947fb74e712f"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nnaap-first-release/live/app-diagram-inline.png",
+      "sha256": "da098473a5e39f3eba86f5005847d2c08ff4ff236b41e85a480d6c9cbb66d1dd"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nnaap-first-release/live/app-library-code.png",
+      "sha256": "f7e20eb177a6b0434a5bf8162b82a1b3a7bed04bdf723b515e5bd7e0eccb00a7"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nnaap-first-release/live/app-practice-explanation.png",
+      "sha256": "ed3942e6d2f9056d0a5cb502c4ff3e425881d6ac390d778084a7c007b189e5e6"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nnaap-first-release/live/app-practice-question.png",
+      "sha256": "5a78194de83ffe39b9e40c5db51ef6f3b78efd8a8d5ef4f1972d678d2604c919"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nnaap-first-release/live/app-practice-rationales.png",
+      "sha256": "80ad8e36583ee0ad55b0bfe47096851b106308385553b63193f83f0e2c3d2ada"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nnaap-first-release/live/app-saved-draft.png",
+      "sha256": "7cb2ec1655fb5d49c0f13f927ef79f526da0cbead45c90908a392ef081cb19a2"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nnaap-first-release/live/app-topic-selection.png",
+      "sha256": "fda59f983a7b72119a21c760845eb45817acfa266f0d2b54d3ce41653d992a41"
+    }
+  ]
+}

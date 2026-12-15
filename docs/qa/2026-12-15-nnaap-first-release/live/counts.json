@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "examId": "nnaap-written",
+  "unit": "questions",
+  "count": 300,
+  "surfaces": {
+    "backendInventory": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nnaap-first-release/live/backend-count.json",
+      "sha256": "70e7e5d359a5c1daaca7c9c7c1a4e30856a882a5f0d57025efa8cb8e33349ea4",
+      "jsonPointer": "/count",
+      "examIdPointer": "/examId",
+      "value": 300,
+      "unit": "questions"
+    },
+    "catalog": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nnaap-first-release/live/catalog-count.json",
+      "sha256": "5d06bc1307d05cc4b43794c696827123548662ff4c7a845e02d7031b33ccf003",
+      "jsonPointer": "/questionCount",
+      "examIdPointer": "/examId",
+      "value": 300,
+      "unit": "questions"
+    },
+    "servingIndex": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nnaap-first-release/live/serving-index-count.json",
+      "sha256": "902a09fd75d28827efec0585394f55852a3943d76306a1f808a30d8667b6dbbc",
+      "jsonPointer": "/count",
+      "examIdPointer": "/examId",
+      "value": 300,
+      "unit": "questions"
+    },
+    "websiteHub": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nnaap-first-release/live/hub-count.json",
+      "sha256": "c96f091527aa876f66545dffb1e5a8fe23d05b89b1fb90baf692751240801820",
+      "jsonPointer": "/visibleCount",
+      "examIdPointer": "/examId",
+      "value": 300,
+      "unit": "questions"
+    },
+    "appLibrary": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nnaap-first-release/live/app-browser.json",
+      "sha256": "83b6a75cd391258db322fa0ec2966dfa58fe095cdbd7808a062551140b2601ce",
+      "jsonPointer": "/visibleCount",
+      "examIdPointer": "/examId",
+      "value": 300,
+      "unit": "questions"
+    }
+  },
+  "allMatch": true
+}

@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "examId": "nnaap-written",
+  "questionCount": 300,
+  "interpretation": "Exact live catalog identity with existing index-based Library count; catalog has no separate static questionCount field.",
+  "catalog": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/credentia/nnaap-written/qa/growth-phase1-delivery-20261215/backend-preflight/release-preparation-v1/catalog-readback-v1.json",
+    "sha256": "1fefdcbca407d10aab0cd98d19f7ece2c57e424d72cf5a5fbfe1400b8edec894"
+  },
+  "index": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nnaap-first-release/live/serving-index-count.json",
+    "sha256": "902a09fd75d28827efec0585394f55852a3943d76306a1f808a30d8667b6dbbc"
+  },
+  "appLibrary": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nnaap-first-release/live/app-browser-observations.json",
+    "sha256": "a2ef160252e66a33175639a9470345e7e0cf84386ebb8ffc9ba18d9d0c8c3755",
+    "jsonPointer": "/visibleCount"
+  }
+}

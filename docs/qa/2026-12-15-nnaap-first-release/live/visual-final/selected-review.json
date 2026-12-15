@@ -1,0 +1,283 @@
+{
+  "checkedAtUtc": "2026-12-15T19:11:37.521Z",
+  "origin": "https://pathtoscrubs.com",
+  "scope": "Selected static website; no Flutter runtime or learner calls",
+  "routes": [
+    {
+      "route": "/exams/nnaap-written/",
+      "h1": "NNAAP Nurse Aide Written Knowledge Practice",
+      "title": "NNAAP Nurse Aide Written Knowledge Practice | Path to Scrubs",
+      "description": "Practise Credentia NNAAP nurse aide written knowledge with 300 original questions, worked explanations and ten free samples across nine domains, plus a full review PDF and six printable reference sheets. Check your state's eligibility and skills-testing requirements.",
+      "status": "PASS"
+    },
+    {
+      "route": "/exams/nnaap-written/exam-blueprint/",
+      "h1": "NNAAP Written Exam Blueprint and Care Domains",
+      "title": "NNAAP Written Exam Blueprint and Care Domains | Path to Scrubs",
+      "description": "Understand NNAAP's nine written-knowledge domains, official weights and scored-item counts, then connect each domain to a practical study task.",
+      "status": "PASS"
+    },
+    {
+      "route": "/exams/nnaap-written/study-plan/",
+      "h1": "NNAAP Written Knowledge Study Plan",
+      "title": "NNAAP Written Knowledge Study Plan | Path to Scrubs",
+      "description": "Build an NNAAP study routine around care decisions, measurements, resident rights and error review. Use each missed distinction to choose a focused next exercise.",
+      "status": "PASS"
+    },
+    {
+      "route": "/exams/nnaap-written/exam-experience/",
+      "h1": "NNAAP Written Exam Format and Testing Conditions",
+      "title": "NNAAP Written Exam Format and Testing Conditions | Path to Scrubs",
+      "description": "Check NNAAP's written question count, timing and single-answer format, and distinguish oral alternatives, practical skills and state-specific testing arrangements.",
+      "status": "PASS"
+    },
+    {
+      "route": "/exams/nnaap-written/cheat-sheet/",
+      "h1": "NNAAP Written Knowledge Cheat Sheet and Printable Review",
+      "title": "NNAAP Written Knowledge Cheat Sheet and Printable Review | Path to Scrubs",
+      "description": "Download six printable NNAAP written-knowledge reference sheets and the full review PDF. Study nine domains with care-decision tables, worked measurements, four diagrams and 18 checks with explanations.",
+      "status": "PASS"
+    },
+    {
+      "route": "/exams/nnaap-written/updates/",
+      "h1": "NNAAP Written Knowledge Updates & Feedback",
+      "title": "NNAAP Written Knowledge Updates & Feedback | Path to Scrubs",
+      "description": "Follow NNAAP nurse aide written-knowledge practice releases, including the first 300 questions, worked explanations, ten free samples and printable reviews.",
+      "status": "PASS"
+    },
+    {
+      "route": "/exams/credentia/",
+      "h1": "Credentia NNAAP Written Knowledge Study Resources",
+      "title": "Credentia NNAAP Written Knowledge Study Resources | Path to Scrubs",
+      "description": "Practise Credentia NNAAP written knowledge with 300 original nurse aide questions, worked answers and ten free samples, plus nine-domain guides and full and compact printable reviews.",
+      "status": "PASS"
+    },
+    {
+      "route": "/exams/clinical-resources/",
+      "h1": "Clinical Certification and Nurse Aide Study Resources",
+      "title": "Clinical Certification and Nurse Aide Study Resources | Path to Scrubs",
+      "description": "Find NHA CCMA, CPCT/A, CPT and CET and Credentia NNAAP written-knowledge practice, with 300 questions per bank, free samples, study guides and full and compact printable reviews.",
+      "status": "PASS"
+    }
+  ],
+  "sampleCases": [
+    {
+      "number": 1,
+      "anchor": "question-credentia_nnaap-written_t1_s4_lo9_APPLY-MCQ-P",
+      "answerOpen": true,
+      "choiceRationales": 4,
+      "renderedTextSha256": "d704459df345ba218a4048493dd4baeb464e9d052c7dde09217560f2d3a7aa42"
+    },
+    {
+      "number": 2,
+      "anchor": "question-credentia_nnaap-written_t2_s1_lo1_APPLY-MCQ-P",
+      "answerOpen": true,
+      "choiceRationales": 4,
+      "renderedTextSha256": "0a6d89537ac90432d8a7786711ca1fd89381f3dff244b3b6e66a0c494c56ddad"
+    },
+    {
+      "number": 3,
+      "anchor": "question-credentia_nnaap-written_t2_s6_lo2_APPLY-MCQ-P",
+      "answerOpen": true,
+      "choiceRationales": 4,
+      "renderedTextSha256": "997038338547c5526c3867aa11f1a47809d17cf1ecdbcf25582c7f9f38db8ec4"
+    },
+    {
+      "number": 4,
+      "anchor": "question-credentia_nnaap-written_t3_s1_lo7_APPLY-MCQ-P",
+      "answerOpen": true,
+      "choiceRationales": 4,
+      "renderedTextSha256": "64322abb59d135987c07c180ee7cc70e1a60a75a34c9ea1843efc590f2611648"
+    },
+    {
+      "number": 5,
+      "anchor": "question-credentia_nnaap-written_t4_s1_lo1_APPLY-MCQ-P",
+      "answerOpen": true,
+      "choiceRationales": 4,
+      "renderedTextSha256": "33bb8b9d54bc6905bdc024bddead9e34cdaa1ed2bf21e2f99ecf8f95e232ef3d"
+    },
+    {
+      "number": 6,
+      "anchor": "question-credentia_nnaap-written_t5_s1_lo2_APPLY-MCQ-P",
+      "answerOpen": true,
+      "choiceRationales": 4,
+      "renderedTextSha256": "624fbf86b73d6be7d49af945474f3d0784bb92fab7736e28e86cb039e31ad4aa"
+    },
+    {
+      "number": 7,
+      "anchor": "question-credentia_nnaap-written_t6_s1_lo7_APPLY-MCQ-P",
+      "answerOpen": true,
+      "choiceRationales": 4,
+      "renderedTextSha256": "29fd78c73adcc642eb88136fee75e28e491d35cc6378010a06c2fcdb83fccb9d"
+    },
+    {
+      "number": 8,
+      "anchor": "question-credentia_nnaap-written_t7_s1_lo7_APPLY-MCQ-P",
+      "answerOpen": true,
+      "choiceRationales": 4,
+      "renderedTextSha256": "3d4680f59bac1e291da989c4e4bbd77645119355fe44064629bfabb1af85f9fd"
+    },
+    {
+      "number": 9,
+      "anchor": "question-credentia_nnaap-written_t8_s1_lo4_APPLY-MCQ-P",
+      "answerOpen": true,
+      "choiceRationales": 4,
+      "renderedTextSha256": "63e6f81ca84a907fa7387891a15c408e86ea485f37ae802edc1db89cb3b2e8ed"
+    },
+    {
+      "number": 10,
+      "anchor": "question-credentia_nnaap-written_t9_s2_lo1_APPLY-MCQ-P",
+      "answerOpen": true,
+      "choiceRationales": 4,
+      "renderedTextSha256": "e4f9bb841b8d316ad44262e87bb3164cdab1b0ed8bc3ccd1942477c7e421aca8"
+    }
+  ],
+  "screenshots": [
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/.local-qa/tasks/scrubs-growth/nnaap-written-phase1-delivery-20261215/542cbc02-d728-4717-867d-76518cc69b34/final-selected-live/hub-desktop.png",
+      "sha256": "9d4a2b7eb2187040fdf5c8957139571054bb34f839f0695a0e3a5d07c5063dee"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/.local-qa/tasks/scrubs-growth/nnaap-written-phase1-delivery-20261215/542cbc02-d728-4717-867d-76518cc69b34/final-selected-live/sample-1-desktop.png",
+      "sha256": "2df39d83de30a249276ff999f296d9ca438ca17cd9dcd887e8313775567f8bc4"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/.local-qa/tasks/scrubs-growth/nnaap-written-phase1-delivery-20261215/542cbc02-d728-4717-867d-76518cc69b34/final-selected-live/sample-2-desktop.png",
+      "sha256": "e5a6234da89d90026e857cb02a61e7c0bb972b1ddb3db950a2eb0bc7af4ad7a9"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/.local-qa/tasks/scrubs-growth/nnaap-written-phase1-delivery-20261215/542cbc02-d728-4717-867d-76518cc69b34/final-selected-live/sample-3-desktop.png",
+      "sha256": "9cf3095f3d1d7e183a40728de9417821dae7c364cf2ca0262950f3af380db41c"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/.local-qa/tasks/scrubs-growth/nnaap-written-phase1-delivery-20261215/542cbc02-d728-4717-867d-76518cc69b34/final-selected-live/sample-4-desktop.png",
+      "sha256": "04a3071b007db1ce350e3ec2641411da42c8cc533e19044aec936bd140e95bc3"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/.local-qa/tasks/scrubs-growth/nnaap-written-phase1-delivery-20261215/542cbc02-d728-4717-867d-76518cc69b34/final-selected-live/sample-5-desktop.png",
+      "sha256": "9447b328604bd6a27f08b456c54adb81fbdc9ef48d9f2d9f1ff23e8895f93664"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/.local-qa/tasks/scrubs-growth/nnaap-written-phase1-delivery-20261215/542cbc02-d728-4717-867d-76518cc69b34/final-selected-live/sample-6-desktop.png",
+      "sha256": "3c45d88932352138da9b9fe6ee3d109058ccc9a21e0edfee64f2da384ca77a3c"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/.local-qa/tasks/scrubs-growth/nnaap-written-phase1-delivery-20261215/542cbc02-d728-4717-867d-76518cc69b34/final-selected-live/sample-7-desktop.png",
+      "sha256": "053d8b3f9d0d55dd323849548d5bd56401201e80b718a9695012ca5393412e0e"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/.local-qa/tasks/scrubs-growth/nnaap-written-phase1-delivery-20261215/542cbc02-d728-4717-867d-76518cc69b34/final-selected-live/sample-8-desktop.png",
+      "sha256": "1a0c0cd6d82af5d90786b1220ccfcdd5665d6e414dbbf1aa5169d1b7658cbb07"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/.local-qa/tasks/scrubs-growth/nnaap-written-phase1-delivery-20261215/542cbc02-d728-4717-867d-76518cc69b34/final-selected-live/sample-9-desktop.png",
+      "sha256": "3a1385104f39e227179c067a1bf034f3c992e11dbbebd7c83900e534ec17af6a"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/.local-qa/tasks/scrubs-growth/nnaap-written-phase1-delivery-20261215/542cbc02-d728-4717-867d-76518cc69b34/final-selected-live/sample-10-desktop.png",
+      "sha256": "6788f655a664548977ba8f7b4a18f33d4c99cf24f8dc69029413dda495907452"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/.local-qa/tasks/scrubs-growth/nnaap-written-phase1-delivery-20261215/542cbc02-d728-4717-867d-76518cc69b34/final-selected-live/sample-390-question1.png",
+      "sha256": "348df42114244767a132224e11ee7c8a1219d0291ae6be680f071987fd0f04dd"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/.local-qa/tasks/scrubs-growth/nnaap-written-phase1-delivery-20261215/542cbc02-d728-4717-867d-76518cc69b34/final-selected-live/sample-320-question1.png",
+      "sha256": "3c518c8a1b53c61dbc2cd999541e0d105020c72af174b1c453425ac4b83de439"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/.local-qa/tasks/scrubs-growth/nnaap-written-phase1-delivery-20261215/542cbc02-d728-4717-867d-76518cc69b34/final-selected-live/sample-diagram-dark-text200.png",
+      "sha256": "396ac66772d861f8bfe1ce6ac6204bc6f6a72f5dbdd12d322a0e1996b00cff03"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/.local-qa/tasks/scrubs-growth/nnaap-written-phase1-delivery-20261215/542cbc02-d728-4717-867d-76518cc69b34/final-selected-live/diagram-dark-full.png",
+      "sha256": "c8acc51b61dab254f320082b6b357361dda0778afcd887f4841e85accb631830"
+    }
+  ],
+  "cleanup": {
+    "contextClosed": true,
+    "browserClosed": true,
+    "localServerNotOpened": true
+  },
+  "status": "PASS",
+  "mathErrors": 0,
+  "originalSvgCount": 1,
+  "darkProbe": {
+    "theme": "dark",
+    "background": "rgb(24, 35, 47)",
+    "labels": [
+      {
+        "text": "Head end",
+        "fill": "rgb(241, 245, 249)"
+      },
+      {
+        "text": "Foot end",
+        "fill": "rgb(241, 245, 249)"
+      },
+      {
+        "text": "Bed",
+        "fill": "rgb(241, 245, 249)"
+      },
+      {
+        "text": "Brakes set",
+        "fill": "rgb(241, 245, 249)"
+      },
+      {
+        "text": "Sit point",
+        "fill": "rgb(241, 245, 249)"
+      },
+      {
+        "text": "Faces",
+        "fill": "rgb(241, 245, 249)"
+      },
+      {
+        "text": "Table",
+        "fill": "rgb(241, 245, 249)"
+      },
+      {
+        "text": "Hamper",
+        "fill": "rgb(241, 245, 249)"
+      },
+      {
+        "text": "Head-end",
+        "fill": "rgb(241, 245, 249)"
+      },
+      {
+        "text": "spot",
+        "fill": "rgb(241, 245, 249)"
+      },
+      {
+        "text": "Wheelchair",
+        "fill": "rgb(241, 245, 249)"
+      },
+      {
+        "text": "Aisle-side brake",
+        "fill": "rgb(241, 245, 249)"
+      },
+      {
+        "text": "Released",
+        "fill": "rgb(241, 245, 249)"
+      },
+      {
+        "text": "Bed-side brake: set",
+        "fill": "rgb(241, 245, 249)"
+      }
+    ]
+  },
+  "pdfs": [
+    {
+      "route": "/exams/nnaap-written/cheat-sheet/nnaap-written-cheat-sheet-full.pdf",
+      "status": 200,
+      "bytes": 1016132,
+      "sha256": "8065f1f062bb3930f427225664a81ab242a59b76647d759ae9282607c61c1391",
+      "mime": "application/pdf"
+    },
+    {
+      "route": "/exams/nnaap-written/cheat-sheet/nnaap-written-cheat-sheet.pdf",
+      "status": 200,
+      "bytes": 1421496,
+      "sha256": "12a48440f458e0bc4671a824394ad52c1d6faca29f8797717ca2db882c13ff4b",
+      "mime": "application/pdf"
+    }
+  ]
+}

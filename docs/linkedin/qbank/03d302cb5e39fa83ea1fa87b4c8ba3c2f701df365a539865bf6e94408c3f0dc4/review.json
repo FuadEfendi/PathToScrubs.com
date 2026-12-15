@@ -1,0 +1,31 @@
+{
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "reviewedAtUtc": "2026-12-15T19:15:23.451349+00:00",
+  "planSha256": "eb65a4e0c866cd934889681cfac28cca4c8f19f8c8a82b399f39349c807fd4a0",
+  "evidencePath": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/03d302cb5e39fa83ea1fa87b4c8ba3c2f701df365a539865bf6e94408c3f0dc4/editorial.json",
+  "evidenceSha256": "f6456ffcd8e83ee45589839e7643a1a8d9db7a41ef572c707c1c3885fdc0809d",
+  "announcementChecks": {
+    "kind": "launch",
+    "counts": {
+      "corrections": 0,
+      "removals": 0,
+      "restorations": 0,
+      "previous": 0,
+      "additions": 300,
+      "replacements": 0
+    },
+    "receiptCountsChecked": [
+      "additions",
+      "replacements"
+    ],
+    "total": 300,
+    "unit": "questions",
+    "sampleIdentity": {
+      "url": "https://pathtoscrubs.com/exams/nnaap-written/free-practice-exam/#question-credentia_nnaap-written_t2_s6_lo2_APPLY-MCQ-P",
+      "itemAnchor": "question-credentia_nnaap-written_t2_s6_lo2_APPLY-MCQ-P",
+      "sourceId": "credentia_nnaap-written_t2_s6_lo2_APPLY-MCQ-P",
+      "sourceHash": "f6d1402b8773eed286f3095ea22c06367302bf8aaa2895bc837d87ed766eb2db",
+      "renderedSha256": "243094f40e6f9a16cc0d1ffa49507442c7300e918268055c19324e38e1afdd47"
+    }
+  }
+}

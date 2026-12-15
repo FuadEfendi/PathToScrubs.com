@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "examId": "nnaap-written",
+  "count": 300,
+  "indexId": "nnaap-written",
+  "evidence": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/credentia/nnaap-written/qa/growth-phase1-delivery-20261215/backend-preflight/post-question-publication-v2/question-indices.json",
+    "sha256": "a2a0303c9fdd8af2640c8592a4219ac1f5d46f6d00aa6f585c4f2ec8fc3d333e"
+  },
+  "topicCounts": [
+    66,
+    105,
+    21,
+    24,
+    6,
+    21,
+    24,
+    15,
+    18
+  ]
+}

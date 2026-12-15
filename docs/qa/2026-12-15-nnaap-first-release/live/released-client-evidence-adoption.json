@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-15T19:13:43.669671+00:00",
+  "observedRuntime": "2.7.9 (59)",
+  "observation": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nnaap-first-release/live/app-browser-observations.json",
+    "sha256": "a2ef160252e66a33175639a9470345e7e0cf84386ebb8ffc9ba18d9d0c8c3755"
+  },
+  "initialVersion": "46d82445-431d-478f-9a74-e66421477a1d",
+  "currentVersion": "f869e28b-ee61-4770-b324-4349dd5ebb40",
+  "change": "One missing space in Updates plus durable QA files only. Identical app bytes and accepted question source preserved; compatible same-day normal-Chrome evidence reused.",
+  "identicalAppFiles": [
+    {
+      "name": "index.html",
+      "sha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575"
+    },
+    {
+      "name": "flutter_bootstrap.js",
+      "sha256": "ca4eac92c79cb0ae6cc9fefa4b03db7621542cfca76c7768e4681a2cc4181a27"
+    },
+    {
+      "name": "main.dart.js",
+      "sha256": "c7a5d7b1e6e789fc6bfc603b71425e02089cf1e6437566c15da57adb45eb6140"
+    },
+    {
+      "name": "version.json",
+      "sha256": "65a582469471f4269f7cdeeb04d2fc7abd4de3057fa74ce555028ce7dc812b97"
+    }
+  ],
+  "freshHttp": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nnaap-first-release/live/http-final.json",
+    "sha256": "a876daff6b9286c5c790e7ef969747bca5f411acc9fd6bbf067801306ad51f72"
+  },
+  "appBuild": false
+}

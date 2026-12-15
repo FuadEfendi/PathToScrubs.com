@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "examId": "nnaap-written",
+  "sampleCount": 10,
+  "sourceId": "credentia_nnaap-written_t2_s6_lo2_APPLY-MCQ-P",
+  "answer": "B",
+  "datedUpdatesAnchor": "release-2026-12-15",
+  "normalBrowserExplanationOpened": true,
+  "fullPdfPages": 35,
+  "compactPdfPages": 6,
+  "evidence": [
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/public-samples/nnaap-written-initial-20261215.json",
+      "sha256": "692fc8bb8a0cfea1fd336046f042e25a854d86d6e4f34c1f36438bb148a8a3c5"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nnaap-first-release/live/selected-browser-final.json",
+      "sha256": "1495068f1e77853f48bf6c6cd0657e4441af2b102a0bfaca4a0e90d8c86123de"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nnaap-first-release/live/exact-live-routes.json",
+      "sha256": "02dc1edb208fb367f3b2bd9c54dfcfd9ea59cca59093fded1ae5447fa326ada2"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nnaap-first-release/live/normal-browser-site-observations.json",
+      "sha256": "53fe260c3f3276ce5cecdc7b7e6e04044c4c04fca21c129c22361787238b6b0f"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-15-nnaap-first-release/live/sample-normal-browser.txt",
+      "sha256": "c9d76e6a155154f31a87e427748e4e5f68fab30f27cf26bb6e70a530f8a07c71"
+    }
+  ]
+}
