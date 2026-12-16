@@ -1,0 +1,33 @@
+{
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "reviewedAtUtc": "2026-12-16T19:40:16.513394+00:00",
+  "planSha256": "26f16ff187659e5ffff11c04a78edf5b3a7123a9a95c88ac5b2c4597edc90841",
+  "evidencePath": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/07a418c0be5fdbc5f5100a2a627275f227ac4991cea20266bdbdb22b6c4f6026/editorial.json",
+  "evidenceSha256": "da434d4135fd8d3e15c20715251449bfca638f0ce9f72b49c3383dff55d5ffee",
+  "announcementChecks": {
+    "kind": "launch",
+    "counts": {
+      "corrections": 0,
+      "removals": 0,
+      "restorations": 0,
+      "previous": 0,
+      "additions": 300,
+      "replacements": 0
+    },
+    "receiptCountsChecked": [
+      "additions",
+      "previous",
+      "replacements",
+      "total"
+    ],
+    "total": 300,
+    "unit": "questions",
+    "sampleIdentity": {
+      "url": "https://pathtoscrubs.com/exams/rex-pn/free-practice-exam/#question-ncsbn_rex-pn_t6_s5_lo5_DECIDE-MCQ-P",
+      "itemAnchor": "question-ncsbn_rex-pn_t6_s5_lo5_DECIDE-MCQ-P",
+      "sourceId": "ncsbn_rex-pn_t6_s5_lo5_DECIDE-MCQ-P",
+      "sourceHash": "84279f88ac46b5298bb8b915762c28b4c0539179a43155aa671ea69e7f7f966e",
+      "renderedSha256": "b844e4d8ec25c479240a9a4d9215b55b54a612093f7d94403080a17621046b2c"
+    }
+  }
+}

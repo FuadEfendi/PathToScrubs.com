@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "checkedAtUtc": "2026-12-16T19:40:05.125254+00:00",
+  "pages": {
+    "hub": {
+      "url": "https://pathtoscrubs.com/exams/rex-pn/",
+      "sha256": "dbf8940291bc168dd17516c8d8f871a01069057aa579a9dfeaf69e0bf2c612f7"
+    },
+    "update": {
+      "url": "https://pathtoscrubs.com/exams/rex-pn/updates/#release-2026-12-16",
+      "sha256": "b9e94c2bac996ac5beb76d721be4cf7ec93545cf72c831eba3138559e11b205e"
+    },
+    "sample": {
+      "url": "https://pathtoscrubs.com/exams/rex-pn/free-practice-exam/#question-ncsbn_rex-pn_t6_s5_lo5_DECIDE-MCQ-P",
+      "sha256": "b94c43e4edff0da5922b0a9f29cf38d4f95cd5c89997802403a9ae4750530c61",
+      "sampleIdentity": {
+        "url": "https://pathtoscrubs.com/exams/rex-pn/free-practice-exam/#question-ncsbn_rex-pn_t6_s5_lo5_DECIDE-MCQ-P",
+        "itemAnchor": "question-ncsbn_rex-pn_t6_s5_lo5_DECIDE-MCQ-P",
+        "sourceId": "ncsbn_rex-pn_t6_s5_lo5_DECIDE-MCQ-P",
+        "sourceHash": "84279f88ac46b5298bb8b915762c28b4c0539179a43155aa671ea69e7f7f966e",
+        "renderedSha256": "b844e4d8ec25c479240a9a4d9215b55b54a612093f7d94403080a17621046b2c"
+      }
+    },
+    "app": {
+      "url": "https://pathtoscrubs.com/app/#/topic-selection/rex-pn",
+      "sha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "qualification": "HTTP entry only; route execution requires bound released-browser QA"
+    }
+  },
+  "image": {
+    "url": "https://pathtoscrubs.com/images/social/rex-pn-c318c3b7e2938097.png",
+    "sha256": "70083ccb1d53baf56e005426f1d2f681306b66f0d7c37d9057b98341e7d6d865",
+    "mime": "image/png",
+    "width": 1200,
+    "height": 630
+  }
+}

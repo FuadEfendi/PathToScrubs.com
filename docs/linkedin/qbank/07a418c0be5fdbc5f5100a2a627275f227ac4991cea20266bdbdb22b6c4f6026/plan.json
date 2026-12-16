@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 2,
+  "application": "Scrubs",
+  "examId": "rex-pn",
+  "author": "urn:li:organization:321641",
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "releaseKey": "qbank:scrubs:rex-pn:release-2026-12-16",
+  "releaseDate": "2026-12-16",
+  "releaseKind": "first_launch",
+  "hubUrl": "https://pathtoscrubs.com/exams/rex-pn/",
+  "updateUrl": "https://pathtoscrubs.com/exams/rex-pn/updates/#release-2026-12-16",
+  "sampleUrl": "https://pathtoscrubs.com/exams/rex-pn/free-practice-exam/#question-ncsbn_rex-pn_t6_s5_lo5_DECIDE-MCQ-P",
+  "announcement": {
+    "subject": "REx-PN",
+    "benefit": "Practise clinical priorities, medication calculations and the reasoning behind each option",
+    "counts": {
+      "previous": 0,
+      "additions": 300,
+      "replacements": 0
+    },
+    "tagReasons": {
+      "NCSBN": "NCSBN develops the REx-PN examination",
+      "Nursing": "Practical nursing registration preparation"
+    }
+  },
+  "appUrl": "https://pathtoscrubs.com/app/#/topic-selection/rex-pn",
+  "appEntryVerification": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/ncsbn/rex-pn/qa/growth-phase1-delivery-20261216-1738z/release/app-entry-verification.json",
+    "sha256": "e3071134ed7c8d5d0d520b2f0c2250489a171a9c8ff68eb8fdbca1050869c109"
+  },
+  "publishedItemCount": 300,
+  "itemUnit": "questions",
+  "postPath": "docs/linkedin/qbank/07a418c0be5fdbc5f5100a2a627275f227ac4991cea20266bdbdb22b6c4f6026/post.txt",
+  "postSha256": "c20da94bfd29f8dc3f5fafd96f3dfca56714377215ca478be6346b302f25e7cc",
+  "hashtags": [
+    "NCSBN",
+    "RExPN",
+    "Nursing"
+  ],
+  "card": {
+    "title": "REx-PN Practice Questions \u2014 Ontario and British Columbia",
+    "description": "Practise with 300 REx-PN questions for Ontario and British Columbia. Review all eight 2027 topics, try ten worked samples and download full and compact reviews.",
+    "imageUrl": "https://pathtoscrubs.com/images/social/rex-pn-c318c3b7e2938097.png",
+    "imagePath": "static/images/social/rex-pn-c318c3b7e2938097.png",
+    "imageSha256": "70083ccb1d53baf56e005426f1d2f681306b66f0d7c37d9057b98341e7d6d865"
+  },
+  "releaseEvidence": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/ncsbn/rex-pn/qa/growth-phase1-delivery-20261216-1738z/release/delivery-acceptance.json",
+    "sha256": "ee004bb4488ca02280e5ad4b29c55f6211c9cffd7a669fa5c65403b65f19a079"
+  },
+  "releaseVerification": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/ncsbn/rex-pn/qa/growth-phase1-delivery-20261216-1738z/release/live-release-verified.json",
+    "sha256": "446d09cd2274b04bc2648f3bfe5a31e77cc94f775677352e04497b7d7fb1419b"
+  },
+  "sampleIdentity": {
+    "url": "https://pathtoscrubs.com/exams/rex-pn/free-practice-exam/#question-ncsbn_rex-pn_t6_s5_lo5_DECIDE-MCQ-P",
+    "itemAnchor": "question-ncsbn_rex-pn_t6_s5_lo5_DECIDE-MCQ-P",
+    "sourceId": "ncsbn_rex-pn_t6_s5_lo5_DECIDE-MCQ-P",
+    "sourceHash": "84279f88ac46b5298bb8b915762c28b4c0539179a43155aa671ea69e7f7f966e",
+    "renderedSha256": "b844e4d8ec25c479240a9a4d9215b55b54a612093f7d94403080a17621046b2c"
+  }
+}

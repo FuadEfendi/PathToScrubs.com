@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "postSha256": "c20da94bfd29f8dc3f5fafd96f3dfca56714377215ca478be6346b302f25e7cc",
+  "imageSha256": "70083ccb1d53baf56e005426f1d2f681306b66f0d7c37d9057b98341e7d6d865",
+  "captionReviewed": true,
+  "imageReviewed": true,
+  "sourceLinksReviewed": true,
+  "releaseClassification": "First QBank launch: zero prior questions, 300 additions, zero replacements. Earlier printable-resource release is distinct.",
+  "opening": "Names REx-PN, announces 300 original single-answer questions and clinical/medication reasoning benefit before the first direct app URL.",
+  "sample": "Exact live Q8 infusion anchor expanded in normal Chrome; D/full rationales match accepted source; all necessary setup context is on linked page.",
+  "artwork": "Exact 1200x630 REx-PN image and 600x315 preview visually reviewed; existing unchanged image.",
+  "hashtags": [
+    "NCSBN",
+    "RExPN",
+    "Nursing"
+  ],
+  "destinations": "Live direct topic selection, exact sample and dated Updates anchors; full41page and compact6page PDFs opened in normal Chrome.",
+  "limits": "No CAT, official partial-credit or pass/eligibility claim. No price/free app allowance claim."
+}
