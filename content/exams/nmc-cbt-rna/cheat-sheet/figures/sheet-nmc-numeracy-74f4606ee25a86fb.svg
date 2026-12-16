@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="num-title num-desc" font-family="Arial, 'Liberation Sans', sans-serif">
+  <title id="num-title">NMC Adult Nursing CBT: exam timing and Part A numeracy</title>
+  <desc id="num-desc">Live CBT timings and Part A question counts, followed by a calculation flow, a dose scale with ten intervals, metric conversions, and a formula-to-example table for medicines, infusions and fluid balance.</desc>
+  <style>
+    text{fill:#172e38}.k{font-size:12.2px;font-weight:bold;letter-spacing:1.1px;fill:#075e62}
+    .title{font-size:40px;font-weight:bold}.deck{font-size:15px;fill:#36505b}
+    .h{font-size:20px;font-weight:bold}.b{font-size:14px;font-weight:bold}
+    .t{font-size:13.6px}.small{font-size:12.2px;fill:#36505b}
+    .cell{font-size:13.4px}.result{fill:#075e62;font-weight:bold}
+    .rule{stroke:#a9bcbe;stroke-width:1}.pale{fill:#eef6f5}.stripe{fill:#f3f7f7}
+  </style>
+  <rect width="794" height="1123" fill="#fff"/>
+  <path d="M38 35h34" stroke="#075e62" stroke-width="4"/>
+  <text x="82" y="40" class="k">NMC CBT / ADULT NURSING (RNA)</text>
+  <text x="756" y="40" text-anchor="end" class="k">PART A • NUMERACY</text>
+  <text x="38" y="88" class="title">Numeracy by answer unit</text>
+  <text x="39" y="115" class="deck">Write down the unit you need before deciding what to calculate.</text>
+
+  <rect x="38" y="131" width="351" height="99" rx="7" class="pale"/>
+  <rect x="405" y="131" width="351" height="99" rx="7" fill="#f4f6f7" stroke="#cedadd"/>
+  <text x="51" y="151" class="k">LIVE TEST A / NUMERACY</text>
+  <text x="418" y="151" class="k">LIVE TEST B / CLINICAL</text>
+  <text x="51" y="179" font-size="23" font-weight="bold">15 questions / 30 min</text>
+  <text x="418" y="179" font-size="23" font-weight="bold">100 questions / 150 min</text>
+  <text x="51" y="201" class="t">2 min per item • Type the number only.</text>
+  <text x="51" y="218" class="t">Rehearse in Pearson’s official practice interface.</text>
+  <text x="418" y="201" class="t">90 sec per item • Select one of four options.</text>
+  <text x="418" y="218" class="t">Official practice paper: 50 questions / 75 min.</text>
+  <text x="38" y="250" class="t">Parts A and B are assessed separately. The OSCE is a separate practical exam.</text>
+
+  <rect x="38" y="261" width="718" height="50" rx="4" fill="#f5f8f8" stroke="#c2d0d1"/>
+  <path d="M158 261v50m119-50v50m120-50v50m120-50v50m119-50v50" class="rule"/>
+  <g text-anchor="middle">
+    <text x="98" y="279" class="k">MEASURE</text><text x="98" y="301" class="h">2</text>
+    <text x="218" y="279" class="k">METRIC</text><text x="218" y="301" class="h">2</text>
+    <text x="337" y="279" class="k">ORAL</text><text x="337" y="301" class="h">4</text>
+    <text x="457" y="279" class="k">INJECTIONS</text><text x="457" y="301" class="h">3</text>
+    <text x="577" y="279" class="k">IV INFUSION</text><text x="577" y="301" class="h">3</text>
+    <text x="696" y="279" class="k">FLUID BALANCE</text><text x="696" y="301" class="h">1</text>
+  </g>
+  <rect x="38" y="322" width="718" height="54" rx="4" class="pale"/>
+  <text x="50" y="343" class="b">01 Name unit  →  02 Read order  →  03 Match units  →  04 Estimate  →  05 Round last</text>
+  <text x="50" y="364" class="t">Per dose, per day or per hour? Align drug and time units. Enter the number in the requested unit.</text>
+
+  <text x="38" y="405" class="h">Count the spaces</text>
+  <text x="405" y="405" class="h">Convert before dividing</text>
+  <path d="M393 393v168" class="rule"/>
+  <path d="M63 449H353 M63 449v17 M92 449v10 M121 449v10 M150 449v10 M179 449v10 M208 449v17 M237 449v10 M266 449v10 M295 449v10 M324 449v10 M353 449v17" fill="none" stroke="#172e38" stroke-width="1.6"/>
+  <path d="M63 440H237 M63 436v8" stroke="#075e62" stroke-width="2" fill="none"/>
+  <path d="M230 433h14l-7 15z" fill="#075e62"/>
+  <text x="237" y="427" class="small" text-anchor="middle">6 intervals from zero</text>
+  <g text-anchor="middle" class="t">
+    <text x="63" y="483">0</text><text x="208" y="483">0.5</text><text x="353" y="483">1 mL</text>
+  </g>
+  <text x="38" y="508" class="b">1 mL ÷ 10 spaces × 6 = 0.6 mL</text>
+  <text x="38" y="526" class="t">Read the specified edge; check scale direction.</text>
+  <text x="38" y="543" class="t">Choose a precise, route-suitable device (enteral ≠ IV).</text>
+  <text x="38" y="560" class="t">If it can’t measure the dose, seek advice; don’t round it.</text>
+  <text x="405" y="431" class="b">kg  →  g  →  mg  →  micrograms</text>
+  <text x="405" y="450" class="t">×1,000 each step right; ÷1,000 each step left.</text>
+  <text x="405" y="468" class="t">0.25 mg = 250 micrograms; 0.45 L = 450 mL.</text>
+  <text x="405" y="486" class="t">L → mL ×1,000; hours → minutes ×60. Reverse: divide.</text>
+  <text x="405" y="504" class="t">2 h 15 min = 135 min = 2.25 h, not 2.15 h.</text>
+  <text x="405" y="526" class="t">Use a leading zero (0.6); avoid trailing zeros.</text>
+  <text x="405" y="543" class="t">Write micrograms and units in full. Don’t convert</text>
+  <text x="405" y="560" class="t">units or mmol to mg without product-specific data.</text>
+
+  <text x="38" y="585" class="h">Choose the formula by what the question asks for</text>
+  <rect x="38" y="595" width="718" height="23" fill="#075e62"/>
+  <g font-size="12.5" font-weight="bold">
+    <text x="48" y="611" fill="#fff" style="fill:#fff">REQUEST</text>
+    <text x="211" y="611" fill="#fff" style="fill:#fff">CALCULATION</text>
+    <text x="478" y="611" fill="#fff" style="fill:#fff">WORKED CHECK</text>
+  </g>
+  <path d="M38 618h718v33H38z M38 684h718v33H38z M38 750h718v33H38z M38 816h718v33H38z M38 882h718v33H38z M38 948h718v33H38z" class="stripe"/>
+  <path d="M201 618v363m267-363v363M38 981h718" class="rule"/>
+  <g class="cell">
+    <text x="48" y="632" class="b">Quantity to give</text>
+    <text x="48" y="647">mL or tablets</text>
+    <text x="211" y="632">Order ÷ stock amount × stock quantity</text>
+    <text x="211" y="647">Match the drug-amount units first.</text>
+    <text x="478" y="632">90 mg ÷ 60 mg × 5 mL = <tspan class="result">7.5 mL</tspan></text>
+    <text x="478" y="647">375 mg ÷ 250 mg/tab = <tspan class="result">1.5 tablets*</tspan></text>
+
+    <text x="48" y="670" class="b">Weight: per dose</text>
+    <text x="211" y="665">mg/kg/dose × weight in kg</text>
+    <text x="211" y="680">Apply a stated cap before finding volume.</text>
+    <text x="478" y="665">8 mg/kg × 70 kg = 560 mg.</text>
+    <text x="478" y="680">If capped at 500 mg, use <tspan class="result">500 mg</tspan>.</text>
+
+    <text x="48" y="703" class="b">Weight: per day</text>
+    <text x="211" y="698">mg/kg/day × kg ÷ doses per day</text>
+    <text x="211" y="713">Divide only if asked for each equal dose.</text>
+    <text x="478" y="698">30 mg/kg/day × 60 kg = 1,800 mg/day.</text>
+    <text x="478" y="713">÷ 3 = <tspan class="result">600 mg per dose</tspan>.</text>
+
+    <text x="48" y="736" class="b">Final concentration</text>
+    <text x="211" y="731">Total drug amount ÷ final volume</text>
+    <text x="211" y="746">Volume added may not be final volume.</text>
+    <text x="478" y="731">If final strength is 125 mg/mL:</text>
+    <text x="478" y="746">300 mg ÷ 125 mg/mL = <tspan class="result">2.4 mL</tspan>.</text>
+
+    <text x="48" y="769" class="b">Fluid pump • mL/h</text>
+    <text x="211" y="769">Volume in mL ÷ hours</text>
+    <text x="478" y="769">750 mL ÷ 6 h = <tspan class="result">125 mL/h</tspan>.</text>
+
+    <text x="48" y="802" class="b">Drug pump • mL/h</text>
+    <text x="211" y="797">Drug amount/h ÷ drug amount/mL</text>
+    <text x="211" y="812">Apply weight first; per min → per h ×60.</text>
+    <text x="478" y="797">0.2 micrograms/kg/min × 75 × 60</text>
+    <text x="478" y="812">÷ 60 micrograms/mL = <tspan class="result">15 mL/h</tspan>.</text>
+
+    <text x="48" y="835" class="b">Duration / finish time</text>
+    <text x="211" y="830">mL ÷ mL/h gives hours.</text>
+    <text x="211" y="845">Fractional hour ×60 gives minutes.</text>
+    <text x="478" y="830">250 mL at 100 mL/h takes 2 h 30 min.</text>
+    <text x="478" y="845">Start 22:45 → <tspan class="result">01:15 next day</tspan>.</text>
+
+    <text x="48" y="868" class="b">Gravity • drops/min</text>
+    <text x="211" y="868">mL × stated drops/mL ÷ minutes</text>
+    <text x="478" y="863">500 × 20 ÷ 240 = 41.67.</text>
+    <text x="478" y="878">Nearest whole drop: <tspan class="result">42 drops/min</tspan>.</text>
+
+    <text x="48" y="901" class="b">Net balance • mL</text>
+    <text x="211" y="901">Measured intake − measured output</text>
+    <text x="478" y="901">1,350 − 1,620 = <tspan class="result">−270 mL</tspan>. Keep the sign.</text>
+
+    <text x="48" y="934" class="b">Urine • mL/kg/h</text>
+    <text x="211" y="934">Urine in mL ÷ (kg × hours)</text>
+    <text x="478" y="934">120 ÷ (75 × 4) = <tspan class="result">0.4 mL/kg/h</tspan>.</text>
+
+    <text x="48" y="967" class="b">BMI / UK alcohol units</text>
+    <text x="211" y="962">BMI: kg ÷ height in metres²</text>
+    <text x="211" y="977">Units: mL × ABV (%) ÷ 1,000</text>
+    <text x="478" y="962">64 ÷ (1.6 × 1.6) = <tspan class="result">25 kg/m²</tspan>.</text>
+    <text x="478" y="977">500 mL at 5% ABV = <tspan class="result">2.5 units</tspan>.</text>
+  </g>
+
+  <text x="38" y="1004" class="k">LABEL AND FORMULATION</text>
+  <text x="405" y="1004" class="k">CHART AND REVERSE-CHECK</text>
+  <text x="38" y="1023" class="t">1% w/v = 10 mg/mL; 0.5% w/v = 5 mg/mL.</text>
+  <text x="38" y="1039" class="t">1:1,000 (w/v) = 1 mg/mL. Check what the label means.</text>
+  <text x="38" y="1055" class="t">*Split only if permitted; never assume modified-release</text>
+  <text x="38" y="1071" class="t">or enteric-coated tablets can be split or crushed.</text>
+  <text x="405" y="1023" class="t">Count actual intake (incl. flushes) and losses once.</text>
+  <text x="405" y="1039" class="t">With bladder irrigation, urine = drainage − instilled</text>
+  <text x="405" y="1055" class="t">volume for the same period. Check mL × strength</text>
+  <text x="405" y="1071" class="t">against the dose, and mL/h × hours against volume.</text>
+  <path d="M38 1082h718" class="rule"/>
+  <text x="38" y="1098" class="small">Study arithmetic, not dose authorisation • NMC test specification and CBT booklet v3 (Apr 2025)</text>
+  <text x="756" y="1098" text-anchor="end" class="k">01</text>
+</svg>

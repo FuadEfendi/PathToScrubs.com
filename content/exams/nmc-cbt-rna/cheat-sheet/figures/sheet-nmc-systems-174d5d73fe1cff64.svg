@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="team-title team-desc" font-family="Arial, 'Liberation Sans', sans-serif">
+  <title id="team-title">NMC Adult Nursing CBT: safe teams, care transitions and quality improvement</title>
+  <desc id="team-desc">Three columns show how to allocate and delegate safely, transfer named responsibility at admission, transfer and discharge, and prevent infection and learn from events. An SBAR prompt and an audit-versus-improvement comparison support quick decisions.</desc>
+  <style>
+    text{fill:#19313b}.k{font-size:12px;font-weight:bold;letter-spacing:1px;fill:#1c5e62}
+    .title{font-size:39px;font-weight:bold}.deck{font-size:14.8px;fill:#3a505a}
+    .h{font-size:18.6px;font-weight:bold}.b{font-size:14px;font-weight:bold}
+    .t{font-size:13.5px}.small{font-size:12.2px;fill:#3a505a}
+    .line{stroke:#bbcece;stroke-width:1}.accent{fill:#1c5e62;font-weight:bold}
+  </style>
+  <rect width="1123" height="794" fill="#fff"/>
+  <path d="M36 35h30" stroke="#1c5e62" stroke-width="4"/>
+  <text x="76" y="40" class="k">NMC CBT / ADULT NURSING (RNA)</text>
+  <text x="1087" y="40" text-anchor="end" class="k">PART B • TEAM AND SERVICE DECISIONS</text>
+  <text x="36" y="84" class="title">Safe teams, transitions &amp; improvement</text>
+  <text x="37" y="108" class="deck">A task accepted, referral sent or report filed is not proof that the patient is safe.</text>
+
+  <rect x="36" y="123" width="1051" height="36" rx="5" fill="#edf5f4"/>
+  <path d="M259 141h24m-6-4 6 4-6 4 M546 141h24m-6-4 6 4-6 4 M805 141h24m-6-4 6 4-6 4" stroke="#1c5e62" stroke-width="1.5" fill="none"/>
+  <text x="51" y="146" class="b">Protect against immediate harm</text>
+  <text x="307" y="146" class="b">Name the owner, task and time</text>
+  <text x="595" y="146" class="b">Verify the outcome</text>
+  <text x="853" y="146" class="b">Escalate unresolved risk</text>
+
+  <path d="M372 174v570 M730 174v570" class="line"/>
+  <text x="36" y="182" class="k">PLATFORM 5 / TEAMWORK</text>
+  <text x="385" y="182" class="k">PLATFORM 7 / COORDINATING CARE</text>
+  <text x="743" y="182" class="k">PLATFORM 6 / SAFETY AND QUALITY</text>
+
+  <text x="36" y="207" class="h">Allocate by acuity, not headcount</text>
+  <g class="t">
+    <text x="36" y="227">Weigh acuity, dependency, time-critical care and</text>
+    <text x="36" y="244">staff competence/skill mix. Reallocate if a patient</text>
+    <text x="36" y="261">deteriorates; arrange named cover for routine care.</text>
+
+    <text x="36" y="286" class="b">Delegate, then verify</text>
+    <text x="36" y="306">Right task, circumstances and competent person.</text>
+    <text x="36" y="323">Set reporting limits, timescale and route for help.</text>
+    <text x="36" y="340">Supervise, confirm results and act on abnormalities.</text>
+    <text x="36" y="357">The RN owns the delegation decision and clinical</text>
+    <text x="36" y="374">judgement. The delegate owns their own actions.</text>
+
+    <text x="36" y="399" class="b">Unsafe staffing or skill gap</text>
+    <text x="36" y="419">Protect time-critical care, escalate up the chain and</text>
+    <text x="36" y="436">record remaining risks and mitigation. An incident</text>
+    <text x="36" y="453">form alone does not resolve an unsafe allocation.</text>
+  </g>
+
+  <text x="36" y="479" class="h">SBAR: make a specific request</text>
+  <rect x="36" y="488" width="324" height="142" rx="4" fill="#edf5f4"/>
+  <path d="M36 523h324m-324 35h324m-324 35h324" class="line"/>
+  <g class="b accent">
+    <text x="47" y="510">S</text><text x="47" y="545">B</text><text x="47" y="580">A</text><text x="47" y="615">R</text>
+  </g>
+  <g class="t">
+    <text x="68" y="502">Situation: Identify self, place and patient.</text>
+    <text x="68" y="518">State the urgent problem and need.</text>
+    <text x="68" y="537">Background: Reason here, timing, baseline,</text>
+    <text x="68" y="553">relevant medicines and escalation plan.</text>
+    <text x="68" y="572">Assessment: ABCDE, actual observations,</text>
+    <text x="68" y="588">trends, actions and response.</text>
+    <text x="68" y="607">Recommendation: Action and timescale;</text>
+    <text x="68" y="623">confirm who acts and what to do meanwhile.</text>
+    <text x="36" y="651"><tspan class="accent">Close the loop:</tspan> Name the person, check key details</text>
+    <text x="36" y="668">are repeated back, and confirm completion.</text>
+    <text x="36" y="685">Still worried? Re-escalate; call urgently if needed.</text>
+
+    <text x="36" y="711" class="b">Develop people and practice</text>
+    <text x="36" y="730">Give observed feedback, agree a next step, supervise</text>
+    <text x="36" y="747">and evaluate it. Attendance alone isn’t competence.</text>
+  </g>
+
+  <text x="385" y="207" class="h">Transfer responsibility explicitly</text>
+  <path d="M392 225v208" stroke="#95b4b5" stroke-width="1.5"/>
+  <g fill="#fff" stroke="#1c5e62" stroke-width="1.9">
+    <circle cx="392" cy="227" r="4"/><circle cx="392" cy="284" r="4"/>
+    <circle cx="392" cy="357" r="4"/><circle cx="392" cy="430" r="4"/>
+  </g>
+  <g class="t">
+    <text x="404" y="231" class="b">Admission</text>
+    <text x="404" y="249">Baseline, allergies, risks, last doses and preferences.</text>
+    <text x="404" y="265">Reconcile medicines. Start discharge planning.</text>
+
+    <text x="404" y="288" class="b">Transfer</text>
+    <text x="404" y="306">Confirm fitness and transport support. Handover</text>
+    <text x="404" y="322">trends, O₂/devices, infusions, new risks, precautions</text>
+    <text x="404" y="338">and pending actions. Get explicit acceptance.</text>
+
+    <text x="404" y="361" class="b">Discharge</text>
+    <text x="404" y="379">Medicines, changes and reasons; wound/device plan,</text>
+    <text x="404" y="395">equipment, follow-up, red flags and contact details.</text>
+    <text x="404" y="411">Check function, carer agreement and teach-back.</text>
+
+    <text x="404" y="434" class="b">Pending results or early departure</text>
+    <text x="404" y="452">Name who will check, when and how they will act.</text>
+    <text x="404" y="468">Leaving? Explore, explain risk, assess capacity</text>
+    <text x="404" y="484">if indicated and safety-net. Risk alone doesn’t allow</text>
+    <text x="404" y="500">detention; seek senior/legal advice where needed.</text>
+  </g>
+  <text x="385" y="526" class="h">Match the need to the team</text>
+  <rect x="385" y="535" width="332" height="146" rx="4" fill="#edf5f4"/>
+  <g class="t">
+    <text x="396" y="554">Mobility / rehab<tspan x="567" class="accent">Physiotherapy</tspan></text>
+    <text x="396" y="571">Daily activities / equipment<tspan x="567" class="accent">Occupational therapy</tspan></text>
+    <text x="396" y="588">Swallow / communication<tspan x="567" class="accent">Speech &amp; language</tspan></text>
+    <text x="396" y="605">Nutrition / enteral support<tspan x="567" class="accent">Dietetics</tspan></text>
+    <text x="396" y="622">Medicine reconciliation<tspan x="567" class="accent">Pharmacy / prescriber</tspan></text>
+    <text x="396" y="639">Complex wound<tspan x="567" class="accent">Tissue viability</tspan></text>
+    <text x="396" y="656">Care package / housing<tspan x="567" class="accent">Social work</tspan></text>
+    <text x="396" y="673">Home monitoring / symptoms<tspan x="580" class="accent">Community team</tspan></text>
+    <text x="385" y="703">Agree an interim safety plan while waiting for referral.</text>
+    <text x="385" y="721">Social-care pathways vary by nation. Coordinate visits</text>
+    <text x="385" y="738">and medicines to reduce avoidable treatment burden.</text>
+  </g>
+
+  <text x="743" y="207" class="h">Precautions by task and route</text>
+  <g class="t">
+    <text x="743" y="227"><tspan class="accent">Standard for everyone:</tspan> Hand hygiene, risk-based PPE,</text>
+    <text x="743" y="244">safe sharps, respiratory hygiene, cleaning, waste/linen.</text>
+    <text x="743" y="261">Add contact, droplet or airborne precautions by risk;</text>
+    <text x="743" y="278">communicate isolation needs on transfer.</text>
+
+    <text x="743" y="299"><tspan class="accent">Five moments:</tspan> Before touching patient; before clean/</text>
+    <text x="743" y="316">aseptic task; after body fluid risk; after patient; after</text>
+    <text x="743" y="333">surroundings. Gloves don’t replace hygiene. Soap/water</text>
+    <text x="743" y="350">if visibly soiled or for pathogens per IPC policy.</text>
+
+    <text x="743" y="371"><tspan class="accent">Asepsis:</tspan> Protect key parts (e.g. sterile connections)</text>
+    <text x="743" y="388">and key sites. If touched, stop and restore asepsis.</text>
+    <text x="743" y="405">Review device indication and remove when not needed.</text>
+
+    <text x="743" y="426"><tspan class="accent">Sharps injury:</tspan> Wash under running water with soap;</text>
+    <text x="743" y="443">gently encourage bleeding, no scrubbing or sucking.</text>
+    <text x="743" y="460">Irrigate mucosa if exposed. Report and seek help now.</text>
+  </g>
+
+  <text x="743" y="487" class="h">From incident to improvement</text>
+  <g class="t">
+    <text x="743" y="507"><tspan class="accent">Protect first:</tspan> Reduce harm, get help, record clinical</text>
+    <text x="743" y="524">care, report and be open. Near miss? Make safe and</text>
+    <text x="743" y="541">report it, even without harm. Look for system causes.</text>
+
+    <text x="743" y="562"><tspan class="accent">Audit:</tspan> Compare against an explicit standard; change</text>
+    <text x="743" y="579">practice and re-audit. <tspan class="accent">QI:</tspan> Define an aim and measures.</text>
+    <text x="743" y="596">Plan–Do–Study–Act: run a small test, then adapt.</text>
+
+    <text x="743" y="617"><tspan class="accent">Measures:</tspan> Process = checklist done. Outcome = fewer</text>
+    <text x="743" y="634">missed doses. Balancing = delays to urgent transfers.</text>
+
+    <text x="743" y="655"><tspan class="accent">Evaluation:</tspan> How does this service perform? <tspan class="accent">Research:</tspan></text>
+    <text x="743" y="672">Seeks generalisable knowledge. Check governance;</text>
+    <text x="743" y="689">consent to routine care doesn’t authorise research.</text>
+
+    <text x="743" y="710"><tspan class="accent">PSIRF (NHS England):</tspan> Proportionate systems learning</text>
+    <text x="743" y="727">and involvement of people affected. Don’t assume</text>
+    <text x="743" y="744">other nations use the same reporting framework.</text>
+  </g>
+
+  <path d="M36 757h1051" class="line"/>
+  <text x="36" y="774" class="small">NMC platforms 5–7 and Annexe A • For “best evidence it worked,” compare patient response with the goal and baseline.</text>
+  <text x="1087" y="774" text-anchor="end" class="k">06</text>
+</svg>

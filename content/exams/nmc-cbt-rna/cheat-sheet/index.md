@@ -1,7 +1,7 @@
 ---
 title: NMC CBT Adult Nursing (RNA) Cheat Sheet
 linkTitle: Cheat Sheet
-description: Review NMC CBT Adult Nursing numeracy, professional accountability and clinical care with worked calculations, decision tables and 35 original study exercises. Read the comprehensive reference or its full printable PDF; SVG sheets are in preparation.
+description: Review NMC CBT Adult Nursing numeracy, professional accountability and clinical care with worked calculations, decision tables and 35 original study exercises. Read the comprehensive reference, full PDF and six A4 printable SVG reference sheets with a compact PDF.
 layout: single
 math: true
 app_family: scrubs
@@ -11,7 +11,18 @@ draft: true
 exam_id: nmc-cbt-rna
 ---
 
-[Download the full NMC CBT RNA review PDF](nmc-cbt-rna-cheat-sheet-full.pdf). Printable SVG reference sheets and their compact PDF are in preparation.
+[Download the full NMC CBT RNA review PDF](nmc-cbt-rna-cheat-sheet-full.pdf), or use the [six-page printable reference-sheet PDF](nmc-cbt-rna-cheat-sheet.pdf).
+
+### Printable reference sheets
+
+Six A4 reference sheets: four portrait and two landscape. Each SVG opens separately for screen reading or printing. These are study references; apply current guidance and local policy in practice.
+
+1. [Part A numeracy and exam timing — A4 SVG](figures/sheet-nmc-numeracy-74f4606ee25a86fb.svg)
+2. [Consent, conduct and communication — A4 SVG](figures/sheet-nmc-accountability-bc08f3e611626f33.svg)
+3. [Assessment, prevention and care planning — A4 SVG](figures/sheet-nmc-assessment-a662cb8e15c8a7cd.svg)
+4. [Deterioration, NEWS2 and emergencies — A4 SVG](figures/sheet-nmc-emergencies-3012ec721c0cb075.svg)
+5. [Acute care, medicines and procedures — A4 SVG](figures/sheet-nmc-care-procedures-63573152e2e9db5c.svg)
+6. [Teams, transitions and quality improvement — A4 SVG](figures/sheet-nmc-systems-174d5d73fe1cff64.svg)
 
 This cheat sheet helps you prepare for the NMC Adult Nursing CBT by combining worked numeracy, blueprint-weighted clinical review, and quick-reference tables for interpreting the evidence and choosing an appropriate answer.
 

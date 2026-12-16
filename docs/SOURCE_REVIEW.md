@@ -109,3 +109,10 @@ The first phase has 300 fully reviewed, accepted and published original single-a
 Existing page titles, the accepted complete article, 35-page full review PDF, six SVG sheets and six-page compact PDF are preserved. Hub, leaf, discovery, count, Updates and share-card copy now describe the released bank; no full mock or skills competency claim is made. Deployment, released-client QA, LinkedIn and required missing-only glossary delivery remain separate stages.
 
 Evidence: `../../tokenizer-db/mastery-scrubs/credentia/nnaap-written/qa/growth-phase1-delivery-20261215/official-recheck.json`, `question-acceptance.json`, `release/publication-readback.json`, `release/primary-sample-curation.json` and `website-preparation/website-role-release.json`. No new question submission:0 phases,0 questions,0 replacements and0 additions. Delivered one phase with300 additions and0 replacements.
+
+
+## December 15 NMC CBT RNA printable resource preparation
+
+Current NMC CBT/preparation sources remain byte-identical to the archived official material; ToC2021RNA remains offered. No exact CBT final sitting or distinct successor was found. The accepted article body remains unchanged. Six A4 SVG reference sheets now have full factual and visual review, including separate stroke/TIA routes checked against NICE NG128. The compact PDF has six vector pages (four portrait, two landscape); the refreshed full review has37pages. All625sheet text lines pass measured bounds/overlap checks; actual PDFs pass print/grayscale review.
+
+All eight NMC pages remain private while the first question bank is prepared. Hub/provider copy now links the complete local resources and preserves its original titles and unavailable-practice boundary. The normal production build omits all eight pages; a separate private build passes19desktop/mobile/enlargedtext checks and both browser-download hashes. No deployment or app/infrastructure change. Evidence: `docs/qa/2026-12-15-nmc-svg-resources.json` and `../../tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-svg-delivery-20261216-0019z/`. Question submission at this website-source checkpoint:0phases,0questions,0replacements,0additions.

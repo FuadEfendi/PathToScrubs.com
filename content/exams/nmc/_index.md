@@ -13,7 +13,7 @@ The **Nursing and Midwifery Council** regulates nurses and midwives in the Unite
 
 ## Adult Nursing CBT (RNA)
 
-The [Adult Nursing guide](/exams/nmc-cbt-rna/) explains the separate numeracy and clinical parts. Use the [blueprint](/exams/nmc-cbt-rna/exam-blueprint/), [study plan](/exams/nmc-cbt-rna/study-plan/), [numeracy method](/exams/nmc-cbt-rna/numeracy-guide/) and [testing-conditions guide](/exams/nmc-cbt-rna/exam-experience/) to organise preparation. Our original question bank and printable reviews are in preparation.
+The [Adult Nursing guide](/exams/nmc-cbt-rna/) explains the separate numeracy and clinical parts. Use the [blueprint](/exams/nmc-cbt-rna/exam-blueprint/), [study plan](/exams/nmc-cbt-rna/study-plan/), [numeracy method](/exams/nmc-cbt-rna/numeracy-guide/) and [testing-conditions guide](/exams/nmc-cbt-rna/exam-experience/) to organise preparation. Read the [complete review and printable reference sheets](/exams/nmc-cbt-rna/cheat-sheet/). Our original question bank is in preparation.
 
 This section concerns RNA. It does not offer the Mental Health, Children's Nursing, Learning Disabilities, Midwifery or Nursing Associate assessments, and it does not replace observed OSCE preparation.
 

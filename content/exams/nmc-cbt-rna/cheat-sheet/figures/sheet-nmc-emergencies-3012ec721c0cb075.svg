@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="em-title em-desc" font-family="Arial, 'Liberation Sans', sans-serif">
+  <title id="em-title">NMC Adult Nursing CBT: deterioration, NEWS2 and emergency pathways</title>
+  <desc id="em-desc">A response flow leads into ABCDE and adult BLS. A scoring matrix gives NEWS2 bands, Scale 2 and the oxygen score. The lower panels distinguish acute-hospital and maternity sepsis pathways and first-line adult anaphylaxis actions.</desc>
+  <style>
+    text{fill:#252e37}.k{font-size:12px;font-weight:bold;letter-spacing:1px;fill:#832e36}
+    .title{font-size:38px;font-weight:bold}.deck{font-size:14.6px;fill:#424d57}
+    .h{font-size:19.4px;font-weight:bold}.b{font-size:14px;font-weight:bold}
+    .t{font-size:13.4px}.small{font-size:12.1px;fill:#45515c}
+    .line{stroke:#c6ced1;stroke-width:1}.alert{fill:#f8eded}
+    .strong{fill:#832e36;font-weight:bold}
+  </style>
+  <rect width="794" height="1123" fill="#fff"/>
+  <text x="38" y="43" class="k">NMC CBT / ADULT NURSING (RNA)</text>
+  <text x="756" y="43" text-anchor="end" class="k">PART B • URGENT RESPONSE</text>
+  <text x="38" y="87" class="title">Deterioration &amp; emergencies</text>
+  <text x="39" y="112" class="deck">Act on threats as you find them. A concerning change can matter more than the score.</text>
+  <rect x="38" y="126" width="718" height="34" rx="4" class="alert"/>
+  <text x="50" y="148" class="b">Recognise change  →  Call for help early  →  Assess and act  →  Recheck  →  Handover and record</text>
+
+  <text x="38" y="185" class="h">ABCDE: help and assessment can run in parallel</text>
+  <text x="38" y="204" class="small">Work within competence. Don’t finish the full sequence before treating a threat.</text>
+  <path d="M397 218v224" class="line"/>
+  <text x="38" y="228" class="k">THREAT / LOOK AND ACT</text>
+  <text x="410" y="228" class="k">UNRESPONSIVE ADULT / RCUK 2025</text>
+  <g>
+    <path d="M38 237h25v29H38z M38 276h25v29H38z M38 315h25v29H38z M38 354h25v29H38z M38 393h25v29H38z" class="alert"/>
+    <g text-anchor="middle" font-size="17" class="strong">
+      <text x="50.5" y="257">A</text><text x="50.5" y="296">B</text><text x="50.5" y="335">C</text>
+      <text x="50.5" y="374">D</text><text x="50.5" y="413">E</text>
+    </g>
+    <g class="t">
+      <text x="71" y="249"><tspan class="strong">Airway:</tspan> Speech, noise, swelling, obstruction.</text>
+      <text x="71" y="265">Threatened? Get help and open/support the airway.</text>
+      <text x="71" y="288"><tspan class="strong">Breathing:</tspan> Rate, effort, movement, SpO₂ and O₂.</text>
+      <text x="71" y="304">A tiring patient’s RR can fall. Support ventilation.</text>
+      <text x="71" y="327"><tspan class="strong">Circulation:</tspan> Pulse, BP, refill, skin, urine, bleeding.</text>
+      <text x="71" y="343">Control major external bleeding; reassess perfusion.</text>
+      <text x="71" y="366"><tspan class="strong">Disability:</tspan> Alertness, glucose, pupils, focal signs.</text>
+      <text x="71" y="382">Treat reversible threats under protocol; reassess.</text>
+      <text x="71" y="405"><tspan class="strong">Exposure:</tspan> Temperature, rash, wounds and drains.</text>
+      <text x="71" y="421">Examine while protecting dignity and warmth.</text>
+    </g>
+  </g>
+
+  <g class="t">
+    <text x="410" y="248"><tspan class="strong">Safe? Check response.</tspan> Unresponsive: call 999 now</text>
+    <text x="410" y="264">in community or activate hospital resus. Send for</text>
+    <text x="410" y="280">an AED; check breathing while the call connects.</text>
+    <rect x="409" y="288" width="347" height="38" rx="3" class="alert"/>
+    <text x="417" y="303" class="strong">Absent or abnormal (including gasps) → start CPR</text>
+    <text x="417" y="319">Normal → protect airway, position and reassess.</text>
+    <text x="410" y="342"><tspan class="strong">CPR:</tspan> Lower half of sternum, 100–120/min, 5–6 cm.</text>
+    <text x="410" y="358">Full recoil, few pauses. 30:2 if able; breaths ~1 sec</text>
+    <text x="410" y="374">to visible rise. If unable, give continuous compressions.</text>
+    <text x="410" y="390"><tspan class="strong">AED:</tspan> Clear for analysis/shock. Resume CPR at once.</text>
+    <text x="410" y="412"><tspan class="strong">Choking:</tspan> Encourage effective cough; if ineffective,</text>
+    <text x="410" y="428">up to 5 back blows, then up to 5 abdominal thrusts</text>
+    <text x="410" y="444">if suitable. Repeat/get help. Unresponsive → CPR.</text>
+  </g>
+
+  <text x="38" y="463" class="small">Choking: no blind finger sweeps; seek assessment after abdominal thrusts.</text>
+  <text x="38" y="489" class="h">NEWS2: score all seven parameters</text>
+  <text x="525" y="489" class="h">General response</text>
+  <rect x="38" y="498" width="473" height="20" fill="#344955"/>
+  <g font-size="12.5" font-weight="bold">
+    <text x="45" y="512" style="fill:#fff">PARAMETER</text>
+    <g text-anchor="middle">
+      <text x="180" y="512" style="fill:#fff">0</text><text x="252" y="512" style="fill:#fff">1</text>
+      <text x="324" y="512" style="fill:#fff">2</text><text x="432" y="512" style="fill:#fff">3</text>
+    </g>
+  </g>
+  <path d="M38 518h473v22H38z M38 562h473v22H38z M38 606h473v29H38z M38 664h473v29H38z" fill="#f0f4f5"/>
+  <path d="M151 518v175m58-175v175m85-175v175m60-175v175M38 693h473" class="line"/>
+  <g class="t">
+    <text x="45" y="533">RR, breaths/min</text>
+    <text x="45" y="555">SpO₂ Scale 1</text>
+    <text x="45" y="577">Oxygen use</text>
+    <text x="45" y="599">SBP, mmHg</text>
+    <text x="45" y="624">Pulse, beats/min</text>
+    <text x="45" y="653">Consciousness</text>
+    <text x="45" y="682">Temperature, °C</text>
+    <g text-anchor="middle">
+      <text x="180" y="533">12–20</text><text x="252" y="533">9–11</text><text x="324" y="533">21–24</text><text x="432" y="533">≤8 or ≥25</text>
+      <text x="180" y="555">≥96%</text><text x="252" y="555">94–95%</text><text x="324" y="555">92–93%</text><text x="432" y="555">≤91%</text>
+      <text x="180" y="577">Air</text><text x="252" y="577">—</text><text x="324" y="577">Any O₂</text><text x="432" y="577">—</text>
+      <text x="180" y="599">111–219</text><text x="252" y="599">101–110</text><text x="324" y="599">91–100</text><text x="432" y="599">≤90 or ≥220</text>
+      <text x="180" y="624">51–90</text><text x="252" y="618">41–50 or<tspan x="252" dy="14">91–110</tspan></text><text x="324" y="624">111–130</text><text x="432" y="624">≤40 or ≥131</text>
+      <text x="180" y="653">Alert</text><text x="252" y="653">—</text><text x="324" y="653">—</text>
+      <text x="432" y="647" class="strong">New confusion, Voice,<tspan x="432" dy="14">Pain or Unresponsive</tspan></text>
+      <text x="180" y="682">36.1–38.0</text><text x="252" y="676">35.1–36.0 or<tspan x="252" dy="14">38.1–39.0</tspan></text>
+      <text x="324" y="682">≥39.1</text><text x="432" y="682">≤35.0</text>
+    </g>
+  </g>
+  <g class="t">
+    <text x="525" y="513"><tspan class="strong">0</tspan>  Routine if clinical picture supports it.</text>
+    <text x="525" y="537"><tspan class="strong">1–4</tspan>  RN assesses and sets the</text>
+    <text x="525" y="553">observation and escalation plan.</text>
+    <text x="525" y="577"><tspan class="strong">Single 3</tspan>  Escalate promptly even if</text>
+    <text x="525" y="593">total &lt;5; increase monitoring.</text>
+    <text x="525" y="617"><tspan class="strong">5–6</tspan>  Urgent review, closer monitoring.</text>
+    <text x="525" y="641"><tspan class="strong">≥7</tspan>  Emergency response; consider</text>
+    <text x="525" y="657">continuous monitoring/higher acuity.</text>
+    <text x="525" y="681" class="strong">Incomplete ≠ zero. Escalate concern.</text>
+  </g>
+
+  <rect x="38" y="702" width="718" height="57" rx="4" fill="#f0f4f5"/>
+  <text x="49" y="719" class="t"><tspan font-weight="bold">SpO₂ Scale 2:</tspan> Only when directed and documented for confirmed hypercapnic respiratory failure.</text>
+  <text x="49" y="736" class="t">88–92% = 0; 86–87% = 1; 84–85% = 2; ≤83% = 3. On air, ≥93% = 0.</text>
+  <text x="49" y="753" class="t">On oxygen: 93–94% = 1; 95–96% = 2; ≥97% = 3. Add the separate oxygen-use points.</text>
+  <text x="38" y="779" class="t">Scale 1 example: RR 24 (2) + SpO₂ 93% (2) + O₂ (2) + SBP 108 (1) + HR 105 (1) + Alert (0) + 37.9°C (0) = <tspan class="strong">8</tspan>.</text>
+
+  <path d="M38 790h718 M502 802v273" class="line"/>
+  <text x="38" y="813" class="h">Suspected sepsis: select the pathway</text>
+  <text x="514" y="813" class="h">Adult anaphylaxis</text>
+  <g class="t">
+    <text x="38" y="836">Suspected infection + deterioration? Escalate. Fever or a positive</text>
+    <text x="38" y="852">culture isn’t required. Suspected neutropenic sepsis is urgent.</text>
+    <text x="38" y="874"><tspan class="strong">NG253:</tspan> acute hospital, age 16+, not pregnant or recently pregnant.</text>
+    <text x="38" y="890">NEWS2 ≥7 high; 5–6 usually medium; 1–4 low before overrides.</text>
+    <text x="38" y="906">Single 3 → prompt review. At 5–6, a 3 due to infection means</text>
+    <text x="38" y="922">manage as high risk. Hypoperfusion or AKI can change risk.</text>
+    <text x="38" y="944"><tspan class="strong">High risk:</tspan> Senior review now. Take lactate/cultures as indicated</text>
+    <text x="38" y="960">without delaying IV broad-spectrum antibiotics: <tspan font-weight="bold">within 1 hour</tspan> of</text>
+    <text x="38" y="976">relevant NEWS2 at initial ED assessment or ward deterioration.</text>
+    <text x="38" y="992">Check prior antibiotics/allergy; lower-risk timing follows review.</text>
+    <text x="38" y="1014">If indicated: <tspan font-weight="bold">250 mL isotonic crystalloid over 10–15 min</tspan>, then</text>
+    <text x="38" y="1030">reassess each bolus. Community: use setting-specific risk/transfer.</text>
+    <text x="38" y="1052"><tspan class="strong">NG255:</tspan> Pregnant or within 6 weeks after pregnancy ended →</text>
+    <text x="38" y="1068">maternity pathway. Don’t apply non-pregnant adult thresholds.</text>
+
+    <text x="514" y="836">Sudden airway, breathing or circulation</text>
+    <text x="514" y="852">compromise after possible exposure?</text>
+    <text x="514" y="868">Rash may be absent. Get emergency help.</text>
+    <text x="514" y="890" class="strong">IM adrenaline 500 micrograms</text>
+    <text x="514" y="906">0.5 mL of 1 mg/mL, anterolateral thigh.</text>
+    <text x="514" y="922">Repeat at ~5 min if serious features</text>
+    <text x="514" y="938">persist, under emergency guidance.</text>
+    <text x="514" y="960">Don’t let them stand or walk. Breathless:</text>
+    <text x="514" y="976">may sit with legs extended. In pregnancy,</text>
+    <text x="514" y="992">use left lateral positioning as appropriate.</text>
+    <text x="514" y="1014">Antihistamines don’t replace adrenaline.</text>
+    <text x="514" y="1030">IV adrenaline isn’t routine first line.</text>
+    <text x="514" y="1052"><tspan class="strong">O₂ targets:</tspan> Usually 94–98%; 88–92% or</text>
+    <text x="514" y="1068">individual target if at risk of hypercapnia.</text>
+  </g>
+
+  <path d="M38 1082h718" class="line"/>
+  <text x="38" y="1098" class="small">RCP NEWS2 • RCUK 2025 • NICE NG253 (23 Sep 2026 update) and NG255 where applicable</text>
+  <text x="756" y="1098" text-anchor="end" class="k">04</text>
+</svg>

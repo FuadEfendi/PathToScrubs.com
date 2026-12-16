@@ -2,7 +2,7 @@
 title: NMC CBT Adult Nursing (RNA) Practice
 linkTitle: NMC CBT RNA
 social_subtitle: Numeracy. Nursing judgement.
-description: Prepare for the Nursing and Midwifery Council's Test of Competence 2021 CBT in Adult Nursing (RNA). Review the two-part blueprint, nursing numeracy, a practical study plan and the official testing experience. Original question practice and printable reviews are in preparation.
+description: Prepare for the Nursing and Midwifery Council's Test of Competence 2021 CBT in Adult Nursing (RNA). Review the two-part blueprint, nursing numeracy, a practical study plan and the official testing experience. Read the complete review, full PDF and six printable reference sheets while original question practice is in preparation.
 layout: single
 exam_id: nmc-cbt-rna
 app_family: scrubs
@@ -13,7 +13,7 @@ draft: true
 
 The **NMC Test of Competence CBT for Adult Nursing (RNA)** assesses knowledge for the Nursing and Midwifery Council's registration and readmission pathways. It concerns registered-nurse practice in the United Kingdom. It is separate from nursing-school entrance exams, nursing-assistant certification and the practical OSCE.
 
-**Our original RNA question bank and printable review resources are in preparation.** The guides below explain the official scope and how to study it. No question-bank access or PDF download is available from this section yet.
+**Our original RNA question bank is in preparation.** The guides below explain the official scope and how to study it. The [Cheat Sheet](/exams/nmc-cbt-rna/cheat-sheet/) includes a full review PDF and six printable SVG reference sheets with a compact PDF. Question-bank access is not available yet.
 
 ## Understand the two parts
 

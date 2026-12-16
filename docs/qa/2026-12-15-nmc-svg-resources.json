@@ -1,0 +1,31 @@
+{
+  "atUtc": "2026-12-16T00:34:14.812697+00:00",
+  "examId": "nmc-cbt-rna",
+  "workflow": "Scrubs Growth",
+  "status": "PRIVATE_PRELAUNCH_SOURCE_QA_PASS",
+  "websiteTitlePreservation": true,
+  "acceptedResources": {
+    "fullPdfPages": 37,
+    "compactPdfPages": 6,
+    "svgSheets": 6,
+    "teachingDiagrams": 4,
+    "studyExercises": 35
+  },
+  "primaryReview": "../../tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-svg-delivery-20261216-0019z/sheet-acceptance.json",
+  "browserReview": "../../tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-svg-delivery-20261216-0019z/browser-review.json",
+  "build": "npmrunbuildPASS,pinnedprivatebuildPASS;all8newpagesomittedfromproduction",
+  "responsiveChecks": 19,
+  "math": "42KaTeXexpressions,0errors; prior4mathanchorunitchecksunchanged",
+  "downloads": "BothPDFsopenedfrombuiltpage; browserbytesmatchexactreviewedPDFs; namedinlinelinkstoall6SVGs",
+  "rawSvg": "EmergencyNEWS2sheetopenedandreadinnormalChrome",
+  "app": "Noappbuild,stagedbundlecopy,deploymentorfunction/rulechange",
+  "cleanup": "Ownedtab2094051061closedandverified; font16/viewportreset;127.0.0.1:8793serverstopped",
+  "livePublication": false,
+  "pendingRelease": "AfterfirstQBankQA/publication, finishcatalog/free/public/clientQAandpairedsite/discovery/socialreleaseunderstandingauthority; noapp-releasecompatibilityhold",
+  "thisVisitQuestionSubmissionBeforeNextStage": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  }
+}

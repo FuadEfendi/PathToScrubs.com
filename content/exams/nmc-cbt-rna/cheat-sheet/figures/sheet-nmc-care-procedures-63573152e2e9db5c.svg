@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="proc-title proc-desc" font-family="Arial, 'Liberation Sans', sans-serif">
+  <title id="proc-title">NMC Adult Nursing CBT: acute presentations, medicines and procedure checks</title>
+  <desc id="proc-desc">A landscape matrix pairs common adult presentations with the initial action and a trap to avoid. A medicines workflow and a separate procedural safety column highlight when to verify, stop, seek help and reassess.</desc>
+  <style>
+    text{fill:#172f40}.k{font-size:12.2px;font-weight:bold;letter-spacing:1.05px;fill:#245478}
+    .title{font-size:39px;font-weight:bold}.deck{font-size:14.8px;fill:#3a505f}
+    .h{font-size:19px;font-weight:bold}.b{font-size:13.8px;font-weight:bold}
+    .t{font-size:13.5px}.p{font-size:13.3px}.small{font-size:12.2px;fill:#3a505f}
+    .line{stroke:#bbcdd7;stroke-width:1}.stripe{fill:#f1f6f9}
+    .accent{fill:#245478;font-weight:bold}.stop{fill:#872e36;font-weight:bold}
+  </style>
+  <rect width="1123" height="794" fill="#fff"/>
+  <text x="36" y="39" class="k">NMC CBT / ADULT NURSING (RNA)</text>
+  <text x="1087" y="39" text-anchor="end" class="k">PART B • PROVIDING CARE / ANNEXE B</text>
+  <text x="36" y="83" class="title">Acute presentations and procedure checks</text>
+  <text x="37" y="108" class="deck">If unstable, call for help and start ABCDE. If a critical safety check fails, pause that action and verify.</text>
+  <path d="M677 126v605" class="line"/>
+
+  <text x="36" y="138" class="h">Recognise, act, reassess</text>
+  <rect x="36" y="146" width="624" height="21" fill="#245478"/>
+  <text x="45" y="161" font-size="12.3" font-weight="bold" style="fill:#fff">PRESENTATION</text>
+  <text x="193" y="161" font-size="12.3" font-weight="bold" style="fill:#fff">FIRST RESPONSE / WHAT NOT TO ASSUME</text>
+  <path d="M36 167h624v35H36z M36 248h624v46H36z M36 340h624v46H36z M36 423h624v37H36z M36 497h624v46H36z" class="stripe"/>
+  <path d="M183 167v582 M36 580h624" class="line"/>
+  <g class="t">
+    <text x="45" y="183" class="b">Chest pressure<tspan x="45" dy="15">or possible ACS</tspan></text>
+    <text x="193" y="182">Urgent escalation + prompt 12-lead ECG. Aspirin if indicated and</text>
+    <text x="193" y="197">authorised. Normal ECG ≠ exclusion. No routine O₂ if sats adequate.</text>
+
+    <text x="45" y="218" class="b">Stroke / TIA</text>
+    <text x="193" y="216">Stroke: activate pathway; last known well, glucose, swallow check.</text>
+    <text x="193" y="231">Aspirin only after bleed excluded and authorised. Suspected TIA:</text>
+    <text x="193" y="246">urgent review; immediate aspirin if indicated/authorised (NG128).</text>
+
+    <text x="45" y="265" class="b">Breathing difficulty</text>
+    <text x="193" y="262">Check RR, work, speech, SpO₂ and O₂ delivery. Quiet chest or</text>
+    <text x="193" y="277">exhaustion in asthma is ominous. SpO₂ doesn’t measure ventilation.</text>
+    <text x="193" y="292">Use target and protocol; don’t withhold life-saving O₂ due to COPD.</text>
+
+    <text x="45" y="311" class="b">Hypoglycaemia<tspan x="45" dy="15">&lt;4 mmol/L</tspan></text>
+    <text x="193" y="308">Safe swallow: 15–20 g fast carbohydrate; recheck in 10–15 min.</text>
+    <text x="193" y="323">Repeat per protocol; give follow-on food as appropriate. Unsafe swallow</text>
+    <text x="193" y="338">or reduced consciousness: no oral treatment; urgent help and non-oral.</text>
+
+    <text x="45" y="357" class="b">Possible DKA/HHS</text>
+    <text x="193" y="354">Vomiting, deep breathing or dehydration: urgent glucose/ketones as</text>
+    <text x="193" y="369">indicated. DKA may lack marked hyperglycaemia (SGLT2 inhibitors).</text>
+    <text x="193" y="384">Don’t independently change insulin or omit type 1 basal insulin.</text>
+
+    <text x="45" y="407" class="b">Convulsive seizure</text>
+    <text x="193" y="401">Protect, time and check breathing. ≥5 min or repeated without recovery</text>
+    <text x="193" y="417">needs emergency action. No restraint or mouth objects. Recheck breathing.</text>
+
+    <text x="45" y="444" class="b">Possible DVT / PE</text>
+    <text x="193" y="438">Unilateral swelling/pain: possible DVT, don’t massage. Sudden dyspnoea,</text>
+    <text x="193" y="454">pleuritic pain or syncope: possible PE. Normal SpO₂ doesn’t exclude PE.</text>
+
+    <text x="45" y="476" class="b">Post-op change<tspan x="45" dy="15">or suspected bleed</tspan></text>
+    <text x="193" y="475">Drowsiness, pallor, tachycardia, rising O₂ need or low urine: ABCDE.</text>
+    <text x="193" y="491">Check for bleeding, including drains. BP can be preserved early.</text>
+
+    <text x="45" y="514" class="b">Possible AKI</text>
+    <text x="193" y="511">Creatinine rise ≥26 micromol/L in 48 h or ≥50% in 7 days; or urine</text>
+    <text x="193" y="526">&lt;0.5 mL/kg/h for &gt;6 h. Act sooner if unwell. Review perfusion, fluid</text>
+    <text x="193" y="541">status, retention, catheter and medicines. Don’t reflexively give fluid.</text>
+
+    <text x="45" y="560" class="b">Neurovascular loss<tspan x="45" dy="15">after injury / cast</tspan></text>
+    <text x="193" y="558">New deficit or disproportionate pain/on passive stretch: urgent review.</text>
+    <text x="193" y="574">Compare colour, warmth, refill, sensation and movement. A pulse can persist.</text>
+  </g>
+
+  <rect x="36" y="591" width="624" height="141" rx="4" fill="#fff" stroke="#bbcdd7"/>
+  <text x="47" y="612" class="h">Medicines: verify → give safely → evaluate</text>
+  <g class="t">
+    <text x="47" y="632"><tspan class="accent">Before:</tspan> Match identifiers and lawful order; verify allergies/reactions, strength, dose, route,</text>
+    <text x="47" y="648">formulation, indication, last dose, results and contraindications. Clarify anything unsafe.</text>
+    <text x="47" y="667"><tspan class="accent">Prepare / give:</tspan> Check expiry, packaging and device. Follow required independent checks.</text>
+    <text x="47" y="683">Check consent, swallow and line. PGDs and controlled-drug checks are context-specific.</text>
+    <text x="47" y="702"><tspan class="accent">After:</tspan> Record actual dose or omission and reason; escalate time-critical omissions. Review</text>
+    <text x="47" y="718">benefit and harms: e.g. opioid respiratory depression, anticoagulant bleeding, insulin lows.</text>
+  </g>
+
+  <text x="692" y="138" class="h">Procedures: verify before use</text>
+  <text x="692" y="159" class="t">Indication → identity and consent → safe setup and asepsis</text>
+  <text x="692" y="175" class="t">→ competent performance → monitor, document, escalate.</text>
+  <g class="p">
+    <text x="692" y="195"><tspan class="accent">Observations:</tspan> Use correct cuff and position. Count RR;</text>
+    <text x="692" y="210">verify surprises without delaying escalation. Check SpO₂ signal:</text>
+    <text x="692" y="225">motion, perfusion, nails and skin pigmentation may affect it.</text>
+    <text x="692" y="240">Venturi: labelled flow. Reservoir: typically 15 L/min if indicated</text>
+    <text x="692" y="255">in critical illness. Simple mask: commonly at least 5 L/min.</text>
+
+    <text x="692" y="274"><tspan class="accent">Glucose / ECG / neuro:</tspan> Use quality-checked glucose equipment;</text>
+    <text x="692" y="289">treat a credible symptomatic low promptly. Correct ECG leads</text>
+    <text x="692" y="304">and timing. GCS: report E/4, V/5 and M/6 with limitations.</text>
+
+    <text x="692" y="323"><tspan class="accent">Specimens:</tspan> Verify test, container, timing and asepsis. Label at</text>
+    <text x="692" y="338">collection, not in advance. Cultures mustn’t delay antibiotics.</text>
+
+    <text x="692" y="357"><tspan class="accent">IV:</tspan> Trace source to patient. Check lumen, site, pump and</text>
+    <text x="692" y="372">compatibility. Do not force a flush or improvise a catch-up rate.</text>
+    <text x="692" y="387"><tspan class="stop">Extravasation: stop; do not flush.</tspan> Usually retain access initially</text>
+    <text x="692" y="402">for aspiration/antidote under urgent agent-specific advice.</text>
+
+    <text x="692" y="421"><tspan class="accent">Blood:</tspan> Check identity/compatibility at bedside; baseline and</text>
+    <text x="692" y="436">scheduled obs. Rigors, dyspnoea or shock? <tspan class="stop">Stop transfusion.</tspan></text>
+    <text x="692" y="451">Assess; alert transfusion team; maintain access per policy.</text>
+
+    <text x="692" y="470"><tspan class="accent">Initial NG position:</tspan> Approved gastric aspirate pH <tspan font-weight="bold">1–5.5</tspan> or X-ray</text>
+    <text x="692" y="485">with trained interpretation. No aspirate or pH &gt;5.5: <tspan class="stop">do not use.</tspan></text>
+    <text x="692" y="500">No feed, medicine or flush before confirmation. No whoosh test.</text>
+    <text x="692" y="515">Recheck per policy before use and if displacement is suspected.</text>
+
+    <text x="692" y="534"><tspan class="accent">Enteral:</tspan> Confirm route, position and tolerance; use enteral kit.</text>
+    <text x="692" y="549">Check formulations with pharmacy. Don’t mix drugs into feed.</text>
+
+    <text x="692" y="568"><tspan class="accent">Urinary catheter:</tspan> Indication, aseptic insertion, closed system,</text>
+    <text x="692" y="583">unobstructed drainage and bag below bladder. Use sampling port</text>
+    <text x="692" y="598">as directed, not old bag urine. Review need and remove promptly.</text>
+
+    <text x="692" y="617"><tspan class="accent">Chest drain:</tspan> Upright, below chest; no routine clamp or strip.</text>
+    <text x="692" y="632">Get help for deterioration, dislodgement or disconnection.</text>
+    <text x="692" y="647"><tspan class="accent">Stoma:</tspan> Normally pink/red and moist; dusky change needs review.</text>
+
+    <text x="692" y="666"><tspan class="accent">Airway stoma:</tspan> Know the type and plan. Total laryngectomy:</text>
+    <text x="692" y="681">stoma is the only airway. Face O₂ alone won’t work; get help.</text>
+
+    <text x="692" y="700"><tspan class="accent">Peri-op:</tspan> Check identity, consent, site, fasting, allergies and</text>
+    <text x="692" y="715">medicines. Sign-in, time-out, sign-out. After surgery check ABC,</text>
+    <text x="692" y="730">sedation, pain, wound and drains against baseline.</text>
+  </g>
+  <text x="36" y="750" class="p"><tspan class="accent">IV fluid 5 Rs:</tspan> Resuscitation, routine maintenance, replacement, redistribution, reassessment.</text>
+  <text x="692" y="750" class="p"><tspan class="accent">ABG:</tspan> pH 7.35–7.45; PaCO₂ ≈4.7–6.0 kPa; HCO₃⁻ ≈22–26 mmol/L.</text>
+  <path d="M36 757h1051" class="line"/>
+  <text x="36" y="774" class="small">Exam review • NMC proficiencies and Annexe B; NICE AKI; NHS device safety standards • Follow current protocols, prescriptions and competence.</text>
+  <text x="1087" y="774" text-anchor="end" class="k">05</text>
+</svg>

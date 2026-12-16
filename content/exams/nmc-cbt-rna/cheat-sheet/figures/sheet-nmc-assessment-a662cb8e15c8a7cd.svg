@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="plan-title plan-desc" font-family="Arial, 'Liberation Sans', sans-serif">
+  <title id="plan-title">NMC Adult Nursing CBT: prevention, holistic assessment and care planning</title>
+  <desc id="plan-desc">Three prevention levels, key health-promotion and population-evidence distinctions, a baseline-to-change assessment, tool limits, an outcome-based care plan and practical checks for essential care.</desc>
+  <style>
+    text{fill:#21352d}.k{font-size:12px;font-weight:bold;letter-spacing:1px;fill:#365f38}
+    .title{font-size:40px;font-weight:bold}.deck{font-size:14.8px;fill:#405446}
+    .h{font-size:19px;font-weight:bold}.b{font-size:14.2px;font-weight:bold}
+    .t{font-size:13.6px}.small{font-size:12.2px;fill:#405446}
+    .line{stroke:#becbb9;stroke-width:1}.accent{fill:#365f38;font-weight:bold}
+  </style>
+  <rect width="794" height="1123" fill="#fff"/>
+  <path d="M38 38h30" stroke="#365f38" stroke-width="4"/>
+  <text x="78" y="43" class="k">NMC CBT / ADULT NURSING (RNA)</text>
+  <text x="756" y="43" text-anchor="end" class="k">PART B • PERSON-CENTRED CARE</text>
+  <text x="38" y="88" class="title">Assess, plan &amp; prevent</text>
+  <text x="39" y="114" class="deck">Use the person’s baseline, goals and actual response to decide what happens next.</text>
+
+  <rect x="38" y="132" width="230" height="98" rx="5" fill="#eef5eb"/>
+  <rect x="282" y="132" width="230" height="98" rx="5" fill="#f0f4f0"/>
+  <rect x="526" y="132" width="230" height="98" rx="5" fill="#f4f5ee"/>
+  <g class="t">
+    <text x="50" y="153" class="k">01 / PRIMARY PREVENTION</text>
+    <text x="50" y="177" class="b">Prevent disease or injury</text>
+    <text x="50" y="198">Vaccination, smoking cessation,</text>
+    <text x="50" y="216">activity and safer alcohol use.</text>
+
+    <text x="294" y="153" class="k">02 / SECONDARY PREVENTION</text>
+    <text x="294" y="177" class="b">Detect early disease or risk</text>
+    <text x="294" y="198">Screen eligible people without</text>
+    <text x="294" y="216">symptoms. Screening ≠ diagnosis.</text>
+
+    <text x="538" y="153" class="k">03 / TERTIARY PREVENTION</text>
+    <text x="538" y="177" class="b">Limit complications</text>
+    <text x="538" y="198">Stroke or cardiac rehabilitation,</text>
+    <text x="538" y="216">diabetic foot protection.</text>
+  </g>
+  <rect x="38" y="241" width="718" height="48" rx="4" fill="#eef5eb"/>
+  <text x="48" y="260" class="b">Ask permission  →  Explore  →  Reflect  →  Offer options  →  Agree one step  →  Review</text>
+  <text x="48" y="279" class="t">OARS: open questions, affirmations, reflective listening, summaries. Use teach-back, not a lecture.</text>
+
+  <text x="38" y="317" class="h">Prevention in practice</text>
+  <text x="405" y="317" class="h">Interpret population evidence</text>
+  <g class="t">
+    <text x="38" y="339"><tspan class="accent">Alcohol:</tspan> Don’t regularly exceed 14 UK units/week.</text>
+    <text x="38" y="355">If drinking 14, spread over ≥3 days; none is safest</text>
+    <text x="38" y="371">in pregnancy. Suspected dependence? Assess withdrawal.</text>
+    <text x="38" y="387"><tspan class="accent">Activity:</tspan> Aim for 150 min moderate or 75 min vigorous</text>
+    <text x="38" y="403">weekly plus strength work on ≥2 days; adapt to ability.</text>
+    <text x="38" y="419">Ask about access, food, transport and digital barriers.</text>
+    <text x="38" y="435">Smoking: advise without judgement; offer support.</text>
+    <text x="38" y="451">Check current screening/vaccine eligibility and risks.</text>
+
+    <text x="405" y="339">New cases in a defined period = <tspan class="accent">incidence</tspan>; existing</text>
+    <text x="405" y="355">cases = <tspan class="accent">prevalence</tspan>. Keep denominator and time basis.</text>
+    <text x="405" y="371">Sensitivity detects those with the condition; specificity</text>
+    <text x="405" y="387">identifies those without. Positive predictive value</text>
+    <text x="405" y="403">depends on prevalence. Follow up a positive screen;</text>
+    <text x="405" y="419">assess new symptoms despite a negative screen.</text>
+    <text x="405" y="435">Family history signals risk, not diagnosis. Vaccines</text>
+    <text x="405" y="451">support immune memory; check product suitability.</text>
+  </g>
+
+  <path d="M38 465h718 M397 499v252" class="line"/>
+  <text x="38" y="489" class="h">Assess the change, not just the diagnosis</text>
+  <g class="t">
+    <text x="38" y="513" class="b">Presenting concern and baseline</text>
+    <text x="38" y="531">What changed, when, how fast? What matters today?</text>
+    <text x="38" y="547">SOCRATES: site, onset, character, radiation,</text>
+    <text x="38" y="563">associated features, timing, exacerbating/relieving</text>
+    <text x="38" y="579">factors and severity. Ask what’s already been tried.</text>
+
+    <text x="38" y="600" class="b">Medicines, history and function</text>
+    <text x="38" y="618">Include OTC drugs, reactions, changes and last doses.</text>
+    <text x="38" y="634">Daily activities, mobility, continence, senses, home</text>
+    <text x="38" y="650">and carers. Compare with normal function.</text>
+
+    <text x="38" y="671" class="b">Cognition, mood and immediate safety</text>
+    <text x="38" y="689">Acute or fluctuating inattention may be delirium,</text>
+    <text x="38" y="705">even if quiet. Review pain, infection, hydration,</text>
+    <text x="38" y="721">retention, constipation and medicines. For self-harm,</text>
+    <text x="38" y="737">ask directly about safety; assess body and mind and get</text>
+    <text x="38" y="753">help. Don’t predict suicide or decide discharge by score.</text>
+
+    <text x="405" y="513" class="b">Trend and screen</text>
+    <text x="405" y="531">NEWS2 uses adult observations. A low or incomplete</text>
+    <text x="405" y="547">score doesn’t override concern. 4AT screens for</text>
+    <text x="405" y="563">delirium; it doesn’t diagnose it. Investigate causes.</text>
+
+    <text x="405" y="584" class="b">MUST and swallowing</text>
+    <text x="405" y="602">BMI + unplanned weight loss + acute disease effect</text>
+    <text x="405" y="618">(acutely ill with no or likely no intake for &gt;5 days).</text>
+    <text x="405" y="634">0 low · 1 medium · ≥2 high. Cough or wet voice?</text>
+    <text x="405" y="650">If swallow is unsafe, no oral intake pending review.</text>
+
+    <text x="405" y="671" class="b">Reassess when risk changes</text>
+    <text x="405" y="689">Falls and pressure: inspect skin, mobility, aids and</text>
+    <text x="405" y="705">hazards; a score does not replace examination.</text>
+    <text x="405" y="721">VTE: review on admission and change; weigh bleeding.</text>
+    <text x="405" y="737">Pain: use self-report if possible and reassess function.</text>
+    <text x="405" y="753">After opioids, check sedation and respiratory status.</text>
+  </g>
+
+  <rect x="38" y="767" width="718" height="66" rx="5" fill="#eef5eb"/>
+  <text x="50" y="788" class="b">Assessment  →  Problem  →  Goal  →  Intervention  →  Evaluation</text>
+  <text x="50" y="808" class="t">New unsafe transfers → falls risk → reach toilet with assessed help by tomorrow. Agree aid, call-bell</text>
+  <text x="50" y="825" class="t">access and assistance. Review actual transfers, dizziness and confidence, not just whether a referral was made.</text>
+
+  <text x="38" y="860" class="h">Essentials of care: check the patient outcome</text>
+  <path d="M382 872v195" class="line"/>
+  <text x="38" y="882" class="b">Pressure: inspect, offload and review</text>
+  <text x="396" y="882" class="b">Care need → what to check</text>
+  <g class="t">
+    <text x="38" y="902">Inspect bony areas and under devices. Individualise</text>
+    <text x="38" y="918">repositioning, surfaces, moisture and nutrition.</text>
+    <text x="38" y="934">On darker skin check warmth, firmness, pain and</text>
+    <text x="38" y="950">discolouration. Don’t massage a pressure area.</text>
+    <text x="38" y="971"><tspan class="accent">1</tspan>  Intact: non-blanching erythema/discolouration</text>
+    <text x="38" y="987"><tspan class="accent">2</tspan>  Partial-thickness loss with exposed dermis</text>
+    <text x="38" y="1003"><tspan class="accent">3</tspan>  Full-thickness skin loss</text>
+    <text x="38" y="1019"><tspan class="accent">4</tspan>  Deeper structures exposed or palpable</text>
+    <text x="38" y="1035">Slough/eschar obscures depth → may be unstageable.</text>
+    <text x="38" y="1051">Deep red/maroon/purple → possible deep tissue injury.</text>
+    <text x="38" y="1067">A moisture lesion or skin tear isn’t category 2.</text>
+
+    <text x="396" y="902"><tspan class="accent">Fall:</tspan> Assess injury and deterioration before moving</text>
+    <text x="396" y="918">unless unsafe to stay. Check head injury/anticoagulants.</text>
+    <text x="396" y="939"><tspan class="accent">Food and fluids:</tspan> Review access, swallow, intake, losses,</text>
+    <text x="396" y="955">weight and tolerance. Flag refeeding risk before rapid feeding.</text>
+    <text x="396" y="976"><tspan class="accent">Bowel and bladder:</tspan> Consider overflow with constipation;</text>
+    <text x="396" y="992">escalate painful retention or obstruction. Check function.</text>
+    <text x="396" y="1013"><tspan class="accent">Hygiene and wounds:</tspan> Check comfort, mouth care even if</text>
+    <text x="396" y="1029">nil by mouth, pain, wound changes and infection signs.</text>
+    <text x="396" y="1050"><tspan class="accent">End of life:</tspan> Align care with goals; review pain, breathing,</text>
+    <text x="396" y="1066">agitation and burdens. Continue appropriate comfort care.</text>
+  </g>
+  <path d="M38 1081h718" class="line"/>
+  <text x="38" y="1098" class="small">NMC platforms 2–4 • Use current national programmes, setting-specific tools and individual assessment.</text>
+  <text x="756" y="1098" text-anchor="end" class="k">03</text>
+</svg>
