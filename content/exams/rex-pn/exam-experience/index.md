@@ -33,4 +33,8 @@ After confirming an answer and moving to the next item, the official exam does n
 
 The **2027 plan and passing standard apply from January 1, 2027**. [BCCNM states](https://www.bccnm.ca/LPN/applications_registration/exam/Pages/Default.aspx) that the outgoing plan and standard remain in effect through December 31, 2026. This is a change within the ongoing REx-PN assessment, not a move to CPNRE or NCLEX-PN. Follow the regulator's eligibility, authorization, scheduling, identification and accommodation instructions for your own appointment.
 
+## Practice with the released bank
+
+The first release offers **300 original single-answer questions** across all eight topics, with complete option explanations and 17 diagrams. Calculations use selected answers; multiple-select practice remains planned. Topic practice supports learning without reproducing CAT, numeric entry or official partial-credit scoring. [Try ten worked examples](../free-practice-exam/) or [open REx-PN topic selection](/app/#/topic-selection/rex-pn).
+
 Checked December 16, 2026. [Return to the REx-PN guide](../).

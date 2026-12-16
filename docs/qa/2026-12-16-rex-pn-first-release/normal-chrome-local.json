@@ -1,0 +1,65 @@
+{
+  "checkedAtUtc": "2026-12-16T19:15:21.500931+00:00",
+  "status": "PASS_selected_sample_and_print_resources",
+  "browser": "Connected normal Chrome, task-owned tabs1894/1898/1902 (fullIDs in cleanup receipt)",
+  "origin": "http://127.0.0.1:56377",
+  "sample": "/exams/rex-pn/free-practice-exam/",
+  "openedAnswers": 10,
+  "displayedKeys": [
+    "B",
+    "B",
+    "D",
+    "C",
+    "D",
+    "C",
+    "A",
+    "D",
+    "A",
+    "C"
+  ],
+  "correctOptionRationales": 10,
+  "incorrectOptionRationales": 30,
+  "primaryVisualChecks": [
+    "390px medication label, complete worked500mg×5mL/250mg=10mL formula and every alternative rationale",
+    "390px infusion diagram: full path, port/pump/valve/clamp labels and surrounding supplied order",
+    "320px evacuation map and supplied priority; narrow table readable",
+    "320px postoperative comparison table with all three columns and wrapped findings",
+    "320px18-complex calibrated wide rhythm and explicit full-size link",
+    "Raw full-size rhythm SVG: complete0–6s axis, ±2mV scale and18 complexes"
+  ],
+  "all8TopicsAnd10QuestionIdsVisible": true,
+  "pdfs": {
+    "full": {
+      "route": "/exams/rex-pn/cheat-sheet/rex-pn-cheat-sheet-full.pdf",
+      "pages": 41,
+      "viewedPages": [
+        1,
+        37,
+        38
+      ],
+      "workedExamples": "All four page38 examples followed:125mg→2.5mL;30mg/kg/day×18kg÷3=180mg/dose→7.5mL;400mL/5h=80mL/h and27drops/min at20drops/mL;72mL/(72kg×3h)≈0.33mL/kg/h. Units, checks and explanation complete.",
+      "priorCompleteQAReused": "Exact unchanged full PDF; current browser verifies actual linked document and selected pages."
+    },
+    "compact": {
+      "route": "/exams/rex-pn/cheat-sheet/rex-pn-cheat-sheet.pdf",
+      "pages": 6,
+      "viewedPages": [
+        1
+      ],
+      "printReview": "Actual100% browser view of sheet1: A4 blueprint ranges/targets, dates, item/time quantities and first-decision flow labels clear; prior complete six-sheet QA reused by exact unchanged bytes."
+    }
+  },
+  "technicalObservations": "PDF viewer navigation reports a tool timeout and content.export could not access the cache; normal native screenshots and PDF page controls successfully opened/read both documents. No access gate.",
+  "themeScope": "Actual website sample is light. A temporary dark-media preference did not change its authored light presentation; override cleared. Generic website dark-diagram checks and actual all17 Flutter light/dark content QA remain separately evidenced. No new selected-website dark-mode PASS.",
+  "normalBrowserScope": "Actual browser layout/keys/links/download previews; content clinical acceptance and exact source/export checks separately recorded.",
+  "cleanup": {
+    "createdTabs": 3,
+    "closedTabs": 3,
+    "verifiedAbsent": true,
+    "viewportReset": true,
+    "mediaOverrideCleared": true,
+    "otherTabsPreserved": true,
+    "serverSession": 65630,
+    "serverStopped": true
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "atUtc": "2026-12-16T19:17:52.065946+00:00",
+  "examId": "rex-pn",
+  "status": "LOCAL_SOURCE_QA_PASS",
+  "owningResourceReview": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/ncsbn/rex-pn/qa/growth-phase1-delivery-20261216-1738z/website-preparation/website-role-release.json",
+  "questionAcceptance": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/ncsbn/rex-pn/qa/growth-phase1-delivery-20261216-1738z/question-acceptance.json",
+  "questionPublication": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/ncsbn/rex-pn/qa/growth-phase1-delivery-20261216-1738z/release/publication-readback.json",
+  "freePools": {
+    "pools": 9,
+    "distinctAcceptedMembers": 226,
+    "evidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/ncsbn/rex-pn/qa/growth-phase1-delivery-20261216-1738z/release/free-pool-qa-serving.json"
+  },
+  "releasedApp": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/ncsbn/rex-pn/qa/growth-phase1-delivery-20261216-1738z/release/app-browser.json",
+  "titlesAndArticlePDFSVGPreserved": true,
+  "printResources": {
+    "fullPages": 41,
+    "compactPages": 6,
+    "fullSha256": "ce9e0e416053c44563931dd85ba4b7fd29cb06517c57c6d476386590b7d25b34",
+    "compactSha256": "21a1c4416d5a9780bb4b64647ace58d3d2b55d07e6f74375b289fbb7fdadc90f"
+  },
+  "sourceIsolation": "Only task-owned release content will commit on primary main. Other in-progress website edits are preserved and excluded from the isolated build.",
+  "websitePublication": "Pending deployment/live readback.",
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  }
+}

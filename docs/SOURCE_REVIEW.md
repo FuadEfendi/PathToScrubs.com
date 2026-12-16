@@ -134,3 +134,14 @@ Evidence: `docs/qa/2026-12-15-nmc-first-release/` and `../../tokenizer-db/master
 REx-PN remains offered for Ontario RPN and B.C. LPN registration. The published 2027 plan starts January 1, 2027; BCCNM retains the outgoing plan/standard through December 31, 2026. No exact exam-retirement day or distinct successor was found in the current issuer/regulator checks. Complete official originals remain in the owning exam archive.
 
 The accepted article and six reviewed SVG sheets now have live full/compact PDFs, provider/directory/home/footer discovery and a resource-only Updates entry. Original titles, clinical review, worked examples and figures are preserved. The sample stays private; application question practice remains in preparation. Existing question counts and the app bundle are unchanged. [Release readback](releases/2026-12-16-rex-pn-resources/publication.json) distinguishes live delivery from source commits. No new question or paid generation submission occurred: 0 phases, 0 questions, 0 additions, 0 replacements.
+
+
+## December 16 REx-PN first question release
+
+The current Ontario/British Columbia offering and compatible2027test plan remain verified. The new plan applies from January1,2027; the outgoing plan applies through December31,2026. No distinct successor or exact exam-retirement sitting was found in the selected official check.
+
+The initial phase has300fully primary-reviewed, accepted and published single-answer questions across8topics:63/39/27/33/27/51/33/27. Strict readback verifies all IDs/option order,18index sets and17immutableSVGs. Two create-only catalog documents reuse the existing Nursing Registration category unchanged. Nine recreated shared pools contain226distinct accepted questions; normalChrome served an ordinarytopicpractice question with matching rationales and an authenticated inline/enlarged rhythmSVG. The compact10-question website sample coversall8topics with3originaldiagrams and complete worked answers; only its exported options are shuffled.
+
+Existing titles, comprehensive article/fivefigures,41-page full PDF,sixSVGs andsix-page compact PDF are unchanged. NormalChrome openedbothactualbuiltPDF links, followedall4workedcalculations onfullPDFpage38 and reviewedcompactsheet1at100%. Hub/leaf/Updates/NCSBN/directory/home/footer copy now describesactualavailability, keepingATIprimary andotherbanksunchanged. The existing reviewed appbundle is reused; other in-progress website edits remain excludedfromthisisolatedrelease.
+
+Evidence: `docs/qa/2026-12-16-rex-pn-first-release/` and `../../tokenizer-db/mastery-scrubs/ncsbn/rex-pn/qa/growth-phase1-delivery-20261216-1738z/website-preparation/website-role-release.json`. Deployment/livewebsitechecks, LinkedIn andrequiredmissing-onlyglossarydelivery remainseparate. No new question submission:0phases/0questions/0additions/0replacements. Delivered1phase/300additions/0replacements; no appbuild or Firebaseinfrastructurechanges.

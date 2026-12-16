@@ -147,11 +147,11 @@
   resources_available: true
   provider_url: /exams/ncsbn/
   provider_label: NCSBN registration resources
-  status: Study resources available
-  practice_available: false
+  status: 300 questions available
+  practice_available: true
   short: Review entry-level practical nursing decisions for Ontario and B.C.
-  description: Study all eight 2027 client-needs categories with clinical decision guides, worked calculations and printable reviews. Original question practice is in preparation.
+  description: Practise with 300 original single-answer questions across all eight 2027 client-needs categories, with complete explanations, ten free samples and printable reviews.
   subjects: [Management of Care, Safety and Infection Prevention and Control, Health Promotion and Maintenance, Psychosocial Integrity, Basic Care and Comfort, Pharmacological and Parenteral Therapies, Reduction of Risk Potential, Physiological Adaptation]
-  focus: A full review article and PDF, six A4 SVG reference sheets and a separate six-page compact PDF
+  focus: 300 single-answer questions, 17 original diagrams, a full review article and 41-page PDF, six A4 SVG reference sheets and a six-page compact PDF
   guidance: Follow the Ontario or B.C. regulator's assigned pathway and the test plan applying on your appointment date. The plan changes on January 1, 2027.
   official: https://www.rexpn.com/test-plan.page

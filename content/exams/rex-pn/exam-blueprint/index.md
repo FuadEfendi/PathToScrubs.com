@@ -48,6 +48,8 @@ Assessment, planning, evaluation, teaching, communication, cultural safety and c
 
 ## Keep the official experience separate
 
-The official exam has **90–150 administered items**, including **30 unscored pretest items**, in **four hours** including tutorial, sample items and breaks. It includes multiple-choice, multiple-response, numeric-entry calculation and exhibit or graphic items. Multiple-response items can receive partial credit. Our planned topic practice is a learning resource; it does not replicate the adaptive algorithm or official scoring.
+The official exam has **90–150 administered items**, including **30 unscored pretest items**, in **four hours** including tutorial, sample items and breaks. It includes multiple-choice, multiple-response, numeric-entry calculation and exhibit or graphic items. Multiple-response items can receive partial credit. Our topic practice is a learning resource; it does not replicate the adaptive algorithm or official scoring.
+
+The released bank has **300 single-answer questions across these eight categories**. [Try ten worked sample questions](../free-practice-exam/) or [open REx-PN topic selection](/app/#/topic-selection/rex-pn).
 
 [Return to the REx-PN guide](../) or [choose your next study task](../study-plan/).

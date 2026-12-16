@@ -1,7 +1,7 @@
 ---
 title: "REx-PN Practice Questions — Ontario and British Columbia"
 linkTitle: "REx-PN"
-description: "Study the 2027 REx-PN plan for Ontario and British Columbia with clinical decision guides, worked calculations, a full review PDF and six A4 reference sheets. The question bank is in preparation."
+description: "Practise with 300 REx-PN questions for Ontario and British Columbia. Review all eight 2027 topics, try ten worked samples and download full and compact reviews."
 layout: single
 app_family: scrubs
 resource_category: nursing-registration
@@ -18,12 +18,30 @@ These study resources use the **published 2027 test plan, effective January 1, 2
 
 ## What this practice will teach
 
-Work through clinical findings, safe care decisions, communication, medication labels and calculations at entry-level practical-nurse depth. The planned question bank will begin with single-answer practice across the eight client-needs areas. Later multiple-select practice has its own learning scoring. Selected-answer calculations are an adaptation of the official numeric-entry format. The practice is independent educational material and does not reproduce CAT or official partial-credit scoring.
+Work through clinical findings, safe care decisions, communication, medication labels and calculations at entry-level practical-nurse depth. The released bank has 300 original single-answer questions across the eight client-needs areas. Later multiple-select practice has its own learning scoring. Selected-answer calculations are an adaptation of the official numeric-entry format. The practice is independent educational material and does not reproduce CAT or official partial-credit scoring.
 
-The original REx-PN question bank and its bank-derived sample are in preparation. The study guides and printable reviews below are available now. No application question inventory or launch date is claimed.
+Start with the [ten free sample questions and worked answers](free-practice-exam/), or [open REx-PN topic selection in the Web App](/app/#/topic-selection/rex-pn). Every bank question has a worked explanation and a rationale for each alternative. The study guides and printable reviews below support the same eight categories. See [Updates & Feedback](updates/#release-2026-12-16) for this first release.
+
+## Available question practice
+
+The first phase contains **300 questions**. These are learning questions, separate from the official exam's variable item count and scoring.
+
+| Practice topic | Questions |
+| --- | ---: |
+| Management of Care | 63 |
+| Safety and Infection Prevention and Control | 39 |
+| Health Promotion and Maintenance | 27 |
+| Psychosocial Integrity | 33 |
+| Basic Care and Comfort | 27 |
+| Pharmacological and Parenteral Therapies | 51 |
+| Reduction of Risk Potential | 33 |
+| Physiological Adaptation | 27 |
+
+The current phase includes 17 original diagrams, such as device scales, care setups and calibrated rhythm sketches. Multiple-select practice remains planned; no later-phase questions are counted here.
 
 ## Study resources
 
+- [Sample questions](free-practice-exam/): try ten questions with full answers and explanations.
 - [Exam blueprint](exam-blueprint/): connect the eight categories with the decisions they assess.
 - [Study plan](study-plan/): identify an error, correct it and check the correction in another task.
 - [Exam experience](exam-experience/): understand official timing, response formats and adaptive-exam limits.

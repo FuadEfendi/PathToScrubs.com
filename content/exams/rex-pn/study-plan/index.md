@@ -51,4 +51,6 @@ Use the blueprint to notice neglected categories, then vary recognition, applica
 
 Gradually add longer mixed sessions to practise attention and a sustainable pace. Treat the duration as your rehearsal choice. A practice percentage, a short CAT stopping point or a feeling that questions were difficult cannot establish an official pass result.
 
+Use the [ten worked sample questions](../free-practice-exam/) to inspect this method, then [choose a REx-PN topic in the Web App](/app/#/topic-selection/rex-pn). The released bank has 300 original single-answer questions across all eight categories.
+
 [Review the official experience](../exam-experience/) or [return to the REx-PN guide](../).

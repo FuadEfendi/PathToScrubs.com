@@ -1,0 +1,127 @@
+{
+  "sampleStandard": "2026-11-21",
+  "application": "Scrubs",
+  "examId": "rex-pn",
+  "format": "questions",
+  "selectionMode": "initial",
+  "seed": "scrubs:rex-pn:initial:2026-12-16",
+  "pagePath": "content/exams/rex-pn/free-practice-exam",
+  "sourcePath": "../tokenizer-db/mastery-scrubs/ncsbn/rex-pn/questions/ncsbn_rex-pn_questions.json",
+  "sourceSha256": "9a6b488d66a33e39fb11f4e02efa87d6535fee08bfca010ffb76283e7fbf2ee7",
+  "qaEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/ncsbn/rex-pn/qa/growth-phase1-delivery-20261216-1738z/question-acceptance.json",
+  "acceptanceEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/ncsbn/rex-pn/qa/growth-phase1-delivery-20261216-1738z/question-acceptance.json",
+  "publicationEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/ncsbn/rex-pn/qa/growth-phase1-delivery-20261216-1738z/release/publication-readback.json",
+  "curationEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/ncsbn/rex-pn/qa/growth-phase1-delivery-20261216-1738z/release/primary-sample-curation.json",
+  "questions": [
+    {
+      "number": 1,
+      "questionId": "ncsbn_rex-pn_t1_s1_lo1_DECIDE-MCQ-P",
+      "sourceHash": "65a482ad5f5bb033129a0a333c874d84be9498bb70b5cd5e44c990c8f76403c8",
+      "topicId": "t1",
+      "sectionId": "s1",
+      "styleId": "DECIDE-MCQ-P",
+      "topicLabel": "Management of Care",
+      "interaction": "single-select",
+      "reason": "Consent applies to the actual agreed nursing step rather than blanket admission permission."
+    },
+    {
+      "number": 2,
+      "questionId": "ncsbn_rex-pn_t1_s8_lo5_DECIDE-MCQ-P",
+      "sourceHash": "755d88353a44b1f35a2d4a9477410d8b5f01de69b5b925a2415e312b9f143b6f",
+      "topicId": "t1",
+      "sectionId": "s8",
+      "styleId": "DECIDE-MCQ-P",
+      "topicLabel": "Management of Care",
+      "interaction": "single-select",
+      "reason": "Coordinate continuous oxygen supply across a time-bound transfer using actual equipment capacity."
+    },
+    {
+      "number": 3,
+      "questionId": "ncsbn_rex-pn_t2_s5_lo2_DECIDE-MCQ-P",
+      "sourceHash": "52f73dd8f1ef52c5fb863bbacf06849b966d9d08dfea6209f163bffdbb38fdcf",
+      "topicId": "t2",
+      "sectionId": "s5",
+      "styleId": "DECIDE-MCQ-P",
+      "topicLabel": "Safety and Infection Prevention and Control",
+      "interaction": "single-select",
+      "reason": "Interpret horizontal evacuation map and supplied proximity/mobility policy; preserve prescribed oxygen."
+    },
+    {
+      "number": 4,
+      "questionId": "ncsbn_rex-pn_t3_s1_lo5_DECIDE-MCQ-P",
+      "sourceHash": "678d89f5f9cd3488f575fbd2725fd505dfb516ade9f04879510e63a70ea480f0",
+      "topicId": "t3",
+      "sectionId": "s1",
+      "styleId": "DECIDE-MCQ-P",
+      "topicLabel": "Health Promotion and Maintenance",
+      "interaction": "single-select",
+      "reason": "Assess newborn milk transfer from concrete output/weight/stool findings, not feed counts alone."
+    },
+    {
+      "number": 5,
+      "questionId": "ncsbn_rex-pn_t4_s5_lo5_DECIDE-MCQ-P",
+      "sourceHash": "5f8cbdbaad2e6d1d3f53939b9ac4f32cdb9fa2d27ba7489be3965b189cb312b2",
+      "topicId": "t4",
+      "sectionId": "s5",
+      "styleId": "DECIDE-MCQ-P",
+      "topicLabel": "Psychosocial Integrity",
+      "interaction": "single-select",
+      "reason": "Evaluate client-defined life-review goals and repair the remaining communication barrier."
+    },
+    {
+      "number": 6,
+      "questionId": "ncsbn_rex-pn_t5_s2_lo6_DECIDE-MCQ-P",
+      "sourceHash": "a922de6b503ccea02087955d649e895c5ba759e9b0df3d51bcb05b1df49eff6d",
+      "topicId": "t5",
+      "sectionId": "s2",
+      "styleId": "DECIDE-MCQ-P",
+      "topicLabel": "Basic Care and Comfort",
+      "interaction": "single-select",
+      "reason": "Meet both sodium/protein constraints using preferred foods and transparent arithmetic."
+    },
+    {
+      "number": 7,
+      "questionId": "ncsbn_rex-pn_t6_s2_lo2_DECIDE-MCQ-P",
+      "sourceHash": "30ba80008579884305dcdf60e947c57def5bad9ebcd252d9c1eb9fdd39ee1a3d",
+      "topicId": "t6",
+      "sectionId": "s2",
+      "styleId": "DECIDE-MCQ-P",
+      "topicLabel": "Pharmacological and Parenteral Therapies",
+      "interaction": "single-select",
+      "reason": "Convert0.5g to500mg and calculate liquid volume from actual concentration, not bottle capacity."
+    },
+    {
+      "number": 8,
+      "questionId": "ncsbn_rex-pn_t6_s5_lo5_DECIDE-MCQ-P",
+      "sourceHash": "84279f88ac46b5298bb8b915762c28b4c0539179a43155aa671ea69e7f7f966e",
+      "topicId": "t6",
+      "sectionId": "s5",
+      "styleId": "DECIDE-MCQ-P",
+      "topicLabel": "Pharmacological and Parenteral Therapies",
+      "interaction": "single-select",
+      "reason": "Interpret an incorrectly connected secondary infusion by its path relative to the pumping segment."
+    },
+    {
+      "number": 9,
+      "questionId": "ncsbn_rex-pn_t7_s1_lo4_DECIDE-MCQ-P",
+      "sourceHash": "42a0faf8441174c227ee43adb061d627179b0c6cbd79a02d71fa7f9f45395e43",
+      "topicId": "t7",
+      "sectionId": "s1",
+      "styleId": "DECIDE-MCQ-P",
+      "topicLabel": "Reduction of Risk Potential",
+      "interaction": "single-select",
+      "reason": "Recognize evolving postoperative tissue-perfusion concern despite palpable distal pulses."
+    },
+    {
+      "number": 10,
+      "questionId": "ncsbn_rex-pn_t8_s3_lo2_DECIDE-MCQ-P",
+      "sourceHash": "f36f7023bec7faa4c4b0ebca3c7ff062b8606a15dd8772f3ddbff723aa3ba8f8",
+      "topicId": "t8",
+      "sectionId": "s3",
+      "styleId": "DECIDE-MCQ-P",
+      "topicLabel": "Physiological Adaptation",
+      "interaction": "single-select",
+      "reason": "Interpret a calibrated regular wide-complex trace together with pulse and unstable perfusion; assist directed response."
+    }
+  ]
+}
