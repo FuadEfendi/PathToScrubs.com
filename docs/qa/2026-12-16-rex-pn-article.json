@@ -1,0 +1,172 @@
+{
+  "examId": "rex-pn",
+  "stage": "article_local_accepted_svg_pending",
+  "article": "content/exams/rex-pn/cheat-sheet/index.md",
+  "articleSha256": "17a1c28cd615e2fb0eae3db047ed89616399005f19c0bb98b1612c02d8162af3",
+  "fullPdf": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/content/exams/rex-pn/cheat-sheet/rex-pn-cheat-sheet-full.pdf",
+    "sha256": "ecefd175a9c3e7a8eed63a294589786974cbbc466ccf61cf945c9fe53c6c25af",
+    "pages": 41,
+    "bytes": 1118777,
+    "allPagesVisuallyReviewed": true,
+    "layoutFindingsFixed": "findings/v1-formula-overlap-page-36.png and page37; final two-column formula table reviewed.",
+    "checks": "pdf-checks.json",
+    "revisionEvidence": "pdf-revision-comparison.json"
+  },
+  "primaryAcceptance": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/ncsbn/rex-pn/qa/growth-article-delivery-20261216/article-acceptance.json",
+  "browserQA": {
+    "base": "localhost ephemeral private static preview",
+    "checks": [
+      {
+        "name": "desktop",
+        "h1": "REx-PN Cheat Sheet: Quick Review and Quick Reference",
+        "katexErrors": 0,
+        "mathml": 54,
+        "details": 16,
+        "images": 5,
+        "bodyFits": true
+      },
+      {
+        "name": "mobile-light",
+        "bodyFits": true
+      },
+      {
+        "name": "mobile-dark",
+        "bodyFits": true
+      },
+      {
+        "name": "enlarged-text",
+        "bodyFits": true
+      }
+    ],
+    "initialReadingStates": [
+      true,
+      true,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "mouseKeyboardToggle": true,
+    "headingDeepLink": {
+      "top": 79.578125,
+      "hash": "#worked-examples",
+      "visible": true
+    },
+    "printOpenedAllNotes": true,
+    "printRestoredReadingState": true,
+    "figures-light": [
+      {
+        "src": "/exams/rex-pn/cheat-sheet/figures/fig-priority-flow-96a8647fa758997f.7d3c178bc18b149157b2273502ef4a63.svg",
+        "width": 280,
+        "height": 248,
+        "naturalWidth": 399,
+        "alt": "Check for immediate danger. If present, call for help and start urgent care. If not, assess the change and choose an action. Reassess either way."
+      },
+      {
+        "src": "/exams/rex-pn/cheat-sheet/figures/fig-transfusion-reaction-36784a21fc9aece4.5e34bc85d327f7e74682dc9210f6d315.svg",
+        "width": 250,
+        "height": 391,
+        "naturalWidth": 250,
+        "alt": "Stop the blood, assess airway, breathing and circulation and get help, preserve IV access with new tubing per protocol, then notify the team and follow the reaction process."
+      },
+      {
+        "src": "/exams/rex-pn/cheat-sheet/figures/fig-sinus-bradycardia-1a10d11ffe00bd8c.85b50a78f9eaba4d025767a1d3aeffbc.svg",
+        "width": 280,
+        "height": 131,
+        "naturalWidth": 320,
+        "alt": "A regular sinus teaching trace has a P wave before every narrow QRS. Successive R peaks are 1.25 seconds apart, corresponding to 48 beats per minute; QRS duration is 0.08 second."
+      },
+      {
+        "src": "/exams/rex-pn/cheat-sheet/figures/fig-monomorphic-vt-dfff2bdf6f4a4390.ea8a0744b074608773417ba4b69d7f03.svg",
+        "width": 280,
+        "height": 131,
+        "naturalWidth": 320,
+        "alt": "A monomorphic ventricular tachycardia teaching trace has repeating broad QRS complexes 0.16 second wide at 180 per minute, without discernible P waves. A pulse cannot be determined from the trace."
+      },
+      {
+        "src": "/exams/rex-pn/cheat-sheet/figures/fig-ventricular-fibrillation-011eb4c13ca322e3.16c05a558980d78d3f86d4c8915761e8.svg",
+        "width": 280,
+        "height": 131,
+        "naturalWidth": 320,
+        "alt": "A ventricular fibrillation teaching trace has irregular varying deflections without identifiable organized QRS complexes. Assess the client and pulse promptly; artifact can mimic the monitor pattern."
+      }
+    ],
+    "figures-dark": [
+      {
+        "src": "/exams/rex-pn/cheat-sheet/figures/fig-priority-flow-96a8647fa758997f.7d3c178bc18b149157b2273502ef4a63.svg",
+        "width": 280,
+        "height": 248,
+        "naturalWidth": 399,
+        "alt": "Check for immediate danger. If present, call for help and start urgent care. If not, assess the change and choose an action. Reassess either way."
+      },
+      {
+        "src": "/exams/rex-pn/cheat-sheet/figures/fig-transfusion-reaction-36784a21fc9aece4.5e34bc85d327f7e74682dc9210f6d315.svg",
+        "width": 250,
+        "height": 391,
+        "naturalWidth": 250,
+        "alt": "Stop the blood, assess airway, breathing and circulation and get help, preserve IV access with new tubing per protocol, then notify the team and follow the reaction process."
+      },
+      {
+        "src": "/exams/rex-pn/cheat-sheet/figures/fig-sinus-bradycardia-1a10d11ffe00bd8c.85b50a78f9eaba4d025767a1d3aeffbc.svg",
+        "width": 280,
+        "height": 131,
+        "naturalWidth": 320,
+        "alt": "A regular sinus teaching trace has a P wave before every narrow QRS. Successive R peaks are 1.25 seconds apart, corresponding to 48 beats per minute; QRS duration is 0.08 second."
+      },
+      {
+        "src": "/exams/rex-pn/cheat-sheet/figures/fig-monomorphic-vt-dfff2bdf6f4a4390.ea8a0744b074608773417ba4b69d7f03.svg",
+        "width": 280,
+        "height": 131,
+        "naturalWidth": 320,
+        "alt": "A monomorphic ventricular tachycardia teaching trace has repeating broad QRS complexes 0.16 second wide at 180 per minute, without discernible P waves. A pulse cannot be determined from the trace."
+      },
+      {
+        "src": "/exams/rex-pn/cheat-sheet/figures/fig-ventricular-fibrillation-011eb4c13ca322e3.16c05a558980d78d3f86d4c8915761e8.svg",
+        "width": 280,
+        "height": 131,
+        "naturalWidth": 320,
+        "alt": "A ventricular fibrillation teaching trace has irregular varying deflections without identifiable organized QRS complexes. Assess the client and pulse promptly; artifact can mimic the monitor pattern."
+      }
+    ],
+    "fullPdfDownload": {
+      "status": 200,
+      "sha256": "ecefd175a9c3e7a8eed63a294589786974cbbc466ccf61cf945c9fe53c6c25af",
+      "matchesBundle": true
+    },
+    "browserErrors": [],
+    "ownedBrowserClosed": true,
+    "ownedServerClosed": true
+  },
+  "productionOmission": {
+    "allSixPrivatePagesAbsent": true,
+    "fullPdfAbsent": true
+  },
+  "preservedTitle": "REx-PN Cheat Sheet: Quick Review and Quick Reference",
+  "websiteDeployed": false,
+  "appOrFirebaseChanges": false,
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  },
+  "svgSubmission": {
+    "batchId": "batch_6b229417b8748190a4c7b63838b65649",
+    "creationResponseStatus": "validating",
+    "run": "/Users/fe/Projects/flutter/tokenizer-db/docs/cheat-sheets/growth/Scrubs/rex-pn/sheets/Scrubs/rex-pn",
+    "inputSha256": "950dcb0f76ffe9504d29ef5ee3685cc525d2c2e071ada386cd0e7f526d068681",
+    "freshStatusGets": 0,
+    "mandatoryStop": true
+  }
+}
