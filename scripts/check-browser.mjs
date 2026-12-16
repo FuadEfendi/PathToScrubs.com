@@ -87,6 +87,8 @@ const report = {
     : 'Public website, checklist, and /app/ holding page.',
   checks: [], screenshots: [], errors: [], externalRequests: [], failedRequests: [], httpFailures: [],
   stubbedAnalyticsRequests: 0,
+  stubbedRatingRequests: 0,
+  ratingScope: 'The optional public ratings feed is stubbed as unavailable (204); this runner checks its hidden fallback, not live rating values.',
   cleanup: { contextsClosed: 0, browserClosed: false, serverStarted: !options.base, serverClosed: false },
 };
 let browser;
@@ -124,6 +126,14 @@ async function makeContext(width, { javaScriptEnabled = true } = {}) {
     if (url.href === analyticsLoader && route.request().resourceType() === 'script') {
       report.stubbedAnalyticsRequests += 1;
       await route.fulfill({ contentType: 'text/javascript', body: '' });
+      return;
+    }
+    if (url.href === 'https://masteryexamprep.com/api/rating-summary?app=scrubs'
+        && route.request().method() === 'GET' && route.request().resourceType() === 'fetch') {
+      // Keep isolated layout checks deterministic and exercise the optional
+      // badge's unavailable-data path. No rating values are invented or sent.
+      report.stubbedRatingRequests += 1;
+      await route.fulfill({ status: 204, headers: { 'access-control-allow-origin': baseURL }, body: '' });
       return;
     }
     if (appPreview && url.origin === baseURL && url.pathname === '/app/flutter_bootstrap.js') {
@@ -600,7 +610,8 @@ try {
     assert.equal(report.failedRequests.length, 0, 'Failed resource requests');
     if (analyticsLoader) assert(report.stubbedAnalyticsRequests > 0, 'Expected the configured website Analytics loader');
     assert.equal(report.httpFailures.length, 0, 'HTTP resource failures');
-    return { localFontFiles: fonts.size, externalRequests: 0, browserErrors: 0 };
+    return { localFontFiles: fonts.size, externalRequests: 0, browserErrors: 0,
+      optionalRatingUnavailableResponses: report.stubbedRatingRequests };
   });
 } catch (error) {
   report.checks.push({ name: 'Browser verification setup', status: 'fail', error: error.message });

@@ -1,0 +1,33 @@
+{
+  "checkedAtUtc": "2026-12-16T19:26:32.266794+00:00",
+  "examId": "rex-pn",
+  "status": "COMBINED_RELEASE_SOURCE_QA_PASS",
+  "precedingSourceCommit": "04880a784bc7f282dbe17104aecffb8ed613f356",
+  "preservedOwnerCommit": "9f136144ad65b1b357684a57b1f9e774ecaec4d0",
+  "websiteTests": {
+    "passed": 19,
+    "failed": 0
+  },
+  "browserReview": "combined-browser-review.json",
+  "socialReview": "combined-social.json",
+  "socialVisual": "Exact REx-PN1200×630PNG and600×315feed preview primary reviewed; mist/deepteal,code,Ontario/BC2027subtitle andbrand legible. Evergreen art reused without changingbytes.",
+  "testHarnessCorrection": {
+    "source": "scripts/check-browser.mjs",
+    "sha256": "2c688cfb7ddf648727e5a389d09f9ab96f27a77c80602109ebe708fed063c20f",
+    "reason": "Owner-added optional publicratingsrequest was counted as an unexpected externalasset. Isolatedbrowser checks now explicitlyreturn204foronlytheexactGET/fetch URL, exercisehiddenfallback andreportstubcount. Unexpectedexternalasset/networkchecks unchanged; neitherlivevalue norprovideravailabilityisclaimed.",
+    "precedingFailurePreserved": "/Users/fe/Projects/flutter/tokenizer-db/.local-qa/tasks/scrubs-growth/rex-pn-phase1-delivery-20261216-1738z/542cbc02-d728-4717-867d-76518cc69b34/website/final-browser/browser-review.json"
+  },
+  "sourceAndRenderReuse": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/ncsbn/rex-pn/qa/growth-phase1-delivery-20261216-1738z/website-preparation/exact-content-reuse-after-baseline-refresh.json",
+    "sha256": "f328ac9d49b803e1ebef08e964293bde431f43353ff4ce4da88529a53895c952"
+  },
+  "websiteReleaseGate": "PASS;41pagefullPDF/6pagecompact/sixSVGs",
+  "deployment": "Pending authorized upload and live comparison",
+  "appBuild": false,
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  }
+}
