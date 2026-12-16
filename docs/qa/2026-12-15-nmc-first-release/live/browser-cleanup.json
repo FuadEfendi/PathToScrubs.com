@@ -1,0 +1,12 @@
+{
+  "atUtc": "2026-12-16T03:11:29.718Z",
+  "closedTabs": [
+    "2094051277",
+    "2094051295",
+    "2094051307",
+    "2094051323"
+  ],
+  "remainingOwned": [],
+  "viewportReset": true,
+  "method": "Normalwebsite/app tabs closed through tab.close; twoPDFsclosedusing documentedmanagement.tabs.remove by exactownedIDs after matchingcurrentURLs. EvernotePDFiframe blockedpage-level API. No user tabs closed."
+}

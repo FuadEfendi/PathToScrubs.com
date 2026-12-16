@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-16T03:17:00.321458+00:00",
+  "reviewedBy": "Primary Codex active session /542cbc02-d728-4717-867d-76518cc69b34",
+  "postSha256": "a2de98bfb32e3e94dbdaf0d77d1dbeb769417a70d16abdee4af55669d62cdb93",
+  "imageSha256": "ccb1533680a8b7ec69bed42c014361a6ca6a63cb8237d6f7951fd37172b99d30",
+  "captionReviewed": true,
+  "imageReviewed": true,
+  "sourceLinksReviewed": true,
+  "releaseKind": "first_launch",
+  "counts": {
+    "previous": 0,
+    "additions": 300,
+    "replacements": 0,
+    "total": 300
+  },
+  "finding": "Releaseandlearnerbenefit precedefirstlink;directexactRNA topics firstURL/carddestination. SubjecttagsNMC/RNA/Nursingonly,nostore/company/sitehashtags. ExactQuestion4 respiratorychartseenlive390:RR16/20/24,SpO291/90/91,O21/2/4;keyurgentclinicalreview andfullrationalesmatchacceptedsource/manifest. Publicclinicalcaseisexamstudy,notindividualpatientadvice.",
+  "artwork": "ActualNMC CBT RNA1200x630PNG reviewed,distinctsitecard/livebytes/MIME andmetadata verified. Fulltitlepreserved,readablesubtitle/domain and mist/deepteal art.",
+  "resources": "Full37page andcompact6pagePDFsexported/downloadedfromactualproductionlinksandexacthashmatched.",
+  "wordingAdjustment": "Offlinecheckerdoesnotrecognise300originalsingle-answerquestions asresultingtotal; simplifiedto300questions while retainingformatinadjacentsentence."
+}

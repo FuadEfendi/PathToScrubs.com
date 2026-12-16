@@ -19,8 +19,13 @@
   "browser": "Existing general purposebuiltisolatedrunnerPASS; new sample normalChrome10expandedanswers/390SVGs/320200%text reviewed. Additional liveclient checks pending.",
   "pdfReview": "3changedpages primaryread;34exactpixelpages reuse complete priorQA",
   "social": "Exact1200x630NMC CBT RNA art viewed; mist/deepteal readable; sitecard retained.",
-  "publication": "Notyetdeployedthisvisit; separate livegate follows commit/push.",
+  "publication": "QBank and pairedwebsite/App/LinkedInverified; missing-onlyglossaryseparate",
   "noNewQuestionSubmission": true,
   "normalBrowserChecks": 18,
-  "localPdfGate": "PASS37/6"
+  "localPdfGate": "PASS37/6",
+  "liveHandoff": "live/live-release-verified.json",
+  "linkedin": {
+    "status": "published_verified",
+    "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7538804410844602368/"
+  }
 }

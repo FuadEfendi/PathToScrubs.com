@@ -1,0 +1,32 @@
+{
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "reviewedAtUtc": "2026-12-16T03:17:00.569311+00:00",
+  "planSha256": "4fdffcc22f4fec492738c7f062e107a51ef25009468224917b888bd5699411ae",
+  "evidencePath": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/65ab90145637015928d4ed2bed04eedc76a692517dee9f4c37990bfc57b723cd/editorial.json",
+  "evidenceSha256": "1f1b7a9c0ac98fa5c46691d72d83233002744d1d8baead54e94817a3c362989f",
+  "announcementChecks": {
+    "kind": "launch",
+    "counts": {
+      "corrections": 0,
+      "removals": 0,
+      "restorations": 0,
+      "previous": 0,
+      "additions": 300,
+      "replacements": 0
+    },
+    "receiptCountsChecked": [
+      "additions",
+      "replacements",
+      "total"
+    ],
+    "total": 300,
+    "unit": "questions",
+    "sampleIdentity": {
+      "url": "https://pathtoscrubs.com/exams/nmc-cbt-rna/free-practice-exam/#question-nmc_nmc-cbt-rna_t4_s4_lo2_JUDGE-MCQ-P",
+      "itemAnchor": "question-nmc_nmc-cbt-rna_t4_s4_lo2_JUDGE-MCQ-P",
+      "sourceId": "nmc_nmc-cbt-rna_t4_s4_lo2_JUDGE-MCQ-P",
+      "sourceHash": "7cea4c75006678e2ca143b5a6c4d705cfd74cca863025702250e25621157307d",
+      "renderedSha256": "1338b9509215a749dd643ec5f3a19d483055b6a04e3fa114d98420c4cd68c34e"
+    }
+  }
+}

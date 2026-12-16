@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "examId": "nmc-cbt-rna",
+  "website": [
+    "DirectoryseparateNMCregistrationsection",
+    "ActualNMCproviderandclinicaldirectory",
+    "Representedhomepage/footer",
+    "Sitemapexactcanonicalhub"
+  ],
+  "LibraryQueries": [
+    "Adult Nursing",
+    "RNA",
+    "NMC CBT \u00b7 Adult Nursing (RNA)"
+  ],
+  "evidence": [
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-phase1-delivery-20261216/release/website-live.json",
+      "sha256": "3250dd6fc56d1f8255a458f709f821db766a179b14ec8985715d65078e1675a4"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-phase1-delivery-20261216/release/app-browser.json",
+      "sha256": "7cb89104f7b928641cf3564854d40d1e0084b95efac0d585672e32e3a6594b64"
+    }
+  ],
+  "practiceDirectory": "Inapplicable: nine Mastery directories excludeScrubs; pairedsiteowningroutesupdated."
+}

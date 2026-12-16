@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "application": "Scrubs",
+  "examId": "nmc-cbt-rna",
+  "publishedItemCount": 300,
+  "itemUnit": "questions",
+  "checkedAt": "2026-12-16T03:15:33.528339+00:00",
+  "workflow": "Growth",
+  "checks": {
+    "websitePublished": true,
+    "webAppServing": true,
+    "discoveryVerified": true,
+    "countsVerified": true,
+    "publicSampleVerified": true,
+    "socialPreviewVerified": true
+  },
+  "hubUrl": "https://pathtoscrubs.com/exams/nmc-cbt-rna/",
+  "sampleUrl": "https://pathtoscrubs.com/exams/nmc-cbt-rna/free-practice-exam/#question-nmc_nmc-cbt-rna_t4_s4_lo2_JUDGE-MCQ-P",
+  "updateUrl": "https://pathtoscrubs.com/exams/nmc-cbt-rna/updates/#release-2026-12-15",
+  "deployment": {
+    "origin": "https://pathtoscrubs.com",
+    "sourceCommit": "15d7e0a2f4fc3c5d6126140c0f79e5e0ee5b0042",
+    "versionId": "aef8aaee-db56-476a-9e9b-4d5caa6d0af0"
+  },
+  "socialImages": {
+    "site": {
+      "url": "https://pathtoscrubs.com/images/social/site-01ee8cdf32251b31.png",
+      "sha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "width": 1200,
+      "height": 630
+    },
+    "exam": {
+      "url": "https://pathtoscrubs.com/images/social/nmc-cbt-rna-7b5796d331c3f8b6.png",
+      "sha256": "ccb1533680a8b7ec69bed42c014361a6ca6a63cb8237d6f7951fd37172b99d30",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "evidence": [
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-phase1-delivery-20261216/release/website-live.json",
+      "sha256": "3250dd6fc56d1f8255a458f709f821db766a179b14ec8985715d65078e1675a4"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-phase1-delivery-20261216/release/app-browser.json",
+      "sha256": "7cb89104f7b928641cf3564854d40d1e0084b95efac0d585672e32e3a6594b64"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-phase1-delivery-20261216/release/discovery.json",
+      "sha256": "577e74c5d7a4ecffb8501717cc92f5f3e77408e1fb36e366012a621269dea82d"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-phase1-delivery-20261216/release/counts.json",
+      "sha256": "0aea9f0721c42d83683f54f5c40bcb90037ef34fb56902a74960f228f5309b23"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-phase1-delivery-20261216/release/sample.json",
+      "sha256": "ee54e5f134a302372d25ad88c8c30546e76a72792873ebea5e92b4141a3188de"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-phase1-delivery-20261216/release/social.json",
+      "sha256": "4d4e941f3ca2cf6ead67bfdfccd457ca6aa57da361ac1680a94835aeb17cc3c0"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-phase1-delivery-20261216/release/backend-count.json",
+      "sha256": "3003b1b1f0666bcbe5956f0eb14c456947d18ac47c2f226bc9a91c8f7a3fe261"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-phase1-delivery-20261216/release/catalog-count.json",
+      "sha256": "f19d58c75cfc63332b557cbfe4ee429e0953d47752794ab1bf65355cf89b792b"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-phase1-delivery-20261216/release/serving-index-count.json",
+      "sha256": "3b5d18fa39bb39a94da6cc92e8eae54da3c02029c0eb941b526a28a4f3dac152"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-phase1-delivery-20261216/release/website-hub-observation.json",
+      "sha256": "8f8235812772410b48859bcd7ffd2b6bf573b805aade648e59165c15e1e00e4c"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-phase1-delivery-20261216/release/app-browser.json",
+      "sha256": "7cb89104f7b928641cf3564854d40d1e0084b95efac0d585672e32e3a6594b64"
+    }
+  ],
+  "linkedinPublication": "Separate REST publisher and published_verified receipt required after this gate."
+}

@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "environment": "released",
+  "application": "Scrubs",
+  "examId": "nmc-cbt-rna",
+  "browser": "Connected normal Chrome, browser3, existing designated QA application account verified",
+  "runtimeVersion": "2.7.9 (59)",
+  "checkedAt": "2026-12-16T03:09:16.332Z",
+  "url": "https://pathtoscrubs.com/app/#/topic-selection/nmc-cbt-rna",
+  "visibleCount": 300,
+  "topicSelectionVerified": true,
+  "libraryQueries": [
+    "Adult Nursing",
+    "RNA",
+    "NMC CBT · Adult Nursing (RNA)"
+  ],
+  "checks": {
+    "libraryFound": true,
+    "exactBankLaunch": true,
+    "questionServing": true,
+    "renderSmoke": true
+  },
+  "topicCounts": [
+    39,
+    45,
+    26,
+    37,
+    39,
+    26,
+    26,
+    26,
+    18,
+    18
+  ],
+  "servedObservations": [
+    {
+      "sourceId": "nmc_nmc-cbt-rna_t1_s1_lo1_JUDGE-MCQ-P",
+      "match": "Unique complete visible medicine-cup stem, image, four answer meanings and calculation10+3×2=16mL match accepted/published source.",
+      "desktop": "Inline and enlarged originalSVG readable; allfour rationales and worked maths read.",
+      "mobile": "390x844 fresh initialization, scale1: inlinecup and selected16mL answer, scrollable explanation/rationales and rendered maths read."
+    },
+    {
+      "stem": "An adult is prescribed 500 mL of sodium chloride 0.9% solution by intravenous gravity infusion over 2 hours 30 minutes.",
+      "observation": "Next progresses to2of10 with67drops/min amongfourchoices; no second response submitted."
+    }
+  ],
+  "accessPath": "Ordinary authorized QA free practice,1session/10questions. One selected/revealed response followed byNext; no full result submitted, no allowance reset. Existing NNAAP1of10 draft observed and untouched.",
+  "preferences": "Auto-favorite triggered by initialdirectentry was immediately undone. No theme/reading/useraccount changes.",
+  "mobileTransition": "Changing fromnativeDPR2 desktop toDPR1 emulation initially leftFlutterview780wide inside390viewport. Reloadofsameprotectedrequest at390 initialized390x844 correctly; no app/source repair. Transitioncapture is superseded by app-mobile-refreshed.jpg.",
+  "limits": "Releasedclient smoke is one free-topic session, not fullpremium audit or320/200%fullscreenPASS. Separate existing local320/200%chromeoverflow documented in rendering/primary-visual-acceptance.json; not an app-release hold."
+}

@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "examId": "nmc-cbt-rna",
+  "cards": {
+    "site": {
+      "url": "https://pathtoscrubs.com/images/social/site-01ee8cdf32251b31.png",
+      "sha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "width": 1200,
+      "height": 630
+    },
+    "exam": {
+      "url": "https://pathtoscrubs.com/images/social/nmc-cbt-rna-7b5796d331c3f8b6.png",
+      "sha256": "ccb1533680a8b7ec69bed42c014361a6ca6a63cb8237d6f7951fd37172b99d30",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "visualReview": "ExactsiteandNMC1200x630PNGs viewed:mist/deepteal,distinctNMC CBT RNA label,readablesubtitle/domain/brand,unclippedillustration;feedpreviewlegible. Fullpage titlepreserved.",
+  "evidence": [
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-phase1-delivery-20261216/release/social-live.json",
+      "sha256": "8862db7afe71450999574fdf509c5b55e43a34e526258645a6f1a7b49c74a867"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-phase1-delivery-20261216/release/website-live.json",
+      "sha256": "3250dd6fc56d1f8255a458f709f821db766a179b14ec8985715d65078e1675a4"
+    }
+  ]
+}

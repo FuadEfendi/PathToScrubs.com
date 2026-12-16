@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "checkedAtUtc": "2026-12-16T03:16:30.141630+00:00",
+  "pages": {
+    "hub": {
+      "url": "https://pathtoscrubs.com/exams/nmc-cbt-rna/",
+      "sha256": "fa3ee18880b0bab67868307d99505a7e9a937bd55364bcb40806cd473fd7e6f5"
+    },
+    "update": {
+      "url": "https://pathtoscrubs.com/exams/nmc-cbt-rna/updates/#release-2026-12-15",
+      "sha256": "e266b19d8ecd1f10bf74966c431e3dc5fcaa61767d6bd1138781cca2d2e32c3c"
+    },
+    "sample": {
+      "url": "https://pathtoscrubs.com/exams/nmc-cbt-rna/free-practice-exam/#question-nmc_nmc-cbt-rna_t4_s4_lo2_JUDGE-MCQ-P",
+      "sha256": "2caaad9c14dc1cb1bdeaf6e46dc645d6f21e98b12c7cbaa749e2f778771af740",
+      "sampleIdentity": {
+        "url": "https://pathtoscrubs.com/exams/nmc-cbt-rna/free-practice-exam/#question-nmc_nmc-cbt-rna_t4_s4_lo2_JUDGE-MCQ-P",
+        "itemAnchor": "question-nmc_nmc-cbt-rna_t4_s4_lo2_JUDGE-MCQ-P",
+        "sourceId": "nmc_nmc-cbt-rna_t4_s4_lo2_JUDGE-MCQ-P",
+        "sourceHash": "7cea4c75006678e2ca143b5a6c4d705cfd74cca863025702250e25621157307d",
+        "renderedSha256": "1338b9509215a749dd643ec5f3a19d483055b6a04e3fa114d98420c4cd68c34e"
+      }
+    },
+    "app": {
+      "url": "https://pathtoscrubs.com/app/#/topic-selection/nmc-cbt-rna",
+      "sha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "qualification": "HTTP entry only; route execution requires bound released-browser QA"
+    }
+  },
+  "image": {
+    "url": "https://pathtoscrubs.com/images/social/nmc-cbt-rna-7b5796d331c3f8b6.png",
+    "sha256": "ccb1533680a8b7ec69bed42c014361a6ca6a63cb8237d6f7951fd37172b99d30",
+    "mime": "image/png",
+    "width": 1200,
+    "height": 630
+  }
+}

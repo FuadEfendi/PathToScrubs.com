@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "examId": "nmc-cbt-rna",
+  "count": 10,
+  "diagramCount": 3,
+  "manifest": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/public-samples/nmc-cbt-rna-initial-20261216.json",
+    "sha256": "2989c35d0f601be2f7779960e92d1239c94ba86ab3b7792b145e7465740d8f36"
+  },
+  "rawLiveHtml": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-phase1-delivery-20261216/release/target-http/exams__nmc-cbt-rna__free-practice-exam.html",
+    "sha256": "2caaad9c14dc1cb1bdeaf6e46dc645d6f21e98b12c7cbaa749e2f778771af740"
+  },
+  "liveBrowserSnapshot": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-phase1-delivery-20261216/release/sample-live-expanded.txt",
+    "sha256": "229c8b751f6dc8738481a730d9604a70aa7a340d119e20030c6214590c70c6fa"
+  },
+  "reviewedExample": {
+    "sourceId": "nmc_nmc-cbt-rna_t4_s4_lo2_JUDGE-MCQ-P",
+    "sourceHash": "7cea4c75006678e2ca143b5a6c4d705cfd74cca863025702250e25621157307d",
+    "answer": "Urgentclinicalreview:respiratoryrate16\u219224andoxygen1\u21924L/min despiteSpO291/90/91%.",
+    "finding": "ExactliveQuestion4,threeplotexhibit,fouroptions,keyC andfullrationale matchcanonicalacceptedsource; shown390pxwithreadabledata."
+  },
+  "pdfs": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-phase1-delivery-20261216/release/browser-downloads.json",
+    "sha256": "eea7a9c7f2d2764a82a2c4c2dc5c0d6955f87d766af148b60e42515be04a6b15"
+  },
+  "updates": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-phase1-delivery-20261216/release/updates-live.txt",
+    "sha256": "dc6698680ab0b04a2834cc62a520cdae4d40b1612cccc1fb188ccf18b69c6285"
+  },
+  "acceptedResources": {
+    "fullPages": 37,
+    "compactPages": 6,
+    "svgSheets": 6
+  }
+}

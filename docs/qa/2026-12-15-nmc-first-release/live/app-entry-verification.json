@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "environment": "released",
+  "application": "Scrubs",
+  "examId": "nmc-cbt-rna",
+  "url": "https://pathtoscrubs.com/app/#/topic-selection/nmc-cbt-rna",
+  "browser": "Connected normal Chrome, browser3, existing designated QA application account verified",
+  "checkedAt": "2026-12-16T03:09:16.332Z",
+  "topicSelectionVerified": true,
+  "observations": "DirectURL loaded exact RNA title and current topic counts; samebank independently found byfullcatalogtitle andRNA. Saved app-entry-ax.txt/app-entry.jpg and complete topic counts."
+}
