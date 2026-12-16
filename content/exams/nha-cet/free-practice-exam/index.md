@@ -401,6 +401,6 @@ Which electrical finding is supported by the sequence of markers and waveforms?
 
 ## Continue your practice
 
-[Open NHA CET and choose a topic](/app/#/topic-selection/nha-cet). The app offers one free practice session per exam; paid access is required for mocks. Use the [study plan](../study-plan/) to investigate a missed concept, or download the [full review and printable reference sheets](../cheat-sheet/).
+[Open NHA CET and choose a topic](/app/#/topic-selection/nha-cet). The app offers [free topic practice](/about/#free-practice-in-the-app). Mocks require paid access. Use the [study plan](../study-plan/) to investigate a missed concept, or download the [full review and printable reference sheets](../cheat-sheet/).
 
 See [Updates & Feedback](../updates/#release-2026-12-15) or [return to NHA CET](../).

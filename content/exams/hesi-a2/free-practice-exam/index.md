@@ -374,4 +374,4 @@ Which valve is held closed at this instant, and which pressure-driven flow does 
 
 ## Keep practicing
 
-Review the explanation for a missed skill, then choose that module in the [HESI A2 app bank](/app/#/quiz-setup/hesi-a2). One free practice session includes up to ten questions. The current bank contains Math 55, Reading 55, Vocabulary 55, Grammar 54, Biology 27, Chemistry 27, and Anatomy and Physiology 27. Select the modules your school requires.
+Review the explanation for a missed skill, then choose that module in the [HESI A2 app bank](/app/#/quiz-setup/hesi-a2). Each free practice session includes up to ten questions. The current bank contains Math 55, Reading 55, Vocabulary 55, Grammar 54, Biology 27, Chemistry 27, and Anatomy and Physiology 27. Select the modules your school requires.

@@ -417,6 +417,6 @@ Start with the lipid panel: only `S7` meets both the 0.8 mL minimum and the refr
 
 ## Continue your practice
 
-[Open NHA CPT practice](/app/#/quiz-setup/nha-cpt) for the 300-question bank. The app offers one free practice session per exam; paid access is required for mocks. Use the [study plan](../study-plan/) to investigate a missed concept, or download the [full review and printable reference sheets](../cheat-sheet/).
+[Open NHA CPT practice](/app/#/quiz-setup/nha-cpt) for the 300-question bank. The app offers [free topic practice](/about/#free-practice-in-the-app). Mocks require paid access. Use the [study plan](../study-plan/) to investigate a missed concept, or download the [full review and printable reference sheets](../cheat-sheet/).
 
 See [Updates & Feedback](../updates/#release-2026-12-14) or [return to NHA CPT](../).

@@ -17,7 +17,7 @@ The NHA CPT bank now offers **300 original single-answer questions** covering Sa
 
 This release adds **300 questions**, with **0 replacements** and no removed questions. Worked explanations cover the best answer and every alternative. Practice includes patient communication, specimen identification, anatomical relationships, safe collection technique, device instructions, timing, volume planning and processing decisions. Original schematics, tables and calculations support the relevant questions.
 
-[Try ten free sample questions](../free-practice-exam/) or [open CPT practice](/app/#/quiz-setup/nha-cpt). The app offers one free practice session per exam; paid access is required for mocks. The existing [32-page full review and six-page printable reference PDF](../cheat-sheet/) remain available alongside the six A4 SVG sheets.
+[Try ten free sample questions](../free-practice-exam/) or [open CPT practice](/app/#/quiz-setup/nha-cpt). The app offers [free topic practice](/about/#free-practice-in-the-app). Mocks require paid access. The existing [32-page full review and six-page printable reference PDF](../cheat-sheet/) remain available alongside the six A4 SVG sheets.
 
 The independent knowledge bank follows NHA's 2024 job-analysis plan for the updated examination released January 7, 2026. Check NHA's eligibility and documented live-collection requirements separately; question practice does not perform or certify those procedures.
 

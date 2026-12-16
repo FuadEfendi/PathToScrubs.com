@@ -1,0 +1,9 @@
+{{- $p := site.Data.free_practice -}}
+{{- if $p.expandedPreview -}}
+Each account gets {{ int $p.practiceSessions }} free practice sessions per exam bank. Repeat a topic or choose a different one each time. In regular practice, each session gives you up to {{ int $p.questionsPerStart }} questions from a pool of up to {{ int $p.questionsPerTopic }} per topic. The app prioritizes questions you haven’t seen, but questions can repeat. Where case practice is available, a session includes up to {{ int $p.vignettesPerStart }} vignettes or {{ int $p.essaysPerStart }} essay case.
+{{- else -}}
+The app shows the remaining free practice allowance for each exam bank. All topics in the bank share that allowance. Questions can repeat.
+{{- end }}
+Each new session uses one start, even if you leave without submitting. Resuming an unfinished session does not use another start. Changing topics does not reset the allowance. Website samples do not use any starts.
+
+You can read explanations during free practice and keep your saved score summaries. Reopening saved questions, answers, explanations or case details requires active paid access. You also need paid access for mock exams and for further practice after you use your free starts.

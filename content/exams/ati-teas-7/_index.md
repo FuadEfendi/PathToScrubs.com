@@ -21,7 +21,7 @@ The ATI Test of Essential Academic Skills assesses academic preparation for nurs
 
 ## Practice available now
 
-The released bank has **300 original four-option, single-answer questions** with worked explanations. Start with one free practice session of up to ten questions in a topic you want to strengthen.
+The released bank has **300 original four-option, single-answer questions** with worked explanations. Try up to ten questions per free practice session in a topic you want to strengthen.
 
 | Practice topic | Released questions |
 | --- | ---: |

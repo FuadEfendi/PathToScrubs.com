@@ -388,6 +388,6 @@ While the first volunteer continues cooling the participant, what should the sec
 
 ## Keep practising
 
-Use the deciding step in an explanation to choose your next exercise, then check the method on fresh work. The [NEX app bank](/app/#/quiz-setup/nln-nex) contains Verbal 103, Mathematics 83 and Science 114 questions. One free practice session includes up to ten questions. The [study plan](../study-plan/) helps turn a specific error into a useful correction and fresh check.
+Use the deciding step in an explanation to choose your next exercise, then check the method on fresh work. The [NEX app bank](/app/#/quiz-setup/nln-nex) contains Verbal 103, Mathematics 83 and Science 114 questions. Each free practice session includes up to ten questions. The [study plan](../study-plan/) helps turn a specific error into a useful correction and fresh check.
 
 [Return to the NEX overview](../)

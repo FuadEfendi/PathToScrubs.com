@@ -46,7 +46,7 @@ The released HESI A2 bank has **300 original four-option, single-answer question
 | Chemistry | 27 |
 | Anatomy and Physiology | 27 |
 
-[Open HESI A2 in the practice app](/app/#/quiz-setup/hesi-a2) or try the [ten sample questions with answers and explanations](free-practice-exam/) on this website. Start with one free practice session of up to ten questions in a module you want to strengthen.
+[Open HESI A2 in the practice app](/app/#/quiz-setup/hesi-a2) or try the [ten sample questions with answers and explanations](free-practice-exam/) on this website. Try up to ten questions per free practice session in a module you want to strengthen.
 
 This first bank supports academic module practice. It does not cover the separate Critical Thinking assessment or personal assessments, reproduce every official response control, or predict an admissions score. Follow your school's module and testing requirements.
 

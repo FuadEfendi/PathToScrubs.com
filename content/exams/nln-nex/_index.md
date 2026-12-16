@@ -38,7 +38,7 @@ The NEX bank has **300 original four-option, single-answer questions** with work
 | Mathematics | 83 |
 | Science | 114 |
 
-[Open NEX in the practice app](/app/#/quiz-setup/nln-nex) or try the [ten sample questions with answers and explanations](free-practice-exam/) on this website. One free practice session includes up to ten questions. Choose a subject and use the explanation for a missed skill to plan your next exercise.
+[Open NEX in the practice app](/app/#/quiz-setup/nln-nex) or try the [ten sample questions with answers and explanations](free-practice-exam/) on this website. Each free practice session includes up to ten questions. Choose a subject and use the explanation for a missed skill to plan your next exercise.
 
 These are academic practice questions, not an official NEX administration or a prediction of your admissions score. A short set does not reproduce a complete official subject test.
 
