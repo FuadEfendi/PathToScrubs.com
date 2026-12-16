@@ -436,8 +436,14 @@ try {
       await screenshot(page, `${width}-app-entry`);
     } else {
       const content = await page.locator('main').innerText();
-      assert.match(content, /practice app and question banks aren.t available yet/i);
-      assert.match(content, /nothing to purchase today/i);
+      assert.match(content, /Your nursing entrance practice Library/i);
+      assert.equal(await page.locator('main a[href="/exams/"]').count(), 1);
+      assert.equal(await page.locator('main a[href="/getting-started/"]').count(), 1);
+      const nativeEntry = page.locator(
+        'meta[name="apple-itunes-app"], [data-ios-exam], a[data-ios-destination], ' +
+        'a[href^="https://open.pathtoscrubs.com/"], a[href^="ca.tokenizer.mastery.scrubs:"]');
+      assert.equal(await nativeEntry.count(), 0,
+        'The Library holding page has no exam-specific Smart App Banner or native link');
       assert.equal(await page.locator('main form, main input[type="email"], main input[type="password"]').count(), 0, 'The holding page collects no account or purchase details');
       assert.equal(await page.getByRole('button', { name: /buy|purchase|checkout|subscribe|start trial/i }).count(), 0, 'No active checkout button');
       assert.equal(await page.getByRole('link', { name: /buy now|purchase|checkout|subscribe|start trial/i }).count(), 0, 'No active checkout link');
