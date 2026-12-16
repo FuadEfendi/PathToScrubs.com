@@ -1,0 +1,53 @@
+{
+  "verified": true,
+  "websiteSourceCommit": "a0e444e3b5746dcfbe0e0971db465b1dfc24cf39",
+  "databaseSourceCommit": "698210f67342ae9b442312df66de3558c3c5a28a",
+  "sourcePushesVerified": true,
+  "cloudflareVersion": "c669652b-31ed-4671-96fc-b529128e80b8",
+  "service": "pathtoscrubs-com",
+  "domain": "pathtoscrubs.com",
+  "checkedAtUtc": "2026-12-16T14:59:36.894900+00:00",
+  "liveReadback": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/ncsbn/rex-pn/qa/growth-svg-delivery-20261216-1433z/live-readback.json",
+  "articlePublicationReceipt": "/Users/fe/Projects/flutter/tokenizer-db/docs/cheat-sheets/growth/Scrubs/rex-pn/delivery/batch_6b221fcbc5e48190aaa5b81c2350a54b/Scrubs/rex-pn/publication.json",
+  "svgPublicationReceipt": "/Users/fe/Projects/flutter/tokenizer-db/docs/cheat-sheets/growth/Scrubs/rex-pn/sheets/Scrubs/rex-pn/delivery/batch_6b229417b8748190a4c7b63838b65649/Scrubs/rex-pn/publication.json",
+  "fullPdfPages": 41,
+  "referenceSheetPages": 6,
+  "allEightDownloadHashesVerified": true,
+  "nativeBrowserPdfDownloads": [
+    {
+      "file": "rex-pn-cheat-sheet-full.pdf",
+      "matches": true
+    },
+    {
+      "file": "rex-pn-cheat-sheet.pdf",
+      "matches": true
+    }
+  ],
+  "appBundleUnchanged": [
+    {
+      "file": "index.html",
+      "sha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "unchanged": true
+    },
+    {
+      "file": "flutter_bootstrap.js",
+      "sha256": "ca4eac92c79cb0ae6cc9fefa4b03db7621542cfca76c7768e4681a2cc4181a27",
+      "unchanged": true
+    },
+    {
+      "file": "main.dart.js",
+      "sha256": "c7a5d7b1e6e789fc6bfc603b71425e02089cf1e6437566c15da57adb45eb6140",
+      "unchanged": true
+    }
+  ],
+  "firebaseChanges": false,
+  "appBuildOrNewAppRelease": false,
+  "sampleDraftOmitted404": true,
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  },
+  "announcement": "No QBank launch trigger yet. First accepted question release owns the direct-app LinkedIn announcement and glossary follow-through."
+}

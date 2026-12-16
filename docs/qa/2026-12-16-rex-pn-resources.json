@@ -1,6 +1,6 @@
 {
   "examId": "rex-pn",
-  "stage": "resource_release_prepared",
+  "stage": "resource_release_verified",
   "resourceReview": {
     "resourceReview": {
       "examId": "rex-pn",
@@ -8,7 +8,7 @@
       "visit": "rex-pn-svg-delivery-20261216-1433z",
       "phase": null,
       "route": "/exams/rex-pn/",
-      "stage": "resources_release_prepared",
+      "stage": "resources_release",
       "roles": {
         "hub": {
           "disposition": "updated",
@@ -16,7 +16,7 @@
           "sha256": "1f02449b982e8051ffc91b14b8995e7600e3db3ba36f3fe494dc1ef1879bf46a",
           "draft": false,
           "finding": "Exact Ontario/BC2027 identity and official list; four usable resource links plus Updates; question bank/sample explicitly in preparation.",
-          "deliveryState": "local_qa_complete"
+          "deliveryState": "published_resources"
         },
         "exam-blueprint": {
           "disposition": "reviewed",
@@ -24,7 +24,7 @@
           "sha256": "1c8a178a4c3d7382bc17992eb97cf573558bcbda320059ed665ad854f38350b7",
           "draft": false,
           "finding": "Eight official ranges and distribution targets connected to practical candidate decisions; CAT and response types qualified.",
-          "deliveryState": "local_qa_complete"
+          "deliveryState": "published_resources"
         },
         "study-plan": {
           "disposition": "reviewed",
@@ -32,7 +32,7 @@
           "sha256": "0c5245470453cb0b128e4a942af37e80a51c83a26543cd4383a4d7596b440c29",
           "draft": false,
           "finding": "Task/error/correction/recheck method plus an original dose-label arithmetic demonstration; no released bank item invented.",
-          "deliveryState": "local_qa_complete"
+          "deliveryState": "published_resources"
         },
         "exam-experience": {
           "disposition": "reviewed",
@@ -40,7 +40,7 @@
           "sha256": "f690e2777efc11b52813b4290dc1c3050f47fc407a3619deda5fd76691be8440",
           "draft": false,
           "finding": "Official CAT length, four-hour budget, partial credit, numeric entry and no return after advancement change rehearsal choices.",
-          "deliveryState": "local_qa_complete"
+          "deliveryState": "published_resources"
         },
         "cheat-sheet": {
           "disposition": "updated",
@@ -48,7 +48,7 @@
           "sha256": "917577dbfa58b92906442af2d7dcd2d87522c36b6715a2a98071e0b1be776e95",
           "draft": false,
           "finding": "Comprehensive accepted article, all five figures,41-page full PDF,six reviewed SVGs and distinct6-page vectorA4compactPDF. All downloads named and browser byte-checked.",
-          "deliveryState": "local_qa_complete",
+          "deliveryState": "published_resources",
           "fullPdf": {
             "file": "rex-pn-cheat-sheet-full.pdf",
             "sha256": "ce9e0e416053c44563931dd85ba4b7fd29cb06517c57c6d476386590b7d25b34"
@@ -118,7 +118,10 @@
     },
     "socialCard": "social-card-review.json",
     "localBrowserQA": "website/browser-checks.json",
-    "livePublication": "pending_checked_source_commit_and_deployment",
+    "livePublication": {
+      "status": "verified",
+      "receipt": "docs/releases/2026-12-16-rex-pn-resources/publication.json"
+    },
     "questionBankPublication": "not_started"
   },
   "articleSha256": "917577dbfa58b92906442af2d7dcd2d87522c36b6715a2a98071e0b1be776e95",
@@ -157,5 +160,57 @@
     "additions": 0,
     "replacements": 0
   },
-  "deployment": "pending"
+  "deployment": {
+    "verified": true,
+    "websiteSourceCommit": "a0e444e3b5746dcfbe0e0971db465b1dfc24cf39",
+    "databaseSourceCommit": "698210f67342ae9b442312df66de3558c3c5a28a",
+    "sourcePushesVerified": true,
+    "cloudflareVersion": "c669652b-31ed-4671-96fc-b529128e80b8",
+    "service": "pathtoscrubs-com",
+    "domain": "pathtoscrubs.com",
+    "checkedAtUtc": "2026-12-16T14:59:36.894900+00:00",
+    "liveReadback": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/ncsbn/rex-pn/qa/growth-svg-delivery-20261216-1433z/live-readback.json",
+    "articlePublicationReceipt": "/Users/fe/Projects/flutter/tokenizer-db/docs/cheat-sheets/growth/Scrubs/rex-pn/delivery/batch_6b221fcbc5e48190aaa5b81c2350a54b/Scrubs/rex-pn/publication.json",
+    "svgPublicationReceipt": "/Users/fe/Projects/flutter/tokenizer-db/docs/cheat-sheets/growth/Scrubs/rex-pn/sheets/Scrubs/rex-pn/delivery/batch_6b229417b8748190a4c7b63838b65649/Scrubs/rex-pn/publication.json",
+    "fullPdfPages": 41,
+    "referenceSheetPages": 6,
+    "allEightDownloadHashesVerified": true,
+    "nativeBrowserPdfDownloads": [
+      {
+        "file": "rex-pn-cheat-sheet-full.pdf",
+        "matches": true
+      },
+      {
+        "file": "rex-pn-cheat-sheet.pdf",
+        "matches": true
+      }
+    ],
+    "appBundleUnchanged": [
+      {
+        "file": "index.html",
+        "sha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+        "unchanged": true
+      },
+      {
+        "file": "flutter_bootstrap.js",
+        "sha256": "ca4eac92c79cb0ae6cc9fefa4b03db7621542cfca76c7768e4681a2cc4181a27",
+        "unchanged": true
+      },
+      {
+        "file": "main.dart.js",
+        "sha256": "c7a5d7b1e6e789fc6bfc603b71425e02089cf1e6437566c15da57adb45eb6140",
+        "unchanged": true
+      }
+    ],
+    "firebaseChanges": false,
+    "appBuildOrNewAppRelease": false,
+    "sampleDraftOmitted404": true,
+    "questionSubmission": {
+      "phases": 0,
+      "questions": 0,
+      "additions": 0,
+      "replacements": 0
+    },
+    "announcement": "No QBank launch trigger yet. First accepted question release owns the direct-app LinkedIn announcement and glossary follow-through."
+  }
 }
