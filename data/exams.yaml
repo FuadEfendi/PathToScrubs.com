@@ -122,3 +122,19 @@
   focus: 300 single-answer practice questions, a full review article, a 35-page full PDF, six A4 SVG reference sheets and a six-page compact PDF
   guidance: Confirm your state's knowledge examination, eligibility, timing and separate skills-testing requirements with Credentia and your state authority.
   official: https://help.credentia.com/en/article/candidate-handbook
+- key: nmc_rna
+  title: NMC CBT RNA
+  full_name: NMC Test of Competence CBT Adult Nursing (RNA)
+  url: /exams/nmc-cbt-rna/
+  category: nursing-registration
+  resources_available: true
+  provider_url: /exams/nmc/
+  provider_label: NMC registration resources
+  status: 300 questions available
+  practice_available: true
+  short: Connect numeracy with accountable adult nursing decisions.
+  description: Prepare for the NMC Adult Nursing CBT with 300 original single-answer questions, worked explanations and ten free samples. Selected-answer numeracy complements the official typed-response practice.
+  subjects: [Numeracy, Professional Accountability, Health Promotion, Assessment, Care, Leadership, Safety, Coordination, Communication, Procedures]
+  focus: 300 single-answer practice questions, a full review article, a 37-page full PDF, six A4 SVG reference sheets and a six-page compact PDF
+  guidance: Confirm your NMC registration pathway and official appointment instructions. Numeracy and clinical parts are assessed separately; practical OSCE assessment remains separate.
+  official: https://www.nmc.org.uk/registration/joining-the-register/toc/toc-nursing-and-midwifery/cbt/

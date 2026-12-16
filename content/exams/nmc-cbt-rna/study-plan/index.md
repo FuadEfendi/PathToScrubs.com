@@ -6,10 +6,10 @@ layout: single
 app_family: scrubs
 resource_category: nursing-registration
 date: 2026-12-15
-draft: true
+draft: false
 ---
 
-Start with the [official RNA practice materials](https://www.pearsonvue.com/us/en/nmc/practicetests.html) and the [two-part blueprint](../exam-blueprint/). Keep a separate record for numeracy and clinical practice because the official parts are assessed separately. Our original question bank is still in preparation.
+Start with the [official RNA practice materials](https://www.pearsonvue.com/us/en/nmc/practicetests.html) and the [two-part blueprint](../exam-blueprint/). Keep a separate record for numeracy and clinical practice because the official parts are assessed separately. Use the [300-question RNA bank](/app/#/topic-selection/nmc-cbt-rna) for selected-answer calculations and nursing decisions, or start with the [ten free samples](../free-practice-exam/). Review feedback during practice, then use timed exam mode to rehearse working under a clock. Keep official typed numeracy and separately assessed parts as distinct checkpoints.
 
 ## Establish a useful starting point
 

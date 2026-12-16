@@ -7,7 +7,7 @@ math: true
 app_family: scrubs
 resource_category: nursing-registration
 date: 2026-12-15
-draft: true
+draft: false
 exam_id: nmc-cbt-rna
 ---
 
@@ -38,7 +38,7 @@ The CBT assesses knowledge for **UK registered adult nursing practice**. It is n
 | Assessment | Assessed separately from Part B | Assessed separately from Part A |
 | Practice distinction | Rehearse typing numbers in the unit requested | The official practice paper is **50 questions in 75 minutes**, not the live test length |
 
-This article contains original written study exercises. Our planned app numeracy uses selected answers; the official Part A uses typed numerical responses. Use [Pearson’s official practice interface](https://www.pearsonvue.com/us/en/nmc/practicetests.html) to rehearse entry. These article exercises are separate from any released app bank or curated public sample.
+This article contains original written study exercises. Our app numeracy uses selected answers; the official Part A uses typed numerical responses. Use [Pearson’s official practice interface](https://www.pearsonvue.com/us/en/nmc/practicetests.html) to rehearse entry. These article exercises are separate from any released app bank or curated public sample.
 
 The NMC CBT information booklet is **version 3, updated April 2025**. “Test of Competence 2021” is the assessment title, not a reason to use superseded clinical guidance. In this sheet, **policy** means the applicable policy for the setting, nation and role. In practice, follow current guidance, valid prescriptions and protocols, and the limits of your competence.
 
@@ -286,7 +286,7 @@ For self-management teaching, ask the person to explain or demonstrate when and 
 
 **Assessment → problem → goal → intervention → evaluation.** For example: new difficulty mobilising safely after illness → increased fall risk and unmet toileting need → mobilise to toilet safely with assessed help by tomorrow → agree assistance, walking aid and call-bell access; involve physiotherapy if indicated → review actual transfers, dizziness and confidence. “Refer to physio” is an intervention, not the outcome.
 
-If a person discloses self-harm or thoughts of suicide, ask directly and sensitively about immediate safety and support, assess physical as well as mental health needs, and obtain appropriate urgent help. Do not use a risk score to predict future suicide or as the sole reason for discharge. A calm presentation or denial of intent does not settle an otherwise concerning assessment.
+If a person discloses self-harm or thoughts of suicide, ask directly and sensitively about immediate safety and support, assess physical as well as mental health needs, and obtain appropriate urgent help. Do not use risk scales to predict future self-harm or suicide, or to decide who receives treatment or is discharged. A calm presentation or denial of intent does not settle an otherwise concerning assessment.
 
 ### 4. Providing and evaluating care
 
@@ -629,7 +629,7 @@ Use 30 minutes. Write **only the number**, in the specified unit, when rehearsin
 
 ### Part B — 20 single-best-answer checks
 
-These 20 original foundation checks practise core distinctions; they are not NMC test items or a calibrated mock exam. Use 30 minutes as a rehearsal and choose before opening each answer. They are separate from the app QBank and its future curated sample.
+These 20 original foundation checks practise core distinctions; they are not NMC test items or a calibrated mock exam. Use 30 minutes as a rehearsal and choose before opening each answer. They are separate from the app QBank and its curated public sample.
 
 #### Clinical check 1: Consent during care
 

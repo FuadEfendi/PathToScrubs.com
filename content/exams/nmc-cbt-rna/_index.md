@@ -2,18 +2,20 @@
 title: NMC CBT Adult Nursing (RNA) Practice
 linkTitle: NMC CBT RNA
 social_subtitle: Numeracy. Nursing judgement.
-description: Prepare for the Nursing and Midwifery Council's Test of Competence 2021 CBT in Adult Nursing (RNA). Review the two-part blueprint, nursing numeracy, a practical study plan and the official testing experience. Read the complete review, full PDF and six printable reference sheets while original question practice is in preparation.
+description: Prepare for the Nursing and Midwifery Council Test of Competence CBT in Adult Nursing (RNA) with 300 original single-answer questions, worked explanations and ten free samples. Review the two-part blueprint, numeracy method, study plan, full review PDF and six printable reference sheets. Our selected-answer numeracy complements the official typed-response practice.
 layout: single
 exam_id: nmc-cbt-rna
 app_family: scrubs
 resource_category: nursing-registration
 date: 2026-12-15
-draft: true
+draft: false
 ---
 
 The **NMC Test of Competence CBT for Adult Nursing (RNA)** assesses knowledge for the Nursing and Midwifery Council's registration and readmission pathways. It concerns registered-nurse practice in the United Kingdom. It is separate from nursing-school entrance exams, nursing-assistant certification and the practical OSCE.
 
-**Our original RNA question bank is in preparation.** The guides below explain the official scope and how to study it. The [Cheat Sheet](/exams/nmc-cbt-rna/cheat-sheet/) includes a full review PDF and six printable SVG reference sheets with a compact PDF. Question-bank access is not available yet.
+**Practise with 300 original single-answer questions and worked explanations.** [Open RNA topic selection](/app/#/topic-selection/nmc-cbt-rna) or [try ten free sample questions](free-practice-exam/), one from each topic. The bank includes calculations, nursing decisions, tables and original diagrams. Use immediate-feedback practice or timed exam mode for study; these modes do not reproduce the separately assessed official parts.
+
+The [Cheat Sheet](cheat-sheet/) includes the complete review, a **37-page full PDF**, six A4 SVG reference sheets and a **six-page compact PDF**. This is the initial practice phase; further planned depth remains. See [Updates & Feedback](updates/#release-2026-12-15) for the release and reporting guidance.
 
 ## Understand the two parts
 
@@ -24,7 +26,25 @@ The **NMC Test of Competence CBT for Adult Nursing (RNA)** assesses knowledge fo
 
 The parts are assessed separately. A combined total of 115 questions does not mean there is one combined pass score. The official [CBT page](https://www.nmc.org.uk/registration/joining-the-register/toc/toc-nursing-and-midwifery/cbt/) explains the current arrangements.
 
-Our planned numeracy practice uses selected answers. That can help you check conversions, calculation methods and common errors, but it does not reproduce typing the official Part A response. Use [Pearson's official practice tests](https://www.pearsonvue.com/us/en/nmc/practicetests.html) to rehearse that interaction.
+Our numeracy practice uses selected answers. That can help you check conversions, calculation methods and common errors, but it does not reproduce typing the official Part A response. Use [Pearson's official practice tests](https://www.pearsonvue.com/us/en/nmc/practicetests.html) to rehearse that interaction.
+
+## Published practice topics
+
+| Practice topic | Questions |
+| --- | ---: |
+| Part A: Numeracy | 39 |
+| Being an accountable professional | 45 |
+| Promoting health and preventing ill health | 26 |
+| Assessing needs and planning care | 37 |
+| Providing and evaluating care | 39 |
+| Leading and managing nursing care and working in teams | 26 |
+| Improving safety and quality of care | 26 |
+| Coordinating care | 26 |
+| Annexe A: Communication and relationship management | 18 |
+| Annexe B: Nursing procedures and technical evidence | 18 |
+| **Total** | **300** |
+
+These are our practice counts, separate from the official question counts and weights. Every current item has four options and one correct answer.
 
 ## Choose your next study task
 

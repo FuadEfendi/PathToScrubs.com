@@ -7,7 +7,7 @@ math: true
 app_family: scrubs
 resource_category: nursing-registration
 date: 2026-12-15
-draft: true
+draft: false
 ---
 
 Use a method you can explain before trying to calculate faster. The official NMC Part A uses numerical entry; this guide teaches the calculation work rather than reproducing that interface. Use [Pearson's official practice tests](https://www.pearsonvue.com/us/en/nmc/practicetests.html) for the response format.

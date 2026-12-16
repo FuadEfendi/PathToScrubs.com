@@ -136,6 +136,22 @@
       "svgSha256": "9e8c7ef2437fed1ae65e33f3b801b947c3f981ef33cf028d5fc4b4f0653f73e8",
       "pngSha256": "b0a6bca9c079fe58b335fc34a5fc36012257d86dc4463542eb6318caced38ed3"
     },
+    "nmc-cbt-rna": {
+      "examId": "nmc-cbt-rna",
+      "title": "NMC CBT Adult Nursing (RNA) Practice",
+      "label": "NMC CBT RNA",
+      "route": "/exams/nmc-cbt-rna/",
+      "source": "content/exams/nmc-cbt-rna/_index.md",
+      "subtitle": "Numeracy. Nursing judgement.",
+      "alt": "NMC CBT Adult Nursing (RNA) Practice preparation with Path to Scrubs",
+      "image": "/images/social/nmc-cbt-rna-7b5796d331c3f8b6.png",
+      "svg": "/images/social/nmc-cbt-rna-7b5796d331c3f8b6.svg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/png",
+      "svgSha256": "7b5796d331c3f8b6cf65522d6e7b05ab8eefe7019396a2fd4134a0a5c9466199",
+      "pngSha256": "ccb1533680a8b7ec69bed42c014361a6ca6a63cb8237d6f7951fd37172b99d30"
+    },
     "nnaap-written": {
       "examId": "nnaap-written",
       "title": "NNAAP Nurse Aide Written Knowledge Practice",

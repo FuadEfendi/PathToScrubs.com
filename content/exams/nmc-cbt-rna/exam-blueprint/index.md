@@ -6,7 +6,7 @@ layout: single
 app_family: scrubs
 resource_category: nursing-registration
 date: 2026-12-15
-draft: true
+draft: false
 ---
 
 Use the [NMC nursing specification and Adult Nursing blueprint](https://www.nmc.org.uk/registration/joining-the-register/toc/toc-nursing-and-midwifery/resources/) together. The specification gives the question allocations; the blueprint connects professional proficiencies with CBT and OSCE assessment. A skills heading can inform both knowledge and observed performance without making them the same assessment.

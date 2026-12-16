@@ -6,7 +6,7 @@ layout: single
 app_family: scrubs
 resource_category: nursing-registration
 date: 2026-12-15
-draft: true
+draft: false
 ---
 
 The official CBT experience has two different response tasks. Practise both through [Pearson's NMC practice page](https://www.pearsonvue.com/us/en/nmc/practicetests.html), choosing **Adult Nursing (RNA)** for the clinical paper.
