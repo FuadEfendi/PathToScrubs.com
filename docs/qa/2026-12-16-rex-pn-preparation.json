@@ -1,0 +1,56 @@
+{
+  "status": "PRIVATE_PREPARATION_ARTICLE_SUBMISSION_STOP",
+  "date": "2026-12-16",
+  "examId": "rex-pn",
+  "ownerId": "542cbc02-d728-4717-867d-76518cc69b34",
+  "checkpoint": "../tokenizer-db/mastery-scrubs/ncsbn/rex-pn/qa/growth-entry-20261216/checkpoint.json",
+  "draftFiles": [
+    {
+      "source": "content/exams/rex-pn/_index.md",
+      "sha256": "026ff0639bf8964fe9dfdd632ae7b61cd712d22043f41db484d1e92844e2cb60",
+      "title": "REx-PN Practice Questions — Ontario and British Columbia",
+      "draft": true
+    },
+    {
+      "source": "content/exams/rex-pn/exam-blueprint/index.md",
+      "sha256": "7762b279c80d0082e5a6b2f283763f15238094b60e683342effe834e549659d0",
+      "title": "REx-PN 2027 Exam Blueprint",
+      "draft": true
+    },
+    {
+      "source": "content/exams/rex-pn/study-plan/index.md",
+      "sha256": "079ed42d3af8cecc3cec7acfa742532b4ae774ecb30332cfa78d8da2f8dab862",
+      "title": "REx-PN Study Plan: Evidence, Decisions and Rechecking",
+      "draft": true
+    },
+    {
+      "source": "content/exams/rex-pn/exam-experience/index.md",
+      "sha256": "7bb0f7db398bb67534500096ffbd2d075eceac4131350d74d1a617ee3a708e8c",
+      "title": "REx-PN Exam Experience: CAT, Timing and Item Formats",
+      "draft": true
+    },
+    {
+      "source": "content/exams/rex-pn/cheat-sheet/index.md",
+      "sha256": "a55a61569cc3de4d33024d2aa8248f49e8333730d041fe622099a14f9f86282b",
+      "title": "REx-PN Cheat Sheet: Quick Review and Quick Reference",
+      "draft": true
+    },
+    {
+      "source": "content/exams/rex-pn/free-practice-exam/index.md",
+      "sha256": "a0aafb42b367af1e23f74e47f4d58c6654e39c1dc0dd7413bbba3ea4d09735e4",
+      "title": "REx-PN Sample Questions with Answers and Explanations",
+      "draft": true
+    }
+  ],
+  "buildEvidence": "../tokenizer-db/mastery-scrubs/ncsbn/rex-pn/qa/growth-entry-20261216/website/build-checks.json",
+  "articleBatchId": "batch_6b221fcbc5e48190aaa5b81c2350a54b",
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  },
+  "appBuilds": 0,
+  "websiteDeployments": 0,
+  "cleanupPending": true
+}
