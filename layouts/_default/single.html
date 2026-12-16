@@ -5,6 +5,8 @@
   {{ else }}
     <a class="pts-breadcrumb" href="/">Path to Scrubs</a>
   {{ end }}
-  <h1>{{ .Title }}</h1><div class="pts-prose">{{ .Content }}</div>
+  <h1>{{ .Title }}</h1>
+  {{ partial "ios-exam.html" (dict "page" .) }}
+  <div class="pts-prose">{{ .Content }}</div>
 </main>
 {{ end }}

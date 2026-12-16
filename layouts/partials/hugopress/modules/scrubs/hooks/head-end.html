@@ -1,4 +1,5 @@
 {{ if ne .Page.Kind "404" }}
+{{ partial "ios-exam.html" (dict "page" .Page "head" true) }}
 <link rel="canonical" href="{{ .Page.Permalink }}">
 <meta property="og:title" content="{{ .Page.Title }}">
 <meta property="og:description" content="{{ .Page.Description }}">

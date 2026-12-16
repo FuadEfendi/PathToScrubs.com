@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "apps": {
+    "scrubs": {
+      "appId": "6843685245",
+      "name": "Path to Scrubs",
+      "scheme": "ca.tokenizer.mastery.scrubs",
+      "bundleId": "ca.tokenizer.mastery.scrubs",
+      "appIdPrefix": "4U9FDYB854",
+      "host": "open.pathtoscrubs.com",
+      "universalLinksEnabled": false,
+      "storeAvailable": false,
+      "storeUrl": "",
+      "exams": {},
+      "activeExamIds": [
+        "ati-teas-7",
+        "hesi-a2",
+        "kaplan-knat",
+        "nha-ccma",
+        "nha-cet",
+        "nha-cpct-a",
+        "nha-cpt",
+        "nln-nex",
+        "nmc-cbt-rna",
+        "nnaap-written"
+      ]
+    }
+  }
+}

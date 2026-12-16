@@ -1,0 +1,27 @@
+{{/* Keep native entry tied to a published bank and a verified public listing.
+     The fallback remains the existing Web App. No automatic navigation. */}}
+{{- $page := .page -}}
+{{- $app := site.Data.ios_exam_links.apps.scrubs -}}
+{{- if and (eq $page.Section "exams") (not $page.Draft) (not $page.Params.archived_exam) (eq $app.storeAvailable true)
+    (findRE `^[1-9][0-9]+$` ($app.appId | default "")) (eq $app.storeUrl (printf "https://apps.apple.com/app/id%s" $app.appId))
+    (eq $app.scheme "ca.tokenizer.mastery.scrubs") -}}
+  {{- $hub := $page.CurrentSection -}}
+  {{- $id := $hub.Params.exam_id | default "" -}}
+  {{- if and (findRE `^[A-Za-z0-9_-]+$` $id) (eq ($page.Params.exam_id | default $id) $id) (not $hub.Params.archived_exam) -}}
+    {{- $matches := where site.Data.exams "url" $hub.RelPermalink -}}
+    {{- $ready := and site.Params.flutterpreview (eq (len $matches) 1) (index $matches 0).practice_available -}}
+    {{- if $ready -}}
+      {{- $open := and (eq $app.universalLinksEnabled true) (in ($app.activeExamIds | default slice) $id) (eq $app.host "open.pathtoscrubs.com") -}}
+      {{- if .head -}}
+        <meta name="apple-itunes-app" content="app-id={{ $app.appId }}, app-argument={{ $app.scheme }}:///topic-selection/{{ $id }}">
+        {{- if $open -}}
+          {{- with resources.Get "js/ios-exam.js" | minify | fingerprint -}}
+            <script defer src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>
+          {{- end -}}
+        {{- end -}}
+      {{- else if $open -}}
+        <p hidden data-ios-exam><a class="pts-button" data-ios-destination="universal_link" data-app-family="scrubs" data-exam-id="{{ $id }}" href="https://{{ $app.host }}/topic-selection/{{ $id }}">Open or get {{ $app.name }}</a></p>
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
