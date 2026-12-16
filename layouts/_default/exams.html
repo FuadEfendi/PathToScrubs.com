@@ -18,11 +18,11 @@
   {{ end }}
   {{ with where (where site.Data.exams "category" "nursing-registration") "resources_available" true }}
   <section class="pts-section pts-container" aria-labelledby="registration-heading">
-    <div class="pts-section-heading"><div><p class="pts-eyebrow">UK nursing registration</p><h2 id="registration-heading">Adult nursing registration practice</h2></div><p>Study NMC CBT Adult Nursing (RNA) numeracy and clinical knowledge with 300 original questions, explanations, free samples and printable reviews. Registration requirements and practical OSCE assessment remain separate.</p></div>
+    <div class="pts-section-heading"><div><p class="pts-eyebrow">UK and Canadian registration</p><h2 id="registration-heading">Nursing registration study resources</h2></div><p>NMC CBT Adult Nursing (RNA) offers 300 original questions, free samples and printable reviews. REx-PN study guides and printable reviews cover practical nursing registration in Ontario and British Columbia; its question bank is in preparation. Confirm eligibility and separate practical requirements with your regulator.</p></div>
     {{ range . }}<article class="pts-exam-row">
       <div class="pts-exam-row__identity"><span class="pts-tag">{{ .status }}</span><h3><a href="{{ .url }}">{{ .title }}</a></h3><p>{{ .full_name }}</p></div>
       <div class="pts-exam-row__copy"><p>{{ .description }}</p><p>{{ .focus }}.</p><p><a href="{{ .provider_url }}">{{ .provider_label }}</a></p></div>
-      <a class="pts-outline-button" href="{{ .url }}">Explore {{ .title }} practice</a>
+      <a class="pts-outline-button" href="{{ .url }}">{{ if .practice_available }}Explore {{ .title }} practice{{ else }}Read {{ .title }} study resources{{ end }}</a>
     </article>{{ end }}
   </section>
   {{ end }}

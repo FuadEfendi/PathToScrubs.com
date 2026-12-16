@@ -167,6 +167,22 @@
       "type": "image/png",
       "svgSha256": "84cd1562df70451d73f75b4e4ef5994e5388d8eac4c0239d9965314988a4c8b5",
       "pngSha256": "05a9bb1cbb14fbb960ee8493d42c2ca23c4ff140b48e22728e33ee02a1b28ee8"
+    },
+    "rex-pn": {
+      "examId": "rex-pn",
+      "title": "REx-PN Practice Questions — Ontario and British Columbia",
+      "label": "REx-PN",
+      "route": "/exams/rex-pn/",
+      "source": "content/exams/rex-pn/_index.md",
+      "subtitle": "Ontario & BC · 2027 plan",
+      "alt": "REx-PN Practice Questions — Ontario and British Columbia preparation with Path to Scrubs",
+      "image": "/images/social/rex-pn-c318c3b7e2938097.png",
+      "svg": "/images/social/rex-pn-c318c3b7e2938097.svg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/png",
+      "svgSha256": "c318c3b7e29380974c50d6e4a2e47d63aca4d82c53a7fa3b157134589b3bd9a9",
+      "pngSha256": "70083ccb1d53baf56e005426f1d2f681306b66f0d7c37d9057b98341e7d6d865"
     }
   }
 }

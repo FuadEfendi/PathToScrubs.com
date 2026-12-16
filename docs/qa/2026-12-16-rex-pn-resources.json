@@ -1,0 +1,161 @@
+{
+  "examId": "rex-pn",
+  "stage": "resource_release_prepared",
+  "resourceReview": {
+    "resourceReview": {
+      "examId": "rex-pn",
+      "workflow": "Growth",
+      "visit": "rex-pn-svg-delivery-20261216-1433z",
+      "phase": null,
+      "route": "/exams/rex-pn/",
+      "stage": "resources_release_prepared",
+      "roles": {
+        "hub": {
+          "disposition": "updated",
+          "source": "content/exams/rex-pn/_index.md",
+          "sha256": "1f02449b982e8051ffc91b14b8995e7600e3db3ba36f3fe494dc1ef1879bf46a",
+          "draft": false,
+          "finding": "Exact Ontario/BC2027 identity and official list; four usable resource links plus Updates; question bank/sample explicitly in preparation.",
+          "deliveryState": "local_qa_complete"
+        },
+        "exam-blueprint": {
+          "disposition": "reviewed",
+          "source": "content/exams/rex-pn/exam-blueprint/index.md",
+          "sha256": "1c8a178a4c3d7382bc17992eb97cf573558bcbda320059ed665ad854f38350b7",
+          "draft": false,
+          "finding": "Eight official ranges and distribution targets connected to practical candidate decisions; CAT and response types qualified.",
+          "deliveryState": "local_qa_complete"
+        },
+        "study-plan": {
+          "disposition": "reviewed",
+          "source": "content/exams/rex-pn/study-plan/index.md",
+          "sha256": "0c5245470453cb0b128e4a942af37e80a51c83a26543cd4383a4d7596b440c29",
+          "draft": false,
+          "finding": "Task/error/correction/recheck method plus an original dose-label arithmetic demonstration; no released bank item invented.",
+          "deliveryState": "local_qa_complete"
+        },
+        "exam-experience": {
+          "disposition": "reviewed",
+          "source": "content/exams/rex-pn/exam-experience/index.md",
+          "sha256": "f690e2777efc11b52813b4290dc1c3050f47fc407a3619deda5fd76691be8440",
+          "draft": false,
+          "finding": "Official CAT length, four-hour budget, partial credit, numeric entry and no return after advancement change rehearsal choices.",
+          "deliveryState": "local_qa_complete"
+        },
+        "cheat-sheet": {
+          "disposition": "updated",
+          "source": "content/exams/rex-pn/cheat-sheet/index.md",
+          "sha256": "917577dbfa58b92906442af2d7dcd2d87522c36b6715a2a98071e0b1be776e95",
+          "draft": false,
+          "finding": "Comprehensive accepted article, all five figures,41-page full PDF,six reviewed SVGs and distinct6-page vectorA4compactPDF. All downloads named and browser byte-checked.",
+          "deliveryState": "local_qa_complete",
+          "fullPdf": {
+            "file": "rex-pn-cheat-sheet-full.pdf",
+            "sha256": "ce9e0e416053c44563931dd85ba4b7fd29cb06517c57c6d476386590b7d25b34"
+          },
+          "compactPdf": {
+            "file": "rex-pn-cheat-sheet.pdf",
+            "sha256": "21a1c4416d5a9780bb4b64647ace58d3d2b55d07e6f74375b289fbb7fdadc90f"
+          },
+          "sheetExport": "mastery-scrubs/ncsbn/rex-pn/qa/growth-svg-delivery-20261216-1433z/svg-export.json"
+        },
+        "free-practice-exam": {
+          "disposition": "reviewed",
+          "source": "content/exams/rex-pn/free-practice-exam/index.md",
+          "sha256": "a0aafb42b367af1e23f74e47f4d58c6654e39c1dc0dd7413bbba3ea4d09735e4",
+          "draft": true,
+          "finding": "Private placeholder only; sample must come from the later accepted, published bank.",
+          "deliveryState": "pending_question_release"
+        },
+        "official-resources": {
+          "disposition": "included",
+          "inRole": "hub",
+          "anchor": "official-resources",
+          "finding": "NCSBN plan/selector, preparation/FAQ and CNO/BCCNM pathways are distinct useful primary destinations; short list fits the hub."
+        },
+        "scenario-guide": {
+          "disposition": "not_applicable",
+          "finding": "The study plan already teaches a repeatable evidence/decision/recheck method and label calculation. No distinct additional case-method page is justified before actual bank output."
+        },
+        "handbook": {
+          "disposition": "not_applicable",
+          "finding": "No separate handbook is authorized; the full Cheat Sheet PDF and compact sheets are separate resources under the Growth article workflow."
+        },
+        "version-changes": {
+          "disposition": "not_applicable",
+          "finding": "Verified 2026/2027 applicability is taught on the hub, blueprint and exam-experience page; no separate transition page is needed for this prelaunch scope."
+        },
+        "updates": {
+          "disposition": "created",
+          "source": "content/exams/rex-pn/updates/index.md",
+          "sha256": "779c1b79901fdd0ca0edad4e6226f941153166d01441cb969c2832d89914ae25",
+          "finding": "Dated resource release, no question inventory, source/feedback boundaries; no first-QBank announcement."
+        }
+      }
+    },
+    "discoveryReview": {
+      "provider": {
+        "route": "/exams/ncsbn/",
+        "disposition": "created",
+        "finding": "Current REx-PN Ontario/BC resources only; CPNRE/NCLEX remain distinct and unavailable here."
+      },
+      "directory": {
+        "sources": [
+          "data/exams.yaml",
+          "content/exams/_index.md",
+          "content/exams/clinical-resources/_index.md",
+          "layouts/_default/exams.html"
+        ],
+        "finding": "One resources_available=true/practice_available=false REx-PN entry. All existing counts/practice flags preserved."
+      },
+      "homeFooter": {
+        "sources": [
+          "layouts/home.html",
+          "layouts/partials/hb/modules/footer/index.html"
+        ],
+        "finding": "Registration section covers NMC practice and REx-PN resources with correct separate CTA. ATI primary and entrance order remain."
+      }
+    },
+    "socialCard": "social-card-review.json",
+    "localBrowserQA": "website/browser-checks.json",
+    "livePublication": "pending_checked_source_commit_and_deployment",
+    "questionBankPublication": "not_started"
+  },
+  "articleSha256": "917577dbfa58b92906442af2d7dcd2d87522c36b6715a2a98071e0b1be776e95",
+  "svgAcceptance": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/ncsbn/rex-pn/qa/growth-svg-delivery-20261216-1433z/svg-acceptance.json",
+  "fullPdf": {
+    "file": "rex-pn-cheat-sheet-full.pdf",
+    "pages": 41,
+    "sha256": "ce9e0e416053c44563931dd85ba4b7fd29cb06517c57c6d476386590b7d25b34"
+  },
+  "compactPdf": {
+    "file": "rex-pn-cheat-sheet.pdf",
+    "pages": 6,
+    "sha256": "21a1c4416d5a9780bb4b64647ace58d3d2b55d07e6f74375b289fbb7fdadc90f"
+  },
+  "nativePdfDownloads": [
+    {
+      "file": "rex-pn-cheat-sheet-full.pdf",
+      "matches": true
+    },
+    {
+      "file": "rex-pn-cheat-sheet.pdf",
+      "matches": true
+    }
+  ],
+  "tests": "19passed;0failed",
+  "appBundle": {
+    "index.html": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+    "flutter_bootstrap.js": "ca4eac92c79cb0ae6cc9fefa4b03db7621542cfca76c7768e4681a2cc4181a27",
+    "main.dart.js": "c7a5d7b1e6e789fc6bfc603b71425e02089cf1e6437566c15da57adb45eb6140"
+  },
+  "appSourceBuildOrUpload": false,
+  "firebaseChanges": false,
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  },
+  "deployment": "pending"
+}

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="sheet-health-psychosocial-svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="rpn3-title rpn3-desc" font-family="Arial, Helvetica, sans-serif" fill="#192D3A">
+  <title id="rpn3-title">REx-PN 2027: Health promotion and psychosocial care</title>
+  <desc id="rpn3-desc">Developmental, prevention and teaching cues lead into a comparison of routine and urgent prenatal, postpartum and newborn findings. Psychosocial sections distinguish safety and reporting decisions from therapeutic communication and common presentations.</desc>
+  <style>
+    .r3-k{font-size:12px;letter-spacing:1px;font-weight:700;fill:#4C4D7A}
+    .r3-h{font-size:20px;font-weight:700}
+    .r3-b{font-size:13.5px}
+    .r3-s{font-size:12px;fill:#495565}
+    .r3-urgent{fill:#862D40;font-weight:700}
+  </style>
+  <rect width="794" height="1123" fill="#FFFFFF"/>
+  <text x="32" y="33" class="r3-k">2027 REx-PN  /  QUICK REVIEW + QUICK REFERENCE</text>
+  <text x="762" y="33" class="r3-k" text-anchor="end">03 / 06</text>
+  <text x="32" y="73" font-size="34" font-weight="700">Health promotion &amp; psychosocial care</text>
+  <text x="32" y="96" font-size="15" fill="#495565">Distinguish expected development, a need for follow-up and a threat to safety.</text>
+
+  <text x="32" y="127" class="r3-h">Development across the lifespan</text>
+  <text x="409" y="127" class="r3-h">Prevention, assessment &amp; teaching</text>
+  <path d="M397 138V289" stroke="#D9DAEA"/>
+  <g class="r3-b">
+    <text x="32" y="149"><tspan font-weight="700">Infant/toddler:</tspan> Track growth, feeding and skills. Loss<tspan x="32" dy="16">of skills, poor feeding or faltering growth needs review.</tspan></text>
+    <text x="32" y="185"><tspan font-weight="700">Preschool/school:</tspan> Use play, concrete language and<tspan x="32" dy="16">practice. Never promise a procedure will not hurt.</tspan></text>
+    <text x="32" y="221"><tspan font-weight="700">Adolescent:</tspan> Offer time alone; state privacy limits.<tspan x="32" dy="16">Ask about safety, mental/sexual health and substance use.</tspan></text>
+    <text x="32" y="257"><tspan font-weight="700">Adult/older adult:</tspan> Set feasible goals; ask about baseline,<tspan x="32" dy="16">function, meds and supports. New confusion, falls or</tspan><tspan x="32" dy="16">unexplained weight loss are not normal aging.</tspan></text>
+    <text x="409" y="149"><tspan font-weight="700">Primary:</tspan> prevent (vaccinate). <tspan font-weight="700">Secondary:</tspan> detect early<tspan x="409" dy="16">in eligible well clients. <tspan font-weight="700">Tertiary:</tspan> limit disability (rehab).</tspan></text>
+    <text x="409" y="185">Screen by risk and provincial schedule. Symptoms<tspan x="409" dy="16">need assessment; a positive screen needs follow-up.</tspan></text>
+    <text x="409" y="221">BP: correct cuff; arm at heart level. Orthostatic drop<tspan x="409" dy="16">≥20 systolic or ≥10 diastolic mmHg within 3 min of</tspan><tspan x="409" dy="16">standing. Assist if safe; stop if faint. Symptoms matter.</tspan></text>
+    <text x="409" y="273">Check readiness, literacy, access and cost. Teach-back<tspan x="409" dy="16">or “Show me”; connect to usable supports/harm reduction.</tspan></text>
+  </g>
+  <rect x="32" y="297" width="730" height="22" rx="4" fill="#F0F0F7"/>
+  <text x="42" y="312" font-size="12.8">Routine abdomen: inspect → auscultate → percuss → palpate (tender last). Pain: onset, quality, site, timing, severity, function.</text>
+
+  <text x="32" y="344" class="r3-h">Prenatal, postpartum &amp; newborn</text>
+  <text x="762" y="343" class="r3-s" text-anchor="end">2027: active labour excluded from the relevant activity</text>
+  <rect x="32" y="355" width="730" height="315" rx="5" fill="#FFFFFF" stroke="#D2D3E3"/>
+  <path d="M33 356H761V379H33Z" fill="#EAEAF5"/>
+  <path d="M33 420H761V461H33Z M33 518H761V575H33Z M33 632H761V669H33Z" fill="#F5F5FA"/>
+  <path d="M149 379V669 M402 379V669 M33 420H761 M33 461H761 M33 518H761 M33 575H761 M33 632H761" stroke="#D9DAEA"/>
+  <g class="r3-k">
+    <text x="43" y="372">PHASE</text>
+    <text x="159" y="372">CHECK OR TEACH</text>
+    <text x="412" y="372" class="r3-urgent">WARNING SIGN → ACTION</text>
+  </g>
+  <g font-size="13.2">
+    <text x="43" y="396" font-weight="700">Prenatal</text>
+    <text x="159" y="396">Visits, folic acid, nutrition, vaccines,<tspan x="159" dy="16">meds. No known safe alcohol amount.</tspan></text>
+    <text x="412" y="396">Bleeding, severe pain, fever, leaking fluid or concerning<tspan x="412" dy="16">change in fetal movement → prompt assessment.</tspan></text>
+
+    <text x="43" y="437" font-weight="700">BP / Rh status</text>
+    <text x="159" y="437">Preeclampsia can occur after delivery.<tspan x="159" dy="16">Eligible Rh−: verify RhIg after a bleed.</tspan></text>
+    <text x="412" y="437">Severe headache, visual change, RUQ/epigastric pain,<tspan x="412" dy="16">dyspnea or marked BP rise is urgent. Seizure = emergency.</tspan></text>
+
+    <text x="43" y="478" font-weight="700">Postpartum<tspan x="43" dy="16">bleeding</tspan></text>
+    <text x="159" y="478">Trend fundal tone, lochia, bladder and<tspan x="159" dy="16">vitals. Lochia should lighten and lessen.</tspan></text>
+    <text x="412" y="478"><tspan class="r3-urgent">Heavy bleeding, large clots or poor perfusion:</tspan> Get help.<tspan x="412" dy="16">Check tone; massage boggy fundus per protocol.</tspan><tspan x="412" dy="16">Heavy bleeding with a firm fundus is also urgent.</tspan></text>
+
+    <text x="43" y="535" font-weight="700">Postpartum<tspan x="43" dy="16">recovery</tspan></text>
+    <text x="159" y="535">Check wound, voiding, feeding, mood<tspan x="159" dy="16">and supports. Brief lability can occur.</tspan></text>
+    <text x="412" y="535">Fever + foul lochia, unilateral swelling or new dyspnea<tspan x="412" dy="16">needs assessment. Suicidality, thoughts of harming</tspan><tspan x="412" dy="16">infant or psychosis → urgent help; protect both.</tspan></text>
+
+    <text x="43" y="592" font-weight="700">Newborn</text>
+    <text x="159" y="592">Check breathing, temperature, feeding,<tspan x="159" dy="16">weight, output by day of life and screens.</tspan></text>
+    <text x="412" y="592">Blue lips/tongue, apnea, grunting/retractions, lethargy,<tspan x="412" dy="16">poor feeds or temperature instability → escalate.</tspan><tspan x="412" dy="16">Jaundice in the <tspan font-weight="700">first 24 h</tspan> or with poor feeding → assess.</tspan></text>
+
+    <text x="43" y="648" font-weight="700">Safe sleep</text>
+    <text x="159" y="648">Back, firm/flat/clear infant surface.<tspan x="159" dy="15">Room-share without bed-sharing.</tspan></text>
+    <text x="412" y="648">No couch, soft bedding or inclined sleep. Practise<tspan x="412" dy="15">rear-facing car seat setup per product and local rules.</tspan></text>
+  </g>
+
+  <text x="32" y="704" class="r3-h">Psychosocial integrity: safety first</text>
+  <rect x="32" y="718" width="730" height="30" rx="5" fill="#F0F0F7"/>
+  <text x="44" y="738" class="r3-b"><tspan font-weight="700">New behaviour?</tspan> Check for hypoxia, pain, infection, low glucose, medication effects or withdrawal.</text>
+  <text x="32" y="774" class="r3-k">SAFETY, RIGHTS AND REPORTING</text>
+  <text x="409" y="774" class="r3-k">PATTERN → THERAPEUTIC CHOICE</text>
+  <path d="M397 765V1053" stroke="#D9DAEA"/>
+  <g class="r3-b">
+    <text x="32" y="794"><tspan font-weight="700">Suicide risk:</tspan> Ask directly about thoughts, intent, plan,<tspan x="32" dy="16">access and recent actions. If imminent, stay if safe;</tspan><tspan x="32" dy="16">mobilize help, observe and reduce access to hazards.</tspan><tspan x="32" dy="16">A no-harm promise does not replace a safety plan.</tspan></text>
+    <text x="32" y="862"><tspan font-weight="700">Escalation:</tspan> Calm voice, space, clear exit and team<tspan x="32" dy="16">help. Do not crowd, threaten or intervene alone.</tspan></text>
+    <text x="32" y="898"><tspan font-weight="700">Abuse:</tspan> Speak privately, assess danger, document<tspan x="32" dy="16">facts/exact words. Report suspected child maltreatment</tspan><tspan x="32" dy="16">to the proper authority as required; telling a supervisor</tspan><tspan x="32" dy="16">alone is not enough. Adult duties vary. Explain privacy</tspan><tspan x="32" dy="16">limits; do not investigate the allegation yourself.</tspan></text>
+    <text x="32" y="982"><tspan font-weight="700">Substance use:</tspan> Ask what, when, co-use and last use.<tspan x="32" dy="16">Tremor, sweats or agitation after cutting alcohol or</tspan><tspan x="32" dy="16">sedatives can be dangerous; escalate before seizure.</tspan></text>
+    <text x="32" y="1034"><tspan font-weight="700">MAID inquiry alone ≠ suicidal intent.</tspan> Clarify needs;<tspan x="32" dy="16">check safety as appropriate; follow legal pathways.</tspan></text>
+
+    <text x="409" y="794"><tspan font-weight="700">Delirium:</tspan> Acute/fluctuating inattention → look urgently<tspan x="409" dy="16">for a cause. <tspan font-weight="700">Dementia:</tspan> Gradual decline; use familiar</tspan><tspan x="409" dy="16">cues. A sudden change is not expected progression.</tspan></text>
+    <text x="409" y="846"><tspan font-weight="700">Voices:</tspan> Validate distress, not the belief. “What are<tspan x="409" dy="16">they saying? Do you feel you might act on it?”</tspan></text>
+    <text x="409" y="882"><tspan font-weight="700">Panic/trauma:</tspan> Calm, short cues and choice; check<tspan x="409" dy="16">physical danger. No forced disclosure or surprise touch.</tspan></text>
+    <text x="409" y="918"><tspan font-weight="700">Mania:</tspan> Reduce stimulation; set limits; watch sleep<tspan x="409" dy="16">and intake. <tspan font-weight="700">Depression:</tspan> Check safety and function.</tspan></text>
+    <text x="409" y="954"><tspan font-weight="700">Coping:</tspan> “What has helped before?” Acknowledge loss<tspan x="409" dy="16">and allow silence. Grief has no required timeline.</tspan></text>
+    <text x="409" y="990">Ask what matters culturally or spiritually. Use a qualified<tspan x="409" dy="16">interpreter; confirm who may be involved.</tspan></text>
+    <text x="409" y="1026"><tspan font-weight="700">End of life:</tspan> Follow goals, relieve symptoms, offer mouth<tspan x="409" dy="16">care and support; do not force food or fluids.</tspan></text>
+  </g>
+  <path d="M32 1073H762" stroke="#D9DAEA"/>
+  <text x="32" y="1093" class="r3-s">Study aid • Use age-specific norms and provincial or local pathways.</text>
+  <text x="32" y="1109" class="r3-s">Newborn jaundice reference: Canadian Paediatric Society.</text>
+</svg>

@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="sheet-exam-decisions-svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="rpn1-title rpn1-desc" font-family="Arial, Helvetica, sans-serif" fill="#172D3D">
+  <title id="rpn1-title">REx-PN 2027: Exam map and first decisions</title>
+  <desc id="rpn1-desc">A portrait quick reference to the 2027 exam format and blueprint. A priority flow distinguishes an established emergency from a finding that needs assessment. The final section compares consent, capacity, assignment, delegation and continuity of care in Ontario and British Columbia.</desc>
+  <style>
+    .r1-k{font-size:12px;font-weight:700;letter-spacing:1.15px;fill:#075E5A}
+    .r1-h{font-size:21px;font-weight:700}
+    .r1-b{font-size:13.6px}
+    .r1-s{font-size:12px;fill:#3B5362}
+    .r1-a{fill:#075E5A;font-weight:700}
+  </style>
+  <rect width="794" height="1123" fill="#FFFFFF"/>
+  <rect x="32" y="25" width="22" height="5" rx="2.5" fill="#08766F"/>
+  <text x="64" y="34" class="r1-k">2027 REx-PN  /  QUICK REVIEW + QUICK REFERENCE</text>
+  <text x="762" y="34" class="r1-k" text-anchor="end">01 / 06</text>
+  <text x="32" y="73" font-size="36" font-weight="700">Exam map &amp; first decisions</text>
+  <text x="32" y="96" font-size="15" fill="#3B5362">Entry-to-practice registration exam • Ontario RPNs and British Columbia LPNs</text>
+
+  <rect x="32" y="111" width="730" height="94" rx="8" fill="#EBF4F2"/>
+  <path d="M275 122V194 M514 122V194" stroke="#B8D2CC"/>
+  <g font-size="21" class="r1-a">
+    <text x="46" y="139">JAN 1, 2027</text>
+    <text x="290" y="139">90–150 ITEMS</text>
+    <text x="528" y="139">4 HOURS TOTAL</text>
+  </g>
+  <g class="r1-b">
+    <text x="46" y="160">The 2027 test plan takes effect.<tspan x="46" dy="16">Prior plan and passing standard</tspan><tspan x="46" dy="16">apply through Dec 31, 2026.</tspan></text>
+    <text x="290" y="160">Includes 30 unscored pretest items.<tspan x="290" dy="16">You cannot reliably identify them.</tspan><tspan x="290" dy="16">Length does not predict pass/fail.</tspan></text>
+    <text x="528" y="160">Tutorial, samples and breaks count.<tspan x="528" dy="16">With 20 min for those: 220 min / 150</tspan><tspan x="528" dy="16">≈ 88 s/item on average, not a deadline.</tspan></text>
+    <text x="32" y="226"><tspan font-weight="700">CAT:</tspan> No return after submission. Do not infer a score from difficulty, repeated topics or exam length.</text>
+    <text x="32" y="246"><tspan font-weight="700">Formats:</tspan> Multiple choice, multiple response, fill-in calculation, exhibits and graphics. Partial credit is</text>
+    <text x="32" y="263">possible on multiple response: judge each option on its own against the stem.</text>
+  </g>
+
+  <text x="32" y="291" class="r1-h">Client Needs blueprint</text>
+  <text x="762" y="290" class="r1-a" font-size="13" text-anchor="end">Management + pharmacology = 38% of target</text>
+  <rect x="32" y="303" width="730" height="217" rx="5" fill="#FFFFFF" stroke="#B8CBCA"/>
+  <path d="M33 304H761V328H33Z" fill="#E3EFED"/>
+  <path d="M33 328H761V352H33Z M33 448H761V472H33Z" fill="#F0F7F5"/>
+  <path d="M32 328H37V352H32Z M32 448H37V472H32Z" fill="#08766F"/>
+  <path d="M33 352H761 M33 376H761 M33 400H761 M33 424H761 M33 448H761 M33 472H761 M33 496H761" stroke="#D7E3E2"/>
+  <g class="r1-k">
+    <text x="45" y="320">CATEGORY</text>
+    <text x="400" y="320" text-anchor="end">RANGE</text>
+    <text x="467" y="320" text-anchor="end">TARGET</text>
+    <text x="489" y="320">QUESTION TO ASK YOURSELF</text>
+  </g>
+  <g class="r1-b">
+    <text x="45" y="345" font-weight="700">Management of Care</text>
+    <text x="45" y="369">Safety and Infection Prevention and Control</text>
+    <text x="45" y="393">Health Promotion and Maintenance</text>
+    <text x="45" y="417">Psychosocial Integrity</text>
+    <text x="45" y="441">Basic Care and Comfort</text>
+    <text x="45" y="465" font-weight="700">Pharmacological and Parenteral Therapies</text>
+    <text x="45" y="489">Reduction of Risk Potential</text>
+    <text x="45" y="513">Physiological Adaptation</text>
+    <g text-anchor="end">
+      <text x="400" y="345">18–24%</text><text x="467" y="345" class="r1-a">21%</text>
+      <text x="400" y="369">10–16%</text><text x="467" y="369">13%</text>
+      <text x="400" y="393">6–12%</text><text x="467" y="393">9%</text>
+      <text x="400" y="417">8–14%</text><text x="467" y="417">11%</text>
+      <text x="400" y="441">6–12%</text><text x="467" y="441">9%</text>
+      <text x="400" y="465">14–20%</text><text x="467" y="465" class="r1-a">17%</text>
+      <text x="400" y="489">8–14%</text><text x="467" y="489">11%</text>
+      <text x="400" y="513">6–12%</text><text x="467" y="513">9%</text>
+    </g>
+    <text x="489" y="345">Who first, and who can provide the care?</text>
+    <text x="489" y="369">How do I prevent the next harm?</text>
+    <text x="489" y="393">What is expected, or needs follow-up?</text>
+    <text x="489" y="417">What keeps this safe and therapeutic?</text>
+    <text x="489" y="441">How do I preserve function and dignity?</text>
+    <text x="489" y="465">Is it safe to give, and what do I monitor?</text>
+    <text x="489" y="489">What is the first sign of a complication?</text>
+    <text x="489" y="513">What function is failing right now?</text>
+    <text x="32" y="541"><tspan font-weight="700">2027 scope:</tspan> Recognize sinus bradycardia, VT and VF. Review prenatal, postpartum and newborn care.</text>
+    <text x="32" y="558">Active labour is excluded from the relevant health-promotion activity. Targets are not exact item counts.</text>
+  </g>
+
+  <text x="32" y="585" class="r1-h">First action or assess first?</text>
+  <text x="32" y="605" class="r1-b">Read the task and what is already done. Would more assessment change the first safe action?</text>
+  <rect x="239" y="617" width="316" height="27" rx="13.5" fill="#172D3D"/>
+  <text x="397" y="635" fill="#FFFFFF" font-size="14" font-weight="700" text-anchor="middle">Immediate danger already established?</text>
+  <path d="M397 644V653H210V663 M397 653H584V663" fill="none" stroke="#526D75" stroke-width="1.5"/>
+  <path d="M205 659L210 664L215 659 M579 659L584 664L589 659" fill="none" stroke="#526D75" stroke-width="1.5"/>
+  <rect x="32" y="665" width="356" height="64" rx="6" fill="#F8ECEC"/>
+  <rect x="406" y="665" width="356" height="64" rx="6" fill="#EBF4F2"/>
+  <text x="45" y="684" font-size="15" font-weight="700" fill="#8C2F3E">YES • Activate help and act now</text>
+  <text x="419" y="684" font-size="15" class="r1-a">NO • Assess what will change the action</text>
+  <g class="r1-b">
+    <text x="45" y="704">Stridor, ineffective breathing, no definite pulse<tspan x="45" dy="16">or severe bleeding: start the applicable response.</tspan></text>
+    <text x="419" y="704">Check baseline, trend, technique and urgency.<tspan x="419" dy="16">Do not keep rechecking obvious deterioration.</tspan></text>
+  </g>
+  <rect x="32" y="738" width="730" height="28" rx="4" fill="#EDF2F5"/>
+  <text x="44" y="757" class="r1-b"><tspan font-weight="700">Either way:</tspan> Interrupt suspected harm as indicated. Reassess breathing, perfusion, function or learning.</text>
+
+  <text x="32" y="793" class="r1-h">Management of Care</text>
+  <path d="M397 807V1023" stroke="#CAD9DE"/>
+  <text x="32" y="816" class="r1-k">CONSENT AND CLIENT RIGHTS</text>
+  <text x="411" y="816" class="r1-k">ASSIGNMENT, HANDOFF AND CONTINUITY</text>
+  <g class="r1-b">
+    <text x="32" y="837"><tspan font-weight="700">Capable choice rules.</tspan> Check that consent is informed<tspan x="32" dy="16">and voluntary. If withdrawn, stop safely; a signature</tspan><tspan x="32" dy="16">or family preference cannot override refusal. Clarify</tspan><tspan x="32" dy="16">concerns with the team, notify and document.</tspan></text>
+    <text x="32" y="905"><tspan font-weight="700">Capacity</tspan> is decision- and time-specific. Address pain,<tspan x="32" dy="16">language or hearing barriers. No fixed age cutoff:</tspan><tspan x="32" dy="16">Ontario looks to capacity; B.C. minors must understand,</tspan><tspan x="32" dy="16">and care must be in their best interests.</tspan></text>
+    <text x="32" y="973"><tspan font-weight="700">If incapable:</tspan> Prior capable wishes guide the authorized<tspan x="32" dy="16">Ontario substitute. A legally applicable B.C. directive</tspan><tspan x="32" dy="16">may give or refuse consent. Emergency exceptions</tspan><tspan x="32" dy="16">are limited; check for applicable refusals as permitted.</tspan></text>
+    <text x="411" y="837"><tspan font-weight="700">Assign</tspan> work already permitted. Weigh acuity, worker<tspan x="411" dy="16">competence and support. Set limits and report-back;</tspan><tspan x="411" dy="16">verify. A trained worker may take a stable client’s</tspan><tspan x="411" dy="16">weight; the nurse interprets weight gain with dyspnea.</tspan></text>
+    <text x="411" y="905"><tspan font-weight="700">Delegate</tspan> to grant authority where permitted. Ontario:<tspan x="411" dy="16">controlled acts. B.C.: restricted activities. Teaching</tspan><tspan x="411" dy="16">a task does not itself confer authority.</tspan></text>
+    <text x="411" y="957"><tspan font-weight="700">SBAR:</tspan> Situation, Background, Assessment, Request<tspan x="411" dy="16">or Recommendation. State the change, what you did</tspan><tspan x="411" dy="16">and what you need now. Escalate if response is slow.</tspan></text>
+    <text x="411" y="1006">Reconcile meds at transitions. Confirm who will handle<tspan x="411" dy="16">pending results, referrals, barriers and follow-up.</tspan></text>
+  </g>
+  <rect x="32" y="1035" width="730" height="39" rx="5" fill="#EBF4F2"/>
+  <text x="44" y="1051" class="r1-b"><tspan font-weight="700">Accountability:</tspan> Protect privacy; verify identity and use approved channels. Clarify unsafe orders.</text>
+  <text x="44" y="1067" class="r1-b">Chart facts and response. Measure whether a quality change reduced harm. No CPR does not mean no care.</text>
+  <path d="M32 1090H762" stroke="#CAD9DE"/>
+  <text x="32" y="1106" class="r1-s">Study reference • NCSBN 2027 Test Plan · CNO Consent · B.C. Infants Act, s. 17</text>
+</svg>

@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="sheet-deterioration-rhythms-svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="rpn5-title rpn5-desc" font-family="Arial, Helvetica, sans-serif" fill="#192D3A">
+  <title id="rpn5-title">REx-PN 2027: Deterioration, rescue and rhythm strips</title>
+  <desc id="rpn5-desc">Compare five shock patterns, ten emergency cues and three adult hypoglycemia rescue routes. On the right are original six-second teaching strips: sinus bradycardia at 48 per minute with a P wave before each narrow QRS, monomorphic ventricular tachycardia at 180 per minute with broad complexes, and chaotic ventricular fibrillation without organized complexes. Time is calibrated; amplitude is arbitrary. Always check the client and pulse.</desc>
+  <defs>
+    <pattern id="rpn5-grid" x="651" y="0" width="14.4" height="10" patternUnits="userSpaceOnUse">
+      <rect width="14.4" height="10" fill="#FDF7F7"/>
+      <path d="M14.4 0H0V10" fill="none" stroke="#E8CBCD" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="rpn5-vt" x="651" y="312" width="24" height="51" patternUnits="userSpaceOnUse">
+      <path d="M0 32H3.5L4.6 35L7.3 24L11 9L13 44L15.02 32H17Q19.5 25 23 32H24" fill="none" stroke="#6C2638" stroke-width="1.65" stroke-linejoin="round"/>
+    </pattern>
+    <path id="rpn5-brady" d="M-31 0H-24C-22 0 -21 -5 -17.5 -5S-13 0 -10 0H-2.4L-1.4 2.5L0 -21L1.6 7L3.36 0H8C11 0 13 -8 17 -8S23 0 27 0H32"/>
+    <path id="rpn5-guides" d="M651 0V51 M723 0V51 M795 0V51 M867 0V51 M939 0V51 M1011 0V51 M1083 0V51"/>
+  </defs>
+  <style>
+    .r5-k{font-size:12px;letter-spacing:1px;font-weight:700;fill:#852D40}
+    .r5-h{font-size:20px;font-weight:700}
+    .r5-b{font-size:13.4px}
+    .r5-s{font-size:11.8px;fill:#4B5861}
+    .r5-c{font-size:13.8px;font-weight:700;fill:#772D40}
+  </style>
+  <rect width="1123" height="794" fill="#FFFFFF"/>
+  <text x="32" y="31" class="r5-k">2027 REx-PN  /  QUICK REVIEW + QUICK REFERENCE</text>
+  <text x="1091" y="31" class="r5-k" text-anchor="end">05 / 06</text>
+  <text x="32" y="67" font-size="36" font-weight="700">Recognize deterioration. Act on it.</text>
+  <text x="32" y="89" font-size="15" fill="#4B5861">Physiological Adaptation • Identify the threatened function: ventilation, oxygenation, circulation, brain or metabolism.</text>
+
+  <text x="32" y="116" class="r5-h">Shock: compare the patterns</text>
+  <rect x="32" y="124" width="582" height="192" rx="5" fill="#FFFFFF" stroke="#E0C8CC"/>
+  <path d="M33 125H613V146H33Z" fill="#F1E4E6"/>
+  <path d="M33 180H613V214H33Z M33 248H613V282H33Z" fill="#FAF4F5"/>
+  <path d="M142 146V315 M351 146V315 M33 180H613 M33 214H613 M33 248H613 M33 282H613" stroke="#E8D7DA"/>
+  <g class="r5-k">
+    <text x="42" y="139">PATTERN</text><text x="152" y="139">CUES</text><text x="361" y="139">PRIORITY</text>
+  </g>
+  <g font-size="13">
+    <text x="42" y="166" font-weight="700">Hypovolemic</text>
+    <text x="152" y="159">Fluid/blood loss, cool skin, weak<tspan x="152" dy="15">pulses; BP/Hb may be normal.</tspan></text>
+    <text x="361" y="159">Get help; address the source and prepare<tspan x="361" dy="15">ordered resuscitation. Trend perfusion.</tspan></text>
+    <text x="42" y="200" font-weight="700">Cardiogenic</text>
+    <text x="152" y="193">Poor perfusion + crackles, chest<tspan x="152" dy="15">pain or distended neck veins.</tspan></text>
+    <text x="361" y="193">Support breathing; urgent ECG and review.<tspan x="361" dy="15">Do not reflexively bolus every low BP.</tspan></text>
+    <text x="42" y="234" font-weight="700">Sepsis</text>
+    <text x="152" y="227">Infection + new dysfunction: fast<tspan x="152" dy="15">breathing, confusion or low output.</tspan></text>
+    <text x="361" y="227">Escalate; facilitate cultures, lactate and<tspan x="361" dy="15">urgent therapy. Fever may be absent.</tspan></text>
+    <text x="42" y="268" font-weight="700">Anaphylaxis</text>
+    <text x="152" y="261">Exposure + airway, breathing or<tspan x="152" dy="15">circulatory compromise; ± rash.</tspan></text>
+    <text x="361" y="261">Stop exposure; emergency help. Use IM<tspan x="361" dy="15">epinephrine per protocol, not antihistamine.</tspan></text>
+    <text x="42" y="302" font-weight="700">Obstructive</text>
+    <text x="152" y="295">Sudden dyspnea/poor perfusion:<tspan x="152" dy="15">large PE; tension pneumothorax.</tspan></text>
+    <text x="361" y="295">Support ABCs; get emergency help. Do not<tspan x="361" dy="15">wait for late signs like tracheal deviation.</tspan></text>
+  </g>
+
+  <text x="32" y="342" class="r5-h">Time-critical presentations</text>
+  <path d="M32 352H614 M32 401H614 M32 450H614 M32 499H614 M32 548H614 M32 597H614 M323 352V597" stroke="#E0C8CC"/>
+  <g class="r5-b">
+    <text x="32" y="368" class="r5-c">Suspected ACS</text>
+    <text x="32" y="383">Chest pressure, sweats or dyspnea → ECG<tspan x="32" dy="15">and urgent help. Do not wait for troponin.</tspan></text>
+    <text x="335" y="368" class="r5-c">Pulmonary edema</text>
+    <text x="335" y="383">Orthopnea, crackles, ↑ O₂ need: sit upright<tspan x="335" dy="15">if tolerated; support breathing, get help.</tspan></text>
+
+    <text x="32" y="417" class="r5-c">Asthma / COPD</text>
+    <text x="32" y="432">Quiet chest + exhaustion is dangerous. Give<tspan x="32" dy="15">O₂ to target; do not withhold needed O₂.</tspan></text>
+    <text x="335" y="417" class="r5-c">Pulmonary embolism</text>
+    <text x="335" y="432">Sudden dyspnea or pleuritic pain ± syncope:<tspan x="335" dy="15">stop exertion, support ABCs, get urgent help.</tspan></text>
+
+    <text x="32" y="466" class="r5-c">Stroke / TIA</text>
+    <text x="32" y="481">Activate; last well/glucose. NPO; swallow screen.<tspan x="32" dy="15">ASA after scan excludes bleed; valid order.</tspan></text>
+    <text x="335" y="466" class="r5-c">Seizure</text>
+    <text x="335" y="481">Protect, time, airway. No restraint or oral<tspan x="335" dy="15">objects. ≥5 min or no recovery → emergency.</tspan></text>
+
+    <text x="32" y="515" class="r5-c">DKA / HHS</text>
+    <text x="32" y="530">DKA: ketosis + acidosis. HHS: marked glucose<tspan x="32" dy="15">elevation/dehydration. Check K before insulin.</tspan></text>
+    <text x="335" y="515" class="r5-c">Acute kidney injury</text>
+    <text x="335" y="530">Check perfusion, obstruction, creatinine, K<tspan x="335" dy="15">and fluid overload. Oliguria ≠ dehydration.</tspan></text>
+
+    <text x="32" y="564" class="r5-c">GI bleeding / obstruction</text>
+    <text x="32" y="579">Hematemesis/melena or distension + vomiting<tspan x="32" dy="15">and absent flatus → assess; no routine laxative.</tspan></text>
+    <text x="335" y="564" class="r5-c">Opioid respiratory depression</text>
+    <text x="335" y="579">Slow breathing, hard to rouse → help, support<tspan x="335" dy="15">ventilation, hold opioid, naloxone per plan.</tspan></text>
+  </g>
+
+  <text x="32" y="621" class="r5-h">Adult hypoglycemia: route first</text>
+  <text x="614" y="620" class="r5-c" text-anchor="end">&lt;4.0 mmol/L: act per protocol</text>
+  <rect x="32" y="631" width="188" height="82" rx="6" fill="#F3F0F1"/>
+  <rect x="227" y="631" width="190" height="82" rx="6" fill="#F6ECEE"/>
+  <rect x="424" y="631" width="190" height="82" rx="6" fill="#F2E0E4"/>
+  <g font-size="13.2">
+    <text x="42" y="650" font-weight="700">Alert / can self-treat</text>
+    <text x="42" y="668">Safe swallow: 15 g fast<tspan x="42" dy="16">carbohydrate. Recheck at</tspan><tspan x="42" dy="16">about 15 min; repeat if low.</tspan></text>
+    <text x="237" y="650" font-weight="700">Severe / safe swallow</text>
+    <text x="237" y="668">Conscious: help; 20 g oral<tspan x="237" dy="16">carbohydrate. Recheck at</tspan><tspan x="237" dy="16">15 min. Watch airway.</tspan></text>
+    <text x="434" y="650" font-weight="700" font-size="12">Unsafe swallow / unresponsive</text>
+    <text x="434" y="668">Emergency help, ABCs; NPO.<tspan x="434" dy="16">IV dextrose or glucagon per</tspan><tspan x="434" dy="16">protocol. Recheck closely.</tspan></text>
+  </g>
+  <text x="32" y="733" class="r5-b">After correction, arrange food as indicated. Watch for recurrence with long-acting<tspan x="32" dy="16">insulin, sulfonylurea, poor intake or kidney impairment. Review the cause and plan.</tspan></text>
+
+  <path d="M628 106V750" stroke="#E0C8CC"/>
+  <text x="642" y="116" class="r5-h">Rhythm strips: read the client first</text>
+  <g class="r5-b">
+    <text x="642" y="135">Rate → regularity → P → P-to-QRS → width → perfusion.</text>
+    <text x="642" y="152">On 25 mm/s paper: small box 0.04 s; large box 0.20 s.</text>
+    <text x="642" y="169">Regular: 60 ÷ R–R in seconds or 300 ÷ large boxes. Six s: QRS × 10.</text>
+  </g>
+
+  <text x="651" y="191" class="r5-c">Sinus bradycardia</text>
+  <text x="1083" y="191" class="r5-c" text-anchor="end">R–R 1.25 s → 48/min</text>
+  <rect x="651" y="199" width="432" height="51" fill="url(#rpn5-grid)" stroke="#E0C8CC"/>
+  <g stroke="#C899A3" stroke-width="0.8">
+    <use xlink:href="#rpn5-guides" y="199"/>
+    <use xlink:href="#rpn5-guides" y="312"/>
+    <use xlink:href="#rpn5-guides" y="426"/>
+  </g>
+  <g fill="none" stroke="#6C2638" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M651 229H656 M719 229H746 M809 229H836 M899 229H926 M989 229H1016 M1079 229H1083"/>
+    <use xlink:href="#rpn5-brady" x="687" y="229"/><use xlink:href="#rpn5-brady" x="777" y="229"/>
+    <use xlink:href="#rpn5-brady" x="867" y="229"/><use xlink:href="#rpn5-brady" x="957" y="229"/>
+    <use xlink:href="#rpn5-brady" x="1047" y="229"/>
+  </g>
+  <path d="M663 215L668 222 M777 241V246H802 M842 246H867V241" fill="none" stroke="#855262" stroke-width="1"/>
+  <text x="655" y="214" font-size="10.6" fill="#772D40">P</text>
+  <text x="822" y="248" font-size="10.6" fill="#772D40" text-anchor="middle">1.25 s</text>
+  <text x="651" y="266" class="r5-b">P before each narrow QRS (0.08 s); 5 × 10 ≈ 50/min.<tspan x="651" dy="16">New poor perfusion, low BP or ischemia → urgent care.</tspan></text>
+
+  <text x="651" y="304" class="r5-c">Monomorphic ventricular tachycardia</text>
+  <text x="1083" y="304" class="r5-c" text-anchor="end">180/min</text>
+  <rect x="651" y="312" width="432" height="51" fill="url(#rpn5-grid)" stroke="#E0C8CC"/>
+  <use xlink:href="#rpn5-guides" y="312" stroke="#C899A3" stroke-width="0.8"/>
+  <rect x="651" y="312" width="432" height="51" fill="url(#rpn5-vt)"/>
+  <text x="651" y="379" class="r5-b">Broad repeat (0.16 s); no clear P. A pulse is not known.<tspan x="651" dy="16">Pulseless VT is shockable. VT with a pulse is still urgent.</tspan></text>
+
+  <text x="651" y="418" class="r5-c">Ventricular fibrillation</text>
+  <text x="1083" y="418" class="r5-c" text-anchor="end">No organized QRS</text>
+  <rect x="651" y="426" width="432" height="51" fill="url(#rpn5-grid)" stroke="#E0C8CC"/>
+  <use xlink:href="#rpn5-guides" y="426" stroke="#C899A3" stroke-width="0.8"/>
+  <path d="M651 453 C655 450 659 436 663 440 C669 442 669 469 676 463 Q681 460 684 449 Q688 438 691 454 C695 470 701 467 705 458 C710 449 711 434 717 434 C724 434 725 468 731 463 Q735 457 737 450 Q740 447 742 452 C745 456 748 468 753 469 C761 469 763 430 770 439 Q775 445 777 455 C782 466 784 464 789 457 Q793 447 796 450 C801 465 806 466 810 458 Q814 440 819 442 Q823 442 826 457 C830 468 835 472 840 453 Q844 431 850 435 C855 437 855 458 861 464 C866 468 870 449 874 450 Q877 451 879 461 C884 471 892 468 895 449 Q899 431 904 442 C909 449 910 466 915 460 Q920 456 922 446 Q924 446 927 454 Q933 464 937 457 C941 453 945 435 950 434 C956 436 957 469 961 471 Q967 471 971 452 C975 446 977 448 981 460 Q985 467 990 455 C995 435 1003 437 1008 451 C1014 465 1018 467 1023 461 C1028 453 1031 432 1037 439 C1043 444 1044 466 1049 464 Q1054 461 1057 449 Q1061 440 1064 449 C1071 469 1076 469 1083 452" fill="none" stroke="#6C2638" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+  <g class="r5-s" text-anchor="middle">
+    <text x="651" y="492">0 s</text><text x="723" y="492">1</text><text x="795" y="492">2</text>
+    <text x="867" y="492">3</text><text x="939" y="492">4</text><text x="1011" y="492">5</text><text x="1083" y="492">6 s</text>
+  </g>
+  <text x="651" y="510" class="r5-b">Chaotic activity. Awake and perfusing? Check pulse and leads<tspan x="651" dy="16">for artifact. Time guides are shared; amplitude is arbitrary.</tspan></text>
+
+  <rect x="642" y="544" width="449" height="202" rx="7" fill="#F6ECEE"/>
+  <text x="655" y="569" font-size="19" font-weight="700" fill="#772D40">An organized tracing is not proof of a pulse</text>
+  <g class="r5-b">
+    <text x="655" y="591">Unresponsive + not breathing normally + no definite<tspan x="655" dy="16">pulse on brief trained check → activate arrest and start CPR.</tspan></text>
+    <text x="655" y="630"><tspan font-weight="700">Shockable:</tspan> VF and pulseless VT → prompt AED/defibrillator.</text>
+    <text x="655" y="649"><tspan font-weight="700">Not shockable:</tspan> Asystole/PEA → CPR and arrest pathway.</text>
+    <path d="M655 662H1077" stroke="#DFC7CC"/>
+    <text x="655" y="681"><tspan font-weight="700">Normal sinus:</tspan> P before each QRS; regular at 60–100/min.</text>
+    <text x="655" y="700"><tspan font-weight="700">Sinus tachycardia:</tspan> &gt;100/min; look for the cause.</text>
+    <text x="655" y="719"><tspan font-weight="700">Sinus bradycardia:</tspan> Stable without symptoms may need<tspan x="655" dy="16">assessment and monitoring only. Check clinical context.</tspan></text>
+  </g>
+  <path d="M32 760H1091" stroke="#E0C8CC"/>
+  <text x="32" y="777" class="r5-s">Study references • Diabetes Canada adult hypoglycemia guidance · AHA Adult Advanced Life Support · Teaching strips are not diagnostic ECGs.</text>
+</svg>

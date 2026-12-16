@@ -8,11 +8,11 @@ app_family: scrubs
 resource_category: nursing-registration
 exam_id: rex-pn
 date: 2026-12-16
-draft: true
+draft: false
 weight: 40
 ---
 
-[Download the full REx-PN review PDF](rex-pn-cheat-sheet-full.pdf) (41 pages, 1.1 MB). Printable reference sheets are being prepared.
+[Download the full REx-PN review PDF](rex-pn-cheat-sheet-full.pdf) (41 pages, 1.1 MB), or the [six-page printable reference-sheet PDF](rex-pn-cheat-sheet.pdf) (A4, 1.9 MB).
 
 Use this cheat sheet to prepare for the 2027 REx-PN by reviewing all eight Client Needs categories, practising priority decisions, and looking up high-yield clinical cues, formulas, and safety checks.
 
@@ -786,3 +786,14 @@ These references support the clinical distinctions above; local policy, current 
 - [PHAC — Routine Practices and Additional Precautions](https://www.canada.ca/en/public-health/services/publications/diseases-conditions/routine-practices-precautions-healthcare-associated-infections/part-c.html) and [C. difficile guidance](https://www.canada.ca/en/public-health/services/infectious-diseases/nosocomial-occupational-infections/clostridium-difficile-infection-prevention-control-guidance-management-acute-care-settings.html): transmission routes and setting-specific hand hygiene.
 - [Canadian Paediatric Society — Hyperbilirubinemia in Newborns](https://cps.ca/en/documents/position/hyperbilirubinemia-newborns): early jaundice assessment.
 - [AHA — Adult Advanced Life Support](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support) and [LITFL ECG Library](https://litfl.com/ecg-library/): emergency rhythm response and educational morphology. The traces above are original schematics.
+
+### Printable reference sheets
+
+Six A4 sheets, with three portrait and three landscape pages. Open an individual SVG for full-size screen reading or printing. These study references do not replace current clinical guidance, local policy or authorized care.
+
+1. [REx-PN 2027: Exam map and first decisions — A4 SVG](figures/sheet-exam-decisions-24a1cc9390fdcaa7.svg)
+2. [REx-PN 2027: Safe care at the bedside — A4 SVG](figures/sheet-bedside-safety-a441a6dbea2658d4.svg)
+3. [REx-PN 2027: Health promotion and psychosocial care — A4 SVG](figures/sheet-health-psychosocial-86320e71e3d3e9ad.svg)
+4. [REx-PN 2027: Medication and infusion safety — A4 SVG](figures/sheet-medication-infusions-1f51c9e10517a9a6.svg)
+5. [REx-PN 2027: Deterioration, rescue and rhythm strips — A4 SVG](figures/sheet-deterioration-rhythms-a38c674347dd4108.svg)
+6. [REx-PN 2027: Numbers, fluids and calculations — A4 SVG](figures/sheet-numbers-calculations-e9365634bbf876a4.svg)

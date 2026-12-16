@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="sheet-bedside-safety-svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="rpn2-title rpn2-desc" font-family="Arial, Helvetica, sans-serif" fill="#182D3B">
+  <title id="rpn2-title">REx-PN 2027: Safe care at the bedside</title>
+  <desc id="rpn2-desc">A landscape bedside comparison sheet. Layer additional precautions on routine practices, meet basic needs without introducing new hazards, and recognize complications of procedures, drains and devices.</desc>
+  <style>
+    .r2-k{font-size:12px;letter-spacing:1px;font-weight:700;fill:#145A75}
+    .r2-h{font-size:20px;font-weight:700;fill:#17445D}
+    .r2-b{font-size:13.4px}
+    .r2-s{font-size:11.8px;fill:#3B5362}
+  </style>
+  <rect width="1123" height="794" fill="#FFFFFF"/>
+  <text x="32" y="31" class="r2-k">2027 REx-PN  /  QUICK REVIEW + QUICK REFERENCE</text>
+  <text x="1091" y="31" class="r2-k" text-anchor="end">02 / 06</text>
+  <text x="32" y="67" font-size="36" font-weight="700">Safe care at the bedside</text>
+  <text x="32" y="89" font-size="15" fill="#3B5362">Safety and Infection Prevention and Control • Basic Care and Comfort • Reduction of Risk Potential</text>
+  <path d="M32 102H1091" stroke="#207894" stroke-width="2"/>
+  <path d="M385 115V747 M738 115V747" stroke="#CBDDE5"/>
+
+  <g>
+    <text x="32" y="126" class="r2-h">Prevent harm and exposure</text>
+    <text x="32" y="147" class="r2-k">ROUTINE PRACTICES • EVERY CLIENT</text>
+    <text x="32" y="166" class="r2-b">Point-of-care risk assessment; hand hygiene, PPE for<tspan x="32" dy="16">exposure (face/eyes for splash), respiratory hygiene,</tspan><tspan x="32" dy="16">safe sharps/specimens and equipment cleaning.</tspan></text>
+    <rect x="32" y="210" width="343" height="200" rx="6" fill="#EAF3F7"/>
+    <path d="M43 250H364 M43 290H364 M43 330H364 M43 370H364" stroke="#C4D9E2"/>
+    <g class="r2-b">
+      <text x="43" y="226"><tspan font-weight="700">Contact:</tspan> Gloves/gown per policy; dedicate or<tspan x="43" dy="16">disinfect equipment; clean high-touch surfaces.</tspan></text>
+      <text x="43" y="266"><tspan font-weight="700" font-style="italic">C. difficile:</tspan> Contact + sporicidal cleaning. Soap<tspan x="43" dy="16">and water per guidance; rub alone misses spores.</tspan></text>
+      <text x="43" y="306"><tspan font-weight="700">Droplet:</tspan> Medical mask; eye protection per risk;<tspan x="43" dy="16">mask client for transport if tolerated.</tspan></text>
+      <text x="43" y="346"><tspan font-weight="700">Airborne:</tspan> TB or measles: isolation room, door<tspan x="43" dy="16">closed, fit-tested respirator + seal check.</tspan></text>
+      <text x="43" y="386"><tspan font-weight="700">Varicella:</tspan> Airborne + contact. Check staff immunity<tspan x="43" dy="16">and local exposure guidance.</tspan></text>
+      <text x="32" y="429">Add on suspicion when indicated. Low immunity alone<tspan x="32" dy="16">does not require source isolation. Clean hands before</tspan><tspan x="32" dy="16">contact/asepsis, after fluid risk/contact and after</tspan><tspan x="32" dy="16">removing gloves. Use soap for visibly soiled hands.</tspan></text>
+    </g>
+    <text x="32" y="499" class="r2-k">ASEPSIS • IF IN DOUBT, REPLACE IT</text>
+    <text x="32" y="517" class="r2-b">Field in view and above waist; sterile touches sterile.<tspan x="32" dy="16">Wrapper edge is not sterile; moisture can strike through.</tspan></text>
+    <text x="32" y="554" class="r2-k">SAFETY EVENT • PROTECT FIRST</text>
+    <g class="r2-b">
+      <text x="32" y="572"><tspan font-weight="700">Discrepancy:</tspan> Stop; use two approved IDs (not room).<tspan x="32" dy="16">Verify the authoritative order; report near misses.</tspan></text>
+      <text x="32" y="606"><tspan font-weight="700">Fall:</tspan> Stay, call, assess before moving unless unsafe.<tspan x="32" dy="16">Check head impact, anticoagulants and baseline.</tspan></text>
+      <text x="32" y="640"><tspan font-weight="700">Exposure:</tspan> Wash skin or flush mucosa; report now.<tspan x="32" dy="16"><tspan font-weight="700">Faulty device:</tspan> Protect client; switch to safe backup.</tspan></text>
+      <text x="32" y="674"><tspan font-weight="700">Restraint:</tspan> Address reversible causes first. Choose<tspan x="32" dy="16">least restrictive; authorize, monitor, stop when safe.</tspan></text>
+      <text x="32" y="708"><tspan font-weight="700">Fire:</tspan> Remove if safe, alarm, contain; follow site plan.</text>
+      <text x="32" y="726"><tspan font-weight="700">Event:</tspan> Mitigate, notify and disclose as required. Chart<tspan x="32" dy="16">clinical facts; complete a separate safety report.</tspan></text>
+    </g>
+  </g>
+
+  <g>
+    <text x="397" y="126" class="r2-h">Basic care &amp; comfort</text>
+    <text x="397" y="147" class="r2-k">MOBILITY, FALLS AND PRESSURE</text>
+    <g class="r2-b">
+      <text x="397" y="166"><tspan font-weight="700">Cane:</tspan> Stronger side; cane + affected leg, then<tspan x="397" dy="16">strong leg. Crutches: weight through hands.</tspan></text>
+      <text x="397" y="200">Lock equipment; manage lines; use indicated lift<tspan x="397" dy="16">and staff. Place aids in reach; plan toileting.</tspan></text>
+      <text x="397" y="234">Mobilize, offload heels, manage moisture/shear.<tspan x="397" dy="16">Check device sites, colour, firmness and warmth.</tspan></text>
+    </g>
+    <rect x="397" y="260" width="329" height="161" rx="6" fill="#EAF3F7"/>
+    <text x="408" y="279" font-size="14" font-weight="700" fill="#17445D">Pressure injury: recognize depth</text>
+    <g class="r2-b">
+      <text x="408" y="298" font-weight="700">1</text><text x="435" y="298">Intact; nonblanchable colour change.</text>
+      <text x="408" y="317" font-weight="700">2</text><text x="435" y="317">Exposed dermis or serum blister; not a tear.</text>
+      <text x="408" y="336" font-weight="700">3</text><text x="435" y="336">Full thickness; fat may show, not muscle.</text>
+      <text x="408" y="355" font-weight="700">4</text><text x="435" y="355">Deep structures exposed or palpable.</text>
+      <text x="408" y="374" font-weight="700">?</text><text x="435" y="374">Slough/eschar hides depth: unstageable.</text>
+      <text x="408" y="393" font-weight="700">DT</text><text x="435" y="393">Deep red/maroon/purple or bloody blister.</text>
+      <text x="408" y="412" font-size="12.8" font-weight="700">Do not massage discolouration or reverse stage.</text>
+    </g>
+    <text x="397" y="440" class="r2-k">SWALLOWING AND TUBE FEEDING</text>
+    <g class="r2-b">
+      <text x="397" y="458">Upright; ordered texture, pace and assistance.<tspan x="397" dy="16">Wet voice/cough: stop feeding; assess breathing.</tspan><tspan x="397" dy="16">Silent aspiration is possible. Encourage effective</tspan><tspan x="397" dy="16">cough. Unable to breathe, speak or cough well?</tspan><tspan x="397" dy="16">Get help; use airway response. No blind sweep.</tspan></text>
+      <text x="397" y="540">Check tube position before use. X-ray generally<tspan x="397" dy="16">confirms initial blind placement; no air-bolus test.</tspan><tspan x="397" dy="16">Head up 30°–45° if ordered and tolerated.</tspan></text>
+    </g>
+    <text x="397" y="593" class="r2-k">ELIMINATION, HYGIENE AND COMFORT</text>
+    <g class="r2-b">
+      <text x="397" y="612">Low urine: check tubing, distension and retention<tspan x="397" dy="16">before assuming fluid loss. Closed catheter system;</tspan><tspan x="397" dy="16">bag below bladder, off floor; sample via port aseptically.</tspan></text>
+      <text x="397" y="662">Watery stool can bypass impaction. Stoma should<tspan x="397" dy="16">be moist/pink-red; dusky or painful with no output</tspan><tspan x="397" dy="16">needs assessment. Provide oral care even if NPO.</tspan></text>
+      <text x="397" y="712">Position or splint; reassess comfort and function.<tspan x="397" dy="16">Protect privacy, sleep and safe independence. After</tspan><tspan x="397" dy="16">death, follow coroner/donation rules on line removal.</tspan></text>
+    </g>
+  </g>
+
+  <g>
+    <text x="752" y="126" class="r2-h">Watch for complications</text>
+    <text x="752" y="147" class="r2-k">DIAGNOSTICS • CHECK BEFORE, WATCH AFTER</text>
+    <g class="r2-b">
+      <text x="752" y="166"><tspan font-weight="700">Specimens:</tspan> Verify timing/method; label at collection.<tspan x="752" dy="16">Report critical results. Obtain ordered cultures before</tspan><tspan x="752" dy="16">antibiotics if feasible without delaying urgent care.</tspan></text>
+      <text x="752" y="216"><tspan font-weight="700">Drug levels:</tspan> Report actual draw and dose times.</text>
+      <text x="752" y="234"><tspan font-weight="700">Contrast CT:</tspan> Check prior reaction and renal risk;<tspan x="752" dy="16">shellfish ≠ contrast allergy. Verify metformin plan.</tspan></text>
+      <text x="752" y="268"><tspan font-weight="700">MRI:</tspan> Verify implant, device and equipment safety.</text>
+      <text x="752" y="286"><tspan font-weight="700">Sedation/endoscopy:</tspan> Check consent and prep.<tspan x="752" dy="16">After: watch ventilation and alertness. Severe pain,</tspan><tspan x="752" dy="16">rigid abdomen or bleeding is not routine recovery.</tspan></text>
+      <text x="752" y="336"><tspan font-weight="700">Femoral access:</tspan> Trend pulses, site and BP. Low BP<tspan x="752" dy="16">with back/flank pain can mean concealed bleeding.</tspan></text>
+      <text x="752" y="370"><tspan font-weight="700">Biopsy/puncture:</tspan> New dyspnea after chest puncture<tspan x="752" dy="16">or new deficit after spinal procedure → escalate.</tspan></text>
+    </g>
+    <path d="M752 400H1091" stroke="#CBDDE5"/>
+    <text x="752" y="421" class="r2-k">PROCEDURE CUE → FIRST RESPONSE</text>
+    <g class="r2-b">
+      <text x="752" y="440"><tspan font-weight="700">Post-op:</tspan> Airway, ventilation, alertness, BP trend,<tspan x="752" dy="16">bleeding and drains before teaching or mobility.</tspan></text>
+      <text x="752" y="474"><tspan font-weight="700">Cast:</tspan> Severe or passive-stretch pain, tightness or<tspan x="752" dy="16">tingling → urgent review. A pulse does not rule out</tspan><tspan x="752" dy="16">compartment syndrome. Compare with the other limb.</tspan></text>
+      <text x="752" y="524"><tspan font-weight="700">Wound drain:</tspan> Bright-red surge or abrupt loss of<tspan x="752" dy="16">output with swelling/pain → assess. No routine stripping.</tspan></text>
+      <text x="752" y="558"><tspan font-weight="700">Chest drain:</tspan> Breathing first; keep upright, below<tspan x="752" dy="16">chest. New distress or continuous bubbling in the</tspan><tspan x="752" dy="16">water seal → assess. Do not routinely clamp.</tspan></text>
+      <text x="752" y="608"><tspan font-weight="700">Trach:</tspan> Obstruction/displacement + distress is urgent;<tspan x="752" dy="16">never blindly reinsert a fresh trach. After total</tspan><tspan x="752" dy="16">laryngectomy, oxygen/ventilation go to the stoma.</tspan></text>
+      <text x="752" y="658"><tspan font-weight="700">Dialysis:</tspan> Absent thrill/bruit or major bleeding is<tspan x="752" dy="16">urgent. Protect access. Cloudy PD fluid + pain → assess.</tspan></text>
+      <text x="752" y="692"><tspan font-weight="700">Neuro:</tspan> Compare alertness, pupils, speech and<tspan x="752" dy="16">movement. Time new deficits; escalate promptly.</tspan></text>
+      <text x="752" y="726" fill="#17445D" font-weight="700">Report result, units, time, trend and symptoms.<tspan x="752" dy="16">State what you did and what you need next.</tspan></text>
+    </g>
+  </g>
+  <path d="M32 759H1091" stroke="#CBDDE5"/>
+  <text x="32" y="777" class="r2-s">Study aid • Follow local precautions, equipment protocols and scope. Infection reference: PHAC Routine Practices and Additional Precautions.</text>
+</svg>

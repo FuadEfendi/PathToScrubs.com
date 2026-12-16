@@ -1,5 +1,5 @@
 ---
 title: Find your entrance exam
-description: Compare four nursing entrance banks, four NHA certification banks and NNAAP nurse aide written knowledge, with 300 questions each, free samples, study guides and printable reviews.
+description: Compare nursing entrance practice and find clinical certification, nurse aide and nursing registration study resources. Check available question banks, samples and printable reviews.
 layout: exams
 ---

@@ -7,7 +7,7 @@ app_family: scrubs
 resource_category: nursing-registration
 exam_id: rex-pn
 date: 2026-12-16
-draft: true
+draft: false
 weight: 30
 ---
 

@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="sheet-numbers-calculations-svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="rpn6-title rpn6-desc" font-family="Arial, Helvetica, sans-serif" fill="#182D3B">
+  <title id="rpn6-title">REx-PN 2027: Numbers, fluids and calculations</title>
+  <desc id="rpn6-desc">A portrait lookup sheet in Canadian units. Compare adult vital signs and laboratory values with clinical context, interpret arterial blood gases, set up doses or infusion calculations, and recognize deficit, overload and electrolyte complications.</desc>
+  <style>
+    .r6-k{font-size:12px;letter-spacing:1px;font-weight:700;fill:#165D63}
+    .r6-h{font-size:21px;font-weight:700}
+    .r6-b{font-size:13.5px}
+    .r6-l{font-size:13.2px;font-weight:700;fill:#15575C}
+    .r6-d{font-size:12.7px}
+    .r6-s{font-size:11.8px;fill:#3E5561}
+  </style>
+  <rect width="794" height="1123" fill="#FFFFFF"/>
+  <text x="32" y="33" class="r6-k">2027 REx-PN  /  QUICK REVIEW + QUICK REFERENCE</text>
+  <text x="762" y="33" class="r6-k" text-anchor="end">06 / 06</text>
+  <text x="32" y="73" font-size="36" font-weight="700">Numbers, fluids &amp; calculations</text>
+  <text x="32" y="96" font-size="14.7" fill="#3E5561">Canadian units • Adult study references • Check the supplied range, baseline, orders and policy.</text>
+  <path d="M397 111V1065" stroke="#CBDBDD"/>
+
+  <text x="32" y="124" class="r6-h">Vitals &amp; perfusion</text>
+  <rect x="32" y="133" width="353" height="142" rx="6" fill="#EDF5F5"/>
+  <g class="r6-b">
+    <text x="43" y="152"><tspan font-weight="700">Resting HR</tspan> 60–100/min; <tspan font-weight="700">RR</tspan> 12–20/min. Assess<tspan x="43" dy="16">depth, effort, alertness and oxygen requirement.</tspan></text>
+    <text x="43" y="186"><tspan font-weight="700">SpO₂:</tspan> Check prescribed target, signal, probe and pulse.<tspan x="43" dy="16">88–92% for some at risk of hypercapnia. SpO₂</tspan><tspan x="43" dy="16">does not measure ventilation or O₂-carrying capacity.</tspan></text>
+    <text x="43" y="236"><tspan font-weight="700">Pulse pressure</tspan> = SBP − DBP. Read with perfusion.<tspan x="43" dy="16"><tspan font-weight="700">MAP</tspan> ≈ (SBP + 2 × DBP) ÷ 3. Estimate only.</tspan></text>
+    <text x="43" y="269">Persistent urine output <tspan font-weight="700">&lt;0.5 mL/kg/h</tspan> → assess cause.</text>
+  </g>
+
+  <text x="32" y="296" class="r6-h">Canadian adult laboratory cues</text>
+  <path d="M32 305H385V333H32Z M32 361H385V389H32Z M32 417H385V445H32Z M32 473H385V501H32Z M32 529H385V557H32Z M32 585H385V613H32Z M32 641H385V669H32Z" fill="#EDF5F5"/>
+  <path d="M32 305H385 M32 697H385" stroke="#CBDBDD"/>
+  <g transform="translate(42 0)">
+    <text x="0" y="318" class="r6-l">Sodium 135–145 mmol/L</text>
+    <text x="0" y="331" class="r6-d">Read with cognition, glucose and volume trend.</text>
+    <text x="0" y="346" class="r6-l">Potassium 3.5–5.0 mmol/L</text>
+    <text x="0" y="359" class="r6-d">Check ECG, renal function and specimen quality.</text>
+    <text x="0" y="374" class="r6-l">Magnesium ≈ 0.70–1.05 mmol/L</text>
+    <text x="0" y="387" class="r6-d">Read with K, Ca, rhythm, kidney status and infusion.</text>
+    <text x="0" y="402" class="r6-l">Ca total 2.15–2.55; ionized 1.12–1.32 mmol/L</text>
+    <text x="0" y="415" class="r6-d">Albumin affects total; ionized reflects active calcium.</text>
+    <text x="0" y="430" class="r6-l">Phosphate ≈ 0.80–1.50 mmol/L</text>
+    <text x="0" y="443" class="r6-d">Look for refeeding, weakness and kidney disease.</text>
+    <text x="0" y="458" class="r6-l">Glucose &lt;4.0 mmol/L: usual adult action threshold</text>
+    <text x="0" y="471" class="r6-d">Check symptoms, meter and safe route; not diagnostic.</text>
+    <text x="0" y="486" class="r6-l">Hgb ≈ 120–160 or 135–175 g/L; use lab range</text>
+    <text x="0" y="499" class="r6-d">Bleeding can precede Hgb fall. 80 g/L = 8 g/dL.</text>
+    <text x="0" y="514" class="r6-l">WBC ≈ 4–11 × 10⁹/L</text>
+    <text x="0" y="527" class="r6-d">Check neutrophils; neutropenic fever is urgent.</text>
+    <text x="0" y="542" class="r6-l">Platelets ≈ 150–400 × 10⁹/L</text>
+    <text x="0" y="555" class="r6-d">Falling count + possible clot after heparin: urgent.</text>
+    <text x="0" y="570" class="r6-l">INR ≈ 0.8–1.2 off warfarin; often 2.0–3.0 on it</text>
+    <text x="0" y="583" class="r6-d">Target varies; INR does not measure DOAC effect.</text>
+    <text x="0" y="598" class="r6-l">aPTT / anti-Xa: lab- and protocol-specific</text>
+    <text x="0" y="611" class="r6-d">Check unfractionated heparin, timing and sample source.</text>
+    <text x="0" y="626" class="r6-l">Creatinine in µmol/L; eGFR in mL/min/1.73 m²</text>
+    <text x="0" y="639" class="r6-d">Trend with output; dosing may use another estimate.</text>
+    <text x="0" y="654" class="r6-l">Troponin: assay-specific and serial</text>
+    <text x="0" y="667" class="r6-d">One early normal result does not rule out ACS.</text>
+    <text x="0" y="682" class="r6-l">Lactate often &lt;2 mmol/L at rest</text>
+    <text x="0" y="695" class="r6-d">Read with perfusion; normal does not exclude sepsis.</text>
+  </g>
+
+  <text x="32" y="727" class="r6-h">Read an arterial blood gas</text>
+  <g class="r6-b">
+    <text x="32" y="747"><tspan font-weight="700">1  pH</tspan> 7.35–7.45; low = acidemia, high = alkalemia.</text>
+    <text x="32" y="764"><tspan font-weight="700">2  PaCO₂</tspan> 35–45 mmHg. Higher CO₂ pushes pH down.</text>
+    <text x="47" y="781"><tspan font-weight="700">HCO₃⁻</tspan> 22–26 mmol/L. Lower HCO₃⁻ pushes pH down.</text>
+    <text x="32" y="798"><tspan font-weight="700">3</tspan>  Other value: compensation or mixed disorder?</text>
+    <text x="32" y="815"><tspan font-weight="700">4</tspan>  Match ventilation, perfusion and clinical timing.</text>
+  </g>
+  <rect x="32" y="825" width="353" height="179" rx="6" fill="#EDF5F5"/>
+  <text x="43" y="841" class="r6-k">EXAMPLES: pH / CO₂ (mmHg) / HCO₃⁻ (mmol/L)</text>
+  <path d="M43 885H374 M43 923H374 M43 961H374" stroke="#CBDBDD"/>
+  <g class="r6-b">
+    <text x="43" y="862" font-weight="700">Respiratory acidosis</text><text x="374" y="862" text-anchor="end">7.26 / 58 / 25</text>
+    <text x="43" y="878">Opioid hypoventilation, fatigue or respiratory failure.</text>
+    <text x="43" y="900" font-weight="700">Respiratory alkalosis</text><text x="374" y="900" text-anchor="end">7.50 / 29 / 22</text>
+    <text x="43" y="916">Hyperventilation: hypoxemia, sepsis, pain, anxiety.</text>
+    <text x="43" y="938" font-weight="700">Metabolic acidosis</text><text x="374" y="938" text-anchor="end">7.25 / 28 / 12</text>
+    <text x="43" y="954">DKA, shock or GI loss; low CO₂ fits compensation.</text>
+    <text x="43" y="976" font-weight="700">Metabolic alkalosis</text><text x="374" y="976" text-anchor="end">7.49 / 47 / 35</text>
+    <text x="43" y="992">Vomiting/suction; higher CO₂ can be compensation.</text>
+    <text x="32" y="1027"><tspan font-weight="700">PaO₂</tspan> often 80–100 mmHg on room air in healthy<tspan x="32" dy="16">adults at sea level: oxygenation, not acid–base.</tspan><tspan x="32" dy="16">Do not apply arterial O₂ thresholds to venous blood.</tspan></text>
+  </g>
+
+  <text x="410" y="124" class="r6-h">Calculation bench</text>
+  <g class="r6-b">
+    <text x="410" y="145" font-weight="700" fill="#15575C">Requested unit → convert → cancel → round last.</text>
+    <text x="410" y="165">1 g = 1,000 mg; 1 mg = 1,000 mcg; 1 L = 1,000 mL.</text>
+    <text x="410" y="182">kg ≈ lb ÷ 2.2; use a recent actual weight in kg.</text>
+    <text x="410" y="199">1 h = 60 min; 1 h 30 min = 1.5 h, not 1.30 h.</text>
+  </g>
+  <path d="M410 208H762 M410 242H762 M410 277H762 M410 359H762 M410 442H762 M410 506H762" stroke="#CBDBDD"/>
+  <g class="r6-b">
+    <text x="410" y="222" class="r6-l">TABLETS OR LIQUID</text>
+    <text x="410" y="237">Ordered dose ÷ stock dose × stock quantity.</text>
+    <text x="410" y="257" class="r6-l">RECONSTITUTED CONCENTRATION</text>
+    <text x="410" y="272">Drug amount ÷ final volume (not diluent added).</text>
+    <text x="410" y="292" class="r6-l">WEIGHT-BASED DOSE AND SAFE RANGE</text>
+    <text x="410" y="308">mg/dose = (mg/kg/dose) × kg; no further division.<tspan x="410" dy="16">mg/day = (mg/kg/day) × kg. Divide daily total if</tspan><tspan x="410" dy="16">equally divided. Every 8 h = 3/day. Compare on</tspan><tspan x="410" dy="16">same per-dose or per-day basis; check absolute max.</tspan></text>
+    <text x="410" y="374" class="r6-l">PUMP OR GRAVITY</text>
+    <text x="410" y="390">mL/h = mL ÷ h. Time left (h) = mL left ÷ mL/h.<tspan x="410" dy="16">drops/min = (mL × tubing drops/mL) ÷ minutes.</tspan><tspan x="410" dy="16">Dose-rate mL/h = ordered amount/h ÷ amount/mL.</tspan><tspan x="410" dy="16">Convert per min to per h; multiply by kg if indicated.</tspan></text>
+    <text x="410" y="457" class="r6-l">INTAKE/OUTPUT AND WEIGHT</text>
+    <text x="410" y="473">Balance = intake − output over the same period.<tspan x="410" dy="16">Urine mL/kg/h = urine mL ÷ (kg × hours).</tspan><tspan x="410" dy="16">Weight loss % = (start − current) ÷ start × 100.</tspan></text>
+  </g>
+
+  <rect x="410" y="517" width="352" height="137" rx="6" fill="#EDF5F5"/>
+  <text x="420" y="537" font-size="15" font-weight="700" fill="#15575C">Worked checks</text>
+  <g font-size="13">
+    <text x="420" y="556">125 mg from 250 mg/5 mL → (125 ÷ 250) × 5 = <tspan font-weight="700">2.5 mL.</tspan></text>
+    <text x="420" y="575">30 mg/kg/day × 18 kg = 540 mg/day. ÷ 3 = 180 mg<tspan x="420" dy="15">per dose. At 120 mg/5 mL → <tspan font-weight="700">7.5 mL/dose.</tspan> Check range.</tspan></text>
+    <text x="420" y="609">400 mL over 5 h → <tspan font-weight="700">80 mL/h.</tspan> At 20 drops/mL:<tspan x="420" dy="15">8,000 ÷ 300 ≈ <tspan font-weight="700">27 drops/min.</tspan></tspan></text>
+    <text x="420" y="643">72 mL in 3 h at 72 kg → <tspan font-weight="700">0.33 mL/kg/h.</tspan> Assess cause.</text>
+  </g>
+  <text x="410" y="675" class="r6-b"><tspan font-weight="700">Write</tspan> 0.5 mg, not .5 mg; 5 mg, not 5.0 mg; “units,” not U.</text>
+  <text x="410" y="692" class="r6-b">Use the requested entry format. A number ≠ a safe order.</text>
+
+  <text x="410" y="727" class="r6-h">Fluids &amp; electrolyte decisions</text>
+  <g class="r6-b">
+    <text x="410" y="747">Short-term 1 kg change ≈ 1 L; same scale and time.<tspan x="410" dy="16">Loss: orthostasis, weak pulses, low output. Excess:</tspan><tspan x="410" dy="16">gain, crackles, ↑ O₂ need. Edema ≠ good perfusion.</tspan></text>
+    <text x="410" y="799"><tspan font-weight="700">0.9% saline or balanced:</tspan> Volume replacement if ordered.<tspan x="410" dy="16">0.45% saline or D5W: not for initial shock resuscitation.</tspan><tspan x="410" dy="16">Hypertonic saline: selected emergencies; monitor Na</tspan><tspan x="410" dy="16">and rate. D5W is not a default blood-line fluid.</tspan></text>
+  </g>
+  <text x="410" y="867" class="r6-k">ELECTROLYTES • SYMPTOM + NEXT CHECK</text>
+  <g class="r6-b">
+    <text x="410" y="886"><tspan font-weight="700">Na:</tspan> Either extreme can cause confusion or seizures.<tspan x="410" dy="16">Escalate neuro changes; correct Na at controlled rates.</tspan></text>
+    <text x="410" y="920"><tspan font-weight="700">K:</tspan> Low → weakness/ectopy; high → peaked T waves<tspan x="410" dy="16">or wide QRS (ECG can look normal). Get urgent review.</tspan><tspan x="410" dy="16">Ordered IV calcium protects the heart; it does not lower K.</tspan></text>
+    <text x="410" y="970"><tspan font-weight="700">Ca:</tspan> Low → tingling/tetany; high → constipation,<tspan x="410" dy="16">polyuria or confusion. Check Ca, Mg and severity.</tspan></text>
+    <text x="410" y="1004"><tspan font-weight="700">Mg:</tspan> Low → tremor/ectopy; high → diminished reflexes<tspan x="410" dy="16">or slow breathing. Stop suspect infusion; summon help.</tspan></text>
+    <text x="410" y="1038"><tspan font-weight="700">Phosphate:</tspan> Low on refeeding → weakness, respiratory<tspan x="410" dy="16">decline. High: check kidney function and calcium.</tspan></text>
+  </g>
+  <path d="M32 1081H762" stroke="#CBDBDD"/>
+  <text x="32" y="1101" class="r6-s">Study values, not standing orders • Use population-specific norms and the clinical trend. Verify unexpected values when safe.</text>
+</svg>

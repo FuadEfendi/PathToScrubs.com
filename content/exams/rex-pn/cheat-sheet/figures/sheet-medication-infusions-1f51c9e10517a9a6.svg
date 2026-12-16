@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="sheet-medication-infusions-svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="rpn4-title rpn4-desc" font-family="Arial, Helvetica, sans-serif" fill="#192D3A">
+  <title id="rpn4-title">REx-PN 2027: Medication and infusion safety</title>
+  <desc id="rpn4-desc">Verify, assess, administer, monitor and respond. The left panel shows route and device checks, vesicant extravasation, the immediate transfusion reaction sequence and parenteral nutrition. The medication matrix pairs expected effects with class-specific monitoring.</desc>
+  <style>
+    .r4-k{font-size:12px;letter-spacing:1px;font-weight:700;fill:#634A22}
+    .r4-h{font-size:20px;font-weight:700}
+    .r4-b{font-size:13.3px}
+    .r4-s{font-size:11.8px;fill:#4D5961}
+    .r4-m{font-size:13.7px;font-weight:700;fill:#624819}
+    .r4-d{font-size:13px}
+  </style>
+  <rect width="1123" height="794" fill="#FFFFFF"/>
+  <text x="32" y="31" class="r4-k">2027 REx-PN  /  QUICK REVIEW + QUICK REFERENCE</text>
+  <text x="1091" y="31" class="r4-k" text-anchor="end">04 / 06</text>
+  <text x="32" y="67" font-size="36" font-weight="700">Medication &amp; infusion safety</text>
+  <text x="32" y="89" font-size="15" fill="#4D5961">Pharmacological and Parenteral Therapies • 14–20% of the blueprint; 17% distribution target</text>
+
+  <rect x="32" y="102" width="1059" height="54" rx="7" fill="#F5EFE3"/>
+  <path d="M243 110V148 M455 110V148 M667 110V148 M879 110V148" stroke="#D6C5AA"/>
+  <g class="r4-k">
+    <text x="43" y="122">01  VERIFY</text>
+    <text x="254" y="122">02  ASSESS</text>
+    <text x="466" y="122">03  GIVE SAFELY</text>
+    <text x="678" y="122">04  MONITOR</text>
+    <text x="890" y="122">05  RESPOND</text>
+  </g>
+  <g font-size="12.8">
+    <text x="43" y="142">Two IDs, order, reason, allergy</text>
+    <text x="254" y="142">Baseline, hold orders, last dose, labs</text>
+    <text x="466" y="142">Formulation, route, line and rate</text>
+    <text x="678" y="142">Intended effect + adverse response</text>
+    <text x="890" y="142">Stop harm, get help, reassess, chart</text>
+  </g>
+
+  <path d="M394 170V747" stroke="#D9D4C9"/>
+  <text x="32" y="183" class="r4-h">Routes, devices &amp; IV problems</text>
+  <g class="r4-b">
+    <text x="32" y="204"><tspan font-weight="700">High-alert:</tspan> Check concentration, pump library,<tspan x="32" dy="15">channel and line; trace to client. Independent checks</tspan><tspan x="32" dy="15">when required. Potassium is <tspan font-weight="700">never IV push.</tspan></tspan></text>
+    <text x="32" y="251"><tspan font-weight="700">PRN:</tspan> Check reason, last dose, interval and total.<tspan x="32" dy="15">Respect refusals. Reconcile actual meds at transitions.</tspan><tspan x="32" dy="15">No unauthorized substitutions; chart after giving.</tspan></text>
+    <text x="32" y="298"><tspan font-weight="700">Oral/tube:</tspan> Do not crush enteric-coated, extended-<tspan x="32" dy="15">release or sublingual meds. Ask pharmacy; separate</tspan><tspan x="32" dy="15">tube meds, flush per plan. Remove old patches as directed.</tspan></text>
+    <text x="32" y="345"><tspan font-weight="700">PCA:</tspan> Client alone pushes. Check sedation/breathing.<tspan x="32" dy="15">Neuraxial: check BP, motor and sensory findings;</tspan><tspan x="32" dy="15">new weakness or depressed breathing is urgent.</tspan></text>
+    <text x="32" y="392"><tspan font-weight="700">IV:</tspan> Cool swelling → stop; assess site and infusate.<tspan x="32" dy="15"><tspan fill="#893142" font-weight="700">Vesicant:</tspan> STOP, do not flush; leave catheter initially</tspan><tspan x="32" dy="15">for aspiration/antidote. Follow agent-specific protocol.</tspan></text>
+    <text x="32" y="439">Warmth or a palpable cord → stop use; assess for<tspan x="32" dy="15">phlebitis. Trace alarm causes; never force a flush.</tspan></text>
+  </g>
+
+  <text x="32" y="478" class="r4-h">Blood products</text>
+  <text x="32" y="496" class="r4-b">Verify consent, compatibility, IDs and baseline. Use<tspan x="32" dy="15">approved filter/tubing and fluid (often 0.9% NaCl).</tspan></text>
+  <rect x="32" y="520" width="350" height="69" rx="6" fill="#F8EBED"/>
+  <g font-size="13.1">
+    <text x="42" y="536" fill="#893142" font-weight="700">1  Stop blood.  2  Assess ABCs and summon help.</text>
+    <text x="42" y="552"><tspan font-weight="700">3</tspan>  Keep access with new tubing + compatible fluid.</text>
+    <text x="42" y="568"><tspan font-weight="700">4</tspan>  Notify team/blood bank; send bag and samples</text>
+    <text x="57" y="583">as directed. No residual blood flush or solo restart.</text>
+  </g>
+  <text x="32" y="605" class="r4-b">Fever/rigors ± back pain, low BP or dark urine →<tspan x="32" dy="15">possible hemolysis or contamination. Hives/wheeze:</tspan><tspan x="32" dy="15">check airway/perfusion. Dyspnea: TACO often has</tspan><tspan x="32" dy="15">overload; TRALI can occur without it. Both urgent.</tspan></text>
+
+  <text x="32" y="673" class="r4-h">Parenteral nutrition (PN)</text>
+  <text x="32" y="692" class="r4-b">Use ordered pump/filter/access and dedicated lumen.<tspan x="32" dy="15">Monitor glucose, fluid balance, electrolytes and line.</tspan><tspan x="32" dy="15">Falling phosphate, K or Mg on refeeding is a warning.</tspan><tspan x="32" dy="15">If PN stops: check glucose, follow plan; don’t catch up.</tspan></text>
+
+  <text x="405" y="183" class="r4-h">Medication classes: expected benefit and key checks</text>
+  <text x="405" y="200" class="r4-s">Check client-specific orders and hold parameters. Monitor the clinical goal, not just a side effect.</text>
+  <path d="M405 208H742V253H405Z M754 208H1091V253H754Z M405 298H742V343H405Z M754 298H1091V343H754Z M405 388H742V433H405Z M754 388H1091V433H754Z M405 478H742V523H405Z M754 478H1091V523H754Z M405 568H742V613H405Z M754 568H1091V613H754Z M405 658H742V703H405Z M754 658H1091V703H754Z" fill="#F8F4EB"/>
+  <path d="M405 208H1091 M405 748H1091 M748 208V748" stroke="#D9D4C9"/>
+  <g transform="translate(414 0)">
+    <text x="0" y="222" class="r4-m">ACE inhibitor / ARB • lower BP</text>
+    <text x="0" y="236" class="r4-d">K, creatinine, BP. ACE cough ≠ angioedema;<tspan x="0" dy="14">lip or tongue swelling → urgent airway assessment.</tspan></text>
+
+    <text x="0" y="267" class="r4-m">Beta blocker • lower heart rate / BP</text>
+    <text x="0" y="281" class="r4-d">Pulse, BP, perfusion. Can blunt adrenergic signs of<tspan x="0" dy="14">hypoglycemia; nonselective agents can cause wheeze.</tspan></text>
+
+    <text x="0" y="312" class="r4-m">Calcium channel blocker • BP / rate</text>
+    <text x="0" y="326" class="r4-d">Amlodipine → edema; diltiazem/verapamil can<tspan x="0" dy="14">slow AV conduction. Check additive rate effects.</tspan></text>
+
+    <text x="0" y="357" class="r4-m">Nitrate • relief of ischemic discomfort</text>
+    <text x="0" y="371" class="r4-d">Check BP and recent PDE-5 inhibitor use.<tspan x="0" dy="14">Headache is common; relief does not rule out ACS.</tspan></text>
+
+    <text x="0" y="402" class="r4-m">Loop / thiazide • diuresis / lower BP</text>
+    <text x="0" y="416" class="r4-d">Weight, volume, BP, Na and K. Loops can lower Mg.<tspan x="0" dy="14">Watch for dehydration and orthostasis.</tspan></text>
+
+    <text x="0" y="447" class="r4-m">Spironolactone • aldosterone blockade</text>
+    <text x="0" y="461" class="r4-d">Hyperkalemia risk with kidney impairment, K<tspan x="0" dy="14">supplements or concurrent ACE inhibitor/ARB.</tspan></text>
+
+    <text x="0" y="492" class="r4-m">Digoxin • selected rate / symptom control</text>
+    <text x="0" y="506" class="r4-d">Renal function, K and ordered pulse parameters.<tspan x="0" dy="14">Toxicity: nausea, vision change or new dysrhythmia.</tspan></text>
+
+    <text x="0" y="537" class="r4-m">UFH / LMWH • anticoagulation</text>
+    <text x="0" y="551" class="r4-d">Bleeding, platelets. UFH: aPTT or anti-Xa per plan.<tspan x="0" dy="14">LMWH: check renal dosing; no routine aPTT titration.</tspan></text>
+
+    <text x="0" y="582" class="r4-m">Warfarin • anticoagulation</text>
+    <text x="0" y="596" class="r4-d">Use ordered INR; check bleeding and interactions.<tspan x="0" dy="14">Keep vitamin K intake consistent.</tspan></text>
+
+    <text x="0" y="627" class="r4-m">DOAC • anticoagulation</text>
+    <text x="0" y="641" class="r4-d">Check adherence, kidney function and bleeding.<tspan x="0" dy="14">Normal INR does not rule out drug effect.</tspan></text>
+
+    <text x="0" y="672" class="r4-m">Antiplatelet • less platelet thrombosis</text>
+    <text x="0" y="686" class="r4-d">Bleeding and NSAIDs. No ASA in suspected stroke<tspan x="0" dy="14">until hemorrhage is excluded and therapy authorized.</tspan></text>
+
+    <text x="0" y="717" class="r4-m">Insulin • meal vs background needs</text>
+    <text x="0" y="731" class="r4-d">Verify units, concentration, device, glucose and food.<tspan x="0" dy="14">Do not automatically omit type 1 basal if NPO.</tspan></text>
+  </g>
+  <g transform="translate(763 0)">
+    <text x="0" y="222" class="r4-m">Sulfonylurea • lower glucose</text>
+    <text x="0" y="236" class="r4-d">Hypoglycemia may recur, especially with poor<tspan x="0" dy="14">intake or kidney impairment. Recheck after rescue.</tspan></text>
+
+    <text x="0" y="267" class="r4-m">Metformin / SGLT2 inhibitor • lower glucose</text>
+    <text x="0" y="281" class="r4-d">Review renal/illness plans; contrast holds vary.<tspan x="0" dy="14">SGLT2: dehydration or DKA with modest glucose.</tspan></text>
+
+    <text x="0" y="312" class="r4-m">Salbutamol • relief of bronchospasm</text>
+    <text x="0" y="326" class="r4-d">Easier breathing/airflow = benefit. Tremor and<tspan x="0" dy="14">tachycardia can occur; faster HR is not benefit.</tspan></text>
+
+    <text x="0" y="357" class="r4-m">Corticosteroid • reduce inflammation</text>
+    <text x="0" y="371" class="r4-d">Inhaled: controller, rinse. Systemic: glucose, mood,<tspan x="0" dy="14">infection; no abrupt stop of long-term therapy.</tspan></text>
+
+    <text x="0" y="402" class="r4-m">Opioid • analgesia</text>
+    <text x="0" y="416" class="r4-d">Check sedation and ventilation, not SpO₂ alone.<tspan x="0" dy="14">Danger: help, support breathing, authorized naloxone.</tspan></text>
+
+    <text x="0" y="447" class="r4-m">Acetaminophen • pain / fever</text>
+    <text x="0" y="461" class="r4-d">Count combination and OTC doses. Use the<tspan x="0" dy="14">client-specific limit, especially with liver risks.</tspan></text>
+
+    <text x="0" y="492" class="r4-m">NSAID • pain / inflammation</text>
+    <text x="0" y="506" class="r4-d">Check GI bleed, renal function, edema, anticoagulants.<tspan x="0" dy="14">New melena or oliguria is not minor.</tspan></text>
+
+    <text x="0" y="537" class="r4-m">Antibiotic • treat bacterial infection</text>
+    <text x="0" y="551" class="r4-d">Verify allergy/reaction and timing. Assess severe<tspan x="0" dy="14">diarrhea, airway or perfusion changes urgently.</tspan></text>
+
+    <text x="0" y="582" class="r4-m">Aminoglycoside / vancomycin</text>
+    <text x="0" y="596" class="r4-d">Follow renal/level plan. Aminoglycosides can affect<tspan x="0" dy="14">hearing/balance. Suspect infusion reaction? Stop, assess.</tspan></text>
+
+    <text x="0" y="627" class="r4-m">Benzodiazepine / other sedative</text>
+    <text x="0" y="641" class="r4-d">Opioids and alcohol add respiratory depression.<tspan x="0" dy="14">Watch ventilation, falls and delirium.</tspan></text>
+
+    <text x="0" y="672" class="r4-m">Antipsychotic • indicated symptom control</text>
+    <text x="0" y="686" class="r4-d">Watch movement, sedation and BP. Fever + rigidity<tspan x="0" dy="14">+ altered alertness/autonomic changes → emergency.</tspan></text>
+
+    <text x="0" y="717" class="r4-m">Serotonergic antidepressant • gradual benefit</text>
+    <text x="0" y="731" class="r4-d">Check activation and safety. Fever, agitation and<tspan x="0" dy="14">clonus after a serotonergic change → urgent assessment.</tspan></text>
+  </g>
+
+  <path d="M32 759H1091" stroke="#D9D4C9"/>
+  <text x="32" y="777" class="r4-s">Study aid • Use verified compatibility, orders and local protocols. Blood product reference: Canadian Blood Services, Blood Administration.</text>
+</svg>

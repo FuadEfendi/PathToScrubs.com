@@ -1,6 +1,6 @@
 ---
 title: Clinical Certification and Nurse Aide Study Resources
-description: Find NHA clinical certification, Credentia NNAAP written knowledge and NMC CBT Adult Nursing (RNA) practice. Each bank has 300 questions, free samples, study guides and full and compact printable reviews.
+description: Find NHA certification, NNAAP nurse aide and NMC CBT Adult Nursing practice, plus REx-PN study guides for Ontario and British Columbia. Compare available questions, samples and printable reviews.
 layout: single
 app_family: scrubs
 resource_category: clinical-certification
@@ -8,7 +8,7 @@ date: 2026-12-15
 draft: false
 ---
 
-Choose resources for the assessment required by your employer, training program or state. Clinical certification and nurse aide assessments have different purposes from nursing-school entrance exams.
+Choose resources for the assessment required by your employer, training program, state or nursing regulator. Clinical certification and nurse aide assessments have different purposes from nursing-school entrance exams.
 
 ## NHA allied-health certification
 
@@ -30,6 +30,10 @@ The NNAAP bank now offers **300 original single-answer questions**. [Try ten fre
 ## NMC UK adult nursing registration
 
 The [NMC resource directory](/exams/nmc/) covers the [CBT Adult Nursing (RNA) bank](/exams/nmc-cbt-rna/) with **300 original single-answer questions**. [Try ten free samples](/exams/nmc-cbt-rna/free-practice-exam/) or [open RNA topic selection](/app/#/topic-selection/nmc-cbt-rna). Review the separate numeracy and clinical parts, study guides, full review and printable reference sheets. Our selected-answer numeracy complements the official typed-response practice; registration requirements and OSCE assessment remain separate.
+
+## REx-PN Canadian practical nursing registration
+
+The [NCSBN resource directory](/exams/ncsbn/) leads to [REx-PN study resources for Ontario and British Columbia](/exams/rex-pn/). Review the 2027 client-needs blueprint, clinical decisions, medication calculations and official testing conditions. The [full review and six printable reference sheets](/exams/rex-pn/cheat-sheet/) are available as PDFs and individual SVGs. The original question bank and bank-derived sample are in preparation; no REx-PN question inventory is claimed.
 
 ## Looking for an entrance exam?
 
