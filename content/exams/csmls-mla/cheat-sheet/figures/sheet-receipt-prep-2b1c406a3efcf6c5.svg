@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" id="mla03" role="img" aria-labelledby="mla03-title mla03-desc">
+  <title id="mla03-title">CSMLS MLA 03 — Transport, receipt, acceptance and preparation</title>
+  <desc id="mla03-desc">An A4 bench reference distinguishing receiving from accepting a specimen, describing preservation and escalation, and comparing collection, defects and processing requirements.</desc>
+  <style>
+    #mla03 text{font-family:Arial,Helvetica,sans-serif;fill:#182d3c;font-size:13.5px}
+    #mla03 .k{font-size:12px;font-weight:700;letter-spacing:1.4px;fill:#17645d}
+    #mla03 .title{font-size:34px;font-weight:700}
+    #mla03 .head{font-size:19px;font-weight:700;fill:#104e4b}
+    #mla03 .label{font-size:14.5px;font-weight:700}
+    #mla03 .b{font-weight:700}
+    #mla03 .small{font-size:12.8px}
+    #mla03 .foot{font-size:12.2px;fill:#385360}
+  </style>
+  <rect width="794.0" height="1123.0" fill="#ffffff" /><g transform="translate(12.7266,0) scale(0.967943)"><rect width="794" height="1123" fill="#fff" />
+  <path d="M36 29h44" stroke="#17645d" stroke-width="4" />
+  <text x="36" y="47" class="k">CSMLS MLA / 03   ·   PRE-ANALYTICAL: AFTER COLLECTION</text>
+  <text x="36" y="81" class="title">Receive, triage &amp; prepare</text>
+  <text x="36" y="105">Receiving is not acceptance. Record receipt without changing the original collection data.</text>
+
+  <rect x="36" y="122" width="229" height="82" rx="5" fill="#eef4f6" />
+  <rect x="291" y="122" width="201" height="82" rx="5" fill="#eef4f6" />
+  <rect x="523" y="122" width="235" height="39" rx="5" fill="#e0f0e9" />
+  <rect x="523" y="165" width="235" height="39" rx="5" fill="#f7ede1" />
+  <path d="M270 163h15m-5-5 5 5-5 5M498 163h18m-5-5 5 5-5 5" fill="none" stroke="#496c76" stroke-width="1.8" />
+  <text x="48" y="144" class="label">1 · Verify primary container</text>
+  <text x="48" y="163"><tspan x="48">Match ID, order, source and priority.</tspan><tspan x="48" dy="16">Check integrity, container and fill.</tspan></text>
+  <text x="303" y="144" class="label">2 · Fit for this exact test?</text>
+  <text x="303" y="163"><tspan x="303">Compare actual time, temp</tspan><tspan x="303" dy="16">and light exposure with SOP.</tspan></text>
+  <text x="536" y="147" class="label">PASS → Route for that test</text>
+  <text x="536" y="190" class="label">FAIL → Hold the affected test</text>
+  <path d="M641 204v9m-5-5 5 5 5-5" fill="none" stroke="#946143" stroke-width="1.8" />
+  <rect x="36" y="216" width="722" height="51" rx="4" fill="#f7ede1" />
+  <path d="M391 224v35" stroke="#d5bca6" />
+  <text x="47" y="237" class="label">Replaceable → hold or reject per policy</text>
+  <text x="47" y="255" class="small">Record reason; notify and arrange recollection as directed.</text>
+  <text x="403" y="237" class="label">Irreplaceable/urgent → preserve + escalate now</text>
+  <text x="403" y="255" class="small">Keep test-appropriate conditions. Do not discard or relabel.</text>
+  <text x="36" y="286" class="small"><tspan class="b">Authorized exception?</tspan> Record approval, affected tests, limitations and the traceable next step.</text>
+
+  <path d="M397 305v504" stroke="#ccd9de" />
+  <text x="36" y="315" class="head">Transport and records</text>
+  <text x="36" y="335">
+    <tspan x="36">Use an approved leak-resistant carrier; keep paperwork</tspan>
+    <tspan x="36" dy="16">separate. Pneumatic tube only for validated types/routes.</tspan>
+    <tspan x="36" dy="16">Name a receiver for urgent material. For external</tspan>
+    <tspan x="36" dy="16">shipping: trained staff follow Canadian TDG rules.</tspan>
+    <tspan x="36" dy="16">Log draw, receipt and entry times separately. Link</tspan>
+    <tspan x="36" dy="16">each source/site and serial point to its primary container.</tspan>
+    <tspan x="36" dy="16">Downtime: use approved IDs/logs; reconcile with the LIS.</tspan>
+  </text>
+
+  <text x="36" y="457" class="head">Non-blood collection and routing</text>
+  <text x="36" y="480" class="label">Urine · first morning, midstream or catheter</text>
+  <text x="36" y="497">
+    <tspan x="36">First morning = when, not how. Clean catch: start</tspan>
+    <tspan x="36" dy="16">voiding, then collect; avoid touching cup/lid interior.</tspan>
+    <tspan x="36" dy="16">Catheter: designated procedure/team, not the bag.</tspan>
+  </text>
+  <text x="36" y="549" class="label">Timed urine · discard → collect → final void</text>
+  <text x="36" y="566">
+    <tspan x="36">Discard first at start and log time; collect all subsequent</tspan>
+    <tspan x="36" dy="16">voids, including the final void. Verify storage/preservative.</tspan>
+    <tspan x="36" dy="16">Report misses; measure total if required. No estimates.</tspan>
+  </text>
+  <text x="36" y="618" class="label">Stool, sputum and swabs</text>
+  <text x="36" y="635">
+    <tspan x="36">Stool: use kit; avoid urine, water or cleaning agents.</tspan>
+    <tspan x="36" dy="16">Sputum ≠ saliva; use required precautions and routing.</tspan>
+    <tspan x="36" dy="16">Swab: verify site/laterality, device and transport.</tspan>
+  </text>
+  <text x="36" y="687" class="label">CSF and other urgent fluids</text>
+  <text x="36" y="704">
+    <tspan x="36">Verify source/count; route to a named receiver now.</tspan>
+    <tspan x="36" dy="16">No universal tube numbering or refrigeration rule.</tspan>
+    <tspan x="36" dy="16">Limited volume? Refer test prioritization.</tspan>
+  </text>
+  <text x="36" y="756" class="label">Tissue and cytology</text>
+  <text x="36" y="773">
+    <tspan x="36">Verify fresh vs fixed, site and count. Keep sites and</tspan>
+    <tspan x="36" dy="16">orientation as specified. Fixation cannot be undone.</tspan>
+  </text>
+  <text x="36" y="810" class="small b">Teach back the collection step most likely to fail.</text>
+
+  <text x="414" y="315" class="head">Defect → consequence → action</text>
+  <g fill="#f2f6f7">
+    <rect x="407" y="329" width="351" height="51" rx="3" />
+    <rect x="407" y="433" width="351" height="51" rx="3" />
+    <rect x="407" y="537" width="351" height="51" rx="3" />
+    <rect x="407" y="641" width="351" height="51" rx="3" />
+    <rect x="407" y="745" width="351" height="51" rx="3" />
+  </g>
+  <text x="419" y="344" class="b">Wrong additive or carryover</text>
+  <text x="419" y="360" class="small"><tspan x="419">K-EDTA may raise K and lower Ca. Check method</tspan><tspan x="419" dy="15">and tube; do not transfer or correct by calculation.</tspan></text>
+  <text x="419" y="396" class="b">Underfilled citrate</text>
+  <text x="419" y="412" class="small"><tspan x="419">Excess citrate to blood can prolong clotting times.</tspan><tspan x="419" dy="15">Apply fill criterion; do not top up.</tspan></text>
+  <text x="419" y="448" class="b">Clot in anticoagulated tube / fibrin in serum</text>
+  <text x="419" y="464" class="small"><tspan x="419">Clots trap cells/platelets; fibrin can obstruct aspiration.</tspan><tspan x="419" dy="15">Follow test criteria; do not pick out clot or fibrin.</tspan></text>
+  <text x="419" y="500" class="b">Hemolysis</text>
+  <text x="419" y="516" class="small"><tspan x="419">Can raise K or LDH and interfere with measurement.</tspan><tspan x="419" dy="15">Apply assay-specific limits; do not reject every test.</tspan></text>
+  <text x="419" y="552" class="b">Lipemia or icterus</text>
+  <text x="419" y="568" class="small"><tspan x="419">Turbidity or colour can interfere. Use the approved</tspan><tspan x="419" dy="15">index/limit or MLT review. Appearance is not a value.</tspan></text>
+  <text x="419" y="604" class="b">Delay, wrong timing, light or temperature</text>
+  <text x="419" y="620" class="small"><tspan x="419">Check actual exposure and stability. Protect from light</tspan><tspan x="419" dy="15">when specified (e.g., bilirubin). Ice is not universal.</tspan></text>
+  <text x="419" y="656" class="b">Suspected IV contamination</text>
+  <text x="419" y="672" class="small"><tspan x="419">Infusate can dilute or enrich the draw. Recollect or</tspan><tspan x="419" dy="15">refer under policy; do not infer a diagnosis.</tspan></text>
+  <text x="419" y="708" class="b">Leakage</text>
+  <text x="419" y="724" class="small"><tspan x="419">Contain safely. Apply exposure and acceptance rules.</tspan><tspan x="419" dy="15">Do not decant to save a questionable specimen.</tspan></text>
+  <text x="419" y="760" class="b">Label mismatch, unreadable or absent</text>
+  <text x="419" y="776" class="small"><tspan x="419">An outer-bag label does not identify the primary tube.</tspan><tspan x="419" dy="15">Hold. Use recollection or the authorized exception route.</tspan></text>
+  <text x="419" y="813" class="small b">Acceptability is test-specific, not tube-wide.</text>
+
+  <path d="M36 824h722" stroke="#a8bfc1" />
+  <text x="36" y="846" class="head">Prepare the required fraction or work item</text>
+  <rect x="36" y="857" width="350" height="94" rx="5" fill="#f5f7f8" />
+  <path d="M211 865v78" stroke="#d1dcdf" />
+  <g stroke="#465e6d" stroke-width="1.4">
+    <path d="M50 874h30v55a15 15 0 0 1-30 0Z" fill="#fff" />
+    <path d="M221 874h30v55a15 15 0 0 1-30 0Z" fill="#fff" />
+  </g>
+  <g>
+    <path d="M51 887h28v25H51ZM222 887h28v25h-28Z" fill="#ecd79c" />
+    <path d="M51 912h28v17a14 14 0 0 1-28 0ZM222 916h28v13a14 14 0 0 1-28 0Z" fill="#9a5356" />
+    <path d="M222 912h28v4h-28Z" fill="#e8dcd1" />
+    <path d="M49 874h32m139 0h32M65 897h20m-20 24h20M236 897h20m-20 24h20" fill="none" stroke="#465e6d" />
+  </g>
+  <text x="89" y="880" class="b">Serum</text><text x="89" y="899" class="small">Liquid after clotting</text>
+  <text x="89" y="922" class="small">Clot below</text><text x="89" y="940" class="small">Fibrinogen depleted</text>
+  <text x="260" y="880" class="b">Plasma</text><text x="260" y="899" class="small">Anticoagulated liquid</text>
+  <text x="260" y="922" class="small">Cell layers below</text><text x="260" y="940" class="small">Retains fibrinogen</text>
+  <text x="36" y="970">
+    <tspan x="36"><tspan class="b">Whole blood:</tspan> keep cells + liquid; mix as required.</tspan>
+    <tspan x="36" dy="16"><tspan class="b">Aliquot:</tspan> verify fraction, link, label, volume and storage.</tspan>
+    <tspan x="36" dy="16">Avoid cell carryover when the fraction must be cell-free.</tspan>
+    <tspan x="36" dy="16">Use validated clot/spin settings and separated stability;</tspan>
+    <tspan x="36" dy="16">re-spin or freeze only when authorized.</tspan>
+  </text>
+  <text x="414" y="868" class="label">Slides and stains</text>
+  <text x="414" y="885">
+    <tspan x="414">Link to specimen. Check spread, drying/fixation,</tspan>
+    <tspan x="414" dy="16">reagents, timing, contrast and controls. Repeat or</tspan>
+    <tspan x="414" dy="16">refer poor preparations; don’t force interpretation.</tspan>
+  </text>
+  <text x="414" y="936" class="label">Extraction and quantification</text>
+  <text x="414" y="953">
+    <tspan x="414">Verify assigned kit; control contamination (including</tspan>
+    <tspan x="414" dy="16">RNases for RNA). Track sample position, blank, units,</tspan>
+    <tspan x="414" dy="16">dilution, measuring range and storage. Purity ≠ fitness.</tspan>
+  </text>
+  <text x="414" y="1004" class="label">Load and retain</text>
+  <text x="414" y="1021">
+    <tspan x="414">Verify rack position, diluent and final volume. Check</tspan>
+    <tspan x="414" dy="16">remaining volume, stability and disposal requirements.</tspan>
+  </text>
+  <rect x="36" y="1047" width="722" height="24" rx="3" fill="#eaf4f1" />
+  <text x="47" y="1064" class="small"><tspan class="b">Audit trail:</tspan> Never silently overwrite identity, time or rejection. Use approved corrections and log who, what and why.</text>
+  <path d="M36 1081h722" stroke="#b5c4c8" />
+  <text x="36" y="1099" class="foot">CSMLS MLA Profile v3 (Nov 2024) · Test directory and approved procedure set acceptance and stability limits.</text>
+</g><a id="cheat-sheet-publisher-footer" href="https://pathtoscrubs.com/exams/csmls-mla/"><text x="34" y="1109.0" fill="#172b3d" font-family="Arial,Helvetica,sans-serif" font-size="13">© Tokenizer Inc. | https://pathtoscrubs.com/exams/csmls-mla/</text></a></svg>

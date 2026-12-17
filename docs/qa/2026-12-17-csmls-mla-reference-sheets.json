@@ -1,0 +1,87 @@
+{
+  "checkedAtUtc": "2026-12-17T03:54:14.091140+00:00",
+  "examId": "csmls-mla",
+  "stage": "draft_source_local_acceptance",
+  "articleBodyUnchanged": true,
+  "acceptedArticle": "32pagefullPDF/fourfigures/24workedexamples/ninenotes",
+  "referenceSheets": 6,
+  "compactPdf": {
+    "file": "csmls-mla-cheat-sheet.pdf",
+    "pages": 6,
+    "bytes": 1219786,
+    "sha256": "755890bea13dc26270dd937188df3a481b891283451f8cf5f56f79ef2180d3dc"
+  },
+  "svgAssets": [
+    {
+      "id": "sheet-exam-safety",
+      "format": "svg",
+      "caption": "CSMLS MLA 01 \u2014 Exam decisions and safe work",
+      "alt": "Exam timing and blueprint weights, a five-step scenario filter, and first-action tables for laboratory hazards and exposures.",
+      "svg": "figures/sheet-exam-safety.svg",
+      "renderRequired": false,
+      "reviewedSvg": "figures/sheet-exam-safety-4889aa4f6e7bdcfc.svg",
+      "reviewedSha256": "4889aa4f6e7bdcfcc528a6b925c208c5eca02490b861b5346a9968c0a5351564"
+    },
+    {
+      "id": "sheet-collection",
+      "format": "svg",
+      "caption": "CSMLS MLA 02 \u2014 Positive identification and specimen collection",
+      "alt": "Pre-collection checks, a venipuncture workflow, the six-position venous order of draw, and a contrasting capillary collection sequence.",
+      "svg": "figures/sheet-collection.svg",
+      "renderRequired": false,
+      "reviewedSvg": "figures/sheet-collection-bbd8dc58b9e13e0b.svg",
+      "reviewedSha256": "bbd8dc58b9e13e0b6b157e50258559497b284ea4738163fb886e9ceba401c19d"
+    },
+    {
+      "id": "sheet-receipt-prep",
+      "format": "svg",
+      "caption": "CSMLS MLA 03 \u2014 Transport, receipt, acceptance and preparation",
+      "alt": "A specimen acceptance flow, transport and non-blood collection checks, a test-specific defect matrix, and diagrams comparing serum and plasma.",
+      "svg": "figures/sheet-receipt-prep.svg",
+      "renderRequired": false,
+      "reviewedSvg": "figures/sheet-receipt-prep-2b1c406a3efcf6c5.svg",
+      "reviewedSha256": "2b1c406a3efcf6c5317e7f6f562db6ccb157bfc344b21689871d12af49cfdd8d"
+    },
+    {
+      "id": "sheet-equipment-math",
+      "format": "svg",
+      "caption": "CSMLS MLA 04 \u2014 Equipment, reagents and bench calculations",
+      "alt": "An equipment readiness reference, a balanced centrifuge rotor and eye-level meniscus diagram, bench formulas, and reagent release checks.",
+      "svg": "figures/sheet-equipment-math.svg",
+      "renderRequired": false,
+      "reviewedSvg": "figures/sheet-equipment-math-5df73c2835d20df2.svg",
+      "reviewedSha256": "5df73c2835d20df26cc23606d6c29bad534f99f13cb56dbac8303173fcbd6296"
+    },
+    {
+      "id": "sheet-analytical-handoffs",
+      "format": "svg",
+      "caption": "CSMLS MLA 05 \u2014 Delegated testing, results and blood products",
+      "alt": "Point-of-care decisions, simple blood-film cues, validated-result handling, and checks for a delegated handoff of a released blood product.",
+      "svg": "figures/sheet-analytical-handoffs.svg",
+      "renderRequired": false,
+      "reviewedSvg": "figures/sheet-analytical-handoffs-fdad522eea0e68ba.svg",
+      "reviewedSha256": "fdad522eea0e68ba9befd33982384c751d5993ee0d6a705de3d42c91b0287f8c"
+    },
+    {
+      "id": "sheet-quality-practice",
+      "format": "svg",
+      "caption": "CSMLS MLA 06 \u2014 Quality, communication and professional practice",
+      "alt": "A seven-point QC trend, a quality-tool comparison and failure flow, indicator formulas, and practical guidance for escalation, privacy and professional scope.",
+      "svg": "figures/sheet-quality-practice.svg",
+      "renderRequired": false,
+      "reviewedSvg": "figures/sheet-quality-practice-f7572ead9c3aa7ca.svg",
+      "reviewedSha256": "f7572ead9c3aa7ca456d3d4a473c5f694ff600186868ce78e165d8251e7040db"
+    }
+  ],
+  "qa": "All6read against accepted article/current official scope; exactstandaloneChrome/colour/grayscale/A4vectorPDF; columnbounds; canonicalhubcopyrightlinks;320/390downloadrowfit;8HTTPexactbytes/MIME; actualPDFlinks/exporthashes;full32page reexportpixelmatch",
+  "evidence": "../tokenizer-db/mastery-scrubs/csmls/csmls-mla/qa/growth-svg-delivery-20261217-0338z",
+  "sourceAndBuild": "NormalanddraftHugoPASS;96stagedappfilesunchanged",
+  "websiteDeployed": false,
+  "livePublication": "Pending accepted question cohort and remaining release package; no app-build hold",
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  }
+}

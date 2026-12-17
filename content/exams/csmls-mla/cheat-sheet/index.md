@@ -12,7 +12,7 @@ draft: true
 weight: 40
 ---
 
-[Download the full CSMLS MLA review PDF](csmls-mla-cheat-sheet-full.pdf) (32 pages, 873 KiB).
+[Download the compact CSMLS MLA reference PDF](csmls-mla-cheat-sheet.pdf) (6 printable reference sheets, 1191 KiB) · [Download the full CSMLS MLA review PDF](csmls-mla-cheat-sheet-full.pdf) (32 pages, 873 KiB). **Individual printable SVGs:** [1. Exam decisions and safe work](figures/sheet-exam-safety-4889aa4f6e7bdcfc.svg) · [2. Positive identification and specimen collection](figures/sheet-collection-bbd8dc58b9e13e0b.svg) · [3. Transport, receipt, acceptance and preparation](figures/sheet-receipt-prep-2b1c406a3efcf6c5.svg) · [4. Equipment, reagents and bench calculations](figures/sheet-equipment-math-5df73c2835d20df2.svg) · [5. Delegated testing, results and blood products](figures/sheet-analytical-handoffs-fdad522eea0e68ba.svg) · [6. Quality, communication and professional practice](figures/sheet-quality-practice-f7572ead9c3aa7ca.svg).
 
 Use this cheat sheet to prepare for the CSMLS MLA exam by reviewing the highest-weighted competencies, practising single-best-answer decisions, and looking up the specimen, equipment, and quality rules that are easy to confuse.
 

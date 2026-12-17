@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" id="mla04" role="img" aria-labelledby="mla04-title mla04-desc">
+  <title id="mla04-title">CSMLS MLA 04 — Equipment, reagents and bench calculations</title>
+  <desc id="mla04-desc">A landscape A4 reference for instrument readiness and fault response, centrifugation, liquid measurement, dilution and conversion formulas, and reagent suitability.</desc>
+  <style>
+    #mla04 text{font-family:Arial,Helvetica,sans-serif;fill:#182d3c;font-size:13.5px}
+    #mla04 .k{font-size:12px;font-weight:700;letter-spacing:1.4px;fill:#17645d}
+    #mla04 .title{font-size:34px;font-weight:700}
+    #mla04 .head{font-size:20px;font-weight:700;fill:#104e4b}
+    #mla04 .label{font-size:15px;font-weight:700}
+    #mla04 .formula{font-size:17px;font-weight:700;fill:#104e4b}
+    #mla04 .sub{font-size:15px}
+    #mla04 .small{font-size:12.8px}
+    #mla04 .foot{font-size:12.2px;fill:#385360}
+  </style>
+  <rect width="1123.0" height="794.0" fill="#ffffff" /><g transform="translate(25.4584,0) scale(0.954660)"><rect width="1123" height="794" fill="#fff" />
+  <path d="M36 25h44" stroke="#17645d" stroke-width="4" />
+  <text x="36" y="43" class="k">CSMLS MLA / 04   ·   EQUIPMENT, INSTRUMENTS AND REAGENTS</text>
+  <text x="36" y="78" class="title">Bench setup &amp; calculations</text>
+  <text x="36" y="103" class="sub">Select → inspect → verify status → set up → check controls → use → record and clean.</text>
+  <path d="M36 118h1051M454 128v487M753 128v487" stroke="#b7cbcf" />
+
+  <text x="36" y="145" class="head">Equipment readiness</text>
+  <text x="36" y="170" class="label">Centrifuge</text>
+  <text x="36" y="188">
+    <tspan x="36">Confirm rotor, carriers/adapters, tube rating and closure,</tspan>
+    <tspan x="36" dy="16">balance, approved RCF/time/temp and lid function.</tspan>
+    <tspan x="36" dy="16">Abnormal run? Stop safely. Suspect breakage or aerosol?</tspan>
+    <tspan x="36" dy="16">Keep the lid closed and follow the incident SOP.</tspan>
+  </text>
+  <text x="36" y="257" class="label">Balance and transfer device</text>
+  <text x="36" y="275">
+    <tspan x="36">Level, zero/tare; check capacity, readability and verification.</tspan>
+    <tspan x="36" dy="16">Check units and scale. Approximate droppers are not volumetric.</tspan>
+  </text>
+  <text x="36" y="314" class="label">Microscope</text>
+  <text x="36" y="332">
+    <tspan x="36">Clean optics; locate field at low power, then select objective.</tspan>
+    <tspan x="36" dy="16">Köhler: even, focused illumination. Use designated immersion only.</tspan>
+  </text>
+  <text x="36" y="371" class="label">Optical and solution measurements</text>
+  <text x="36" y="389">
+    <tspan x="36">Check blank, compatible clean vessel, channel and working range.</tspan>
+    <tspan x="36" dy="16">Absorbance ≠ fluorescence. pH: hydrogen-ion activity;</tspan>
+    <tspan x="36" dy="16">osmolality: dissolved particles. Verify calibration and conditions.</tspan>
+  </text>
+  <text x="36" y="444" class="label">Timers, probes and monitored storage</text>
+  <text x="36" y="462">
+    <tspan x="36">Check units, placement, start point, alarms and door seals.</tspan>
+    <tspan x="36" dy="16">Excursion: hold affected stock and record exposure; move</tspan>
+    <tspan x="36" dy="16">only to approved storage as directed. Refer disposition.</tspan>
+  </text>
+  <text x="36" y="517" class="label">Containment is task-specific</text>
+  <text x="36" y="535">
+    <tspan x="36">Suitable BSC: biological containment. Fume hood: chemical</tspan>
+    <tspan x="36" dy="16">vapours. Clean bench: protects work, not worker. Verify status.</tspan>
+  </text>
+  <text x="36" y="573" class="label">Sterilization</text>
+  <text x="36" y="591">
+    <tspan x="36">Match load to validated cycle. Release only after authorized</tspan>
+    <tspan x="36" dy="16">review of required physical, chemical and biological checks.</tspan>
+  </text>
+
+  <text x="468" y="145" class="head">Spin and measure</text>
+  <g aria-label="Rotor with two matched loads in diametrically opposite positions">
+    <circle cx="604" cy="223" r="63" fill="#eff5f6" stroke="#577481" stroke-width="1.6" />
+    <path d="M546 223h116" stroke="#78909b" stroke-dasharray="4 4" />
+    <g fill="#fff" stroke="#718b97" stroke-width="1.4">
+      <circle cx="582" cy="185" r="11" /><circle cx="626" cy="185" r="11" />
+      <circle cx="582" cy="261" r="11" /><circle cx="626" cy="261" r="11" />
+      <circle cx="604" cy="223" r="7" />
+    </g>
+    <g fill="#c8e5dc" stroke="#17645d" stroke-width="2">
+      <circle cx="560" cy="223" r="13" /><circle cx="648" cy="223" r="13" />
+    </g>
+    <g text-anchor="middle">
+      <text x="560" y="228" class="label">A</text><text x="648" y="228" class="label">A</text>
+    </g>
+  </g>
+  <text x="604" y="306" text-anchor="middle" class="label">Equal mass across the centre</text>
+  <text x="468" y="325">
+    <tspan x="468">Tube + contents + carrier/adapter. Equal</tspan>
+    <tspan x="468" dy="16">volume is only a proxy for equal mass</tspan>
+    <tspan x="468" dy="16">when setup and contents match. Use the</tspan>
+    <tspan x="468" dy="16">approved pattern. Never defeat interlocks.</tspan>
+  </text>
+
+  <text x="468" y="400" class="label">Forward air-displacement pipetting</text>
+  <text x="468" y="419">
+    <tspan x="468">Check range, fitting tip and verification.</tspan>
+    <tspan x="468" dy="16">Set volume. First stop → immerse tip →</tspan>
+    <tspan x="468" dy="16">release smoothly to aspirate. Dispense to</tspan>
+    <tspan x="468" dy="16">first stop, then blow out per procedure.</tspan>
+    <tspan x="468" dy="16">Check for bubbles. Leak? Remove from use.</tspan>
+  </text>
+
+  <text x="468" y="511" class="label">Read at eye level</text>
+  <path d="M483 548Q506 572 529 548v50q0 9-9 9h-28q-9 0-9-9Z" fill="#d8edf0" />
+  <path d="M483 527v71q0 9 9 9h28q9 0 9-9v-71M483 548q23 24 46 0M529 534h10m-10 13h6m-6 13h10m-10 13h6m-6 13h10" fill="none" stroke="#496c76" stroke-width="1.5" />
+  <path d="M469 560h81" stroke="#17645d" stroke-width="1.4" stroke-dasharray="4 3" />
+  <circle cx="506" cy="560" r="2.8" fill="#17645d" />
+  <text x="549" y="546">
+    <tspan x="549">Clear concave meniscus:</tspan>
+    <tspan x="549" dy="16">read at the bottom if the</tspan>
+    <tspan x="549" dy="16">scale is calibrated for it.</tspan>
+    <tspan x="549" dy="16">Avoid parallax.</tspan>
+  </text>
+
+  <text x="768" y="145" class="head">Bench math</text>
+  <text x="768" y="170" class="label">Units</text>
+  <text x="768" y="188">
+    <tspan x="768">1 L = 1000 mL; 1 mL = 1000 µL</tspan>
+    <tspan x="768" dy="16">1 g = 1000 mg; 1 mg = 1000 µg</tspan>
+    <tspan x="768" dy="16">0.25 mL = 250 µL. Write units before calculating.</tspan>
+  </text>
+  <text x="768" y="247" class="formula">C₁V₁ = C₂V₂</text>
+  <text x="768" y="265">
+    <tspan x="768">Use compatible units. V₂ is final volume;</tspan>
+    <tspan x="768" dy="16">diluent volume = V₂ − V₁. For 100 → 20 mg/L</tspan>
+    <tspan x="768" dy="16">at 10.0 mL final: 2.0 mL stock + 8.0 mL diluent.</tspan>
+  </text>
+  <text x="768" y="324" class="formula">DF = final volume ÷ sample volume</text>
+  <text x="768" y="342">
+    <tspan x="768">1 part sample + 9 parts diluent → DF 10.</tspan>
+    <tspan x="768" dy="16">Serial DF = DF₁ × DF₂: 1:5 then 1:2 → DF 10</tspan>
+    <tspan x="768" dy="16">(sample:final). Check if the factor is already applied.</tspan>
+  </text>
+  <text x="768" y="401" class="formula">RCF = 1.118 × 10⁻⁵ × r × RPM²</text>
+  <text x="768" y="419">
+    <tspan x="768">r in cm; use the verified rotor radius. Same RPM</tspan>
+    <tspan x="768" dy="16">can yield different RCF. At 10 cm, 3000 RPM</tspan>
+    <tspan x="768" dy="16">≈ 1006 × g. Double RPM → four times the RCF.</tspan>
+  </text>
+  <text x="768" y="476" class="label">Total magnification</text>
+  <text x="768" y="494">Ocular × objective: 10× × 40× = 400×.</text>
+  <text x="768" y="520" class="label">Accuracy ≠ precision</text>
+  <text x="768" y="538">
+    <tspan x="768">Accuracy: closeness to an accepted value.</tspan>
+    <tspan x="768" dy="16">Precision: repeatability. Readings can agree</tspan>
+    <tspan x="768" dy="16">and all be wrong. Verification and QC differ.</tspan>
+  </text>
+  <rect x="764" y="581" width="323" height="35" rx="4" fill="#f7efe4" />
+  <text x="774" y="596" class="small"><tspan x="774">Follow method units, ranges and rounding.</tspan><tspan x="774" dy="14">Correct math does not authorize adjustment or release.</tspan></text>
+
+  <rect x="36" y="627" width="1051" height="112" rx="5" fill="#eaf4f1" />
+  <text x="49" y="651" class="head">Reagents and consumables: printed expiry is only one check</text>
+  <path d="M298 662v65M559 662v65M819 662v65" stroke="#adcac3" />
+  <text x="49" y="674" class="label">Identity and preparation</text>
+  <text x="49" y="692"><tspan x="49">Match label, concentration and platform.</tspan><tspan x="49" dy="16">Use approved diluent and volume; label</tspan><tspan x="49" dy="16">and log preparation as required.</tspan></text>
+  <text x="310" y="674" class="label">Earliest discard point</text>
+  <text x="310" y="692"><tspan x="310">Compare printed expiry with in-use or</tspan><tspan x="310" dy="16">reconstituted stability. Record opening</tspan><tspan x="310" dy="16">or preparation date/time as required.</tspan></text>
+  <text x="571" y="674" class="label">Storage and shipment</text>
+  <text x="571" y="692"><tspan x="571">Broken seal, unusual appearance or</tspan><tspan x="571" dy="16">excursion? Hold. Verify cold chain</tspan><tspan x="571" dy="16">and segregate pending disposition.</tspan></text>
+  <text x="831" y="674" class="label">Lot acceptance and QC</text>
+  <text x="831" y="692"><tspan x="831">New lot needs its required checks.</tspan><tspan x="831" dy="16">An old lot’s pass does not transfer.</tspan><tspan x="831" dy="16">Failed QC → hold affected work/release.</tspan></text>
+  <path d="M36 752h1051" stroke="#b5c4c8" />
+  <text x="36" y="772" class="foot">CSMLS MLA Profile v3 (Nov 2024) · Verify the current device, rotor, reagent and method instructions before use.</text>
+</g><a id="cheat-sheet-publisher-footer" href="https://pathtoscrubs.com/exams/csmls-mla/"><text x="34" y="780.0" fill="#172b3d" font-family="Arial,Helvetica,sans-serif" font-size="13">© Tokenizer Inc. | https://pathtoscrubs.com/exams/csmls-mla/</text></a></svg>

@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" id="mla06" role="img" aria-labelledby="mla06-title mla06-desc">
+  <title id="mla06-title">CSMLS MLA 06 — Quality, communication and professional practice</title>
+  <desc id="mla06-desc">An A4 reference for recognizing QC trends, containing nonconformances, measuring performance, and completing accessible, accountable, closed-loop handoffs.</desc>
+  <style>
+    #mla06 text{font-family:Arial,Helvetica,sans-serif;fill:#182d3c;font-size:13.5px}
+    #mla06 .k{font-size:12px;font-weight:700;letter-spacing:1.4px;fill:#255576}
+    #mla06 .title{font-size:32px;font-weight:700}
+    #mla06 .head{font-size:19px;font-weight:700;fill:#234b65}
+    #mla06 .label{font-size:14.5px;font-weight:700}
+    #mla06 .b{font-weight:700}
+    #mla06 .small{font-size:12.8px}
+    #mla06 .foot{font-size:12.2px;fill:#385360}
+  </style>
+  <rect width="794.0" height="1123.0" fill="#ffffff" /><g transform="translate(12.7266,0) scale(0.967943)"><rect width="794" height="1123" fill="#fff" />
+  <path d="M36 29h44" stroke="#255576" stroke-width="4" />
+  <text x="36" y="47" class="k">CSMLS MLA / 06   ·   QUALITY + COMMUNICATION + PRACTICE</text>
+  <text x="36" y="81" class="title">Quality, handoffs &amp; professional scope</text>
+  <text x="36" y="105">Identify which check failed, contain the impact, and confirm who owns the next step.</text>
+
+  <rect x="36" y="122" width="377" height="264" rx="5" fill="#eef4f7" />
+  <text x="49" y="146" class="head">Read the QC sequence</text>
+  <text x="56" y="165" class="small">Control value (schematic)</text>
+  <path d="M74 175h254M74 272h254" stroke="#63818f" stroke-dasharray="5 4" />
+  <path d="M74 224h254" stroke="#7793a1" />
+  <path d="M74 175v107h254" fill="none" stroke="#4d6b7a" />
+  <path d="M89 259l38-8 38-12 38-18 38-10 38-11 38-11" fill="none" stroke="#17645d" stroke-width="2" />
+  <g fill="#17645d" stroke="#fff" stroke-width="1.3">
+    <circle cx="89" cy="259" r="4.5" /><circle cx="127" cy="251" r="4.5" /><circle cx="165" cy="239" r="4.5" />
+    <circle cx="203" cy="221" r="4.5" /><circle cx="241" cy="211" r="4.5" /><circle cx="279" cy="200" r="4.5" />
+    <circle cx="317" cy="189" r="4.5" />
+  </g>
+  <text x="337" y="180" class="small">Guide</text><text x="337" y="229" class="small">Mean</text><text x="337" y="277" class="small">Guide</text>
+  <g class="small" text-anchor="middle">
+    <text x="89" y="298">1</text><text x="127" y="298">2</text><text x="165" y="298">3</text>
+    <text x="203" y="298">4</text><text x="241" y="298">5</text><text x="279" y="298">6</text><text x="317" y="298">7</text>
+    <text x="203" y="315">Run order →</text>
+  </g>
+  <text x="49" y="337"><tspan class="b">Trend:</tspan> Gradual drift, even within the guide lines.</text>
+  <text x="49" y="355"><tspan class="b">Shift:</tspan> New level. <tspan class="b">Scatter:</tspan> Possible loss of precision.</text>
+  <text x="49" y="373" class="small">Use local QC rules. The drawn lines are not release limits.</text>
+
+  <text x="431" y="146" class="head">Quality tools: different questions</text>
+  <text x="431" y="169" class="b">Calibration · Signal-to-standard relationship?</text>
+  <text x="431" y="185" class="small">Establishes or adjusts the measurement relationship.</text>
+  <text x="431" y="201" class="b">Verification · Is a stated requirement met?</text>
+  <text x="431" y="217" class="small">Check device or new lot against criteria; still run QC.</text>
+  <text x="431" y="233" class="b">Internal QC · Routine performance acceptable?</text>
+  <text x="431" y="249" class="small">Known controls; a pass cannot validate patient identity.</text>
+  <text x="431" y="265" class="b">External control · Separate check material?</text>
+  <text x="431" y="281" class="small">On-site challenge, not a proficiency programme.</text>
+  <text x="431" y="297" class="b">EQA / proficiency · External performance?</text>
+  <text x="431" y="313" class="small">Use assigned workflow; no prohibited consultation.</text>
+  <text x="431" y="329" class="b">Audit · Does practice meet requirements?</text>
+  <text x="431" y="345" class="small">Check workflow and records; do not assign blame.</text>
+  <text x="431" y="361" class="b">Indicator · Is a defined outcome changing?</text>
+  <text x="431" y="377" class="small">Define the eligible population, period and event.</text>
+
+  <rect x="36" y="398" width="722" height="87" rx="5" fill="#f7efe4" />
+  <text x="48" y="421" class="head">QC fails? Contain first.</text>
+  <text x="48" y="441"><tspan class="b">Hold affected testing/release</tspan> → identify method, instrument, control level, lot and time → contain work.</text>
+  <text x="48" y="458">Check causes within SOP (expiry, storage, preparation, settings or maintenance); document and escalate.</text>
+  <text x="48" y="475">Resume only when criteria and review are met. One passing repeat does not clear earlier patient work.</text>
+
+  <rect x="36" y="497" width="722" height="92" rx="5" fill="#e9f2f6" />
+  <path d="M278 508v70M519 508v70" stroke="#afc7d2" />
+  <text x="48" y="519" class="label">Mean and CV</text>
+  <text x="48" y="536"><tspan x="48">Mean = sum ÷ n; 98,100,102 → 100.</tspan><tspan x="48" dy="15">CV% = (SD ÷ mean) × 100%.</tspan><tspan x="48" dy="15">SD 2, mean 100 → 2%.</tspan><tspan x="48" dy="15">CV is unreliable near zero mean.</tspan></text>
+  <text x="290" y="519" class="label">Quality-event rate</text>
+  <text x="290" y="539"><tspan x="290">Rate% = (E ÷ N) × 100%.</tspan><tspan x="290" dy="16">E: eligible events; N: opportunities.</tspan><tspan x="290" dy="16">6 of 400 → 1.5%. Define the period.</tspan></text>
+  <text x="531" y="519" class="label">Turnaround time</text>
+  <text x="531" y="539"><tspan x="531">TAT = end time − start time.</tspan><tspan x="531" dy="16">Specify events: receipt-to-report</tspan><tspan x="531" dy="16">≠ draw-to-report. Check dates.</tspan></text>
+
+  <path d="M397 606v286" stroke="#ccd9de" />
+  <text x="36" y="616" class="head">Nonconformance and resources</text>
+  <text x="36" y="640" class="label">Hazard ≠ risk</text>
+  <text x="36" y="658"><tspan x="36">Uncapped sharp = hazard; likelihood and severity</tspan><tspan x="36" dy="16">describe risk. Make safe and report near misses.</tspan></text>
+  <text x="36" y="697" class="label">Correction ≠ corrective action</text>
+  <text x="36" y="715">
+    <tspan x="36">Isolate a mislabelled tube now. Later, remove the</tspan>
+    <tspan x="36" dy="16">verified cause and check the change works. Record</tspan>
+    <tspan x="36" dy="16">observable facts, not blame; preserve the audit trail.</tspan>
+  </text>
+  <text x="36" y="770" class="label">Inventory and continuity</text>
+  <text x="36" y="788">
+    <tspan x="36">First expiry, first out (FEFO) for usable stock. Track</tspan>
+    <tspan x="36" dy="16">lot, expiry, opening and storage; segregate recalls.</tspan>
+    <tspan x="36" dy="16">Use current SOP and approved downtime routes;</tspan>
+    <tspan x="36" dy="16">reconcile. No improvised substitutes or single-use reuse.</tspan>
+  </text>
+  <text x="36" y="859" class="label">Plan → Do → Study → Act</text>
+  <text x="36" y="877"><tspan x="36">Define a measurable issue; test an authorized change,</tspan><tspan x="36" dy="16">compare the same indicator and adjust or standardize.</tspan></text>
+
+  <text x="414" y="616" class="head">Communication and collaboration</text>
+  <text x="414" y="640">
+    <tspan x="414">Explain in plain language and ask what helps. Use</tspan>
+    <tspan x="414" dy="16">approved interpreters/accommodations; protect privacy.</tspan>
+    <tspan x="414" dy="16">Respect refusal; verify understanding with teach-back.</tspan>
+    <tspan x="414" dy="22">If conflict rises, stay calm and keep an exit. Describe</tspan>
+    <tspan x="414" dy="16">facts and patient risk; get help or respectfully escalate</tspan>
+    <tspan x="414" dy="16">an unsafe direction rather than following it.</tspan>
+  </text>
+  <text x="414" y="748" class="label">SBAR for an urgent specimen</text>
+  <text x="414" y="767"><tspan class="b">S · Situation:</tspan> “Short citrate draw on accession X.”</text>
+  <text x="414" y="784"><tspan class="b">B · Background:</tspan> Relevant time, test and verified ID.</text>
+  <text x="414" y="801"><tspan class="b">A · Assessment:</tspan> Observed defect, not a diagnosis.</text>
+  <text x="414" y="818"><tspan class="b">R · Request:</tspan> Decision needed, deadline and owner.</text>
+  <text x="414" y="842" class="label">Close the loop</text>
+  <text x="414" y="860"><tspan x="414">Send key facts → receiver repeats → confirm or correct.</tspan><tspan x="414" dy="16">Name the next owner and record the handoff.</tspan></text>
+
+  <rect x="36" y="908" width="722" height="160" rx="5" fill="#eef4f7" />
+  <text x="48" y="932" class="head">Professional practice: authorization is task-specific</text>
+  <path d="M397 945v91M48 1041h698" stroke="#c4d5de" />
+  <text x="48" y="954">
+    <tspan x="48">Work only within delegated, assessed competence</tspan>
+    <tspan x="48" dy="16">and required supervision. New task? Train and verify</tspan>
+    <tspan x="48" dy="16">competence first. Use minimum necessary access</tspan>
+    <tspan x="48" dy="16">and approved channels. Verify recipients; no public</tspan>
+    <tspan x="48" dy="16">discussion or unauthorized personal-device images.</tspan>
+    <tspan x="48" dy="16">Privacy error? Contain, preserve records and report.</tspan>
+  </text>
+  <text x="410" y="954">
+    <tspan x="410">Own errors; do not conceal or overwrite. Define the</tspan>
+    <tspan x="410" dy="16">problem, contain it, gather facts and select an</tspan>
+    <tspan x="410" dy="16">authorized response. Confirm the outcome and log it.</tspan>
+    <tspan x="410" dy="16">Reflect on assumptions and check improvement.</tspan>
+    <tspan x="410" dy="16">Use credible sources and supervised practice; change</tspan>
+    <tspan x="410" dy="16">procedures through the approved evidence review.</tspan>
+  </text>
+  <text x="48" y="1059" class="small b">Certification is not blanket practice authority; duties, local authorization and registration are separate.</text>
+  <path d="M36 1081h722" stroke="#b5c4c8" />
+  <text x="36" y="1099" class="foot">CSMLS MLA Profile v3 (Nov 2024) · Apply local QC rules, current controlled procedures and applicable privacy law.</text>
+</g><a id="cheat-sheet-publisher-footer" href="https://pathtoscrubs.com/exams/csmls-mla/"><text x="34" y="1109.0" fill="#172b3d" font-family="Arial,Helvetica,sans-serif" font-size="13">© Tokenizer Inc. | https://pathtoscrubs.com/exams/csmls-mla/</text></a></svg>

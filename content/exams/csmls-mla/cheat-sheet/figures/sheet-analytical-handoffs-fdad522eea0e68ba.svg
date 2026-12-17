@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" id="mla05" role="img" aria-labelledby="mla05-title mla05-desc">
+  <title id="mla05-title">CSMLS MLA 05 — Delegated testing, results and blood products</title>
+  <desc id="mla05-desc">A landscape A4 guide to control status, film-quality cues, boundaries of delegated procedures, validated result entry and traceable blood-product handling.</desc>
+  <style>
+    #mla05 text{font-family:Arial,Helvetica,sans-serif;fill:#182d3c;font-size:13.5px}
+    #mla05 .k{font-size:12px;font-weight:700;letter-spacing:1.4px;fill:#255576}
+    #mla05 .title{font-size:34px;font-weight:700}
+    #mla05 .head{font-size:20px;font-weight:700;fill:#234b65}
+    #mla05 .label{font-size:15px;font-weight:700}
+    #mla05 .sub{font-size:15px}
+    #mla05 .b{font-weight:700}
+    #mla05 .small{font-size:12.8px}
+    #mla05 .foot{font-size:12.2px;fill:#385360}
+  </style>
+  <rect width="1123.0" height="794.0" fill="#ffffff" /><g transform="translate(25.4584,0) scale(0.954660)"><rect width="1123" height="794" fill="#fff" />
+  <path d="M36 25h44" stroke="#255576" stroke-width="4" />
+  <text x="36" y="43" class="k">CSMLS MLA / 05   ·   ANALYTICAL + POST-ANALYTICAL</text>
+  <text x="36" y="78" class="title">From test setup to safe handoff</text>
+  <text x="36" y="103" class="sub">Perform only the defined, authorized task. Acquiring, entering, validating, interpreting and releasing are different actions.</text>
+  <path d="M36 118h1051M386 131v411M738 131v411" stroke="#b7cbcf" />
+
+  <text x="36" y="145" class="head">Point-of-care screening</text>
+  <text x="36" y="170" class="label">Before and during testing</text>
+  <text x="36" y="189">
+    <tspan x="36">Check authorization, patient ID, test and specimen,</tspan>
+    <tspan x="36" dy="16">environment, device, lot/expiry, maintenance and QC.</tspan>
+    <tspan x="36" dy="16">Link each cartridge to its patient; use the specified</tspan>
+    <tspan x="36" dy="16">specimen volume and read window.</tspan>
+  </text>
+  <rect x="36" y="248" width="338" height="145" rx="4" fill="#eef3f8" />
+  <path d="M36 285h338m-338 36h338m-338 36h338" stroke="#cad8e0" />
+  <text x="47" y="263" class="b">Missing control or device error → INVALID</text>
+  <text x="47" y="279" class="small">Follow error procedure; invalid is not negative.</text>
+  <text x="47" y="300" class="b">QC failure or lockout → HOLD</text>
+  <text x="47" y="316" class="small">Stop affected testing/release; never bypass.</text>
+  <text x="47" y="336" class="b">Out of range → USE METHOD STATUS</text>
+  <text x="47" y="352" class="small">No invented numeric value; below range ≠ zero.</text>
+  <text x="47" y="372" class="b">Unexpected or critical screen → ESCALATE</text>
+  <text x="47" y="388" class="small">Check ID and QC without delaying notification.</text>
+  <text x="36" y="413">
+    <tspan x="36"><tspan class="b">If valid:</tspan> record raw result, units and required time,</tspan>
+    <tspan x="36" dy="16">operator, device and lot. Route as authorized.</tspan>
+    <tspan x="36" dy="22">Internal control line ≠ required external QC or</tspan>
+    <tspan x="36" dy="16">proof of collection quality. A screen is not a diagnosis.</tspan>
+  </text>
+  <text x="36" y="487">
+    <tspan x="36"><tspan class="b">ESR:</tspan> Verify specimen/fill, mixing, age, position and</tspan>
+    <tspan x="36" dy="16">time; avoid tilt/vibration. Record mm/h as specified.</tspan>
+    <tspan x="36" dy="20"><tspan class="b">ECG/Holter:</tspan> Leads, ID, scale, artefact and diary.</tspan>
+    <tspan x="36" dy="16">Correct acquisition only; refer symptoms/rhythm.</tspan>
+  </text>
+
+  <text x="400" y="145" class="head">Film quality and features</text>
+  <rect x="400" y="155" width="326" height="93" rx="5" fill="#f6f2f7" />
+  <g aria-label="Schematic red cell, segmented white cell and platelets">
+    <circle cx="453" cy="189" r="19" fill="#e2a6ad" stroke="#885766" stroke-width="1.4" />
+    <ellipse cx="453" cy="189" rx="10" ry="8" fill="#f8dee0" />
+    <circle cx="563" cy="189" r="24" fill="#e8dff2" stroke="#796887" stroke-width="1.4" />
+    <path d="M551 190q11-13 22 1" fill="none" stroke="#615077" stroke-width="3" />
+    <ellipse cx="552" cy="188" rx="7" ry="9" fill="#685882" />
+    <ellipse cx="563" cy="181" rx="7" ry="8" fill="#685882" />
+    <ellipse cx="573" cy="193" rx="7" ry="8" fill="#685882" />
+    <g fill="#8f729d" stroke="#685882">
+      <ellipse cx="663" cy="186" rx="5" ry="3" /><ellipse cx="676" cy="194" rx="4" ry="3" /><ellipse cx="682" cy="181" rx="4" ry="3" />
+    </g>
+  </g>
+  <g text-anchor="middle">
+    <text x="453" y="229" class="small b">Red cell</text><text x="563" y="229" class="small b">White cell</text><text x="673" y="229" class="small b">Platelets</text>
+    <text x="563" y="244" class="small">Schematic · not a diagnostic field</text>
+  </g>
+  <text x="400" y="269">
+    <tspan x="400">Mature red cells and platelets have no nuclei.</tspan>
+    <tspan x="400" dy="16">White cells: segmented nucleus → neutrophil;</tspan>
+    <tspan x="400" dy="16">dense round + scant rim → small lymphocyte;</tspan>
+    <tspan x="400" dy="16">orange-red granules → eosinophil (good stain).</tspan>
+    <tspan x="400" dy="21">Non-cellular: crystals, casts or debris. A cast is a</tspan>
+    <tspan x="400" dy="16">structure, not one cell, and can contain cells.</tspan>
+    <tspan x="400" dy="21">Check slide ID, usable distribution and contrast.</tspan>
+    <tspan x="400" dy="16">Overlap or precipitate? Check optics, prep and</tspan>
+    <tspan x="400" dy="16">Stain QC: repeat or refer; do not diagnose.</tspan>
+  </text>
+  <text x="400" y="430" class="small"><tspan x="400" class="b">v3 removed the proposed negative cellular/</tspan><tspan x="400" dy="16">non-cellular wet-prep task. Stain QA remains.</tspan></text>
+  <text x="400" y="473" class="label">Delegated microbiology: scope only</text>
+  <text x="400" y="492">
+    <tspan x="400">Plating/re-plating only on an MLT-identified item</tspan>
+    <tspan x="400" dy="16">under instruction. Verify assignment, label and</tspan>
+    <tspan x="400" dy="16">containment. If unclear, stop and refer. No</tspan>
+    <tspan x="400" dy="16">independent unknown workup or interpretation.</tspan>
+  </text>
+
+  <text x="752" y="145" class="head">Result entry ≠ validation</text>
+  <rect x="752" y="155" width="335" height="35" rx="4" fill="#e2edf4" />
+  <text x="919.5" y="178" text-anchor="middle" class="label">MLT validates → MLA enters if delegated</text>
+  <text x="752" y="213">
+    <tspan x="752">Match patient/accession, specimen/time point, test,</tspan>
+    <tspan x="752" dy="16">value, units, flags, comments and destination.</tspan>
+    <tspan x="752" dy="22">Output differs from validated source? Pause handoff.</tspan>
+    <tspan x="752" dy="16">Check source/status; use authorized correction.</tspan>
+    <tspan x="752" dy="22">Keep pending, invalid and not performed distinct.</tspan>
+    <tspan x="752" dy="16">Do not replace status with a blank or zero.</tspan>
+    <tspan x="752" dy="22"><tspan class="b">Critical limit ≠ reference interval.</tspan></tspan>
+    <tspan x="752" dy="16">STAT sets priority; it does not predict abnormality.</tspan>
+    <tspan x="752" dy="22">Escalate critical results by policy. If authorized,</tspan>
+    <tspan x="752" dy="16">verify recipient, use read-back and log time, parties,</tspan>
+    <tspan x="752" dy="16">message and follow-up.</tspan>
+    <tspan x="752" dy="22">Wrong report already sent? Contain and alert the</tspan>
+    <tspan x="752" dy="16">lead; amend/recall with an intact audit trail.</tspan>
+    <tspan x="752" dy="22">Patient or family asks? Verify authority; refer</tspan>
+    <tspan x="752" dy="16">interpretation and treatment questions.</tspan>
+  </text>
+  <rect x="752" y="492" width="335" height="56" rx="4" fill="#f7efe4" />
+  <text x="763" y="510" class="small b">Example: a decimal differs from the validated record.</text>
+  <text x="763" y="527" class="small"><tspan x="763">Stop the handoff. Correct or refer through the</tspan><tspan x="763" dy="15">authorized process; do not edit the source.</tspan></text>
+
+  <rect x="36" y="559" width="1051" height="184" rx="5" fill="#eef3f8" />
+  <text x="49" y="583" class="head">Blood products: verify the specific unit and trace every handoff</text>
+  <text x="49" y="605">Issue only if explicitly authorized and the product is already <tspan class="b">processed, labelled and released by an MLT.</tspan></text>
+  <path d="M297 619v86M558 619v86M819 619v86M49 711h1025" stroke="#c4d5de" />
+  <text x="49" y="632" class="label">Verify the released unit</text>
+  <text x="49" y="650" class="small">
+    <tspan x="49">Match request, patient ID as assigned,</tspan>
+    <tspan x="49" dy="16">unit/donation ID, component, attributes,</tspan>
+    <tspan x="49" dy="16">expiry, integrity and release status.</tspan>
+    <tspan x="49" dy="16">Complete any required second check.</tspan>
+  </text>
+  <text x="309" y="632" class="label">Follow component conditions</text>
+  <text x="309" y="650" class="small">
+    <tspan x="309">Routine red-cell storage: 1–6 °C.</tspan>
+    <tspan x="309" dy="16">Standard platelets: 20–24 °C with</tspan>
+    <tspan x="309" dy="16">approved agitation as required. Frozen</tspan>
+    <tspan x="309" dy="16">plasma differs. Storage ≠ transport limits.</tspan>
+  </text>
+  <text x="570" y="632" class="label">Track and contain</text>
+  <text x="570" y="650" class="small">
+    <tspan x="570">Validated carrier; log times, conditions,</tspan>
+    <tspan x="570" dy="16">recipient/destination and staff. Return,</tspan>
+    <tspan x="570" dy="16">delay or uncertain temperature? Segregate,</tspan>
+    <tspan x="570" dy="16">document and refer. Do not restock.</tspan>
+  </text>
+  <text x="831" y="632" class="label">Hold and refer exceptions</text>
+  <text x="831" y="650" class="small">
+    <tspan x="831">Urgent mismatch? Hold and call transfusion</tspan>
+    <tspan x="831" dy="16">service. Do not assume ABO must match</tspan>
+    <tspan x="831" dy="16">exactly. Do not decide compatibility,</tspan>
+    <tspan x="831" dy="16">substitute, authorize release or transfuse.</tspan>
+  </text>
+  <text x="49" y="731" class="small"><tspan class="b">Suspected transfusion reaction:</tspan> Refer immediately to clinical and transfusion teams; preserve traceability and follow instructions for specimens or returns.</text>
+  <path d="M36 754h1051" stroke="#b5c4c8" />
+  <text x="36" y="772" class="foot">CSMLS MLA Profile v3 (Nov 2024) · Canadian Blood Services component guidance · Product, method and site procedures govern.</text>
+</g><a id="cheat-sheet-publisher-footer" href="https://pathtoscrubs.com/exams/csmls-mla/"><text x="34" y="780.0" fill="#172b3d" font-family="Arial,Helvetica,sans-serif" font-size="13">© Tokenizer Inc. | https://pathtoscrubs.com/exams/csmls-mla/</text></a></svg>

@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" id="mla01" role="img" aria-labelledby="mla01-title mla01-desc">
+  <title id="mla01-title">CSMLS MLA 01 — Exam decisions and safe work</title>
+  <desc id="mla01-desc">A portrait A4 guide to the February 2027 exam blueprint, pacing, scenario decisions, hazard controls, emergency responses and WHMIS safety data sheets.</desc>
+  <style>
+    #mla01 text{font-family:Arial,Helvetica,sans-serif;fill:#182d3c;font-size:13.5px}
+    #mla01 .k{font-size:12px;font-weight:700;letter-spacing:1.4px;fill:#17645d}
+    #mla01 .title{font-size:33px;font-weight:700}
+    #mla01 .head{font-size:19px;font-weight:700;fill:#104e4b}
+    #mla01 .big{font-size:28px;font-weight:700;fill:#104e4b}
+    #mla01 .b{font-weight:700}
+    #mla01 .small{font-size:12.8px}
+    #mla01 .foot{font-size:12.2px;fill:#385360}
+  </style>
+  <rect width="794.0" height="1123.0" fill="#ffffff" /><g transform="translate(12.7266,0) scale(0.967943)"><rect width="794" height="1123" fill="#fff" />
+  <path d="M36 29h44" stroke="#17645d" stroke-width="4" />
+  <text x="36" y="47" class="k">CSMLS MLA / 01   ·   EXAM STRATEGY + SAFE WORK</text>
+  <text x="36" y="81" class="title">Exam decisions &amp; safe work</text>
+  <text x="36" y="103">Revised 2024 Pan-Canadian Medical Laboratory Assistant Competency Profile, v3 (November 2024)</text>
+  <text x="36" y="121">Effective February 2027. First window: February 22–26, 2027; check the schedule for your sitting.</text>
+  <text x="36" y="138" class="small">National CSMLS MLA exam, not the MLPAO MLA/T exam or an MLT/CAMLPR assessment.</text>
+
+  <rect x="36" y="150" width="722" height="67" rx="6" fill="#eaf4f1" />
+  <path d="M276 160v47M517 160v47" stroke="#a9c6be" />
+  <g text-anchor="middle">
+    <text x="156" y="181" class="big">115</text><text x="156" y="202">single-best-answer MCQs</text>
+    <text x="397" y="181" class="big">103</text><text x="397" y="202">minutes of content time</text>
+    <text x="637" y="181" class="big">≈54</text><text x="637" y="202">seconds per question</text>
+  </g>
+  <text x="36" y="237"><tspan class="b">Pace check:</tspan> About item 50 at 45 min and item 100 at 90 min. Mark hard items if navigation permits.</text>
+  <text x="36" y="255"><tspan class="b">Standalone items:</tspan> No linked case studies. For an image, state the visible evidence before interpreting it.</text>
+
+  <text x="36" y="283" class="head">Blueprint weights</text>
+  <rect x="36" y="294" width="340" height="192" rx="4" fill="#f4f7f8" />
+  <path d="M36 318h340m-340 48h340m-340 48h340m-340 48h340" stroke="#d9e2e6" />
+  <rect x="36" y="342" width="340" height="24" fill="#dceee8" />
+  <path d="M36 342v24" stroke="#17645d" stroke-width="3" />
+  <text x="46" y="311">Safe work practices</text>
+  <text x="46" y="335">Equipment, instruments &amp; reagents</text>
+  <text x="46" y="359" class="b">Pre-analytical phase</text>
+  <text x="46" y="383">Analytical phase</text>
+  <text x="46" y="407">Post-analytical phase</text>
+  <text x="46" y="431">Quality &amp; resource management</text>
+  <text x="46" y="455">Communication &amp; collaboration</text>
+  <text x="46" y="479">Professional practice</text>
+  <g text-anchor="end" class="b">
+    <text x="364" y="311">8–12%</text><text x="364" y="335">10–15%</text>
+    <text x="364" y="359">40–50%*</text><text x="364" y="383">5–10%</text>
+    <text x="364" y="407">3–7%</text><text x="364" y="431">5–10%</text>
+    <text x="364" y="455">5–10%</text><text x="364" y="479">4–8%</text>
+  </g>
+  <text x="36" y="503" class="small">
+    <tspan x="36">*40–50% in the blueprint table; 40–55% in the</tspan>
+    <tspan x="36" dy="16">category heading and mapping guide. Neither predicts</tspan>
+    <tspan x="36" dy="16">item counts. Prioritize practising full specimen chains.</tspan>
+  </text>
+
+  <text x="399" y="283" class="head">Single-best-answer filter</text>
+  <path d="M410 306v153" stroke="#93b4ad" stroke-width="2" />
+  <g fill="#eaf4f1" stroke="#54877f">
+    <circle cx="410" cy="307" r="11" /><circle cx="410" cy="345" r="11" />
+    <circle cx="410" cy="383" r="11" /><circle cx="410" cy="421" r="11" />
+    <circle cx="410" cy="459" r="11" />
+  </g>
+  <g text-anchor="middle" class="small b">
+    <text x="410" y="311">1</text><text x="410" y="349">2</text><text x="410" y="387">3</text>
+    <text x="410" y="425">4</text><text x="410" y="463">5</text>
+  </g>
+  <text x="431" y="310" class="b">Immediate danger?</text>
+  <text x="431" y="327">Stop unsafe work; protect and get appropriate help.</text>
+  <text x="431" y="348" class="b">Can I prove the link?</text>
+  <text x="431" y="365">Match patient, order and specimen. Never guess.</text>
+  <text x="431" y="386" class="b">Fit for this exact test?</text>
+  <text x="431" y="403">Check source, fill, integrity, timing and QC as needed.</text>
+  <text x="431" y="424" class="b">Within my scope?</text>
+  <text x="431" y="441">Act only if competent, delegated and authorized.</text>
+  <text x="431" y="462" class="b">Who owns the next step?</text>
+  <text x="431" y="479">State the discrepancy, urgency, action and status.</text>
+  <text x="399" y="503" class="small"><tspan class="b">“First”</tspan> prevents the next unsafe or irreversible step.</text>
+  <text x="399" y="519" class="small"><tspan class="b">“Next”</tspan> respects what the question says is already done.</text>
+
+  <text x="36" y="556" class="head">Control the hazard</text>
+  <rect x="36" y="566" width="722" height="28" rx="4" fill="#eaf4f1" />
+  <text x="47" y="585" class="b">Eliminate → Substitute → Engineer → Administer → PPE</text>
+  <text x="443" y="585" class="small">Safety device = engineering; checklist = administrative.</text>
+
+  <text x="36" y="615" class="b">Routine practices and added precautions</text>
+  <text x="36" y="634">
+    <tspan x="36">All patients: routine practices + point-of-care risk</tspan>
+    <tspan x="36" dy="15">assessment. Add precautions as indicated.</tspan>
+    <tspan x="36" dy="15">Use splash eye/face PPE and a fitted respirator if</tspan>
+    <tspan x="36" dy="15">required. Follow the task-specific PPE sequence.</tspan>
+    <tspan x="36" dy="15">Hand hygiene before/after contact and after gloves.</tspan>
+    <tspan x="36" dy="15">Visible soil: soap and water. Change gloves between</tspan>
+    <tspan x="36" dy="15">patients or tasks; keep shared controls clean.</tspan>
+  </text>
+  <text x="405" y="615" class="b">Devices, work zones and waste</text>
+  <text x="405" y="634">
+    <tspan x="405">Activate sharps safety; discard the whole device.</tspan>
+    <tspan x="405" dy="15">No recapping or overfilling. Use lifting aids; restrain</tspan>
+    <tspan x="405" dy="15">cylinders and use designated cryogenic PPE.</tspan>
+    <tspan x="405" dy="15">Clean first, then meet disinfectant wet contact time.</tspan>
+    <tspan x="405" dy="15">Do not mix cleaners. Sort sharps, biomedical,</tspan>
+    <tspan x="405" dy="15">chemical and general waste at point of use. Follow</tspan>
+    <tspan x="405" dy="15">posted signs and combined-hazard procedures.</tspan>
+  </text>
+
+  <text x="36" y="749" class="head">Act first; document after immediate needs</text>
+  <rect x="36" y="759" width="722" height="217" rx="4" fill="#f4f7f8" />
+  <path d="M36 790h722m-722 31h722m-722 31h722m-722 31h722m-722 31h722m-722 31h722M201 759v217" stroke="#d6e0e4" />
+  <g class="b">
+    <text x="47" y="779">Patient fainting</text>
+    <text x="47" y="810">Contaminated sharp</text>
+    <text x="47" y="841">Eye or mucosal splash</text>
+    <text x="47" y="872">Spill</text>
+    <text x="47" y="903">Electrical hazard</text>
+    <text x="47" y="934">Fire or smoke</text>
+    <text x="47" y="965">Near miss</text>
+  </g>
+  <g class="small">
+    <text x="213" y="772"><tspan x="213">Stop draw, secure sharp, apply pressure and prevent a fall. Call for help; stay until</tspan><tspan x="213" dy="14">handoff. Activate emergency response for severe or persistent signs or injury.</tspan></text>
+    <text x="213" y="803"><tspan x="213">End the task safely and wash as directed. Promptly report and get exposure</tspan><tspan x="213" dy="14">assessment; do not wait for symptoms.</tspan></text>
+    <text x="213" y="834"><tspan x="213">Flush promptly as appropriate and get help. Follow chemical-specific emergency</tspan><tspan x="213" dy="14">instructions and the SDS. Do not try to neutralize chemicals in the eye.</tspan></text>
+    <text x="213" y="865"><tspan x="213">Unknown, large or aerosol risk: keep clear and alert responders. Small and within</tspan><tspan x="213" dy="14">training: control access, use approved PPE and kit, then document and restock.</tspan></text>
+    <text x="213" y="896"><tspan x="213">Stop use, keep others clear and isolate safely. Call the designated responder.</tspan><tspan x="213" dy="14">Do not touch wet energized equipment or restart to check the fault.</tspan></text>
+    <text x="213" y="927"><tspan x="213">Raise alarm and follow the evacuation plan. Use an extinguisher only if trained,</tspan><tspan x="213" dy="14">the situation permits and an exit remains available.</tspan></text>
+    <text x="213" y="965">Make safe; report what nearly happened and which barrier worked or failed.</text>
+  </g>
+
+  <rect x="36" y="985" width="722" height="79" rx="5" fill="#f7efe4" />
+  <text x="48" y="1005" class="b">WHMIS: pictogram → read the label and SDS</text>
+  <text x="48" y="1023" class="small">Supplier label: ID, hazards, precautions. Workplace label: ID, safe handling and SDS reference as applicable.</text>
+  <text x="48" y="1040" class="small">SDS: §1–2 ID/hazards · §4 first aid · §5–6 fire/spill · §7–8 storage/exposure/PPE · §10 reactivity.</text>
+  <text x="48" y="1057" class="small b">Uncertain container identity? Isolate it. Do not use it or apply a plausible label.</text>
+  <path d="M36 1079h722" stroke="#b5c4c8" />
+  <text x="36" y="1098" class="foot">Exam: use stated conditions. Bench: current SOP, instrument instructions, applicable law and authorized scope.</text>
+</g><a id="cheat-sheet-publisher-footer" href="https://pathtoscrubs.com/exams/csmls-mla/"><text x="34" y="1109.0" fill="#172b3d" font-family="Arial,Helvetica,sans-serif" font-size="13">© Tokenizer Inc. | https://pathtoscrubs.com/exams/csmls-mla/</text></a></svg>
