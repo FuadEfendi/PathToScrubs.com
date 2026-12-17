@@ -1,7 +1,7 @@
 ---
 title: "CSMLS MLA Exam Preparation"
 linkTitle: "CSMLS MLA"
-description: "CSMLS National Medical Laboratory Assistant Certification Examination study resources for the 2027 competency profile. Review specimen collection, preparation, equipment, quality and professional practice; the question bank is in preparation."
+description: "Practise with 300 CSMLS MLA questions across all eight 2027 competency categories. Try worked samples, review laboratory decisions and download printable guides."
 layout: "single"
 app_family: "scrubs"
 resource_category: "laboratory-careers"
@@ -20,7 +20,22 @@ These resources use the **revised 2024 MLA competency profile, v3 November 2024*
 
 Follow a specimen from the request and patient-identification checks through collection, preparation and an accurate handoff. Connect equipment settings, reagent suitability and quality-control evidence with the work being performed. Practise communicating with patients and colleagues, recognizing uncertainty and knowing when a task requires MLT review or other qualified assistance.
 
-The study guides, complete review and printable reference sheets are available. The question bank is **in preparation**. No available CSMLS MLA question count or practice-start link is announced here. Knowledge practice supports study; it does not grant exam eligibility, certify practical competence or replace supervised training.
+The released bank has **300 original single-answer questions**, with worked explanations and a rationale for each alternative. [Try ten free sample questions](free-practice-exam/) or [open CSMLS MLA topic selection in the Web App](/app/#/topic-selection/csmls-mla). The study guides, complete review and printable reference sheets support the same curriculum. Knowledge practice does not grant exam eligibility, certify practical competence or replace supervised training.
+
+## Available question practice
+
+| Practice topic | Questions |
+| --- | ---: |
+| Safe Work Practices | 30 |
+| Equipment, Instruments, and Reagents | 36 |
+| Pre-Analytical Phase | 135 |
+| Analytical Phase | 21 |
+| Post-Analytical Phase | 15 |
+| Quality and Resource Management | 24 |
+| Communication and Collaboration | 21 |
+| Professional Practice | 18 |
+
+The 300-question bank includes **52 original schematics** for spatial, equipment, traceability and quality decisions. All currently released questions accept one answer. Later supplementary formats are outside this release; no unreleased questions are included in these counts.
 
 ## Study resources
 
@@ -28,8 +43,8 @@ The study guides, complete review and printable reference sheets are available. 
 - [Study plan](study-plan/): turn a collection, calculation or quality error into a useful next exercise.
 - [Exam experience](exam-experience/): understand the official question format and content timing.
 - [Cheat Sheet](cheat-sheet/): read the complete review, download the 32-page full PDF or use six printable reference sheets.
-- The original bank-derived worked sample will follow reviewed question delivery.
-- [Resource updates](updates/): check what is available and what remains in preparation.
+- [Sample Questions](free-practice-exam/): work through ten questions with complete explanations, six schematics and two calculations.
+- [Updates & Feedback](updates/#release-2026-12-17): read the first question-release details.
 
 ## Official resources {#official-resources}
 
@@ -39,4 +54,4 @@ The study guides, complete review and printable reference sheets are available. 
 - [Dates and fees](https://csmls.org/certification/registering-for-the-exam/dates-and-fees/): current testing windows and registration deadlines.
 - [Exam handbook and forms](https://csmls.org/certification/registering-for-the-exam/exam-handbook-and-exam-forms/) and [eligibility](https://csmls.org/certification/about-the-certification-exam/exam-eligibility/): candidate-specific application and attempt rules. The currently linked handbook and eligibility page differ on attempt limits; confirm the applicable rule directly with CSMLS.
 
-Official sources checked December 16, 2026. These are independent study resources, without CSMLS endorsement.
+Official sources checked December 17, 2026. These are independent study resources, without CSMLS endorsement.

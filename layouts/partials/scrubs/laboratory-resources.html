@@ -1,6 +1,6 @@
 {{ with where (where site.Data.exams "category" "laboratory-careers") "resources_available" true }}
 <section class="pts-section pts-container" aria-labelledby="laboratory-resources-heading">
-  <div class="pts-section-heading"><div><p class="pts-eyebrow">Canadian laboratory careers</p><h2 id="laboratory-resources-heading">Laboratory assistant study resources</h2></div><p>Review the exact laboratory assistant certification you are preparing for. Study resources are available for CSMLS MLA; its original question bank is in preparation.</p></div>
+  <div class="pts-section-heading"><div><p class="pts-eyebrow">Canadian laboratory careers</p><h2 id="laboratory-resources-heading">Laboratory assistant study resources</h2></div><p>Review the exact laboratory assistant certification you are preparing for. CSMLS MLA offers 300 original questions across all eight 2027 competency categories, ten worked samples and printable study resources.</p></div>
   {{ range . }}<article class="pts-exam-row">
     <div class="pts-exam-row__identity"><span class="pts-tag">{{ .status }}</span><h3><a href="{{ .url }}">{{ .title }}</a></h3><p>{{ .full_name }}</p></div>
     <div class="pts-exam-row__copy"><p>{{ .description }}</p><p>{{ .focus }}.</p><p><a href="{{ .provider_url }}">{{ .provider_label }}</a></p></div>

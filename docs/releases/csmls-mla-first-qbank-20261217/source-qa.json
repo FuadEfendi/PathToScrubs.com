@@ -1,0 +1,25 @@
+{
+  "examId": "csmls-mla",
+  "application": "Scrubs",
+  "releaseDate": "2026-12-17",
+  "questionDelivery": {
+    "phase": 1,
+    "styleId": "ACT-MCQ-P",
+    "published": 300,
+    "additions": 300,
+    "replacements": 0,
+    "removals": 0
+  },
+  "sourceReview": "tokenizer-db/mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/website-preparation/website-role-release.json",
+  "localQA": {
+    "tests": "19/19 pass",
+    "build": "PASS --require-app",
+    "social": "13 cards; 103 rendered pages",
+    "browser": "17 standard checks pass; selected sample ten exact keys/40 rationales/six diagrams/four states pass; seven primary reviewed diagram panels and four question frames",
+    "resources": "Unchanged accepted 32-page full PDF; six SVG sheets; six-page compact PDF"
+  },
+  "appBundle": "Tracked 13c0b332 baseline matches verified current live app 2.7.10 (73); owner newer dirty app preserved in canonical checkout. Deployment uses isolated release checkout.",
+  "releasedClientQA": "Library code/full-name search: 300; exact eight topic counts; ordinary t2 free practice, answer reveal, formula and authenticated inline/enlarged SVG PASS.",
+  "liveWebsite": "Pending authorized deployment and exact build/live verification; receipt follows separately.",
+  "reviewedAtUtc": "2026-12-17T16:12:03.085420+00:00"
+}

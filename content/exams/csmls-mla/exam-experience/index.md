@@ -25,7 +25,7 @@ An image may supply essential spatial or technical evidence. Use orientation, la
 
 Standalone scenarios fit single-answer learning practice without requiring a linked-case product. Any later two-answer exercises in this study offering would be supplementary learning activities, not a claim that CSMLS uses that response format. A timed practice set is not an official exam form or a prediction of a passing result.
 
-The CSMLS MLA question bank and public worked sample are currently in preparation. The [complete review and printable reference sheets](../cheat-sheet/) are available. There is no available bank count announced on this page.
+The released CSMLS MLA bank contains **300 original single-answer questions** across all eight categories, including 52 schematics. Start with the [ten worked samples](../free-practice-exam/) or [choose a topic in the Web App](/app/#/topic-selection/csmls-mla). The [complete review and printable reference sheets](../cheat-sheet/) are also available. Practice explanations and local scenarios support learning rather than reproducing an official examination form.
 
 ## Confirm your own administrative rules
 

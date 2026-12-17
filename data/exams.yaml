@@ -164,11 +164,11 @@
   resources_available: true
   provider_url: /exams/csmls/
   provider_label: CSMLS laboratory assistant resources
-  status: Study resources available
-  practice_available: false
+  status: 300 questions available
+  practice_available: true
   short: Connect specimen handling, equipment and quality decisions.
-  description: Review the February 2027 competency profile through Canadian laboratory assistant study guides, worked examples and printable reference sheets. The original question bank is in preparation.
+  description: Practise with 300 original CSMLS MLA single-answer questions across all eight 2027 competency categories, with ten worked samples and printable reviews.
   subjects: [Safe Work Practices, "Equipment, Instruments, and Reagents", Pre-Analytical Phase, Analytical Phase, Post-Analytical Phase, Quality and Resource Management, Communication and Collaboration, Professional Practice]
-  focus: Full review article, 32-page full PDF, six A4 SVG reference sheets and a six-page reference PDF
+  focus: 300 single-answer questions, 52 original schematics, a 32-page full review PDF, six A4 SVG reference sheets and a six-page compact PDF
   guidance: Confirm your CSMLS eligibility and appointment instructions; practical competence and delegated duties remain separate.
   official: https://csmls.org/certification/about-the-certification-exam/competency-profiles/
