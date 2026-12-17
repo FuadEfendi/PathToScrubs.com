@@ -1,0 +1,19 @@
+@startuml
+skinparam backgroundColor transparent
+skinparam shadowing false
+skinparam defaultFontSize 16
+skinparam defaultFontColor #111827
+skinparam activityBackgroundColor #E2E8F0
+skinparam activityBorderColor #181818
+skinparam activityDiamondBackgroundColor #E2E8F0
+skinparam activityDiamondBorderColor #181818
+skinparam ArrowColor #181818
+start
+:Check ID\nand suitability;
+if (Checks pass?) then (yes)
+  :Accept\nand route;
+else (no)
+  :Hold, preserve,\nand escalate;
+endif
+stop
+@enduml
