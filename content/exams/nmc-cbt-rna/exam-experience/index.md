@@ -6,6 +6,7 @@ layout: single
 app_family: scrubs
 resource_category: nursing-registration
 date: 2026-12-15
+lastmod: 2026-12-16
 draft: false
 ---
 
@@ -15,7 +16,7 @@ The official CBT experience has two different response tasks. Practise both thro
 
 Part A has **15 numerical questions in 30 minutes**. Read how the answer must be entered: the required unit, number of decimal places and any instructions about the response box matter. Work out the requested quantity, keep the unit through your working and enter the response in the required form. Do not assume that writing a correct calculation elsewhere records the answer.
 
-Use the official practice interface to check how numerical entry feels. Our planned four-option numeracy questions will support calculation and error recognition, but they will not reproduce the typed-answer interaction.
+Use the official practice interface to check how numerical entry feels. Our four-option numeracy questions support calculation and error recognition, but they do not reproduce the typed-answer interaction.
 
 ## Part B: select one clinical answer
 

@@ -1,0 +1,19 @@
+{
+  "status": "LOCAL_PREPARATION_COPY_QA_PASS",
+  "application": "Scrubs",
+  "examId": "nmc-cbt-rna",
+  "source": "content/exams/nmc-cbt-rna/exam-experience/index.md",
+  "finding": "Replace stale planned/future-tense wording with current released numeracy availability. Preserve official typed-response distinction and every title.",
+  "sourceSha256": "9c741634b91466bf4c60ab4afea0044b889263e42d9127f142d129aa91776582",
+  "qa": "mastery-scrubs/nmc/nmc-cbt-rna/qa/coverage-phase2-20261216/website-build-check.json",
+  "websiteRoleReview": "mastery-scrubs/nmc/nmc-cbt-rna/qa/coverage-phase2-20261216/website/website-review.json",
+  "phase2Available": false,
+  "websiteDeployment": false,
+  "appBuild": false,
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  }
+}
