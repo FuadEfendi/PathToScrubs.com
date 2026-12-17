@@ -1,0 +1,35 @@
+{
+  "id": "/app/",
+  "name": "Path to Scrubs",
+  "short_name": "Path to Scrubs",
+  "scope": "/app/",
+  "start_url": "/app/",
+  "display": "standalone",
+  "background_color": "#153D43",
+  "theme_color": "#153D43",
+  "description": "Plan your nursing entrance exam with Path to Scrubs.",
+  "icons": [
+    {
+      "src": "icons/scrubs-teal-icon192-e4d30e56eb76.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/scrubs-teal-icon512-670c9c101e42.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/scrubs-teal-mask192-d09fa9dea8ae.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/scrubs-teal-mask512-f4ee1969ba54.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

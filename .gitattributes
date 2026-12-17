@@ -1,0 +1,2 @@
+# Preserve the released Flutter files byte for byte, including generated text.
+/static/app/** -text -diff -merge

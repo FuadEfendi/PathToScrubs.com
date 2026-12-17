@@ -8,7 +8,21 @@ The December 5 preflight verified the owner's active `pathtoscrubs.com` zone and
 
 ## Repeatable release
 
-For an app release, run the app repository's authorized `../mastery-scrubs/build_web.sh` first. It stages the app under this site's ignored `static/app/` directory. For a website-only release, reuse the already reviewed bundle in that directory. From this repository, install the pinned dependencies and run the focused checks:
+Git tracks the complete, verified live Flutter release in `static/app/`. A fresh
+checkout includes the client for `/app/`. This repository is public, so a push exposes any included client files immediately.
+
+For a website-only release, check `git status --short --untracked-files=all -- static/app/`
+and compare the tracked version and file hashes with production. The site build
+uses the files on disk. If the owner has staged a newer client, preserve it and
+use a separate clean checkout with the verified live bundle for the website
+release. Stage only the intended website paths.
+
+The owner runs `../mastery-scrubs/build_web.sh` for a new app release. Once the
+authorized client is live, verify its complete file list and bytes against
+production. Commit that exact release together under `static/app/`, including
+file removals. Keep generated `public/` output outside Git.
+
+Install the pinned dependencies in the website checkout and run the focused checks.
 
 ```sh
 npm ci

@@ -4,7 +4,7 @@ Live website at **[pathtoscrubs.com](https://pathtoscrubs.com/)**. See the [rele
 
 An initial Hugo/HBStack website for people preparing to apply to nursing programs. The homepage action is **Explore ATI TEAS 7**. HESI A2 and NLN NEX follow as planned offerings, with useful exam overviews and a school-requirements checklist available now.
 
-The Flutter app shares the domain at `/app/` and opens the Mastery Library. Its source lives in the sibling `mastery-scrubs` repository. The website provides exam overviews and an admissions checklist while the practice banks are in development. [Deployment notes](docs/DEPLOYMENT.md) describe the Cloudflare configuration and release verification.
+The Flutter app shares the domain at `/app/` and opens the Mastery Library. Its source lives in the sibling `mastery-scrubs` repository. This checkout contains the verified live release in `static/app/`. The website provides exam overviews and an admissions checklist while the practice banks are in development. [Deployment notes](docs/DEPLOYMENT.md) describe the Cloudflare configuration and release verification.
 
 ## Local development
 
