@@ -1,0 +1,30 @@
+{
+  "status": "published_verified",
+  "verifiedAtUtc": "2026-12-17T16:21:29.308803+00:00",
+  "authorProfile": "https://www.linkedin.com/in/fuadefendi/",
+  "authorName": "Fuad Efendi",
+  "visibility": "PUBLIC",
+  "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7539363939986460674/",
+  "personalPostUrn": "urn:li:activity:7539363939986460674",
+  "resharedCompanyPost": "urn:li:share:7539363777159385088",
+  "embeddedCompanyActivityAlias": "urn:li:activity:7539363778375663616",
+  "companyPostUrl": "https://www.linkedin.com/feed/update/urn:li:share:7539363777159385088/",
+  "message": "A sharply focused microscope image can still need a different adjustment. Try the CSMLS MLA practice to work through that decision, then use the explanations to check your reasoning.",
+  "personalNoteSha256": "fdc9e8cc8d18da91e7c78f3a48512a5ba2e1cb009ab3dbd5737e72ef33b6f248",
+  "sentenceCount": 2,
+  "personalHashtags": 0,
+  "checks": {
+    "authorAndPublicAudience": true,
+    "reviewedPersonalNote": true,
+    "embeddedTokenizerCompanyPost": true,
+    "exactCompanyReleaseCaptionAndCardMatched": true,
+    "separatePermalinkOpenedAndRead": true
+  },
+  "method": "Connected Chrome native Repost with thoughts; existing REST publisher is Page-only and exposes no member author/scope metadata.",
+  "writeAttempts": 1,
+  "browserCleanup": {
+    "ownedTabId": "2094052539",
+    "closed": true,
+    "freshRemainingOwned": []
+  }
+}

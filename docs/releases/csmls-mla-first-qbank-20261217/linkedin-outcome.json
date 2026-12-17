@@ -1,0 +1,11 @@
+{
+  "status": "company_and_personal_published_verified",
+  "releaseKey": "qbank:scrubs:csmls-mla:release-2026-12-17",
+  "company": "https://www.linkedin.com/feed/update/urn:li:share:7539363777159385088/",
+  "personal": "https://www.linkedin.com/feed/update/urn:li:activity:7539363939986460674/",
+  "package": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/6d435a45711c027e80dc3a854bbeb70769f4933eaafe786b5fb3737ba9651884",
+  "companyReceipt": "publication.json",
+  "personalReceipt": "personal-publication.json",
+  "newPosts": 2,
+  "paidPromotion": false
+}

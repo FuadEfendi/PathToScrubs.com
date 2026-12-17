@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "application": "Scrubs",
+  "examId": "csmls-mla",
+  "publishedItemCount": 300,
+  "itemUnit": "questions",
+  "checkedAt": "2026-12-17T16:17:58.104643+00:00",
+  "workflow": "Growth",
+  "checks": {
+    "websitePublished": true,
+    "webAppServing": true,
+    "discoveryVerified": true,
+    "countsVerified": true,
+    "publicSampleVerified": true,
+    "socialPreviewVerified": true
+  },
+  "hubUrl": "https://pathtoscrubs.com/exams/csmls-mla/",
+  "sampleUrl": "https://pathtoscrubs.com/exams/csmls-mla/free-practice-exam/#question-csmls_csmls-mla_t2_s3_lo3_ACT-MCQ-P",
+  "updateUrl": "https://pathtoscrubs.com/exams/csmls-mla/updates/#release-2026-12-17",
+  "deployment": {
+    "origin": "https://pathtoscrubs.com",
+    "sourceCommit": "e714d5275302d4cf0bf699d3443e5c371100f197",
+    "versionId": "50f1fd00-b68f-46f6-be0a-a18fad36904c"
+  },
+  "socialImages": {
+    "site": {
+      "url": "https://pathtoscrubs.com/images/social/site-01ee8cdf32251b31.png",
+      "sha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "width": 1200,
+      "height": 630
+    },
+    "exam": {
+      "url": "https://pathtoscrubs.com/images/social/csmls-mla-03c3af6f83b149e7.png",
+      "sha256": "c62a377e9fdf28e815baf3fc99599d8cf786661ee1718ef7e6cd7024c1f5b93b",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "evidence": [
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/website-live.json",
+      "sha256": "9ce47f6a92bf744a160a247fb12b9b56a4f9fb404dc3afd8e168ec69e90a0367"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/app-release-summary.json",
+      "sha256": "517c9aba812d058a7d997e52925b8e1fe1d091edcef7665cad6c62e6e4f2ab29"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/discovery.json",
+      "sha256": "f6b1b255095041b456092dabeb28c74af2d513b4b48de97bfcab01cf91c349c7"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/counts.json",
+      "sha256": "ed8ba85da3e08455363a9ae6bea2439c144f281aee64f782ee534a93d4aea520"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/sample.json",
+      "sha256": "5252a364d0866d28ad97e50691c3edfa45b8fe770139b89761d5d79efde4591c"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/social.json",
+      "sha256": "08a778e98516eb7896017fc0446fabcc008ab9545a2c2e34bfd9a3b2fdc4f38b"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/backend-count.json",
+      "sha256": "f967fa94c8515423512dad6acdbb8fdaf4089a26d5c692bdf1e496b7fbf8d816"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/catalog-count.json",
+      "sha256": "e22ae4d4874108db50f4a333466d006a8a7795bd882b0a344ce1a1cb33626847"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/serving-index-count.json",
+      "sha256": "03e4842573f1083ad25a721c9241e40f1b27474fc9363a8c799390aa494b0f6b"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/website-hub-observation.json",
+      "sha256": "4d8de53444a58e3fcae5673dbd1fc3cd6dcffe2b56d37878808ae44e5a365575"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/app-release-summary.json",
+      "sha256": "517c9aba812d058a7d997e52925b8e1fe1d091edcef7665cad6c62e6e4f2ab29"
+    }
+  ],
+  "linkedinPublication": "Separate REST publisher and published_verified receipt required after this gate."
+}

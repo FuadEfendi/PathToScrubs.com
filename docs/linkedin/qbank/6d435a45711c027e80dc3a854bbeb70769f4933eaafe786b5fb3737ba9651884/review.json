@@ -1,0 +1,33 @@
+{
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "reviewedAtUtc": "2026-12-17T16:19:46.902710+00:00",
+  "planSha256": "35c500b85339237d2d602c442b072e831a63ee55a3990c080d9005ba5e97ad69",
+  "evidencePath": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/6d435a45711c027e80dc3a854bbeb70769f4933eaafe786b5fb3737ba9651884/editorial.json",
+  "evidenceSha256": "27dc99269fdb6c7dc8cb18f87f0f88f041cbb951143b31eda4b17817f698c7bd",
+  "announcementChecks": {
+    "kind": "launch",
+    "counts": {
+      "corrections": 0,
+      "removals": 0,
+      "restorations": 0,
+      "previous": 0,
+      "additions": 300,
+      "replacements": 0
+    },
+    "receiptCountsChecked": [
+      "additions",
+      "previous",
+      "replacements",
+      "total"
+    ],
+    "total": 300,
+    "unit": "questions",
+    "sampleIdentity": {
+      "url": "https://pathtoscrubs.com/exams/csmls-mla/free-practice-exam/#question-csmls_csmls-mla_t2_s3_lo3_ACT-MCQ-P",
+      "itemAnchor": "question-csmls_csmls-mla_t2_s3_lo3_ACT-MCQ-P",
+      "sourceId": "csmls_csmls-mla_t2_s3_lo3_ACT-MCQ-P",
+      "sourceHash": "7d5e36b7600589b59bcbea1c68c394f0e3c473aeff0c0e571c3b28e614a6e189",
+      "renderedSha256": "4e17aa587f53bb99aa2dc9cb9cfb429e235c37a296fff9c72696234eb7ec5ef2"
+    }
+  }
+}

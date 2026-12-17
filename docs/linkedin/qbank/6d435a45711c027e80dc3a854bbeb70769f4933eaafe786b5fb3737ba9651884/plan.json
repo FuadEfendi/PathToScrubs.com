@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "application": "Scrubs",
+  "examId": "csmls-mla",
+  "author": "urn:li:organization:321641",
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "releaseKey": "qbank:scrubs:csmls-mla:release-2026-12-17",
+  "releaseDate": "2026-12-17",
+  "releaseKind": "first_launch",
+  "personalShareRequired": true,
+  "hubUrl": "https://pathtoscrubs.com/exams/csmls-mla/",
+  "updateUrl": "https://pathtoscrubs.com/exams/csmls-mla/updates/#release-2026-12-17",
+  "sampleUrl": "https://pathtoscrubs.com/exams/csmls-mla/free-practice-exam/#question-csmls_csmls-mla_t2_s3_lo3_ACT-MCQ-P",
+  "announcement": {
+    "subject": "CSMLS MLA",
+    "benefit": "Practise specimen-handling decisions, laboratory calculations and the reasoning behind each option",
+    "counts": {
+      "previous": 0,
+      "additions": 300,
+      "replacements": 0
+    },
+    "tagReasons": {
+      "CSMLS": "Canadian Society for Medical Laboratory Science examination issuer",
+      "CSMLSMLA": "Exact national medical laboratory assistant examination",
+      "MedicalLaboratory": "Medical laboratory assistant career domain"
+    }
+  },
+  "appUrl": "https://pathtoscrubs.com/app/#/topic-selection/csmls-mla",
+  "appEntryVerification": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/app-entry-verification.json",
+    "sha256": "de919ae55b0cd5d8f658c06070ad0ee092e8b48a6c3d483d2791c7f128ab6b4b"
+  },
+  "publishedItemCount": 300,
+  "itemUnit": "questions",
+  "postPath": "docs/linkedin/qbank/6d435a45711c027e80dc3a854bbeb70769f4933eaafe786b5fb3737ba9651884/post.txt",
+  "postSha256": "1ed13aa51771a10519066daf8de5199c63a7f20cc164739e4cf943a1548cb3a5",
+  "hashtags": [
+    "CSMLS",
+    "CSMLSMLA",
+    "MedicalLaboratory"
+  ],
+  "card": {
+    "title": "CSMLS MLA Exam Preparation",
+    "description": "Practise with 300 CSMLS MLA questions across all eight 2027 competency categories. Try worked samples, review laboratory decisions and download printable guides.",
+    "imageUrl": "https://pathtoscrubs.com/images/social/csmls-mla-03c3af6f83b149e7.png",
+    "imagePath": "static/images/social/csmls-mla-03c3af6f83b149e7.png",
+    "imageSha256": "c62a377e9fdf28e815baf3fc99599d8cf786661ee1718ef7e6cd7024c1f5b93b"
+  },
+  "releaseEvidence": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/delivery-acceptance.json",
+    "sha256": "533dc17e9088bef67192aea2bb91b291ee57c3ce4b887d97eca52dafecfa7212"
+  },
+  "releaseVerification": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/live-release-verified.json",
+    "sha256": "69296534616b0626584934aea355c2a0d8c7a0cfde90e26f24ed1b6c6dc7c57e"
+  },
+  "sampleIdentity": {
+    "url": "https://pathtoscrubs.com/exams/csmls-mla/free-practice-exam/#question-csmls_csmls-mla_t2_s3_lo3_ACT-MCQ-P",
+    "itemAnchor": "question-csmls_csmls-mla_t2_s3_lo3_ACT-MCQ-P",
+    "sourceId": "csmls_csmls-mla_t2_s3_lo3_ACT-MCQ-P",
+    "sourceHash": "7d5e36b7600589b59bcbea1c68c394f0e3c473aeff0c0e571c3b28e614a6e189",
+    "renderedSha256": "4e17aa587f53bb99aa2dc9cb9cfb429e235c37a296fff9c72696234eb7ec5ef2"
+  }
+}

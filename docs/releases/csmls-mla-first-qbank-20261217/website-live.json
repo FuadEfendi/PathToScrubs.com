@@ -1,0 +1,299 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-17T16:16:53.021Z",
+  "environment": "production",
+  "origin": "https://pathtoscrubs.com",
+  "sourceCommit": "e714d5275302d4cf0bf699d3443e5c371100f197",
+  "versionId": "50f1fd00-b68f-46f6-be0a-a18fad36904c",
+  "examId": "csmls-mla",
+  "checks": [
+    {
+      "path": "/exams/csmls-mla/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "bytes": 14538,
+      "sha256": "3a31c61ab1f91c943f106b812f80648f87f376a3629e2f6ade520324de2c31aa",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls-mla.html"
+    },
+    {
+      "path": "/exams/csmls/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "bytes": 11696,
+      "sha256": "948bb0fed60aafe58f1c19fa9f4e22b5f20201107692636a44e7c1744b46d99b",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls.html"
+    },
+    {
+      "path": "/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "bytes": 24065,
+      "sha256": "8df25a614743c38f24ec359dfaa792b2d501bc315f7b47aad3dadf1bb9c848be",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/home.html"
+    },
+    {
+      "path": "/exams/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "bytes": 19914,
+      "sha256": "5a7f3178d38cc156dafa9ba191ce89a07e933f48fc8c256453f2576485151954",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams.html"
+    },
+    {
+      "path": "/exams/clinical-resources/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "bytes": 13803,
+      "sha256": "e7334c9c62cf9da589fbbf7a46451f4c1bddf3395aac2ae4e44eb251b298d1b8",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__clinical-resources.html"
+    },
+    {
+      "path": "/sitemap.xml",
+      "httpStatus": 200,
+      "mime": "application/xml",
+      "bytes": 11373,
+      "sha256": "de7282cdb6310d15522a4595f858e2c0bba4100808655b166cfed939a71fce5d",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/sitemap.xml"
+    },
+    {
+      "path": "/exams/csmls-mla/exam-blueprint/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "bytes": 13441,
+      "sha256": "1948980fc27ae703cc2d50104ad39a14f5ba02434cb7fe28159bac550cc0ca19",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls-mla__exam-blueprint.html"
+    },
+    {
+      "path": "/exams/csmls-mla/study-plan/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "bytes": 13393,
+      "sha256": "f383eb50700ce72369a9870eb822d571478d50180a4d2f958eb6cd8ff51edb72",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls-mla__study-plan.html"
+    },
+    {
+      "path": "/exams/csmls-mla/exam-experience/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "bytes": 12899,
+      "sha256": "4044c5e4352436d5eca3d93476996a9b596c78645dbf3c287dbf1ebe8339b332",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls-mla__exam-experience.html"
+    },
+    {
+      "path": "/exams/csmls-mla/cheat-sheet/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "bytes": 120153,
+      "sha256": "4d3bef5226ca14dc3e0b26860134ec64bfd7034c18b7c897a607f42007580115",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls-mla__cheat-sheet.html"
+    },
+    {
+      "path": "/exams/csmls-mla/free-practice-exam/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "bytes": 59843,
+      "sha256": "b6dca09a4caea5e38551651d5bfc1a9fcf718fccae5cc9aeb2dcf28adb50102e",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls-mla__free-practice-exam.html"
+    },
+    {
+      "path": "/exams/csmls-mla/updates/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "bytes": 12142,
+      "sha256": "ca3ad80edfed1f8807777f267341be5180523ea8ea39c4f83dee733f45e6f596",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls-mla__updates.html"
+    },
+    {
+      "path": "/exams/csmls-mla/cheat-sheet/csmls-mla-cheat-sheet-full.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "bytes": 893642,
+      "sha256": "c85323a4edf2f0d3873b7c7cab8ab7d13b8597fb79b103fe0e94de6da276197a",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls-mla__cheat-sheet__csmls-mla-cheat-sheet-full.pdf"
+    },
+    {
+      "path": "/exams/csmls-mla/cheat-sheet/csmls-mla-cheat-sheet.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "bytes": 1219786,
+      "sha256": "755890bea13dc26270dd937188df3a481b891283451f8cf5f56f79ef2180d3dc",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls-mla__cheat-sheet__csmls-mla-cheat-sheet.pdf"
+    },
+    {
+      "path": "/exams/csmls-mla/cheat-sheet/figures/fig-balanced-rotor-fd1664c289271c20.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "bytes": 1285,
+      "sha256": "fd1664c289271c203b153849099c9164c655a01a118991caff1f30a406d82405",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls-mla__cheat-sheet__figures__fig-balanced-rotor-fd1664c289271c20.svg"
+    },
+    {
+      "path": "/exams/csmls-mla/cheat-sheet/figures/fig-qc-trend-48d5d065195b5ff8.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "bytes": 1696,
+      "sha256": "48d5d065195b5ff82f108c42039df11210b30ce76c4e09fa2e0118604602948a",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls-mla__cheat-sheet__figures__fig-qc-trend-48d5d065195b5ff8.svg"
+    },
+    {
+      "path": "/exams/csmls-mla/cheat-sheet/figures/fig-serum-plasma-a838bc546171c599.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "bytes": 1771,
+      "sha256": "a838bc546171c599f3ac09c65c14c780b82c2813ced383f634370b995dad8d0f",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls-mla__cheat-sheet__figures__fig-serum-plasma-a838bc546171c599.svg"
+    },
+    {
+      "path": "/exams/csmls-mla/cheat-sheet/figures/fig-specimen-hold-c2087f0fe42c59ce.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "bytes": 5039,
+      "sha256": "c2087f0fe42c59ceca79dc2360aba9d4332cad8fab611ab64ce817427d2d899e",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls-mla__cheat-sheet__figures__fig-specimen-hold-c2087f0fe42c59ce.svg"
+    },
+    {
+      "path": "/exams/csmls-mla/cheat-sheet/figures/sheet-analytical-handoffs-fdad522eea0e68ba.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "bytes": 10948,
+      "sha256": "fdad522eea0e68ba9befd33982384c751d5993ee0d6a705de3d42c91b0287f8c",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls-mla__cheat-sheet__figures__sheet-analytical-handoffs-fdad522eea0e68ba.svg"
+    },
+    {
+      "path": "/exams/csmls-mla/cheat-sheet/figures/sheet-collection-bbd8dc58b9e13e0b.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "bytes": 10947,
+      "sha256": "bbd8dc58b9e13e0b6b157e50258559497b284ea4738163fb886e9ceba401c19d",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls-mla__cheat-sheet__figures__sheet-collection-bbd8dc58b9e13e0b.svg"
+    },
+    {
+      "path": "/exams/csmls-mla/cheat-sheet/figures/sheet-equipment-math-5df73c2835d20df2.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "bytes": 10494,
+      "sha256": "5df73c2835d20df26cc23606d6c29bad534f99f13cb56dbac8303173fcbd6296",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls-mla__cheat-sheet__figures__sheet-equipment-math-5df73c2835d20df2.svg"
+    },
+    {
+      "path": "/exams/csmls-mla/cheat-sheet/figures/sheet-exam-safety-4889aa4f6e7bdcfc.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "bytes": 10371,
+      "sha256": "4889aa4f6e7bdcfcc528a6b925c208c5eca02490b861b5346a9968c0a5351564",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls-mla__cheat-sheet__figures__sheet-exam-safety-4889aa4f6e7bdcfc.svg"
+    },
+    {
+      "path": "/exams/csmls-mla/cheat-sheet/figures/sheet-quality-practice-f7572ead9c3aa7ca.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "bytes": 10710,
+      "sha256": "f7572ead9c3aa7ca456d3d4a473c5f694ff600186868ce78e165d8251e7040db",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls-mla__cheat-sheet__figures__sheet-quality-practice-f7572ead9c3aa7ca.svg"
+    },
+    {
+      "path": "/exams/csmls-mla/cheat-sheet/figures/sheet-receipt-prep-2b1c406a3efcf6c5.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "bytes": 12236,
+      "sha256": "2b1c406a3efcf6c5317e7f6f562db6ccb157bfc344b21689871d12af49cfdd8d",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls-mla__cheat-sheet__figures__sheet-receipt-prep-2b1c406a3efcf6c5.svg"
+    },
+    {
+      "path": "/exams/csmls-mla/free-practice-exam/diagrams/question-diagram-04ed6fdc98d6cc65a3c5b154a8b583b256899147ed7f5ee480b81e585bce5fde.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "bytes": 834,
+      "sha256": "04ed6fdc98d6cc65a3c5b154a8b583b256899147ed7f5ee480b81e585bce5fde",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls-mla__free-practice-exam__diagrams__question-diagram-04ed6fdc98d6cc65a3c5b154a8b583b256899147ed7f5ee480b81e585bce5fde.svg"
+    },
+    {
+      "path": "/exams/csmls-mla/free-practice-exam/diagrams/question-diagram-6394d75754133bfb4fd971373036400886db7d1f3cac0634a0ad08cf39180a0e.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "bytes": 3014,
+      "sha256": "6394d75754133bfb4fd971373036400886db7d1f3cac0634a0ad08cf39180a0e",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls-mla__free-practice-exam__diagrams__question-diagram-6394d75754133bfb4fd971373036400886db7d1f3cac0634a0ad08cf39180a0e.svg"
+    },
+    {
+      "path": "/exams/csmls-mla/free-practice-exam/diagrams/question-diagram-6b46c1f542899cc56180b7da8aa623d336e88eceb1364ad80369d650e7fab705.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "bytes": 1185,
+      "sha256": "6b46c1f542899cc56180b7da8aa623d336e88eceb1364ad80369d650e7fab705",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls-mla__free-practice-exam__diagrams__question-diagram-6b46c1f542899cc56180b7da8aa623d336e88eceb1364ad80369d650e7fab705.svg"
+    },
+    {
+      "path": "/exams/csmls-mla/free-practice-exam/diagrams/question-diagram-e709bcb736c013f7ed2c0ba9fc62ed2520b562259fdd74d4af3b854381f9978c.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "bytes": 3409,
+      "sha256": "e709bcb736c013f7ed2c0ba9fc62ed2520b562259fdd74d4af3b854381f9978c",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls-mla__free-practice-exam__diagrams__question-diagram-e709bcb736c013f7ed2c0ba9fc62ed2520b562259fdd74d4af3b854381f9978c.svg"
+    },
+    {
+      "path": "/exams/csmls-mla/free-practice-exam/diagrams/question-diagram-ecabf764559dc91dc537eb47dc56b084ada08cee15d548e8f7443731edb7b824.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "bytes": 3108,
+      "sha256": "ecabf764559dc91dc537eb47dc56b084ada08cee15d548e8f7443731edb7b824",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls-mla__free-practice-exam__diagrams__question-diagram-ecabf764559dc91dc537eb47dc56b084ada08cee15d548e8f7443731edb7b824.svg"
+    },
+    {
+      "path": "/exams/csmls-mla/free-practice-exam/diagrams/question-diagram-f15cfdfe075af973a4b7906a6539db7f58c24aceeb8d3b660b0d3e8306f792e0.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "bytes": 2579,
+      "sha256": "f15cfdfe075af973a4b7906a6539db7f58c24aceeb8d3b660b0d3e8306f792e0",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/exams__csmls-mla__free-practice-exam__diagrams__question-diagram-f15cfdfe075af973a4b7906a6539db7f58c24aceeb8d3b660b0d3e8306f792e0.svg"
+    },
+    {
+      "path": "/images/social/site-01ee8cdf32251b31.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "bytes": 104872,
+      "sha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/images__social__site-01ee8cdf32251b31.png"
+    },
+    {
+      "path": "/images/social/csmls-mla-03c3af6f83b149e7.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "bytes": 90344,
+      "sha256": "c62a377e9fdf28e815baf3fc99599d8cf786661ee1718ef7e6cd7024c1f5b93b",
+      "buildMatch": true,
+      "capture": "mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-output-20261217-1340z/release/target-http/images__social__csmls-mla-03c3af6f83b149e7.png"
+    }
+  ]
+}

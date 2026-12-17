@@ -1,0 +1,83 @@
+{
+  "releaseKey": "qbank:scrubs:csmls-mla:release-2026-12-17",
+  "application": "Scrubs",
+  "examId": "csmls-mla",
+  "author": "urn:li:organization:321641",
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "status": "published_verified",
+  "planSha256": "35c500b85339237d2d602c442b072e831a63ee55a3990c080d9005ba5e97ad69",
+  "postSha256": "1ed13aa51771a10519066daf8de5199c63a7f20cc164739e4cf943a1548cb3a5",
+  "imageSha256": "c62a377e9fdf28e815baf3fc99599d8cf786661ee1718ef7e6cd7024c1f5b93b",
+  "apiVersion": "202610",
+  "feedReconciledAtUtc": "2026-12-17T16:19:56.777949+00:00",
+  "sourceVerification": {
+    "status": "PASS",
+    "checkedAtUtc": "2026-12-17T16:19:57.003993+00:00",
+    "pages": {
+      "hub": {
+        "url": "https://pathtoscrubs.com/exams/csmls-mla/",
+        "sha256": "3a31c61ab1f91c943f106b812f80648f87f376a3629e2f6ade520324de2c31aa"
+      },
+      "update": {
+        "url": "https://pathtoscrubs.com/exams/csmls-mla/updates/#release-2026-12-17",
+        "sha256": "ca3ad80edfed1f8807777f267341be5180523ea8ea39c4f83dee733f45e6f596"
+      },
+      "sample": {
+        "url": "https://pathtoscrubs.com/exams/csmls-mla/free-practice-exam/#question-csmls_csmls-mla_t2_s3_lo3_ACT-MCQ-P",
+        "sha256": "b6dca09a4caea5e38551651d5bfc1a9fcf718fccae5cc9aeb2dcf28adb50102e",
+        "sampleIdentity": {
+          "url": "https://pathtoscrubs.com/exams/csmls-mla/free-practice-exam/#question-csmls_csmls-mla_t2_s3_lo3_ACT-MCQ-P",
+          "itemAnchor": "question-csmls_csmls-mla_t2_s3_lo3_ACT-MCQ-P",
+          "sourceId": "csmls_csmls-mla_t2_s3_lo3_ACT-MCQ-P",
+          "sourceHash": "7d5e36b7600589b59bcbea1c68c394f0e3c473aeff0c0e571c3b28e614a6e189",
+          "renderedSha256": "4e17aa587f53bb99aa2dc9cb9cfb429e235c37a296fff9c72696234eb7ec5ef2"
+        }
+      },
+      "app": {
+        "url": "https://pathtoscrubs.com/app/#/topic-selection/csmls-mla",
+        "sha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+        "qualification": "HTTP entry only; route execution requires bound released-browser QA"
+      }
+    },
+    "image": {
+      "url": "https://pathtoscrubs.com/images/social/csmls-mla-03c3af6f83b149e7.png",
+      "sha256": "c62a377e9fdf28e815baf3fc99599d8cf786661ee1718ef7e6cd7024c1f5b93b",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "imageUrn": "urn:li:image:D5610AQFnjKwaMjraMw",
+  "imageInitializedAtUtc": "2026-12-17T16:19:57.228688+00:00",
+  "imageUploadedAtUtc": "2026-12-17T16:19:57.418485+00:00",
+  "requestedAtUtc": "2026-12-17T16:19:58.864522+00:00",
+  "requestSha256": "108f744482eb599e27c4d9336d1ac7ac4caf22988656b10ad9e3284a99a72348",
+  "postUrn": "urn:li:share:7539363777159385088",
+  "createdAtUtc": "2026-12-17T16:19:59.564796+00:00",
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7539363777159385088/",
+  "verifiedAtUtc": "2026-12-17T16:20:00.711295+00:00",
+  "copyVerified": true,
+  "authorVerified": true,
+  "visibilityVerified": true,
+  "articleVerified": true,
+  "imageVerified": true,
+  "postObservation": {
+    "id": "urn:li:share:7539363777159385088",
+    "author": "urn:li:organization:321641",
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "content": {
+      "article": {
+        "description": "Practise with 300 CSMLS MLA questions across all eight 2027 competency categories. Try worked samples, review laboratory decisions and download printable guides.",
+        "thumbnail": "urn:li:image:D5610AQFnjKwaMjraMw",
+        "source": "https://pathtoscrubs.com/app/#/topic-selection/csmls-mla",
+        "title": "CSMLS MLA Exam Preparation"
+      }
+    }
+  },
+  "imageObservation": {
+    "id": "urn:li:image:D5610AQFnjKwaMjraMw",
+    "owner": "urn:li:organization:321641",
+    "status": "AVAILABLE"
+  }
+}
