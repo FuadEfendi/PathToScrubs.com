@@ -1,0 +1,120 @@
+{
+  "verified": true,
+  "checkedAtUtc": "2026-12-17T04:40:43.539491+00:00",
+  "scope": "CSMLS MLA study resources; original question bank remains in preparation",
+  "websiteCommit": "a9e65dcb8ffdd8f5182e3d7b12aa69deb92c9fda",
+  "dbSourceCommit": "937363fcdc6881a8ddfc5351945ddb1caf0986e8",
+  "worker": "pathtoscrubs-com",
+  "versionId": "d7b448a9-e407-431b-ad20-d80bee768bb5",
+  "domain": "https://pathtoscrubs.com",
+  "publicRoutes": [
+    {
+      "path": "/exams/csmls-mla/",
+      "status": 200,
+      "sha256": "63f7bac1aed58f05f20947852e26817c42145c6e7d8afcc1509a811b302b7944",
+      "bytes": 13432,
+      "exactBuildMatch": true
+    },
+    {
+      "path": "/exams/csmls-mla/exam-blueprint/",
+      "status": 200,
+      "sha256": "ea71d3cd7f620e2b0e0f2c5bb3da1e0fbb705e02aab402ff6b134ff384a15338",
+      "bytes": 13428,
+      "exactBuildMatch": true
+    },
+    {
+      "path": "/exams/csmls-mla/study-plan/",
+      "status": 200,
+      "sha256": "980ebf3abd5e64f0205afd0b6e508fc446581addc9e6946e58062f81cbd16f63",
+      "bytes": 13213,
+      "exactBuildMatch": true
+    },
+    {
+      "path": "/exams/csmls-mla/exam-experience/",
+      "status": 200,
+      "sha256": "27831e054a99ca3832d94221bdedf8e2b097b5f4041c54a75fd97e5d74ba82dd",
+      "bytes": 12615,
+      "exactBuildMatch": true
+    },
+    {
+      "path": "/exams/csmls-mla/cheat-sheet/",
+      "status": 200,
+      "sha256": "290576d709e310a28e866699d836ecf4380da43e39ca952510931d1ada04c6cf",
+      "bytes": 120140,
+      "exactBuildMatch": true
+    },
+    {
+      "path": "/exams/csmls-mla/updates/",
+      "status": 200,
+      "sha256": "96715eeb50ba08bf755653181f3f14e1599430e49966cc1bded202ae93f729ab",
+      "bytes": 10575,
+      "exactBuildMatch": true
+    },
+    {
+      "path": "/exams/csmls/",
+      "status": 200,
+      "sha256": "657e89ed919a897b1a88ced802ef5cddb430d2b28d6bc1fbd9fa6801321c9172",
+      "bytes": 11644,
+      "exactBuildMatch": true
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "sha256": "da30e81973710ec1ce9de90d72b5fda4c420d107aefd5d3f2daf2e2162c23120",
+      "bytes": 24008,
+      "exactBuildMatch": true
+    },
+    {
+      "path": "/exams/",
+      "status": 200,
+      "sha256": "01881eec2ae03c81ab33b794e104452f781e37ce27d5b2aa8c7e1c2797212950",
+      "bytes": 19857,
+      "exactBuildMatch": true
+    },
+    {
+      "path": "/exams/clinical-resources/",
+      "status": 200,
+      "sha256": "916a905ed810c3870ed283dbbc76a06e5cc922a7a3aba3daf2d1a49d3aa985e3",
+      "bytes": 13790,
+      "exactBuildMatch": true
+    },
+    {
+      "path": "/exams/csmls-mla/free-practice-exam/",
+      "status": 404,
+      "intentionallyUnpublished": true
+    }
+  ],
+  "standardLiveChecks": "94/94 PASS",
+  "social": "13cards/102pages source/live PASS",
+  "livePdfs": [
+    {
+      "file": "csmls-mla-cheat-sheet.pdf",
+      "sha256": "755890bea13dc26270dd937188df3a481b891283451f8cf5f56f79ef2180d3dc",
+      "bytes": 1219786,
+      "liveBrowserExportExact": true,
+      "temporaryDuplicateRemoved": true
+    },
+    {
+      "file": "csmls-mla-cheat-sheet-full.pdf",
+      "sha256": "c85323a4edf2f0d3873b7c7cab8ab7d13b8597fb79b103fe0e94de6da276197a",
+      "bytes": 893642,
+      "liveBrowserExportExact": true,
+      "temporaryDuplicateRemoved": true
+    }
+  ],
+  "svgSheets": 6,
+  "articleAndSvgProofs": "Exact shared verify-publication receipts in original delivery folders",
+  "appFiles": 96,
+  "allAppFilesMatchPreexistingLiveRelease": true,
+  "newAppPublished": false,
+  "ownerNewerAppFilesPreserved": true,
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  },
+  "questionPublished": 0,
+  "LinkedIn": "No question launch yet; announce actual verified bank release later",
+  "retainedReleaseCheckout": "/Users/fe/.codex/worktrees/scrubs-csmls-resource-20261217/PathToScrubs.com"
+}
