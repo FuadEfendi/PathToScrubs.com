@@ -7,7 +7,7 @@ app_family: "scrubs"
 resource_category: "laboratory-careers"
 exam_id: "csmls-mla"
 date: "2026-12-16"
-draft: true
+draft: false
 weight: 0
 social_subtitle: "Canada · 2027 competency profile"
 ---
@@ -20,15 +20,16 @@ These resources use the **revised 2024 MLA competency profile, v3 November 2024*
 
 Follow a specimen from the request and patient-identification checks through collection, preparation and an accurate handoff. Connect equipment settings, reagent suitability and quality-control evidence with the work being performed. Practise communicating with patients and colleagues, recognizing uncertainty and knowing when a task requires MLT review or other qualified assistance.
 
-The question bank and printable reviews are **in preparation**. No available CSMLS MLA question count or practice-start link is announced here. Knowledge practice supports study; it does not grant exam eligibility, certify practical competence or replace supervised training.
+The study guides, complete review and printable reference sheets are available. The question bank is **in preparation**. No available CSMLS MLA question count or practice-start link is announced here. Knowledge practice supports study; it does not grant exam eligibility, certify practical competence or replace supervised training.
 
 ## Study resources
 
 - [Exam blueprint](exam-blueprint/): connect all eight competency categories with laboratory decisions.
 - [Study plan](study-plan/): turn a collection, calculation or quality error into a useful next exercise.
 - [Exam experience](exam-experience/): understand the official question format and content timing.
-- [Cheat Sheet](cheat-sheet/): the full review and printable reference editions are being prepared.
-- [Sample questions](free-practice-exam/): the original bank-derived sample will follow reviewed question delivery.
+- [Cheat Sheet](cheat-sheet/): read the complete review, download the 32-page full PDF or use six printable reference sheets.
+- The original bank-derived worked sample will follow reviewed question delivery.
+- [Resource updates](updates/): check what is available and what remains in preparation.
 
 ## Official resources {#official-resources}
 

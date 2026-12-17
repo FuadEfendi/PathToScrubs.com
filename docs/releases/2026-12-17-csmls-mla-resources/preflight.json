@@ -1,0 +1,22 @@
+{
+  "scope": "Study resources only, bank and bank-derived sample in preparation",
+  "evidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/csmls/csmls-mla/qa/growth-phase1-delivery-20261217-0422z",
+  "routes": [
+    "/exams/csmls-mla/",
+    "/exams/csmls-mla/exam-blueprint/",
+    "/exams/csmls-mla/study-plan/",
+    "/exams/csmls-mla/exam-experience/",
+    "/exams/csmls-mla/cheat-sheet/",
+    "/exams/csmls-mla/updates/",
+    "/exams/csmls/"
+  ],
+  "tests": "Existing npm suite PASS; private Hugo/social buildPASS; desktop320/390/native200%QA",
+  "app": "96 committedbundlefiles matchlive; preserve4newer workingappfiles and releasefromcleancheckout",
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  },
+  "websiteDeployed": false
+}

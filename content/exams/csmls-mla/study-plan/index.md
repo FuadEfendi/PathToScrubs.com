@@ -7,7 +7,7 @@ app_family: "scrubs"
 resource_category: "laboratory-careers"
 exam_id: "csmls-mla"
 date: "2026-12-16"
-draft: true
+draft: false
 weight: 20
 ---
 
@@ -41,4 +41,4 @@ Review role boundaries alongside technical work. Performing a delegated techniqu
 
 The official examination allows 103 minutes for 115 questions. Use timed study sets to practise reading the relevant evidence and moving on from uncertainty, while keeping time to review. A practice timer or a strong practice score does not reproduce the official exam's form or establish eligibility.
 
-Return to the competency profile after each study cycle. Keep a short record of the actual mistake, the correction you can now explain and the next task that will test it. The original question bank and printable reviews are in preparation; no practice count is promised here.
+Return to the competency profile after each study cycle. Keep a short record of the actual mistake, the correction you can now explain and the next task that will test it. The original question bank is in preparation; no practice count is promised here. The [complete review and printable reference sheets](../cheat-sheet/) are available.

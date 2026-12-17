@@ -7,7 +7,7 @@ app_family: "scrubs"
 resource_category: "laboratory-careers"
 exam_id: "csmls-mla"
 date: "2026-12-16"
-draft: true
+draft: false
 weight: 30
 ---
 
@@ -25,7 +25,7 @@ An image may supply essential spatial or technical evidence. Use orientation, la
 
 Standalone scenarios fit single-answer learning practice without requiring a linked-case product. Any later two-answer exercises in this study offering would be supplementary learning activities, not a claim that CSMLS uses that response format. A timed practice set is not an official exam form or a prediction of a passing result.
 
-The CSMLS MLA question bank, public worked sample and printable reviews are currently in preparation. There is no available bank count announced on this page.
+The CSMLS MLA question bank and public worked sample are currently in preparation. The [complete review and printable reference sheets](../cheat-sheet/) are available. There is no available bank count announced on this page.
 
 ## Confirm your own administrative rules
 

@@ -35,6 +35,10 @@ The [NMC resource directory](/exams/nmc/) covers the [CBT Adult Nursing (RNA) ba
 
 The [NCSBN resource directory](/exams/ncsbn/) leads to [REx-PN study resources for Ontario and British Columbia](/exams/rex-pn/). Review the 2027 client-needs blueprint, clinical decisions, medication calculations and official testing conditions. The [full review and six printable reference sheets](/exams/rex-pn/cheat-sheet/) are available as PDFs and individual SVGs. The original question bank and bank-derived sample are in preparation; no REx-PN question inventory is claimed.
 
+## Canadian laboratory assistant certification
+
+The [CSMLS resource directory](/exams/csmls/) leads to the [national MLA study resources](/exams/csmls-mla/), covering the February 2027 profile. Read the eight-domain blueprint, study method and format guide, or use the [full review and six printable reference sheets](/exams/csmls-mla/cheat-sheet/). The original question bank and bank-derived sample are in preparation. This is distinct from MLPAO MLA/T and MLT/CAMLPR pathways.
+
 ## Looking for an entrance exam?
 
 Use the [entrance exam directory](/exams/) for ATI TEAS 7, HESI A2, NLN NEX and Kaplan KNAT. Your school's admissions requirements determine the exam you need.

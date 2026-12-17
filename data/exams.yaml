@@ -155,3 +155,20 @@
   focus: 300 single-answer questions, 17 original diagrams, a full review article and 41-page PDF, six A4 SVG reference sheets and a six-page compact PDF
   guidance: Follow the Ontario or B.C. regulator's assigned pathway and the test plan applying on your appointment date. The plan changes on January 1, 2027.
   official: https://www.rexpn.com/test-plan.page
+
+- key: csmls_mla
+  title: CSMLS MLA
+  full_name: CSMLS National Medical Laboratory Assistant Certification Examination
+  url: /exams/csmls-mla/
+  category: laboratory-careers
+  resources_available: true
+  provider_url: /exams/csmls/
+  provider_label: CSMLS laboratory assistant resources
+  status: Study resources available
+  practice_available: false
+  short: Connect specimen handling, equipment and quality decisions.
+  description: Review the February 2027 competency profile through Canadian laboratory assistant study guides, worked examples and printable reference sheets. The original question bank is in preparation.
+  subjects: [Safe Work Practices, "Equipment, Instruments, and Reagents", Pre-Analytical Phase, Analytical Phase, Post-Analytical Phase, Quality and Resource Management, Communication and Collaboration, Professional Practice]
+  focus: Full review article, 32-page full PDF, six A4 SVG reference sheets and a six-page reference PDF
+  guidance: Confirm your CSMLS eligibility and appointment instructions; practical competence and delegated duties remain separate.
+  official: https://csmls.org/certification/about-the-certification-exam/competency-profiles/

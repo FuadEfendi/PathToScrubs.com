@@ -31,6 +31,22 @@
       "svgSha256": "1a6d2935dda41ae0fffcd60ef8b4bcceab058fc1840d75c9fb4baf4b5122f211",
       "pngSha256": "7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424"
     },
+    "csmls-mla": {
+      "examId": "csmls-mla",
+      "title": "CSMLS MLA Exam Preparation",
+      "label": "CSMLS MLA",
+      "route": "/exams/csmls-mla/",
+      "source": "content/exams/csmls-mla/_index.md",
+      "subtitle": "Canada · 2027 competency profile",
+      "alt": "CSMLS MLA Exam Preparation preparation with Path to Scrubs",
+      "image": "/images/social/csmls-mla-03c3af6f83b149e7.png",
+      "svg": "/images/social/csmls-mla-03c3af6f83b149e7.svg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/png",
+      "svgSha256": "03c3af6f83b149e7d846cc021aa497cb3aabad2cb9296b638d5ad1bff7a178ae",
+      "pngSha256": "c62a377e9fdf28e815baf3fc99599d8cf786661ee1718ef7e6cd7024c1f5b93b"
+    },
     "hesi-a2": {
       "examId": "hesi-a2",
       "title": "HESI Admission Assessment (A2)",

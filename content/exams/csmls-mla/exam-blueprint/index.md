@@ -7,7 +7,7 @@ app_family: "scrubs"
 resource_category: "laboratory-careers"
 exam_id: "csmls-mla"
 date: "2026-12-16"
-draft: true
+draft: false
 weight: 10
 ---
 
