@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="151" viewBox="0 0 256 151">
+  <title>A balanced rotor pair</title>
+  <desc>Two matching loads marked A sit opposite one another, at equal distances from the centre of a schematic rotor.</desc>
+  <circle cx="81" cy="70" r="54" fill="#E2E8F0" stroke="#181818" stroke-width="1.5"/>
+  <line x1="27" y1="70" x2="135" y2="70" stroke="#181818" stroke-width="1" stroke-dasharray="4 3"/>
+  <circle cx="81" cy="70" r="4" fill="#181818"/>
+  <circle cx="44" cy="70" r="14" fill="#BAE6FD" stroke="#181818" stroke-width="1.5"/>
+  <circle cx="118" cy="70" r="14" fill="#BAE6FD" stroke="#181818" stroke-width="1.5"/>
+  <text x="44" y="75" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#111827">A</text>
+  <text x="118" y="75" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#111827">A</text>
+  <text x="152" y="53" font-family="sans-serif" font-size="13" fill="#111827">Equal mass</text>
+  <text x="152" y="72" font-family="sans-serif" font-size="13" fill="#111827">Same radius</text>
+  <text x="152" y="91" font-family="sans-serif" font-size="13" fill="#111827">Opposite</text>
+  <text x="81" y="143" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">Top view</text>
+</svg>

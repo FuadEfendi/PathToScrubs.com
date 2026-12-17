@@ -1,0 +1,13 @@
+# CSMLS MLA article and full PDF — December 17, 2026 UTC
+
+The selected Cheat Sheet is locally accepted with its existing title, route and December16date. It now includes the complete reviewed article, four original schematic figures,24worked examples in nine expandable notes and a32-pagefull PDF. All six CSMLS pages remain draft:true; no website deployment or public inventory/count change occurred.
+
+The primary agent read all13,268paid draft words and every figure/case, then added profile-supported optical/pH/osmometer/Kohler/sterilization, specimen/DNA-RNA preparation, ESR, ECG/Holter acquisition and delegated culture distinctions. Both official pre-analytical ranges remain qualified; attempt counts stay outside the article. Both failed billing attempts and all paid sources are preserved. The24quiz cases were retained as topic-specific worked examples; the future curated sample still requires accepted published bank records.
+
+All32PDFpages were visually reviewed. A formula collision and two context/explanation page splits were repaired; final changed pages20/24/25/30were inspected, and the remaining28pages are pixel-identical to reviewed pages. Every page has visible©TokenizerInc.and a clickable exact hub URL. The article's download was opened in connected normal Chrome, exported, and matched the PDF byte-for-byte. Native browser printing produces a different48-pageprint layout; expanded and collapsed-note versions are byte-identical after date metadata normalization, and reading state is restored.
+
+Private production and draft Hugo builds pass; normal production omits the selected hub. All96source app files are unchanged. Desktop,320×568and390×844figure/prose checks pass;9notes open on load and respond to mouse and Enter,39KaTeXexpressions have0errors. True native200%zoom gives512CSSpixels in a1024physical viewport with no page-wide overflow;100%zoom and the temporary viewport were restored. The configured site is fixed light; OS-dark retains light paper, so no separate dark-content theme is claimed.
+
+The one owned browser/PDFtab and its temporary group are closed; the user's original active tab was restored. The exact localhost QA server is stopped and its socket closed. No app build/upload, Firebase infrastructure edit or learner session occurred. Full evidence and exact content hashes: ../tokenizer-db/mastery-scrubs/csmls/csmls-mla/qa/growth-article-delivery-20261217-0017z/article-acceptance.json.
+
+Next: generate and locally review SVG sheets/compact PDF from this accepted article under the separate submission stop. Future live section/discovery/count/social and exact Web App checks remain open. Question submission:0phases,0questions,0additions,0replacements.
