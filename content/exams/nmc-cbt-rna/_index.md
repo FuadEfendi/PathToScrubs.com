@@ -2,7 +2,7 @@
 title: NMC CBT Adult Nursing (RNA) Practice
 linkTitle: NMC CBT RNA
 social_subtitle: Numeracy. Nursing judgement.
-description: Prepare for the Nursing and Midwifery Council Test of Competence CBT in Adult Nursing (RNA) with 300 original single-answer questions, worked explanations and ten free samples. Review the two-part blueprint, numeracy method, study plan, full review PDF and six printable reference sheets. Our selected-answer numeracy complements the official typed-response practice.
+description: Prepare for the Nursing and Midwifery Council Test of Competence CBT in Adult Nursing (RNA) with 600 original single-answer questions, worked explanations and ten free samples. Review the two-part blueprint, numeracy method, study plan, full review PDF and six printable reference sheets. Our selected-answer numeracy complements the official typed-response practice.
 layout: single
 exam_id: nmc-cbt-rna
 app_family: scrubs
@@ -13,9 +13,9 @@ draft: false
 
 The **NMC Test of Competence CBT for Adult Nursing (RNA)** assesses knowledge for the Nursing and Midwifery Council's registration and readmission pathways. It concerns registered-nurse practice in the United Kingdom. It is separate from nursing-school entrance exams, nursing-assistant certification and the practical OSCE.
 
-**Practise with 300 original single-answer questions and worked explanations.** [Open RNA topic selection](/app/#/topic-selection/nmc-cbt-rna) or [try ten free sample questions](free-practice-exam/), one from each topic. The bank includes calculations, nursing decisions, tables and original diagrams. Use immediate-feedback practice or timed exam mode for study; these modes do not reproduce the separately assessed official parts.
+**Practise with 600 original single-answer questions and worked explanations.** [Open RNA topic selection](/app/#/topic-selection/nmc-cbt-rna) or [try ten free sample questions](free-practice-exam/), one from each topic. The bank includes calculations, nursing decisions, tables and original diagrams. The new questions ask you to check proposed calculations, assess evidence and verify the next nursing action. Use immediate-feedback practice or timed exam mode for study; these modes do not reproduce the separately assessed official parts.
 
-The [Cheat Sheet](cheat-sheet/) includes the complete review, a **37-page full PDF**, six A4 SVG reference sheets and a **six-page compact PDF**. This is the initial practice phase; further planned depth remains. See [Updates & Feedback](updates/#release-2026-12-15) for the release and reporting guidance.
+The [Cheat Sheet](cheat-sheet/) includes the complete review, a **37-page full PDF**, six A4 SVG reference sheets and a **six-page compact PDF**. The expanded bank includes more practice checking calculations and proposed care plans; further planned depth remains. See [Updates & Feedback](updates/#release-2026-12-18) for the release and reporting guidance.
 
 ## Understand the two parts
 
@@ -32,17 +32,17 @@ Our numeracy practice uses selected answers. That can help you check conversions
 
 | Practice topic | Questions |
 | --- | ---: |
-| Part A: Numeracy | 39 |
-| Being an accountable professional | 45 |
-| Promoting health and preventing ill health | 26 |
-| Assessing needs and planning care | 37 |
-| Providing and evaluating care | 39 |
-| Leading and managing nursing care and working in teams | 26 |
-| Improving safety and quality of care | 26 |
-| Coordinating care | 26 |
-| Annexe A: Communication and relationship management | 18 |
-| Annexe B: Nursing procedures and technical evidence | 18 |
-| **Total** | **300** |
+| Part A: Numeracy | 78 |
+| Being an accountable professional | 90 |
+| Promoting health and preventing ill health | 52 |
+| Assessing needs and planning care | 74 |
+| Providing and evaluating care | 78 |
+| Leading and managing nursing care and working in teams | 52 |
+| Improving safety and quality of care | 52 |
+| Coordinating care | 52 |
+| Annexe A: Communication and relationship management | 36 |
+| Annexe B: Nursing procedures and technical evidence | 36 |
+| **Total** | **600** |
 
 These are our practice counts, separate from the official question counts and weights. Every current item has four options and one correct answer.
 
@@ -63,6 +63,6 @@ Adult Nursing preparation includes professional accountability, health promotion
 - [The Code](https://www.nmc.org.uk/standards/code/): professional standards that inform accountable nursing decisions.
 - [Standards of proficiency for registered nurses](https://www.nmc.org.uk/nurse-proficiencies/): the platforms and skills underpinning the test.
 
-Official information checked **15 December 2026**. The current assessment is still named Test of Competence 2021. An NMC announcement about new OSCE stations in September 2026 does not itself change the CBT blueprint. Path to Scrubs is an independent preparation publisher. Practice does not replace NMC eligibility, registration requirements or demonstration of practical competence.
+Official information checked **17 December 2026**. The current assessment is still named Test of Competence 2021. An NMC announcement about new OSCE stations in September 2026 does not itself change the CBT blueprint. Path to Scrubs is an independent preparation publisher. Practice does not replace NMC eligibility, registration requirements or demonstration of practical competence.
 
 [NMC resource directory](/exams/nmc/) · [Clinical study resources](/exams/clinical-resources/)

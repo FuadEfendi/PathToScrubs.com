@@ -1,0 +1,131 @@
+{
+  "sampleStandard": "2026-11-21",
+  "application": "Scrubs",
+  "examId": "nmc-cbt-rna",
+  "format": "questions",
+  "selectionMode": "refresh",
+  "previousManifest": "docs/public-samples/nmc-cbt-rna-initial-20261216.json",
+  "seed": "scrubs:nmc-cbt-rna:coverage-phase2:2026-12-18",
+  "pagePath": "content/exams/nmc-cbt-rna/free-practice-exam",
+  "sourcePath": "../tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/questions/nmc_nmc-cbt-rna_questions.json",
+  "sourceSha256": "d8f6aab9fcedb63181ef2c8de703a6695e147b478a9cf9f4f54c07ca47daec18",
+  "qaEvidence": [
+    "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-phase1-delivery-20261216/question-acceptance.json",
+    "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/coverage-phase2-delivery-20261217/resume01/question-acceptance.json"
+  ],
+  "acceptanceEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/coverage-phase2-delivery-20261217/resume01/question-acceptance.json",
+  "publicationEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/coverage-phase2-delivery-20261217/resume01/backend-readback/readback-summary.json",
+  "curationEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/coverage-phase2-delivery-20261217/resume01/website-preparation/primary-sample-curation.json",
+  "questions": [
+    {
+      "number": 1,
+      "questionId": "nmc_nmc-cbt-rna_t1_s1_lo2_VERIFY-MCQ-P",
+      "sourceHash": "2ce0aa91d7fd958a9650b92f04887e7bb4ea79a4292fddc018cb8a3acf7cf4fa",
+      "topicId": "t1",
+      "sectionId": "s1",
+      "styleId": "VERIFY-MCQ-P",
+      "topicLabel": "Part A: Numeracy",
+      "interaction": "single-select",
+      "reason": "Verify measuringdevice,graduationinterval and oralroute together instead of accepting a proposed0.45mLmeasurement."
+    },
+    {
+      "number": 2,
+      "questionId": "nmc_nmc-cbt-rna_t2_s2_lo7_JUDGE-MCQ-P",
+      "sourceHash": "6760f4410f72599b6385c5ebbf9b75002522e2df3010f679275e984a2bc959ab",
+      "topicId": "t2",
+      "sectionId": "s2",
+      "styleId": "JUDGE-MCQ-P",
+      "topicLabel": "Being an accountable professional",
+      "interaction": "single-select",
+      "reason": "Apply the supplied Wales adult-at-risk reporting threshold within its named jurisdiction."
+    },
+    {
+      "number": 3,
+      "questionId": "nmc_nmc-cbt-rna_t3_s3_lo3_JUDGE-MCQ-P",
+      "sourceHash": "0d6b5147511f661f3fa7580247caff63c71ae2352be3c1e1f1e880320bf7bf4f",
+      "topicId": "t3",
+      "sectionId": "s3",
+      "styleId": "JUDGE-MCQ-P",
+      "topicLabel": "Promoting health and preventing ill health",
+      "interaction": "single-select",
+      "reason": "Calculate the false-negative proportion using affected people as the correct denominator."
+    },
+    {
+      "number": 4,
+      "questionId": "nmc_nmc-cbt-rna_t4_s4_lo2_JUDGE-MCQ-P",
+      "sourceHash": "7cea4c75006678e2ca143b5a6c4d705cfd74cca863025702250e25621157307d",
+      "topicId": "t4",
+      "sectionId": "s4",
+      "styleId": "JUDGE-MCQ-P",
+      "topicLabel": "Assessing needs and planning care",
+      "interaction": "single-select",
+      "reason": "Recognise rising respiratory rate and oxygen support despite a similar oxygen saturation."
+    },
+    {
+      "number": 5,
+      "questionId": "nmc_nmc-cbt-rna_t5_s1_lo7_JUDGE-MCQ-P",
+      "sourceHash": "18f47533dfa5827206b98bebc69f2e57b8213efc09509a1eab62cc40b78ae404",
+      "topicId": "t5",
+      "sectionId": "s1",
+      "styleId": "JUDGE-MCQ-P",
+      "topicLabel": "Providing and evaluating care",
+      "interaction": "single-select",
+      "reason": "Connect suspected sepsis, lactate and hypoperfusion with urgent treatment and a monitored prescribed fluid bolus."
+    },
+    {
+      "number": 6,
+      "questionId": "nmc_nmc-cbt-rna_t6_s5_lo3_JUDGE-MCQ-P",
+      "sourceHash": "45c32400e17db1b6d076cb31b2407c4f7c85267f869b47bb003435dbebe7fadf",
+      "topicId": "t6",
+      "sectionId": "s5",
+      "styleId": "JUDGE-MCQ-P",
+      "topicLabel": "Leading and managing nursing care and working in teams",
+      "interaction": "single-select",
+      "reason": "Coordinate uninterrupted mealtime supervision and a two-person repositioning task without a care gap."
+    },
+    {
+      "number": 7,
+      "questionId": "nmc_nmc-cbt-rna_t7_s4_lo4_VERIFY-MCQ-P",
+      "sourceHash": "c8f93569867e5feac48318123bfd963a893baec378082c8bb09df3743a03eb92",
+      "topicId": "t7",
+      "sectionId": "s4",
+      "styleId": "VERIFY-MCQ-P",
+      "topicLabel": "Improving safety and quality of care",
+      "interaction": "single-select",
+      "reason": "Evaluate runchart shift using median ties and distinguish improvement evidence from causal attribution."
+    },
+    {
+      "number": 8,
+      "questionId": "nmc_nmc-cbt-rna_t8_s4_lo1_JUDGE-MCQ-P",
+      "sourceHash": "8820549436e9eceb65449d401700e26ff2821259771da4ccc255e6dd1b6cb44c",
+      "topicId": "t8",
+      "sectionId": "s4",
+      "styleId": "JUDGE-MCQ-P",
+      "topicLabel": "Coordinating care",
+      "interaction": "single-select",
+      "reason": "Use the supplied England CHC Fast Track criteria without imposing a Checklist or fixed life expectancy."
+    },
+    {
+      "number": 9,
+      "questionId": "nmc_nmc-cbt-rna_t9_s1_lo4_JUDGE-MCQ-P",
+      "sourceHash": "ae52ca89438ec8a166677a8622ae937e594d5e4ba6ff8567ca895a9c64844b57",
+      "topicId": "t9",
+      "sectionId": "s1",
+      "styleId": "JUDGE-MCQ-P",
+      "topicLabel": "Annexe A: Communication and relationship management",
+      "interaction": "single-select",
+      "reason": "Support eye-gaze AAC with one volume question at a time and adequate response time."
+    },
+    {
+      "number": 10,
+      "questionId": "nmc_nmc-cbt-rna_t10_s2_lo3_JUDGE-MCQ-P",
+      "sourceHash": "f8fc1e3644f8702d91fa7ee279ddc910928f8c92f8e1b9cff56dd0ab012b36f9",
+      "topicId": "t10",
+      "sectionId": "s2",
+      "styleId": "JUDGE-MCQ-P",
+      "topicLabel": "Annexe B: Nursing procedures and technical evidence",
+      "interaction": "single-select",
+      "reason": "Trace actual key-part contamination and replace the contaminated syringe while preserving untouched access."
+    }
+  ]
+}

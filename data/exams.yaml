@@ -130,12 +130,12 @@
   resources_available: true
   provider_url: /exams/nmc/
   provider_label: NMC registration resources
-  status: 300 questions available
+  status: 600 questions available
   practice_available: true
   short: Connect numeracy with accountable adult nursing decisions.
-  description: Prepare for the NMC Adult Nursing CBT with 300 original single-answer questions, worked explanations and ten free samples. Selected-answer numeracy complements the official typed-response practice.
+  description: Prepare for the NMC Adult Nursing CBT with 600 original single-answer questions, worked explanations and ten free samples. Selected-answer numeracy complements the official typed-response practice.
   subjects: [Numeracy, Professional Accountability, Health Promotion, Assessment, Care, Leadership, Safety, Coordination, Communication, Procedures]
-  focus: 300 single-answer practice questions, a full review article, a 37-page full PDF, six A4 SVG reference sheets and a six-page compact PDF
+  focus: 600 single-answer practice questions, a full review article, a 37-page full PDF, six A4 SVG reference sheets and a six-page compact PDF
   guidance: Confirm your NMC registration pathway and official appointment instructions. Numeracy and clinical parts are assessed separately; practical OSCE assessment remains separate.
   official: https://www.nmc.org.uk/registration/joining-the-register/toc/toc-nursing-and-midwifery/cbt/
 

@@ -9,7 +9,9 @@ date: 2026-12-15
 draft: false
 ---
 
-Start with the [official RNA practice materials](https://www.pearsonvue.com/us/en/nmc/practicetests.html) and the [two-part blueprint](../exam-blueprint/). Keep a separate record for numeracy and clinical practice because the official parts are assessed separately. Use the [300-question RNA bank](/app/#/topic-selection/nmc-cbt-rna) for selected-answer calculations and nursing decisions, or start with the [ten free samples](../free-practice-exam/). Review feedback during practice, then use timed exam mode to rehearse working under a clock. Keep official typed numeracy and separately assessed parts as distinct checkpoints.
+Start with the [official RNA practice materials](https://www.pearsonvue.com/us/en/nmc/practicetests.html) and the [two-part blueprint](../exam-blueprint/). Keep a separate record for numeracy and clinical practice because the official parts are assessed separately. Use the [600-question RNA bank](/app/#/topic-selection/nmc-cbt-rna) for selected-answer calculations and nursing decisions, or start with the [ten free samples](../free-practice-exam/). Review feedback during practice, then use timed exam mode to rehearse working under a clock. Keep official typed numeracy and separately assessed parts as distinct checkpoints.
+
+When checking a proposed calculation, mark the first line that changes the prescribed dose, units, time basis or label strength. Recalculate from the original prescription and compare your result with the supplied working. For a clinical proposal, identify the patient evidence or legal authority that supports the next action.
 
 ## Establish a useful starting point
 

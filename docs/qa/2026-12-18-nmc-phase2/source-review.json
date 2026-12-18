@@ -1,0 +1,154 @@
+{
+  "status": "LOCAL_SOURCE_AND_PRESENTATION_QA_PASS",
+  "checkedAtUtc": "2026-12-18T05:43:27.587141+00:00",
+  "resourceReview": {
+    "examId": "nmc-cbt-rna",
+    "workflow": "Coverage",
+    "visit": "96bb4ec6-61f9-4549-a1fd-bbdca39205b8",
+    "phase": 2,
+    "route": "/exams/nmc-cbt-rna/",
+    "stage": "release",
+    "roles": {
+      "hub": {
+        "disposition": "updated",
+        "source": "content/exams/nmc-cbt-rna/_index.md",
+        "sha256": "f7acbd72ca896164ec457b05fec7161ee7641cfd9eaff91f863a6695f9821748",
+        "finding": "Description reviewed first; exact600 count and all10topic counts; originaltitle preserved. New checking-proposals teaching, currentofficial17December sourcecheck, separatetypedPartA/selectedpractice and separatelyassessed officialparts retained.",
+        "draft": false,
+        "unchangedFromVisitBase": false
+      },
+      "exam-blueprint": {
+        "disposition": "reviewed_unchanged",
+        "source": "content/exams/nmc-cbt-rna/exam-blueprint/index.md",
+        "sha256": "cf7387bd864d4a575e4bb020fbe897224f6ccf173f8a5186074775befd0f56c9",
+        "finding": "Current six numeracy categories,7platforms/2annexes and official15PartA/100PartB counts,38/32/30 cognitive mix remain accurate. Practice count/weight adaptation distinguished on hub.",
+        "draft": false,
+        "unchangedFromVisitBase": true
+      },
+      "study-plan": {
+        "disposition": "updated",
+        "source": "content/exams/nmc-cbt-rna/study-plan/index.md",
+        "sha256": "95152648666b724ecfcdea84e236876da098aed8a35c499e87e8437ac4672b32",
+        "finding": "Updated600bank link and specific first-wrong-line/unit/time/prescription method; clinical proposal must match evidence and authority. Existingerror-to-exercise plan retained.",
+        "draft": false,
+        "unchangedFromVisitBase": false
+      },
+      "exam-experience": {
+        "disposition": "reviewed_unchanged",
+        "source": "content/exams/nmc-cbt-rna/exam-experience/index.md",
+        "sha256": "9c741634b91466bf4c60ab4afea0044b889263e42d9127f142d129aa91776582",
+        "finding": "Current official appointment/ID/rest/interface conditions retained; no unsupported typed-entry or full-mock claim for our app. Current officialformat sources remain applicable.",
+        "draft": false,
+        "unchangedFromVisitBase": true
+      },
+      "scenario-guide": {
+        "disposition": "reviewed_unchanged",
+        "source": "content/exams/nmc-cbt-rna/numeracy-guide/index.md",
+        "sha256": "6f424136289a27b86b38843a0e6bab40533d3e23ea9544e1cdd66a3349181384",
+        "finding": "Allfourworkedexamples retain correctunits,weight,time,concentration and reverse-check methods; arithmetic doesnotgrantclinicalauthority. No source change needed.",
+        "draft": false,
+        "unchangedFromVisitBase": true
+      },
+      "free-practice-exam": {
+        "disposition": "updated",
+        "source": "content/exams/nmc-cbt-rna/free-practice-exam/index.md",
+        "sha256": "0302644790b4dd9d8e5fdb4259655c521899da2ef80a6fe36507658fe16fb469",
+        "finding": "Refresh2of10within cap: oral0.45mLdevice/scale and QI median-tie run chart; retain8exactIDs, onepertopic,4SVGs. All10answer controls opened; actualrendered keysCBC DADBAAD bound to complete-choice source mapping. Both new diagrams read390px and text/context320px; full sourceQA reused for unchangeditems. Incoming earlierlaunchQuestion4 preserved.",
+        "draft": false,
+        "unchangedFromVisitBase": false
+      },
+      "cheat-sheet": {
+        "disposition": "reviewed_unchanged",
+        "source": "content/exams/nmc-cbt-rna/cheat-sheet/index.md",
+        "sha256": "b1e944aafe8b4b44c1d9234904759c57404ba6119bc6f1edea7213155093c400",
+        "finding": "Useful acceptedarticle,35originalexercises,4teachingfigures,sixA4SVGs and full37page/compact6page PDFs unchangedbyte-for-byte. Actualbothbuiltpage PDF links opened and exported; downloadedhashes match acceptedfiles. Full priorprint/contentQA reused; maternityNEWS2/sepsis boundary remains explicit.",
+        "draft": false,
+        "fullPdf": {
+          "file": "nmc-cbt-rna-cheat-sheet-full.pdf",
+          "sha256": "69e11bb331d74b24945a3ea8431d685402628fd4e51c5ebf628e81b5bf6a8012",
+          "pages": 37
+        },
+        "compactPdf": "nmc-cbt-rna-cheat-sheet.pdf",
+        "sheetExport": "mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-svg-delivery-20261216-0019z/compact-export-final.json",
+        "sheetReview": "mastery-scrubs/nmc/nmc-cbt-rna/qa/growth-phase1-delivery-20261216/website-preparation/sheet-acceptance-release.json",
+        "unchangedFromVisitBase": true,
+        "downloadReadback": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/coverage-phase2-delivery-20261217/resume01/website-preparation/pdf-download-readback.json"
+      },
+      "official-resources": {
+        "disposition": "included",
+        "inRole": "hub",
+        "anchor": "official-resources",
+        "finding": "Current source list remains embedded in hub; NMC currentavailability/successor check reused from fresh exactHTMLrecheck. No separate duplicate sourcepage."
+      },
+      "updates": {
+        "disposition": "updated",
+        "source": "content/exams/nmc-cbt-rna/updates/index.md",
+        "sha256": "bd6a388558bc7e7e8bd734e728dc45682e56be4d87a22563b75d91b7feaab1ca",
+        "finding": "New actualDecember18release anchor records300additions/0replacements,total600,39numeracy/261clinical-professional. Twochangedexamples and unchangedPDFs disclosed. December15entry preserved.",
+        "draft": false,
+        "unchangedFromVisitBase": false
+      }
+    },
+    "publishedQuestions": 600
+  },
+  "existingTitlesPreserved": true,
+  "officialRecheck": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/coverage-phase2-delivery-20261217/resume01/official-recheck.json",
+    "sha256": "cdab288fb3cbbdc9f879635641f4af81518faab5477fcbc03f7a0c8c5c85a195"
+  },
+  "discoveryReview": {
+    "provider": "NMCprovider600update",
+    "directory": "Existingdynamicdirectory andclinicaldirectory/home/footer usecurrentNMCdata and destinations; localbuiltlink/fragment checks pass. Productionverification follows.",
+    "practiceDirectory": "Inapplicable: nineMasterydirectoriesexcludeScrubs. Ownpairedsite directory/provider/home/sitemap followthrough required and prepared."
+  },
+  "publicSample": {
+    "selected": 10,
+    "retained": 8,
+    "replaced": 2,
+    "figures": 4,
+    "manifest": "docs/public-samples/nmc-cbt-rna-coverage-phase2-20261218.json",
+    "renderedKeySequence": [
+      "C",
+      "B",
+      "C",
+      "D",
+      "A",
+      "D",
+      "B",
+      "A",
+      "A",
+      "D"
+    ]
+  },
+  "localQa": {
+    "npmTests": {
+      "passed": 19,
+      "failed": 0,
+      "command": "npm test",
+      "exitCode": 0
+    },
+    "normalStaticBuild": {
+      "command": "npm run build -- --require-app",
+      "exitCode": 0,
+      "newAppBuild": false,
+      "trackedBundle": "2.7.10+73 matches existingreleasedclient"
+    },
+    "browser": "/Users/fe/.codex/worktrees/scrubs-coverage-release/PathToScrubs.com/.local-qa/tasks/coverage/nmc-phase2-release-20261217/scrubs-coverage-3f3aa4e2-ed08-4f5a-a4de-e51f3d8aa617/local-browser/browser-review.json",
+    "social": "/Users/fe/.codex/worktrees/scrubs-coverage-release/PathToScrubs.com/.local-qa/tasks/coverage/nmc-phase2-release-20261217/scrubs-coverage-3f3aa4e2-ed08-4f5a-a4de-e51f3d8aa617/social-local.json",
+    "targetedChrome": "All10answers expanded,4figuresemantics,2newmobilefigures andtwoexactPDFdownloads; evidence in website-preparation and release."
+  },
+  "appInfrastructure": "Noappbuild,bundlecopy,framework/main.dart,Firebasefunctions/rules/IAMorAppCheckchange. Ownerdirtybundle76preserved; cleantracked73used.",
+  "questionSubmissionThisVisit": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  },
+  "deliveredQuestionPhase": {
+    "phase": 2,
+    "questions": 300,
+    "additions": 300,
+    "replacements": 0
+  },
+  "publication": "Staticwebsite deployment still pending; actualproductionapp600smoke alreadyPASS under unchangedbundle73."
+}
