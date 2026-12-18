@@ -1,0 +1,66 @@
+{
+  "checkedAtUtc": "2026-12-18T06:07:17.482540+00:00",
+  "status": "QUESTION_WEBSITE_AND_SOCIAL_RELEASE_COMPLETE",
+  "application": "Scrubs",
+  "examId": "nmc-cbt-rna",
+  "phase": 2,
+  "styleId": "VERIFY-MCQ-P",
+  "questions": {
+    "previous": 300,
+    "acceptedAdditions": 300,
+    "publishedAdditions": 300,
+    "replacements": 0,
+    "total": 600
+  },
+  "website": {
+    "sourceCommit": "148fabdd826748f773cd9af3e439e41aafd2c5ee",
+    "cloudflareVersion": "638305db-bced-4fff-8b4c-7f193673fb44",
+    "liveGate": {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/coverage-phase2-delivery-20261217/resume01/release/live-release-verified.json",
+      "sha256": "d0b90ba6843eba989e35be5a3425dad920f3febbfb50090492361313ba055592"
+    },
+    "appBundle": "2.7.10 (73)",
+    "ownerStagedApp76Preserved": true
+  },
+  "companyPost": {
+    "url": "https://www.linkedin.com/feed/update/urn:li:share:7539569719276752896/",
+    "receipt": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/56955b60ac82520f609e8916a73fc77ef31bfc7e3ebb306e5b814a36afc29298/publication.json",
+      "sha256": "c17ba339eca4068c3535662561e40a5da6c3f9bbe93846822c1355134c3e2a93"
+    }
+  },
+  "personalShare": {
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7539571211815501824/",
+    "receipt": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/56955b60ac82520f609e8916a73fc77ef31bfc7e3ebb306e5b814a36afc29298/personal-publication.json",
+      "sha256": "d81c4b6cb141a61f0b2a4b1a1263b43f326bd192c9f0c096d94fad018d7e70f7"
+    }
+  },
+  "remainingDelivery": {
+    "kind": "glossary",
+    "missingCards": 372,
+    "providerRequestsPrepared": 19,
+    "submitted": 0,
+    "accepted": 0,
+    "published": 0
+  },
+  "newsletterAndPracticeDirectoryScope": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/coverage-phase2-delivery-20261217/resume01/announcement-scope-reconciliation.json",
+    "sha256": "d20333a30c7c4aa8ac72fad1aec7b9d36ffad753fab34fb8040f75eae40da03c"
+  },
+  "visualNoteErratum": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/coverage-phase2-delivery-20261217/resume01/rendering/visual-review-erratum.json",
+    "sha256": "dadff6540521eb6b97ca7ccbcae8e53ddb20c543a91a5f49ea921c767a96dcd3"
+  },
+  "cleanup": {
+    "ownedBrowserTabsClosed": true,
+    "ownedServersStopped": true,
+    "noUserResourcesClosed": true
+  },
+  "newQuestionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  }
+}

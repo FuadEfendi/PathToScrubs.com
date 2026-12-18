@@ -1,0 +1,32 @@
+{
+  "owner": "scrubs-coverage-3f3aa4e2-ed08-4f5a-a4de-e51f3d8aa617",
+  "reviewedAtUtc": "2026-12-18T05:58:15.659100+00:00",
+  "planSha256": "a39bf2a3fa49fb29af28e79e9d691f21689816ad7e3d4d2d5fedc7faa9ee5cea",
+  "evidencePath": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/56955b60ac82520f609e8916a73fc77ef31bfc7e3ebb306e5b814a36afc29298/editorial.json",
+  "evidenceSha256": "9fd60ef6179dddc6c420f37142d46d52d07a7576cae4b9c0bc191a8374f20710",
+  "announcementChecks": {
+    "kind": "expansion",
+    "counts": {
+      "corrections": 0,
+      "removals": 0,
+      "restorations": 0,
+      "previous": 300,
+      "additions": 300,
+      "replacements": 0
+    },
+    "receiptCountsChecked": [
+      "additions",
+      "replacements",
+      "total"
+    ],
+    "total": 600,
+    "unit": "questions",
+    "sampleIdentity": {
+      "url": "https://pathtoscrubs.com/exams/nmc-cbt-rna/free-practice-exam/#question-nmc_nmc-cbt-rna_t1_s1_lo2_VERIFY-MCQ-P",
+      "itemAnchor": "question-nmc_nmc-cbt-rna_t1_s1_lo2_VERIFY-MCQ-P",
+      "sourceId": "nmc_nmc-cbt-rna_t1_s1_lo2_VERIFY-MCQ-P",
+      "sourceHash": "2ce0aa91d7fd958a9650b92f04887e7bb4ea79a4292fddc018cb8a3acf7cf4fa",
+      "renderedSha256": "9ade9c013b332dccc8aeb81903938cfb77585e2150e86f5b078f6245c549321a"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "status": "published_verified",
+  "verifiedAt": "2026-12-18T06:05:02.913Z",
+  "resharedCompanyPost": "urn:li:share:7539569719276752896",
+  "companyActivityPermalink": "https://www.linkedin.com/feed/update/urn:li:activity:7539569720266579970/",
+  "postUrn": "urn:li:activity:7539571211815501824",
+  "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7539571211815501824/",
+  "authorProfile": "https://www.linkedin.com/in/fuadefendi/",
+  "authorName": "Fuad Efendi",
+  "audience": "PUBLIC",
+  "message": "These new RNA questions give you practice checking the reasoning behind a calculation or care plan. Try the syringe-scale example, then choose the topics you want to work on.\n",
+  "checks": {
+    "authorAndPublicAudience": true,
+    "reviewedPersonalNote": true,
+    "embeddedTokenizerCompanyPost": true
+  },
+  "evidence": [
+    "personal-composer.json",
+    "personal-created.json",
+    "personal-live-dom.json"
+  ],
+  "parentIdentityEvidence": "Repost with thoughts was opened on the verified exact company share permalink; published readback contains Tokenizer Inc., matching release caption and its activity permalink."
+}

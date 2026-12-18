@@ -1,0 +1,83 @@
+{
+  "releaseKey": "qbank:scrubs:nmc-cbt-rna:release-2026-12-18",
+  "application": "Scrubs",
+  "examId": "nmc-cbt-rna",
+  "author": "urn:li:organization:321641",
+  "owner": "scrubs-coverage-3f3aa4e2-ed08-4f5a-a4de-e51f3d8aa617",
+  "status": "published_verified",
+  "planSha256": "a39bf2a3fa49fb29af28e79e9d691f21689816ad7e3d4d2d5fedc7faa9ee5cea",
+  "postSha256": "4110535e600bb3159824ca837ac767ef52e67723f8913d69f9c3d66d22f779dc",
+  "imageSha256": "ccb1533680a8b7ec69bed42c014361a6ca6a63cb8237d6f7951fd37172b99d30",
+  "apiVersion": "202610",
+  "feedReconciledAtUtc": "2026-12-18T05:58:17.314735+00:00",
+  "sourceVerification": {
+    "status": "PASS",
+    "checkedAtUtc": "2026-12-18T05:58:17.607529+00:00",
+    "pages": {
+      "hub": {
+        "url": "https://pathtoscrubs.com/exams/nmc-cbt-rna/",
+        "sha256": "7327e60973ec27322464644e1d2dc609ceda2bb953447cd1e4136513428b645b"
+      },
+      "update": {
+        "url": "https://pathtoscrubs.com/exams/nmc-cbt-rna/updates/#release-2026-12-18",
+        "sha256": "4c724bfc3ec83c9cb67461d1c87db1a37cdb0a682fb8cf4d276a16df611bfb66"
+      },
+      "sample": {
+        "url": "https://pathtoscrubs.com/exams/nmc-cbt-rna/free-practice-exam/#question-nmc_nmc-cbt-rna_t1_s1_lo2_VERIFY-MCQ-P",
+        "sha256": "1584697fcd0d4e57d89505be6b29e82951af8719e039c6859a3ec1c21ecddaed",
+        "sampleIdentity": {
+          "url": "https://pathtoscrubs.com/exams/nmc-cbt-rna/free-practice-exam/#question-nmc_nmc-cbt-rna_t1_s1_lo2_VERIFY-MCQ-P",
+          "itemAnchor": "question-nmc_nmc-cbt-rna_t1_s1_lo2_VERIFY-MCQ-P",
+          "sourceId": "nmc_nmc-cbt-rna_t1_s1_lo2_VERIFY-MCQ-P",
+          "sourceHash": "2ce0aa91d7fd958a9650b92f04887e7bb4ea79a4292fddc018cb8a3acf7cf4fa",
+          "renderedSha256": "9ade9c013b332dccc8aeb81903938cfb77585e2150e86f5b078f6245c549321a"
+        }
+      },
+      "app": {
+        "url": "https://pathtoscrubs.com/app/#/topic-selection/nmc-cbt-rna",
+        "sha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+        "qualification": "HTTP entry only; route execution requires bound released-browser QA"
+      }
+    },
+    "image": {
+      "url": "https://pathtoscrubs.com/images/social/nmc-cbt-rna-7b5796d331c3f8b6.png",
+      "sha256": "ccb1533680a8b7ec69bed42c014361a6ca6a63cb8237d6f7951fd37172b99d30",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "imageUrn": "urn:li:image:D4D10AQE0sD6pn5ySDw",
+  "imageInitializedAtUtc": "2026-12-18T05:58:17.808199+00:00",
+  "imageUploadedAtUtc": "2026-12-18T05:58:18.030596+00:00",
+  "requestedAtUtc": "2026-12-18T05:58:19.381857+00:00",
+  "requestSha256": "e6f4468bf89e9da58fdf64446cbf71fd5d40e36c3b94dee97ec770accd0c1e68",
+  "postUrn": "urn:li:share:7539569719276752896",
+  "createdAtUtc": "2026-12-18T05:58:19.885647+00:00",
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7539569719276752896/",
+  "verifiedAtUtc": "2026-12-18T05:58:21.046808+00:00",
+  "copyVerified": true,
+  "authorVerified": true,
+  "visibilityVerified": true,
+  "articleVerified": true,
+  "imageVerified": true,
+  "postObservation": {
+    "id": "urn:li:share:7539569719276752896",
+    "author": "urn:li:organization:321641",
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "content": {
+      "article": {
+        "description": "Prepare for the Nursing and Midwifery Council Test of Competence CBT in Adult Nursing (RNA) with 600 original single-answer questions, worked explanations and ten free samples. Review the two-part blueprint, numeracy method, study plan, full review PDF and six printable reference sheets. Our selected-answer numeracy complements the official typed-response practice.",
+        "thumbnail": "urn:li:image:D4D10AQE0sD6pn5ySDw",
+        "source": "https://pathtoscrubs.com/app/#/topic-selection/nmc-cbt-rna",
+        "title": "NMC CBT Adult Nursing (RNA) Practice"
+      }
+    }
+  },
+  "imageObservation": {
+    "id": "urn:li:image:D4D10AQE0sD6pn5ySDw",
+    "owner": "urn:li:organization:321641",
+    "status": "AVAILABLE"
+  }
+}

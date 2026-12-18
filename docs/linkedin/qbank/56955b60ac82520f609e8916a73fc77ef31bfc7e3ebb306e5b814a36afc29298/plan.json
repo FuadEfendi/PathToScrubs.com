@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 2,
+  "application": "Scrubs",
+  "examId": "nmc-cbt-rna",
+  "author": "urn:li:organization:321641",
+  "owner": "scrubs-coverage-3f3aa4e2-ed08-4f5a-a4de-e51f3d8aa617",
+  "releaseKey": "qbank:scrubs:nmc-cbt-rna:release-2026-12-18",
+  "releaseDate": "2026-12-18",
+  "releaseKind": "substantive_update",
+  "hubUrl": "https://pathtoscrubs.com/exams/nmc-cbt-rna/",
+  "updateUrl": "https://pathtoscrubs.com/exams/nmc-cbt-rna/updates/#release-2026-12-18",
+  "sampleUrl": "https://pathtoscrubs.com/exams/nmc-cbt-rna/free-practice-exam/#question-nmc_nmc-cbt-rna_t1_s1_lo2_VERIFY-MCQ-P",
+  "announcement": {
+    "subject": "NMC CBT Adult Nursing (RNA)",
+    "benefit": "Practise checking proposed calculations and nursing actions against the evidence",
+    "counts": {
+      "previous": 300,
+      "additions": 300,
+      "replacements": 0
+    }
+  },
+  "appUrl": "https://pathtoscrubs.com/app/#/topic-selection/nmc-cbt-rna",
+  "appEntryVerification": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/coverage-phase2-delivery-20261217/resume01/release/app-entry-verification.json",
+    "sha256": "55b35f81ff2095623ddf31f6eac0986d08688980bef5455c3fd122a1bb5b2e00"
+  },
+  "publishedItemCount": 600,
+  "itemUnit": "questions",
+  "postPath": "docs/linkedin/qbank/56955b60ac82520f609e8916a73fc77ef31bfc7e3ebb306e5b814a36afc29298/post.txt",
+  "postSha256": "4110535e600bb3159824ca837ac767ef52e67723f8913d69f9c3d66d22f779dc",
+  "hashtags": [
+    "NMC",
+    "RNA",
+    "Nursing"
+  ],
+  "card": {
+    "title": "NMC CBT Adult Nursing (RNA) Practice",
+    "description": "Prepare for the Nursing and Midwifery Council Test of Competence CBT in Adult Nursing (RNA) with 600 original single-answer questions, worked explanations and ten free samples. Review the two-part blueprint, numeracy method, study plan, full review PDF and six printable reference sheets. Our selected-answer numeracy complements the official typed-response practice.",
+    "imageUrl": "https://pathtoscrubs.com/images/social/nmc-cbt-rna-7b5796d331c3f8b6.png",
+    "imagePath": "static/images/social/nmc-cbt-rna-7b5796d331c3f8b6.png",
+    "imageSha256": "ccb1533680a8b7ec69bed42c014361a6ca6a63cb8237d6f7951fd37172b99d30"
+  },
+  "releaseEvidence": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/coverage-phase2-delivery-20261217/resume01/release/delivery-acceptance.json",
+    "sha256": "40e86a1ba298e7eb5295295c78f0140ec16690d67e4b5b6373a2da9a5643452c"
+  },
+  "releaseVerification": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/coverage-phase2-delivery-20261217/resume01/release/live-release-verified.json",
+    "sha256": "d0b90ba6843eba989e35be5a3425dad920f3febbfb50090492361313ba055592"
+  },
+  "sampleIdentity": {
+    "url": "https://pathtoscrubs.com/exams/nmc-cbt-rna/free-practice-exam/#question-nmc_nmc-cbt-rna_t1_s1_lo2_VERIFY-MCQ-P",
+    "itemAnchor": "question-nmc_nmc-cbt-rna_t1_s1_lo2_VERIFY-MCQ-P",
+    "sourceId": "nmc_nmc-cbt-rna_t1_s1_lo2_VERIFY-MCQ-P",
+    "sourceHash": "2ce0aa91d7fd958a9650b92f04887e7bb4ea79a4292fddc018cb8a3acf7cf4fa",
+    "renderedSha256": "9ade9c013b332dccc8aeb81903938cfb77585e2150e86f5b078f6245c549321a"
+  }
+}

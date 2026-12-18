@@ -1,0 +1,40 @@
+{
+  "status": "PASS",
+  "reviewedAtUtc": "2026-12-18T05:57:56.684759+00:00",
+  "postSha256": "4110535e600bb3159824ca837ac767ef52e67723f8913d69f9c3d66d22f779dc",
+  "imageSha256": "ccb1533680a8b7ec69bed42c014361a6ca6a63cb8237d6f7951fd37172b99d30",
+  "captionReviewed": true,
+  "imageReviewed": true,
+  "sourceLinksReviewed": true,
+  "classification": "Substantive expansion: previous300 +300additions =600;0replacements,corrections,removals orrestorations. Pre-acceptance repairs to newquestions are not existing-item revisions.",
+  "opening": "Leads with300newquestions,total600 and checking calculations/actions against evidence; primary URL is the verifieddirect app topicdestination.",
+  "example": {
+    "identity": {
+      "url": "https://pathtoscrubs.com/exams/nmc-cbt-rna/free-practice-exam/#question-nmc_nmc-cbt-rna_t1_s1_lo2_VERIFY-MCQ-P",
+      "itemAnchor": "question-nmc_nmc-cbt-rna_t1_s1_lo2_VERIFY-MCQ-P",
+      "sourceId": "nmc_nmc-cbt-rna_t1_s1_lo2_VERIFY-MCQ-P",
+      "sourceHash": "2ce0aa91d7fd958a9650b92f04887e7bb4ea79a4292fddc018cb8a3acf7cf4fa",
+      "renderedSha256": "9ade9c013b332dccc8aeb81903938cfb77585e2150e86f5b078f6245c549321a"
+    },
+    "actualBrowser": {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/coverage-phase2-delivery-20261217/resume01/release/sample-live-expanded.json",
+      "sha256": "abc3dd7f9588349fa19a780534ffe28752cf7b3e7d0dbf28f1696fafa4862423"
+    },
+    "finding": "Matched live0.45mLoral device,3mLvs1mL scale intervals, oral versus injection route and allfouranswer meanings/rationales. Example belongs to newVERIFYcohort; differs from priorCOPD launch example, whose anchor remains retained."
+  },
+  "artwork": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/coverage-phase2-delivery-20261217/resume01/website-preparation/social-preview-identities.json",
+    "sha256": "caa293e46cd565725e52b89e5dcc6fc9cb7251bcb428c9360ba6fd7a60647cdb"
+  },
+  "release": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/coverage-phase2-delivery-20261217/resume01/release/live-release-verified.json",
+    "sha256": "d0b90ba6843eba989e35be5a3425dad920f3febbfb50090492361313ba055592"
+  },
+  "pdfs": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nmc/nmc-cbt-rna/qa/coverage-phase2-delivery-20261217/resume01/release/pdf-live-readback.json",
+    "sha256": "14f6e26255415146b1b38b13d2a8ebf0c778df4a1a73fdfbb24c2f3c8f452181"
+  },
+  "hashtags": "NMC vendor, RNA exam/field code, Nursing domain; three distinct relevant tags, no portfolio tags.",
+  "priorRelease": "Earlier firstlaunch companypost7538804410844602368 remains intact. This actualDecember18expansion uses a distinct datedUpdates anchor and idempotentkey; publisher reconciles full companyfeed beforecreate.",
+  "personalShare": "Requiredafterverifiedcompany; two concise distinctsentences,nohashtags,exactparent,publicaudience andpersonalpermalink mustbeverified separately."
+}
