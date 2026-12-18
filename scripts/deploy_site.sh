@@ -32,14 +32,12 @@ if [[ -n "${MASTERY_WEB_RELEASE_DIR:-}" ]]; then
 else
   bash scripts/build_site.sh --require-app
   # A newer app may have shipped independently of this website checkout.
-  if [[ $# -eq 0 && -n "$(git tag --list 'web-release/*')" ]]; then
-    python3 -B "$PWD/../tokenizer-prep-firebase/scripts/publish_web.py" --guard-website "$PWD"
-  fi
+  python3 -B "$PWD/../tokenizer-prep-firebase/scripts/publish_web.py" --guard-website "$PWD"
 fi
 # Only identify a clean source tree as a reproducible production revision.
 if [[ -n "${MASTERY_WEB_RELEASE_DIR:-}" ]]; then
-  set -- "$@" --message "website-git:$MASTERY_WEB_RELEASE_SHA"
-elif [[ -z "$(git status --porcelain -- . ':!docs' ':!scripts/__pycache__')" ]]; then
+  set -- "$@" --message "website-app:$MASTERY_WEB_RELEASE_SHA"
+elif [[ -z "$(git status --porcelain -- . ':!docs' ':!scripts/__pycache__' ':!static/app')" ]]; then
   set -- "$@" --message "website-git:$(git rev-parse HEAD)"
 fi
 wrangler deploy "$@"
