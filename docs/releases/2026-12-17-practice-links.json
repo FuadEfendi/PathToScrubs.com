@@ -1,0 +1,38 @@
+{
+  "checkedAtUTC": "2026-12-18T04:05:31.784824+00:00",
+  "sourceCommit": "e0f9e48bb183a594d9e0824f38d99fcaf1719647",
+  "worker": "pathtoscrubs-com",
+  "domain": "pathtoscrubs.com",
+  "versionId": "e4858333-4290-4adf-abb6-e0d2ba5d1f98",
+  "trafficPercent": 100,
+  "previousWebsiteCommit": "e714d5275302d4cf0bf699d3443e5c371100f197",
+  "appVersion": "2.7.10+73",
+  "appFilesVerifiedBeforeAndAfter": 96,
+  "appManifestSHA256": "06aadf5b881cc340cd7caf6187c6d07cbb9e82a3ecea3138a3a0929cc4a610dd",
+  "appManifestFormat": "JSON with sorted file paths relative to /app/ and SHA-256 values, using Python json.dumps defaults, no trailing newline",
+  "websitePagesMatchedExactly": 103,
+  "matchingExamHeaders": 91,
+  "libraryHeaders": 12,
+  "release": "Website only from an isolated copy of pushed main. The website release guard checked the deployed app before upload. No app build or version change.",
+  "sourceReview": "../qa/2026-12-17-practice-links.json",
+  "tests": 19,
+  "liveHTTPChecksPassed": 94,
+  "browser": {
+    "version": "145.0.7632.6",
+    "passed": 20,
+    "widths": [
+      320,
+      390,
+      768,
+      1280
+    ],
+    "scope": "Exam, guide and general navigation through the app entry document with the Flutter bootstrap paused. Analytics was intercepted and ratings used the unavailable fallback. No account or favorite was changed during these checks.",
+    "cleanup": {
+      "contextsClosed": 19,
+      "browserClosed": true,
+      "serverStarted": false,
+      "serverClosed": true
+    }
+  },
+  "socialCardsChecked": 13
+}
