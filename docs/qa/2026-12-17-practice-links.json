@@ -1,0 +1,48 @@
+{
+  "scope": "Website practice links. Local production Hugo build from an isolated source copy with the tracked Web App. No Flutter build or account action.",
+  "app": {
+    "app_name": "mastery_scrubs",
+    "version": "2.7.10",
+    "build_number": "73",
+    "package_name": "mastery_scrubs"
+  },
+  "examHubs": {
+    "/exams/ati-teas-7/": "ati-teas-7",
+    "/exams/csmls-mla/": "csmls-mla",
+    "/exams/hesi-a2/": "hesi-a2",
+    "/exams/kaplan-knat/": "kaplan-knat",
+    "/exams/nha-ccma/": "nha-ccma",
+    "/exams/nha-cet/": "nha-cet",
+    "/exams/nha-cpct-a/": "nha-cpct-a",
+    "/exams/nha-cpt/": "nha-cpt",
+    "/exams/nln-nex/": "nln-nex",
+    "/exams/nmc-cbt-rna/": "nmc-cbt-rna",
+    "/exams/nnaap-written/": "nnaap-written",
+    "/exams/rex-pn/": "rex-pn"
+  },
+  "topicLinks": {
+    "pages": 91,
+    "fragment": "#/topic-selection/<exam_id>?autoFavorite=1",
+    "beforeFragment": [
+      "landing_exam_id",
+      "landing_app_family",
+      "landing_page"
+    ],
+    "visibleNotice": "Adds to Favorites"
+  },
+  "libraryPages": 12,
+  "practiceStrips": 86,
+  "samplePagesWithoutExtraStrip": 12,
+  "routeErrors": [],
+  "unitTestsPassed": 19,
+  "browserChecksPassed": 20,
+  "browserVersion": "145.0.7632.6",
+  "browserCleanup": {
+    "contextsClosed": 19,
+    "browserClosed": true,
+    "serverStarted": true,
+    "serverClosed": true
+  },
+  "review": "Inspected the exam header and practice strip at 390 and 1280 pixels. Checked the hub and cheat sheet links at 320 pixels with JavaScript disabled and at 390 and 1280 pixels with campaign attribution enabled. These tests stop at the app entry point.",
+  "socialCardsVerified": 13
+}

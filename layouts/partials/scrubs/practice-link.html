@@ -1,0 +1,13 @@
+{{/* Directory keys are editorial. Only a released hub supplies an app ID. */}}
+{{- $link := dict -}}
+{{- if and site.Params.flutterpreview (eq .Section "exams") (not .Draft) (not .Params.archived_exam) -}}
+  {{- $hub := .CurrentSection -}}
+  {{- $id := $hub.Params.exam_id | default "" -}}
+  {{- $matches := where site.Data.exams "url" $hub.RelPermalink -}}
+  {{- if and (findRE "^[A-Za-z0-9_-]+$" $id) (eq (.Params.exam_id | default $id) $id) (not $hub.Params.archived_exam)
+             (eq (len $matches) 1) (index $matches 0).practice_available -}}
+    {{- $href := printf "/app/?landing_exam_id=%s&landing_app_family=scrubs&landing_page=%s#/topic-selection/%s?autoFavorite=1" $id (.RelPermalink | urlquery) $id -}}
+    {{- $link = dict "label" (index $matches 0).title "href" $href -}}
+  {{- end -}}
+{{- end -}}
+{{- return $link -}}

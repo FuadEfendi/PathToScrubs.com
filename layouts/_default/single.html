@@ -6,6 +6,7 @@
     <a class="pts-breadcrumb" href="/">Path to Scrubs</a>
   {{ end }}
   <h1>{{ .Title }}</h1>
+  {{ partial "scrubs/practice-strip.html" . }}
   {{ partial "ios-exam.html" (dict "page" .) }}
   <div class="pts-prose">{{ .Content }}</div>
 </main>

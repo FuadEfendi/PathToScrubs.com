@@ -63,6 +63,12 @@ main:focus { outline: none; }
 .pts-button, .pts-outline-button { min-height: 3rem; display: inline-flex; align-items: center; justify-content: center; padding: .85rem 1.25rem; border-radius: .35rem; font-size: .9375rem; font-weight: 650; line-height: 1.5; text-decoration: none; text-align: center; }
 .pts-button { background: var(--pts-teal); border: 1px solid var(--pts-teal); color: #fff; }
 .pts-button:hover { background: var(--pts-teal-deep); color: #fff; }
+.pts-header__practice { flex-direction: column; flex-shrink: 0; padding: .6rem 1rem; line-height: 1.3; min-height: 2.75rem; }
+.pts-header__practice small { font-size: .75rem; font-weight: 500; }
+.pts-practice-strip { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem 1rem; max-width: 46rem; margin-block: 1.5rem; padding: 1rem; background: var(--pts-mint); border-left: 3px solid var(--pts-teal); }
+.pts-practice-strip .pts-button { min-height: 2.75rem; padding: .65rem 1rem; gap: .75rem; }
+.pts-practice-strip p { flex: 1 1 15rem; margin: 0; color: var(--pts-ink); font-size: .9375rem; line-height: 1.45; }
+.pts-page-hero .pts-practice-strip { margin-bottom: 0; background: #fff; }
 .pts-outline-button { border: 1px solid #99b8b6; color: var(--pts-teal-deep); background: transparent; }
 .pts-outline-button:hover { background: #d5e9e2; color: #0a4b47; }
 .pts-text-link { font-size: .9375rem; font-weight: 650; display: inline-flex; align-items: center; min-height: 2.75rem; }
@@ -216,6 +222,7 @@ summary { cursor: pointer; }
   .pts-exam-card { padding: 1.25rem; }
 }
 @media (max-width: 52rem) {
+  .pts-header__practice { flex-basis: 100%; }
   .pts-header__inner { flex-wrap: wrap; gap: .5rem 1rem; padding-block: 1rem; min-height: 5.5rem; }
   .pts-nav { flex-basis: 100%; flex-wrap: wrap; padding-top: .6rem; gap: .4rem 1.5rem; }
   .pts-nav a { font-size: 1rem; }
@@ -285,7 +292,7 @@ summary { cursor: pointer; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; } }
 @media print {
-  .pts-announcement, .pts-header, .pts-footer, .pts-skip, .pts-reset, .pts-exam-aside { display: none !important; }
+  .pts-announcement, .pts-header, .pts-footer, .pts-skip, .pts-reset, .pts-exam-aside, .pts-practice-strip { display: none !important; }
   body { color: #000; background: #fff; }
   .pts-container { width: 100%; }
   .pts-article-grid { display: block; }

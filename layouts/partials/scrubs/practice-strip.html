@@ -1,0 +1,13 @@
+{{- $exam := partial "scrubs/practice-link.html" . -}}
+{{- $directory := and .IsSection (eq .Section "exams") (not .Params.exam_id) (not .Params.archived_exam) -}}
+{{- if and site.Params.flutterpreview (or $exam $directory) (not .Params.public_sample_standard) -}}
+  <aside class="pts-practice-strip" aria-label="Practice in the app">
+    {{ if $exam }}
+      <a class="pts-button" href="{{ $exam.href }}">Practice {{ $exam.label }} <span aria-hidden="true">→</span></a>
+      <p>Choose a topic in the app. This saves the exam to Favorites.</p>
+    {{ else }}
+      <a class="pts-button" href="/app/">Open the Library <span aria-hidden="true">→</span></a>
+      <p>Choose an exam and a topic to practice in the app.</p>
+    {{ end }}
+  </aside>
+{{- end -}}

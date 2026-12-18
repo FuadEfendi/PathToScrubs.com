@@ -10,7 +10,14 @@
       <a href="/exams/clinical-resources/" {{ if $isClinicalResource }}aria-current="true"{{ end }}>Clinical resources</a>
       <a href="/getting-started/" {{ if eq .Page.RelPermalink "/getting-started/" }}aria-current="page"{{ end }}>Getting started</a>
       <a href="/about/" {{ if eq .Page.RelPermalink "/about/" }}aria-current="page"{{ end }}>Our approach</a>
-      {{ if site.Params.flutterpreview }}<a class="pts-nav__cta" href="/app/">Open web app</a>{{ else }}<a class="pts-nav__cta" href="/exams/ati-teas-7/">Explore TEAS 7</a>{{ end }}
+      {{ if not site.Params.flutterpreview }}<a class="pts-nav__cta" href="/exams/ati-teas-7/">Explore TEAS 7</a>{{ end }}
     </nav>
+    {{ if site.Params.flutterpreview }}
+      {{ with partial "scrubs/practice-link.html" .Page }}
+        <a class="pts-button pts-header__practice" href="{{ .href }}"><span>Practice by topic</span><small>Adds to Favorites</small></a>
+      {{ else }}
+        <a class="pts-button pts-header__practice" href="/app/">Start practicing</a>
+      {{ end }}
+    {{ end }}
   </div>
 </header>

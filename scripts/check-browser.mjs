@@ -98,10 +98,10 @@ const contexts = new Set();
 const localLinks = new Set();
 const fonts = new Set();
 
-async function screenshot(page, name) {
+async function screenshot(page, name, { fullPage = true } = {}) {
   const file = `${name}.png`;
   await page.evaluate(() => window.scrollTo({ top: 0, left: 0, behavior: 'instant' }));
-  await page.screenshot({ path: path.join(output, file), fullPage: true, animations: 'disabled' });
+  await page.screenshot({ path: path.join(output, file), fullPage, animations: 'disabled' });
   report.screenshots.push(file);
 }
 async function check(name, action) {
@@ -245,6 +245,35 @@ try {
   }
   browser = await playwright.chromium.launch({ headless: true });
   report.browserVersion = browser.version();
+  if (appPreview) for (const width of [1280, 390, 320]) await check(`Exam practice links at ${width}px`, async () => {
+    const context = await makeContext(width, { javaScriptEnabled: width !== 320 });
+    try {
+      const page = await context.newPage();
+      const hub = '/exams/ati-teas-7/';
+      for (const route of [hub, hub + 'cheat-sheet/']) {
+        await ready(page, route + '?utm_source=fixture&landing_exam_id=wrong');
+        await noOverflow(page, route);
+        for (const selector of ['.pts-header__practice', '.pts-practice-strip a']) {
+          const link = page.locator(selector);
+          assert(await link.isVisible(), selector + ' is visible without opening a menu');
+          const target = new URL(await link.getAttribute('href'), baseURL);
+          assert.equal(target.pathname, '/app/');
+          assert.equal(target.hash, '#/topic-selection/ati-teas-7?autoFavorite=1');
+          assert.equal(target.searchParams.get('landing_exam_id'), 'ati-teas-7');
+          assert.equal(target.searchParams.get('landing_app_family'), 'scrubs');
+          assert.equal(target.searchParams.get('landing_page'), route);
+          if (width !== 320) assert.equal(target.searchParams.get('utm_source'), 'fixture');
+        }
+        assert.match(await page.locator('.pts-header__practice').innerText(), /Practice by topic.*Favorites/s);
+        assert.match(await page.locator('.pts-practice-strip').innerText(), /Practice ATI TEAS 7.*Favorites/s);
+        if (route === hub) await screenshot(page, `${width}-practice-link`, { fullPage: false });
+      }
+      await ready(page, '/exams/');
+      assert.equal(await page.locator('.pts-header__practice').getAttribute('href'), '/app/');
+      assert.equal(await page.locator('.pts-practice-strip a').getAttribute('href'), '/app/');
+    } finally { await closeContext(context); }
+  });
+
 
   for (const width of [1280, 768, 390, 320]) await check(`All website routes at ${width}px`, () => usePage(width, async (page) => {
     for (const [name, route] of routes) {
@@ -429,11 +458,9 @@ try {
     const footerLink = page.locator('footer a[href="/app/"]');
     assert.match(await footerLink.innerText(), appPreview ? /^Open web app$/ : /^Practice app status$/);
     if (appPreview) {
-      const menu = page.locator('[data-menu-toggle]');
-      if (await menu.isVisible()) await activate(menu);
-      const headerLink = page.locator('#primary-navigation a[href="/app/"]');
+      const headerLink = page.locator('.pts-header__practice[href="/app/"]');
       assert(await headerLink.isVisible(), 'Header app link is visible');
-      assert.equal(await headerLink.innerText(), 'Open web app');
+      assert.equal(await headerLink.innerText(), 'Start practicing');
       await activate(headerLink);
       await page.waitForURL('**/app/');
       await ready(page, '/');
