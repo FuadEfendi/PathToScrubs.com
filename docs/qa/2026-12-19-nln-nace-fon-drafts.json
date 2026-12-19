@@ -1,0 +1,27 @@
+{
+  "status": "PASS_DRAFT_SOURCE_AND_LOCAL_BUILD",
+  "examId": "nln-nace-fon",
+  "configurationReview": "../tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-entry-20261219-2338z/configuration-review.md",
+  "websiteQA": "../tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-entry-20261219-2338z/website-draft-qa.json",
+  "pages": 7,
+  "allDraft": true,
+  "localIsolatedHugoDraftBuildExitCode": 0,
+  "isolatedNpmBuildExitCode": 0,
+  "socialCardPreview": "../tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-entry-20261219-2338z/preview-card/nln-nace-fon-9b2b9e2525643c44.png",
+  "productionSocialManifestChanged": false,
+  "visualLayoutPassClaimed": false,
+  "appBuild": false,
+  "deployment": false,
+  "pending": [
+    "acceptedarticle/fullPDF",
+    "acceptedarticleSVGs/compactPDF",
+    "acceptedpublishedQBanksample",
+    "releasecount/discovery/social/appQA"
+  ],
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  }
+}
