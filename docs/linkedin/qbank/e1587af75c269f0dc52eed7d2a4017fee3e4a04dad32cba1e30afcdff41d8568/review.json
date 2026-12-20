@@ -1,0 +1,35 @@
+{
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "reviewedAtUtc": "2026-12-20T16:32:00.260487+00:00",
+  "planSha256": "67232675c1bbc1143ec2edf86d5d1b37f6bc1f31a7e3144738bfa46b1287fe38",
+  "evidencePath": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/e1587af75c269f0dc52eed7d2a4017fee3e4a04dad32cba1e30afcdff41d8568/editorial.json",
+  "evidenceSha256": "b91d83db32436c8c1a162cf6dbe51909691d6bf14c76033b9f844823451fb922",
+  "announcementChecks": {
+    "kind": "launch",
+    "subject": "NLN NACE-FON v1.2 practice",
+    "benefit": "Practise deciding which observations are trustworthy.",
+    "teaser": "which readings would you compare before reporting the change?",
+    "personalShareRequired": true,
+    "counts": {
+      "corrections": 0,
+      "removals": 0,
+      "restorations": 0,
+      "previous": 0,
+      "additions": 300,
+      "replacements": 0
+    },
+    "receiptCountsChecked": [
+      "additions",
+      "replacements"
+    ],
+    "total": 300,
+    "unit": "questions",
+    "sampleIdentity": {
+      "url": "https://pathtoscrubs.com/exams/nln-nace-fon/free-practice-exam/#question-nln_nln-nace-fon_t1_s2_lo4_DECIDE-MCQ-P",
+      "itemAnchor": "question-nln_nln-nace-fon_t1_s2_lo4_DECIDE-MCQ-P",
+      "sourceId": "nln_nln-nace-fon_t1_s2_lo4_DECIDE-MCQ-P",
+      "sourceHash": "693435c8928c941ff2aebaa8ea8f85c6662378f164c0beb53066e56709d0b2b1",
+      "renderedSha256": "95f266fff98f8a2838fc94dc71632f3bc527b2953dad3a9e4b7ec2c46c766d68"
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "application": "Scrubs",
+  "examId": "nln-nace-fon",
+  "publishedItemCount": 300,
+  "itemUnit": "questions",
+  "checkedAt": "2026-12-20T16:30:03.070992+00:00",
+  "workflow": "Growth",
+  "checks": {
+    "websitePublished": true,
+    "webAppServing": true,
+    "discoveryVerified": true,
+    "countsVerified": true,
+    "publicSampleVerified": true,
+    "socialPreviewVerified": true
+  },
+  "hubUrl": "https://pathtoscrubs.com/exams/nln-nace-fon/",
+  "sampleUrl": "https://pathtoscrubs.com/exams/nln-nace-fon/free-practice-exam/#question-nln_nln-nace-fon_t1_s2_lo4_DECIDE-MCQ-P",
+  "updateUrl": "https://pathtoscrubs.com/exams/nln-nace-fon/updates/#release-2026-12-20",
+  "deployment": {
+    "origin": "https://pathtoscrubs.com",
+    "sourceCommit": "60565844846ddb446af10bd3fa32ddcdffb88b52",
+    "versionId": "b850a72c-8f9f-4b3f-8413-c0dd17a89a5f"
+  },
+  "socialImages": {
+    "site": {
+      "url": "https://pathtoscrubs.com/images/social/site-01ee8cdf32251b31.png",
+      "sha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "width": 1200,
+      "height": 630
+    },
+    "exam": {
+      "url": "https://pathtoscrubs.com/images/social/nln-nace-fon-848d9d2e80650969.png",
+      "sha256": "5f4ef08516ee427adfb8b641e4b56250ddd7c79641ab7bebfedc9c0913f2df73",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "evidence": [
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-live-release-20261220-1615z/website-live.json",
+      "sha256": "97244d6f450114551d9729647575637d3a69c1daf06bd29b40ad406cd3097351"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-live-release-20261220-1615z/app-browser.json",
+      "sha256": "36b0d63cc76899cee653ca0dd1507ec7ae632a6f9192033605178f85e3e9a104"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-live-release-20261220-1615z/discovery.json",
+      "sha256": "18b01f25a84a18de43101b6e026672e25d0b3cd4e00a05f5f5a8e3b34272185f"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-live-release-20261220-1615z/counts.json",
+      "sha256": "6fa2f5e58d7874e4570d170d01c103963de591d507a48dff49f91d0dcd368d76"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-live-release-20261220-1615z/sample.json",
+      "sha256": "8bdb1b0dedb843443c94a04bdf600ae2e5ef13aaf88417f467c4b1be2d00a34b"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-live-release-20261220-1615z/social.json",
+      "sha256": "c2fc8e0357dc0e7d188491201d64e90761571f716965ba9e290c0d0e5678b45d"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-live-release-20261220-1615z/backend-inventory.json",
+      "sha256": "a3766302ee1f47216b0fae7acf5cfdb198adca057475863a6530c6e2d2093a39"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-live-release-20261220-1615z/catalog-count.json",
+      "sha256": "cc783af1e5d2d1e9da69e098cec626249103fe3f73afdff03d4a5db5d2d10e1e"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-live-release-20261220-1615z/serving-index.json",
+      "sha256": "9b626a6562111725993887b452cd99165c59f55a9eb854413c8f6973a3b07ab4"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-live-release-20261220-1615z/website-hub-observation.json",
+      "sha256": "095a260840df7cd14aa12f97fd771ee1a91e16fe397ba25b071d178d14759baf"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-live-release-20261220-1615z/app-browser.json",
+      "sha256": "36b0d63cc76899cee653ca0dd1507ec7ae632a6f9192033605178f85e3e9a104"
+    }
+  ],
+  "linkedinPublication": "Separate REST publisher and published_verified receipt required after this gate."
+}

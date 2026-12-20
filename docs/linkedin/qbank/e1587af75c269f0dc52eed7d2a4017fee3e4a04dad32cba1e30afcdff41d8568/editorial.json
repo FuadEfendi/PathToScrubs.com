@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "reviewedAtUtc": "2026-12-20T16:32:00.208754+00:00",
+  "reviewer": "single primary active Codex session",
+  "postSha256": "d304cec1794975138469258f265643dfb5a41557329682655dc8276afe3bd0f2",
+  "imageSha256": "5f4ef08516ee427adfb8b641e4b56250ddd7c79641ab7bebfedc9c0913f2df73",
+  "captionReviewed": true,
+  "imageReviewed": true,
+  "sourceLinksReviewed": true,
+  "releaseKind": "first_launch",
+  "counts": {
+    "previous": 0,
+    "additions": 300,
+    "replacements": 0,
+    "published": 300
+  },
+  "opening": "Availability and300new question launch plus specific observation-comparison benefit precede first direct app URL.",
+  "sample": "Exact first plotted-weight item, six readings and conditionstable, C1.2kgday2\u20136 and allrationales personally checked in normalChrome desktop/mobile against accepted source. Caption poses comparison decision without giving its answer.",
+  "artwork": "1200x630 exam-specific PNG primary visually rechecked; correctNLN/NACEsubject, readable title andfooter, no clipping. Same livePNG verified by sourcecheck. Existing title/description preserved verbatim fromlivehubOG.",
+  "destinations": "Directapp route verified runningbuild86; sample/updatedreleaseentry and compact6page/full38page PDFs live exact readback and normalChrome opening.",
+  "subjectHashtags": [
+    "NLN",
+    "NACEFON",
+    "Nursing"
+  ],
+  "personalShareRequired": true,
+  "personalNoteReviewed": true,
+  "personalNoteSha256": "fbfb0cbfcb548e4869ee71141a681246a882cf09084cc28990cc002bab5d30f6",
+  "personalAngle": "Measurement comparability before subtraction; distinct2sentence opinion/decision invitation, no invented experience or hashtags.",
+  "pairedReleaseVerification": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-live-release-20261220-1615z/live-release-verified.json",
+    "sha256": "9bd3e23fbb236ef19415277f379fad70ad776387034fca3bf3363472127d0038"
+  },
+  "sourceCheck": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-live-release-20261220-1615z/linkedin-source-check.json",
+    "sha256": "6f1214279a653e48619e17d2b9b240eb2a5e9b1f8d6553f94cbe8dc9e0e2068d"
+  }
+}

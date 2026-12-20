@@ -1,0 +1,29 @@
+{
+  "status": "browser_published_verified",
+  "method": "browser",
+  "resharedCompanyPost": "urn:li:share:7540454038492946433",
+  "authorProfile": "https://www.linkedin.com/in/fuadefendi/",
+  "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7540454954092843008/",
+  "verifiedAtUtc": "2026-12-20T16:36:28.416Z",
+  "message": "One changed scale can make an apparent weight change look more certain than it is. In this NACE-FON example, choose the readings you would compare before doing the subtraction.",
+  "messageSha256": "e5bf13c9b508b6ae8682138eb07091b2d83e4332cb43c7d77adac4349f65668a",
+  "sentenceCount": 2,
+  "checks": {
+    "authorAndPublicAudience": true,
+    "reviewedPersonalNote": true,
+    "embeddedTokenizerCompanyPost": true,
+    "directPermalinkReadback": true,
+    "benefitAndTeaserReviewed": true
+  },
+  "parentAlias": {
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7540454039944351744/",
+    "shareUrnVisibleInBoostLink": "urn:li:share:7540454038492946433",
+    "captionAndAuthorMatch": true
+  },
+  "evidence": [
+    "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-live-release-20261220-1615z/client/personal-composer-reviewed.txt",
+    "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-live-release-20261220-1615z/client/personal-post-browser.txt",
+    "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-live-release-20261220-1615z/client/personal-parent-alias.txt",
+    "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-live-release-20261220-1615z/client/personal-post.png"
+  ]
+}

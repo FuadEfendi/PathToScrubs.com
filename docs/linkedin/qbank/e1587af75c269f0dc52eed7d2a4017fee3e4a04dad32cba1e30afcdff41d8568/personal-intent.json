@@ -1,0 +1,18 @@
+{
+  "status": "prepared_browser_repost",
+  "createdAtUtc": "2026-12-20T16:35:39.074Z",
+  "method": "browser",
+  "resharedCompanyPost": "urn:li:share:7540454038492946433",
+  "companyPostUrl": "https://www.linkedin.com/feed/update/urn:li:share:7540454038492946433/",
+  "authorProfile": "https://www.linkedin.com/in/fuadefendi/",
+  "message": "One changed scale can make an apparent weight change look more certain than it is. In this NACE-FON example, choose the readings you would compare before doing the subtraction.",
+  "messageSha256": "e5bf13c9b508b6ae8682138eb07091b2d83e4332cb43c7d77adac4349f65668a",
+  "sentenceCount": 2,
+  "publicAudienceRequired": true,
+  "attempt": 1,
+  "reconciliation": {
+    "recentActivitySnapshot": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-live-release-20261220-1615z/client/personal-activity-before.txt",
+    "exactParentFound": false,
+    "exactNoteFound": false
+  }
+}
