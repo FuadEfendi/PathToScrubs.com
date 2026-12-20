@@ -1,0 +1,27 @@
+@startuml
+skinparam backgroundColor transparent
+skinparam shadowing false
+skinparam defaultFontName SansSerif
+skinparam defaultFontSize 16
+skinparam defaultFontColor #111827
+skinparam ArrowColor #181818
+skinparam ArrowFontSize 16
+skinparam ranksep 8
+skinparam nodesep 8
+skinparam state {
+  BackgroundColor #F1F1F1
+  BorderColor #181818
+  FontColor #111827
+}
+hide empty description
+state "Assess cues" as A
+state "Plan target" as P
+state "Implement care" as I
+state "Evaluate results" as E
+state "Continue plan" as C
+A --> P
+P --> I
+I --> E
+E --> A : Not met
+E --> C : Met
+@enduml

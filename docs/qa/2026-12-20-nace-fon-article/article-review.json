@@ -1,0 +1,27 @@
+{
+  "examId": "nln-nace-fon",
+  "source": "content/exams/nln-nace-fon/cheat-sheet/index.md",
+  "articleSha256": "a16456344a3bbc6dbff81fd902bb9bc1aa40accc120127ad7ea80ee9e123b238",
+  "accepted": true,
+  "fullPdf": {
+    "file": "nln-nace-fon-cheat-sheet-full.pdf",
+    "sha256": "162673cc0e4b863579bf82319ce2fd156eebcad6b6d5492e40d0140b8b3d3aac",
+    "pages": 38,
+    "bytes": 965623,
+    "allPagesInspected": true,
+    "inspectionReuse": "37finalpages raster-identical to the fully inspected first export;changedpage2 inspected freshly",
+    "flowLabelMinimumPointSize": 9.76,
+    "allExamplesPresent": true,
+    "allPagesCopyrightAndClickableHub": true,
+    "mechanicalReceipt": "mastery-scrubs/nln/nln-nace-fon/qa/growth-article-pickup-20261220-0005z/pdf-mechanical.json"
+  },
+  "reviewReceipt": "../tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-article-pickup-20261220-0005z/article-acceptance.json",
+  "draft": true,
+  "deployment": false,
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  }
+}
