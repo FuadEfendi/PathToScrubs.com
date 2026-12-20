@@ -14,7 +14,7 @@
   <div class="pts-orientation"><div class="pts-container"><p><strong>Start with your school.</strong><span>They choose the exam and requirements.</span></p><p><strong>Know what to study.</strong><span>Subjects vary across entrance exams.</span></p><p><strong>Make room for progress.</strong><span>Build a plan around your real life.</span></p></div></div>
   <section class="pts-section pts-container" id="planned-exams" aria-labelledby="exam-heading">
     <div class="pts-section-heading"><div><p class="pts-eyebrow">Find your entrance exam</p><h2 id="exam-heading">Four routes.<br>Your own starting point.</h2></div><p>Your school's admissions requirements come first. ATI TEAS 7, HESI A2, NLN NEX and Kaplan KNAT practice are available, each with its own reviewed bank.</p></div>
-    {{ range where (where (where site.Data.exams "category" "ne" "clinical-certification") "category" "ne" "nursing-registration") "category" "ne" "laboratory-careers" }}
+    {{ range where (where (where (where site.Data.exams "category" "ne" "clinical-certification") "category" "ne" "nursing-registration") "category" "ne" "laboratory-careers") "category" "ne" "nursing-bridge" }}
     <article class="pts-exam-row {{ if eq .key "teas" }}pts-exam-row--featured{{ end }}">
       <div class="pts-exam-row__identity"><span class="pts-tag">{{ .status }}</span><h3><a href="{{ .url }}">{{ .title }}</a></h3><p>{{ .full_name }}</p></div>
       <div class="pts-exam-row__copy"><h4>{{ .short }}</h4><p>{{ .description }}</p>{{ if eq .key "teas" }}<ul class="pts-subjects">{{ range .subjects }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}</div>
@@ -45,6 +45,7 @@
     </article>{{ end }}
   </section>
   {{ end }}
+{{ partial "scrubs/nursing-bridge-resources.html" . }}
 {{ partial "scrubs/laboratory-resources.html" . }}
 </main>
 {{ end }}

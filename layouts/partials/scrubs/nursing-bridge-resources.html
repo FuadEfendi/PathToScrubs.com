@@ -1,0 +1,10 @@
+{{ with where (where site.Data.exams "category" "nursing-bridge") "resources_available" true }}
+<section class="pts-section pts-container" aria-labelledby="nursing-bridge-heading">
+  <div class="pts-section-heading"><div><p class="pts-eyebrow">LPN/LVN bridge preparation</p><h2 id="nursing-bridge-heading">Foundations for your next nursing step</h2></div><p>NACE-FON offers 300 original questions across assessment, planning, implementation and evaluation, with ten worked samples and printable reviews. Confirm your school's required version, score and credit policy.</p></div>
+  {{ range . }}<article class="pts-exam-row">
+    <div class="pts-exam-row__identity"><span class="pts-tag">{{ .status }}</span><h3><a href="{{ .url }}">{{ .title }}</a></h3><p>{{ .full_name }}</p></div>
+    <div class="pts-exam-row__copy"><p>{{ .description }}</p><p>{{ .focus }}.</p><p><a href="{{ .provider_url }}">{{ .provider_label }}</a></p></div>
+    <a class="pts-outline-button" href="{{ .url }}">Explore {{ .title }} practice</a>
+  </article>{{ end }}
+</section>
+{{ end }}

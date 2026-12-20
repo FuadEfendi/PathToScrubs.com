@@ -1,4 +1,4 @@
 ---
 title: Path to Scrubs
-description: Prepare with four nursing entrance banks, four NHA certification banks and NNAAP nurse aide written knowledge, with 300 questions per bank, study guides and printable reviews.
+description: Explore nursing entrance, LPN/LVN bridge, clinical certification, nurse aide, registration and laboratory assistant practice, with worked samples and printable study resources.
 ---

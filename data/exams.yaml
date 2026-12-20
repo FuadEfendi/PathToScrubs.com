@@ -172,3 +172,19 @@
   focus: 300 single-answer questions, 52 original schematics, a 32-page full review PDF, six A4 SVG reference sheets and a six-page compact PDF
   guidance: Confirm your CSMLS eligibility and appointment instructions; practical competence and delegated duties remain separate.
   official: https://csmls.org/certification/about-the-certification-exam/competency-profiles/
+- key: nace_fon
+  title: NLN NACE-FON
+  full_name: NLN NACE Foundations of Nursing · US LPN/LVN Bridge · v1.2
+  url: /exams/nln-nace-fon/
+  category: nursing-bridge
+  resources_available: true
+  provider_url: /exams/nln/
+  provider_label: NLN exam resources
+  status: Practice available
+  practice_available: true
+  short: Match the nursing-process task to the evidence.
+  description: Practise assessment, planning, implementation and evaluation with 300 original NACE-FON single-answer questions for version 1.2, ten worked samples and printable reviews.
+  subjects: [Assessment, Planning, Implementation, Evaluation]
+  focus: 300 questions, a full review article, a 38-page full PDF, six SVG reference sheets and a six-page compact PDF
+  guidance: Confirm the required NACE version, score, credit and registration rules with your LPN/LVN bridge program.
+  official: https://www.nln.org/docs/default-source/assessment-services/nace-foundations-of-nursing-1.2-technical-manual.pdf

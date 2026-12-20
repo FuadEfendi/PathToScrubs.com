@@ -137,6 +137,21 @@
       "svgSha256": "02600b652a1b44e284e965dd873024a6d1f2c78912d82befb2f23baed0ff4436",
       "pngSha256": "0d35ea753991d7a1e10837f9513b3803ca8a304bf59426f37bbc0ebf6241f494"
     },
+    "nln-nace-fon": {
+      "examId": "nln-nace-fon",
+      "title": "NLN NACE Foundations of Nursing Exam Preparation",
+      "label": "NLN NACE-FON",
+      "route": "/exams/nln-nace-fon/",
+      "source": "content/exams/nln-nace-fon/_index.md",
+      "alt": "NLN NACE Foundations of Nursing Exam Preparation preparation with Path to Scrubs",
+      "image": "/images/social/nln-nace-fon-848d9d2e80650969.png",
+      "svg": "/images/social/nln-nace-fon-848d9d2e80650969.svg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/png",
+      "svgSha256": "848d9d2e8065096939bf8f10b15f27d450a83a2c1978c02299606f9e6b20219e",
+      "pngSha256": "5f4ef08516ee427adfb8b641e4b56250ddd7c79641ab7bebfedc9c0913f2df73"
+    },
     "nln-nex": {
       "examId": "nln-nex",
       "title": "NLN Nursing Entrance Exam (NEX)",

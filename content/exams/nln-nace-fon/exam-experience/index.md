@@ -7,11 +7,11 @@ app_family: "scrubs"
 resource_category: "nursing-bridge"
 exam_id: "nln-nace-fon"
 date: "2026-12-19"
-draft: true
+draft: false
 weight: 30
 ---
 
-The NLN version 1.2 manual specifies **100 items in 150 minutes** at foundational licensed PN/VN level. A current university registration guide describes multiple-choice questions. The four-option launch construction planned for this independent bank is an editorial choice; an exact official option count and current alternate-format proportion have not been independently established.
+The NLN version 1.2 manual specifies **100 items in 150 minutes** at foundational licensed PN/VN level. A current university registration guide describes multiple-choice questions. The four-option single-answer construction used in this independent bank is an editorial choice; an exact official option count and current alternate-format proportion have not been independently established.
 
 ## What the blueprint changes
 
@@ -27,8 +27,8 @@ The NLN does not set a universal passing cutoff. Schools decide how they use res
 
 The [NLN student resources](https://www.nln.org/education/assessment-services/student-resources) provide current testing guidance, including the general spacing rule and institution-specific arrangements. Follow the instructions for your own appointment and accommodations rather than assuming another candidate's setup applies.
 
-## What this resource will provide
+## What this resource provides
 
-The planned bank offers foundational knowledge practice with worked explanations. It does not certify clinical skill or reproduce NLN's form-generation, comparative scoring or admissions decisions. The article, downloads and accepted question sample will be reviewed before publication.
+The released bank offers 300 original single-answer questions for foundational knowledge practice, with worked explanations. It does not certify clinical skill or reproduce NLN's form-generation, comparative scoring or admissions decisions. Use the [ten worked sample questions](../free-practice-exam/) to see the learning format and the [full review and printable sheets](../cheat-sheet/) for a focused reference.
 
 [Return to the exam overview](../).

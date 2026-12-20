@@ -1,0 +1,68 @@
+{
+  "atUtc": "2026-12-20T06:01:35.942746+00:00",
+  "application": "Scrubs",
+  "workflow": "Growth",
+  "examId": "nln-nace-fon",
+  "phase": 1,
+  "publishedQBank": {
+    "questions": 300,
+    "additions": 300,
+    "replacements": 0,
+    "deletions": 0,
+    "topics": {
+      "t1": 72,
+      "t2": 72,
+      "t3": 87,
+      "t4": 69
+    },
+    "backendProof": "../tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-phase1-delivery-20261220-0441z/release/publication-readback.json"
+  },
+  "localSource": {
+    "existingTitlesPreserved": true,
+    "publicPages": 7,
+    "newFamily": "/exams/nln/",
+    "directoryAndHome": "Distinct nursing-bridge section; original four entrance offerings preserved.",
+    "sample": {
+      "count": 10,
+      "manifest": "docs/public-samples/nln-nace-fon-initial-20261220.json",
+      "diagrams": 3,
+      "choiceOrder": "Complete answer objects explicitly shuffled; displayed keys/rationales verified."
+    },
+    "fullPdfPages": 38,
+    "compactPdfPages": 6,
+    "svgSheets": 6,
+    "newExamCard": "/images/social/nln-nace-fon-848d9d2e80650969.png"
+  },
+  "checks": {
+    "tests": {
+      "passed": 19,
+      "failed": 0
+    },
+    "buildRequireApp": "PASS",
+    "resourceReleaseGate": "PASS",
+    "allRoutesBrowser": "PASS desktop/768/390/320,200% text,keyboard,noJS,links/assets",
+    "selectedSample": "PASS all ten keys/forty rationales; three themed inline/standalone figures, conditiontable and medication records;28manualplates plus2middlepanviews.",
+    "social": "PASS14cards/111builtpages;newNACEcard visually accepted.",
+    "browserCleanup": "All automated browser contexts and servers closed; one connected Chrome discovery tab closed and verified absent."
+  },
+  "evidenceRoot": "../tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-phase1-delivery-20261220-0441z/website",
+  "publication": {
+    "source": "ready for source commit/push",
+    "websiteDeployed": false,
+    "exactDependency": "Current checkout tracks owner app2.8.0+86, while production still serves2.7.10+73. Preserve current owner app source/bundle. Website upload must retain the verified live bundle through a supported source-bound release path or follow the separately authorized owner app release. No app build/copy/upload performed.",
+    "runningClient": "Live2.7.10+73Library and exacttopicroute already show300/72/72/87/69. Ordinary item smoke remains separate.",
+    "linkedIn": "Pending paired website live gate; no newpost/duplicate attempted."
+  },
+  "practiceDirectory": {
+    "status": "not_applicable_to_existing_selectors",
+    "command": "sync_practice_directories.py --hub /exams/nln-nace-fon/ --check",
+    "result": "No current catalog hub; existing directory selectors coverFinance/IT/PM, notScrubs. No unrelated directory changed."
+  },
+  "newQuestionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  },
+  "newPaidRequests": 0
+}

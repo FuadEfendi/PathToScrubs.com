@@ -7,7 +7,7 @@ app_family: "scrubs"
 resource_category: "nursing-bridge"
 exam_id: "nln-nace-fon"
 date: "2026-12-19"
-draft: true
+draft: false
 weight: 40
 lastmod: "2026-12-20"
 math: true
