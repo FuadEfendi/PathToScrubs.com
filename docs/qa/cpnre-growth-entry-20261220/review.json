@@ -1,0 +1,85 @@
+{
+  "status": "PASS",
+  "checkedAtUtc": "2026-12-20T17:09:30.162562+00:00",
+  "app": "Scrubs",
+  "examId": "cpnre",
+  "sources": [
+    {
+      "path": "mastery-scrubs/meazure-learning/cpnre/config.properties",
+      "sha256": "eff13fd04f718c6a5e00ce6ecf26bdf39748844b8899c57236d6bffd2c162774"
+    },
+    {
+      "path": "mastery-scrubs/meazure-learning/cpnre/p_exam.md",
+      "sha256": "40f52da1e5060e832ada50b950b25f15f7c6a39e1a0b889c55d67e17b9f96e15"
+    },
+    {
+      "path": "mastery-scrubs/meazure-learning/cpnre/curriculum.json",
+      "sha256": "0dec607dcd8a8c6767a5435c985a11d2b6736cc52fd9b3ba9e1f35d957b6924b"
+    },
+    {
+      "path": "mastery-scrubs/meazure-learning/cpnre/style_phases.json",
+      "sha256": "403843e998443bb16cfb4728b9dce630d4b484d1d5480d11703a8b8f03cdc90e"
+    },
+    {
+      "path": "mastery-scrubs/meazure-learning/cpnre/catalog_plan.json",
+      "sha256": "93a7b23371c82c84142f6357bc954e07f427e000bf42b09a9f890d1528fc5d4f"
+    },
+    {
+      "path": "mastery-scrubs/meazure-learning/cpnre/qa/growth-entry-20261220-1647z/configuration-review.md",
+      "sha256": "98ac6735462f5a11ee1ba8f79aba804fc6965d94007c497130030da7114e6b9f"
+    },
+    {
+      "path": "mastery-scrubs/meazure-learning/cpnre/qa/growth-entry-20261220-1647z/configuration-validation.json",
+      "sha256": "40ea46c644fe1cc9a130ecf65072cb72194f4dcf9a9d5ed6afd5066ffff23f92"
+    },
+    {
+      "path": "mastery-scrubs/meazure-learning/cpnre/qa/growth-entry-20261220-1647z/article-request-review.json",
+      "sha256": "fe3e93cc523826c78d5228a39b8e977e72ef36ef60c02d0b244581ca3b3c7e78"
+    },
+    {
+      "path": "mastery-scrubs/meazure-learning/cpnre/qa/growth-entry-20261220-1647z/website-builds.json",
+      "sha256": "7026fcf28f8a1b6df7d3db70d7d125fbac2824128d9f06cc35be2eccafe9b7f1"
+    },
+    {
+      "path": "mastery-scrubs/meazure-learning/cpnre/qa/growth-entry-20261220-1647z/browser/review.json",
+      "sha256": "5df2182eb6bfe739948acfdfc0321b6e1bf4d05a1fe537f1b8dc802539e49b9a"
+    }
+  ],
+  "draftPages": [
+    {
+      "path": "content/exams/cpnre/_index.md",
+      "sha256": "061de1d0355dd98835ec5d4638650ee64c6fac40b0eb0d818b869ebb60ae543f",
+      "title": "title: \"CPNRE Practice Tests and Exam Preparation\""
+    },
+    {
+      "path": "content/exams/cpnre/exam-experience/index.md",
+      "sha256": "d737f6154abac8aa9e4e002b28f78318414559a2f69a2aac374cedc03f432512",
+      "title": "title: \"CPNRE Exam Format and Preparation\""
+    },
+    {
+      "path": "content/exams/cpnre/study-plan/index.md",
+      "sha256": "7dd1c4ec9bdcf32190c8fe93e73db28b875803ee530335dd3b18cc0b5d7ef09b",
+      "title": "title: \"CPNRE Study Plan\""
+    },
+    {
+      "path": "content/exams/cpnre/exam-blueprint/index.md",
+      "sha256": "793e07ec732abd4fa91aa1c70569309970c5c02385429f3ac5ca7c0d64e2bd19",
+      "title": "title: \"CPNRE Exam Blueprint\""
+    },
+    {
+      "path": "content/exams/meazure-learning/_index.md",
+      "sha256": "986b9ff1ee61e715d5ab7d03067707f4bb12e146ce692398557342c0d25a096a",
+      "title": "title: \"Meazure Learning CPNRE Study Resources\""
+    }
+  ],
+  "officialSourceCheck": "official-recheck.json",
+  "configurationReview": "configuration-review.md",
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  },
+  "articleRequestsPlanned": 1,
+  "publication": "none"
+}
