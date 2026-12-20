@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="nace1-title nace1-desc" class="nace1" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#17343e">
+  <title id="nace1-title">NACE 1.2: Exam decisions and professional practice</title>
+  <desc id="nace1-desc">A portrait A4 reference with exam pacing and weights, a postoperative pain example through the nursing process, first-action and assessment cues, and guidance on reporting, documentation, consent, and delegation.</desc>
+  <style>
+    .nace1 .k{font-size:12.5px;font-weight:bold;letter-spacing:1.5px;fill:#24655e}
+    .nace1 .h{font-size:22px;font-weight:bold;fill:#14353e}
+    .nace1 .b{font-weight:bold}
+    .nace1 .fine{font-size:12.4px;fill:#3e5960}
+    .nace1 .teal{fill:#16645c}
+    .nace1 .alert{fill:#852f24;font-weight:bold}
+  </style>
+  <rect width="794.0" height="1123.0" fill="#ffffff" /><g transform="translate(12.7266,0) scale(0.967943)"><rect width="794" height="1123" fill="#fff" />
+  <path d="M36 20H758" stroke="#287a70" stroke-width="3" />
+  <text class="k" x="36" y="40">NLN NACE FOUNDATIONS OF NURSING 1.2</text>
+  <text class="k" x="758" y="40" text-anchor="end">01 / 06</text>
+  <text x="36" y="80" font-size="35" font-weight="bold">Exam decisions &amp; professional practice</text>
+  <text x="36" y="102">Identify the requested decision before comparing answers. The same cue can test any phase.</text>
+
+  <rect x="36" y="117" width="722" height="75" rx="9" fill="#eaf5f1" />
+  <text class="b" x="49" y="149" font-size="24">100<tspan font-size="14"> items</tspan></text>
+  <text class="b" x="175" y="149" font-size="24">150<tspan font-size="14"> minutes</tspan></text>
+  <text class="b" x="330" y="149" font-size="24">90<tspan font-size="14"> s/item avg.</tspan></text>
+  <path d="M468 129V156M49 161H745" stroke="#a9c8c2" />
+  <text x="483" y="140" class="b">No national NLN pass cutoff.</text>
+  <text x="483" y="156">Check your program’s rules.</text>
+  <text x="49" y="181"><tspan class="b">Elapsed checkpoints:</tspan> 25 items → 37½ min   •   50 → 75 min   •   75 → 112½ min</text>
+  <text x="36" y="211">Read <tspan class="b">first / best / follow-up / effective</tspan>. Flag long items if review is allowed. For math, name the answer unit first.</text>
+  <text x="36" y="229">The older 200-item, four-hour format does not apply. Individual clinical subjects have no published weights.</text>
+
+  <text class="h" x="36" y="258">Four phases, one client: pain during a postoperative transfer</text>
+  <text x="36" y="279">Foundational PN/VN practice has no separate <tspan class="b">Analysis</tspan> category. You still recognize cue clusters and report concerns.</text>
+  <g>
+    <rect x="36" y="293" width="170" height="125" rx="8" fill="#eef5f8" stroke="#a9c4cc" />
+    <rect x="220" y="293" width="170" height="125" rx="8" fill="#eef5f8" stroke="#a9c4cc" />
+    <rect x="404" y="293" width="170" height="125" rx="8" fill="#e5f2ed" stroke="#81b0a2" />
+    <rect x="588" y="293" width="170" height="125" rx="8" fill="#eef5f8" stroke="#a9c4cc" />
+    <path d="M207 319h11m-4-4 4 4-4 4m177-4h11m-4-4 4 4-4 4m177-4h11m-4-4 4 4-4 4" fill="none" stroke="#33766f" stroke-width="1.7" />
+    <text x="48" y="315" class="b" font-size="16">Assess · 24%</text>
+    <text x="232" y="315" class="b" font-size="16">Plan · 24%</text>
+    <text x="416" y="315" class="b" font-size="16">Implement · 29%</text>
+    <text x="600" y="315" class="b" font-size="16">Evaluate · 23%</text>
+    <text x="48" y="334" class="b teal">What should I know?</text>
+    <text x="232" y="334" class="b teal">What is the goal?</text>
+    <text x="416" y="334" class="b teal">What action is safe?</text>
+    <text x="600" y="334" class="b teal">Did it help safely?</text>
+    <text x="48" y="355">Ask onset, site, severity<tspan x="48" dy="16">and effect on moving.</tspan><tspan x="48" dy="16">Check alertness and</tspan><tspan x="48" dy="16">breathing before opioid.</tspan></text>
+    <text x="232" y="355">By shift end: transfer to<tspan x="232" dy="16">chair with prescribed aid,</tspan><tspan x="232" dy="16">at agreed pain goal and</tspan><tspan x="232" dy="16">without dizziness.</tspan></text>
+    <text x="416" y="355">Give verified prescribed<tspan x="416" dy="16">analgesic; offer splinting.</tspan><tspan x="416" dy="16">Assist when safe.</tspan><tspan x="416" dy="16">Chart care performed.</tspan></text>
+    <text x="600" y="355">Compare pain on the<tspan x="600" dy="16">same transfer. Check</tspan><tspan x="600" dy="16">alertness, breathing,</tspan><tspan x="600" dy="16">dizziness and aid used.</tspan></text>
+    <path d="M673 419v19H121v-17m-5 5 5-5 5 5" fill="none" stroke="#33766f" stroke-width="1.6" />
+    <rect x="200" y="427" width="394" height="21" rx="4" fill="#fff" />
+    <text x="397" y="442" class="b teal" text-anchor="middle">Goal missed? Check what was done; reassess before revising.</text>
+  </g>
+  <text x="36" y="469">Partly met? Name what improved and what is still unmet. <tspan class="alert">Deteriorating? Protect and escalate now.</tspan></text>
+
+  <text class="h" x="36" y="500">What happens first?</text>
+  <rect x="36" y="512" width="722" height="36" rx="6" fill="#faede6" />
+  <text x="48" y="535"><tspan class="alert">Scene safe? Life threat or harm occurring now?</tspan> Act and call for help in parallel. Don’t wait for a full assessment.</text>
+  <path d="M398 562V726" stroke="#c5d6d8" />
+  <text x="36" y="573" class="b teal" font-size="16">Choose the safest next action</text>
+  <text x="412" y="573" class="b teal" font-size="16">Check cues, not labels</text>
+  <text x="36" y="596">Stable + missing key data → focused check.<tspan x="36" dy="16">Dizzy? Sit or lie safely before measuring.</tspan></text>
+  <text x="412" y="596">Subjective = reported; objective = observed.<tspan x="412" dy="16">Chart “ate 25%, reports nausea,” not “uncooperative.”</tspan></text>
+  <text x="36" y="633">New, severe or worsening usually comes first.<tspan x="36" dy="16">Actual outranks similar risk unless the risk is imminent.</tspan></text>
+  <text x="412" y="633">Compare baseline, trend, goal and what changed.<tspan x="412" dy="16">Validate timing, technique, device and units.</tspan></text>
+  <text x="36" y="670">Questionable order? Hold and clarify promptly.<tspan x="36" dy="16">Don’t silently omit a time-critical medication.</tspan></text>
+  <text x="412" y="670">Odd reading, comfortable client? Check client + gear.<tspan x="412" dy="16">Don’t keep rechecking a device during visible distress.</tspan></text>
+  <text x="36" y="707">Use the least restrictive safe option. Stay, protect and<tspan x="36" dy="16">summon help if action needed is outside your scope.</tspan></text>
+  <text x="412" y="707">Stable concerning trend → assess, then report.<tspan x="412" dy="16">Severe distress or rapid decline → emergency response.</tspan></text>
+
+  <path d="M36 740H758" stroke="#8eb0ae" stroke-width="1.4" />
+  <text class="h" x="36" y="766">Close the loop: SBAR + chart</text>
+  <text class="h" x="412" y="766">Authority, consent &amp; scope</text>
+  <text x="36" y="790"><tspan class="b">S · Situation</tspan> — identity, problem, urgency.<tspan x="36" dy="17"><tspan class="b">B · Background</tspan> — baseline, procedure, meds, allergies.</tspan><tspan x="36" dy="17"><tspan class="b">A · Assessment</tspan> — findings, trend, actions, concern.</tspan><tspan x="36" dy="17"><tspan class="b">R · Request</tspan> — what/when; verify receipt and read back</tspan><tspan x="36" dy="16">when required.</tspan></text>
+  <text x="36" y="880" class="teal">“New drowsiness after opioid; RR 8, shallow.<tspan x="36" dy="16">Response team called. Please assess now.”</tspan></text>
+  <text x="36" y="918"><tspan class="b">Chart after care:</tspan> time, facts, action, response, who<tspan x="36" dy="16">was notified, when, orders and actual follow-up.</tspan><tspan x="36" dy="16">Refusal: offer, stated reason, risks, notice and plan.</tspan><tspan x="36" dy="16">Falls/errors: chart facts and care; event report separately.</tspan><tspan x="36" dy="16">Correct per policy; never erase, backdate or pre-chart.</tspan><tspan x="36" dy="16">Handoff: changes, risks, treatments and pending work.</tspan></text>
+  <text x="412" y="790"><tspan class="b">Refusal:</tspan> A capable client may refuse. Check understanding,<tspan x="412" dy="16">explain options, notify and document. No coercion.</tspan></text>
+  <text x="412" y="827"><tspan class="b">Consent:</tspan> Authorized clinician explains risks, benefits<tspan x="412" dy="16">and options. Verify/witness; stop for questions.</tspan><tspan x="412" dy="16">Capacity is decision-specific; verify surrogate if needed.</tspan><tspan x="412" dy="16">Share only as authorized; family status isn’t permission.</tspan></text>
+  <text x="412" y="896">Be fair, truthful and keep commitments. Prevent harm<tspan x="412" dy="16">without overriding a valid refusal.</tspan></text>
+  <text x="412" y="933"><tspan class="b">Delegate:</tspan> right task, circumstance, person, direction<tspan x="412" dy="16">and supervision/evaluation. Use trained staff for allowed</tspan><tspan x="412" dy="16">stable care; set stop/report limits and follow up.</tspan><tspan x="412" dy="16">Licensed staff judge results. PN/VN scope, including</tspan><tspan x="412" dy="16">IV and blood skills, depends on law and competency.</tspan></text>
+
+  <rect x="36" y="1018" width="722" height="48" rx="6" fill="#faede6" />
+  <text x="48" y="1038"><tspan class="alert">EXAM CHECK</tspan>  Pain falls from 8 to 3, but breathing is shallow at 7/min and the client is hard to wake.</text>
+  <text x="48" y="1056"><tspan class="b">Evaluation reveals harm → urgent implementation:</tspan> support breathing, call help, hold opioid and follow rescue protocol.</text>
+  <text class="fine" x="36" y="1086">Exam format and weights: NLN NACE Foundations of Nursing 1.2 Technical Manual. Verify local testing and scoring rules.</text>
+  <text class="fine" x="36" y="1103">Exam study aid, not a clinical protocol. Follow client-specific orders, local policy, current training and applicable scope.</text>
+</g><a id="cheat-sheet-publisher-footer" href="https://pathtoscrubs.com/exams/nln-nace-fon/"><text x="34" y="1109.0" fill="#172b3d" font-family="Arial,Helvetica,sans-serif" font-size="13">© Tokenizer Inc. | https://pathtoscrubs.com/exams/nln-nace-fon/</text></a></svg>

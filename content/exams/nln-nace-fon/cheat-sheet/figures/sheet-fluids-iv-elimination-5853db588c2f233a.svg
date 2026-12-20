@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="nace3-title nace3-desc" class="nace3" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#17343e">
+  <title id="nace3-title">Fluids, electrolytes, IV therapy and elimination</title>
+  <desc id="nace3-desc">A landscape A4 reference comparing fluid-balance patterns and adult laboratory ranges. An IV leakage flow distinguishes confirmed nonvesicant infiltration from possible extravasation. Urinary, bowel, and ostomy cues show what to verify and when to escalate.</desc>
+  <style>
+    .nace3 .k{font-size:12.5px;letter-spacing:1.5px;font-weight:bold;fill:#24655e}
+    .nace3 .h{font-size:20px;font-weight:bold;fill:#143641}
+    .nace3 .b{font-weight:bold}
+    .nace3 .key{font-size:14px;font-weight:bold;fill:#185e62}
+    .nace3 .red{font-weight:bold;fill:#882f22}
+    .nace3 .fine{font-size:12.4px;fill:#3e5960}
+  </style>
+  <rect width="1123.0" height="794.0" fill="#ffffff" /><g transform="translate(25.4584,0) scale(0.954660)"><rect width="1123" height="794" fill="#fff" />
+  <path d="M36 28H1087" stroke="#277a70" stroke-width="3" />
+  <text class="k" x="36" y="46">NLN NACE FOUNDATIONS OF NURSING 1.2</text>
+  <text class="k" x="1087" y="46" text-anchor="end">03 / 06</text>
+  <text x="36" y="81" font-size="36" font-weight="bold">Fluids, electrolytes, IV therapy &amp; elimination</text>
+  <text x="36" y="103">Use a cluster: weight, intake and output, perfusion, breathing, mental status and labs. No single sign tells the whole story.</text>
+
+  <text class="h" x="36" y="131">Deficit or excess?</text>
+  <rect x="36" y="141" width="329" height="133" fill="#eef5f7" rx="6" />
+  <path d="M200 141V274M36 201H365M36 238H365" stroke="#c1d4d9" />
+  <text class="key" x="47" y="158">Deficit cues</text>
+  <text class="key" x="210" y="158">Excess cues</text>
+  <text x="47" y="179">GI loss, fever, bleeding;<tspan x="47" dy="16">diuresis or low intake</tspan></text>
+  <text x="210" y="179">High intake or IV load;<tspan x="210" dy="16">heart or kidney limits</tspan></text>
+  <text x="47" y="217">Weight ↓, low output,<tspan x="47" dy="16">orthostasis, weak pulse</tspan></text>
+  <text x="210" y="217">Weight ↑, edema, JVD;<tspan x="210" dy="16">possibly higher BP</tspan></text>
+  <text x="47" y="253">Tachycardia, thirst, dry<tspan x="47" dy="16">mucosa, poor perfusion</tspan></text>
+  <text x="210" y="253">Crackles, orthopnea,<tspan x="210" dy="16">dyspnea, more O₂ need</tspan></text>
+  <text x="36" y="293"><tspan class="b">Edema ≠ adequate circulating volume.</tspan> Weigh on<tspan x="36" dy="16">the same scale at a similar time and in similar clothing.</tspan></text>
+
+  <text class="h" x="36" y="338">Adult labs <tspan font-size="13.5" font-weight="normal">· Use the range supplied in the item.</tspan></text>
+  <text class="key" x="36" y="360">Na · 135–145 mEq/L</text>
+  <text x="36" y="377">Extremes: confusion; fast shifts risk seizures.</text>
+  <text class="key" x="36" y="399">K · 3.5–5.0 mEq/L</text>
+  <text x="36" y="416">Both extremes: weakness or dysrhythmias.<tspan x="36" dy="16">GI/diuretics ↓ K; renal disease/some drugs ↑ K.</tspan><tspan x="36" dy="16">Hemolysis may falsely raise K; verify critical K.</tspan></text>
+  <text class="key" x="36" y="469">Total Ca · about 8.5–10.5 mg/dL</text>
+  <text x="36" y="486">Low → tingling/tetany; high → constipation/confusion.<tspan x="36" dy="16">Total calcium is affected by albumin.</tspan></text>
+  <text class="key" x="36" y="523">Mg · about 1.7–2.2 mg/dL</text>
+  <text x="36" y="540">Low → tremor/irritability; high → reduced reflexes,<tspan x="36" dy="16">hypotension, drowsiness or respiratory depression.</tspan></text>
+  <text x="36" y="578"><tspan class="b">Creatinine:</tspan> ~0.6–1.3 mg/dL; trend kidney function.</text>
+  <text x="36" y="594"><tspan class="b">WBC:</tspan> ~4,500–11,000/µL; normal ≠ no infection.</text>
+  <text x="36" y="610"><tspan class="b">Platelets:</tspan> ~150,000–450,000/µL; check for bleeding.</text>
+
+  <rect x="36" y="621" width="329" height="112" rx="7" fill="#e8f3ee" />
+  <text x="47" y="642" class="key">Glucose &lt;70 mg/dL · Treat per protocol</text>
+  <text x="47" y="660">Alert and safe to swallow: usually 15 g fast carbs.<tspan x="47" dy="16">Recheck in ~15 min; repeat if still low. After</tspan><tspan x="47" dy="16">correction, follow the meal or snack plan.</tspan><tspan x="47" dy="16">Unsafe swallow or significant impairment? Nothing</tspan><tspan x="47" dy="16">orally; get help and follow the rescue protocol.</tspan></text>
+
+  <text class="h" x="384" y="131">IV solutions &amp; line checks</text>
+  <text class="key" x="384" y="153">Isotonic · 0.9% NaCl or lactated Ringer’s</text>
+  <text x="384" y="170">Ordered volume replacement; assess for overload.</text>
+  <text class="key" x="384" y="191">Hypotonic · 0.45% NaCl</text>
+  <text x="384" y="208">Selected water needs; not initial shock resuscitation.</text>
+  <text class="key" x="384" y="229">D5W · Roughly isotonic in the bag</text>
+  <text x="384" y="246">Free water after metabolism; not for routine resuscitation.</text>
+  <text class="key" x="384" y="267">Hypertonic · 3% NaCl</text>
+  <text x="384" y="284">High-risk order: verify concentration, rate, route and labs.</text>
+  <text x="384" y="306"><tspan class="b">Trace bag → pump → site.</tspan> Verify solution, rate, labels,<tspan x="384" dy="16">channel and compatibility. Check site even without alarms.</tspan></text>
+
+  <rect x="384" y="333" width="336" height="43" rx="6" fill="#8a3528" />
+  <text x="552" y="352" text-anchor="middle" font-weight="bold" font-size="17" fill="#fff">IV leak suspected? Stop the infusion.</text>
+  <text x="552" y="368" text-anchor="middle" font-size="12.9" fill="#fff">Swelling, leaking, discomfort or poor flow</text>
+  <path d="M552 376v9m-88 7v-7h173v7" fill="none" stroke="#a35e4e" stroke-width="1.5" />
+  <rect x="384" y="391" width="160" height="111" rx="6" fill="#eaf4f1" stroke="#add1c5" />
+  <rect x="555" y="391" width="165" height="111" rx="6" fill="#faeee7" stroke="#dfb4a4" />
+  <text x="394" y="411" class="b">Nonvesicant confirmed</text>
+  <text x="394" y="429">Cool/pale, puffy site.<tspan x="394" dy="16">Remove peripheral</tspan><tspan x="394" dy="16">catheter per policy once</tspan><tspan x="394" dy="16">confirmed. Chart response.</tspan></text>
+  <text x="565" y="411" class="red">Vesicant or uncertain</text>
+  <text x="565" y="429"><tspan class="b">Do not flush. Leave</tspan><tspan x="565" dy="16">access in place initially.</tspan><tspan x="565" dy="16">Call clinician/pharmacy</tspan><tspan x="565" dy="16">for drug-specific care.</tspan></text>
+
+  <text x="384" y="524"><tspan class="b">Warm red tender vein:</tspan> stop; remove per policy.<tspan x="384" dy="16"><tspan class="b">Purulence/systemic signs:</tspan> check client/site; escalate.</tspan></text>
+  <text x="384" y="562"><tspan class="b">Alarm/resistance:</tspan> check client, site, clamps and tubing.<tspan x="384" dy="16">Never force a flush or keep silencing unresolved alarms.</tspan></text>
+  <text x="384" y="600"><tspan class="b">Dyspnea/crackles during IV:</tspan> assess breathing, call help,<tspan x="384" dy="16">sit up if tolerated, pause/stop per emergency protocol.</tspan><tspan x="384" dy="16">Preserve access as directed; reassess.</tspan></text>
+  <rect x="384" y="642" width="336" height="92" rx="6" fill="#faeee7" />
+  <text x="394" y="661" class="red" font-size="15">Transfusion reaction? Stop the blood.</text>
+  <text x="394" y="679">Fever/chills, dyspnea, hives, back pain or low BP.<tspan x="394" dy="16">Get help; notify provider and blood bank. Maintain</tspan><tspan x="394" dy="16">access with compatible saline and new tubing as</tspan><tspan x="394" dy="16">directed. Don’t flush original blood tubing or restart.</tspan></text>
+
+  <text class="h" x="739" y="131">Urine, bowel &amp; ostomy</text>
+  <text x="739" y="153"><tspan class="b">Stress:</tspan> cough/exertion → pelvic floor support as taught.<tspan x="739" dy="16"><tspan class="b">Urge:</tspan> sudden urge → void record, access and training.</tspan><tspan x="739" dy="16"><tspan class="b">Overflow:</tspan> dribbles, small voids, fullness → check last</tspan><tspan x="739" dy="16">void and assess retention; bladder scan per protocol.</tspan><tspan x="739" dy="16"><tspan class="b">Functional:</tspan> barrier to toilet → commode, clothing</tspan><tspan x="739" dy="16">changes, prompted toileting; not a convenience catheter.</tspan></text>
+  <text x="739" y="252"><tspan class="b">Low urine:</tspan> verify collection/time, kinks, retention,<tspan x="739" dy="16">perfusion and losses. No independent bolus or forced flush.</tspan></text>
+
+  <text class="key" x="739" y="291">Catheters &amp; specimens</text>
+  <text x="739" y="310">Insert indwelling aseptically with sterile gear in acute<tspan x="739" dy="16">care. Secure closed system; bag below bladder/off floor.</tspan><tspan x="739" dy="16">Keep tubing clear; reassess need and remove as authorized.</tspan></text>
+  <text x="739" y="365"><tspan class="b">Culture:</tspan> aseptic sampling port, never the drainage bag.<tspan x="739" dy="16"><tspan class="b">Clean catch:</tspan> midstream, no touching inside. Label/send.</tspan></text>
+  <text x="739" y="403"><tspan class="b">Timed urine:</tspan> discard first; collect all, including final void.<tspan x="739" dy="16">Follow storage instructions; report a missed sample.</tspan></text>
+  <text x="739" y="441"><tspan class="b">UTI:</tspan> dysuria/urgency, flank pain or systemic signs.<tspan x="739" dy="16">Odor, cloudy urine or confusion alone aren’t diagnostic.</tspan></text>
+
+  <text class="key" x="739" y="482">Abdomen and bowel decisions</text>
+  <text x="739" y="502">Inspect → auscultate → percuss → palpate (tender last).<tspan x="739" dy="16">Bowel sounds alone don’t establish readiness for feeds.</tspan></text>
+  <text x="739" y="541"><tspan class="b">Constipation:</tspan> check pattern, opioids, mobility and intake.<tspan x="739" dy="16">Severe pain, vomiting, distention or no gas/stool →</tspan><tspan x="739" dy="16">assess for obstruction before giving a laxative/enema.</tspan></text>
+  <text x="739" y="596"><tspan class="b">Impaction:</tspan> liquid seepage can surround retained stool.<tspan x="739" dy="16">Manual removal has vagal risk; needs authorization.</tspan></text>
+  <text x="739" y="634"><tspan class="b">Diarrhea:</tspan> check losses, blood, antibiotic timing and skin.<tspan x="739" dy="16">No independent antidiarrheal if infectious or bloody.</tspan></text>
+  <text x="739" y="672"><tspan class="b">GI bleed:</tspan> tarry stool, blood or coffee-ground emesis →<tspan x="739" dy="16">check perfusion; escalate urgently if unstable.</tspan></text>
+  <text x="739" y="710"><tspan class="b">Stoma:</tspan> moist pink/red; report pale/dusky/black. High<tspan x="739" dy="16">watery output depletes fluid; no output + pain → assess.</tspan></text>
+
+  <path d="M36 745H1087" stroke="#9cbab9" />
+  <text class="fine" x="36" y="764">Exam study aid • Adult values vary by lab. Follow orders, policy and scope; don’t independently correct a lab. Clinical checks: CDC hypoglycemia; eviQ extravasation.</text>
+</g><a id="cheat-sheet-publisher-footer" href="https://pathtoscrubs.com/exams/nln-nace-fon/"><text x="34" y="780.0" fill="#172b3d" font-family="Arial,Helvetica,sans-serif" font-size="13">© Tokenizer Inc. | https://pathtoscrubs.com/exams/nln-nace-fon/</text></a></svg>

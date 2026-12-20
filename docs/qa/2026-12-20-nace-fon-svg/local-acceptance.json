@@ -1,0 +1,25 @@
+{
+  "atUtc": "2026-12-20T02:35:13.163883+00:00",
+  "examId": "nln-nace-fon",
+  "scope": "Localdraftreference-deliveryonly",
+  "articleSha256": "93708d8329c20e89bc852ab5d3fe1996331636da402eaae5921478b1e590ed16",
+  "fullPdfSha256": "09c05085c01535f2eb732c72c70ff7b627ac82e104461ea9f4a40c71a87e05d5",
+  "compactPdfSha256": "abb3f56f923dfa90b506fcce07f3ff6483001155a037ace4dd647417d771a925",
+  "sheetCount": 6,
+  "fullPages": 38,
+  "compactPages": 6,
+  "dbAcceptance": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-svg-delivery-20261220-0211z/svg-acceptance.json",
+  "dbCheckpoint": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nln/nln-nace-fon/qa/growth-svg-delivery-20261220-0211z/checkpoint.json",
+  "productionBuild": "PASS;all7canonicalNACEpagesomittedasdraft",
+  "previewBuild": "PASS;isolateddraftpreviewonly",
+  "downloadHashes": "8of8canonicalbytesmatched",
+  "browser": "320/390mobilelayoutandcompactviewerpages1/3PASS;full-PDFbrowsercheckpendingextensionUI.",
+  "deployment": false,
+  "appBuild": false,
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  }
+}

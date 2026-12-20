@@ -26,8 +26,9 @@ Build practice around ordinary client care: breathing and circulation, fluids, n
 - [Exam blueprint](exam-blueprint/): connect the four process domains to practical work.
 - [Study plan](study-plan/): turn a missed decision into a focused follow-up task.
 - [Exam experience](exam-experience/): separate version facts from school and preparation claims.
+- [Cheat Sheet](cheat-sheet/): use the complete review, full PDF and printable SVG reference sheets.
 
-The question bank, worked public sample, complete review article and printable downloads are in preparation. No question count, practice availability or guaranteed admission outcome is claimed here.
+Use the review article and printable references for study. The question bank and worked public sample are in preparation.
 
 ## Official resources
 

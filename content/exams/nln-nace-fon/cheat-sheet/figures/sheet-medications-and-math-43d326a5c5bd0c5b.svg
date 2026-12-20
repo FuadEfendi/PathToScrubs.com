@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="nace5-title nace5-desc" class="nace5" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#17343e">
+  <title id="nace5-title">Medication safety and nursing calculations</title>
+  <desc id="nace5-desc">A portrait A4 reference with medication administration checkpoints, monitoring by drug class, route cues, worked medication and IV calculations, and examples of intake, output and weight interpretation.</desc>
+  <style>
+    .nace5 .k{font-size:12.5px;letter-spacing:1.5px;font-weight:bold;fill:#24655e}
+    .nace5 .h{font-size:21px;font-weight:bold;fill:#143641}
+    .nace5 .b{font-weight:bold}
+    .nace5 .teal{fill:#16645c;font-weight:bold}
+    .nace5 .red{fill:#882f22;font-weight:bold}
+    .nace5 .fine{font-size:12.4px;fill:#3e5960}
+  </style>
+  <rect width="794.0" height="1123.0" fill="#ffffff" /><g transform="translate(12.7266,0) scale(0.967943)"><rect width="794" height="1123" fill="#fff" />
+  <path d="M36 20H758" stroke="#277a70" stroke-width="3" />
+  <text class="k" x="36" y="40">NLN NACE FOUNDATIONS OF NURSING 1.2</text>
+  <text class="k" x="758" y="40" text-anchor="end">05 / 06</text>
+  <text x="36" y="81" font-size="36" font-weight="bold">Medication safety &amp; nursing calculations</text>
+  <text x="36" y="103">Verify the action before giving a dose. Reassess for intended effect and harm after giving it.</text>
+
+  <rect x="36" y="119" width="722" height="95" rx="8" fill="#eaf5f1" />
+  <path d="M216 119V214M397 119V214M577 119V214" stroke="#adcbc4" />
+  <text class="teal" x="47" y="140" font-size="15">1 · Check order &amp; MAR</text>
+  <text class="teal" x="228" y="140" font-size="15">2 · Prepare</text>
+  <text class="teal" x="409" y="140" font-size="15">3 · At bedside</text>
+  <text class="teal" x="589" y="140" font-size="15">4 · After dose</text>
+  <text x="47" y="158">Client, drug, dose, route,<tspan x="47" dy="16">time; allergies/reactions,</tspan><tspan x="47" dy="16">reason, last dose, labs and</tspan><tspan x="47" dy="16">hold rules. Clarify conflicts.</tspan></text>
+  <text x="228" y="158">Match label to MAR at<tspan x="228" dy="16">selection, prep, bedside.</tspan><tspan x="228" dy="16">Check expiry, strength after</tspan><tspan x="228" dy="16">mixing and double-checks.</tspan></text>
+  <text x="409" y="158">Two approved IDs, not bed.<tspan x="409" dy="16">Explain; scan plus checks.</tspan><tspan x="409" dy="16">Right to refuse: ask why,</tspan><tspan x="409" dy="16">assess risk and clarify.</tspan></text>
+  <text x="589" y="158">Chart actual dose, time,<tspan x="589" dy="16">route, site and checks.</tspan><tspan x="589" dy="16">Assess effect and harm;</tspan><tspan x="589" dy="16">record PRN indication/response.</tspan></text>
+
+  <text x="36" y="235"><tspan class="red">Error?</tspan> Protect and assess first → get help, notify and monitor → chart clinical facts and report the event separately.</text>
+  <text x="36" y="253">Document held, missed or declined care and follow-up; escalate a time-critical missed dose promptly.</text>
+  <text x="36" y="271"><tspan class="b">Write 0.5 mg, not .5 mg; 5 mg, not 5.0 mg; units, not U.</tspan> Avoid QD/QOD. Read back permitted verbal orders.</text>
+  <path d="M36 286H758M395 298V916" stroke="#9ebcb9" />
+
+  <text class="h" x="36" y="312">High-yield medication checks</text>
+  <text x="36" y="335"><tspan class="b">Insulin:</tspan> product, concentration, device, units, glucose<tspan x="36" dy="16">and meal timing. Clarify intake changes. Don’t share pens</tspan><tspan x="36" dy="16">or assume mixing is safe. Watch for hypoglycemia.</tspan></text>
+  <text x="36" y="390"><tspan class="b">Anticoagulants:</tspan> check bleeding, procedures and labs.<tspan x="36" dy="16">Warfarin: INR. Unfractionated heparin: specific protocol.</tspan><tspan x="36" dy="16">Watch GI bleeding, neurologic changes, ↓ Hb/platelets.</tspan></text>
+  <text x="36" y="445"><tspan class="b">Opioids/sedatives:</tspan> check last dose, alertness, breathing<tspan x="36" dy="16">and apnea risk. Hard to wake + slow breaths → hold,</tspan><tspan x="36" dy="16">call help, support breathing; naloxone per rescue protocol.</tspan><tspan x="36" dy="16">Keep checking; respiratory depression can recur.</tspan></text>
+  <text x="36" y="516"><tspan class="b">Diuretics/BP meds:</tspan> review volume, BP, pulse and<tspan x="36" dy="16">ordered limits. Loop ↓ K; K-sparing ↑ K. Review renal labs.</tspan><tspan x="36" dy="16"><tspan class="b">Digoxin:</tspan> pulse, renal function and K; new nausea,</tspan><tspan x="36" dy="16">visual changes or bradycardia/unusual rhythm → report.</tspan></text>
+  <text x="36" y="587"><tspan class="b">Antibiotics:</tspan> check reaction type, ordered culture timing<tspan x="36" dy="16">and IV rate. Watch acute allergy or severe diarrhea.</tspan></text>
+  <text x="36" y="626"><tspan class="b">Analgesics:</tspan> avoid duplicate acetaminophen in combination<tspan x="36" dy="16">products. For NSAIDs, review renal/GI and bleeding risks.</tspan></text>
+  <text x="36" y="665"><tspan class="b">IV concentrates:</tspan> verify scope, compatibility, dilution,<tspan x="36" dy="16">line, rate and monitoring. <tspan class="red">IV potassium: never by push.</tspan></tspan></text>
+
+  <text class="h" x="36" y="710">Route &amp; formulation cues</text>
+  <text x="36" y="734"><tspan class="b">ID 5–15°</tspan> bevel up · <tspan class="b">SC 45–90°</tspan> · <tspan class="b">IM 90°</tspan><tspan x="36" dy="16">Site, needle and aspiration depend on product and client.</tspan><tspan x="36" dy="16"><tspan class="b">Oral:</tspan> check NPO/swallow; verify splitting or crushing.</tspan><tspan x="36" dy="16">No routine crushing of extended-release or enteric-coated.</tspan><tspan x="36" dy="16"><tspan class="b">SL/buccal:</tspan> under tongue/against cheek as directed.</tspan><tspan x="36" dy="16"><tspan class="b">Eye:</tspan> inside lower conjunctival sac, not on cornea.</tspan><tspan x="36" dy="16"><tspan class="b">Ear:</tspan> adult/older child up and back; under ~3 down/back.</tspan><tspan x="36" dy="16">Don’t let the dropper tip touch eye or ear.</tspan><tspan x="36" dy="16"><tspan class="b">Patch:</tspan> count/remove old as due; gloves, rotate, label.</tspan><tspan x="36" dy="16">Avoid heat. Don’t cut unless specifically approved.</tspan><tspan x="36" dy="16"><tspan class="b">Rectal/vaginal:</tspan> verify route, positioning, consent,</tspan><tspan x="36" dy="16">privacy and contraindications.</tspan></text>
+
+  <text class="h" x="407" y="312">Calculations: units first</text>
+  <text x="407" y="335">Requested unit → convert → cancel units → round last.</text>
+  <rect x="407" y="346" width="351" height="64" rx="7" fill="#214e59" />
+  <text x="582" y="373" text-anchor="middle" font-size="17" font-weight="bold" fill="#fff">Amount = (ordered dose ÷ dose on hand)</text>
+  <text x="582" y="394" text-anchor="middle" font-size="15" fill="#fff">× quantity containing the dose on hand</text>
+  <text x="407" y="435"><tspan class="b">1 kg ≈ 2.2 lb;</tspan> 154 lb ÷ 2.2 ≈ 70 kg<tspan x="407" dy="17">1 g = 1,000 mg; 1 mg = 1,000 mcg</tspan><tspan x="407" dy="17">1 L = 1,000 mL; 1 h = 60 min (45 min = 0.75 h)</tspan><tspan x="407" dy="17">1 fl oz ≈ 30 mL; 1 tsp = 5 mL; 1 tbsp = 15 mL</tspan><tspan x="407" dy="17">Use calibrated mL devices, not household spoons.</tspan><tspan x="407" dy="17">°F = (°C × 9/5) + 32; °C = (°F − 32) × 5/9</tspan><tspan x="407" dy="17">0015 = 12:15 a.m. · 1215 = 12:15 p.m. · 2015 = 8:15 p.m.</tspan><tspan x="407" dy="17">Check the date across midnight.</tspan></text>
+
+  <text class="h" x="407" y="583">Worked setups</text>
+  <text x="407" y="607"><tspan class="b">Tablets:</tspan> 650 mg ÷ 325 mg/tab = 2 tablets.<tspan x="407" dy="16"><tspan class="b">Liquid:</tspan> 0.25 g = 250 mg. (250 ÷ 125) × 5 = 10 mL</tspan><tspan x="407" dy="16">when the supply is 125 mg in 5 mL.</tspan></text>
+  <text x="407" y="661"><tspan class="b">Per dose:</tspan> 4 mg/kg/dose × 20 kg = 80 mg/dose.<tspan x="407" dy="16"><tspan class="b">Per day:</tspan> 10 mg/kg/day × 70 kg = 700 mg/day;</tspan><tspan x="407" dy="16">two equal doses → 350 mg/dose.</tspan></text>
+  <text x="407" y="715"><tspan class="b">Range:</tspan> 4–6 mg/kg/dose × 20 kg = 80–120 mg/dose.<tspan x="407" dy="16">125 mg/dose is outside range. Verify; don’t round it in.</tspan></text>
+  <text x="407" y="753"><tspan class="b">Pump (mL/h):</tspan> mL ÷ h = 1,000 ÷ 8 = 125.<tspan x="407" dy="16"><tspan class="b">Gravity (gtt/min):</tspan> mL × tubing gtt/mL ÷ minutes.</tspan><tspan x="407" dy="16">500 × 15 ÷ 240 = 31.25 → 31 gtt/min. Same bag:</tspan><tspan x="407" dy="16">125 mL/h on pump. Read tubing label; don’t “catch up.”</tspan></text>
+  <text x="407" y="823"><tspan class="b">Infused:</tspan> rate × hours = 60 × 5 = 300 mL if constant.<tspan x="407" dy="16"><tspan class="b">Time left:</tspan> remaining mL ÷ rate = 300 ÷ 75 = 4 h.</tspan><tspan x="407" dy="16">1430 → 1830 if uninterrupted. With pauses or changes,</tspan><tspan x="407" dy="16">use actual delivered volume or calculate by interval.</tspan></text>
+  <text x="407" y="895" class="teal">Fractional tablet? Verify you can split it safely.</text>
+
+  <rect x="36" y="928" width="722" height="140" rx="8" fill="#eef5f7" />
+  <path d="M396 940V1056" stroke="#c2d4d9" />
+  <text x="48" y="953" font-size="16" class="b">Net measured balance = intake − output</text>
+  <text x="48" y="975">1,200 − 900 = +300 mL; not proof of overload.<tspan x="48" dy="16">In: actual oral fluids, ice (often half unmelted), tube</tspan><tspan x="48" dy="16">feeds/flushes, IV fluids/med volumes and blood.</tspan><tspan x="48" dy="16">Out: urine, liquid stool, emesis, suction and drains.</tspan><tspan x="48" dy="16">Subtract irrigant for true output; insensible losses</tspan><tspan x="48" dy="16">are not directly measured.</tspan></text>
+  <text x="408" y="953" font-size="16" class="b">Urine rate = urine mL ÷ (kg × hours)</text>
+  <text x="408" y="975">90 ÷ (70 × 3) ≈ 0.43 mL/kg/h. Sustained &lt;0.5<tspan x="408" dy="16">in an adult is concerning. Check collection, perfusion</tspan><tspan x="408" dy="16">and report parameters; don’t wait if unstable.</tspan><tspan x="408" dy="16">Short-term fluid shift: 1 kg ≈ 1 L. For urine alone,</tspan><tspan x="408" dy="16">1 g ≈ 1 mL after subtracting dry brief weight.</tspan></text>
+
+  <text class="fine" x="36" y="1093">Exam study aid • Arithmetic drills are not orders. Round per the item, device and policy; use verified weight in kg for dosing.</text>
+</g><a id="cheat-sheet-publisher-footer" href="https://pathtoscrubs.com/exams/nln-nace-fon/"><text x="34" y="1109.0" fill="#172b3d" font-family="Arial,Helvetica,sans-serif" font-size="13">© Tokenizer Inc. | https://pathtoscrubs.com/exams/nln-nace-fon/</text></a></svg>

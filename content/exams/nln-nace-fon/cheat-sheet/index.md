@@ -13,7 +13,7 @@ lastmod: "2026-12-20"
 math: true
 ---
 
-[Download the full NACE-FON review](nln-nace-fon-cheat-sheet-full.pdf) — 38 pages, 943 KiB.
+[Download the compact printable reference sheets](nln-nace-fon-cheat-sheet.pdf) — 6 A4 pages, 1,149 KiB. · [Download the full NACE-FON review](nln-nace-fon-cheat-sheet-full.pdf) — 38 pages, 943 KiB.<br>Individual SVGs: [1. Exam decisions](figures/sheet-exam-decisions-77120e157325f205.svg) · [2. Vitals and response](figures/sheet-vitals-and-response-38ea32fb845f39cd.svg) · [3. Fluids, IV and elimination](figures/sheet-fluids-iv-elimination-5853db588c2f233a.svg) · [4. Bedside safety](figures/sheet-bedside-safety-3e891328d153f5f8.svg) · [5. Medications and calculations](figures/sheet-medications-and-math-43d326a5c5bd0c5b.svg) · [6. Person-centred care](figures/sheet-person-centered-care-b18022d3d5c36276.svg)
 
 Use this cheat sheet to prepare for the NLN NACE Foundations of Nursing exam by practicing nursing-process decisions in the Quick Review and checking clinical cues, procedures, and calculations in the Quick Reference.
 

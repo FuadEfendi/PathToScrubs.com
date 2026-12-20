@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="nace2-title nace2-desc" class="nace2" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#17343e">
+  <title id="nace2-title">Vital signs, oxygen and immediate response</title>
+  <desc id="nace2-desc">An A4 landscape quick reference comparing adult vital signs and measurement pitfalls, orthostatic timing, emergency breathing and circulation choices, oxygen devices, and perioperative surveillance.</desc>
+  <style>
+    .nace2 .k{font-size:12.5px;letter-spacing:1.5px;font-weight:bold;fill:#24655e}
+    .nace2 .h{font-size:21px;font-weight:bold;fill:#133641}
+    .nace2 .b{font-weight:bold}
+    .nace2 .key{font-size:14px;font-weight:bold;fill:#155e61}
+    .nace2 .red{fill:#882f22;font-weight:bold}
+    .nace2 .fine{font-size:12.4px;fill:#3e5960}
+  </style>
+  <rect width="1123.0" height="794.0" fill="#ffffff" /><g transform="translate(25.4584,0) scale(0.954660)"><rect width="1123" height="794" fill="#fff" />
+  <text class="k" x="36" y="44">NLN NACE FOUNDATIONS OF NURSING 1.2</text>
+  <text class="k" x="1087" y="44" text-anchor="end">02 / 06</text>
+  <text x="36" y="80" font-size="36" font-weight="bold">Vital signs, oxygen &amp; immediate response</text>
+  <text x="36" y="103">Compare with baseline and ordered targets. If effort, alertness or perfusion worsens, act on the client’s condition, not just the monitor.</text>
+
+  <path d="M364 117V734M747 117V734" stroke="#c3d3d7" />
+  <text class="h" x="36" y="132">Adult reference points</text>
+  <text class="key" x="36" y="157">Oral temperature · 36.5–37.5 °C</text>
+  <text x="36" y="176">97.7–99.5 °F; fever often ≥38 °C (100.4 °F).<tspan x="36" dy="16">Record route; oral intake can affect readings.</tspan><tspan x="36" dy="16">No fixed route correction. Illness may lack fever.</tspan></text>
+  <text class="key" x="36" y="233">Pulse · 60–100/min at rest</text>
+  <text x="36" y="252">Rate, rhythm, strength. Count a full minute if<tspan x="36" dy="16">irregular or required. Use apical when indicated.</tspan></text>
+  <text class="key" x="36" y="293">Respirations · 12–20/min at rest</text>
+  <text x="36" y="312">Count discreetly; a full minute if irregular. Note<tspan x="36" dy="16">depth, effort, pattern, speech and alertness.</tspan></text>
+  <text class="key" x="36" y="352">BP · Normal: SBP &lt;120 and DBP &lt;80 mm Hg</text>
+  <text x="36" y="371">SBP &lt;90 or symptomatic fall is concerning.<tspan x="36" dy="16">Correct cuff (too small can read high); support arm</tspan><tspan x="36" dy="16">at heart level. Honor access/arm restrictions.</tspan><tspan x="36" dy="16">Recheck odd readings if stable; act fast for shock.</tspan></text>
+  <text class="key" x="36" y="444">SpO₂ · Often 95–100% at sea level</text>
+  <text x="36" y="463">Use the ordered target (e.g., 88–92% for some<tspan x="36" dy="16">at risk of hypercapnia). Chart room air or device</tspan><tspan x="36" dy="16">and setting. Motion, low perfusion, nail products</tspan><tspan x="36" dy="16">and skin pigmentation bias can distort readings.</tspan><tspan x="36" dy="16">Check the signal and client. SpO₂ ≠ ventilation.</tspan></text>
+  <text class="key" x="36" y="552">Pain · Self-report first, often 0–10</text>
+  <text x="36" y="571">Ask onset, site, quality, timing, modifiers, function.<tspan x="36" dy="16">If nonverbal, use a behavior tool (face, guarding,</tspan><tspan x="36" dy="16">vocalization, activity) and compare with baseline.</tspan></text>
+  <text class="key" x="36" y="624">Orthostatics · Record BP and pulse at each point</text>
+  <g fill="#e8f3f4">
+    <rect x="36" y="635" width="99" height="34" rx="5" />
+    <rect x="146" y="635" width="99" height="34" rx="5" />
+    <rect x="256" y="635" width="99" height="34" rx="5" />
+  </g>
+  <path d="M136 652h9m-4-3 4 3-4 3m105-3h9m-4-3 4 3-4 3" fill="none" stroke="#33766f" stroke-width="1.4" />
+  <text x="85" y="649" text-anchor="middle" class="b" font-size="12.7">SUPINE</text>
+  <text x="85" y="663" text-anchor="middle" font-size="12.7">after ~5 min</text>
+  <text x="195" y="649" text-anchor="middle" class="b" font-size="12.7">STANDING</text>
+  <text x="195" y="663" text-anchor="middle" font-size="12.7">at ~1 min</text>
+  <text x="305" y="649" text-anchor="middle" class="b" font-size="12.7">STANDING</text>
+  <text x="305" y="663" text-anchor="middle" font-size="12.7">at ~3 min</text>
+  <text x="36" y="689">Fall ≥20 systolic or ≥10 diastolic mm Hg within<tspan x="36" dy="16">3 min of standing. Time both checks from standing.</tspan><tspan x="36" dy="16">If presyncopal, help to safety; don’t finish the test.</tspan></text>
+
+  <text class="h" x="373" y="132">Emergency response</text>
+  <rect x="373" y="144" width="365" height="219" rx="8" fill="#faeee8" />
+  <text x="385" y="167" class="red" font-size="16">Unresponsive adult</text>
+  <text x="385" y="187">Safe scene → check response; call/send for help + AED.</text>
+  <text x="385" y="205">Check breathing + pulse together for ≤10 s if trained.</text>
+  <text x="385" y="222" class="b">Gasping is not normal breathing. Nothing by mouth.</text>
+  <path d="M555 228v6m-88 5v-5h177v5" fill="none" stroke="#ae6857" stroke-width="1.5" />
+  <rect x="385" y="239" width="163" height="56" rx="5" fill="#fff" stroke="#d6b0a3" />
+  <rect x="563" y="239" width="163" height="56" rx="5" fill="#fff" stroke="#d6b0a3" />
+  <text x="394" y="260" class="red">No definite pulse</text>
+  <text x="394" y="278">Start CPR; use AED ASAP.</text>
+  <text x="572" y="256" class="b" font-size="13.2">Pulse, no normal breaths</text>
+  <text x="572" y="273" font-size="13.2">Ventilate per BLS;</text>
+  <text x="572" y="289" font-size="13.2">reassess pulse.</text>
+  <text x="385" y="317" class="b" font-size="16">Adult CPR: 100–120/min · 5–6 cm (2–2.4 in)</text>
+  <text x="385" y="336">Full recoil, few pauses; 30:2 before advanced airway<tspan x="385" dy="16">if trained/equipped. Follow AED and verified code orders.</tspan></text>
+  <text class="key" x="373" y="387">Awake with new breathing difficulty</text>
+  <text x="373" y="405">Stay; assess effort and alertness. Sit upright if tolerated.<tspan x="373" dy="16">Support per order/protocol; activate help per severity.</tspan></text>
+  <text class="key" x="373" y="444">Choking</text>
+  <text x="373" y="462">Effective cough: encourage and watch. If ineffective or<tspan x="373" dy="16">can’t speak/breathe → trained rescue. No blind sweeps.</tspan></text>
+  <text class="key" x="373" y="500">Suspected stroke</text>
+  <text x="373" y="518">Activate response; note last known well. Protect airway;<tspan x="373" dy="16">check glucose per protocol only if no delay. Keep NPO.</tspan></text>
+  <text class="key" x="373" y="556">Chest pressure, dyspnea, sweats or syncope</text>
+  <text x="373" y="574">Stop exertion, stay, assess rapidly and escalate.</text>
+  <text class="key" x="373" y="597">Shock or acute blood loss</text>
+  <text x="373" y="615">Weak pulses, cool skin, tachycardia, ↓ alertness/output:<tspan x="373" dy="16">call help; control external bleeding as indicated. Don’t</tspan><tspan x="373" dy="16">wait for marked hypotension.</tspan></text>
+  <text class="key" x="373" y="670">Possible DVT vs. pulmonary embolism</text>
+  <text x="373" y="688">Unilateral warmth, swelling or pain → report. No massage<tspan x="373" dy="16">or compression on the symptomatic limb pending review.</tspan><tspan x="373" dy="16">Sudden dyspnea, pleuritic pain or collapse → emergency.</tspan></text>
+
+  <text class="h" x="756" y="132">Oxygen device checks</text>
+  <text class="key" x="756" y="156">Conventional cannula · 1–6 L/min</text>
+  <text x="756" y="174">Check fit, flow, skin and effort; delivered O₂ varies.</text>
+  <text class="key" x="756" y="198">Simple mask · 5–10 L/min</text>
+  <text x="756" y="216">Use device minimum (usually ≥5) to limit rebreathing.</text>
+  <text class="key" x="756" y="240">Venturi · Controlled concentration</text>
+  <text x="756" y="258">Match adapter and specified flow; keep air ports open.</text>
+  <text class="key" x="756" y="282">Nonrebreather · 10–15 L/min per device/protocol</text>
+  <text x="756" y="300">Prefill reservoir, prevent collapse during inhalation,<tspan x="756" dy="16">and prepare for further support if needed.</tspan></text>
+  <text x="756" y="339">No flames/smoking; secure cylinders. Rising effort,<tspan x="756" dy="16">O₂ needs or drowsiness → escalate even near target.</tspan><tspan x="756" dy="16">Suction only as needed and when trained/authorized.</tspan></text>
+  <path d="M756 388H1087" stroke="#9cbab9" />
+  <text class="h" x="756" y="414">Perioperative decisions</text>
+  <text x="756" y="439"><tspan class="b">Before:</tspan> identity, site, procedure, consent/time-out.<tspan x="756" dy="16">Check last intake, allergies, meds and baseline. Stop</tspan><tspan x="756" dy="16">for discrepancies; teach before sedation.</tspan></text>
+  <text x="756" y="494"><tspan class="b">After:</tspan> airway, breathing, O₂, perfusion, sedation,<tspan x="756" dy="16">incision/drains. Compare handoff. New chest pain,</tspan><tspan x="756" dy="16">respiratory depression or bleeding outranks routine.</tspan></text>
+  <text x="756" y="549"><tspan class="b">Prevent:</tspan> slow inhale on spirometer (don’t blow);<tspan x="756" dy="16">cough/splint, reposition, mobilize and use ordered</tspan><tspan x="756" dy="16">VTE prevention. Reassess tolerance and bleeding.</tspan></text>
+  <text x="756" y="604"><tspan class="b">Comfort:</tspan> set functional pain goal. Check PRN timing,<tspan x="756" dy="16">alertness and breathing. Use positioning or splinting.</tspan><tspan x="756" dy="16">Recheck pain during activity and look for harm.</tspan></text>
+  <text x="756" y="659"><tspan class="b">Rest:</tspan> reduce noise and cluster nonurgent care.<tspan x="756" dy="16">Watch apnea or nighttime desaturation with sedatives.</tspan></text>
+  <text x="756" y="698"><tspan class="b">Discharge:</tspan> check intake/voiding; use teach-back on<tspan x="756" dy="16">activity, pain meds, wound care and warning signs.</tspan></text>
+
+  <path d="M36 744H1087" stroke="#9cbab9" />
+  <text class="fine" x="36" y="764">Exam study aid • Common adult references, not universal targets. Follow orders, policy, scope and training. Timing: CDC STEADI. CPR: AHA adult BLS.</text>
+</g><a id="cheat-sheet-publisher-footer" href="https://pathtoscrubs.com/exams/nln-nace-fon/"><text x="34" y="780.0" fill="#172b3d" font-family="Arial,Helvetica,sans-serif" font-size="13">© Tokenizer Inc. | https://pathtoscrubs.com/exams/nln-nace-fon/</text></a></svg>

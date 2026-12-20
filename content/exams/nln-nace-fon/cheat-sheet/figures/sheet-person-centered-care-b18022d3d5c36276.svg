@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="nace6-title nace6-desc" class="nace6" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#17343e">
+  <title id="nace6-title">Nutrition, communication and care across the lifespan</title>
+  <desc id="nace6-desc">A portrait A4 quick reference showing safe nutrition and swallowing decisions, communication accommodations, developmental approaches from infancy through older adulthood, mental health priorities, and care through chronic illness and loss.</desc>
+  <style>
+    .nace6 .k{font-size:12.5px;letter-spacing:1.5px;font-weight:bold;fill:#24655e}
+    .nace6 .h{font-size:21px;font-weight:bold;fill:#143641}
+    .nace6 .b{font-weight:bold}
+    .nace6 .card{font-size:13.6px;font-weight:bold;fill:#185e62}
+    .nace6 .red{fill:#882f22;font-weight:bold}
+    .nace6 .fine{font-size:12.4px;fill:#3e5960}
+  </style>
+  <rect width="794.0" height="1123.0" fill="#ffffff" /><g transform="translate(12.7266,0) scale(0.967943)"><rect width="794" height="1123" fill="#fff" />
+  <text class="k" x="36" y="40">NLN NACE FOUNDATIONS OF NURSING 1.2</text>
+  <text class="k" x="758" y="40" text-anchor="end">06 / 06</text>
+  <text x="36" y="81" font-size="35" font-weight="bold">Nutrition, communication &amp; life stages</text>
+  <text x="36" y="104">Protect swallowing and autonomy. Match communication, support and goals to the person, not to a label.</text>
+  <path d="M36 115H758M395 127V460" stroke="#a6c2bd" />
+
+  <text class="h" x="36" y="140">Nutrition &amp; swallow safety</text>
+  <text x="36" y="164"><tspan class="b">Nutrition risk:</tspan> assess intake, weight change, food access,<tspan x="36" dy="16">preferences, chewing/swallowing and meal prep. Albumin</tspan><tspan x="36" dy="16">alone isn’t a nutrition assessment. Record actual intake.</tspan></text>
+  <text x="36" y="219"><tspan class="b">Diet/NPO:</tspan> check ordered texture, nutrients, fluids and<tspan x="36" dy="16">allergies. Ask about cultural options. Clarify NPO start</tspan><tspan x="36" dy="16">and whether meds or sips are allowed; offer mouth care.</tspan></text>
+  <text x="36" y="274"><tspan class="b">Oral feeding:</tspan> confirm tray/identity; upright, small bites,<tspan x="36" dy="16">ordered texture/thickness. Support safe self-feeding.</tspan><tspan x="36" dy="16">Wet voice, cough, pocketing or dyspnea → pause/assess.</tspan><tspan x="36" dy="16">No cough ≠ safe swallow. No universal straw/chin tuck.</tspan><tspan x="36" dy="16"><tspan class="red">New stroke:</tspan> hold all oral intake until cleared as required.</tspan></text>
+  <text x="36" y="361"><tspan class="b">Tube feeds:</tspan> initial blind placement usually requires X-ray<tspan x="36" dy="16">per policy. Use approved ongoing checks/external length.</tspan><tspan x="36" dy="16">Raise HOB 30–45° if allowed. Hold if placement is uncertain</tspan><tspan x="36" dy="16">or aspiration is suspected. No air “whoosh” test.</tspan></text>
+  <text x="36" y="432"><tspan class="b">Tube meds:</tspan> verify each product; give separately and<tspan x="36" dy="16">flush as ordered. Count flushes and check interactions.</tspan><tspan x="36" dy="16">Don’t mix with formula or crush ER/EC without verification.</tspan></text>
+
+  <text class="h" x="407" y="140">Adapt the conversation</text>
+  <text x="407" y="164">“What worries you most?” Avoid false reassurance.<tspan x="407" dy="16">Acknowledge grief or anger and allow silence. Offer real</tspan><tspan x="407" dy="16">choices: “Which part would you like to do yourself?”</tspan></text>
+  <text x="407" y="219">If declining: “What makes this hard right now?” Ask<tspan x="407" dy="16">about diet, touch, rituals and privacy; offer interpreter</tspan><tspan x="407" dy="16">or spiritual support. Don’t infer needs from eye contact</tspan><tspan x="407" dy="16">or group identity.</tspan></text>
+  <text x="407" y="290"><tspan class="b">Language:</tspan> qualified interpreter; address the client.<tspan x="407" dy="16"><tspan class="b">Hearing:</tspan> face in light, reduce noise, use preferred aids.</tspan><tspan x="407" dy="16"><tspan class="b">Vision:</tspan> identify before touch; orient to call light and tray.</tspan><tspan x="407" dy="16"><tspan class="b">Aphasia:</tspan> one question, visual/yes-no aids, time to reply.</tspan><tspan x="407" dy="16">Difficulty speaking doesn’t establish incapacity.</tspan></text>
+  <text x="407" y="377"><tspan class="b">Teach-back:</tspan> “Show me how you’ll do this at home.”<tspan x="407" dy="16">Can explain but can’t open supplies? Adapt the setup or</tspan><tspan x="407" dy="16">arrange help; recheck performance before discharge.</tspan></text>
+  <text x="407" y="432"><tspan class="b">Suspected abuse:</tspan> ensure safety and privacy; listen<tspan x="407" dy="16">without leading. Chart facts/quotes and report as required.</tspan><tspan x="407" dy="16">Don’t investigate alone, confront or promise secrecy.</tspan></text>
+
+  <text class="h" x="36" y="497">Match care to the developmental level</text>
+  <g fill="#eaf4f1">
+    <rect x="36" y="508" width="173" height="78" rx="6" />
+    <rect x="219" y="508" width="173" height="78" rx="6" />
+    <rect x="402" y="508" width="173" height="78" rx="6" />
+    <rect x="585" y="508" width="173" height="78" rx="6" />
+    <rect x="36" y="593" width="173" height="78" rx="6" />
+    <rect x="219" y="593" width="173" height="78" rx="6" />
+    <rect x="402" y="593" width="173" height="78" rx="6" />
+    <rect x="585" y="593" width="173" height="78" rx="6" />
+  </g>
+  <text class="card" x="46" y="527">Infant · Trust</text>
+  <text class="card" x="229" y="527">Toddler · Autonomy</text>
+  <text class="card" x="412" y="527">Preschool · Initiative</text>
+  <text class="card" x="595" y="527">School-age · Competence</text>
+  <text x="46" y="545">Reliable comfort; caregivers.<tspan x="46" dy="16">Sleep supine on firm, flat</tspan><tspan x="46" dy="16">surface; no loose bedding.</tspan></text>
+  <text x="229" y="545">Two safe choices, brief<tspan x="229" dy="16">words and familiar objects.</tspan><tspan x="229" dy="16">Prevent falls and choking.</tspan></text>
+  <text x="412" y="545">Play and show the steps.<tspan x="412" dy="16">Use concrete words; illness</tspan><tspan x="412" dy="16">is not punishment.</tspan></text>
+  <text x="595" y="545">Explain how/why; offer<tspan x="595" dy="16">real tasks and praise effort.</tspan><tspan x="595" dy="16">Make room for questions.</tspan></text>
+  <text class="card" x="46" y="612">Adolescent · Identity</text>
+  <text class="card" x="229" y="612">Young adult</text>
+  <text class="card" x="412" y="612">Midlife · Contribution</text>
+  <text class="card" x="595" y="612">Older adult · Adaptation</text>
+  <text x="46" y="630">Talk directly; privacy as<tspan x="46" dy="16">allowed. Explain limits;</tspan><tspan x="46" dy="16">ask about safety, no blame.</tspan></text>
+  <text x="229" y="630">Relationships, work and<tspan x="229" dy="16">finances. Include chosen</tspan><tspan x="229" dy="16">supports with consent.</tspan></text>
+  <text x="412" y="630">Ask about work, stress and<tspan x="412" dy="16">caregiving. Plan around</tspan><tspan x="412" dy="16">actual responsibilities.</tspan></text>
+  <text x="595" y="630">Check usual function, falls,<tspan x="595" dy="16">sensory aids and medicines.</tspan><tspan x="595" dy="16">New confusion isn’t aging.</tspan></text>
+  <text x="36" y="692">Use age-specific vital signs and equipment for children. Developmental themes guide care; they don’t determine capacity.</text>
+
+  <path d="M36 706H758M395 718V1064" stroke="#a6c2bd" />
+  <text class="h" x="36" y="734">Mental health: safety &amp; cause</text>
+  <text class="h" x="407" y="734">Chronic illness, goals &amp; loss</text>
+  <text x="36" y="758"><tspan class="b">Delirium:</tspan> acute, fluctuating attention or alertness; can be<tspan x="36" dy="16">quiet. Check illness/meds, report, orient and use aids.</tspan><tspan x="36" dy="16"><tspan class="b">Dementia:</tspan> gradual decline; familiar routines help.</tspan><tspan x="36" dy="16">Sudden change even with dementia → assess for delirium.</tspan></text>
+  <text x="36" y="829"><tspan class="b">Depression:</tspan> persistent low mood or loss of interest.<tspan x="36" dy="16"><tspan class="red">Self-harm concern:</tspan> ask directly about thoughts, intent,</tspan><tspan x="36" dy="16">plan and safety. If imminent, stay or ensure observation,</tspan><tspan x="36" dy="16">secure the area and get help. Don’t rely on a promise.</tspan></text>
+  <text x="36" y="900"><tspan class="b">Hallucinations:</tspan> check for commands to harm. Validate<tspan x="36" dy="16">distress, not perception: “I can see it’s frightening.”</tspan><tspan x="36" dy="16"><tspan class="b">Agitation:</tspan> consider pain, hypoxia, delirium or withdrawal.</tspan><tspan x="36" dy="16">Use calm short cues, space and a safe exit; get help early.</tspan></text>
+  <text x="36" y="971"><tspan class="b">Alcohol/sedative withdrawal:</tspan> tremor, sweat, agitation<tspan x="36" dy="16">or confusion after reduction. Escalate; seizure risk.</tspan><tspan x="36" dy="16"><tspan class="b">Opioid toxicity:</tspan> slow breaths + reduced alertness;</tspan><tspan x="36" dy="16">pupils need not be pinpoint. Emergency help, ventilation</tspan><tspan x="36" dy="16">support, naloxone per protocol and reassessment.</tspan></text>
+
+  <text x="407" y="758">Plan around baseline, goals, support, home setup, food,<tspan x="407" dy="16">meds and transport. Ask what helped before; offer</tspan><tspan x="407" dy="16">achievable choices that preserve control and privacy.</tspan></text>
+  <text x="407" y="813"><tspan class="b">Palliative:</tspan> symptom and quality-of-life support can<tspan x="407" dy="16">coexist with disease-directed treatment. Reassess relief.</tspan></text>
+  <text x="407" y="852"><tspan class="b">Hospice:</tspan> comfort-focused care for eligible clients.<tspan x="407" dy="16">Medicare: prognosis about 6 months or less if illness</tspan><tspan x="407" dy="16">follows its usual course; recertification is possible.</tspan><tspan x="407" dy="16"><tspan class="b">DNR:</tspan> limits resuscitation as ordered, not routine care</tspan><tspan x="407" dy="16">or symptom relief. Verify other treatment limits.</tspan></text>
+  <text x="407" y="939"><tspan class="b">Last days:</tspan> intake, breathing and alertness can change.<tspan x="407" dy="16">Offer mouth care, positioning and relief; don’t force</tspan><tspan x="407" dy="16">oral intake. Explain changes and whom to call.</tspan></text>
+  <text x="407" y="994"><tspan class="b">Grief:</tspan> can begin before death; no required sequence.<tspan x="407" dy="16">Offer presence, practical help and preferred rituals.</tspan></text>
+  <text x="407" y="1033"><tspan class="b">After death:</tspan> verify pronouncement, donation and<tspan x="407" dy="16">medical examiner rules before removing lines. Preserve</tspan><tspan x="407" dy="16">dignity, verify ID and secure/document belongings.</tspan></text>
+
+  <text class="fine" x="36" y="1094">Exam study aid • Follow orders, local policy and scope. Hospice eligibility reference: CMS Medicare hospice benefit.</text>
+</g><a id="cheat-sheet-publisher-footer" href="https://pathtoscrubs.com/exams/nln-nace-fon/"><text x="34" y="1109.0" fill="#172b3d" font-family="Arial,Helvetica,sans-serif" font-size="13">© Tokenizer Inc. | https://pathtoscrubs.com/exams/nln-nace-fon/</text></a></svg>

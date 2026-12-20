@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="nace4-title nace4-desc" class="nace4" font-family="Arial, Helvetica, sans-serif" font-size="13.5" fill="#17343e">
+  <title id="nace4-title">Bedside safety: Infection prevention, mobility and wounds</title>
+  <desc id="nace4-desc">A landscape A4 sheet with a four-column precautions matrix, hand hygiene and asepsis sequences, mobility and emergency safety rules, and a pressure-injury and surgical wound decision table.</desc>
+  <style>
+    .nace4 .k{font-size:12.5px;letter-spacing:1.5px;font-weight:bold;fill:#24655e}
+    .nace4 .h{font-size:21px;font-weight:bold;fill:#143641}
+    .nace4 .b{font-weight:bold}
+    .nace4 .key{font-size:15.5px;font-weight:bold;fill:#16645c}
+    .nace4 .red{fill:#882f22;font-weight:bold}
+    .nace4 .fine{font-size:12.4px;fill:#3e5960}
+  </style>
+  <rect width="1123.0" height="794.0" fill="#ffffff" /><g transform="translate(25.4584,0) scale(0.954660)"><rect width="1123" height="794" fill="#fff" />
+  <text class="k" x="36" y="44">NLN NACE FOUNDATIONS OF NURSING 1.2</text>
+  <text class="k" x="1087" y="44" text-anchor="end">04 / 06</text>
+  <text x="36" y="80" font-size="36" font-weight="bold">Bedside safety: Infection, mobility &amp; wounds</text>
+  <text x="36" y="103">Choose protection before the task; check afterwards whether the client, equipment and environment are still safe.</text>
+
+  <text class="h" x="36" y="131">Standard for everyone. Add precautions for the route of transmission.</text>
+  <rect x="36" y="143" width="1051" height="102" rx="7" fill="#eaf4f1" />
+  <path d="M296 143V245M558 143V245M821 143V245" stroke="#afccc4" />
+  <text class="key" x="48" y="165">Standard · All clients</text>
+  <text x="48" y="185">Clean hands; PPE for expected fluid,<tspan x="48" dy="16">mucosa or nonintact skin contact.</tspan><tspan x="48" dy="16">Safe injections and sharps, respiratory</tspan><tspan x="48" dy="16">hygiene, equipment and room cleaning.</tspan></text>
+  <text class="key" x="308" y="165">Contact · Gown + gloves</text>
+  <text x="308" y="185"><tspan font-style="italic">C. difficile</tspan>, uncontrolled drainage.<tspan x="308" dy="16">Wear on entry as indicated. Dedicate</tspan><tspan x="308" dy="16">or disinfect equipment. Follow enteric</tspan><tspan x="308" dy="16">precautions and sporicidal cleaning.</tspan></text>
+  <text class="key" x="570" y="165">Droplet · Medical mask</text>
+  <text x="570" y="185">Influenza, pertussis: mask on entry;<tspan x="570" dy="16">add eye protection or PPE as indicated.</tspan><tspan x="570" dy="16">If transport needed, mask the client if</tspan><tspan x="570" dy="16">tolerated and tell the receiving area.</tspan></text>
+  <text class="key" x="833" y="165">Airborne · Fit-tested respirator</text>
+  <text x="833" y="185">Pulmonary TB, measles: isolation room,<tspan x="833" dy="16">door shut. N95+ on before entry; off after</tspan><tspan x="833" dy="16">exit/door closure. Limit transport; mask</tspan><tspan x="833" dy="16">client if tolerated. Varicella: add Contact.</tspan></text>
+
+  <text class="key" x="36" y="270">Clean hands &amp; handle PPE</text>
+  <text x="36" y="290">Before contact/asepsis; after body-fluid risk, client/surroundings and gloves.<tspan x="36" dy="16">Soap and water for visible soil or removing <tspan font-style="italic">C. difficile</tspan> spores; alcohol won’t kill spores.</tspan><tspan x="36" dy="16"><tspan class="b">Don:</tspan> clean hands → gown → mask/respirator → eye protection → gloves.</tspan><tspan x="36" dy="16"><tspan class="b">Doff commonly:</tspan> gloves → eyes → gown → mask. Avoid contaminated fronts.</tspan><tspan x="36" dy="16">Follow local sequence and airborne exit rules. Clean hands after or if contaminated.</tspan></text>
+  <text class="key" x="565" y="270">Protect the field, sharps &amp; specimens</text>
+  <text x="565" y="290">Check sterile pack integrity, dryness, expiry and indicator. Outer 1-inch border is dirty.<tspan x="565" dy="16">Field in sight, above waist; don’t reach over. Wet-through, touch or doubt → replace.</tspan><tspan x="565" dy="16">Use ordered wound technique; cleaner to dirtier, new surface for each pass.</tspan><tspan x="565" dy="16">Activate sharps safety and discard now. No routine recapping. First aid/report exposures.</tspan><tspan x="565" dy="16">Label at collection (identifiers, source, date/time); use required container and handling.</tspan></text>
+
+  <path d="M36 368H1087M539 384V733" stroke="#9ebcb9" />
+  <text class="h" x="36" y="396">Mobility, positioning &amp; security</text>
+  <text x="36" y="420">Check alertness, symptoms, strength, weight-bearing orders and help needed.<tspan x="36" dy="16">Lock equipment; clear footrests. Move toward stronger side when appropriate.</tspan><tspan x="36" dy="16">Use a fitted belt if suitable; lift if weight bearing or participation is unreliable.</tspan><tspan x="36" dy="16">Don’t pull on arms. If buckling, stop and get help. If falling, guide descent and</tspan><tspan x="36" dy="16">protect head if trained. After fall, assess before moving unless immediate danger.</tspan></text>
+
+  <rect x="36" y="497" width="490" height="86" rx="5" fill="#eef5f7" />
+  <path d="M36 518H526M36 540H526M36 562H526M124 497V583" stroke="#c7d8dc" />
+  <text x="46" y="513" class="b">Cane</text><text x="134" y="513">Hold on strong side. Cane with/before weak leg → strong leg.</text>
+  <text x="46" y="535" class="b">Walker</text><text x="134" y="535">Frame → weak → strong as taught. Push up from seat.</text>
+  <text x="46" y="557" class="b">Crutches</text><text x="134" y="557">2–3 finger widths below axilla; bear weight through hands.</text>
+  <text x="46" y="578" class="b">Stairs</text><text x="134" y="578">Up with strong; down with aid + weak. Use taught rail/gait.</text>
+
+  <text x="36" y="605"><tspan class="b">Fall plan:</tspan> low locked bed, lit path, safe shoes, call light and toileting help.<tspan x="36" dy="16"><tspan class="b">Handling:</tspan> align joints, support passive ROM; don’t force. Pivot feet; use lift/team.</tspan><tspan x="36" dy="16"><tspan class="b">Seizure:</tspan> protect head, time, side if safe, assess breathing; no restraint or</tspan><tspan x="36" dy="16">objects in mouth. Prolonged/repeated seizure or breathing problem → emergency.</tspan><tspan x="36" dy="16"><tspan class="b">Restraint:</tspan> address causes and alternatives first. If required, follow orders,</tspan><tspan x="36" dy="16">law and monitoring; remove as soon as safe. Never for convenience.</tspan><tspan x="36" dy="16"><tspan class="b">Fire — RACE:</tspan> rescue if safe, alarm, contain, extinguish/evacuate.</tspan><tspan x="36" dy="16"><tspan class="b">PASS:</tspan> pull, aim at base, squeeze, sweep. Always keep an exit.</tspan></text>
+
+  <text class="h" x="552" y="396">Skin protection, wounds &amp; staging</text>
+  <text x="552" y="420">Privacy and self-care; keep warm, test water, clean → dirty, dry and protect folds.<tspan x="552" dy="16">Perineal: front to back when applicable; replace retracted foreskin after cleaning.</tspan><tspan x="552" dy="16">Oral: label dentures; low alertness → aspiration-safe position and suction as needed.</tspan><tspan x="552" dy="16">Sensory loss/diabetes: inspect feet; avoid barefoot walking, heat, soaking or cutting corns.</tspan><tspan x="552" dy="16">Offload heels, individualize turns, inspect under devices; don’t massage injured areas.</tspan></text>
+
+  <rect x="552" y="497" width="535" height="120" rx="5" fill="#eef5f7" />
+  <path d="M552 517H1087M552 537H1087M552 557H1087M552 577H1087M552 597H1087M652 497V617" stroke="#c7d8dc" />
+  <text x="562" y="512" class="b">Stage 1</text><text x="662" y="512">Intact, nonblanchable; compare color, feel, temperature and pain.</text>
+  <text x="562" y="532" class="b">Stage 2</text><text x="662" y="532">Exposed dermis or serum blister; no fat, granulation, slough or eschar.</text>
+  <text x="562" y="552" class="b">Stage 3</text><text x="662" y="552">Full thickness; fat may show. No exposed/palpable deep structures.</text>
+  <text x="562" y="572" class="b">Stage 4</text><text x="662" y="572">Exposed/palpable fascia, muscle, tendon, cartilage or bone.</text>
+  <text x="562" y="592" class="b">Unstageable</text><text x="662" y="592">Slough/eschar hides depth; leave stable dry heel/ischemic eschar.</text>
+  <text x="562" y="612" class="b">Deep tissue</text><text x="662" y="612">Deep red/maroon/purple or blood blister from pressure or shear.</text>
+  <text x="552" y="636" class="b">No reverse staging. Don’t stage skin tears, moisture damage or mucosal injuries.</text>
+  <text x="552" y="656">Record dimensions, tissue, edges, surrounding skin, drainage and pain. Secure drains;<tspan x="552" dy="16">use ordered suction/gravity; don’t strip without authorization. New purulence, redness</tspan><tspan x="552" dy="16">or systemic change → assess. <tspan class="red">Rapid bloody output or shock signs → urgent help.</tspan></tspan><tspan x="552" dy="16"><tspan class="b">Dehiscence:</tspan> edges part → protect, reduce strain and report promptly.</tspan><tspan x="552" dy="16"><tspan class="red">Evisceration:</tspan> protrusion → urgent help, NPO, reduce strain, sterile saline-moistened</tspan><tspan x="552" dy="16">cover per protocol. Do not reinsert tissue or apply direct pressure.</tspan></text>
+
+  <path d="M36 750H1087" stroke="#9cbab9" />
+  <text class="fine" x="36" y="768">Exam study aid • Check safety before and after care. Use the prescribed equipment and technique; follow current orders, policy, training and scope.</text>
+</g><a id="cheat-sheet-publisher-footer" href="https://pathtoscrubs.com/exams/nln-nace-fon/"><text x="34" y="780.0" fill="#172b3d" font-family="Arial,Helvetica,sans-serif" font-size="13">© Tokenizer Inc. | https://pathtoscrubs.com/exams/nln-nace-fon/</text></a></svg>
