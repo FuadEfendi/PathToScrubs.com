@@ -6,7 +6,7 @@ exam_id: "cpnre"
 app_family: "scrubs"
 resource_category: "nursing-registration"
 date: "2026-12-20"
-draft: true
+draft: false
 weight: 30
 ---
 
@@ -40,4 +40,4 @@ Use the general lesson: compare alternatives against the actual client's conditi
 
 For an independent item, identify the task and decisive information before selecting an alternative. For a linked case, retain the shared facts but assess each question on its own terms. For a numerical exhibit, check units, timing, source reliability and the prescribed decision conditions.
 
-Use the [study plan](../study-plan/) to review one specific error at a time. Return to the [CPNRE hub](../) for official blueprint and regulator links. Sources checked December 20, 2026; no new official blueprint or national retirement announcement was established in the bounded check.
+Use the [study plan](../study-plan/) to review one specific error at a time. Return to the [CPNRE hub](../) for official blueprint and regulator links. Sources checked December 21, 2026; no new official blueprint or national retirement announcement was established in the bounded check.

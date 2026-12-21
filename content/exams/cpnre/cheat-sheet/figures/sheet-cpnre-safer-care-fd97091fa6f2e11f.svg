@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="safe-title safe-desc">
+  <title id="safe-title">CPNRE — Safer care across the lifespan</title>
+  <desc id="safe-desc">Recognize important changes at different ages and in different settings. Select infection precautions, prevent avoidable injury, describe pressure injuries and distinguish common clinical patterns.</desc>
+  <style>
+    text{font-family:Arial,"Liberation Sans",sans-serif;fill:#1e3031}
+    .cap{font-size:13px;font-weight:700;letter-spacing:1.4px;fill:#356044}
+    .lead{font-size:39px;font-weight:700;letter-spacing:-1px}
+    .h{font-size:19px;font-weight:700;fill:#2e513c}
+    .body{font-size:14px}.b{font-weight:700}.small{font-size:12.5px;fill:#3c524d}
+    .label{font-size:14.6px;font-weight:700;fill:#2e513c}
+  </style>
+  <rect width="794.0" height="1123.0" fill="#ffffff" /><g transform="translate(12.7266,0) scale(0.967943)"><rect width="794" height="1123" fill="#fff" />
+  <text x="36" y="48" class="cap">CPNRE / CLINICAL PATTERNS &amp; PREVENTION</text>
+  <text x="758" y="48" class="cap" text-anchor="end">04 / 06</text>
+  <text x="36" y="94" class="lead">Safer care across the lifespan</text>
+  <text x="36" y="118" class="body">Use the person’s baseline, age and setting. New changes matter more than a familiar diagnosis.</text>
+  <path d="M384 136V1077" stroke="#baccc2" />
+  <rect x="36" y="138" width="337" height="30" fill="#e8f0e9" />
+  <rect x="399" y="138" width="359" height="30" fill="#e8f0e9" />
+  <text x="46" y="159" class="h">Lifespan cues</text>
+  <text x="409" y="159" class="h">Routine Practices + PCRA</text>
+
+  <g class="body">
+    <text x="36" y="188" class="label">Pregnancy</text>
+    <text x="36" y="204">Use gestation, symptoms and maternal vitals.
+      <tspan x="36" dy="16">Bleeding, severe pain/headache, vision change,</tspan>
+      <tspan x="36" dy="16">new dyspnea or ↓ fetal movement → prompt review.</tspan>
+    </text>
+    <text x="36" y="258" class="label">Postpartum</text>
+    <text x="36" y="274">Check bleeding, uterine tone, perfusion and mood.
+      <tspan x="36" dy="16">Heavy loss, dizziness, severe headache or chest</tspan>
+      <tspan x="36" dy="16">symptoms → escalate. Firm uterus ≠ no blood loss.</tspan>
+    </text>
+    <text x="36" y="328" class="label">Newborn</text>
+    <text x="36" y="344">Grunting, retractions, central cyanosis, lethargy</text>
+    <text x="36" y="360">with poor feeding or jaundice &lt;24 h → prompt review.</text>
+    <text x="36" y="376">Safe sleep: on the back, firm, flat, uncluttered surface.</text>
+    <text x="36" y="398" class="label">Infant &amp; child</text>
+    <text x="36" y="414">Use age-specific vitals and measured kg. Watch for
+      <tspan x="36" dy="16">retractions, reduced interaction or poor perfusion.</tspan>
+      <tspan x="36" dy="16"><tspan class="b">Rectal ≥38.0 °C at age ≤90 days:</tspan> urgent medical</tspan>
+      <tspan x="36" dy="16">assessment through the local pathway.</tspan>
+    </text>
+    <text x="36" y="484" class="label">Adolescent</text>
+    <text x="36" y="500">Offer private time and explain confidentiality limits.
+      <tspan x="36" dy="16">Use local consent rules; address immediate risks.</tspan>
+    </text>
+    <text x="36" y="538" class="label">Older adult &amp; frailty</text>
+    <text x="36" y="554">New falls, poor intake or less mobility may be acute.
+      <tspan x="36" dy="16">Check usual function, senses and medication changes.</tspan>
+    </text>
+    <text x="36" y="592" class="label">Rehab, disability &amp; home care</text>
+    <text x="36" y="608">Assess the actual setup, aids and willing helpers.
+      <tspan x="36" dy="16">Match transfers to current ability and restrictions.</tspan>
+    </text>
+    <text x="36" y="646" class="label">Palliative &amp; end of life</text>
+    <text x="36" y="662">Treat distress to goals; review routes if swallow
+      <tspan x="36" dy="16">changes. Refer assisted dying requests via the local</tspan>
+      <tspan x="36" dy="16">pathway without promising eligibility.</tspan>
+    </text>
+  </g>
+
+  <path d="M36 707H373" stroke="#9eb9a9" />
+  <text x="36" y="729" class="h">New behaviour? Assess safety.</text>
+  <g class="body">
+    <text x="36" y="751"><tspan class="b">Delirium:</tspan> acute, fluctuating inattention; may be quiet.
+      <tspan x="36" dy="16">Check oxygen, infection, pain, retention, constipation,</tspan>
+      <tspan x="36" dy="16">meds and glucose. <tspan class="b">Dementia</tspan> is longer-term decline.</tspan>
+      <tspan x="36" dy="16"><tspan class="b">Depression:</tspan> low mood or loss of interest. Neither</tspan>
+      <tspan x="36" dy="16">dementia nor depression explains away new change.</tspan>
+    </text>
+    <text x="36" y="838"><tspan class="b">Suicide cues:</tspan> Ask directly about intent and plan.
+      <tspan x="36" dy="16">Imminent risk → do not leave unsupported; call.</tspan>
+      <tspan x="36" dy="16"><tspan class="b">Hallucinations:</tspan> Validate distress, not the perception;</tspan>
+      <tspan x="36" dy="16">ask about harm. <tspan class="b">Agitation:</tspan> One calm speaker, space,</tspan>
+      <tspan x="36" dy="16">safe exit, early help. Alcohol/sedative reduction +</tspan>
+      <tspan x="36" dy="16">tremor, hallucinations or seizures: urgent review.</tspan>
+    </text>
+  </g>
+
+  <path d="M36 934H373" stroke="#9eb9a9" />
+  <text x="36" y="955" class="h">Before you move or proceed</text>
+  <text x="36" y="977" class="body"><tspan class="b">Fall:</tspan> Check ABCs, pain, injury and possible head
+    <tspan x="36" dy="16">strike before lifting. Anticoagulation adds concern.</tspan>
+    <tspan x="36" dy="16"><tspan class="b">Restraint:</tspan> Least restrictive first. If necessary, obtain</tspan>
+    <tspan x="36" dy="16">authorization, monitor and remove as soon as safe.</tspan>
+    <tspan x="36" dy="16"><tspan class="b">Periop:</tspan> Verify ID, site/procedure, consent, fasting,</tspan>
+    <tspan x="36" dy="16">meds and allergies; time-out. Pause any mismatch.</tspan>
+    <tspan x="36" dy="16"><tspan class="b">Unit emergency:</tspan> Use local incident roles and triage;</tspan>
+    <tspan x="36" dy="16">account for clients and preserve continuity.</tspan>
+  </text>
+
+  <g class="body">
+    <text x="399" y="185">Before each contact, do a point-of-care risk assessment.
+      <tspan x="399" dy="16">Hand hygiene, task-based PPE, asepsis, source</tspan>
+      <tspan x="399" dy="16">control, sharps safety and cleaning apply to everyone.</tspan>
+      <tspan x="399" dy="16">Add indicated precautions before confirmation.</tspan>
+    </text>
+    <text x="399" y="254"><tspan class="b">Contact</tspan> · Gloves/gown, dedicated gear as indicated.
+      <tspan x="399" dy="16"><tspan font-style="italic">C. difficile:</tspan> follow soap/water and sporicidal policy.</tspan>
+      <tspan x="399" dy="16"><tspan class="b">Droplet</tspan> · Medical mask + indicated PPE; influenza</tspan>
+      <tspan x="399" dy="16">may also need contact precautions locally.</tspan>
+      <tspan x="399" dy="16"><tspan class="b">Airborne</tspan> · Fit-tested respirator; seal check each use.</tspan>
+      <tspan x="399" dy="16">Isolation room as indicated (e.g., TB, measles).</tspan>
+      <tspan x="399" dy="16"><tspan class="b">Varicella</tspan> · Airborne + contact. Notify at transfer.</tspan>
+    </text>
+    <text x="399" y="372"><tspan class="b">Dirty → clean:</tspan> change gloves and clean hands.
+      <tspan x="399" dy="16">Sterile field breach? Replace items. Label specimens</tspan>
+      <tspan x="399" dy="16">at collection with verified ID. Exposure? Wash/flush</tspan>
+      <tspan x="399" dy="16">and report promptly. <tspan class="b">Catheter:</tspan> closed flow, bag below</tspan>
+      <tspan x="399" dy="16">bladder/off floor; sample by port. Review device need.</tspan>
+    </text>
+  </g>
+
+  <rect x="399" y="449" width="359" height="235" rx="5" fill="#f2f7f1" stroke="#ccdbce" />
+  <text x="410" y="470" class="h">Pressure injury: describe, then offload</text>
+  <text x="410" y="491" class="body">Inspect under devices, reposition, manage moisture.
+    <tspan x="410" dy="16">Support surfaces don’t replace care. Don’t massage.</tspan>
+  </text>
+  <g class="body">
+    <text x="410" y="527"><tspan class="b">1</tspan><tspan x="427">Intact, non-blanchable. In darker skin compare</tspan><tspan x="427" dy="16">colour, temperature, firmness and pain.</tspan></text>
+    <text x="410" y="559"><tspan class="b">2</tspan><tspan x="427">Partial thickness, exposed dermis; not a skin tear.</tspan></text>
+    <text x="410" y="575"><tspan class="b">3</tspan><tspan x="427">Full thickness; fat may show, not deep structures.</tspan></text>
+    <text x="410" y="591"><tspan class="b">4</tspan><tspan x="427">Exposed or palpable muscle, bone or similar.</tspan></text>
+    <text x="410" y="609"><tspan class="b">Unstageable:</tspan> Full loss obscured by slough/eschar.</text>
+    <text x="410" y="625">Don’t remove eschar just to stage.</text>
+    <text x="410" y="640"><tspan class="b">Deep tissue:</tspan> Persistent non-blanchable change</text>
+  </g>
+  <text x="410" y="656" class="body muted">Deep red, maroon/purple, or a blood-filled blister.</text>
+  <text x="410" y="672" class="body muted">Verify pressure/shear as cause; offload and assess.</text>
+
+  <text x="399" y="704" class="h">Compare the cues before acting</text>
+  <g class="body">
+    <text x="399" y="725"><tspan class="b">Asthma / COPD</tspan> · Quiet wheeze with poor air entry
+      <tspan x="399" dy="16">or new drowsiness is danger. Use the rescue plan</tspan>
+      <tspan x="399" dy="16">and prescribed O₂ target; recheck breathing effort.</tspan>
+    </text>
+    <text x="399" y="780"><tspan class="b">Aspiration / tube</tspan> · Wet voice, cough or low alertness:
+      <tspan x="399" dy="16">stop unsafe intake. Verify tube position before use;</tspan>
+      <tspan x="399" dy="16">an air bolus isn’t proof. Confirm before crushing meds.</tspan>
+    </text>
+    <text x="399" y="835"><tspan class="b">Congestion vs depletion</tspan> · Orthopnea/weight gain
+      <tspan x="399" dy="16">vs losses/dizziness/cool skin. Edema ≠ enough volume.</tspan>
+      <tspan x="399" dy="16">Low urine? Check measure, patency, retention, renal</tspan>
+      <tspan x="399" dy="16">and perfusion trends. Don’t assume a fluid bolus.</tspan>
+    </text>
+    <text x="399" y="906"><tspan class="b">DVT vs arterial</tspan> · New unilateral warmth, pain or
+      <tspan x="399" dy="16">swelling: escalate; don’t massage or start compression.</tspan>
+      <tspan x="399" dy="16">A suddenly cold, pale or numb limb is urgent.</tspan>
+    </text>
+    <text x="399" y="961"><tspan class="b">GI</tspan> · Bloody emesis or symptomatic tarry stools:
+      <tspan x="399" dy="16">assess and escalate. Distension, severe pain/vomiting?</tspan>
+      <tspan x="399" dy="16">Don’t give a laxative before clarification.</tspan>
+    </text>
+    <text x="399" y="1016"><tspan class="b">Post-op</tspan> · Unexpected drainage or separation → assess.
+      <tspan x="399" dy="16">Exposed viscera: urgent help and sterile saline-moistened</tspan>
+      <tspan x="399" dy="16">cover per protocol. Don’t reinsert tissue.</tspan>
+    </text>
+    <text x="399" y="1071"><tspan class="b">Stoma</tspan> · Moist pink/red is usual. Dusky/black or
+      <tspan x="399" dy="16">output change with systemic symptoms → review.</tspan>
+    </text>
+  </g>
+  <text x="36" y="1101" class="small">Source cues: PHAC Routine Practices and Additional Precautions · Canadian Paediatric Society (febrile young infants)</text>
+</g><a id="cheat-sheet-publisher-footer" href="https://pathtoscrubs.com/exams/cpnre/"><text x="34" y="1109.0" fill="#172b3d" font-family="Arial,Helvetica,sans-serif" font-size="13">© Tokenizer Inc. | https://pathtoscrubs.com/exams/cpnre/</text></a></svg>

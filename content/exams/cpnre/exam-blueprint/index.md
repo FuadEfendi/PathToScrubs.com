@@ -6,7 +6,7 @@ exam_id: "cpnre"
 app_family: "scrubs"
 resource_category: "nursing-registration"
 date: "2026-12-20"
-draft: true
+draft: false
 weight: 10
 ---
 
@@ -50,6 +50,6 @@ Avoid treating older age as an explanation for acute decline, or applying adult 
 
 CPNRE assesses common entry-level competencies suitable for a selected-response exam. It does not replace a province's practice standards or prove practical competence in every procedure. Consent, mandatory reporting and authorization decisions need the applicable jurisdictional context.
 
-No newer blueprint or national retirement date was established in the December 20, 2026 source check. Alberta's published appointment windows continue into January 2028. A last date in a scheduling table is not an exam-retirement announcement.
+No newer blueprint or national retirement date was established in the December 21, 2026 source check. Alberta's published appointment windows continue into January 2028. A last date in a scheduling table is not an exam-retirement announcement.
 
 [Return to CPNRE preparation](../) or use the [study plan](../study-plan/) to turn these categories into a review routine.

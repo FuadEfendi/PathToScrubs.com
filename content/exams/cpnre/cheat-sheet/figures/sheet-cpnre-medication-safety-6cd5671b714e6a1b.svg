@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="med-title med-desc">
+  <title id="med-title">CPNRE — Medication, infusion &amp; blood safety</title>
+  <desc id="med-desc">Order-to-follow-up checks, high-risk medication assessments, how to distinguish infusion complications, and what to do first when a transfusion reaction is suspected.</desc>
+  <style>
+    text{font-family:Arial,"Liberation Sans",sans-serif;fill:#1d2a42}
+    .cap{font-size:13px;font-weight:700;letter-spacing:1.4px;fill:#35568a}
+    .lead{font-size:39px;font-weight:700;letter-spacing:-.9px}
+    .h{font-size:19px;font-weight:700}.body{font-size:14px}.b{font-weight:700}
+    .row{font-size:13.8px}.small{font-size:12.8px;fill:#40506a}
+    .stop{font-size:16px;font-weight:700;fill:#802f20}
+  </style>
+  <rect width="1123.0" height="794.0" fill="#ffffff" /><g transform="translate(25.4584,0) scale(0.954660)"><rect width="1123" height="794" fill="#fff" />
+  <text x="36" y="46" class="cap">CPNRE / MEDICATION &amp; PRODUCT SAFETY</text>
+  <text x="1087" y="46" text-anchor="end" class="cap">05 / 06</text>
+  <text x="36" y="89" class="lead">Medication, infusion &amp; blood safety</text>
+  <text x="36" y="112" class="body">An order, scanner or pump does not establish that a treatment is safe for this client now.</text>
+  <g fill="#eef3fa" stroke="#c4d1e4">
+    <rect x="36" y="124" width="254" height="90" rx="5" />
+    <rect x="302" y="124" width="254" height="90" rx="5" />
+    <rect x="568" y="124" width="254" height="90" rx="5" />
+    <rect x="834" y="124" width="253" height="90" rx="5" />
+  </g>
+  <g class="body">
+    <text x="48" y="148" class="h" style="font-size:17px">01  Verify</text>
+    <text x="48" y="169">Two approved IDs; order, allergy,
+      <tspan x="48" dy="16">indication, last dose and parameters.</tspan>
+      <tspan x="48" dy="16">Questionable? Pause and clarify.</tspan>
+    </text>
+    <text x="314" y="148" class="h" style="font-size:17px">02  Prepare + give</text>
+    <text x="314" y="169">Check concentration, route and any
+      <tspan x="314" dy="16">client concerns. Verify independently</tspan>
+      <tspan x="314" dy="16">when double-check is required.</tspan>
+    </text>
+    <text x="580" y="148" class="h" style="font-size:17px">03  Document + reassess</text>
+    <text x="580" y="169">Chart actual time, dose and route.
+      <tspan x="580" dy="16">Recheck effect and harm. For PRNs:</tspan>
+      <tspan x="580" dy="16">last dose, interval and cumulative limit.</tspan>
+    </text>
+    <text x="846" y="148" class="h" style="font-size:17px">04  Reconcile at transitions</text>
+    <text x="846" y="169">Verify use (incl. OTC/supplements)
+      <tspan x="846" dy="16">with reliable sources. Compare orders;</tspan>
+      <tspan x="846" dy="16">resolve discrepancies and share plan.</tspan>
+    </text>
+  </g>
+
+  <text x="36" y="244" class="h">Select the check that could change the decision</text>
+  <rect x="36" y="254" width="691" height="456" fill="#fff" stroke="#b7c5d8" />
+  <rect x="36" y="254" width="691" height="26" fill="#e1eaf6" />
+  <path d="M36 302H727V324H36ZM36 346H727V368H36ZM36 390H727V412H36ZM36 434H727V456H36ZM36 478H727V500H36ZM36 522H727V544H36ZM36 566H727V600H36ZM36 622H727V644H36ZM36 666H727V688H36Z" fill="#f0f4f9" />
+  <path d="M179 254V710M406 254V710" stroke="#c4d1e4" />
+  <g class="row">
+    <text y="272" class="b"><tspan x="47">Medication</tspan><tspan x="189">First check</tspan><tspan x="416">Trap or adverse cue</tspan></text>
+    <text y="296"><tspan x="47" class="b">Meal insulin</tspan><tspan x="189">Product, glucose, meal and timing</tspan><tspan x="416">Late tray? Clarify. Units are not mL.</tspan></text>
+    <text y="318"><tspan x="47" class="b">Basal insulin</tspan><tspan x="189">Product, trend, fasting/illness plan</tspan><tspan x="416">Do not omit automatically if fasting.</tspan></text>
+    <text y="340"><tspan x="47" class="b">Opioid / sedative</tspan><tspan x="189">Alertness, rate/depth, last dose</tspan><tspan x="416">Standard PCA: client only. Check co-sedatives.</tspan></text>
+    <text y="362"><tspan x="47" class="b">UF heparin</tspan><tspan x="189">Units, pump, ordered aPTT/anti-Xa</tspan><tspan x="416">Bleeding, platelet fall or new clot → assess.</tspan></text>
+    <text y="384"><tspan x="47" class="b">Warfarin</tspan><tspan x="189">INR target, bleeding, interactions</tspan><tspan x="416">Keep vitamin K intake consistent; don’t ban foods.</tspan></text>
+    <text y="406"><tspan x="47" class="b" font-size="13px">Direct oral anticoag.</tspan><tspan x="189">Timing, renal, bleeds, interactions</tspan><tspan x="416">No routine INR titration. Missed-dose rules vary.</tspan></text>
+    <text y="428"><tspan x="47" class="b">ASA / antiplatelets</tspan><tspan x="189">Indication, allergy, OTC overlap</tspan><tspan x="416">Bleeding risk. Not equivalent to anticoagulants.</tspan></text>
+    <text y="450"><tspan x="47" class="b">Loop diuretic</tspan><tspan x="189">BP, weight, I/O, renal function, K</tspan><tspan x="416">Watch low volume, hypotension and low K.</tspan></text>
+    <text y="472"><tspan x="47" class="b">ACE inhibitor / ARB</tspan><tspan x="189">BP, renal function, potassium</tspan><tspan x="416">Angioedema is urgent; review potassium products.</tspan></text>
+    <text y="494"><tspan x="47" class="b">Beta blocker</tspan><tspan x="189">Pulse, BP, perfusion, parameters</tspan><tspan x="416">May blunt low-glucose cues. No universal hold.</tspan></text>
+    <text y="516"><tspan x="47" class="b">Digoxin</tspan><tspan x="189">Pulse/rhythm, kidneys, electrolytes</tspan><tspan x="416">New nausea, visual change or bradycardia: check.</tspan></text>
+    <text y="538"><tspan x="47" class="b">Nitroglycerin</tspan><tspan x="189">BP, indication, recent PDE5 drug</tspan><tspan x="416">Can worsen hypotension. Follow order/protocol.</tspan></text>
+    <text y="560"><tspan x="47" class="b">Bronchodilator</tspan><tspan x="189">Breathing, technique, product role</tspan><tspan x="416">Quieter wheeze with worse air entry isn’t better.</tspan></text>
+    <text y="580"><tspan x="47" class="b">Corticosteroid</tspan><tspan x="189">Role, technique, glucose, infection</tspan><tspan x="416">Inhaled steroid alone ≠ reliever. Some steroid–</tspan><tspan x="416" dy="15">formoterol products can be ordered for relief.</tspan></text>
+    <text y="616"><tspan x="47" class="b">Metformin / other</tspan><tspan x="189">Product, renal, intake, illness plan</tspan><tspan x="416">No single fasting or contrast rule fits all.</tspan></text>
+    <text y="638"><tspan x="47" class="b">Acetaminophen</tspan><tspan x="189">All sources and interval total</tspan><tspan x="416">Combination products can duplicate the dose.</tspan></text>
+    <text y="660"><tspan x="47" class="b">NSAIDs</tspan><tspan x="189">GI, renal, BP, overlapping drugs</tspan><tspan x="416">Tarry stool, bleeding or renal decline: follow up.</tspan></text>
+    <text y="682"><tspan x="47" class="b">Antibiotics</tspan><tspan x="189">Reaction, timing, cultures if ordered</tspan><tspan x="416">Do not delay urgent therapy; watch for allergy.</tspan></text>
+    <text y="704"><tspan x="47" class="b">IV K / electrolytes</tspan><tspan x="189">Labs, renal, dilution, access, rate</tspan><tspan x="416"><tspan class="b">Never potassium by IV push.</tspan> Verify pump.</tspan></text>
+  </g>
+  <text x="36" y="733" class="body b">Use this matrix for assessments, not for setting doses or universal hold parameters.</text>
+  <text x="36" y="756" class="small">Source cue: Canadian Blood Services · Blood Administration. Use the facility’s current procedures.</text>
+
+  <path d="M736 234V751" stroke="#c4d1e4" />
+  <text x="748" y="245" class="h">Infusion site → immediate action</text>
+  <g class="body">
+    <text x="748" y="269"><tspan class="b">Cool, puffy, leaking:</tspan> Nonvesicant infiltration?
+      <tspan x="748" dy="16">Stop, assess solution/site and manage per protocol.</tspan>
+      <tspan x="748" dy="16"><tspan class="b">Vesicant pain/swelling:</tspan> Stop now; do not flush.</tspan>
+      <tspan x="748" dy="16">Notify. Check drug-specific protocol before removal;</tspan>
+      <tspan x="748" dy="16">access may be needed for aspiration/antidote.</tspan>
+      <tspan x="748" dy="16"><tspan class="b">Warm, red, tender cord:</tspan> possible phlebitis. Stop</tspan>
+      <tspan x="748" dy="16">using the site; assess and escalate systemic signs.</tspan>
+      <tspan x="748" dy="16"><tspan class="b">Alarm:</tspan> check client, site, clamp and line. Don’t force.</tspan>
+      <tspan x="748" dy="16"><tspan class="b">New dyspnea/crackles:</tspan> stop/pause suspected</tspan>
+      <tspan x="748" dy="16">infusion as appropriate; assess and get urgent help.</tspan>
+      <tspan x="748" dy="16"><tspan class="b">Pump:</tspan> trace line; verify concentration, channel,</tspan>
+      <tspan x="748" dy="16">units, rate and volume to be infused.</tspan>
+    </text>
+  </g>
+  <text x="748" y="474" class="h">Blood: verify, observe, stop</text>
+  <text x="748" y="495" class="body">Order, consent, bedside ID/compatibility, product,
+    <tspan x="748" dy="16">expiry/integrity, rate and baseline. Approved tubing</tspan>
+    <tspan x="748" dy="16">and fluid (often 0.9% NaCl for red cells). No meds</tspan>
+    <tspan x="748" dy="16">in the blood line without an approved procedure.</tspan>
+    <tspan x="748" dy="16">Observe early and per policy. Chills, hives, back pain,</tspan>
+    <tspan x="748" dy="16">dark urine or dyspnea? Treat as a possible reaction.</tspan>
+  </text>
+  <rect x="744" y="589" width="343" height="117" rx="5" fill="#fbebe3" stroke="#e0b5a5" />
+  <text x="754" y="609" class="stop">Suspected reaction → STOP blood now</text>
+  <text x="754" y="628" class="body">Assess ABCs/vitals; call. Maintain IV access with
+    <tspan x="754" dy="16">approved fluid and fresh tubing/separate access.</tspan>
+    <tspan x="754" dy="16"><tspan class="b">Never flush residual blood.</tspan> Notify clinician and</tspan>
+    <tspan x="754" dy="16">transfusion service; retain bag/tubing. Recheck ID;</tspan>
+    <tspan x="754" dy="16">follow specimen/monitoring rules. Don’t self-restart.</tspan>
+  </text>
+  <text x="748" y="725" class="body"><tspan class="b">Red cells:</tspan> O₂ capacity. <tspan class="b">Platelets:</tspan> haemostasis.
+    <tspan x="748" dy="16"><tspan class="b">Plasma:</tspan> factors. <tspan class="b">Cryoprecipitate:</tspan> fibrinogen.</tspan>
+    <tspan x="748" dy="16">Albumin, IVIG and factors: product-specific rules.</tspan>
+  </text>
+</g><a id="cheat-sheet-publisher-footer" href="https://pathtoscrubs.com/exams/cpnre/"><text x="34" y="780.0" fill="#172b3d" font-family="Arial,Helvetica,sans-serif" font-size="13">© Tokenizer Inc. | https://pathtoscrubs.com/exams/cpnre/</text></a></svg>

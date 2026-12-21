@@ -6,11 +6,11 @@ exam_id: "cpnre"
 app_family: "scrubs"
 resource_category: "nursing-registration"
 date: "2026-12-20"
-draft: true
+draft: false
 weight: 20
 ---
 
-Use the [CPNRE blueprint](../exam-blueprint/) to decide what deserves coverage, then use your errors to decide what needs attention next. Question practice and printable reviews from Path to Scrubs are in preparation. In the meantime, apply this routine to your course materials and appropriately obtained official study resources.
+Use the [CPNRE blueprint](../exam-blueprint/) to decide what deserves coverage, then use your errors to decide what needs attention next. Use the [CPNRE Cheat Sheet](../cheat-sheet/) for the full review and printable reference sheets. Path to Scrubs question practice is in preparation; apply this routine to the review, your course materials and appropriately obtained official study resources.
 
 ## Make the error specific
 

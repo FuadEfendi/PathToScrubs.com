@@ -1,0 +1,21 @@
+{
+  "atUtc": "2026-12-21T03:45:42.999341+00:00",
+  "examId": "cpnre",
+  "resourceReview": "../tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-svg-delivery-20261221-0322z/website-resource-review.json",
+  "articleAcceptance": "../tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-svg-delivery-20261221-0322z/article-release-acceptance.json",
+  "svgAcceptance": "../tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-svg-delivery-20261221-0322z/svg-acceptance.json",
+  "fullPdfPages": 36,
+  "compactPdfPages": 6,
+  "all36FullPdfPagesPixelIdentical": true,
+  "all6SheetsFactualColorGrayscaleReviewed": true,
+  "normalChromeBothDownloads": true,
+  "newQuestionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  },
+  "practiceAvailable": false,
+  "applicationBuild": false,
+  "websiteDeployment": "pending source commit/push and authorized content deployment"
+}

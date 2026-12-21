@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="dec-title dec-desc">
+  <title id="dec-title">CPNRE — Decide what to do next</title>
+  <desc id="dec-desc">The January 2022 blueprint, cues for answering priority and case questions, the care and teaching cycle, and practical tools for handover and supervision.</desc>
+  <style>
+    text{font-family:Arial,"Liberation Sans",sans-serif;fill:#172b38}
+    .cap{font-size:13px;font-weight:700;letter-spacing:1.4px;fill:#135d55}
+    .lead{font-size:40px;font-weight:700;letter-spacing:-1px}
+    .h{font-size:20px;font-weight:700}
+    .stat{font-size:26px;font-weight:700;fill:#135d55}
+    .b{font-weight:700}.body{font-size:14.1px}.small{font-size:12.8px}
+    .muted{fill:#405561}.white{fill:#fff;font-weight:700}
+  </style>
+  <rect width="794.0" height="1123.0" fill="#ffffff" /><g transform="translate(12.7266,0) scale(0.967943)"><rect width="794" height="1123" fill="#fff" />
+  <path d="M36 34H92" stroke="#17675e" stroke-width="3" />
+  <text x="36" y="54" class="cap">CPNRE / ENTRY-LEVEL JUDGMENT</text>
+  <text x="758" y="54" text-anchor="end" class="cap">01 / 06</text>
+  <text x="36" y="96" class="lead">Decide what to do next</text>
+  <text x="36" y="120" class="body muted">Exam blueprint · Question cues · Care planning · Team decisions</text>
+
+  <text x="36" y="148" class="cap">JANUARY 2022 BLUEPRINT · 76 COMPETENCIES</text>
+  <text x="758" y="148" text-anchor="end" class="small muted">Specifications, not passing marks</text>
+  <g fill="#edf6f3" stroke="#b5cdc7">
+    <rect x="36" y="159" width="220" height="66" rx="5" />
+    <rect x="266" y="159" width="244" height="66" rx="5" />
+    <rect x="520" y="159" width="238" height="66" rx="5" />
+  </g>
+  <text x="49" y="189" class="stat">15–25%</text>
+  <text x="279" y="189" class="stat">60–70%</text>
+  <text x="533" y="189" class="stat">10–20%</text>
+  <g class="body b">
+    <text x="49" y="212">Professional, ethical &amp; legal</text>
+    <text x="279" y="212">Foundations of practice</text>
+    <text x="533" y="212">Collaborative practice</text>
+  </g>
+  <g class="body">
+    <text x="36" y="246"><tspan class="b">160–170 administered items.</tspan> Experimental items are unscored; answer every item.</text>
+    <text x="36" y="264"><tspan class="b">40–60% independent / 40–60% case-based.</tspan> Cases typically have about 3–5 linked questions.</text>
+    <text x="36" y="282">Knowledge/comprehension <tspan class="b">≤5%</tspan> · Application <tspan class="b">≥50%</tspan> · Critical thinking <tspan class="b">≥45%</tspan></text>
+    <text x="36" y="300">Age minima: <tspan class="b">0–18: 10% · 19–69: 45% · 70+: 25%.</tspan> These are not fixed shares.</text>
+    <text x="36" y="325">Yardstick / Meazure Learning administers the CPNRE in participating jurisdictions (e.g., AB, MB, NS).</text>
+    <text x="36" y="343">Ontario and BC use REx-PN. The U.S. NCLEX-PN is separate. Check your regulator’s current instructions.</text>
+  </g>
+
+  <text x="36" y="374" class="h">Read the stem as a decision</text>
+  <text x="758" y="374" text-anchor="end" class="body b">Use only findings available at the time asked.</text>
+  <rect x="36" y="386" width="722" height="218" fill="#fff" stroke="#afc1c7" />
+  <rect x="36" y="386" width="722" height="29" fill="#dcebe8" />
+  <path d="M36 442H758V469H36ZM36 496H758V523H36ZM36 550H758V577H36Z" fill="#f1f5f6" />
+  <path d="M223 386V604M537 386V604" stroke="#c8d5d9" />
+  <g class="body">
+    <g class="b">
+      <text x="49" y="406">When it asks…</text><text x="236" y="406">Use this test</text><text x="550" y="406">Avoid</text>
+      <text x="49" y="434">First / immediate?</text><text x="49" y="461">Which client first?</text>
+      <text x="49" y="488">Needs follow-up?</text><text x="49" y="515">Need more data?</text>
+      <text x="49" y="542">Effective?</text><text x="49" y="569">What next?</text><text x="49" y="596">Best response?</text>
+    </g>
+    <text y="434"><tspan x="236">Reduce the most time-sensitive harm.</tspan><tspan x="550">Picking a later, fuller action.</tspan></text>
+    <text y="461"><tspan x="236">Compare change, severity and compensation.</tspan><tspan x="550">Sorting by room or label.</tspan></text>
+    <text y="488"><tspan x="236">Compare baseline, course and orders.</tspan><tspan x="550">Using a generic cutoff alone.</tspan></text>
+    <text y="515"><tspan x="236">Assess what would change the next step.</tspan><tspan x="550">Full assessment before rescue.</tspan></text>
+    <text y="542"><tspan x="236">Check the intended result and watch for harm.</tspan><tspan x="550">Reporting the task as the result.</tspan></text>
+    <text y="569"><tspan x="236">Resolve what remains after the last action.</tspan><tspan x="550">Repeating it; using later data.</tspan></text>
+    <text y="596"><tspan x="236">Invite the client’s view; clarify and listen.</tspan><tspan x="550">Blame or false reassurance.</tspan></text>
+  </g>
+  <rect x="36" y="615" width="722" height="48" rx="4" fill="#edf6f3" />
+  <path d="M36 615V663" stroke="#17675e" stroke-width="4" />
+  <text x="49" y="635" class="body"><tspan class="b">Unstable?</tspan> Act on the threat and get help. <tspan class="b">Stable but unclear?</tspan> Protect the client and assess the key finding.</text>
+  <text x="49" y="653" class="body">An imminent airway risk can outrank a stable skin problem. After acting, recheck both benefit and harm.</text>
+
+  <text x="36" y="686" class="h">Plan, teach, check</text>
+  <g fill="#f4f8f8" stroke="#b5c9cc">
+    <rect x="36" y="700" width="130" height="40" rx="4" />
+    <rect x="182" y="700" width="130" height="40" rx="4" />
+    <rect x="328" y="700" width="130" height="40" rx="4" />
+    <rect x="474" y="700" width="130" height="40" rx="4" />
+    <rect x="620" y="700" width="138" height="40" rx="4" />
+  </g>
+  <path d="M169 720H179L175 716M179 720L175 724M315 720H325L321 716M325 720L321 724M461 720H471L467 716M471 720L467 724M607 720H617L613 716M617 720L613 724" fill="none" stroke="#17675e" stroke-width="1.6" />
+  <g text-anchor="middle">
+    <text x="101" y="717" class="body b">Assess</text><text x="101" y="732" class="small">Baseline + risks</text>
+    <text x="247" y="717" class="body b">Interpret</text><text x="247" y="732" class="small">Group + verify cues</text>
+    <text x="393" y="717" class="body b">Plan</text><text x="393" y="732" class="small">Target + review time</text>
+    <text x="539" y="717" class="body b">Implement</text><text x="539" y="732" class="small">Safe, agreed care</text>
+    <text x="689" y="717" class="body b">Evaluate / revise</text><text x="689" y="732" class="small">Benefit + harm</text>
+  </g>
+  <g class="body">
+    <text x="36" y="762"><tspan class="b">Goal:</tspan> Transfer this shift with agreed help and no dizziness or loss of balance. If dizzy, stop and reassess.</text>
+    <text x="36" y="780"><tspan class="b">Teaching:</tspan> Check readiness and barriers. Teach-back checks understanding; return demonstration checks a skill.</text>
+    <text x="36" y="798"><tspan class="b">Discharge:</tspan> Verify meds, warning signs, supplies, supports and follow-up. Use an approved interpreter as needed.</text>
+    <text x="36" y="816"><tspan class="b">Prevention:</tspan> Primary reduces risk; secondary detects early; tertiary limits complications or supports function.</text>
+  </g>
+
+  <path d="M385 839V1028" stroke="#c4d1d5" />
+  <text x="36" y="850" class="h">SBAR: make a request</text>
+  <text x="403" y="850" class="h">Direction &amp; supervision</text>
+  <g fill="#17675e">
+    <rect x="36" y="866" width="24" height="23" rx="4" /><rect x="36" y="892" width="24" height="23" rx="4" />
+    <rect x="36" y="918" width="24" height="23" rx="4" /><rect x="36" y="944" width="24" height="23" rx="4" />
+  </g>
+  <g text-anchor="middle" class="body">
+    <text x="48" y="882" class="white">S</text><text x="48" y="908" class="white">B</text>
+    <text x="48" y="934" class="white">A</text><text x="48" y="960" class="white">R</text>
+  </g>
+  <g class="body">
+    <text x="69" y="882"><tspan class="b">Situation</tspan> · New breathing change.</text>
+    <text x="69" y="908"><tspan class="b">Background</tspan> · IV opioid 30 min ago.</text>
+    <text x="69" y="934"><tspan class="b">Assessment</tspan> · Hard to rouse; 8 shallow breaths/min.</text>
+    <text x="69" y="960"><tspan class="b">Recommendation</tspan> · Bedside review now.</text>
+    <text x="36" y="989">At transfer: ID, baseline, changes, allergies, last/next</text>
+    <text x="36" y="1006">doses and pending items. Confirm who acts and</text>
+    <text x="36" y="1023">when; read back critical information as required.</text>
+
+    <text x="403" y="877"><tspan class="b">Use local assignment and delegation rules.</tspan>
+      <tspan x="403" dy="18">Check task authority, client stability, worker</tspan>
+      <tspan x="403" dy="17">competence, time and equipment. Specify limits,</tspan>
+      <tspan x="403" dy="17">timing, what to report and how to reach you.</tspan>
+      <tspan x="403" dy="21">A worker can measure and report; the nurse</tspan>
+      <tspan x="403" dy="17">interprets, supervises and verifies the outcome.</tspan>
+      <tspan x="403" dy="21">New dizziness on transfer? Stop; nurse assesses.</tspan>
+      <tspan x="403" dy="17">Huddle to reassign other time-sensitive work.</tspan>
+    </text>
+  </g>
+  <path d="M36 1039H758" stroke="#17675e" stroke-width="1.2" />
+  <g class="small muted">
+    <text x="36" y="1057"><tspan class="b">Exam day:</tspan> Confirm time, navigation, tools and breaks. Reread qualifiers and units before committing.</text>
+    <text x="36" y="1074"><tspan class="b">Practice:</tspan> Change one cue in a case. Does your answer change because of timing, authority, units or reassessment?</text>
+    <text x="36" y="1091"><tspan class="b">Source:</tspan> cpnre.ca → Exam Blueprint and FAQ. Use the detailed Jan 2022 PDF, not the homepage count or URL date.</text>
+  </g>
+</g><a id="cheat-sheet-publisher-footer" href="https://pathtoscrubs.com/exams/cpnre/"><text x="34" y="1109.0" fill="#172b3d" font-family="Arial,Helvetica,sans-serif" font-size="13">© Tokenizer Inc. | https://pathtoscrubs.com/exams/cpnre/</text></a></svg>

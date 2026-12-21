@@ -31,6 +31,22 @@
       "svgSha256": "1a6d2935dda41ae0fffcd60ef8b4bcceab058fc1840d75c9fb4baf4b5122f211",
       "pngSha256": "7075fc5dd3f45dabd98647e485eba82899e35335059480dd9e95a23e275f3424"
     },
+    "cpnre": {
+      "examId": "cpnre",
+      "title": "CPNRE Practice Tests and Exam Preparation",
+      "label": "CPNRE",
+      "route": "/exams/cpnre/",
+      "source": "content/exams/cpnre/_index.md",
+      "subtitle": "Clinical decisions. Printable review sheets.",
+      "alt": "CPNRE Practice Tests and Exam Preparation preparation with Path to Scrubs",
+      "image": "/images/social/cpnre-3bad304d1d24ed39.png",
+      "svg": "/images/social/cpnre-3bad304d1d24ed39.svg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/png",
+      "svgSha256": "3bad304d1d24ed39fb75d017901b77955b9146f843944587f6ae062bc27fb624",
+      "pngSha256": "68db587994d8ea3b1843a558c1c7f6e9f13faf11b5583e467bdeb7ecae7cdc98"
+    },
     "csmls-mla": {
       "examId": "csmls-mla",
       "title": "CSMLS MLA Exam Preparation",

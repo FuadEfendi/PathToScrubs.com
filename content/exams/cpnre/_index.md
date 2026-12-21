@@ -1,18 +1,19 @@
 ---
 title: "CPNRE Practice Tests and Exam Preparation"
 linkTitle: "CPNRE"
-description: "Prepare for the Canadian Practical Nurse Registration Examination (CPNRE) with a blueprint guide and a practical study method. Path to Scrubs question practice and printable reviews are in preparation; check your regulator's current examination requirements."
+description: "Prepare for the Canadian Practical Nurse Registration Examination (CPNRE) with blueprint and study guides, a full review PDF and six printable reference sheets. Path to Scrubs question practice is in preparation; check your regulator's current requirements."
 layout: "single"
 app_family: "scrubs"
 resource_category: "nursing-registration"
 exam_id: "cpnre"
+social_subtitle: "Clinical decisions. Printable review sheets."
 date: "2026-12-20"
-draft: true
+draft: false
 ---
 
 The **Canadian Practical Nurse Registration Examination (CPNRE)** assesses entry-level practical nursing knowledge and judgement. Yardstick Assessment Strategies, within Meazure Learning, develops the exam on behalf of participating Canadian practical-nurse regulators. It is a registration examination, rather than a nursing-school entrance test or an RN examination.
 
-**Path to Scrubs CPNRE question practice and printable reviews are in preparation.** There is no released CPNRE bank or sample set to start here yet. The guides below explain the currently linked official blueprint and a way to prepare without memorizing answer patterns.
+**CPNRE study guides and printable reviews are available. Question practice is in preparation.** There is no released Path to Scrubs CPNRE bank or curated bank sample to start here yet. Use the full review and six reference sheets alongside the blueprint and study method below.
 
 ## Start with the decision
 
@@ -46,6 +47,8 @@ The CPNRE site currently links a blueprint **effective January 2022**. A Decembe
 - [Study plan](study-plan/): turn one error into a specific correction and a fresh check.
 - [Exam format and preparation](exam-experience/): distinguish official structure from candidate impressions and local delivery instructions.
 
+- [Cheat Sheet](cheat-sheet/): read the complete review, follow worked calculations and download the 36-page full PDF or six-page printable reference PDF.
+
 ## Official resources {#official-resources}
 
 - [CPNRE blueprint and current download](https://www.cpnre.ca/about-the-exam/exam-blueprint/)
@@ -54,4 +57,4 @@ The CPNRE site currently links a blueprint **effective January 2022**. A Decembe
 - [Nova Scotia CPNRE requirements and windows](https://www.nsnmr.ca/registration-licensing/licensure-requirements-nurses/licensing-exams/canadian-practical-nurse-registration-exam)
 - [CPNRE frequently asked questions](https://www.cpnre.ca/about-the-exam/faq/)
 
-Sources checked December 20, 2026. These are independent educational resources, not official CPNRE questions, regulator advice about an individual application or a substitute for supervised clinical learning.
+Sources checked December 21, 2026. These are independent educational resources, not official CPNRE questions, regulator advice about an individual application or a substitute for supervised clinical learning.

@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="law-title law-desc">
+  <title id="law-title">CPNRE — Scope, consent &amp; accountability</title>
+  <desc id="law-desc">Three decision areas: accepting and providing care, responding to safety and privacy problems, and improving care through cultural safety, reconciliation and evidence.</desc>
+  <style>
+    text{font-family:Arial,"Liberation Sans",sans-serif;fill:#28253a}
+    .cap{font-size:13px;font-weight:700;letter-spacing:1.4px;fill:#59457e}
+    .lead{font-size:39px;font-weight:700;letter-spacing:-.9px}
+    .h{font-size:19px;font-weight:700;fill:#493663}.body{font-size:14px}
+    .b{font-weight:700}.small{font-size:12.8px;fill:#48465a}.num{font-size:14px;font-weight:700;fill:#59457e}
+  </style>
+  <rect width="1123.0" height="794.0" fill="#ffffff" /><g transform="translate(25.4584,0) scale(0.954660)"><rect width="1123" height="794" fill="#fff" />
+  <text x="36" y="47" class="cap">CPNRE / PROFESSIONAL, ETHICAL &amp; LEGAL PRACTICE</text>
+  <text x="1087" y="47" text-anchor="end" class="cap">02 / 06</text>
+  <text x="36" y="91" class="lead">Scope, consent &amp; accountability</text>
+  <path d="M778 64V100" stroke="#b5a8c7" stroke-width="2" />
+  <text x="793" y="79" class="body b">Apply the rule given in the question.</text>
+  <text x="793" y="98" class="body">In practice, verify local law and standards.</text>
+
+  <rect x="36" y="121" width="341" height="186" rx="7" fill="#f4f0f8" stroke="#d3c8e1" />
+  <text x="48" y="146" class="h">Four checks before accepting care</text>
+  <g class="body">
+    <text x="48" y="169"><tspan class="num">1</tspan><tspan x="70">Law and regulatory scope</tspan></text>
+    <text x="48" y="187"><tspan class="num">2</tspan><tspan x="70">Employer authorization and resources</tspan></text>
+    <text x="48" y="205"><tspan class="num">3</tspan><tspan x="70">Your current competence and fitness</tspan></text>
+    <text x="48" y="223"><tspan class="num">4</tspan><tspan x="70">Client needs, stability and context</tspan></text>
+    <text x="48" y="247">An order or policy cannot extend legal scope.</text>
+    <text x="48" y="264">Only observed the skill? Arrange qualified help.</text>
+    <text x="48" y="281">Unsafe workload or impaired practice? Speak up,</text>
+    <text x="48" y="298">stop unsafe duties and secure interim coverage.</text>
+  </g>
+
+  <text x="36" y="331" class="h">Consent: who decides, and when?</text>
+  <g class="body">
+    <text x="36" y="353"><tspan class="b">Informed and voluntary.</tspan> Explain the proposed
+      <tspan x="36" dy="17">care, benefits, material risks and alternatives.</tspan>
+      <tspan x="36" dy="17">Use an interpreter or aid. A signature is not proof</tspan>
+      <tspan x="36" dy="17">of understanding. Refer unanswered questions to</tspan>
+      <tspan x="36" dy="17">the responsible clinician; pause if consent is unclear.</tspan>
+    </text>
+    <text x="36" y="445"><tspan class="b">Capacity: this decision, now.</tspan> Address pain, delirium
+      <tspan x="36" dy="17">or communication barriers. Use the local process.</tspan>
+      <tspan x="36" dy="17">If incapable, identify the authorized substitute</tspan>
+      <tspan x="36" dy="17">decision-maker and prior wishes; involve the client.</tspan>
+    </text>
+    <text x="36" y="519"><tspan class="b">Refusal or withdrawal:</tspan> safely stop nonurgent care.
+      <tspan x="36" dy="17">Explore, explain consequences, notify and chart.</tspan>
+      <tspan x="36" dy="17">A relative cannot override a capable refusal.</tspan>
+    </text>
+    <text x="36" y="576"><tspan class="b">Urgent care without consent:</tspan> apply the emergency
+      <tspan x="36" dy="17">exception and known wishes. No CPR ≠ no care;</tspan>
+      <tspan x="36" dy="17">verify what the plan covers, including symptom relief.</tspan>
+    </text>
+    <text x="36" y="633"><tspan class="b">Adolescents:</tspan> no universal consent age or automatic
+      <tspan x="36" dy="17">parental access to information. Use the stated rule.</tspan>
+    </text>
+  </g>
+  <path d="M36 670H377" stroke="#b5a8c7" />
+  <text x="36" y="691" class="h">Ethics check</text>
+  <text x="36" y="711" class="body">Whose choice? What benefit and avoidable harm?</text>
+  <text x="36" y="728" class="body">Support autonomy, equity, honesty and dignity.</text>
+
+  <rect x="391" y="121" width="341" height="611" rx="7" fill="#faf9fc" stroke="#d3c8e1" />
+  <text x="403" y="146" class="h">Pause, protect, follow through</text>
+  <g class="body">
+    <text x="403" y="169"><tspan class="b">Unsafe order → pause that component.</tspan>
+      <tspan x="403" dy="17">Check the original order, allergies, indication,</tspan>
+      <tspan x="403" dy="17">dose, route, timing, assessment and labs.</tspan>
+      <tspan x="403" dy="17">Clarify with the prescriber; consult pharmacy</tspan>
+      <tspan x="403" dy="17">as needed. Escalate unresolved risk; don’t edit it.</tspan>
+    </text>
+    <text x="403" y="259"><tspan class="b">Error reached client?</tspan> Assess and protect.
+      <tspan x="403" dy="17">Notify promptly; obtain treatment or monitoring.</tspan>
+      <tspan x="403" dy="17">Chart and follow disclosure/reporting procedures.</tspan>
+      <tspan x="403" dy="17"><tspan class="b">Near miss?</tspan> Prevent exposure, check for effects</tspan>
+      <tspan x="403" dy="17">and report the hazard even if no one was harmed.</tspan>
+    </text>
+    <text x="403" y="350"><tspan class="b">Required report?</tspan> Protect immediate safety.
+      <tspan x="403" dy="17">Apply the legal trigger, recipient and timeline.</tspan>
+      <tspan x="403" dy="17">If the stem requires a direct child protection</tspan>
+      <tspan x="403" dy="17">report on reasonable grounds, report there.</tspan>
+      <tspan x="403" dy="17">Internal notice is not a substitute. Don’t seek proof.</tspan>
+    </text>
+    <text x="403" y="440"><tspan class="b">Privacy:</tspan> Verify identity, authority and consent.
+      <tspan x="403" dy="17">Share relevant information via approved channels.</tspan>
+      <tspan x="403" dy="17">Family status alone is not access; legal duties apply.</tspan>
+      <tspan x="403" dy="17"><tspan class="b">Breach?</tspan> Contain, escalate and preserve the trail.</tspan>
+      <tspan x="403" dy="17">Use the approved correction or late-entry process.</tspan>
+    </text>
+    <text x="403" y="530"><tspan class="b">Chart for continuity:</tspan> time, findings, actions,
+      <tspan x="403" dy="17">notifications and response. Quote when it matters;</tspan>
+      <tspan x="403" dy="17">distinguish observation from what others report.</tspan>
+      <tspan x="403" dy="17">No precharting or backdating. A safety report</tspan>
+      <tspan x="403" dy="17">does not replace charting the clinical event.</tspan>
+    </text>
+    <text x="403" y="620"><tspan class="b">Virtual care:</tspan> Verify ID, location and callback;
+      <tspan x="403" dy="17">know how to activate local help. Use approved</tspan>
+      <tspan x="403" dy="17">tools; access only what you need. No unverified copies.</tspan>
+      <tspan x="403" dy="24"><tspan class="b">Boundaries:</tspan> Decline costly gifts/private contact.</tspan>
+      <tspan x="403" dy="17">For learners, check supervision and client</tspan>
+      <tspan x="403" dy="17">agreement; make it safe for the client to decline.</tspan>
+    </text>
+  </g>
+
+  <text x="746" y="146" class="h">Cultural safety &amp; TRC Calls 18–24</text>
+  <text x="746" y="167" class="body">First Nations, Inuit and Métis are distinct peoples.
+    <tspan x="746" dy="17">Humility means examining bias and power.</tspan>
+    <tspan x="746" dy="17">Cultural safety is judged by the person receiving care.</tspan>
+  </text>
+  <path d="M755 216V484" stroke="#c2b1d5" stroke-width="2" />
+  <g fill="#fff" stroke="#c2b1d5">
+    <rect x="744" y="214" width="23" height="18" rx="4" /><rect x="744" y="254" width="23" height="18" rx="4" />
+    <rect x="744" y="277" width="23" height="18" rx="4" /><rect x="744" y="317" width="23" height="18" rx="4" />
+    <rect x="744" y="357" width="23" height="18" rx="4" /><rect x="744" y="397" width="23" height="18" rx="4" />
+    <rect x="744" y="437" width="23" height="18" rx="4" />
+  </g>
+  <g class="num" text-anchor="middle">
+    <text x="755.5" y="228">18</text><text x="755.5" y="268">19</text><text x="755.5" y="291">20</text>
+    <text x="755.5" y="331">21</text><text x="755.5" y="371">22</text><text x="755.5" y="411">23</text>
+    <text x="755.5" y="451">24</text>
+  </g>
+  <g class="body">
+    <text x="777" y="228">Policy and residential schools shaped inequity.<tspan x="777" dy="17">Recognize Indigenous health-care rights.</tspan></text>
+    <text x="777" y="268">Set measurable equity goals and track gaps.</text>
+    <text x="777" y="291">Distinct Métis, Inuit and off-reserve needs;<tspan x="777" dy="17">help navigate jurisdictional barriers.</tspan></text>
+    <text x="777" y="331">Support Indigenous healing centres; priority<tspan x="777" dy="17">for Nunavut and the Northwest Territories.</tspan></text>
+    <text x="777" y="371">On request, work with chosen healers or<tspan x="777" dy="17">Elders; discuss practical safety respectfully.</tspan></text>
+    <text x="777" y="411">Support Indigenous workforce and retention;<tspan x="777" dy="17">cultural competency training.</tspan></text>
+    <text x="777" y="451">Education: residential schools, Treaties,<tspan x="777" dy="17">rights, teachings, anti-racism, intercultural</tspan><tspan x="777" dy="17">communication and conflict resolution.</tspan></text>
+  </g>
+  <rect x="746" y="492" width="341" height="56" rx="4" fill="#f4f0f8" />
+  <text x="756" y="508" class="body"><tspan class="b">Ask what would feel safer.</tspan> Get permission
+    <tspan x="756" dy="17">before involving others. Record care-relevant</tspan>
+    <tspan x="756" dy="17">agreements. Address racism; don’t leave it to the client.</tspan>
+  </text>
+  <text x="746" y="574" class="h">Evidence, learning &amp; improvement</text>
+  <text x="746" y="595" class="body">Combine research, expertise and client preferences.
+    <tspan x="746" dy="17">Check quality, date and fit; respect scope and policy.</tspan>
+    <tspan x="746" dy="17"><tspan class="b">PICO:</tspan> population, intervention, comparison, outcome.</tspan>
+    <tspan x="746" dy="17">Skills gap? Get guidance and supervised practice.</tspan>
+    <tspan x="746" dy="20"><tspan class="b">QI:</tspan> Protect clients; get input and test a small change.</tspan>
+    <tspan x="746" dy="17"><tspan class="b">Process:</tspan> mobility plans documented.</tspan>
+    <tspan x="746" dy="17"><tspan class="b">Outcome:</tspan> falls per 1,000 client-days.</tspan>
+    <tspan x="746" dy="17"><tspan class="b">Balancing:</tspan> less time out of bed? Track trends.</tspan>
+  </text>
+  <path d="M36 742H1087" stroke="#776394" />
+  <text x="36" y="761" class="small">Test the decision against law, regulatory standards, employer policy, orders and the actual care context.</text>
+  <text x="1087" y="761" text-anchor="end" class="small">Source: nctr.ca · TRC Health Calls to Action 18–24</text>
+</g><a id="cheat-sheet-publisher-footer" href="https://pathtoscrubs.com/exams/cpnre/"><text x="34" y="780.0" fill="#172b3d" font-family="Arial,Helvetica,sans-serif" font-size="13">© Tokenizer Inc. | https://pathtoscrubs.com/exams/cpnre/</text></a></svg>

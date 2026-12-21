@@ -188,3 +188,20 @@
   focus: 300 questions, a full review article, a 38-page full PDF, six SVG reference sheets and a six-page compact PDF
   guidance: Confirm the required NACE version, score, credit and registration rules with your LPN/LVN bridge program.
   official: https://www.nln.org/docs/default-source/assessment-services/nace-foundations-of-nursing-1.2-technical-manual.pdf
+
+- key: cpnre
+  title: CPNRE
+  full_name: Canadian Practical Nurse Registration Examination
+  url: /exams/cpnre/
+  category: nursing-registration
+  resources_available: true
+  provider_url: /exams/meazure-learning/
+  provider_label: Meazure Learning CPNRE resources
+  status: Study resources available; practice in preparation
+  practice_available: false
+  short: Connect clinical evidence with accountable practical nursing decisions.
+  description: Review the current CPNRE blueprint, a practical study method, worked calculations and printable references. Question practice and curated bank samples are in preparation.
+  subjects: [Professional Ethical and Legal Practice, Foundations of Practice, Collaborative Practice]
+  focus: A full review article, a 36-page full PDF, six A4 SVG reference sheets and a six-page compact PDF
+  guidance: Confirm your regulator's assigned examination, eligibility and appointment instructions; Ontario and B.C. use REx-PN.
+  official: https://www.cpnre.ca/about-the-exam/exam-blueprint/

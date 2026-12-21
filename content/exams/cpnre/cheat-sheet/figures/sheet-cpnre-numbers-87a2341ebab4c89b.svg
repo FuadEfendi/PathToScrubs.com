@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 1123 794" role="img" aria-labelledby="num-title num-desc">
+  <title id="num-title">CPNRE — Check the numbers. Then check the client.</title>
+  <desc id="num-desc">Medication and IV formulas with unit checks, worked dose and rate calculations, and a separate panel for interpreting laboratory findings, arterial blood gases and neurologic change.</desc>
+  <style>
+    text{font-family:Arial,"Liberation Sans",sans-serif;fill:#192e3a}
+    .cap{font-size:13px;font-weight:700;letter-spacing:1.4px;fill:#28576a}
+    .lead{font-size:39px;font-weight:700;letter-spacing:-1px}
+    .h{font-size:19px;font-weight:700}.body{font-size:14px}.b{font-weight:700}
+    .eq{font-size:16px;font-weight:700;fill:#244d60}
+    .label{font-size:14.5px;font-weight:700;fill:#244d60}
+    .warn{fill:#813922;font-weight:700}
+  </style>
+  <rect width="1123.0" height="794.0" fill="#ffffff" /><g transform="translate(25.4584,0) scale(0.954660)"><rect width="1123" height="794" fill="#fff" />
+  <text x="36" y="46" class="cap">CPNRE / MATH &amp; CLINICAL INTERPRETATION</text>
+  <text x="1087" y="46" text-anchor="end" class="cap">06 / 06</text>
+  <text x="36" y="89" class="lead">Check the numbers. Then check the client.</text>
+  <text x="36" y="112" class="body">Write the desired unit first. A correct calculation is not authorization to administer a drug or rate.</text>
+
+  <rect x="36" y="126" width="686" height="54" rx="5" fill="#edf5f7" stroke="#c1d4dc" />
+  <text x="49" y="148" class="eq">1 g = 1,000 mg   ·   1 mg = 1,000 mcg   ·   1 L = 1,000 mL   ·   1 h = 60 min</text>
+  <text x="49" y="169" class="body">lb ÷ 2.2 ≈ kg if needed (prefer measured kg). 1 h 30 min = 1.5 h, not 1.30 h.</text>
+  <g fill="#fff" stroke="#91afbc" stroke-width="1.4">
+    <rect x="36" y="194" width="324" height="55" rx="5" />
+    <rect x="390" y="194" width="332" height="55" rx="5" />
+  </g>
+  <path d="M364 221H385M379 215L385 221L379 227" fill="none" stroke="#28576a" stroke-width="2" />
+  <text x="49" y="214" class="cap">01 / VOLUME TO DRAW UP</text>
+  <text x="49" y="237" class="eq">Dose ÷ stock concentration = mL</text>
+  <text x="403" y="214" class="cap">02 / PUMP SETTING</text>
+  <text x="403" y="237" class="eq">Verified final mL ÷ hours = mL/h</text>
+  <text x="36" y="270" class="body"><tspan class="b">Draw-up ≠ final volume.</tspan> Confirm label, dilution, access, rate limit and pump units separately.</text>
+
+  <path d="M36 280H722M358 292V719" stroke="#b8ccd3" />
+  <text x="36" y="302" class="h">Formula reference</text>
+  <text x="373" y="302" class="h">Worked checks</text>
+  <g class="body">
+    <text x="36" y="324" class="label">Tablets</text>
+    <text x="36" y="341">Desired dose ÷ strength per tablet
+      <tspan x="36" dy="17">Confirm formulation and whether it can be split.</tspan>
+    </text>
+    <text x="36" y="380" class="label">Per dose vs per day</text>
+    <text x="36" y="397">mg/kg/dose × kg → mg/dose
+      <tspan x="36" dy="17">mg/kg/day × kg → mg/day; divide by the</tspan>
+      <tspan x="36" dy="17">number of equal doses (every 8 h = 3/day).</tspan>
+      <tspan x="36" dy="17">Check both single-dose and daily limits.</tspan>
+    </text>
+    <text x="36" y="471" class="label">Pump, gravity and duration</text>
+    <text x="36" y="488">mL/h = (final mL × 60) ÷ minutes
+      <tspan x="36" dy="17">gtt/min = (mL × tubing gtt/mL) ÷ minutes</tspan>
+      <tspan x="36" dy="17">Hours left = remaining mL ÷ rate in mL/h</tspan>
+      <tspan x="36" dy="17">mL delivered = rate in mL/h × actual hours</tspan>
+    </text>
+    <text x="36" y="562" class="label">Drug delivery and minimum time</text>
+    <text x="36" y="579">mg/h = mL/h × final mg/mL
+      <tspan x="36" dy="17">mL/h = target mg/h ÷ final mg/mL</tspan>
+      <tspan x="36" dy="17">Minimum minutes = total mg ÷ max mg/min</tspan>
+    </text>
+    <text x="36" y="636" class="label">Fluid balance, urine and event rates</text>
+    <text x="36" y="653">Net balance = measured intake − output
+      <tspan x="36" dy="17">Urine mL/kg/h = urine mL ÷ (kg × hours)</tspan>
+      <tspan x="36" dy="17">Falls per 1,000 client-days =</tspan>
+      <tspan x="36" dy="17">(falls ÷ client-days) × 1,000. Example: 4 falls</tspan>
+      <tspan x="36" dy="17">in 2,000 client-days = 2 per 1,000, not 4%.</tspan>
+    </text>
+
+    <text x="373" y="324"><tspan class="b">Liquid:</tspan> 480 mg × (5 mL / 160 mg) = <tspan class="b">15 mL.</tspan>
+      <tspan x="373" dy="17"><tspan class="b">Reconstituted:</tspan> 375 mg ÷ 250 mg/mL = 1.5 mL.</tspan>
+      <tspan x="373" dy="17">Use the label’s final concentration, not diluent mL.</tspan>
+    </text>
+    <text x="373" y="380"><tspan class="b">Unit conversion:</tspan> 0.25 mg = 250 mcg.
+      <tspan x="373" dy="17">250 mcg ÷ 500 mcg/mL = <tspan class="b">0.5 mL.</tspan></tspan>
+    </text>
+    <text x="373" y="419"><tspan class="b">Daily vs dose:</tspan> 18 kg × 30 mg/kg/day = 540 mg/day.
+      <tspan x="373" dy="17">Every 8 h → 180 mg/dose. Caps: 600/day, 200/dose.</tspan>
+      <tspan x="373" dy="17">Both pass. At 120 mg/5 mL → <tspan class="b">7.5 mL/dose.</tspan></tspan>
+    </text>
+    <text x="373" y="475"><tspan class="b">Unsafe order:</tspan> 200 mg every 6 h = 800 mg/day.
+      <tspan x="373" dy="17">18 kg × 30–40 mg/kg/day → 540–720 mg/day.</tspan>
+      <tspan x="373" dy="17">Absolute cap 750; stricter max 720. <tspan class="warn">Pause and clarify.</tspan></tspan>
+    </text>
+    <text x="373" y="531"><tspan class="b">Pump vs gravity:</tspan> 500 mL in 4 h, tubing 20 gtt/mL.
+      <tspan x="373" dy="17">500 ÷ 4 = 125 mL/h. 500 × 20 ÷ 240 = 41.67 gtt/min</tspan>
+      <tspan x="373" dy="17">(42 if nearest whole drop is requested).</tspan>
+      <tspan x="373" dy="17">Short infusion: 120 mL ÷ 0.75 h (45 min) = 160 mL/h.</tspan>
+    </text>
+    <text x="373" y="604"><tspan class="b">Rate limit:</tspan> 600 mg in final 150 mL; limit 10 mg/min.
+      <tspan x="373" dy="17">600 ÷ 10 = 60 min minimum → at most 150 mL/h.</tspan>
+      <tspan x="373" dy="17">30 min is unsafe. Maximum rate ≠ prescribed rate.</tspan>
+    </text>
+    <text x="373" y="660"><tspan class="b">I/O:</tspan> 75 mL ÷ (62.5 kg × 3 h) = 0.4 mL/kg/h.
+      <tspan x="373" dy="17">Adult &lt;0.5 cue: verify and assess, not a fluid order.</tspan>
+      <tspan x="373" dy="17">Intake 1,400 − output 1,100 = <tspan class="b">+300 mL measured.</tspan></tspan>
+      <tspan x="373" dy="17">Use the same interval; interpret with trends and exam.</tspan>
+    </text>
+  </g>
+  <rect x="36" y="729" width="686" height="36" rx="4" fill="#f9eee7" />
+  <text x="47" y="744" class="body"><tspan class="warn">Notation:</tspan> 0.5 mg, not .5 mg. 5 mg, not 5.0 mg. Spell out units, not U.</text>
+  <text x="47" y="760" class="body">Keep precision until the final step. Follow rounding instructions; never round across a safety limit.</text>
+
+  <rect x="740" y="126" width="347" height="639" rx="7" fill="#f2f6f7" stroke="#c1d4dc" />
+  <text x="753" y="150" class="h">Interpret in context</text>
+  <text x="753" y="172" class="body">Typical adult study anchors, not treatment thresholds.</text>
+  <g class="body">
+    <text x="753" y="200"><tspan class="b">Na · 135–145 mmol/L.</tspan> Trend and neuro change.</text>
+    <text x="753" y="222"><tspan class="b">K · 3.5–5.0 mmol/L.</tspan> Rhythm, kidneys, meds and
+      <tspan x="753" dy="17">sample issues; don’t dismiss a dangerous result.</tspan>
+    </text>
+    <text x="753" y="261"><tspan class="b">Hb · g/L.</tspan> Assess trend, symptoms and blood loss.</text>
+    <text x="753" y="283"><tspan class="b">WBC · 4–11 × 10⁹/L.</tspan> Normal ≠ no infection.</text>
+    <text x="753" y="305"><tspan class="b">Platelets · 150–400 × 10⁹/L.</tspan> Trend and assess
+      <tspan x="753" dy="17">bleeding or thrombosis in illness and drug context.</tspan>
+    </text>
+    <text x="753" y="344"><tspan class="b">Creatinine · µmol/L.</tspan> Review trend, output, renal
+      <tspan x="753" dy="17">estimates and dosing. May lag acute change.</tspan>
+    </text>
+  </g>
+  <path d="M753 375H1074" stroke="#b8ccd3" />
+  <text x="753" y="397" class="h">Arterial blood gases</text>
+  <text x="753" y="418" class="body">pH 7.35–7.45 · PaCO₂ 35–45 mmHg
+    <tspan x="753" dy="17">HCO₃⁻ 22–26 mmol/L (typical adult)</tspan>
+  </text>
+  <g class="body">
+    <text x="753" y="459"><tspan class="b">↓ pH + ↑ PaCO₂ → Respiratory acidosis</tspan>
+      <tspan x="753" dy="16">Low ventilation? Check effort, alertness and meds.</tspan>
+    </text>
+    <text x="753" y="498"><tspan class="b">↑ pH + ↓ PaCO₂ → Respiratory alkalosis</tspan>
+      <tspan x="753" dy="16">Check pain and oxygenation; don’t assume anxiety.</tspan>
+    </text>
+    <text x="753" y="537"><tspan class="b">↓ pH + ↓ HCO₃⁻ → Metabolic acidosis</tspan>
+      <tspan x="753" dy="16">Check perfusion, diabetic crisis and renal causes.</tspan>
+    </text>
+    <text x="753" y="576"><tspan class="b">↑ pH + ↑ HCO₃⁻ → Metabolic alkalosis</tspan>
+      <tspan x="753" dy="16">Check vomiting, diuretics, electrolytes and volume.</tspan>
+    </text>
+    <text x="753" y="615">Normal pH + abnormal values? Compensation
+      <tspan x="753" dy="16">or mixed process. Venous gas ≠ arterial oxygenation.</tspan>
+      <tspan x="753" dy="16" class="b">Do not wait for a gas to escalate deterioration.</tspan>
+    </text>
+  </g>
+  <path d="M753 663H1074" stroke="#b8ccd3" />
+  <text x="753" y="686" class="h">GCS: components, not just total</text>
+  <text x="753" y="708" class="body"><tspan class="b">Eye 4 + Verbal 5 + Motor 6 = max 15</tspan> when testable.
+    <tspan x="753" dy="17">Record components, barriers and specific changes.</tspan>
+    <tspan x="753" dy="17">Act on a sudden shift, whatever the total.</tspan>
+  </text>
+</g><a id="cheat-sheet-publisher-footer" href="https://pathtoscrubs.com/exams/cpnre/"><text x="34" y="780.0" fill="#172b3d" font-family="Arial,Helvetica,sans-serif" font-size="13">© Tokenizer Inc. | https://pathtoscrubs.com/exams/cpnre/</text></a></svg>

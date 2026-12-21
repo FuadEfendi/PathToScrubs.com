@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 794 1123" role="img" aria-labelledby="acute-title acute-desc">
+  <title id="acute-title">CPNRE — When a client deteriorates</title>
+  <desc id="acute-desc">Recognize a threat, activate help and act, reassess, and hand over. Includes ABCDE cues, vital-sign context, a respiratory-rate trend and immediate nursing priorities for common emergencies.</desc>
+  <style>
+    text{font-family:Arial,"Liberation Sans",sans-serif;fill:#252929}
+    .cap{font-size:13px;font-weight:700;letter-spacing:1.4px;fill:#8e3825}
+    .lead{font-size:40px;font-weight:700;letter-spacing:-1px}
+    .h{font-size:20px;font-weight:700}
+    .body{font-size:14px}.b{font-weight:700}
+    .cue{font-size:14.3px;font-weight:700;fill:#7f3221}
+    .small{font-size:12.8px;fill:#465252}
+  </style>
+  <rect width="794.0" height="1123.0" fill="#ffffff" /><g transform="translate(12.7266,0) scale(0.967943)"><rect width="794" height="1123" fill="#fff" />
+  <text x="36" y="48" class="cap">CPNRE / IMMEDIATE RESPONSE</text>
+  <text x="758" y="48" text-anchor="end" class="cap">03 / 06</text>
+  <text x="36" y="94" class="lead">When a client deteriorates</text>
+  <text x="36" y="118" class="body">Activate help early. Treat threats within training, authorization and the known plan of care.</text>
+
+  <g stroke="#d2b6ac">
+    <rect x="36" y="135" width="167" height="66" rx="5" fill="#faf5f1" />
+    <rect x="219" y="135" width="167" height="66" rx="5" fill="#f7e7df" />
+    <rect x="402" y="135" width="167" height="66" rx="5" fill="#faf5f1" />
+    <rect x="585" y="135" width="173" height="66" rx="5" fill="#faf5f1" />
+  </g>
+  <path d="M206 167H216L212 163M216 167L212 171M389 167H399L395 163M399 167L395 171M572 167H582L578 163M582 167L578 171" fill="none" stroke="#8e3825" stroke-width="1.7" />
+  <g class="body">
+    <text x="48" y="155" class="cue">Recognize</text>
+    <text x="48" y="175">New change or threat.<tspan x="48" dy="16">Compare with baseline.</tspan></text>
+    <text x="231" y="155" class="cue">Call + act</text>
+    <text x="231" y="175">In parallel if possible.<tspan x="231" dy="16">Support ABCs now.</tspan></text>
+    <text x="414" y="155" class="cue">Reassess</text>
+    <text x="414" y="175">Check benefit and harm.<tspan x="414" dy="16">Escalate again if needed.</tspan></text>
+    <text x="597" y="155" class="cue">Hand over &amp; chart</text>
+    <text x="597" y="175">Timing, findings, actions,<tspan x="597" dy="16">response and next steps.</tspan></text>
+  </g>
+  <rect x="36" y="210" width="722" height="41" fill="#f9ede6" />
+  <path d="M36 210V251" stroke="#8e3825" stroke-width="4" />
+  <g class="body">
+    <text x="49" y="228"><tspan class="b">Suspected arrest?</tspan> Unresponsive, no normal breathing/only gasps: activate help; follow BLS/AED.</text>
+    <text x="49" y="245">Follow known resuscitation orders. Don’t delay rescue for a perfect set of observations.</text>
+  </g>
+
+  <text x="36" y="275" class="h">ABCDE: find and address the threat</text>
+  <rect x="36" y="285" width="722" height="213" fill="#fff" stroke="#c8cecc" />
+  <rect x="36" y="285" width="722" height="23" fill="#e8eeec" />
+  <path d="M36 346H758V384H36ZM36 422H758V460H36Z" fill="#f4f7f6" />
+  <path d="M153 285V498M438 285V498" stroke="#c8cecc" />
+  <g class="body">
+    <text y="302" class="b"><tspan x="48">Focus</tspan><tspan x="164">Look for</tspan><tspan x="450">What changes the action</tspan></text>
+    <text x="48" y="331" class="b">A · Airway</text>
+    <text x="164" y="324">Stridor, swelling, obstruction, weak cough<tspan x="164" dy="17">or inability to speak or protect the airway.</tspan></text>
+    <text x="450" y="324">Urgent help and trained airway support.<tspan x="450" dy="17">Nothing orally if airway protection is unsafe.</tspan></text>
+
+    <text x="48" y="369" class="b">B · Breathing</text>
+    <text x="164" y="362">Rate, depth, effort, air entry, speech,<tspan x="164" dy="17">fatigue; SpO₂ with device and settings.</tspan></text>
+    <text x="450" y="362">Support oxygenation and ventilation per protocol.<tspan x="450" dy="17">O₂ may mask hypoventilation on oximetry.</tspan></text>
+
+    <text x="48" y="407" class="b">C · Circulation</text>
+    <text x="164" y="400">Pulse and BP trends, cool skin, bleeding,<tspan x="164" dy="17">perfusion, capillary refill and urine output.</tspan></text>
+    <text x="450" y="400">Escalate shock before severe hypotension.<tspan x="450" dy="17">Control accessible bleeding; no automatic bolus.</tspan></text>
+
+    <text x="48" y="445" class="b">D · Disability</text>
+    <text x="164" y="438">New inattention, reduced alertness, focal<tspan x="164" dy="17">deficit or seizure; glucose if indicated.</tspan></text>
+    <text x="450" y="438">Protect airway and safety. Check for a mimic;<tspan x="450" dy="17">do not delay emergency activation.</tspan></text>
+
+    <text x="48" y="483" class="b">E · Exposure</text>
+    <text x="164" y="476">Temperature, rash, wounds, drains, recent<tspan x="164" dy="17">procedures, infusions or allergen exposure.</tspan></text>
+    <text x="450" y="476">Preserve warmth and privacy. Stop suspected<tspan x="450" dy="17">harmful exposure when safe; don’t delay help.</tspan></text>
+  </g>
+
+  <rect x="36" y="515" width="320" height="177" rx="5" fill="#faf6f2" stroke="#dfcbc2" />
+  <text x="49" y="538" class="h" style="font-size:17.5px">RR may rise before BP falls</text>
+  <g role="img" aria-label="Respiratory rate rises from 18 to 22, 29 and 34 breaths per minute at 0, 15, 30 and 45 minutes.">
+    <text x="49" y="558" class="small">breaths/min</text>
+    <path d="M65 563V629H334" stroke="#9a9e98" fill="none" />
+    <path d="M84 617L157 605L230 584L303 569" stroke="#963e29" stroke-width="3" fill="none" />
+    <g fill="#963e29">
+      <circle cx="84" cy="617" r="4" /><circle cx="157" cy="605" r="4" />
+      <circle cx="230" cy="584" r="4" /><circle cx="303" cy="569" r="4" />
+    </g>
+    <g text-anchor="middle" class="body">
+      <text x="84" y="607">18</text><text x="157" y="595">22</text><text x="230" y="574">29</text><text x="303" y="559">34</text>
+      <text x="84" y="646">0</text><text x="157" y="646">15</text><text x="230" y="646">30</text><text x="303" y="646">45</text>
+    </g>
+    <text x="325" y="646" class="small">min</text>
+  </g>
+  <text x="49" y="668" class="small">Illustrative trend, not a monitoring schedule.</text>
+  <text x="49" y="685" class="body b">Escalate distress even if BP is unchanged.</text>
+
+  <rect x="372" y="515" width="386" height="177" rx="5" fill="#f4f7f6" stroke="#c8cecc" />
+  <text x="385" y="538" class="h" style="font-size:17.5px">Adult anchors, not treatment thresholds</text>
+  <text x="385" y="559" class="body">At rest: RR <tspan class="b">12–20/min</tspan>; pulse <tspan class="b">60–100/min</tspan>.
+    <tspan x="385" dy="17">Healthy resting SpO₂ often 95–100%; not ventilation.</tspan>
+    <tspan x="385" dy="17">Use the prescribed target: often <tspan class="b">88–92%</tspan> if at risk</tspan>
+    <tspan x="385" dy="17">of hypercapnic failure, not for all clients with COPD.</tspan>
+    <tspan x="385" dy="17">Signal, flow, perfusion and skin-tone bias matter.</tspan>
+    <tspan x="385" dy="17">BP: use trend and perfusion, not an isolated value.</tspan>
+    <tspan x="385" dy="17">Adult urine &lt;0.5 mL/kg/h if sustained → assess.</tspan>
+    <tspan x="385" dy="17">38.0 °C is a fever cue; site, age and context matter.</tspan>
+  </text>
+
+  <text x="36" y="716" class="h">Recognize the pattern → choose the first action</text>
+  <path d="M36 726H758M390 735V1083" stroke="#d2b6ac" />
+  <g class="body">
+    <text x="36" y="743" class="cue">Stroke · New focal neurological change</text>
+    <text x="36" y="761">Activate the pathway; obtain <tspan class="b">last known well.</tspan>
+      <tspan x="36" dy="17">Check glucose if authorized; don’t delay. Hold oral</tspan>
+      <tspan x="36" dy="17">intake until cleared; no reflex ASA/BP drugs.</tspan>
+    </text>
+    <text x="36" y="814" class="cue">Acute coronary event · Pressure, dyspnea, sweat</text>
+    <text x="36" y="832">Stop exertion, assess and activate urgent care.
+      <tspan x="36" dy="17">Prepare authorized ECG/treatment. Nausea or</tspan>
+      <tspan x="36" dy="17">weakness may be the cue; don’t walk them to a test.</tspan>
+    </text>
+    <text x="36" y="885" class="cue">Pulmonary embolism · Sudden dyspnea or pain</text>
+    <text x="36" y="903">Pleuritic pain, tachycardia or collapse, especially
+      <tspan x="36" dy="17">after surgery or immobility: get help, support ABCs,</tspan>
+      <tspan x="36" dy="17">report onset and risk. Don’t trial ambulation.</tspan>
+    </text>
+    <text x="36" y="956" class="cue">Sepsis · Possible infection + new decline</text>
+    <text x="36" y="974">New confusion, tachypnea, oliguria or poor
+      <tspan x="36" dy="17">perfusion: escalate, even without fever. Prepare</tspan>
+      <tspan x="36" dy="17">ordered tests and time-critical treatment.</tspan>
+    </text>
+    <text x="36" y="1027" class="cue">Major bleeding / shock · Clammy, weak, confused</text>
+    <text x="36" y="1045">Consider occult, surgical, GI or postpartum loss.
+      <tspan x="36" dy="17">Call, support circulation and control accessible</tspan>
+      <tspan x="36" dy="17">bleeding per protocol. Early Hb or BP can mislead.</tspan>
+    </text>
+
+    <text x="404" y="742" class="cue">Anaphylaxis · Acute compromise after exposure</text>
+    <text x="404" y="759">Call; stop the trigger if feasible. Protocol-authorized
+      <tspan x="404" dy="16"><tspan class="b">IM epinephrine</tspan> is first-line, not antihistamines.</tspan>
+      <tspan x="404" dy="16">Skin signs may be absent. Watch for recurrence.</tspan>
+    </text>
+    <text x="404" y="808" class="cue">Opioids · Hard to rouse, slow or shallow breaths</text>
+    <text x="404" y="825">Call and support ventilation. Stop the opioid
+      <tspan x="404" dy="16">infusion if safe. Use naloxone per protocol;</tspan>
+      <tspan x="404" dy="16">monitor for recurrent respiratory depression.</tspan>
+    </text>
+    <text x="404" y="874" class="cue">Convulsive seizure</text>
+    <text x="404" y="891">Protect, time, support airway. No restraint or oral objects.
+      <tspan x="404" dy="16">Urgent help if first, prolonged, repeated without</tspan>
+      <tspan x="404" dy="16">recovery, injury or breathing compromise. Reassess.</tspan>
+    </text>
+    <text x="404" y="942" class="cue">Hypoglycemia · Common cue &lt;4.0 mmol/L</text>
+    <text x="404" y="959">Mild–moderate adult, alert and safe to swallow:
+      <tspan x="404" dy="16"><tspan class="b">15 g fast carb; recheck in 15 min.</tspan> If still &lt;4.0,</tspan>
+      <tspan x="404" dy="16">repeat per protocol; then follow the meal/snack plan.</tspan>
+      <tspan x="404" dy="16">Severe → urgent rescue pathway. Nothing orally</tspan>
+      <tspan x="404" dy="16">if unsafe. Don’t extrapolate this rule to children.</tspan>
+    </text>
+    <text x="404" y="1041" class="cue">Hyperglycemic emergency · Vomit, deep breaths</text>
+    <text x="404" y="1058">Escalate; assess glucose, hydration and ketones
+      <tspan x="404" dy="16">as authorized. Glucose may not be markedly high</tspan>
+      <tspan x="404" dy="16">with SGLT2 drugs. Don’t improvise insulin or fluids.</tspan>
+    </text>
+  </g>
+</g><a id="cheat-sheet-publisher-footer" href="https://pathtoscrubs.com/exams/cpnre/"><text x="34" y="1109.0" fill="#172b3d" font-family="Arial,Helvetica,sans-serif" font-size="13">© Tokenizer Inc. | https://pathtoscrubs.com/exams/cpnre/</text></a></svg>

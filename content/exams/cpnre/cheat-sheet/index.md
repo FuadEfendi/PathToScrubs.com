@@ -8,12 +8,12 @@ resource_category: "nursing-registration"
 exam_id: "cpnre"
 date: "2026-12-21"
 lastmod: "2026-12-21"
-draft: true
+draft: false
 weight: 40
 math: true
 ---
 
-[Download the full CPNRE review](cpnre-cheat-sheet-full.pdf) — 36 pages, 938 KiB. Printable SVG reference sheets are in preparation.
+[Download the compact CPNRE printable reference sheets](cpnre-cheat-sheet.pdf) — 6 A4 pages, 1,022 KiB. · [Download the full CPNRE review](cpnre-cheat-sheet-full.pdf) — 36 pages, 938 KiB.<br>Individual SVGs: [Decisions and teamwork](figures/sheet-cpnre-decisions-13cc0f73ceaca4b0.svg) · [Scope, consent and accountability](figures/sheet-cpnre-accountability-a307d9ff191c4be3.svg) · [Deterioration](figures/sheet-cpnre-deterioration-0ec43448c4c66049.svg) · [Safer care across the lifespan](figures/sheet-cpnre-safer-care-fd97091fa6f2e11f.svg) · [Medication, infusion and blood safety](figures/sheet-cpnre-medication-safety-6cd5671b714e6a1b.svg) · [Calculations and clinical interpretation](figures/sheet-cpnre-numbers-87a2341ebab4c89b.svg).
 
 Use this cheat sheet to prepare for the CPNRE by practising the decisions the exam emphasizes and keeping the rules, clinical cues, and calculations you need for a quick final review in one place.
 

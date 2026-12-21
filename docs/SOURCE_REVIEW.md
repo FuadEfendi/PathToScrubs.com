@@ -145,3 +145,14 @@ The initial phase has300fully primary-reviewed, accepted and published single-an
 Existing titles, comprehensive article/fivefigures,41-page full PDF,sixSVGs andsix-page compact PDF are unchanged. NormalChrome openedbothactualbuiltPDF links, followedall4workedcalculations onfullPDFpage38 and reviewedcompactsheet1at100%. Hub/leaf/Updates/NCSBN/directory/home/footer copy now describesactualavailability, keepingATIprimary andotherbanksunchanged. The existing reviewed appbundle is reused; other in-progress website edits remain excludedfromthisisolatedrelease.
 
 Evidence: `docs/qa/2026-12-16-rex-pn-first-release/` and `../../tokenizer-db/mastery-scrubs/ncsbn/rex-pn/qa/growth-phase1-delivery-20261216-1738z/website-preparation/website-role-release.json`. Deployment/livewebsitechecks, LinkedIn andrequiredmissing-onlyglossarydelivery remainseparate. No new question submission:0phases/0questions/0additions/0replacements. Delivered1phase/300additions/0replacements; no appbuild or Firebaseinfrastructurechanges.
+
+
+## December 21 CPNRE reference-resource publication
+
+The current linked detailed CPNRE blueprint remains effective January 2022 with76competencies. The current Alberta and Nova Scotia sources retain2027appointment windows; no newer controlling outline, exact national final sitting or distinct successor was established in this bounded recheck. Duration stays unverified and unclaimed. Complete official originals remain in the owning bank archive.
+
+The accepted article, original worked examples,16study items/rationales and four inline figures are preserved. Six independently reviewed A4 SVG sheets and a six-page vector-only compact PDF now complement the36-page full review. Local sheet repairs restore explicit unresponsiveness/non-blanchable injury criteria and clear column/table collisions. Every sheet and both PDFs carry copyright and a clickable canonical CPNREhub. The re-exported full PDF is text- and pixel-identical on all36pages to its previous fully reviewed edition.
+
+Five CPNREpages and the Meazure Learning provider guide become public resource pages. Directory, nursing-registration homepage/footer links and a resource-specific social card distinguish printable availability from question practice still in preparation. Existing13practice banks and the exact live2.8.0+86client are preserved. No CPNREcatalog entry, bank sample or QBankannouncement is created at this resource checkpoint.
+
+Evidence: `docs/qa/2026-12-21-cpnre-resources/review.json` and `../../tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-svg-delivery-20261221-0322z/`. Source/build acceptance, hosting and live readback are recorded separately. No new paid request or question submission:0phases,0questions,0replacements,0additions.
