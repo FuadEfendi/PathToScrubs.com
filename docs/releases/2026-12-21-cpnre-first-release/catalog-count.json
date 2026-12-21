@@ -1,0 +1,13 @@
+{
+  "id": "cpnre",
+  "questionCount": 300,
+  "basis": "Catalog stores identity and topic routing; question count is the associated live serving-index membership, not a fabricated catalog scalar.",
+  "catalog": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/release/catalog-readback.json",
+    "sha256": "6589d9be55ad912d95d8e8db6a60b8b8e63044c473d1a65f980a5a907b2692fd"
+  },
+  "index": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/release/indices.json",
+    "sha256": "4f5ccbddbe024c984a62fb49f06f1e19341a90c6b13ed03cfcfdc964a70cc2a9"
+  }
+}

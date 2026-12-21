@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-21T16:49:44.070212+00:00",
+  "browser": "connected normal Chrome",
+  "observations": [
+    "Hub visibly states 300 single-answer questions, 11 diagrams and 60/195/45 topic counts.",
+    "Sample visibly contains ten questions, two diagram descriptions, table and stock-label calculation; Question 4 answer C and 12.5 mg / 5 mg per tablet = 2.5 tablets expanded and visually readable.",
+    "Exact release anchor shows 300 additions, zero replacements and zero deletions.",
+    "Compact PDF displayed page 1 of 6 and readable first SVG sheet.",
+    "Full PDF displayed page 1 of 36 with readable title, copyright, canonical hub link, blueprint and first table."
+  ],
+  "unchangedResourcesReused": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/live-resource-recheck.json",
+    "sha256": "3461c10c189719f1a9e301f998c96010e672216f85e237ab8accfbed1945dee7"
+  },
+  "cleanup": {
+    "ownedTabClosed": true,
+    "tabId": "2094057791"
+  }
+}

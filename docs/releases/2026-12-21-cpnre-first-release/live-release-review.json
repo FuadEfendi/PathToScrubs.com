@@ -1,0 +1,105 @@
+{
+  "application": "Scrubs",
+  "examId": "cpnre",
+  "workflow": "Growth",
+  "firebaseProjectId": "tokenizer-mastery-scrubs",
+  "publishedItemCount": 300,
+  "itemUnit": "questions",
+  "checkedAt": "2026-12-21T16:49:44.070212+00:00",
+  "hubUrl": "https://pathtoscrubs.com/exams/cpnre/",
+  "sampleUrl": "https://pathtoscrubs.com/exams/cpnre/free-practice-exam/#question-meazure-learning_cpnre_t3_s3_lo4_APPLY-MCQ-P",
+  "updateUrl": "https://pathtoscrubs.com/exams/cpnre/updates/#release-2026-12-21",
+  "deployment": {
+    "origin": "https://pathtoscrubs.com",
+    "sourceCommit": "6c235ffd19decfd7f9f9bc76ab58613fd292a947",
+    "versionId": "c5a05aa3-bfb4-4502-a691-7a68178d3c23"
+  },
+  "checks": {
+    "websitePublished": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/website-live.json",
+      "sha256": "22abfe029c4a5d7a6a3cffc34f6ea40e51345d535f5a9173fb9cc33582511eb2",
+      "jsonPointer": "/status"
+    },
+    "webAppServing": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/app-browser.json",
+      "sha256": "873bc9d3cbc9bb967641d6bf8c905a76ff1a35244f95e4e4e19ec25515b3852a",
+      "jsonPointer": "/status"
+    },
+    "discoveryVerified": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/discovery.json",
+      "sha256": "1e979884d1dace6f450baada4854340742cdf7409eff4451d761f0669ced2cd7",
+      "jsonPointer": "/status"
+    },
+    "countsVerified": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/counts.json",
+      "sha256": "89308a8463c705b8b120a96490233f01247c4e98df2d9fa4d9d5d452ee3f79a7",
+      "jsonPointer": "/status"
+    },
+    "publicSampleVerified": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/sample.json",
+      "sha256": "8d3e88f221c614340e4bdecc9208a41d707c02f00006625d1145fa9ea576e5a9",
+      "jsonPointer": "/status"
+    },
+    "socialPreviewVerified": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/social.json",
+      "sha256": "ab95d34e13dfa8d2b8cbb8c4e069d3be17ee62a7dace5930bce709bd035beb28",
+      "jsonPointer": "/status"
+    }
+  },
+  "countObservations": {
+    "backendInventory": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/backend-inventory.json",
+      "sha256": "83a48b3be265815fe0ced4cf7addf2e4ea524cee6beea867e0a41576bf75ac59",
+      "jsonPointer": "/count",
+      "examIdPointer": "/examId",
+      "value": 300,
+      "unit": "questions"
+    },
+    "catalog": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/catalog-count.json",
+      "sha256": "41d3b9031efd07fee527cb7038fde2c9975ec14ce1da10baf4420e7cb99e90fa",
+      "jsonPointer": "/questionCount",
+      "examIdPointer": "/id",
+      "value": 300,
+      "unit": "questions"
+    },
+    "servingIndex": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/serving-index.json",
+      "sha256": "1780608b812e0a4fa2f8eee747f59b4f9f3c126fb1a0324c4f5fbd9e889844ce",
+      "jsonPointer": "/count",
+      "examIdPointer": "/examId",
+      "value": 300,
+      "unit": "questions"
+    },
+    "websiteHub": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/hub-observation.json",
+      "sha256": "5610168a9178028e9750e31f996caa48ee2b749f681ca8ee4e79bd91d36d9f38",
+      "jsonPointer": "/visibleCount",
+      "examIdPointer": "/examId",
+      "value": 300,
+      "unit": "questions"
+    },
+    "appLibrary": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/app-browser.json",
+      "sha256": "873bc9d3cbc9bb967641d6bf8c905a76ff1a35244f95e4e4e19ec25515b3852a",
+      "jsonPointer": "/visibleCount",
+      "examIdPointer": "/examId",
+      "value": 300,
+      "unit": "questions"
+    }
+  },
+  "socialImages": {
+    "site": {
+      "url": "https://pathtoscrubs.com/images/social/site-01ee8cdf32251b31.png",
+      "sha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "width": 1200,
+      "height": 630
+    },
+    "exam": {
+      "url": "https://pathtoscrubs.com/images/social/cpnre-3bad304d1d24ed39.png",
+      "sha256": "68db587994d8ea3b1843a558c1c7f6e9f13faf11b5583e467bdeb7ecae7cdc98",
+      "width": 1200,
+      "height": 630
+    }
+  }
+}

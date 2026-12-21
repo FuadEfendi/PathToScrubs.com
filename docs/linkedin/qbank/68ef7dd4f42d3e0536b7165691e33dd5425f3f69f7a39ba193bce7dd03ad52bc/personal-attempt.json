@@ -1,0 +1,25 @@
+{
+  "status": "browser_submit_pending",
+  "message": "A reassuring oxygen saturation can sit beside a new sign of breathing effort. In this CPNRE example, decide which observation should change the nurse’s follow-up before checking the explanation.",
+  "messageSha256": "b8dcddc6f00e01e340e26b1ff80eddccdca36f13fffa677d6ea44bfd68fbd15e",
+  "sentenceCount": 2,
+  "publicAudienceRequired": true,
+  "method": "connected browser only",
+  "review": "Distinct angle on interpreting a reassuring single measurement; full example supplies age, baseline, normal ranges, observation, competence, policy and assigned responsibilities. No universal triage claim or answer revealed.",
+  "parentReleaseKey": "qbank:scrubs:cpnre:release-2026-12-21",
+  "resharedCompanyPost": "urn:li:share:7540821160364617728",
+  "companyPermalink": "https://www.linkedin.com/feed/update/urn:li:share:7540821160364617728/",
+  "checkedAtUtc": "2026-12-21T16:52:02.256485+00:00",
+  "authorProfile": "https://www.linkedin.com/in/fuadefendi/",
+  "reconciliation": "Connected browser recent activity newest post predates this new company release; no CPNRE repost exists. Exact parent embedded in Repost with thoughts composer.",
+  "composerChecks": {
+    "personalAuthor": true,
+    "audienceAnyone": true,
+    "exactReviewedNote": true,
+    "embeddedExactParent": true
+  },
+  "retainedBrowser": {
+    "id": "2094057825",
+    "reason": "Reviewed composer retained only while saving the submission checkpoint."
+  }
+}

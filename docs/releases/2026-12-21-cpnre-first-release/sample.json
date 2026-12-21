@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-21T16:49:44.070212+00:00",
+  "url": "https://pathtoscrubs.com/exams/cpnre/free-practice-exam/#question-meazure-learning_cpnre_t3_s3_lo4_APPLY-MCQ-P",
+  "updateUrl": "https://pathtoscrubs.com/exams/cpnre/updates/#release-2026-12-21",
+  "acceptedSelection": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/public-samples/cpnre-initial-20261221.json",
+    "sha256": "1606f75f7b61f2ec8850bf56ac4b9ac26c7160fa805fa009c55a9d444ace460c"
+  },
+  "exactSourceExport": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/public-sample-export.json",
+    "sha256": "12cacb4287d13fe7be4ac59c25c53bacaa25b0adad95692ab78626ae74f3cc10"
+  },
+  "visualAcceptance": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/visual-review-ledger.json",
+    "sha256": "b5121c640761cf61665c77c22379de147defca840697afaac2ab3cde6dc1aacf"
+  },
+  "localBrowser": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/selected-sample-browser.json",
+    "sha256": "1c94ad5a9e26ac85a02cca1cc64296f4d99b9fd57736ef6a5d7c6c22122a7317"
+  },
+  "productionExactBytes": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/cpnre-http.json",
+    "sha256": "ab715f22a3fed77d32662e1caf83016694108f6efbddd6a038bdf65802c166d0"
+  },
+  "normalBrowser": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/normal-browser-site.json",
+    "sha256": "3d5f342a5133521b8efc5939a42bfa1cf12ca1decc2793ac72e54c7fd2b2377d"
+  },
+  "reuse": "All ten exact-source questions, forty option rationales, two SVGs and equation passed local full visual review; production bytes match that reviewed build. Both unchanged accepted PDFs opened in actual normal browser."
+}

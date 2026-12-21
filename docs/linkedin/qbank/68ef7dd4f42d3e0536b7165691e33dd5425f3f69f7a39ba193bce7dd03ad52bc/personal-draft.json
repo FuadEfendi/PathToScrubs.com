@@ -1,0 +1,10 @@
+{
+  "status": "reviewed_pending_company_publication",
+  "message": "A reassuring oxygen saturation can sit beside a new sign of breathing effort. In this CPNRE example, decide which observation should change the nurse’s follow-up before checking the explanation.",
+  "messageSha256": "b8dcddc6f00e01e340e26b1ff80eddccdca36f13fffa677d6ea44bfd68fbd15e",
+  "sentenceCount": 2,
+  "publicAudienceRequired": true,
+  "method": "connected browser only",
+  "review": "Distinct angle on interpreting a reassuring single measurement; full example supplies age, baseline, normal ranges, observation, competence, policy and assigned responsibilities. No universal triage claim or answer revealed.",
+  "parentReleaseKey": "qbank:scrubs:cpnre:release-2026-12-21"
+}

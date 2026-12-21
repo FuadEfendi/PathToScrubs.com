@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-21T16:49:44.070212+00:00",
+  "site": {
+    "url": "https://pathtoscrubs.com/images/social/site-01ee8cdf32251b31.png",
+    "sha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+    "width": 1200,
+    "height": 630
+  },
+  "exam": {
+    "url": "https://pathtoscrubs.com/images/social/cpnre-3bad304d1d24ed39.png",
+    "sha256": "68db587994d8ea3b1843a558c1c7f6e9f13faf11b5583e467bdeb7ecae7cdc98",
+    "width": 1200,
+    "height": 630
+  },
+  "source": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/social-live.json",
+    "sha256": "f7e22b59746e4fe58fc43c2252b8a773ae5d1bec79c3491d65784a0fdf752f28"
+  },
+  "manualReview": "Both existing 1200x630 PNGs visually reviewed in this visit, including feed-size readability; distinct CPNRE artwork says Clinical decisions. Printable review sheets. No count or price claim. Live byte hashes match reviewed source."
+}

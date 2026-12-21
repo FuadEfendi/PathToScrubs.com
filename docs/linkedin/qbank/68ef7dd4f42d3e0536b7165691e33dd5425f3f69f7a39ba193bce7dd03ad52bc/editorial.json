@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-21T16:50:42.135598+00:00",
+  "postSha256": "0b44161eeeb8a45d976ebe7a3331de2ee4de0f1f60d23f343c774ef30cf82909",
+  "imageSha256": "68db587994d8ea3b1843a558c1c7f6e9f13faf11b5583e467bdeb7ecae7cdc98",
+  "captionReviewed": true,
+  "imageReviewed": true,
+  "sourceLinksReviewed": true,
+  "classification": "First CPNRE question-bank launch;300 new questions,0 replacements,0 deletions,previous0.",
+  "payoff": "Practise deciding when a new clinical finding needs a fresh assessment.",
+  "teaser": "Which finding should guide the nurse’s follow-up?",
+  "sampleReview": "Question10,stable t3_s3_lo4:7-year-old asthma recovery;new subcostal retractions despite respiratory rate and oxygen saturation inside supplied ranges. Four alternative follow-up plans, correct A and complete rationale matched accepted source and live exact-byte sample. Context preserved by direct sample anchor.",
+  "personalDraft": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/68ef7dd4f42d3e0536b7165691e33dd5425f3f69f7a39ba193bce7dd03ad52bc/personal-draft.json",
+    "sha256": "95882ff8de816ebd8de06709ee7c6a085a2b808114a9b50fd8fe8212d3841969"
+  },
+  "cardReview": "Existing distinct 1200x630 CPNRE art visually reviewed in this visit at feed scale, exact title and description bound from live hub Open Graph, card destination direct exact topic route tested in normal browser. Evergreen diagram/PDF subtitle true.",
+  "hashtagsReview": "Meazure Learning/vendor,CPNRE/exam,PracticalNursing/field;exact three;no company/app/site hashtags.",
+  "liveProof": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/live-release-verified.json",
+    "sha256": "41b311713e4e3c38335ef7e0e1caed31dab46f46a71842dad73561348be30a9e"
+  },
+  "authority": "Standing Scrubs Growth release workflow and explicit owner company-post/personal-repost authorization."
+}

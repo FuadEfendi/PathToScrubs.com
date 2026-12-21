@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-21T16:49:44.070212+00:00",
+  "examId": "cpnre",
+  "count": 300,
+  "fiveSurfacesAgree": true,
+  "evidence": [
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/backend-inventory.json",
+      "sha256": "83a48b3be265815fe0ced4cf7addf2e4ea524cee6beea867e0a41576bf75ac59"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/catalog-count.json",
+      "sha256": "41d3b9031efd07fee527cb7038fde2c9975ec14ce1da10baf4420e7cb99e90fa"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/serving-index.json",
+      "sha256": "1780608b812e0a4fa2f8eee747f59b4f9f3c126fb1a0324c4f5fbd9e889844ce"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/hub-observation.json",
+      "sha256": "5610168a9178028e9750e31f996caa48ee2b749f681ca8ee4e79bd91d36d9f38"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/app-browser.json",
+      "sha256": "873bc9d3cbc9bb967641d6bf8c905a76ff1a35244f95e4e4e19ec25515b3852a"
+    }
+  ]
+}

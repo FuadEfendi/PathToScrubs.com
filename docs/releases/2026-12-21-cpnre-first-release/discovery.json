@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-21T16:49:44.070212+00:00",
+  "routes": [
+    "/",
+    "/exams/",
+    "/exams/clinical-resources/",
+    "/exams/meazure-learning/",
+    "/sitemap.xml"
+  ],
+  "website": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/cpnre-http.json",
+    "sha256": "ab715f22a3fed77d32662e1caf83016694108f6efbddd6a038bdf65802c166d0"
+  },
+  "app": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/app-browser.json",
+    "sha256": "873bc9d3cbc9bb967641d6bf8c905a76ff1a35244f95e4e4e19ec25515b3852a"
+  },
+  "naming": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/release/catalog-discovery-local.json",
+    "sha256": "09f54869a3f3b15bdb392bb0cedd9b672159cc101772e39f8f7cd2573da45d85"
+  }
+}

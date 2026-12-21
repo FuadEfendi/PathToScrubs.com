@@ -1,0 +1,22 @@
+{
+  "scope": "expected",
+  "offline": true,
+  "counts": {
+    "verified": 1
+  },
+  "issueCount": 0,
+  "sampleCounts": {},
+  "warnings": [],
+  "releases": [
+    {
+      "releaseKey": "qbank:scrubs:cpnre:release-2026-12-21",
+      "package": "PathToScrubs.com/docs/linkedin/qbank/68ef7dd4f42d3e0536b7165691e33dd5425f3f69f7a39ba193bce7dd03ad52bc",
+      "postUrn": "urn:li:share:7540821160364617728",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7540821160364617728/",
+      "verifiedAt": "2026-12-21T16:51:07.674446+00:00",
+      "personalPermalink": "https://www.linkedin.com/feed/update/urn:li:activity:7540821412991787008/",
+      "status": "verified",
+      "reason": "Local publication readback"
+    }
+  ]
+}

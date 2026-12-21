@@ -1,0 +1,13 @@
+{
+  "examId": "cpnre",
+  "visibleCount": 300,
+  "visibleText": "300 original single-answer CPNRE practice questions are available",
+  "source": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/hub-live.html",
+    "sha256": "f7a48320790f9609cb79563bdd1b0609373f535efbe017eabd2eff3ed49cbe98"
+  },
+  "normalBrowser": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/normal-browser-site.json",
+    "sha256": "3d5f342a5133521b8efc5939a42bfa1cf12ca1decc2793ac72e54c7fd2b2377d"
+  }
+}

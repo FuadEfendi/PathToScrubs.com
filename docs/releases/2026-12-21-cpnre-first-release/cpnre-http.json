@@ -1,0 +1,94 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-21T16:49:44.070212+00:00",
+  "checks": [
+    {
+      "url": "https://pathtoscrubs.com/",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 26173,
+      "sha256": "f993422f0fcb41872ebbf6e6295bcf89e86770509ddf69c639c792764ef75484",
+      "exactBuildBytes": true
+    },
+    {
+      "url": "https://pathtoscrubs.com/exams/",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 22252,
+      "sha256": "88143e075db6930f4f860a957f046729db05c53724d84113840bbe061c53010d",
+      "exactBuildBytes": true
+    },
+    {
+      "url": "https://pathtoscrubs.com/exams/clinical-resources/",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 14224,
+      "sha256": "47a897d5242502ec7f8446aa36795b12c7b7cb45e2e5eb64d30c8f0a01b524db",
+      "exactBuildBytes": true
+    },
+    {
+      "url": "https://pathtoscrubs.com/exams/meazure-learning/",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 11727,
+      "sha256": "65fc72b6dd76c558cd9f909fa5fe729e2a26eae699becd596f80308e9f338117",
+      "exactBuildBytes": true
+    },
+    {
+      "url": "https://pathtoscrubs.com/exams/cpnre/",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 16668,
+      "sha256": "f7a48320790f9609cb79563bdd1b0609373f535efbe017eabd2eff3ed49cbe98",
+      "exactBuildBytes": true
+    },
+    {
+      "url": "https://pathtoscrubs.com/exams/cpnre/free-practice-exam/",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 46206,
+      "sha256": "fe6353450eb6c31f81c41b9dc3a1399978fe2470523d7019cc91fda2554082ea",
+      "exactBuildBytes": true
+    },
+    {
+      "url": "https://pathtoscrubs.com/exams/cpnre/updates/",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 11424,
+      "sha256": "f6642a57e6fd8f33b8d884647455c8435be56bccee0445cb1314e121332d3477",
+      "exactBuildBytes": true
+    },
+    {
+      "url": "https://pathtoscrubs.com/exams/cpnre/cheat-sheet/",
+      "status": 200,
+      "mime": "text/html",
+      "bytes": 146688,
+      "sha256": "d51262a42b9e447e7e46384f2a6ebc2b19dde22dbe52ef3b15774a88c5e9d84c",
+      "exactBuildBytes": true
+    },
+    {
+      "url": "https://pathtoscrubs.com/exams/cpnre/cheat-sheet/cpnre-cheat-sheet-full.pdf",
+      "status": 200,
+      "mime": "application/pdf",
+      "bytes": 959496,
+      "sha256": "b540320a1454c56ae643534bab54e0475162bb1467e8c5cf3054741fe28156c2",
+      "exactBuildBytes": true
+    },
+    {
+      "url": "https://pathtoscrubs.com/exams/cpnre/cheat-sheet/cpnre-cheat-sheet.pdf",
+      "status": 200,
+      "mime": "application/pdf",
+      "bytes": 1046014,
+      "sha256": "629997d75a06774bde865019d7d1ec17d177be03a9ccb12e52cc043a0e114fb0",
+      "exactBuildBytes": true
+    },
+    {
+      "url": "https://pathtoscrubs.com/sitemap.xml",
+      "status": 200,
+      "mime": "application/xml",
+      "bytes": 13241,
+      "sha256": "fa2cf6b361834a27dbae99700ab55acbd597239b1c5d8f398608b98b1e04a628",
+      "exactBuildBytes": true
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-21T16:49:44.070212+00:00",
+  "environment": "released",
+  "application": "Scrubs",
+  "examId": "cpnre",
+  "browser": "connected normal Chrome, browser 3",
+  "runtimeVersion": "2.8.0 (86)",
+  "url": "https://pathtoscrubs.com/app/#/topic-selection/cpnre",
+  "visibleCount": 300,
+  "topicSelectionVerified": true,
+  "checks": {
+    "libraryFound": true,
+    "exactBankLaunch": true,
+    "questionServing": true,
+    "renderSmoke": true
+  },
+  "observations": {
+    "identity": "Designated QA account verified inside app, not inferred from browser profile.",
+    "search": "Library CPNRE returned exact CPNRE Canada / January 2022 blueprint and 300 questions in bank.",
+    "topicCounts": {
+      "t1": 60,
+      "t2": 195,
+      "t3": 45
+    },
+    "topicId": "t2",
+    "admission": "One ordinary free ten-question practice admission; no purchase, access override or allowance reset.",
+    "items": [
+      {
+        "sessionOrdinal": 1,
+        "questionId": "meazure-learning_cpnre_t2_s10_lo1_APPLY-MCQ-P",
+        "fullExplanationChecked": true
+      },
+      {
+        "sessionOrdinal": 2,
+        "questionId": "meazure-learning_cpnre_t2_s11_lo9_APPLY-MCQ-P",
+        "fullExplanationChecked": false
+      },
+      {
+        "sessionOrdinal": 3,
+        "questionId": "meazure-learning_cpnre_t2_s14_lo12_APPLY-MCQ-P",
+        "fullExplanationChecked": false
+      },
+      {
+        "sessionOrdinal": 4,
+        "questionId": "meazure-learning_cpnre_t2_s11_lo3_APPLY-MCQ-P",
+        "fullExplanationChecked": true
+      }
+    ],
+    "selectedAnswers": [
+      {
+        "sessionOrdinal": 1,
+        "displayedCorrectChoice": "C",
+        "text": "The client in room 206"
+      },
+      {
+        "sessionOrdinal": 4,
+        "displayedCorrectChoice": "A",
+        "text": "Weight-for-age fell below the 50th percentile at 9 months and then below the 15th percentile at 12 months."
+      }
+    ],
+    "rendering": "All four growth table columns and three visit rows readable in released production widget; units, 7.7 kg confirmed measurement and complete explanation legible. Complete four-option rationales and correct-answer highlights verified on items 1 and 4.",
+    "screenshots": "Connected-browser screenshots visually inspected in active Codex session.",
+    "diagramSmoke": "No diagram selected in the four inspected random items; full local production-widget visual acceptance and all eleven published asset readbacks remain separately evidenced.",
+    "endState": "Used ordinary Exit Quiz action and verified Continue CPNRE Practice 2 of 10 answered saved on device. No completed attempt submitted. Prior NACE draft was not opened, discarded or edited.",
+    "favorite": "Direct route applied existing automatic CPNRE Favorite behaviour.",
+    "noProductChanges": true
+  },
+  "contentQa": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/rendering/presentation-acceptance.json",
+    "sha256": "201921b8572600dc964185ce4e9dd6cf8d9714a13605a75e59caf3ed914f9ac9"
+  },
+  "assetReadback": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/release/asset-origin-readback.json",
+    "sha256": "c9468e00115af4438a5fb64599c47cdb8c6eec4db609afa1f4d06d599ddbe7d5"
+  },
+  "browserCleanup": {
+    "ownedTab": "2094057791",
+    "closedAndAbsenceVerified": true,
+    "unknownTabsPreserved": true,
+    "manualTakeoverPending": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "checkedAtUtc": "2026-12-21T16:50:48.877587+00:00",
+  "pages": {
+    "hub": {
+      "url": "https://pathtoscrubs.com/exams/cpnre/",
+      "sha256": "f7a48320790f9609cb79563bdd1b0609373f535efbe017eabd2eff3ed49cbe98"
+    },
+    "update": {
+      "url": "https://pathtoscrubs.com/exams/cpnre/updates/#release-2026-12-21",
+      "sha256": "f6642a57e6fd8f33b8d884647455c8435be56bccee0445cb1314e121332d3477"
+    },
+    "sample": {
+      "url": "https://pathtoscrubs.com/exams/cpnre/free-practice-exam/#question-meazure-learning_cpnre_t3_s3_lo4_APPLY-MCQ-P",
+      "sha256": "fe6353450eb6c31f81c41b9dc3a1399978fe2470523d7019cc91fda2554082ea",
+      "sampleIdentity": {
+        "url": "https://pathtoscrubs.com/exams/cpnre/free-practice-exam/#question-meazure-learning_cpnre_t3_s3_lo4_APPLY-MCQ-P",
+        "itemAnchor": "question-meazure-learning_cpnre_t3_s3_lo4_APPLY-MCQ-P",
+        "sourceId": "meazure-learning_cpnre_t3_s3_lo4_APPLY-MCQ-P",
+        "sourceHash": "e563e045993c2186e5a023f082a921acc86116d851cf466e5695a5c87e0c1688",
+        "renderedSha256": "590a01b5a56433161b26d545b2defd94d4330c705838abec20590bf35a2019cd"
+      }
+    },
+    "app": {
+      "url": "https://pathtoscrubs.com/app/#/topic-selection/cpnre",
+      "sha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "qualification": "HTTP entry only; route execution requires bound released-browser QA"
+    }
+  },
+  "image": {
+    "url": "https://pathtoscrubs.com/images/social/cpnre-3bad304d1d24ed39.png",
+    "sha256": "68db587994d8ea3b1843a558c1c7f6e9f13faf11b5583e467bdeb7ecae7cdc98",
+    "mime": "image/png",
+    "width": 1200,
+    "height": 630
+  }
+}

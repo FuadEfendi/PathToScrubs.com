@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "environment": "production",
+  "origin": "https://pathtoscrubs.com",
+  "sourceCommit": "6c235ffd19decfd7f9f9bc76ab58613fd292a947",
+  "versionId": "c5a05aa3-bfb4-4502-a691-7a68178d3c23",
+  "checkedAt": "2026-12-21T16:49:44.070212+00:00",
+  "deployment": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/deployment.txt",
+    "sha256": "6c7a412752e232fe8f1e571b7c2a8bd6dccb7f06cc90a5365a3234b87c1e97ef"
+  },
+  "evidence": [
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/http-live.json",
+      "sha256": "d698dce215a9ede6f967d9d64b42e200e1961f7ec684c116982c0836326067df"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/browser-live.json",
+      "sha256": "8a762cf95dcc6d59fe751c81842598a0258383c89524a6d3c891f75515f5e0a8"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/social-live.json",
+      "sha256": "f7e22b59746e4fe58fc43c2252b8a773ae5d1bec79c3491d65784a0fdf752f28"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/cpnre-http.json",
+      "sha256": "ab715f22a3fed77d32662e1caf83016694108f6efbddd6a038bdf65802c166d0"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-21-cpnre-first-release/normal-browser-site.json",
+      "sha256": "3d5f342a5133521b8efc5939a42bfa1cf12ca1decc2793ac72e54c7fd2b2377d"
+    }
+  ]
+}

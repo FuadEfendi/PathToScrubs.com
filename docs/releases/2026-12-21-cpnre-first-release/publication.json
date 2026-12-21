@@ -1,0 +1,83 @@
+{
+  "releaseKey": "qbank:scrubs:cpnre:release-2026-12-21",
+  "application": "Scrubs",
+  "examId": "cpnre",
+  "author": "urn:li:organization:321641",
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "status": "published_verified",
+  "planSha256": "151c620201086e594d23bb367c1da4cb78bb13aab7002f85b051f1416e09f0c2",
+  "postSha256": "0b44161eeeb8a45d976ebe7a3331de2ee4de0f1f60d23f343c774ef30cf82909",
+  "imageSha256": "68db587994d8ea3b1843a558c1c7f6e9f13faf11b5583e467bdeb7ecae7cdc98",
+  "apiVersion": "202610",
+  "feedReconciledAtUtc": "2026-12-21T16:51:03.625176+00:00",
+  "sourceVerification": {
+    "status": "PASS",
+    "checkedAtUtc": "2026-12-21T16:51:03.936485+00:00",
+    "pages": {
+      "hub": {
+        "url": "https://pathtoscrubs.com/exams/cpnre/",
+        "sha256": "f7a48320790f9609cb79563bdd1b0609373f535efbe017eabd2eff3ed49cbe98"
+      },
+      "update": {
+        "url": "https://pathtoscrubs.com/exams/cpnre/updates/#release-2026-12-21",
+        "sha256": "f6642a57e6fd8f33b8d884647455c8435be56bccee0445cb1314e121332d3477"
+      },
+      "sample": {
+        "url": "https://pathtoscrubs.com/exams/cpnre/free-practice-exam/#question-meazure-learning_cpnre_t3_s3_lo4_APPLY-MCQ-P",
+        "sha256": "fe6353450eb6c31f81c41b9dc3a1399978fe2470523d7019cc91fda2554082ea",
+        "sampleIdentity": {
+          "url": "https://pathtoscrubs.com/exams/cpnre/free-practice-exam/#question-meazure-learning_cpnre_t3_s3_lo4_APPLY-MCQ-P",
+          "itemAnchor": "question-meazure-learning_cpnre_t3_s3_lo4_APPLY-MCQ-P",
+          "sourceId": "meazure-learning_cpnre_t3_s3_lo4_APPLY-MCQ-P",
+          "sourceHash": "e563e045993c2186e5a023f082a921acc86116d851cf466e5695a5c87e0c1688",
+          "renderedSha256": "590a01b5a56433161b26d545b2defd94d4330c705838abec20590bf35a2019cd"
+        }
+      },
+      "app": {
+        "url": "https://pathtoscrubs.com/app/#/topic-selection/cpnre",
+        "sha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+        "qualification": "HTTP entry only; route execution requires bound released-browser QA"
+      }
+    },
+    "image": {
+      "url": "https://pathtoscrubs.com/images/social/cpnre-3bad304d1d24ed39.png",
+      "sha256": "68db587994d8ea3b1843a558c1c7f6e9f13faf11b5583e467bdeb7ecae7cdc98",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "imageUrn": "urn:li:image:D5610AQF2NSguK9Xk7g",
+  "imageInitializedAtUtc": "2026-12-21T16:51:04.329642+00:00",
+  "imageUploadedAtUtc": "2026-12-21T16:51:04.657204+00:00",
+  "requestedAtUtc": "2026-12-21T16:51:06.135209+00:00",
+  "requestSha256": "88a613bf5d405a625005930d363e207c72d010f40ba2758c10e9b50231c5a8db",
+  "postUrn": "urn:li:share:7540821160364617728",
+  "createdAtUtc": "2026-12-21T16:51:06.703463+00:00",
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7540821160364617728/",
+  "verifiedAtUtc": "2026-12-21T16:51:07.674446+00:00",
+  "copyVerified": true,
+  "authorVerified": true,
+  "visibilityVerified": true,
+  "articleVerified": true,
+  "imageVerified": true,
+  "postObservation": {
+    "id": "urn:li:share:7540821160364617728",
+    "author": "urn:li:organization:321641",
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "content": {
+      "article": {
+        "description": "Prepare for the Canadian Practical Nurse Registration Examination (CPNRE) with 300 questions, worked answers, clinical diagrams, study guides and printable reviews. Check your regulator's requirements.",
+        "thumbnail": "urn:li:image:D5610AQF2NSguK9Xk7g",
+        "source": "https://pathtoscrubs.com/app/#/topic-selection/cpnre",
+        "title": "CPNRE Practice Tests and Exam Preparation"
+      }
+    }
+  },
+  "imageObservation": {
+    "id": "urn:li:image:D5610AQF2NSguK9Xk7g",
+    "owner": "urn:li:organization:321641",
+    "status": "AVAILABLE"
+  }
+}

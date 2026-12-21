@@ -1,0 +1,31 @@
+{
+  "status": "browser_published_verified",
+  "method": "browser",
+  "resharedCompanyPost": "urn:li:share:7540821160364617728",
+  "authorProfile": "https://www.linkedin.com/in/fuadefendi/",
+  "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7540821412991787008/",
+  "verifiedAtUtc": "2026-12-21T16:53:01.377671+00:00",
+  "message": "A reassuring oxygen saturation can sit beside a new sign of breathing effort. In this CPNRE example, decide which observation should change the nurse’s follow-up before checking the explanation.",
+  "messageSha256": "b8dcddc6f00e01e340e26b1ff80eddccdca36f13fffa677d6ea44bfd68fbd15e",
+  "sentenceCount": 2,
+  "checks": {
+    "authorAndPublicAudience": true,
+    "reviewedPersonalNote": true,
+    "embeddedTokenizerCompanyPost": true,
+    "directPermalinkReadback": true,
+    "benefitAndTeaserReviewed": true
+  },
+  "browserObservations": {
+    "personalAuthor": "Fuad Efendi, Verified Profile You, linked /in/fuadefendi/",
+    "publicAudience": "Composer Post to Anyone and personal-permalink Visibility: Global globe observed.",
+    "embeddedParentActivity": "urn:li:activity:7540821161396461568",
+    "parentAliasResolution": "Opened embedded activity permalink; its visible Boost URL contains content=urn%3Ali%3Ashare%3A7540821160364617728 and organization=321641. Full company caption, three subject tags, exact CPNRE card and direct-topic destination match original verified company post.",
+    "reconciliation": "Recent personal activity before creation showed latest post predating current company publication, no CPNRE repost. One submit, then distinct personal permalink reopened and checked.",
+    "cleanup": {
+      "ownedTab": "2094057825",
+      "closedAndAbsenceVerified": true,
+      "otherSessionAndUserTabsPreserved": true,
+      "retainedResources": []
+    }
+  }
+}
