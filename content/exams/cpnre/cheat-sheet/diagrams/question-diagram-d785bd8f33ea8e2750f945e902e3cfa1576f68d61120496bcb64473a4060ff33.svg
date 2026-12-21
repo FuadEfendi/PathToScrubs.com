@@ -1,0 +1,17 @@
+<svg data-diagram-style="neutral-white-v1" data-diagram-source-hash="a920bfd2836a3bf3823ced175092d26e6cf0ff7dee1bc8d53d86286d604e66b9" xmlns="http://www.w3.org/2000/svg" width="256" height="226" viewBox="0 0 256 226">
+  <title>SBAR for an urgent call</title>
+  <desc>Four cards progress from the immediate change to the context, assessment, and action requested. The recommendation card is labelled Ask for action now.</desc>
+  <path d="M128 54V64 M128 108V118 M128 162V172" fill="none" stroke="#181818" stroke-width="2"/>
+  <rect x="13" y="10" width="230" height="44" rx="7" fill="#F1F1F1" stroke="#181818"/>
+  <rect x="13" y="64" width="230" height="44" rx="7" fill="#F1F1F1" stroke="#181818"/>
+  <rect x="13" y="118" width="230" height="44" rx="7" fill="#F1F1F1" stroke="#181818"/>
+  <rect x="13" y="172" width="230" height="44" rx="7" fill="#F1F1F1" stroke="#181818"/>
+  <text x="25" y="29" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111827">S · Situation</text>
+  <text x="25" y="45" font-family="sans-serif" font-size="13" fill="#111827">What changed?</text>
+  <text x="25" y="83" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111827">B · Background</text>
+  <text x="25" y="99" font-family="sans-serif" font-size="13" fill="#111827">Give relevant context</text>
+  <text x="25" y="137" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111827">A · Assessment</text>
+  <text x="25" y="153" font-family="sans-serif" font-size="13" fill="#111827">State findings and trend</text>
+  <text x="25" y="191" font-family="sans-serif" font-size="14" font-weight="bold" fill="#111827">R · Recommendation</text>
+  <text x="25" y="207" font-family="sans-serif" font-size="13" fill="#111827">Ask for action now</text>
+</svg>

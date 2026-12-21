@@ -1,0 +1,13 @@
+<svg data-diagram-style="neutral-white-v1" data-diagram-source-hash="e3055410a60f53fb37e4e13d20a5376dbf75e8b73b4f5c9589e5d6bf76886f22" xmlns="http://www.w3.org/2000/svg" width="256" height="181" viewBox="0 0 256 181">
+  <title>Preparation volume versus pump rate</title>
+  <desc>The first card calculates how many millilitres to draw up. The second card uses the final prepared volume, including dilution when applicable, to calculate millilitres per hour.</desc>
+  <rect x="12" y="10" width="232" height="61" rx="8" fill="#F1F1F1" stroke="#181818"/>
+  <text x="128" y="33" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="15" fill="#111827">Volume to draw up</text>
+  <text x="128" y="54" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">mg ÷ (mg/mL) = mL</text>
+  <path d="M128 72V108 M122 102L128 108L134 102" fill="none" stroke="#181818" stroke-width="1.7"/>
+  <text x="140" y="88" font-family="sans-serif" font-size="12" fill="#111827">Verify final</text>
+  <text x="140" y="103" font-family="sans-serif" font-size="12" fill="#111827">volume</text>
+  <rect x="12" y="109" width="232" height="61" rx="8" fill="#F1F1F1" stroke="#181818"/>
+  <text x="128" y="132" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="15" fill="#111827">Rate to program</text>
+  <text x="128" y="153" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Final mL ÷ h = mL/h</text>
+</svg>

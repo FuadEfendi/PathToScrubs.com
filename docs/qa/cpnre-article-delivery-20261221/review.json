@@ -1,0 +1,27 @@
+{
+  "atUtc": "2026-12-21T02:54:32.949409+00:00",
+  "articleSha256": "f0a492a1d44fdc2c0d9c9534040f93b2760afd6d6ef617eaab5b7f4c20912c96",
+  "pdf": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/content/exams/cpnre/cheat-sheet/cpnre-cheat-sheet-full.pdf",
+    "sha256": "ada37fcd8284f7565b1b8f07bf57e4b36b40d0da5a43844462094433a6fc0b88",
+    "pages": 36,
+    "bytes": 959496,
+    "copyrightAndClickableHubEveryPage": true
+  },
+  "reviewReceipt": "../tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-article-delivery-20261221-0234z/article-acceptance.json",
+  "draft": true,
+  "published": false,
+  "pairedApplicationBuild": false,
+  "siteTemplatesChanged": false,
+  "all36PdfPagesReviewed": true,
+  "normalChromeReviewed": true,
+  "isolatedSixThemeViewportSurfaces": true,
+  "sourceTitlesPreserved": true,
+  "productionDraftOmission": true,
+  "newQuestionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  }
+}

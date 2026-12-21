@@ -1,0 +1,17 @@
+@startuml
+skinparam backgroundColor transparent
+skinparam shadowing false
+skinparam defaultFontSize 15
+skinparam ArrowColor #181818
+skinparam activity {
+  BackgroundColor #E2E8F0
+  BorderColor #181818
+  FontColor #111827
+}
+start
+:Recognize change;
+:Call for help\nand act on threats;
+:Recheck response;
+:Handover and chart;
+stop
+@enduml

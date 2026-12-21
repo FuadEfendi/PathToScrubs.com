@@ -1,0 +1,24 @@
+<svg data-diagram-style="neutral-white-v1" data-diagram-source-hash="25e86da692373124b456bc63e60c01c311c9a084a71e5a4dfaacb506bf7c1b64" xmlns="http://www.w3.org/2000/svg" width="256" height="184" viewBox="0 0 256 184">
+  <title>Rising respiratory rate</title>
+  <desc>Recorded rates increase from 18 breaths per minute at minute zero to 22 at minute 15, 29 at minute 30, and 34 at minute 45.</desc>
+  <text x="38" y="17" font-family="sans-serif" font-size="13" fill="#111827">Breaths/min</text>
+  <path d="M43 42H232 M43 82H232 M43 122H232" fill="none" stroke="#181818" stroke-opacity="0.18"/>
+  <path d="M43 29V132H232" fill="none" stroke="#181818" stroke-width="1.5"/>
+  <text x="34" y="46" text-anchor="end" font-family="sans-serif" font-size="12" fill="#111827">35</text>
+  <text x="34" y="86" text-anchor="end" font-family="sans-serif" font-size="12" fill="#111827">25</text>
+  <text x="34" y="126" text-anchor="end" font-family="sans-serif" font-size="12" fill="#111827">15</text>
+  <path d="M51 110L109 94L167 66L225 46" fill="none" stroke="#181818" stroke-width="2"/>
+  <circle cx="51" cy="110" r="4" fill="#F1F1F1" stroke="#181818"/>
+  <circle cx="109" cy="94" r="4" fill="#F1F1F1" stroke="#181818"/>
+  <circle cx="167" cy="66" r="4" fill="#F1F1F1" stroke="#181818"/>
+  <circle cx="225" cy="46" r="4" fill="#F1F1F1" stroke="#181818"/>
+  <text x="51" y="101" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">18</text>
+  <text x="109" y="85" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">22</text>
+  <text x="167" y="57" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">29</text>
+  <text x="225" y="36" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">34</text>
+  <text x="51" y="150" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">0</text>
+  <text x="109" y="150" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">15</text>
+  <text x="167" y="150" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">30</text>
+  <text x="225" y="150" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#111827">45</text>
+  <text x="136" y="173" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#111827">Minutes since baseline</text>
+</svg>
