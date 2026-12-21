@@ -1,0 +1,55 @@
+{
+  "atUtc": "2026-12-21T03:54:51.576483+00:00",
+  "status": "resource_only_release_verified",
+  "examId": "cpnre",
+  "origin": "https://pathtoscrubs.com",
+  "sourceCommit": "abd12d33e69105f32b5515a4bee4fef302f2629f",
+  "cloudflareVersion": "71e57ffb-fcd2-4e9e-b398-696434b84ed8",
+  "sourcePushVerified": true,
+  "fullPdf": {
+    "url": "https://pathtoscrubs.com/exams/cpnre/cheat-sheet/cpnre-cheat-sheet-full.pdf",
+    "pages": 36,
+    "sha256": "b540320a1454c56ae643534bab54e0475162bb1467e8c5cf3054741fe28156c2"
+  },
+  "compactPdf": {
+    "url": "https://pathtoscrubs.com/exams/cpnre/cheat-sheet/cpnre-cheat-sheet.pdf",
+    "pages": 6,
+    "sha256": "629997d75a06774bde865019d7d1ec17d177be03a9ccb12e52cc043a0e114fb0",
+    "vectorOnly": true
+  },
+  "svgSheets": 6,
+  "hostingChecks": {
+    "passed": 94,
+    "total": 94
+  },
+  "appBundle": {
+    "version": "2.8.0+86",
+    "exactLiveFileMatches": 96,
+    "newBuild": false
+  },
+  "resourcePages": 6,
+  "socialCardsVerified": 15,
+  "normalChromeDesktopAndMobile": true,
+  "articlePublicationReceipt": "../tokenizer-db/docs/cheat-sheets/growth/Scrubs/cpnre/delivery/batch_6b280c35287c81909642fbfae1e4a82b/Scrubs/cpnre/publication.json",
+  "svgPublicationReceipt": "../tokenizer-db/docs/cheat-sheets/growth/Scrubs/cpnre/sheets/Scrubs/cpnre/delivery/batch_6b2897247bdc81908fe985b621da4e4f/Scrubs/cpnre/publication.json",
+  "liveReadback": "../tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-svg-delivery-20261221-0322z/live-readback.json",
+  "questionPracticeAvailable": false,
+  "curatedQbankSampleAvailable": false,
+  "companyPost": false,
+  "personalRepost": false,
+  "announcementReason": "First CPNRE QBank release is still pending; previous NACE company/personal posts remain complete and are not duplicated.",
+  "newPaidRequests": 0,
+  "newQuestionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  },
+  "newQuestionPublication": {
+    "phases": 0,
+    "questions": 0,
+    "replacements": 0,
+    "additions": 0
+  },
+  "practiceDirectory": "Nine directories inapplicable to Scrubs; canonical paired resource hub published."
+}

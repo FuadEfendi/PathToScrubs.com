@@ -17,5 +17,11 @@
   },
   "practiceAvailable": false,
   "applicationBuild": false,
-  "websiteDeployment": "pending source commit/push and authorized content deployment"
+  "websiteDeployment": {
+    "published": true,
+    "sourceCommit": "abd12d33e69105f32b5515a4bee4fef302f2629f",
+    "cloudflareVersion": "71e57ffb-fcd2-4e9e-b398-696434b84ed8",
+    "liveVerified": true,
+    "receipt": "docs/releases/2026-12-21-cpnre-resources/publication.json"
+  }
 }

@@ -156,3 +156,5 @@ The accepted article, original worked examples,16study items/rationales and four
 Five CPNREpages and the Meazure Learning provider guide become public resource pages. Directory, nursing-registration homepage/footer links and a resource-specific social card distinguish printable availability from question practice still in preparation. Existing13practice banks and the exact live2.8.0+86client are preserved. No CPNREcatalog entry, bank sample or QBankannouncement is created at this resource checkpoint.
 
 Evidence: `docs/qa/2026-12-21-cpnre-resources/review.json` and `../../tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-svg-delivery-20261221-0322z/`. Source/build acceptance, hosting and live readback are recorded separately. No new paid request or question submission:0phases,0questions,0replacements,0additions.
+
+CPNRE resource hosting and live readback now pass: [December21 publication receipt](releases/2026-12-21-cpnre-resources/publication.json). The actual domain serves the reviewed article, both PDFs and sixSVGs; all96client files match the previous reviewed build86.
