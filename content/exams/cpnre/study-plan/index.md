@@ -10,7 +10,7 @@ draft: false
 weight: 20
 ---
 
-Use the [CPNRE blueprint](../exam-blueprint/) to decide what deserves coverage, then use your errors to decide what needs attention next. Use the [CPNRE Cheat Sheet](../cheat-sheet/) for the full review and printable reference sheets. Path to Scrubs question practice is in preparation; apply this routine to the review, your course materials and appropriately obtained official study resources.
+Use the [CPNRE blueprint](../exam-blueprint/) to decide what deserves coverage, then use your errors to decide what needs attention next. Use the [CPNRE Cheat Sheet](../cheat-sheet/) for the full review and printable reference sheets. Use the released [300-question topic practice](/app/#/topic-selection/cpnre) and [ten worked samples](../free-practice-exam/) to apply this routine, alongside the review, your course materials and appropriately obtained official study resources.
 
 ## Make the error specific
 

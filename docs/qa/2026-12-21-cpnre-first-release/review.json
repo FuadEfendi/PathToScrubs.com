@@ -1,0 +1,58 @@
+{
+  "acceptedAtUtc": "2026-12-21T16:38:11.246828+00:00",
+  "examId": "cpnre",
+  "localStatus": "PASS",
+  "questionPublished": 300,
+  "sampleSelected": 10,
+  "visualPlates": 32,
+  "browserStates": 10,
+  "newSemanticReviewsByAutomation": 0,
+  "articleFullAndCompactPdf": "Exact prior accepted article/full36pagePDF/compact6pagePDF/sixSVGbytes preserved.",
+  "tests": {
+    "nodeTests": 19,
+    "passed": 19,
+    "buildRequireApp": "PASS",
+    "genericBrowser": "PASS",
+    "socialCards": 15,
+    "socialPagesChecked": 119,
+    "selectedKeysAndRationales": "All10keys/40rationales match across10states"
+  },
+  "socialArtwork": {
+    "site": "/images/social/site-01ee8cdf32251b31.png",
+    "exam": "/images/social/cpnre-3bad304d1d24ed39.png",
+    "dimensions": [
+      1200,
+      630
+    ],
+    "visualReview": "Both actual PNGs inspected;deepteal/mist identity,readableCPNREtitleand evergreenclinicaldecisions/printablesbenefit.No price/countclaim."
+  },
+  "appBundle": {
+    "app_name": "mastery_scrubs",
+    "version": "2.8.0",
+    "build_number": "86",
+    "package_name": "mastery_scrubs"
+  },
+  "appChanges": 0,
+  "firebaseInfrastructureChanges": 0,
+  "deployment": "pending",
+  "releasedClientQa": "pending",
+  "linkedinCompany": "pending",
+  "linkedinPersonal": "pending",
+  "glossary": "requiredmissing-onlyreconciliationpending",
+  "questionSubmissions": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  },
+  "delivery": {
+    "phase": 1,
+    "questions": 300,
+    "additions": 300,
+    "replacements": 0
+  },
+  "practiceDirectory": {
+    "status": "inapplicable",
+    "reason": "All9registered directories coverFinance/IT/PM;ScrubsusesPathToScrubs.com only."
+  }
+}

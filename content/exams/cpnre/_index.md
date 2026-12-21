@@ -1,7 +1,7 @@
 ---
 title: "CPNRE Practice Tests and Exam Preparation"
 linkTitle: "CPNRE"
-description: "Prepare for the Canadian Practical Nurse Registration Examination (CPNRE) with blueprint and study guides, a full review PDF and six printable reference sheets. Path to Scrubs question practice is in preparation; check your regulator's current requirements."
+description: "Prepare for the Canadian Practical Nurse Registration Examination (CPNRE) with 300 questions, worked answers, clinical diagrams, study guides and printable reviews. Check your regulator's requirements."
 layout: "single"
 app_family: "scrubs"
 resource_category: "nursing-registration"
@@ -13,7 +13,9 @@ draft: false
 
 The **Canadian Practical Nurse Registration Examination (CPNRE)** assesses entry-level practical nursing knowledge and judgement. Yardstick Assessment Strategies, within Meazure Learning, develops the exam on behalf of participating Canadian practical-nurse regulators. It is a registration examination, rather than a nursing-school entrance test or an RN examination.
 
-**CPNRE study guides and printable reviews are available. Question practice is in preparation.** There is no released Path to Scrubs CPNRE bank or curated bank sample to start here yet. Use the full review and six reference sheets alongside the blueprint and study method below.
+**300 original single-answer CPNRE practice questions are available**, with worked explanations and a rationale for every alternative. Practise interpreting clinical evidence, checking calculations and choosing a response within the stated nursing role and authorization. Selected questions include 11 diagrams.
+
+[Open CPNRE topic selection](/app/#/topic-selection/cpnre) or [try ten worked sample questions](free-practice-exam/). Use the [full review and printable sheets](cheat-sheet/) alongside the blueprint and study method below. This independent learning bank is separate from official CPNRE questions and regulator eligibility decisions.
 
 ## Start with the decision
 
@@ -31,7 +33,7 @@ In a professional-practice situation, check the person's wishes and decision-mak
 | Foundations of practice | 60–70% | What does the evidence mean, and which nursing response fits this client now? |
 | Collaborative practice | 10–20% | Who needs which information, action or follow-up for care to remain safe? |
 
-These are official ranges, not a claim about released Path to Scrubs questions. The blueprint also sets expectations for cognitive demand, client age and independent versus linked-case questions. See the [blueprint guide](exam-blueprint/) for those distinctions.
+The released learning bank contains **60** Professional, ethical and legal practice questions, **195** Foundations of practice questions and **45** Collaborative practice questions: an editorial 20%/65%/15% allocation within those official ranges. The blueprint also sets expectations for cognitive demand, client age and independent versus linked-case questions. See the [blueprint guide](exam-blueprint/) for those distinctions.
 
 ## Confirm the examination assigned to you
 
@@ -42,6 +44,9 @@ Ontario and British Columbia use **REx-PN** for their practical-nurse registrati
 The CPNRE site currently links a blueprint **effective January 2022**. A December 2026 upload directory does not establish a new blueprint edition. Check for a new official outline before an upcoming sitting; these guides do not assert that an unannounced 2027 revision exists.
 
 ## Study resources
+
+- [Ten sample questions](free-practice-exam/): work through clinical records, a medication calculation and two diagrams with complete explanations.
+- [Updates & Feedback](updates/): see the verified release and how to identify a question for correction.
 
 - [Exam blueprint](exam-blueprint/): understand category ranges, application and critical thinking, and lifespan coverage.
 - [Study plan](study-plan/): turn one error into a specific correction and a fresh check.

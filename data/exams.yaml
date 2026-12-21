@@ -196,12 +196,12 @@
   category: nursing-registration
   resources_available: true
   provider_url: /exams/meazure-learning/
-  provider_label: Meazure Learning CPNRE resources
-  status: Study resources available; practice in preparation
-  practice_available: false
+  provider_label: Meazure Learning CPNRE practice
+  status: 300 questions available
+  practice_available: true
   short: Connect clinical evidence with accountable practical nursing decisions.
-  description: Review the current CPNRE blueprint, a practical study method, worked calculations and printable references. Question practice and curated bank samples are in preparation.
+  description: Practise with 300 original CPNRE questions, complete explanations, clinical records, calculations and diagrams. Start with ten worked samples and reviewed printable resources.
   subjects: [Professional Ethical and Legal Practice, Foundations of Practice, Collaborative Practice]
-  focus: A full review article, a 36-page full PDF, six A4 SVG reference sheets and a six-page compact PDF
+  focus: 300 questions across professional practice (60), foundations (195) and collaboration (45), plus 11 diagrams, ten worked samples and both printable PDFs
   guidance: Confirm your regulator's assigned examination, eligibility and appointment instructions; Ontario and B.C. use REx-PN.
   official: https://www.cpnre.ca/about-the-exam/exam-blueprint/

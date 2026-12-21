@@ -1,0 +1,231 @@
+{
+  "reviewer": "542cbc02-d728-4717-867d-76518cc69b34",
+  "reviewed": [
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/diagram-1-page1.png",
+      "sha256": "a678da39ef0b3e687e1ac51a25cbefb99c2f6e41fe73d2aabda55d5c91d18aa1",
+      "decision": "PASS",
+      "finding": "Inspected actual website anterior body map across wide/320/390, light/dark and normal/200%text contexts. Anatomical right/left, site1/2/3/4,0/8/12cm guides and dashed centrelines remain legible and geometrically faithful. Site4 is anatomical left/lateral8cm. Full-size/description links readable; no entity or contrast defect.",
+      "reviewedAtUtc": "2026-12-21T16:34:58.920574+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/diagram-1-page2.png",
+      "sha256": "05a9235385060cb9e3e567aa401b262e389985acf63032fb0cafc09e94200492",
+      "decision": "PASS",
+      "finding": "Inspected actual website anterior body map across wide/320/390, light/dark and normal/200%text contexts. Anatomical right/left, site1/2/3/4,0/8/12cm guides and dashed centrelines remain legible and geometrically faithful. Site4 is anatomical left/lateral8cm. Full-size/description links readable; no entity or contrast defect.",
+      "reviewedAtUtc": "2026-12-21T16:34:58.921012+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/diagram-1-page3.png",
+      "sha256": "2e3cb806ae120a58e4f062dd81926587681b22cdf8a8854a46bbd3476f68bdc7",
+      "decision": "PASS",
+      "finding": "Inspected actual website anterior body map across wide/320/390, light/dark and normal/200%text contexts. Anatomical right/left, site1/2/3/4,0/8/12cm guides and dashed centrelines remain legible and geometrically faithful. Site4 is anatomical left/lateral8cm. Full-size/description links readable; no entity or contrast defect.",
+      "reviewedAtUtc": "2026-12-21T16:34:58.921456+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/diagram-2-page1.png",
+      "sha256": "a7d8b8975b4c892bdd9cfb5fc0fcf96d61b4401e1d0f27b6f1a3c6a4766083cf",
+      "decision": "PASS",
+      "finding": "Inspected actual website rear-view cane diagram acrosswide/320/390,light/dark,normal/200%text. Cane remains visibly in client's left hand, right hand empty; side labels, cane label/stem/tip and body contours readable with correct contrast. Full-size and description controls remain accessible.",
+      "reviewedAtUtc": "2026-12-21T16:35:06.843227+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/diagram-2-page2.png",
+      "sha256": "2d043a931074f19e3e783246db821ca87150fb6a5c482aa17f4c9c38c7555d2b",
+      "decision": "PASS",
+      "finding": "Inspected actual website rear-view cane diagram acrosswide/320/390,light/dark,normal/200%text. Cane remains visibly in client's left hand, right hand empty; side labels, cane label/stem/tip and body contours readable with correct contrast. Full-size and description controls remain accessible.",
+      "reviewedAtUtc": "2026-12-21T16:35:06.843606+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/diagram-2-page3.png",
+      "sha256": "87f5c46959f8162690a32dc36d278d178849fb375fe7a5ef87cec2d6f42cbfb4",
+      "decision": "PASS",
+      "finding": "Inspected actual website rear-view cane diagram acrosswide/320/390,light/dark,normal/200%text. Cane remains visibly in client's left hand, right hand empty; side labels, cane label/stem/tip and body contours readable with correct contrast. Full-size and description controls remain accessible.",
+      "reviewedAtUtc": "2026-12-21T16:35:06.843893+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/format-1-page1.png",
+      "sha256": "3c2d1cbe8d4634c817560ba66522bcd0785376388f53496628163d96936b04fd",
+      "decision": "PASS",
+      "finding": "Inspected actual output table in shown wide/phone/theme/text-size states. Oral50mL, unrecorded water, urine16mL, diaper50g wet/30g dry and emesis24mL remain distinct aligned rows. Large text uses horizontal scrolling; complementary rightward captures expose full values/units/header. Contact tiles abut without representing overlapping page content; individual390large start capture also inspected.",
+      "reviewedAtUtc": "2026-12-21T16:35:37.167527+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/format-1-page2.png",
+      "sha256": "0ffc7f9be457d911d848f64c71057535ee3b59db472f9c0d22a1c91fd5b7ec46",
+      "decision": "PASS",
+      "finding": "Inspected actual output table in shown wide/phone/theme/text-size states. Oral50mL, unrecorded water, urine16mL, diaper50g wet/30g dry and emesis24mL remain distinct aligned rows. Large text uses horizontal scrolling; complementary rightward captures expose full values/units/header. Contact tiles abut without representing overlapping page content; individual390large start capture also inspected.",
+      "reviewedAtUtc": "2026-12-21T16:35:37.167987+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/format-1-page3.png",
+      "sha256": "6d1ec79d8965843e8c5c94124304560d6187b6a68adb0cabc73842eef924b8a0",
+      "decision": "PASS",
+      "finding": "Inspected actual output table in shown wide/phone/theme/text-size states. Oral50mL, unrecorded water, urine16mL, diaper50g wet/30g dry and emesis24mL remain distinct aligned rows. Large text uses horizontal scrolling; complementary rightward captures expose full values/units/header. Contact tiles abut without representing overlapping page content; individual390large start capture also inspected.",
+      "reviewedAtUtc": "2026-12-21T16:35:37.168264+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/format-1-page4.png",
+      "sha256": "3f90f7444f58c6b930924fcffb6a2c43c714c1c3a28c23224bcaca74bb55e1b7",
+      "decision": "PASS",
+      "finding": "Inspected final390dark200%table left/right offsets; all measurement values and g/mL units readable by panning, rows remain aligned.",
+      "reviewedAtUtc": "2026-12-21T16:35:48.035111+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/format-2-page1.png",
+      "sha256": "5efd69ab4381d015b9032591c5acd028b5dcf42719b3f85a21db1cd5ccd11037",
+      "decision": "PASS",
+      "finding": "Inspected stock-label code block actualwide/320/390 light/dark and normal/200% shown positions. PREDNISONE,5mg per tablet and scored oral tablets remain exact with adequate contrast; horizontal scroll exposes entire lines at200%.",
+      "reviewedAtUtc": "2026-12-21T16:35:48.035607+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/format-2-page2.png",
+      "sha256": "3f7eff93d8e84e4171bdcdb9e6803a7887f6855101ca4571c4bfdc18d9bae5b2",
+      "decision": "PASS",
+      "finding": "Inspected stock-label code block actualwide/320/390 light/dark and normal/200% shown positions. PREDNISONE,5mg per tablet and scored oral tablets remain exact with adequate contrast; horizontal scroll exposes entire lines at200%.",
+      "reviewedAtUtc": "2026-12-21T16:35:48.035833+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/format-2-page3.png",
+      "sha256": "e13ce67f4706e8a188529c005ecc4a46ed1b194fa3934c8a321ffe865cefbc00",
+      "decision": "PASS",
+      "finding": "Inspected remaining dark-theme stock-label code positions. All three full lines remain readable through horizontal scrolling at200%, without dropped strength or scored-tablet wording.",
+      "reviewedAtUtc": "2026-12-21T16:35:58.979102+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/format-2-page4.png",
+      "sha256": "484ef20208589108eb2601c2a81b51d9272c95f72ade5433d9c2c5834e2fba86",
+      "decision": "PASS",
+      "finding": "Inspected remaining dark-theme stock-label code positions. All three full lines remain readable through horizontal scrolling at200%, without dropped strength or scored-tablet wording.",
+      "reviewedAtUtc": "2026-12-21T16:35:58.979492+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/format-3-page1.png",
+      "sha256": "dbf1358a0edbaadd67032518a4e1bc4864bec8533473f5c0a8a53f314a73ac48",
+      "decision": "PASS",
+      "finding": "Inspected actual dose formula wide both themes and320lightnormal/200% initial viewport.12.5mg numerator and5mg per tablet denominator render as a fraction; normal result2.5tablets is readable. Large-text continuation intentionally horizontally scrolls and is inspected next.",
+      "reviewedAtUtc": "2026-12-21T16:35:58.979724+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/format-3-page2.png",
+      "sha256": "67a57f63363a6728faf1f3f9c43a42ceaaf7432c6ecbb205d02aa3513838fe4a",
+      "decision": "PASS",
+      "finding": "Inspected all remaining actual dose-formula states/offsets.12.5mg/(5mg per tablet)=2.5tablets is fully accessible across horizontal panning at200% on320/390; fraction bar, decimal, units and result remain clear in both themes. No raw delimiters, fallback glyph or lost result.",
+      "reviewedAtUtc": "2026-12-21T16:36:06.924019+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/format-3-page3.png",
+      "sha256": "6a76155ccdf567cf9e2a86113eb15f27462ca164b8be869213d2b7c33fe4639e",
+      "decision": "PASS",
+      "finding": "Inspected all remaining actual dose-formula states/offsets.12.5mg/(5mg per tablet)=2.5tablets is fully accessible across horizontal panning at200% on320/390; fraction bar, decimal, units and result remain clear in both themes. No raw delimiters, fallback glyph or lost result.",
+      "reviewedAtUtc": "2026-12-21T16:36:06.924457+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/format-3-page4.png",
+      "sha256": "d8d69f6f331955e7d29d7cf370fc9b1332b74c09eee47cdb4ab64e49d881c2e9",
+      "decision": "PASS",
+      "finding": "Inspected all remaining actual dose-formula states/offsets.12.5mg/(5mg per tablet)=2.5tablets is fully accessible across horizontal panning at200% on320/390; fraction bar, decimal, units and result remain clear in both themes. No raw delimiters, fallback glyph or lost result.",
+      "reviewedAtUtc": "2026-12-21T16:36:06.924631+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/format-4-page1.png",
+      "sha256": "d1757d824bddaffe573ab37bd744b844de1979041bbaa8defe81a0c148bfabf7",
+      "decision": "PASS",
+      "finding": "Inspected shown website respiratory table wide/phone/theme/text states and left/right scroll positions. Four time rows07:00/09:00/09:20before/09:25after, rates24/18/32/30breaths/min and92%4L/95%2L/88%2L/95%4L remain aligned. Headers and units readable at normal size;200% preserves type size and pan access rather than shrinking. No data/contrast defect.",
+      "reviewedAtUtc": "2026-12-21T16:36:25.354535+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/format-4-page2.png",
+      "sha256": "fcbfdc96fb59754092ae9291f6c56485f797a2bd4f4e93b26ca70fe03fdbb291",
+      "decision": "PASS",
+      "finding": "Inspected shown website respiratory table wide/phone/theme/text states and left/right scroll positions. Four time rows07:00/09:00/09:20before/09:25after, rates24/18/32/30breaths/min and92%4L/95%2L/88%2L/95%4L remain aligned. Headers and units readable at normal size;200% preserves type size and pan access rather than shrinking. No data/contrast defect.",
+      "reviewedAtUtc": "2026-12-21T16:36:25.354925+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/format-4-page3.png",
+      "sha256": "49fb6aa82bb65dc2d938792c0adab326a32bd9796ca5862afdefca38de1abca4",
+      "decision": "PASS",
+      "finding": "Inspected shown website respiratory table wide/phone/theme/text states and left/right scroll positions. Four time rows07:00/09:00/09:20before/09:25after, rates24/18/32/30breaths/min and92%4L/95%2L/88%2L/95%4L remain aligned. Headers and units readable at normal size;200% preserves type size and pan access rather than shrinking. No data/contrast defect.",
+      "reviewedAtUtc": "2026-12-21T16:36:25.355219+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/format-4-page4.png",
+      "sha256": "1993473cd1463de7cdc281a2a7bde37ca33f8441286bfc183fc3bfcd6a09586a",
+      "decision": "PASS",
+      "finding": "Inspected final390dark200%respiratory table endpoints: displayed rates, SpO2 and oxygen-flow values remain aligned and accessible by scrolling; full values/units clear.",
+      "reviewedAtUtc": "2026-12-21T16:36:34.799454+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/raw-1-page1.png",
+      "sha256": "fb4f6b312a708fa6b375922be9535778bddafeec26b4f8b3d8c97e4a167de5fb",
+      "decision": "PASS",
+      "finding": "Inspected raw full-size anterior SVG in wide/320/390 under both website theme contexts. Original neutral white/black rendering preserved, anatomical sides and numbered0/8/12cm evidence readable with no overlap or markup entities.",
+      "reviewedAtUtc": "2026-12-21T16:36:34.799939+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/raw-1-page2.png",
+      "sha256": "53eb3caba096edd838dd9cb056ce301501e8aa69d16cc307c5cdc6963bf67a1c",
+      "decision": "PASS",
+      "finding": "Inspected raw full-size anterior SVG in wide/320/390 under both website theme contexts. Original neutral white/black rendering preserved, anatomical sides and numbered0/8/12cm evidence readable with no overlap or markup entities.",
+      "reviewedAtUtc": "2026-12-21T16:36:34.800192+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/raw-2-page1.png",
+      "sha256": "c89d639692813a6cb46afa27372f7850471b8578869e750989810d5ec971f753",
+      "decision": "PASS",
+      "finding": "Inspected raw full-size cane SVG wide/320/390 in both website theme contexts. Neutral white/black original preserved; client's left/right labels, left-hand cane contact and ground tip readable with no lost geometry.",
+      "reviewedAtUtc": "2026-12-21T16:36:45.443652+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/raw-2-page2.png",
+      "sha256": "b3b0a5cbcd967926784c3531c590a5b8dc196bc55cb8c9d76582aade8cd2e978",
+      "decision": "PASS",
+      "finding": "Inspected raw full-size cane SVG wide/320/390 in both website theme contexts. Neutral white/black original preserved; client's left/right labels, left-hand cane contact and ground tip readable with no lost geometry.",
+      "reviewedAtUtc": "2026-12-21T16:36:45.443966+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/question-3-page1.png",
+      "sha256": "3735c409ff1616c053b29a444ffa15c1b9f4df854e1eef1f189ad2b40feb7272",
+      "decision": "PASS",
+      "finding": "Inspected shown phone question3 reading context, headings, preceding answer rationale and table introduction atnormal/200%text. Text reflows in page without horizontal page overflow; table scroll remains separate.",
+      "reviewedAtUtc": "2026-12-21T16:36:45.444300+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/question-3-page2.png",
+      "sha256": "2a075c2460554679709a0934616e419a9da076dee256cfedc2fb808415bd2905",
+      "decision": "PASS",
+      "finding": "Inspected shown phone reading contexts atnormal/200% for question3/4 and preceding option rationales in both theme states. Dose12.5mg, stock5mg/scored and prompt remain clear. Individual390normal question4 source frame additionally inspected to verify full heading and no actual clipping at contact-tile joins. Ordinary page text reflows; formats separately pan.",
+      "reviewedAtUtc": "2026-12-21T16:37:16.959806+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/question-4-page1.png",
+      "sha256": "7bc1d4ed3a81781d49f8b0a4ea82a4f00fca6fcdf4a05f94c9c0617a02b136bd",
+      "decision": "PASS",
+      "finding": "Inspected shown phone reading contexts atnormal/200% for question3/4 and preceding option rationales in both theme states. Dose12.5mg, stock5mg/scored and prompt remain clear. Individual390normal question4 source frame additionally inspected to verify full heading and no actual clipping at contact-tile joins. Ordinary page text reflows; formats separately pan.",
+      "reviewedAtUtc": "2026-12-21T16:37:16.960383+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/question-4-page2.png",
+      "sha256": "e470232c884b195f1acd07ed4e9ba2c4f0c99d8687326e0ae9976f92539298e6",
+      "decision": "PASS",
+      "finding": "Inspected shown phone reading contexts atnormal/200% for question3/4 and preceding option rationales in both theme states. Dose12.5mg, stock5mg/scored and prompt remain clear. Individual390normal question4 source frame additionally inspected to verify full heading and no actual clipping at contact-tile joins. Ordinary page text reflows; formats separately pan.",
+      "reviewedAtUtc": "2026-12-21T16:37:16.960760+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/question-9-page1.png",
+      "sha256": "10fe4e4615217739acc62ddb420892f62cab8a00de1b0b5776d81385a8d85730",
+      "decision": "PASS",
+      "finding": "Inspected final phone question9 reading contexts in both theme states,normal/200%text. Collaborative-practice heading, handoff introduction,09:20intervention/09:25response and adjacent rationale stay readable with normal reflow; complete respiratory table checked separately. No unresolved page overflow.",
+      "reviewedAtUtc": "2026-12-21T16:38:10.949652+00:00"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/website/inspection/question-9-page2.png",
+      "sha256": "3815796e9c7f8275f3e396c06e29b48bb01b3500ab41396e642599b8a44558f4",
+      "decision": "PASS",
+      "finding": "Inspected final phone question9 reading contexts in both theme states,normal/200%text. Collaborative-practice heading, handoff introduction,09:20intervention/09:25response and adjacent rationale stay readable with normal reflow; complete respiratory table checked separately. No unresolved page overflow.",
+      "reviewedAtUtc": "2026-12-21T16:38:10.950105+00:00"
+    }
+  ],
+  "acceptance": true,
+  "acceptedAtUtc": "2026-12-21T16:38:11.172286+00:00"
+}

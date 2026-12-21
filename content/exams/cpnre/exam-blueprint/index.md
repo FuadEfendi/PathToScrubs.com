@@ -32,7 +32,7 @@ The blueprint specifies **no more than 5% knowledge/comprehension**, **at least 
 
 For an application task, use the given principle or procedure in the client's circumstances. For critical thinking, decide which information matters, compare competing priorities or judge whether a response achieved its intended outcome. Foundational knowledge supports both.
 
-These specifications describe official exam assembly. They are not a measured cognitive distribution for a released Path to Scrubs bank, which remains in preparation.
+These specifications describe official exam assembly. The released 300-question Path to Scrubs bank uses independent single-answer learning questions; no measured official cognitive distribution or full-form equivalence is claimed. Its category counts are 60 Professional, ethical and legal practice, 195 Foundations of practice and 45 Collaborative practice. [Try the ten-question sample](../free-practice-exam/) or [open topic selection](/app/#/topic-selection/cpnre).
 
 ## Independent questions and linked cases
 

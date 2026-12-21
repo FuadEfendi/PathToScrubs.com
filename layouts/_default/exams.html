@@ -18,7 +18,7 @@
   {{ end }}
   {{ with where (where site.Data.exams "category" "nursing-registration") "resources_available" true }}
   <section class="pts-section pts-container" aria-labelledby="registration-heading">
-    <div class="pts-section-heading"><div><p class="pts-eyebrow">UK and Canadian registration</p><h2 id="registration-heading">Nursing registration study resources</h2></div><p>NMC CBT Adult Nursing (RNA) and REx-PN offer original question practice, free samples and printable reviews. CPNRE study guides and printable reviews are available while question practice is in preparation. Confirm the examination assigned to your UK or Canadian registration pathway and any separate practical requirements with your regulator.</p></div>
+    <div class="pts-section-heading"><div><p class="pts-eyebrow">UK and Canadian registration</p><h2 id="registration-heading">Nursing registration study resources</h2></div><p>NMC CBT Adult Nursing (RNA), REx-PN and CPNRE each offer 300 original practice questions, worked samples and printable reviews. Confirm the examination assigned to your UK or Canadian registration pathway and any separate practical requirements with your regulator.</p></div>
     {{ range . }}<article class="pts-exam-row">
       <div class="pts-exam-row__identity"><span class="pts-tag">{{ .status }}</span><h3><a href="{{ .url }}">{{ .title }}</a></h3><p>{{ .full_name }}</p></div>
       <div class="pts-exam-row__copy"><p>{{ .description }}</p><p>{{ .focus }}.</p><p><a href="{{ .provider_url }}">{{ .provider_label }}</a></p></div>

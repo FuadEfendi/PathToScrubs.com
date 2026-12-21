@@ -1,0 +1,109 @@
+{
+  "examId": "cpnre",
+  "workflow": "Growth",
+  "visit": "803727b1-16d2-4315-85a0-01b5f2bf0b93",
+  "phase": 1,
+  "route": "/exams/cpnre/",
+  "stage": "local_release_accepted",
+  "atUtc": "2026-12-21T16:38:11.238115+00:00",
+  "roles": {
+    "hub": {
+      "source": "content/exams/cpnre/_index.md",
+      "sha256": "05c74ae1d1061b8ce994a946a79f063088b1e416ca122e97d690e3012f85dd95",
+      "disposition": "reviewed",
+      "draft": false,
+      "finding": "Updated truthful300question access/counts,20/65/15allocation and exact practice/sample links; official ranges/regulator boundaries retained."
+    },
+    "exam-blueprint": {
+      "source": "content/exams/cpnre/exam-blueprint/index.md",
+      "sha256": "bcd62aaa8aeb583bbce73f2488ee175a3ac48744eae4ed075eb74139a4ec4a56",
+      "disposition": "reviewed",
+      "draft": false,
+      "finding": "Current January2022official specifications preserved; actual60/195/45learning coverage separated from unmeasured official cognitive proportions."
+    },
+    "study-plan": {
+      "source": "content/exams/cpnre/study-plan/index.md",
+      "sha256": "0c47442d008df95b8462e687aef5caea8691e2d63ffb882a1a1d4a182df10182",
+      "disposition": "reviewed",
+      "draft": false,
+      "finding": "Existing error-analysis routine gains exact released practice/sample paths; useful content preserved."
+    },
+    "exam-experience": {
+      "source": "content/exams/cpnre/exam-experience/index.md",
+      "sha256": "50a641c672e5cc18895b873618400fdb6ee3e7969a048d6aae342ef28f793fa2",
+      "disposition": "reviewed",
+      "draft": false,
+      "finding": "Official independent/linked-case distinction retained; actual300standalone single-answer bank stated, native companion still unavailable."
+    },
+    "cheat-sheet": {
+      "source": "content/exams/cpnre/cheat-sheet/index.md",
+      "sha256": "e8fe89d75dfee7ed52a0c45342eed305c1edd5c4deb074a5ef1cc2588432529c",
+      "disposition": "reviewed",
+      "draft": false,
+      "finding": "Exact complete prior accepted article/fullPDF/sixSVG/compactPDF reused; all bytes unchanged."
+    },
+    "free-practice-exam": {
+      "source": "content/exams/cpnre/free-practice-exam/index.md",
+      "sha256": "5a0f29b66f056120724147280cb77eda266d937b98186561045a880eae394ab4",
+      "disposition": "reviewed",
+      "draft": false,
+      "finding": "Created10accepted/published primary-selected examples with2diagrams,2tables,stocklabel and1formula; all10keys/40rationales checked across10browserstates and32plates manually inspected."
+    },
+    "updates": {
+      "source": "content/exams/cpnre/updates/index.md",
+      "sha256": "5e4cdccc7b7d6d3afea6a62f3d86b48ca8c6d51727b34a35d204fc87b45c7303",
+      "disposition": "reviewed",
+      "draft": false,
+      "finding": "Created stable release-2026-12-21 entry:300additions,0replacements/deletions, actual learning scope and feedback path."
+    },
+    "official-resources": {
+      "disposition": "included",
+      "inRole": "hub",
+      "anchor": "official-resources",
+      "finding": "Reviewed five official issuer/regulator links under the named hub section; separate leaf adds no distinct task."
+    },
+    "scenario-guide": {
+      "disposition": "not_applicable",
+      "finding": "Study-plan and format pages already teach independent/linked-case reading; accepted article includes16original worked study items. A separate guide adds no distinct learner task."
+    }
+  },
+  "wholeSectionReview": "All7current hub/leaf pages reviewed with exact matching accepted resource reuse; official-resources included in hub; separate scenario guide remains inapplicable because existing study/format/article cover its task.",
+  "officialRecheck": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/official-recheck.json",
+  "priorResourceRelease": "mastery-scrubs/meazure-learning/cpnre/qa/growth-svg-delivery-20261221-0322z/resource-release-completion.json",
+  "currentLiveRecheck": "mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-preparation-20261221-1304z/live-resource-recheck.json",
+  "discovery": {
+    "provider": {
+      "source": "content/exams/meazure-learning/_index.md",
+      "sha256": "0e11a5ff5c86e5bb7847d7cf38c979eb667ca164270c50d78dedab505f51e8d9",
+      "finding": "Provider role and current regulator jurisdiction preserved;300question/sample/app/Updates links added."
+    },
+    "directoryHomeNavigation": "CPNRE dataflag/count/focus and registration homepage/directory/footer copy match published300;ATI entrance primary and allotherbanks unchanged."
+  },
+  "websiteSourceCommit": "7828b566d2b812f8e89e20ab6ddb3b820286b55e",
+  "websiteSourceChangesThisVisit": 15,
+  "appBuildOrUploadThisVisit": 0,
+  "appBundlePreserved": "2.8.0+86",
+  "pending_release": [
+    "Full output QA including semantic/clinical, answer set, clue, presentation and diagrams",
+    "Required glossary reconciliation/generation from accepted clue-clean sources; preserve separate submission stop",
+    "Guarded publication, naming/catalog/index, free-pool/public-sample refresh and exact readback",
+    "Paired live release/counts/social card checks and one company post plus browser-only personal repost"
+  ],
+  "releaseInventory": {
+    "publishedQuestions": 300,
+    "additions": 300,
+    "replacements": 0,
+    "topics": {
+      "t1": 60,
+      "t2": 195,
+      "t3": 45
+    },
+    "diagramAssets": 11,
+    "publicSample": 10,
+    "sampleDiagrams": 2
+  },
+  "practiceDirectory": {
+    "status": "inapplicable",
+    "reason": "All9registered directories coverFinance/IT/PM;ScrubsusesPathToScrubs.com only."
+  }
+}

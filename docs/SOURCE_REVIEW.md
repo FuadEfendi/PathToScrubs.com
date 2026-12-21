@@ -158,3 +158,13 @@ Five CPNREpages and the Meazure Learning provider guide become public resource p
 Evidence: `docs/qa/2026-12-21-cpnre-resources/review.json` and `../../tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-svg-delivery-20261221-0322z/`. Source/build acceptance, hosting and live readback are recorded separately. No new paid request or question submission:0phases,0questions,0replacements,0additions.
 
 CPNRE resource hosting and live readback now pass: [December21 publication receipt](releases/2026-12-21-cpnre-resources/publication.json). The actual domain serves the reviewed article, both PDFs and sixSVGs; all96client files match the previous reviewed build86.
+
+## December 21 CPNRE first question release
+
+Same-day issuer/regulator and complete blueprint checks retain the currently linked January2022 outline and participating practical-nurse pathways. AB/NS2027windows remain separate from the MB2026table and from unknown national final-sitting/retirement/successor findings. No duration or exact official simulator claim is added.
+
+The first phase has300fully reviewed, accepted and published original single-answer questions:60professional/ethical/legal,195foundations and45collaborative practice. Exact readback verifies300IDs/option order,4index sets,11immutable SVGs and2create-only catalog documents. The existing Nursing Registration category and26other catalog documents remain unchanged. Four recreated shared pools contain197distinct accepted questions; no learner/session/allowance reset occurred.
+
+The ten-question public selection covers all three categories in a2/6/2teaching mix, with complete measurement/handover tables, a dose calculation and two original diagrams. Full primary exact-item QA is reused; actual website rendering is checked separately. Its options alone are shuffled at render time. Existing titles, full article,36-page full PDF,sixSVGs andsix-page compact PDF remain unchanged. Hub/leaves/provider/directory/home/footer/Updates/card copy now discloses the actual bank; native linked cases remain unavailable.
+
+Evidence: ../../tokenizer-db/mastery-scrubs/meazure-learning/cpnre/qa/growth-phase1-delivery-20261221-1520z/question-acceptance.json, official-recheck.json, release/publication-readback.json and release/primary-sample-curation.json. Source acceptance, hosting/live checks, LinkedIn and required glossary delivery remain separate. No new question phase submitted:0questions,0additions,0replacements. Delivered1phase/300additions/0replacements; existing app2.8.0+86 preserved.

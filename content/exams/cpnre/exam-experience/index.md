@@ -20,7 +20,7 @@ The blueprint emphasizes application and critical thinking. Questions may requir
 
 The [official FAQ](https://www.cpnre.ca/about-the-exam/faq/) describes each exam question as having equal value and explains that the passing standard is set with subject-matter expertise and form-equating procedures. It does not publish one universal percentage that an independent practice score can be equated to. The blueprint also identifies experimental questions that do not count toward the candidate's total score.
 
-Path to Scrubs standalone question practice is in preparation. The separately planned linked-case offering is not yet available. Future supplemental multiple-select learning must be identified as an educational choice rather than an official scored-format claim.
+The released Path to Scrubs bank has **300 independent single-answer learning questions**, with explanations for every alternative, clinical records, calculations and selected diagrams. [Try ten worked samples](../free-practice-exam/) or [open CPNRE topic selection](/app/#/topic-selection/cpnre). It does not reproduce an official form or establish clinical competence. The separately planned linked-case offering is not yet available. Future supplemental multiple-select learning remains an educational choice rather than an official scored-format claim.
 
 ## Confirm current delivery with your regulator
 

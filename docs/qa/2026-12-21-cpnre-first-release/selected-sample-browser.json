@@ -1,0 +1,1204 @@
+{
+  "startedAtUtc": "2026-12-21T16:33:21.897Z",
+  "origin": "http://127.0.0.1:57227",
+  "sourceSha256": "83c02c69ce591f0ea011d96f21649d1e48cc6923665947c25720c2295d4226ed",
+  "checks": [
+    {
+      "state": "wide-light",
+      "diagram": 1,
+      "rawSha256": "dd52ab057c7a03f0a1775f516be8d372e756b850664bd828bbdcb70ff2d65a86",
+      "rawStatus": 200,
+      "horizontalAccess": {
+        "scrollWidth": 318,
+        "width": 318
+      }
+    },
+    {
+      "state": "wide-light",
+      "diagram": 2,
+      "rawSha256": "206be7488c284985f57f736b539699b0d06b5abebb1444e03668bc065578af52",
+      "rawStatus": 200,
+      "horizontalAccess": {
+        "scrollWidth": 318,
+        "width": 318
+      }
+    },
+    {
+      "state": "wide-light",
+      "allTenKeysAndFortyRationales": "PASS",
+      "mathExpressions": 1,
+      "pageOverflow": false
+    },
+    {
+      "state": "wide-dark",
+      "diagram": 1,
+      "rawSha256": "dd52ab057c7a03f0a1775f516be8d372e756b850664bd828bbdcb70ff2d65a86",
+      "rawStatus": 200,
+      "horizontalAccess": {
+        "scrollWidth": 318,
+        "width": 318
+      }
+    },
+    {
+      "state": "wide-dark",
+      "diagram": 2,
+      "rawSha256": "206be7488c284985f57f736b539699b0d06b5abebb1444e03668bc065578af52",
+      "rawStatus": 200,
+      "horizontalAccess": {
+        "scrollWidth": 318,
+        "width": 318
+      }
+    },
+    {
+      "state": "wide-dark",
+      "allTenKeysAndFortyRationales": "PASS",
+      "mathExpressions": 1,
+      "pageOverflow": false
+    },
+    {
+      "state": "phone-320-light-scale1",
+      "diagram": 1,
+      "rawSha256": "dd52ab057c7a03f0a1775f516be8d372e756b850664bd828bbdcb70ff2d65a86",
+      "rawStatus": 200,
+      "horizontalAccess": {
+        "scrollWidth": 298,
+        "width": 298
+      }
+    },
+    {
+      "state": "phone-320-light-scale1",
+      "diagram": 2,
+      "rawSha256": "206be7488c284985f57f736b539699b0d06b5abebb1444e03668bc065578af52",
+      "rawStatus": 200,
+      "horizontalAccess": {
+        "scrollWidth": 298,
+        "width": 298
+      }
+    },
+    {
+      "state": "phone-320-light-scale1",
+      "allTenKeysAndFortyRationales": "PASS",
+      "mathExpressions": 1,
+      "pageOverflow": false
+    },
+    {
+      "state": "phone-320-light-scale2",
+      "diagram": 1,
+      "rawSha256": "dd52ab057c7a03f0a1775f516be8d372e756b850664bd828bbdcb70ff2d65a86",
+      "rawStatus": 200,
+      "horizontalAccess": {
+        "scrollWidth": 278,
+        "width": 278
+      }
+    },
+    {
+      "state": "phone-320-light-scale2",
+      "diagram": 2,
+      "rawSha256": "206be7488c284985f57f736b539699b0d06b5abebb1444e03668bc065578af52",
+      "rawStatus": 200,
+      "horizontalAccess": {
+        "scrollWidth": 278,
+        "width": 278
+      }
+    },
+    {
+      "state": "phone-320-light-scale2",
+      "allTenKeysAndFortyRationales": "PASS",
+      "mathExpressions": 1,
+      "pageOverflow": false
+    },
+    {
+      "state": "phone-390-light-scale1",
+      "diagram": 1,
+      "rawSha256": "dd52ab057c7a03f0a1775f516be8d372e756b850664bd828bbdcb70ff2d65a86",
+      "rawStatus": 200,
+      "horizontalAccess": {
+        "scrollWidth": 338,
+        "width": 338
+      }
+    },
+    {
+      "state": "phone-390-light-scale1",
+      "diagram": 2,
+      "rawSha256": "206be7488c284985f57f736b539699b0d06b5abebb1444e03668bc065578af52",
+      "rawStatus": 200,
+      "horizontalAccess": {
+        "scrollWidth": 338,
+        "width": 338
+      }
+    },
+    {
+      "state": "phone-390-light-scale1",
+      "allTenKeysAndFortyRationales": "PASS",
+      "mathExpressions": 1,
+      "pageOverflow": false
+    },
+    {
+      "state": "phone-390-light-scale2",
+      "diagram": 1,
+      "rawSha256": "dd52ab057c7a03f0a1775f516be8d372e756b850664bd828bbdcb70ff2d65a86",
+      "rawStatus": 200,
+      "horizontalAccess": {
+        "scrollWidth": 348,
+        "width": 348
+      }
+    },
+    {
+      "state": "phone-390-light-scale2",
+      "diagram": 2,
+      "rawSha256": "206be7488c284985f57f736b539699b0d06b5abebb1444e03668bc065578af52",
+      "rawStatus": 200,
+      "horizontalAccess": {
+        "scrollWidth": 348,
+        "width": 348
+      }
+    },
+    {
+      "state": "phone-390-light-scale2",
+      "allTenKeysAndFortyRationales": "PASS",
+      "mathExpressions": 1,
+      "pageOverflow": false
+    },
+    {
+      "state": "phone-320-dark-scale1",
+      "diagram": 1,
+      "rawSha256": "dd52ab057c7a03f0a1775f516be8d372e756b850664bd828bbdcb70ff2d65a86",
+      "rawStatus": 200,
+      "horizontalAccess": {
+        "scrollWidth": 298,
+        "width": 298
+      }
+    },
+    {
+      "state": "phone-320-dark-scale1",
+      "diagram": 2,
+      "rawSha256": "206be7488c284985f57f736b539699b0d06b5abebb1444e03668bc065578af52",
+      "rawStatus": 200,
+      "horizontalAccess": {
+        "scrollWidth": 298,
+        "width": 298
+      }
+    },
+    {
+      "state": "phone-320-dark-scale1",
+      "allTenKeysAndFortyRationales": "PASS",
+      "mathExpressions": 1,
+      "pageOverflow": false
+    },
+    {
+      "state": "phone-320-dark-scale2",
+      "diagram": 1,
+      "rawSha256": "dd52ab057c7a03f0a1775f516be8d372e756b850664bd828bbdcb70ff2d65a86",
+      "rawStatus": 200,
+      "horizontalAccess": {
+        "scrollWidth": 278,
+        "width": 278
+      }
+    },
+    {
+      "state": "phone-320-dark-scale2",
+      "diagram": 2,
+      "rawSha256": "206be7488c284985f57f736b539699b0d06b5abebb1444e03668bc065578af52",
+      "rawStatus": 200,
+      "horizontalAccess": {
+        "scrollWidth": 278,
+        "width": 278
+      }
+    },
+    {
+      "state": "phone-320-dark-scale2",
+      "allTenKeysAndFortyRationales": "PASS",
+      "mathExpressions": 1,
+      "pageOverflow": false
+    },
+    {
+      "state": "phone-390-dark-scale1",
+      "diagram": 1,
+      "rawSha256": "dd52ab057c7a03f0a1775f516be8d372e756b850664bd828bbdcb70ff2d65a86",
+      "rawStatus": 200,
+      "horizontalAccess": {
+        "scrollWidth": 338,
+        "width": 338
+      }
+    },
+    {
+      "state": "phone-390-dark-scale1",
+      "diagram": 2,
+      "rawSha256": "206be7488c284985f57f736b539699b0d06b5abebb1444e03668bc065578af52",
+      "rawStatus": 200,
+      "horizontalAccess": {
+        "scrollWidth": 338,
+        "width": 338
+      }
+    },
+    {
+      "state": "phone-390-dark-scale1",
+      "allTenKeysAndFortyRationales": "PASS",
+      "mathExpressions": 1,
+      "pageOverflow": false
+    },
+    {
+      "state": "phone-390-dark-scale2",
+      "diagram": 1,
+      "rawSha256": "dd52ab057c7a03f0a1775f516be8d372e756b850664bd828bbdcb70ff2d65a86",
+      "rawStatus": 200,
+      "horizontalAccess": {
+        "scrollWidth": 348,
+        "width": 348
+      }
+    },
+    {
+      "state": "phone-390-dark-scale2",
+      "diagram": 2,
+      "rawSha256": "206be7488c284985f57f736b539699b0d06b5abebb1444e03668bc065578af52",
+      "rawStatus": 200,
+      "horizontalAccess": {
+        "scrollWidth": 348,
+        "width": 348
+      }
+    },
+    {
+      "state": "phone-390-dark-scale2",
+      "allTenKeysAndFortyRationales": "PASS",
+      "mathExpressions": 1,
+      "pageOverflow": false
+    }
+  ],
+  "captures": [
+    {
+      "state": "wide-light",
+      "kind": "diagram",
+      "number": 1,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/wide-light-diagram1-h0.png",
+      "sha256": "71137c855263da30312ac89e789f04016235f2ecd0c57bc50a4ccdacb9e33ee1"
+    },
+    {
+      "state": "wide-light",
+      "kind": "diagram",
+      "number": 2,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/wide-light-diagram2-h0.png",
+      "sha256": "54fd8cb8d30f24184bc7b44d8fddb73b67dcd81fc9850ab182d41bab32213a19"
+    },
+    {
+      "state": "wide-light",
+      "kind": "format",
+      "number": 1,
+      "horizontalOffset": 0,
+      "text": "Record entry\tMeasurement\nOral rehydration solution\t50 mL\nWater consumed\tVolume not recorded\nUrine in collection pan\t16 mL\nDiaper containing only urine\t50 g wet; 30 g dry\nEmesis\t24 mL",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/wide-light-format1-h0.png",
+      "sha256": "bbd134c67cfc86cb5892b4e7abc667d933dea3c3d8d5fa9aa8bfabf5569887ca"
+    },
+    {
+      "state": "wide-light",
+      "kind": "format",
+      "number": 2,
+      "horizontalOffset": 0,
+      "text": "PREDNISONE\n\n5 mg per tablet\n\nScored oral tablets\n",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/wide-light-format2-h0.png",
+      "sha256": "ec9b0424536e878d4a04a8036cda8d60a215f540389bd554801250061caeb13a"
+    },
+    {
+      "state": "wide-light",
+      "kind": "format",
+      "number": 3,
+      "horizontalOffset": 0,
+      "text": "12.5\nmg\n5\nmg per tablet\n=\n2.5\ntablets\n5mg per tablet\n12.5mg\n\t​\n\n=2.5tablets",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/wide-light-format3-h0.png",
+      "sha256": "3d39f30a862ff1b90e1f63fa21af9d845cae5bf5135261bcd13355ce8071a1e4"
+    },
+    {
+      "state": "wide-light",
+      "kind": "format",
+      "number": 4,
+      "horizontalOffset": 0,
+      "text": "Time\tRespiratory rate (breaths/min)\tSpO2 and oxygen flow\n07:00\t24\t92% on 4 L/min\n09:00\t18\t95% on 2 L/min\n09:20, before increase\t32\t88% on 2 L/min\n09:25, after increase\t30\t95% on 4 L/min",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/wide-light-format4-h0.png",
+      "sha256": "77c68e21198940799c06b90343418f40d50af201d8be2784bedd2e5142f2893d"
+    },
+    {
+      "state": "wide-light",
+      "kind": "raw",
+      "number": 1,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/wide-light-raw1-h0.png",
+      "sha256": "f7cc9dc1f445b5a35039e05655a860741c78d9737abe16b39459729d43870c86"
+    },
+    {
+      "state": "wide-light",
+      "kind": "raw",
+      "number": 2,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/wide-light-raw2-h0.png",
+      "sha256": "ce400ab072ac56ee6339ae8c311aaf4710cde08389eaa707564b99a0ee656f46"
+    },
+    {
+      "state": "wide-dark",
+      "kind": "diagram",
+      "number": 1,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/wide-dark-diagram1-h0.png",
+      "sha256": "dc39f39c9a35f979861e0ae04d99e7c844720004644ed535b788c11aabbcc87f"
+    },
+    {
+      "state": "wide-dark",
+      "kind": "diagram",
+      "number": 2,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/wide-dark-diagram2-h0.png",
+      "sha256": "92ab9369a2cea1d3c86f951a598fb7c9b454fc92b1138473e1308b651359b9da"
+    },
+    {
+      "state": "wide-dark",
+      "kind": "format",
+      "number": 1,
+      "horizontalOffset": 0,
+      "text": "Record entry\tMeasurement\nOral rehydration solution\t50 mL\nWater consumed\tVolume not recorded\nUrine in collection pan\t16 mL\nDiaper containing only urine\t50 g wet; 30 g dry\nEmesis\t24 mL",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/wide-dark-format1-h0.png",
+      "sha256": "6321e54437da4a5b6a8a983b06c784caf0de614f35c4bc935f722584de639e85"
+    },
+    {
+      "state": "wide-dark",
+      "kind": "format",
+      "number": 2,
+      "horizontalOffset": 0,
+      "text": "PREDNISONE\n\n5 mg per tablet\n\nScored oral tablets\n",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/wide-dark-format2-h0.png",
+      "sha256": "ec9b0424536e878d4a04a8036cda8d60a215f540389bd554801250061caeb13a"
+    },
+    {
+      "state": "wide-dark",
+      "kind": "format",
+      "number": 3,
+      "horizontalOffset": 0,
+      "text": "12.5\nmg\n5\nmg per tablet\n=\n2.5\ntablets\n5mg per tablet\n12.5mg\n\t​\n\n=2.5tablets",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/wide-dark-format3-h0.png",
+      "sha256": "3d39f30a862ff1b90e1f63fa21af9d845cae5bf5135261bcd13355ce8071a1e4"
+    },
+    {
+      "state": "wide-dark",
+      "kind": "format",
+      "number": 4,
+      "horizontalOffset": 0,
+      "text": "Time\tRespiratory rate (breaths/min)\tSpO2 and oxygen flow\n07:00\t24\t92% on 4 L/min\n09:00\t18\t95% on 2 L/min\n09:20, before increase\t32\t88% on 2 L/min\n09:25, after increase\t30\t95% on 4 L/min",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/wide-dark-format4-h0.png",
+      "sha256": "c403277892fb1d2a5f4ca70143b1d705a235e0e965602e962856c759e7392aa6"
+    },
+    {
+      "state": "wide-dark",
+      "kind": "raw",
+      "number": 1,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/wide-dark-raw1-h0.png",
+      "sha256": "f7cc9dc1f445b5a35039e05655a860741c78d9737abe16b39459729d43870c86"
+    },
+    {
+      "state": "wide-dark",
+      "kind": "raw",
+      "number": 2,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/wide-dark-raw2-h0.png",
+      "sha256": "ce400ab072ac56ee6339ae8c311aaf4710cde08389eaa707564b99a0ee656f46"
+    },
+    {
+      "state": "phone-320-light-scale1",
+      "kind": "diagram",
+      "number": 1,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-light-scale1-diagram1-h0.png",
+      "sha256": "4ad44111b59d861485888b9d9bc7e63cc9b18beefdec43974710323f1a565341"
+    },
+    {
+      "state": "phone-320-light-scale1",
+      "kind": "diagram",
+      "number": 2,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-light-scale1-diagram2-h0.png",
+      "sha256": "0701f6ee1127cfe6b741a95526583b446d1cf207b5ea76f8d32761ba76ae8fe5"
+    },
+    {
+      "state": "phone-320-light-scale1",
+      "kind": "format",
+      "number": 1,
+      "horizontalOffset": 0,
+      "text": "Record entry\tMeasurement\nOral rehydration solution\t50 mL\nWater consumed\tVolume not recorded\nUrine in collection pan\t16 mL\nDiaper containing only urine\t50 g wet; 30 g dry\nEmesis\t24 mL",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-light-scale1-format1-h0.png",
+      "sha256": "47c4dfb6f5feb7be817ccb80bb1ce43e0659851941d6b875a2264184acf0ff4d"
+    },
+    {
+      "state": "phone-320-light-scale1",
+      "kind": "format",
+      "number": 2,
+      "horizontalOffset": 0,
+      "text": "PREDNISONE\n\n5 mg per tablet\n\nScored oral tablets\n",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-light-scale1-format2-h0.png",
+      "sha256": "e2e2e005318f8e37e0be86f148b8ab41cd554f63420d082f0f7e13d566044e74"
+    },
+    {
+      "state": "phone-320-light-scale1",
+      "kind": "format",
+      "number": 3,
+      "horizontalOffset": 0,
+      "text": "12.5\nmg\n5\nmg per tablet\n=\n2.5\ntablets\n5mg per tablet\n12.5mg\n\t​\n\n=2.5tablets",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-light-scale1-format3-h0.png",
+      "sha256": "cb4c54fc67b2cf8dae81f48bfe5e8e4b88881212be2133a533004fcb0caeadd6"
+    },
+    {
+      "state": "phone-320-light-scale1",
+      "kind": "format",
+      "number": 4,
+      "horizontalOffset": 0,
+      "text": "Time\tRespiratory rate (breaths/min)\tSpO2 and oxygen flow\n07:00\t24\t92% on 4 L/min\n09:00\t18\t95% on 2 L/min\n09:20, before increase\t32\t88% on 2 L/min\n09:25, after increase\t30\t95% on 4 L/min",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-light-scale1-format4-h0.png",
+      "sha256": "59c9302b8d6330e2406728105861fc08604a3771a24b65c65feaae7389b2632c"
+    },
+    {
+      "state": "phone-320-light-scale1",
+      "kind": "raw",
+      "number": 1,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-light-scale1-raw1-h0.png",
+      "sha256": "47d34835546966830758eb40ba397c7b11d56ac0465231516149375faf81bf52"
+    },
+    {
+      "state": "phone-320-light-scale1",
+      "kind": "raw",
+      "number": 2,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-light-scale1-raw2-h0.png",
+      "sha256": "080eb94b84a3d493ba47f2397da978b0a69e4e2ed885dc1e25a09c316227a038"
+    },
+    {
+      "state": "phone-320-light-scale1",
+      "kind": "question",
+      "number": 3,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-light-scale1-question3.png",
+      "sha256": "544ec2f42f6607fbd1467b6951e673f5d22cb8ed963d3a87bc1bfadbec4d9efd"
+    },
+    {
+      "state": "phone-320-light-scale1",
+      "kind": "question",
+      "number": 4,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-light-scale1-question4.png",
+      "sha256": "3e93e983dfb0dc2087bb0db59bc16b08e02d685f152cbcadaccd4fd8560aab8d"
+    },
+    {
+      "state": "phone-320-light-scale1",
+      "kind": "question",
+      "number": 9,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-light-scale1-question9.png",
+      "sha256": "6212db504852b69bf259f90480c8a4c21bbe7e5d57c130d40317b7a3c5c23181"
+    },
+    {
+      "state": "phone-320-light-scale2",
+      "kind": "diagram",
+      "number": 1,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-light-scale2-diagram1-h0.png",
+      "sha256": "42b9c6f1d644df947ced5122dc6d9143f1c405935b9be33355236229b370afbf"
+    },
+    {
+      "state": "phone-320-light-scale2",
+      "kind": "diagram",
+      "number": 2,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-light-scale2-diagram2-h0.png",
+      "sha256": "5813b4523804e8b9ae4e6a87574c577ddeb0aa25192624bc841ac19f4cb59aa0"
+    },
+    {
+      "state": "phone-320-light-scale2",
+      "kind": "format",
+      "number": 1,
+      "horizontalOffset": 0,
+      "text": "Record entry\tMeasurement\nOral rehydration solution\t50 mL\nWater consumed\tVolume not recorded\nUrine in collection pan\t16 mL\nDiaper containing only urine\t50 g wet; 30 g dry\nEmesis\t24 mL",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-light-scale2-format1-h0.png",
+      "sha256": "ce550acb088ea34948bbc29a7c19426e0a55548485aa211832c97eb1997de8b4"
+    },
+    {
+      "state": "phone-320-light-scale2",
+      "kind": "format",
+      "number": 1,
+      "horizontalOffset": 186,
+      "text": "Record entry\tMeasurement\nOral rehydration solution\t50 mL\nWater consumed\tVolume not recorded\nUrine in collection pan\t16 mL\nDiaper containing only urine\t50 g wet; 30 g dry\nEmesis\t24 mL",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-light-scale2-format1-h186.png",
+      "sha256": "160bffcba3ce521d19b68b7cf06b1b64baf14d79795bdfb7bad3a0b45a2ade98"
+    },
+    {
+      "state": "phone-320-light-scale2",
+      "kind": "format",
+      "number": 2,
+      "horizontalOffset": 0,
+      "text": "PREDNISONE\n\n5 mg per tablet\n\nScored oral tablets\n",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-light-scale2-format2-h0.png",
+      "sha256": "51f88be15358460dbda2dba96de6c9610d2a0b24cc9b577afddcc1c443b951a7"
+    },
+    {
+      "state": "phone-320-light-scale2",
+      "kind": "format",
+      "number": 2,
+      "horizontalOffset": 96,
+      "text": "PREDNISONE\n\n5 mg per tablet\n\nScored oral tablets\n",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-light-scale2-format2-h96.png",
+      "sha256": "7e77d797c2b7517e4e014fafcd035f2cd16fc019b27fd33d2921daff5da59fd0"
+    },
+    {
+      "state": "phone-320-light-scale2",
+      "kind": "format",
+      "number": 3,
+      "horizontalOffset": 0,
+      "text": "12.5\nmg\n5\nmg per tablet\n=\n2.5\ntablets\n5mg per tablet\n12.5mg\n\t​\n\n=2.5tablets",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-light-scale2-format3-h0.png",
+      "sha256": "384747444e1d3a5b213f730d12e90345543b55d10bd03540ec229411deec7d0e"
+    },
+    {
+      "state": "phone-320-light-scale2",
+      "kind": "format",
+      "number": 3,
+      "horizontalOffset": 241,
+      "text": "12.5\nmg\n5\nmg per tablet\n=\n2.5\ntablets\n5mg per tablet\n12.5mg\n\t​\n\n=2.5tablets",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-light-scale2-format3-h241.png",
+      "sha256": "052cf5dfe76ff41f21dfd07da2aa2e4ec2e738d47d67bd0c4c5a3ba2141014d2"
+    },
+    {
+      "state": "phone-320-light-scale2",
+      "kind": "format",
+      "number": 4,
+      "horizontalOffset": 0,
+      "text": "Time\tRespiratory rate (breaths/min)\tSpO2 and oxygen flow\n07:00\t24\t92% on 4 L/min\n09:00\t18\t95% on 2 L/min\n09:20, before increase\t32\t88% on 2 L/min\n09:25, after increase\t30\t95% on 4 L/min",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-light-scale2-format4-h0.png",
+      "sha256": "c8f252c85d45d6c534b41d158d6ce2ccc63a64a086d8adf0a20662fe0009adf5"
+    },
+    {
+      "state": "phone-320-light-scale2",
+      "kind": "format",
+      "number": 4,
+      "horizontalOffset": 292,
+      "text": "Time\tRespiratory rate (breaths/min)\tSpO2 and oxygen flow\n07:00\t24\t92% on 4 L/min\n09:00\t18\t95% on 2 L/min\n09:20, before increase\t32\t88% on 2 L/min\n09:25, after increase\t30\t95% on 4 L/min",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-light-scale2-format4-h292.png",
+      "sha256": "869947387e5683bb1cb11e225db98bb26c72e2457c43b68bb4579e26e9a0d86c"
+    },
+    {
+      "state": "phone-320-light-scale2",
+      "kind": "question",
+      "number": 3,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-light-scale2-question3.png",
+      "sha256": "ba71c967d9585ac0f01872f00fa524f02fddaeaf036d09529fb586446b9d2f50"
+    },
+    {
+      "state": "phone-320-light-scale2",
+      "kind": "question",
+      "number": 4,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-light-scale2-question4.png",
+      "sha256": "3b2630f6670f69207864fe36546c225b1b46d0d9ceb1f2db6dfc2a150ea16fe6"
+    },
+    {
+      "state": "phone-320-light-scale2",
+      "kind": "question",
+      "number": 9,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-light-scale2-question9.png",
+      "sha256": "89157e213ca08b4c62aa43dc88802e14e34ee8cc3a366125287d7e988eaa0385"
+    },
+    {
+      "state": "phone-390-light-scale1",
+      "kind": "diagram",
+      "number": 1,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-light-scale1-diagram1-h0.png",
+      "sha256": "2dce1a43c33b03aef76384eeb359189b8cf35e2f417920ec30d60ac72a4848b6"
+    },
+    {
+      "state": "phone-390-light-scale1",
+      "kind": "diagram",
+      "number": 2,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-light-scale1-diagram2-h0.png",
+      "sha256": "5b8c764d3f9464905eef4c0bafa0ff20b66ace022a3014be6e5fa6704bababca"
+    },
+    {
+      "state": "phone-390-light-scale1",
+      "kind": "format",
+      "number": 1,
+      "horizontalOffset": 0,
+      "text": "Record entry\tMeasurement\nOral rehydration solution\t50 mL\nWater consumed\tVolume not recorded\nUrine in collection pan\t16 mL\nDiaper containing only urine\t50 g wet; 30 g dry\nEmesis\t24 mL",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-light-scale1-format1-h0.png",
+      "sha256": "c14114dd0d0bc8274c35c641126c89b29e84f54d2000e0e99429d708691b919c"
+    },
+    {
+      "state": "phone-390-light-scale1",
+      "kind": "format",
+      "number": 2,
+      "horizontalOffset": 0,
+      "text": "PREDNISONE\n\n5 mg per tablet\n\nScored oral tablets\n",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-light-scale1-format2-h0.png",
+      "sha256": "a131d1a63071a0847bb742ad634640d0ed1932b6d3b34e78473a236be9d4223f"
+    },
+    {
+      "state": "phone-390-light-scale1",
+      "kind": "format",
+      "number": 3,
+      "horizontalOffset": 0,
+      "text": "12.5\nmg\n5\nmg per tablet\n=\n2.5\ntablets\n5mg per tablet\n12.5mg\n\t​\n\n=2.5tablets",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-light-scale1-format3-h0.png",
+      "sha256": "ec1aa9107609badcc37176addcb3d8d65a1491a221fb8fc499f6cb7ec1bb6e7a"
+    },
+    {
+      "state": "phone-390-light-scale1",
+      "kind": "format",
+      "number": 4,
+      "horizontalOffset": 0,
+      "text": "Time\tRespiratory rate (breaths/min)\tSpO2 and oxygen flow\n07:00\t24\t92% on 4 L/min\n09:00\t18\t95% on 2 L/min\n09:20, before increase\t32\t88% on 2 L/min\n09:25, after increase\t30\t95% on 4 L/min",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-light-scale1-format4-h0.png",
+      "sha256": "a95a0d580cca8a02765adf71fa499e09cf15ce74c8ff8c6dbaddcd55506f968c"
+    },
+    {
+      "state": "phone-390-light-scale1",
+      "kind": "raw",
+      "number": 1,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-light-scale1-raw1-h0.png",
+      "sha256": "e410589d7a57a7b9cf1dce35c5f84b72d5d7ec207400f31c1fb8f1027bb22afd"
+    },
+    {
+      "state": "phone-390-light-scale1",
+      "kind": "raw",
+      "number": 2,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-light-scale1-raw2-h0.png",
+      "sha256": "3aba478b3815d0dd83219048d74188e7609ead12193b83f88c8c449779ebfc55"
+    },
+    {
+      "state": "phone-390-light-scale1",
+      "kind": "question",
+      "number": 3,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-light-scale1-question3.png",
+      "sha256": "63801a4da8efeb400dde3d098ea04178f2e6c521a14e637d38ff6fe105741eab"
+    },
+    {
+      "state": "phone-390-light-scale1",
+      "kind": "question",
+      "number": 4,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-light-scale1-question4.png",
+      "sha256": "08957b5e13564540041e34d8168562116a8b88f7db2f051cf1ad2a205ce2bfa1"
+    },
+    {
+      "state": "phone-390-light-scale1",
+      "kind": "question",
+      "number": 9,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-light-scale1-question9.png",
+      "sha256": "ec4279e6d7e8f0ff7ae37394dd426bf3bf415fc735eaa644ead3839fbfa2c271"
+    },
+    {
+      "state": "phone-390-light-scale2",
+      "kind": "diagram",
+      "number": 1,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-light-scale2-diagram1-h0.png",
+      "sha256": "03d4d9e207c1c1150f701b30d2b60921f0c202933ccc987c4949dfe73215f60d"
+    },
+    {
+      "state": "phone-390-light-scale2",
+      "kind": "diagram",
+      "number": 2,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-light-scale2-diagram2-h0.png",
+      "sha256": "c16fb3e0328261a9d5fefa2ed8044f345ca451c5c4f45c48fa5cf7560a9a5b63"
+    },
+    {
+      "state": "phone-390-light-scale2",
+      "kind": "format",
+      "number": 1,
+      "horizontalOffset": 0,
+      "text": "Record entry\tMeasurement\nOral rehydration solution\t50 mL\nWater consumed\tVolume not recorded\nUrine in collection pan\t16 mL\nDiaper containing only urine\t50 g wet; 30 g dry\nEmesis\t24 mL",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-light-scale2-format1-h0.png",
+      "sha256": "a538772f3e2fbc8ae08e27943f00698ef8910c1bd7790197e053bada7f490911"
+    },
+    {
+      "state": "phone-390-light-scale2",
+      "kind": "format",
+      "number": 1,
+      "horizontalOffset": 116,
+      "text": "Record entry\tMeasurement\nOral rehydration solution\t50 mL\nWater consumed\tVolume not recorded\nUrine in collection pan\t16 mL\nDiaper containing only urine\t50 g wet; 30 g dry\nEmesis\t24 mL",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-light-scale2-format1-h116.png",
+      "sha256": "15009c0cef373e096137a45b744652f4755fd14765f24016b0f47a419393aa27"
+    },
+    {
+      "state": "phone-390-light-scale2",
+      "kind": "format",
+      "number": 2,
+      "horizontalOffset": 0,
+      "text": "PREDNISONE\n\n5 mg per tablet\n\nScored oral tablets\n",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-light-scale2-format2-h0.png",
+      "sha256": "1755ce378a662991f0477a2eea5462b0ceafaabab9640f9679cd7b759abaa7f2"
+    },
+    {
+      "state": "phone-390-light-scale2",
+      "kind": "format",
+      "number": 2,
+      "horizontalOffset": 26,
+      "text": "PREDNISONE\n\n5 mg per tablet\n\nScored oral tablets\n",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-light-scale2-format2-h26.png",
+      "sha256": "e679babdd8229df9a0cc9681a5299c76b43cac96f2b2da75b0397c49d2f8ce5c"
+    },
+    {
+      "state": "phone-390-light-scale2",
+      "kind": "format",
+      "number": 3,
+      "horizontalOffset": 0,
+      "text": "12.5\nmg\n5\nmg per tablet\n=\n2.5\ntablets\n5mg per tablet\n12.5mg\n\t​\n\n=2.5tablets",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-light-scale2-format3-h0.png",
+      "sha256": "fc670a27e936d1b1663f81aede72b7ebe4228179d6dc7e1299a5b3ec44f8be5b"
+    },
+    {
+      "state": "phone-390-light-scale2",
+      "kind": "format",
+      "number": 3,
+      "horizontalOffset": 171,
+      "text": "12.5\nmg\n5\nmg per tablet\n=\n2.5\ntablets\n5mg per tablet\n12.5mg\n\t​\n\n=2.5tablets",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-light-scale2-format3-h171.png",
+      "sha256": "fa8ffae1bfc634d35635f659ac147937770b651aca679aa37086160e98d38a7a"
+    },
+    {
+      "state": "phone-390-light-scale2",
+      "kind": "format",
+      "number": 4,
+      "horizontalOffset": 0,
+      "text": "Time\tRespiratory rate (breaths/min)\tSpO2 and oxygen flow\n07:00\t24\t92% on 4 L/min\n09:00\t18\t95% on 2 L/min\n09:20, before increase\t32\t88% on 2 L/min\n09:25, after increase\t30\t95% on 4 L/min",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-light-scale2-format4-h0.png",
+      "sha256": "4a4f6f842f284c4d824d38b83f0d52c1b3215dfaf467beb7a8eabb5330956da2"
+    },
+    {
+      "state": "phone-390-light-scale2",
+      "kind": "format",
+      "number": 4,
+      "horizontalOffset": 222,
+      "text": "Time\tRespiratory rate (breaths/min)\tSpO2 and oxygen flow\n07:00\t24\t92% on 4 L/min\n09:00\t18\t95% on 2 L/min\n09:20, before increase\t32\t88% on 2 L/min\n09:25, after increase\t30\t95% on 4 L/min",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-light-scale2-format4-h222.png",
+      "sha256": "bf1882702e248cffb0e0b3982551dc77dd410cc911800d04146d1a32ef0e90e0"
+    },
+    {
+      "state": "phone-390-light-scale2",
+      "kind": "question",
+      "number": 3,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-light-scale2-question3.png",
+      "sha256": "08c43877a7fec0a2c5d9fadabfb00eba94c31e4240149c9abe4cdf85764bad58"
+    },
+    {
+      "state": "phone-390-light-scale2",
+      "kind": "question",
+      "number": 4,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-light-scale2-question4.png",
+      "sha256": "ef48b86cb4b73c450efe34bedf37b8becc642860b606751efe2312d992fba1fb"
+    },
+    {
+      "state": "phone-390-light-scale2",
+      "kind": "question",
+      "number": 9,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-light-scale2-question9.png",
+      "sha256": "70b0be20d0589f326bb5adf97224b66d46377455f7f8b68eef71d5ec853e2906"
+    },
+    {
+      "state": "phone-320-dark-scale1",
+      "kind": "diagram",
+      "number": 1,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-dark-scale1-diagram1-h0.png",
+      "sha256": "5c343048ad1dd587f35d042cd52352e3cd50f62291178d8f5ef73d5332eb8561"
+    },
+    {
+      "state": "phone-320-dark-scale1",
+      "kind": "diagram",
+      "number": 2,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-dark-scale1-diagram2-h0.png",
+      "sha256": "6689ef08b1ca39b0e0c0e84f78ea07275fd22e1385477d5bc4b122053d09b53e"
+    },
+    {
+      "state": "phone-320-dark-scale1",
+      "kind": "format",
+      "number": 1,
+      "horizontalOffset": 0,
+      "text": "Record entry\tMeasurement\nOral rehydration solution\t50 mL\nWater consumed\tVolume not recorded\nUrine in collection pan\t16 mL\nDiaper containing only urine\t50 g wet; 30 g dry\nEmesis\t24 mL",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-dark-scale1-format1-h0.png",
+      "sha256": "557966eba610e40df11f67530cc7dc7193a9adfcd70112d338a3c5b2d7bedc79"
+    },
+    {
+      "state": "phone-320-dark-scale1",
+      "kind": "format",
+      "number": 2,
+      "horizontalOffset": 0,
+      "text": "PREDNISONE\n\n5 mg per tablet\n\nScored oral tablets\n",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-dark-scale1-format2-h0.png",
+      "sha256": "e2e2e005318f8e37e0be86f148b8ab41cd554f63420d082f0f7e13d566044e74"
+    },
+    {
+      "state": "phone-320-dark-scale1",
+      "kind": "format",
+      "number": 3,
+      "horizontalOffset": 0,
+      "text": "12.5\nmg\n5\nmg per tablet\n=\n2.5\ntablets\n5mg per tablet\n12.5mg\n\t​\n\n=2.5tablets",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-dark-scale1-format3-h0.png",
+      "sha256": "cb4c54fc67b2cf8dae81f48bfe5e8e4b88881212be2133a533004fcb0caeadd6"
+    },
+    {
+      "state": "phone-320-dark-scale1",
+      "kind": "format",
+      "number": 4,
+      "horizontalOffset": 0,
+      "text": "Time\tRespiratory rate (breaths/min)\tSpO2 and oxygen flow\n07:00\t24\t92% on 4 L/min\n09:00\t18\t95% on 2 L/min\n09:20, before increase\t32\t88% on 2 L/min\n09:25, after increase\t30\t95% on 4 L/min",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-dark-scale1-format4-h0.png",
+      "sha256": "a60591a84f868c1a0d68f37f1329c16f7c01e7a8cff98f2d217c60aaa5996960"
+    },
+    {
+      "state": "phone-320-dark-scale1",
+      "kind": "raw",
+      "number": 1,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-dark-scale1-raw1-h0.png",
+      "sha256": "47d34835546966830758eb40ba397c7b11d56ac0465231516149375faf81bf52"
+    },
+    {
+      "state": "phone-320-dark-scale1",
+      "kind": "raw",
+      "number": 2,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-dark-scale1-raw2-h0.png",
+      "sha256": "080eb94b84a3d493ba47f2397da978b0a69e4e2ed885dc1e25a09c316227a038"
+    },
+    {
+      "state": "phone-320-dark-scale1",
+      "kind": "question",
+      "number": 3,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-dark-scale1-question3.png",
+      "sha256": "e39a022bb560cd35f079d41ba59f7275a9b7e01ac83a1350fc3a5d473883ec96"
+    },
+    {
+      "state": "phone-320-dark-scale1",
+      "kind": "question",
+      "number": 4,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-dark-scale1-question4.png",
+      "sha256": "3e93e983dfb0dc2087bb0db59bc16b08e02d685f152cbcadaccd4fd8560aab8d"
+    },
+    {
+      "state": "phone-320-dark-scale1",
+      "kind": "question",
+      "number": 9,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-dark-scale1-question9.png",
+      "sha256": "6212db504852b69bf259f90480c8a4c21bbe7e5d57c130d40317b7a3c5c23181"
+    },
+    {
+      "state": "phone-320-dark-scale2",
+      "kind": "diagram",
+      "number": 1,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-dark-scale2-diagram1-h0.png",
+      "sha256": "8f09ef58132a47fa083bff110afaaf3c000fb5651ab7d436d3ef16df3eba8595"
+    },
+    {
+      "state": "phone-320-dark-scale2",
+      "kind": "diagram",
+      "number": 2,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-dark-scale2-diagram2-h0.png",
+      "sha256": "3aed97a31d3017e63d12fd2c3d47c516d4b8f821938637d51a9ba26b2888f6e8"
+    },
+    {
+      "state": "phone-320-dark-scale2",
+      "kind": "format",
+      "number": 1,
+      "horizontalOffset": 0,
+      "text": "Record entry\tMeasurement\nOral rehydration solution\t50 mL\nWater consumed\tVolume not recorded\nUrine in collection pan\t16 mL\nDiaper containing only urine\t50 g wet; 30 g dry\nEmesis\t24 mL",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-dark-scale2-format1-h0.png",
+      "sha256": "465177fe43560de894b0451591679dc816cb7dfd3c571f700d82afe12f70ac6f"
+    },
+    {
+      "state": "phone-320-dark-scale2",
+      "kind": "format",
+      "number": 1,
+      "horizontalOffset": 186,
+      "text": "Record entry\tMeasurement\nOral rehydration solution\t50 mL\nWater consumed\tVolume not recorded\nUrine in collection pan\t16 mL\nDiaper containing only urine\t50 g wet; 30 g dry\nEmesis\t24 mL",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-dark-scale2-format1-h186.png",
+      "sha256": "632851b8d3139667a2fd54712605471004bc9c7f547eea6e6d569879a60c6cb0"
+    },
+    {
+      "state": "phone-320-dark-scale2",
+      "kind": "format",
+      "number": 2,
+      "horizontalOffset": 0,
+      "text": "PREDNISONE\n\n5 mg per tablet\n\nScored oral tablets\n",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-dark-scale2-format2-h0.png",
+      "sha256": "51f88be15358460dbda2dba96de6c9610d2a0b24cc9b577afddcc1c443b951a7"
+    },
+    {
+      "state": "phone-320-dark-scale2",
+      "kind": "format",
+      "number": 2,
+      "horizontalOffset": 96,
+      "text": "PREDNISONE\n\n5 mg per tablet\n\nScored oral tablets\n",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-dark-scale2-format2-h96.png",
+      "sha256": "7e77d797c2b7517e4e014fafcd035f2cd16fc019b27fd33d2921daff5da59fd0"
+    },
+    {
+      "state": "phone-320-dark-scale2",
+      "kind": "format",
+      "number": 3,
+      "horizontalOffset": 0,
+      "text": "12.5\nmg\n5\nmg per tablet\n=\n2.5\ntablets\n5mg per tablet\n12.5mg\n\t​\n\n=2.5tablets",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-dark-scale2-format3-h0.png",
+      "sha256": "384747444e1d3a5b213f730d12e90345543b55d10bd03540ec229411deec7d0e"
+    },
+    {
+      "state": "phone-320-dark-scale2",
+      "kind": "format",
+      "number": 3,
+      "horizontalOffset": 241,
+      "text": "12.5\nmg\n5\nmg per tablet\n=\n2.5\ntablets\n5mg per tablet\n12.5mg\n\t​\n\n=2.5tablets",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-dark-scale2-format3-h241.png",
+      "sha256": "052cf5dfe76ff41f21dfd07da2aa2e4ec2e738d47d67bd0c4c5a3ba2141014d2"
+    },
+    {
+      "state": "phone-320-dark-scale2",
+      "kind": "format",
+      "number": 4,
+      "horizontalOffset": 0,
+      "text": "Time\tRespiratory rate (breaths/min)\tSpO2 and oxygen flow\n07:00\t24\t92% on 4 L/min\n09:00\t18\t95% on 2 L/min\n09:20, before increase\t32\t88% on 2 L/min\n09:25, after increase\t30\t95% on 4 L/min",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-dark-scale2-format4-h0.png",
+      "sha256": "95e7844454bb227fcb58af3814b96df67847bf866916d670344d80d669c23c78"
+    },
+    {
+      "state": "phone-320-dark-scale2",
+      "kind": "format",
+      "number": 4,
+      "horizontalOffset": 292,
+      "text": "Time\tRespiratory rate (breaths/min)\tSpO2 and oxygen flow\n07:00\t24\t92% on 4 L/min\n09:00\t18\t95% on 2 L/min\n09:20, before increase\t32\t88% on 2 L/min\n09:25, after increase\t30\t95% on 4 L/min",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-dark-scale2-format4-h292.png",
+      "sha256": "c99d57aeecb865329a7448c23af9ddcc6c27d8f20c2dc94cb23bb1271f83d45b"
+    },
+    {
+      "state": "phone-320-dark-scale2",
+      "kind": "question",
+      "number": 3,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-dark-scale2-question3.png",
+      "sha256": "ba71c967d9585ac0f01872f00fa524f02fddaeaf036d09529fb586446b9d2f50"
+    },
+    {
+      "state": "phone-320-dark-scale2",
+      "kind": "question",
+      "number": 4,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-dark-scale2-question4.png",
+      "sha256": "3b2630f6670f69207864fe36546c225b1b46d0d9ceb1f2db6dfc2a150ea16fe6"
+    },
+    {
+      "state": "phone-320-dark-scale2",
+      "kind": "question",
+      "number": 9,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-320-dark-scale2-question9.png",
+      "sha256": "89157e213ca08b4c62aa43dc88802e14e34ee8cc3a366125287d7e988eaa0385"
+    },
+    {
+      "state": "phone-390-dark-scale1",
+      "kind": "diagram",
+      "number": 1,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-dark-scale1-diagram1-h0.png",
+      "sha256": "3c81e1488bb862bec48cd5ccb7dec0de84ebcc8c31720b727cbd345b8db27c97"
+    },
+    {
+      "state": "phone-390-dark-scale1",
+      "kind": "diagram",
+      "number": 2,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-dark-scale1-diagram2-h0.png",
+      "sha256": "ae72108d2f62776c2db59bfad56c9587b5f5a45cbf89517cbf6350d3d692a8f4"
+    },
+    {
+      "state": "phone-390-dark-scale1",
+      "kind": "format",
+      "number": 1,
+      "horizontalOffset": 0,
+      "text": "Record entry\tMeasurement\nOral rehydration solution\t50 mL\nWater consumed\tVolume not recorded\nUrine in collection pan\t16 mL\nDiaper containing only urine\t50 g wet; 30 g dry\nEmesis\t24 mL",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-dark-scale1-format1-h0.png",
+      "sha256": "83cad506213d95fd4afb970759e2317b0b5746aa7fe511a85da124c14321cc7a"
+    },
+    {
+      "state": "phone-390-dark-scale1",
+      "kind": "format",
+      "number": 2,
+      "horizontalOffset": 0,
+      "text": "PREDNISONE\n\n5 mg per tablet\n\nScored oral tablets\n",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-dark-scale1-format2-h0.png",
+      "sha256": "a131d1a63071a0847bb742ad634640d0ed1932b6d3b34e78473a236be9d4223f"
+    },
+    {
+      "state": "phone-390-dark-scale1",
+      "kind": "format",
+      "number": 3,
+      "horizontalOffset": 0,
+      "text": "12.5\nmg\n5\nmg per tablet\n=\n2.5\ntablets\n5mg per tablet\n12.5mg\n\t​\n\n=2.5tablets",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-dark-scale1-format3-h0.png",
+      "sha256": "ec1aa9107609badcc37176addcb3d8d65a1491a221fb8fc499f6cb7ec1bb6e7a"
+    },
+    {
+      "state": "phone-390-dark-scale1",
+      "kind": "format",
+      "number": 4,
+      "horizontalOffset": 0,
+      "text": "Time\tRespiratory rate (breaths/min)\tSpO2 and oxygen flow\n07:00\t24\t92% on 4 L/min\n09:00\t18\t95% on 2 L/min\n09:20, before increase\t32\t88% on 2 L/min\n09:25, after increase\t30\t95% on 4 L/min",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-dark-scale1-format4-h0.png",
+      "sha256": "76292fdba49c8bca547c1f7720a18a142757bb424d0da85f6356bc700f1b37de"
+    },
+    {
+      "state": "phone-390-dark-scale1",
+      "kind": "raw",
+      "number": 1,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-dark-scale1-raw1-h0.png",
+      "sha256": "e410589d7a57a7b9cf1dce35c5f84b72d5d7ec207400f31c1fb8f1027bb22afd"
+    },
+    {
+      "state": "phone-390-dark-scale1",
+      "kind": "raw",
+      "number": 2,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-dark-scale1-raw2-h0.png",
+      "sha256": "3aba478b3815d0dd83219048d74188e7609ead12193b83f88c8c449779ebfc55"
+    },
+    {
+      "state": "phone-390-dark-scale1",
+      "kind": "question",
+      "number": 3,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-dark-scale1-question3.png",
+      "sha256": "8656b7e462eb37330881a68caa8fdbb15bf6d91a2c40a155e0a981a926911a9c"
+    },
+    {
+      "state": "phone-390-dark-scale1",
+      "kind": "question",
+      "number": 4,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-dark-scale1-question4.png",
+      "sha256": "08957b5e13564540041e34d8168562116a8b88f7db2f051cf1ad2a205ce2bfa1"
+    },
+    {
+      "state": "phone-390-dark-scale1",
+      "kind": "question",
+      "number": 9,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-dark-scale1-question9.png",
+      "sha256": "ceeff5aea50029321755f31acd30e9056e70a4f33276ca74665c38db07987a89"
+    },
+    {
+      "state": "phone-390-dark-scale2",
+      "kind": "diagram",
+      "number": 1,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-dark-scale2-diagram1-h0.png",
+      "sha256": "4816c61c0dfe4d142f119e7bf97879a1196a52eff65cdd20f72563bd603b2ed6"
+    },
+    {
+      "state": "phone-390-dark-scale2",
+      "kind": "diagram",
+      "number": 2,
+      "horizontalOffset": 0,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-dark-scale2-diagram2-h0.png",
+      "sha256": "40258c7325fa87ea34408c63f20281aab33de0d8db2c1c8cec15614d89c308c1"
+    },
+    {
+      "state": "phone-390-dark-scale2",
+      "kind": "format",
+      "number": 1,
+      "horizontalOffset": 0,
+      "text": "Record entry\tMeasurement\nOral rehydration solution\t50 mL\nWater consumed\tVolume not recorded\nUrine in collection pan\t16 mL\nDiaper containing only urine\t50 g wet; 30 g dry\nEmesis\t24 mL",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-dark-scale2-format1-h0.png",
+      "sha256": "93e69a63a310d5700c659d90c702a3f1629a879855a1102f4383614a9003e401"
+    },
+    {
+      "state": "phone-390-dark-scale2",
+      "kind": "format",
+      "number": 1,
+      "horizontalOffset": 116,
+      "text": "Record entry\tMeasurement\nOral rehydration solution\t50 mL\nWater consumed\tVolume not recorded\nUrine in collection pan\t16 mL\nDiaper containing only urine\t50 g wet; 30 g dry\nEmesis\t24 mL",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-dark-scale2-format1-h116.png",
+      "sha256": "ba2c411cfb4729f9e22a0c2b6a15f56baf9217a60f67d87894ce8dc3be7150be"
+    },
+    {
+      "state": "phone-390-dark-scale2",
+      "kind": "format",
+      "number": 2,
+      "horizontalOffset": 0,
+      "text": "PREDNISONE\n\n5 mg per tablet\n\nScored oral tablets\n",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-dark-scale2-format2-h0.png",
+      "sha256": "1755ce378a662991f0477a2eea5462b0ceafaabab9640f9679cd7b759abaa7f2"
+    },
+    {
+      "state": "phone-390-dark-scale2",
+      "kind": "format",
+      "number": 2,
+      "horizontalOffset": 26,
+      "text": "PREDNISONE\n\n5 mg per tablet\n\nScored oral tablets\n",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-dark-scale2-format2-h26.png",
+      "sha256": "e679babdd8229df9a0cc9681a5299c76b43cac96f2b2da75b0397c49d2f8ce5c"
+    },
+    {
+      "state": "phone-390-dark-scale2",
+      "kind": "format",
+      "number": 3,
+      "horizontalOffset": 0,
+      "text": "12.5\nmg\n5\nmg per tablet\n=\n2.5\ntablets\n5mg per tablet\n12.5mg\n\t​\n\n=2.5tablets",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-dark-scale2-format3-h0.png",
+      "sha256": "fc670a27e936d1b1663f81aede72b7ebe4228179d6dc7e1299a5b3ec44f8be5b"
+    },
+    {
+      "state": "phone-390-dark-scale2",
+      "kind": "format",
+      "number": 3,
+      "horizontalOffset": 171,
+      "text": "12.5\nmg\n5\nmg per tablet\n=\n2.5\ntablets\n5mg per tablet\n12.5mg\n\t​\n\n=2.5tablets",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-dark-scale2-format3-h171.png",
+      "sha256": "fa8ffae1bfc634d35635f659ac147937770b651aca679aa37086160e98d38a7a"
+    },
+    {
+      "state": "phone-390-dark-scale2",
+      "kind": "format",
+      "number": 4,
+      "horizontalOffset": 0,
+      "text": "Time\tRespiratory rate (breaths/min)\tSpO2 and oxygen flow\n07:00\t24\t92% on 4 L/min\n09:00\t18\t95% on 2 L/min\n09:20, before increase\t32\t88% on 2 L/min\n09:25, after increase\t30\t95% on 4 L/min",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-dark-scale2-format4-h0.png",
+      "sha256": "46554733a203c74888157990b87f7e2f1da5285c465291b8e7f6ee002108b2c5"
+    },
+    {
+      "state": "phone-390-dark-scale2",
+      "kind": "format",
+      "number": 4,
+      "horizontalOffset": 222,
+      "text": "Time\tRespiratory rate (breaths/min)\tSpO2 and oxygen flow\n07:00\t24\t92% on 4 L/min\n09:00\t18\t95% on 2 L/min\n09:20, before increase\t32\t88% on 2 L/min\n09:25, after increase\t30\t95% on 4 L/min",
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-dark-scale2-format4-h222.png",
+      "sha256": "58ee0ad27c6afa0f1c5b55fa6bba60a2eb21323a7a565753b855aebab7d36ff4"
+    },
+    {
+      "state": "phone-390-dark-scale2",
+      "kind": "question",
+      "number": 3,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-dark-scale2-question3.png",
+      "sha256": "08c43877a7fec0a2c5d9fadabfb00eba94c31e4240149c9abe4cdf85764bad58"
+    },
+    {
+      "state": "phone-390-dark-scale2",
+      "kind": "question",
+      "number": 4,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-dark-scale2-question4.png",
+      "sha256": "ef48b86cb4b73c450efe34bedf37b8becc642860b606751efe2312d992fba1fb"
+    },
+    {
+      "state": "phone-390-dark-scale2",
+      "kind": "question",
+      "number": 9,
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/cpnre-first-release-20261221/542cbc02-d728-4717-867d-76518cc69b34/selected-sample/phone-390-dark-scale2-question9.png",
+      "sha256": "70b0be20d0589f326bb5adf97224b66d46377455f7f8b68eef71d5ec853e2906"
+    }
+  ],
+  "errors": [],
+  "cleanup": {
+    "browserClosed": true,
+    "serverClosed": true
+  },
+  "status": "PASS_mechanical_and_exact_content_visual_review_pending",
+  "finishedAtUtc": "2026-12-21T16:33:47.152Z"
+}
