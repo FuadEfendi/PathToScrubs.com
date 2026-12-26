@@ -1,0 +1,2 @@
+Verified 17 social cards, source hashes, PNG hashes and dimensions.
+Verified unique Open Graph/Twitter image metadata and image bytes on 127 built pages.

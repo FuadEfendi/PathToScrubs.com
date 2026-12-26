@@ -1,0 +1,47 @@
+{
+  "status": "PASS_PRIVATE_DRAFT_PRESENTATION",
+  "checkedAtUtc": "2026-12-26T04:30:57.684563+00:00",
+  "normalConnectedChrome": true,
+  "ownedTabId": "2094061452",
+  "tabClosedVerified": true,
+  "viewportReset": true,
+  "temporaryQaServer": {
+    "host": "127.0.0.1",
+    "port": 52269,
+    "stopped": true,
+    "unreachableVerified": true
+  },
+  "pagesObserved": [
+    {
+      "route": "/exams/alberta-ahre/",
+      "desktop": true,
+      "mobileWidth": 390,
+      "observation": "Readable title and content, no clipped text, AHRE practice explicitly in preparation."
+    },
+    {
+      "route": "/exams/alberta-ahre/exam-blueprint/",
+      "mobileWidth": 390,
+      "observation": "Actual six-domain table read through accessibility tree and visually inspected responsive table, wrapping and weights."
+    },
+    {
+      "route": "/exams/alberta-ahre/study-plan/",
+      "mobileWidth": 390,
+      "observation": "Diagnostic table visible and wrapped, no horizontal clipping of inspected rows."
+    },
+    {
+      "route": "/exams/alberta-ahre/exam-experience/",
+      "mobileWidth": 320,
+      "observation": "Long title wraps; content and navigation readable."
+    },
+    {
+      "route": "/exams/clha/",
+      "mobileWidth": 320,
+      "observation": "Provider title wraps within viewport; generic existing Library action does not target unpublished AHRE."
+    }
+  ],
+  "socialCard": {
+    "path": "../PathToScrubs.com/docs/qa/alberta-ahre-growth-entry-20261226/preview-card.png",
+    "sha256": "1a01c39f0a0f928d8b9b7298c3d569d119c964c3482d2896d5c9d83794e49f3f"
+  },
+  "appOrDeploymentChanges": 0
+}

@@ -1,0 +1,316 @@
+{
+  "status": "PASS_DRAFT_SOURCE_LOCAL_BUILDS_STATIC_METADATA_AND_LINK_CHECKS",
+  "checkedAtUtc": "2026-12-26T04:25:31.945251+00:00",
+  "site": "PathToScrubs.com",
+  "examId": "alberta-ahre",
+  "siteHeadAtEntry": "b74720c0474dcba717f4191ad1b171b8e87d67f6",
+  "canonicalSources": {
+    "hub": {
+      "source": "content/exams/alberta-ahre/_index.md",
+      "sha256": "ad13b847aa1ad4d763efe2470f649c5da44b78d17ac878d0b40d61d432bd1c9c",
+      "draft": true,
+      "title": "Alberta HCA Registration Examination (AHRE)",
+      "description": "Prepare for the CLHA Alberta HCA Registration Examination (AHRE) with an overview of the six assessed domains, health care aide decisions and current exam conditions.",
+      "route": "/exams/alberta-ahre/"
+    },
+    "exam-blueprint": {
+      "source": "content/exams/alberta-ahre/exam-blueprint/index.md",
+      "sha256": "b69a32d388ef7e413188800744e1ed5b5b310e12f2a43d899a4ee8eb03e08766",
+      "draft": true,
+      "title": "Alberta AHRE Exam Blueprint",
+      "description": "Review the six Alberta AHRE domains, their official mark ranges, the emphasis on applying knowledge and practical health care aide evidence.",
+      "route": "/exams/alberta-ahre/exam-blueprint/"
+    },
+    "study-plan": {
+      "source": "content/exams/alberta-ahre/study-plan/index.md",
+      "sha256": "ac8ca255a4f4b14de6a0ef09203cc349b17ba94fe1c111dd8512f9f755892307",
+      "draft": true,
+      "title": "Alberta AHRE Study Plan",
+      "description": "Build an Alberta HCA exam study routine around care-plan interpretation, observations, safe assistance, handover and practice across all six AHRE domains.",
+      "route": "/exams/alberta-ahre/study-plan/"
+    },
+    "exam-experience": {
+      "source": "content/exams/alberta-ahre/exam-experience/index.md",
+      "sha256": "a4070824192d90396a38e6deb857412d12b372e16f549318586244bf8be66cd8",
+      "draft": true,
+      "title": "Alberta AHRE Exam Format and Test-Day Preparation",
+      "description": "Understand the current AHRE format, test-centre conditions, booking windows and results, and plan your preparation for Alberta HCA registration.",
+      "route": "/exams/alberta-ahre/exam-experience/"
+    },
+    "provider": {
+      "source": "content/exams/clha/_index.md",
+      "sha256": "8ea6ba3664634640f50263d05deaab9667c219143fb3da22c5f12e5efed43177",
+      "draft": true,
+      "title": "CLHA Alberta Health Care Aide Registration Study Resources",
+      "description": "Find Alberta AHRE preparation guides and official CLHA examination information for the province's regulated health care aide registration pathway.",
+      "route": "/exams/clha/"
+    }
+  },
+  "previewPages": {
+    "hub": {
+      "route": "/exams/alberta-ahre/",
+      "previewPageSha256": "0d3abb1f1d4539ac1c33c9c1529fb51b23b4f7cbadafd430e6b3853f7c9b3eed",
+      "title": "Alberta HCA Registration Examination (AHRE) | Path to Scrubs",
+      "heading": "Alberta HCA Registration Examination (AHRE)",
+      "description": "Prepare for the CLHA Alberta HCA Registration Examination (AHRE) with an overview of the six assessed domains, health care aide decisions and current exam conditions.",
+      "canonical": "https://pathtoscrubs.com/exams/alberta-ahre/",
+      "links": [
+        "https://pathtoscrubs.com/exams/alberta-ahre/#main-content",
+        "https://pathtoscrubs.com/exams/alberta-ahre/exam-blueprint/",
+        "https://pathtoscrubs.com/exams/alberta-ahre/exam-experience/",
+        "https://pathtoscrubs.com/exams/alberta-ahre/study-plan/",
+        "https://www.clha.com/hca/apply-to-be-an-hca/registration-information/alberta-hca-registration-examination/",
+        "https://www.clha.com/hca/hcas/hca-practice-decision-making-tool/",
+        "https://www.clha.com/hca/hcas/standards-codes-and-policies/",
+        "https://www.clha.com/wp-content/uploads/2026/01/Alberta-HCA-Registration-Exam-Handbook-ID-217688.pdf",
+        "https://www.clha.com/wp-content/uploads/2026/01/Alberta-HCA-Registration-Exam-Handbook-ID-217688.pdf"
+      ],
+      "productionOmitted": true,
+      "previewMetadataAndLinks": "PASS",
+      "noAHRESpecificPracticeAction": true
+    },
+    "exam-blueprint": {
+      "route": "/exams/alberta-ahre/exam-blueprint/",
+      "previewPageSha256": "a28baade3baaeed9d63f2a02d5db30ad925c560d775406fe91c883fa2d26a932",
+      "title": "Alberta AHRE Exam Blueprint | Path to Scrubs",
+      "heading": "Alberta AHRE Exam Blueprint",
+      "description": "Review the six Alberta AHRE domains, their official mark ranges, the emphasis on applying knowledge and practical health care aide evidence.",
+      "canonical": "https://pathtoscrubs.com/exams/alberta-ahre/exam-blueprint/",
+      "links": [
+        "https://pathtoscrubs.com/exams/alberta-ahre/",
+        "https://pathtoscrubs.com/exams/alberta-ahre/",
+        "https://pathtoscrubs.com/exams/alberta-ahre/exam-blueprint/#main-content",
+        "https://pathtoscrubs.com/exams/alberta-ahre/study-plan/",
+        "https://www.clha.com/hca/hcas/standards-codes-and-policies/",
+        "https://www.clha.com/wp-content/uploads/2026/01/Alberta-HCA-Registration-Exam-Handbook-ID-217688.pdf"
+      ],
+      "productionOmitted": true,
+      "previewMetadataAndLinks": "PASS",
+      "noAHRESpecificPracticeAction": true
+    },
+    "study-plan": {
+      "route": "/exams/alberta-ahre/study-plan/",
+      "previewPageSha256": "39979200583294ce7553fb4db95713ba5956176dd3b637acd274385fa6714606",
+      "title": "Alberta AHRE Study Plan | Path to Scrubs",
+      "heading": "Alberta AHRE Study Plan",
+      "description": "Build an Alberta HCA exam study routine around care-plan interpretation, observations, safe assistance, handover and practice across all six AHRE domains.",
+      "canonical": "https://pathtoscrubs.com/exams/alberta-ahre/study-plan/",
+      "links": [
+        "https://pathtoscrubs.com/exams/alberta-ahre/",
+        "https://pathtoscrubs.com/exams/alberta-ahre/",
+        "https://pathtoscrubs.com/exams/alberta-ahre/exam-blueprint/",
+        "https://pathtoscrubs.com/exams/alberta-ahre/exam-experience/",
+        "https://pathtoscrubs.com/exams/alberta-ahre/study-plan/#main-content",
+        "https://www.clha.com/hca/hcas/standards-codes-and-policies/"
+      ],
+      "productionOmitted": true,
+      "previewMetadataAndLinks": "PASS",
+      "noAHRESpecificPracticeAction": true
+    },
+    "exam-experience": {
+      "route": "/exams/alberta-ahre/exam-experience/",
+      "previewPageSha256": "c73b8625960b1cbabce04a61bfb6695990a582cce8cecac1782a49ac0d66bca1",
+      "title": "Alberta AHRE Exam Format and Test-Day Preparation | Path to Scrubs",
+      "heading": "Alberta AHRE Exam Format and Test-Day Preparation",
+      "description": "Understand the current AHRE format, test-centre conditions, booking windows and results, and plan your preparation for Alberta HCA registration.",
+      "canonical": "https://pathtoscrubs.com/exams/alberta-ahre/exam-experience/",
+      "links": [
+        "https://pathtoscrubs.com/exams/alberta-ahre/",
+        "https://pathtoscrubs.com/exams/alberta-ahre/",
+        "https://pathtoscrubs.com/exams/alberta-ahre/exam-blueprint/",
+        "https://pathtoscrubs.com/exams/alberta-ahre/exam-experience/#main-content",
+        "https://pathtoscrubs.com/exams/alberta-ahre/study-plan/",
+        "https://www.clha.com/hca/apply-to-be-an-hca/registration-information/alberta-hca-registration-examination/",
+        "https://www.clha.com/hca/apply-to-be-an-hca/registration-information/alberta-hca-registration-examination/",
+        "https://www.clha.com/wp-content/uploads/2026/01/Alberta-HCA-Registration-Exam-Handbook-ID-217688.pdf"
+      ],
+      "productionOmitted": true,
+      "previewMetadataAndLinks": "PASS",
+      "noAHRESpecificPracticeAction": true
+    },
+    "provider": {
+      "route": "/exams/clha/",
+      "previewPageSha256": "b8b493b88501d30ce99bdb4539a87b9f5f000df9c738a62bcd52da68863bc05c",
+      "title": "CLHA Alberta Health Care Aide Registration Study Resources | Path to Scrubs",
+      "heading": "CLHA Alberta Health Care Aide Registration Study Resources",
+      "description": "Find Alberta AHRE preparation guides and official CLHA examination information for the province's regulated health care aide registration pathway.",
+      "canonical": "https://pathtoscrubs.com/exams/clha/",
+      "links": [
+        "https://pathtoscrubs.com/exams/alberta-ahre/",
+        "https://pathtoscrubs.com/exams/alberta-ahre/exam-blueprint/",
+        "https://pathtoscrubs.com/exams/alberta-ahre/exam-experience/",
+        "https://pathtoscrubs.com/exams/alberta-ahre/study-plan/",
+        "https://www.clha.com/hca/apply-to-be-an-hca/registration-information/alberta-hca-registration-examination/",
+        "https://www.clha.com/hca/hcas/standards-codes-and-policies/"
+      ],
+      "productionOmitted": true,
+      "previewMetadataAndLinks": "PASS",
+      "noAHRESpecificPracticeAction": true
+    }
+  },
+  "productionDiscoveryOmissions": {
+    "publicDirectory": {
+      "route": "/exams/",
+      "renderedSha256": "d953e0ae2f2e7eb90f9d3bd21edace3ce01e48c7e452255ce7f065fa09c64b5b",
+      "mentionsAHRE": false,
+      "linksAHREOrCLHA": false
+    },
+    "homepage": {
+      "route": "/",
+      "renderedSha256": "80d548bbc0d0871f7ec27fd7568948e3d317c2040604251f4c3583fbf9518859",
+      "mentionsAHRE": false,
+      "linksAHREOrCLHA": false
+    },
+    "clinicalFamily": {
+      "route": "/exams/clinical-resources/",
+      "renderedSha256": "47a897d5242502ec7f8446aa36795b12c7b7cb45e2e5eb64d30c8f0a01b524db",
+      "mentionsAHRE": false,
+      "linksAHREOrCLHA": false
+    },
+    "sitemap": {
+      "route": "/sitemap.xml",
+      "renderedSha256": "32926c6ec3c90ae20efd44757b3d336401c8239804ee068b78c43936baa06607",
+      "mentionsAHRE": false,
+      "linksAHREOrCLHA": false
+    }
+  },
+  "dataCatalog": {
+    "path": "data/exams.yaml",
+    "sha256": "c57d77b0b1b493cc3b50030f6a54e1d5bc2410e8f0a19f74ebe9d2a0a99f6615",
+    "entries": 14,
+    "selectedOfferingAbsent": true,
+    "noCatalogSourceChange": true
+  },
+  "socialSourceManifest": {
+    "path": "data/social_share.json",
+    "sha256": "4bf484991aec69df07cda45f6ec58bac3b2c6fe134ca7160e390dfdc1f499099",
+    "selectedExamAbsent": true,
+    "productionManifestUnchanged": true
+  },
+  "privatePreviewSocial": {
+    "card": {
+      "examId": "alberta-ahre",
+      "title": "Alberta HCA Registration Examination (AHRE)",
+      "label": "Alberta AHRE",
+      "route": "/exams/alberta-ahre/",
+      "source": "content/exams/alberta-ahre/_index.md",
+      "subtitle": "Alberta health care aide registration",
+      "alt": "Alberta HCA Registration Examination (AHRE) preparation with Path to Scrubs",
+      "image": "/images/social/alberta-ahre-4f399a3a21f98de4.png",
+      "svg": "/images/social/alberta-ahre-4f399a3a21f98de4.svg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/png",
+      "svgSha256": "4f399a3a21f98de434389ca312d90b739bff44807945882473832aaf825f8316",
+      "pngSha256": "1a01c39f0a0f928d8b9b7298c3d569d119c964c3482d2896d5c9d83794e49f3f"
+    },
+    "durablePreviewImage": "docs/qa/alberta-ahre-growth-entry-20261226/preview-card.png",
+    "visualReview": "Inspected 1200×630 preview image, all exam/subtitle/site text legible and unclipped; no release status/count claim.",
+    "productionBuildPagesChecked": 122,
+    "privatePreviewPagesChecked": 127
+  },
+  "siteBuild": {
+    "privateSourceCopy": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/alberta-ahre-entry-20261226/542cbc02-d728-4717-867d-76518cc69b34/website-source",
+    "workspace": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-growth/alberta-ahre-entry-20261226/542cbc02-d728-4717-867d-76518cc69b34",
+    "localProductionBuildExitCode": 0,
+    "localDraftPreviewBuildExitCode": 0,
+    "siteTestsPassed": 19,
+    "logs": {
+      "production-build.log": {
+        "sha256": "9d33ca0f71206a3a2bb66d4109900eec76cb87fa171da8a206e3f53be03d2557",
+        "finalLines": [
+          " Aliases          │   0 ",
+          " Cleaned          │   0 ",
+          "",
+          "Total in 2315 ms"
+        ]
+      },
+      "draft-build.log": {
+        "sha256": "d51375a820a6cff4e716895c5412837cd5d2341aaa113df236dde907db1549e4",
+        "finalLines": [
+          " Aliases          │   0 ",
+          " Cleaned          │   0 ",
+          "",
+          "Total in 799 ms"
+        ]
+      },
+      "site-tests.log": {
+        "sha256": "adb5af97e3e070081439e0b571bec43944e61643cc24341185733bb3b619bcd0",
+        "finalLines": [
+          "ℹ cancelled 0",
+          "ℹ skipped 0",
+          "ℹ todo 0",
+          "ℹ duration_ms 558.865167"
+        ]
+      },
+      "social-source-check.log": {
+        "sha256": "7be3a1c84bf6a07d5e734dbbedc77ea4ec745f957c21b4e361328f8954daf84a",
+        "finalLines": [
+          "Verified 16 social cards, source hashes, PNG hashes and dimensions."
+        ]
+      },
+      "social-preview-generation.log": {
+        "sha256": "16cf1b031150a92cc6d33434fb43df3054328cf3cfdc0547757b91efec5b47f5",
+        "finalLines": [
+          "Generated site card and 16 exam cards (1200×630)."
+        ]
+      },
+      "social-preview-check.log": {
+        "sha256": "78fce5a13ab8b5317e77986a543d17048e91f739f976701e75981f9b5d309d7c",
+        "finalLines": [
+          "Verified 17 social cards, source hashes, PNG hashes and dimensions.",
+          "Verified unique Open Graph/Twitter image metadata and image bytes on 127 built pages."
+        ]
+      },
+      "social-production-check.log": {
+        "sha256": "eba72badc0ffe1e1928f24179649e251efb4d543d22c22d79063d197581b3c3a",
+        "finalLines": [
+          "Verified 16 social cards, source hashes, PNG hashes and dimensions.",
+          "Verified unique Open Graph/Twitter image metadata and image bytes on 122 built pages."
+        ]
+      }
+    },
+    "existingReviewedAppBundleReusedForStaticCopyOnly": true,
+    "appVersion": {
+      "app_name": "mastery_scrubs",
+      "version": "2.8.0",
+      "build_number": "91",
+      "package_name": "mastery_scrubs"
+    },
+    "localStaticHTMLNavigation": true,
+    "browserViewportChecks": "Not performed in this local draft-build scope; mobile and released-client validation pending delivery.",
+    "runningAppTested": false,
+    "appBuild": false,
+    "deployment": false,
+    "actualPublication": false
+  },
+  "officialSources": [
+    {
+      "url": "https://www.clha.com/wp-content/uploads/2026/01/Alberta-HCA-Registration-Exam-Handbook-ID-217688.pdf",
+      "finding": "November 2026 handbook, Appendix A 2019 blueprint; Appendix B 2018 competency profile. 100 independent four-option questions, closed book, 2h; six domain ranges, cognitive and age guidance. Sections 1–4 establish current in-person Meazure test centre, booking, accommodation, and result context."
+    },
+    {
+      "url": "https://www.clha.com/hca/apply-to-be-an-hca/registration-information/alberta-hca-registration-examination/",
+      "finding": "Feb 2 2026 current registration requirement for specified groups; published 2027 windows through December 31, no final-sitting/successor established; confirm assigned testing window and current requirements."
+    },
+    {
+      "url": "https://www.clha.com/hca/hcas/standards-codes-and-policies/",
+      "finding": "Current regulated HCA practice expectations are governed separately by 2026 standards, ethics and policy."
+    },
+    {
+      "url": "https://www.clha.com/hca/hcas/hca-practice-decision-making-tool/",
+      "finding": "Practice scope depends on applicable regulatory and employer requirements, individual competence and context/support."
+    }
+  ],
+  "questionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  },
+  "pending": [
+    "Accepted Cheat Sheet article and full PDF, then accepted SVG reference sheets and compact PDF",
+    "Accepted and published exact QBank inventory and curated sample, actual practice/count/catalog readback",
+    "Release directory/family/provider/homepage links and applicable resource/PDF model, current production social metadata, app entry and website verification"
+  ]
+}
