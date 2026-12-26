@@ -1,0 +1,6 @@
+
+> check:social
+> python3 scripts/social_share.py --check-build --build /Users/fe/Projects/flutter/tokenizer-db/.local-qa/tasks/scrubs-growth/alberta-ahre-article-delivery-20261226/***/website-source/public
+
+Verified 17 social cards, source hashes, PNG hashes and dimensions.
+Verified unique Open Graph/Twitter image metadata and image bytes on 128 built pages.

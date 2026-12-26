@@ -1,0 +1,19 @@
+<svg data-diagram-style="neutral-white-v1" data-diagram-source-hash="6ef1cc52c4d222be863e2b8656ba9862ac55b331f5bfcd706dff089a2f2ef649" xmlns="http://www.w3.org/2000/svg" width="280" height="209" viewBox="0 0 280 209">
+  <title>Swallowing concern versus severe airway obstruction</title>
+  <desc>A single stop step branches to a monitored response for effective coughing and to emergency action for ineffective coughing or inability to breathe.</desc>
+  <rect x="12" y="7" width="256" height="48" rx="7" fill="#F1F1F1" stroke="#181818"/>
+  <text x="140" y="27" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="15" fill="#111827">Cough or breathing change?</text>
+  <text x="140" y="46" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Stop food and drink</text>
+  <path d="M140 55 V73 H70 V98 M140 73 H210 V98" fill="none" stroke="#181818" stroke-width="2"/>
+  <path d="M65 91 L70 98 L75 91 M205 91 L210 98 L215 91" fill="none" stroke="#181818" stroke-width="2"/>
+  <rect x="5" y="99" width="130" height="102" rx="7" fill="#F1F1F1" stroke="#181818"/>
+  <rect x="145" y="99" width="130" height="102" rx="7" fill="#F1F1F1" stroke="#181818"/>
+  <text x="70" y="122" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Effective cough</text>
+  <text x="70" y="141" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Able to breathe</text>
+  <text x="70" y="166" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="14" fill="#111827">Watch closely</text>
+  <text x="70" y="185" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Get help</text>
+  <text x="210" y="122" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Cannot breathe</text>
+  <text x="210" y="141" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">or cough well</text>
+  <text x="210" y="166" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="14" fill="#111827">Emergency</text>
+  <text x="210" y="185" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Trained first aid</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg data-diagram-style="neutral-white-v1" data-diagram-source-hash="d6aed5ec4acb800dd499ae18daf003030f414c31df4c559803e50f74fd0aba80" xmlns="http://www.w3.org/2000/svg" width="280" height="212" viewBox="0 0 280 212">
+  <title>Three places to interrupt transmission</title>
+  <desc>Three linked cards show examples of source control, interrupting the route of spread, and protecting an entry point.</desc>
+  <rect x="14" y="6" width="252" height="52" rx="7" fill="#F1F1F1" stroke="#181818"/>
+  <text x="140" y="27" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="15" fill="#111827">Source</text>
+  <text x="140" y="46" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Contain secretions</text>
+  <path d="M140 59 V77 M135 71 L140 77 L145 71" fill="none" stroke="#181818" stroke-width="2"/>
+  <rect x="14" y="79" width="252" height="52" rx="7" fill="#F1F1F1" stroke="#181818"/>
+  <text x="140" y="100" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="15" fill="#111827">Route of spread</text>
+  <text x="140" y="119" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Clean hands and equipment</text>
+  <path d="M140 132 V150 M135 144 L140 150 L145 144" fill="none" stroke="#181818" stroke-width="2"/>
+  <rect x="14" y="152" width="252" height="52" rx="7" fill="#F1F1F1" stroke="#181818"/>
+  <text x="140" y="173" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="15" fill="#111827">Point of entry</text>
+  <text x="140" y="192" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Protect eyes, skin or wounds</text>
+</svg>

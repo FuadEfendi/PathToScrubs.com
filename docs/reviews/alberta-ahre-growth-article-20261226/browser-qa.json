@@ -1,0 +1,3667 @@
+{
+  "consumer": "PathToScrubs.com exact Hugo renderer and CSS in isolated Chromium",
+  "releasedClientEvidence": false,
+  "surfaces": [
+    {
+      "width": 320,
+      "height": 568,
+      "theme": "light",
+      "documentWidth": 320,
+      "figures": [
+        {
+          "width": 280,
+          "height": 244,
+          "viewBox": "0 0 280 244",
+          "svgOffset": {
+            "x": 0,
+            "y": 13
+          },
+          "viewportWidth": 254,
+          "scrollWidth": 280,
+          "surface": "rgb(255, 255, 255)",
+          "labels": [
+            {
+              "text": "Immediate danger?",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 71.2265625,
+                "y": 13,
+                "width": 137.546875,
+                "height": 17.2666015625
+              }
+            },
+            {
+              "text": "Protect and activate help",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 62.9453125,
+                "y": 33,
+                "width": 154.109375,
+                "height": 16
+              }
+            },
+            {
+              "text": "No",
+              "fill": "rgb(23, 47, 59)",
+              "font": "13px",
+              "box": {
+                "x": 150,
+                "y": 66,
+                "width": 16.625,
+                "height": 15
+              }
+            },
+            {
+              "text": "New change or unsafe care?",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 38.296875,
+                "y": 99,
+                "width": 203.40625,
+                "height": 17.2666015625
+              }
+            },
+            {
+              "text": "Pause, protect and report",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 61,
+                "y": 120,
+                "width": 158,
+                "height": 16
+              }
+            },
+            {
+              "text": "No",
+              "fill": "rgb(23, 47, 59)",
+              "font": "13px",
+              "box": {
+                "x": 150,
+                "y": 155,
+                "width": 16.625,
+                "height": 15
+              }
+            },
+            {
+              "text": "Stable and ready?",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 75.390625,
+                "y": 191,
+                "width": 129.21875,
+                "height": 17.22998046875
+              }
+            },
+            {
+              "text": "Follow the plan with consent",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 52.0625,
+                "y": 212,
+                "width": 175.875,
+                "height": 16
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)"
+          ],
+          "canvasSampleRgb": [
+            255,
+            255,
+            255
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 228,
+          "viewBox": "0 0 280 228",
+          "svgOffset": {
+            "x": 3,
+            "y": 13
+          },
+          "viewportWidth": 254,
+          "scrollWidth": 280,
+          "surface": "rgb(255, 255, 255)",
+          "labels": [
+            {
+              "text": "1",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 28.1015625,
+                "y": 19,
+                "width": 7.796875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Authority and assignment",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 52,
+                "y": 18,
+                "width": 169.265625,
+                "height": 17.31787109375
+              }
+            },
+            {
+              "text": "2",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 28.1015625,
+                "y": 78,
+                "width": 7.796875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Competence and required",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 52,
+                "y": 68,
+                "width": 173.453125,
+                "height": 17.12744140625
+              }
+            },
+            {
+              "text": "supervision",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 52,
+                "y": 87,
+                "width": 75.875,
+                "height": 17.12744140625
+              }
+            },
+            {
+              "text": "3",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 28.1015625,
+                "y": 137,
+                "width": 7.796875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Consent and safe conditions",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 52,
+                "y": 136,
+                "width": 189.296875,
+                "height": 17
+              }
+            },
+            {
+              "text": "Missing a check? Pause and clarify.",
+              "fill": "rgb(23, 47, 59)",
+              "font": "13px",
+              "box": {
+                "x": 29.5703125,
+                "y": 194,
+                "width": 220.859375,
+                "height": 15
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)"
+          ],
+          "canvasSampleRgb": [
+            255,
+            255,
+            255
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 146,
+          "viewBox": "0 0 280 146",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 254,
+          "scrollWidth": 280,
+          "surface": "rgb(255, 255, 255)",
+          "labels": [
+            {
+              "text": "Pressure",
+              "fill": "rgb(23, 47, 59)",
+              "font": "16px",
+              "box": {
+                "x": 35.75,
+                "y": 5,
+                "width": 68.5,
+                "height": 18
+              }
+            },
+            {
+              "text": "Shear",
+              "fill": "rgb(23, 47, 59)",
+              "font": "16px",
+              "box": {
+                "x": 187.765625,
+                "y": 5,
+                "width": 44.46875,
+                "height": 18
+              }
+            },
+            {
+              "text": "Compresses",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 30.703125,
+                "y": 116,
+                "width": 78.59375,
+                "height": 16
+              }
+            },
+            {
+              "text": "Layers slide",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 172.6484375,
+                "y": 116,
+                "width": 74.703125,
+                "height": 16.0009765625
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)"
+          ],
+          "canvasSampleRgb": [
+            255,
+            255,
+            255
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 238,
+          "viewBox": "0 0 280 238",
+          "svgOffset": {
+            "x": 0,
+            "y": 13
+          },
+          "viewportWidth": 254,
+          "scrollWidth": 280,
+          "surface": "rgb(255, 255, 255)",
+          "labels": [
+            {
+              "text": "Report change and urgency",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 47.4296875,
+                "y": 19,
+                "width": 185.140625,
+                "height": 17.31787109375
+              }
+            },
+            {
+              "text": "Confirm who will act",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 73.3125,
+                "y": 79,
+                "width": 133.375,
+                "height": 17
+              }
+            },
+            {
+              "text": "Repeat back directions",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 63.703125,
+                "y": 139,
+                "width": 152.59375,
+                "height": 17.12744140625
+              }
+            },
+            {
+              "text": "Follow through and update",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 51.1796875,
+                "y": 199,
+                "width": 177.640625,
+                "height": 17.31787109375
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)"
+          ],
+          "canvasSampleRgb": [
+            255,
+            255,
+            255
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 212,
+          "viewBox": "0 0 280 212",
+          "svgOffset": {
+            "x": 0,
+            "y": 13
+          },
+          "viewportWidth": 254,
+          "scrollWidth": 280,
+          "surface": "rgb(255, 255, 255)",
+          "labels": [
+            {
+              "text": "Source",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 114.5703125,
+                "y": 13,
+                "width": 50.859375,
+                "height": 17
+              }
+            },
+            {
+              "text": "Contain secretions",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 82.0234375,
+                "y": 33,
+                "width": 115.953125,
+                "height": 16
+              }
+            },
+            {
+              "text": "Route of spread",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 82.90625,
+                "y": 86,
+                "width": 114.1875,
+                "height": 17.14208984375
+              }
+            },
+            {
+              "text": "Clean hands and equipment",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 52.4296875,
+                "y": 106,
+                "width": 175.140625,
+                "height": 16
+              }
+            },
+            {
+              "text": "Point of entry",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 91.6640625,
+                "y": 159,
+                "width": 96.671875,
+                "height": 17.22998046875
+              }
+            },
+            {
+              "text": "Protect eyes, skin or wounds",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 50.5078125,
+                "y": 179,
+                "width": 178.984375,
+                "height": 16.0009765625
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)"
+          ],
+          "canvasSampleRgb": [
+            255,
+            255,
+            255
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 209,
+          "viewBox": "0 0 280 209",
+          "svgOffset": {
+            "x": 0,
+            "y": 13
+          },
+          "viewportWidth": 254,
+          "scrollWidth": 280,
+          "surface": "rgb(255, 255, 255)",
+          "labels": [
+            {
+              "text": "Cough or breathing change?",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 37.5,
+                "y": 13,
+                "width": 205,
+                "height": 17.2666015625
+              }
+            },
+            {
+              "text": "Stop food and drink",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 79.2890625,
+                "y": 33,
+                "width": 121.421875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Effective cough",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 22.2578125,
+                "y": 109,
+                "width": 95.484375,
+                "height": 16.0966796875
+              }
+            },
+            {
+              "text": "Able to breathe",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 22.515625,
+                "y": 128,
+                "width": 94.96875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Watch closely",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 23.5703125,
+                "y": 153,
+                "width": 92.859375,
+                "height": 16.0146484375
+              }
+            },
+            {
+              "text": "Get help",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 43.53125,
+                "y": 172,
+                "width": 52.9375,
+                "height": 16
+              }
+            },
+            {
+              "text": "Cannot breathe",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 161.734375,
+                "y": 109,
+                "width": 96.53125,
+                "height": 16
+              }
+            },
+            {
+              "text": "or cough well",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 168.75,
+                "y": 128,
+                "width": 82.5,
+                "height": 16.0966796875
+              }
+            },
+            {
+              "text": "Emergency",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 172.2578125,
+                "y": 153,
+                "width": 75.484375,
+                "height": 16.048828125
+              }
+            },
+            {
+              "text": "Trained first aid",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 162.0078125,
+                "y": 172,
+                "width": 95.984375,
+                "height": 16
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)"
+          ],
+          "canvasSampleRgb": [
+            255,
+            255,
+            255
+          ],
+          "canvasMatchesSurface": true
+        }
+      ],
+      "mathRendered": 13
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "theme": "dark",
+      "documentWidth": 320,
+      "figures": [
+        {
+          "width": 280,
+          "height": 244,
+          "viewBox": "0 0 280 244",
+          "svgOffset": {
+            "x": 0,
+            "y": 13
+          },
+          "viewportWidth": 254,
+          "scrollWidth": 280,
+          "surface": "rgb(20, 35, 56)",
+          "labels": [
+            {
+              "text": "Immediate danger?",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 71.2265625,
+                "y": 13,
+                "width": 137.546875,
+                "height": 17.2666015625
+              }
+            },
+            {
+              "text": "Protect and activate help",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 62.9453125,
+                "y": 33,
+                "width": 154.109375,
+                "height": 16
+              }
+            },
+            {
+              "text": "No",
+              "fill": "rgb(238, 245, 255)",
+              "font": "13px",
+              "box": {
+                "x": 150,
+                "y": 66,
+                "width": 16.625,
+                "height": 15
+              }
+            },
+            {
+              "text": "New change or unsafe care?",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 38.296875,
+                "y": 99,
+                "width": 203.40625,
+                "height": 17.2666015625
+              }
+            },
+            {
+              "text": "Pause, protect and report",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 61,
+                "y": 120,
+                "width": 158,
+                "height": 16
+              }
+            },
+            {
+              "text": "No",
+              "fill": "rgb(238, 245, 255)",
+              "font": "13px",
+              "box": {
+                "x": 150,
+                "y": 155,
+                "width": 16.625,
+                "height": 15
+              }
+            },
+            {
+              "text": "Stable and ready?",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 75.390625,
+                "y": 191,
+                "width": 129.21875,
+                "height": 17.22998046875
+              }
+            },
+            {
+              "text": "Follow the plan with consent",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 52.0625,
+                "y": 212,
+                "width": 175.875,
+                "height": 16
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)"
+          ],
+          "canvasSampleRgb": [
+            20,
+            35,
+            56
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 228,
+          "viewBox": "0 0 280 228",
+          "svgOffset": {
+            "x": 3,
+            "y": 13
+          },
+          "viewportWidth": 254,
+          "scrollWidth": 280,
+          "surface": "rgb(20, 35, 56)",
+          "labels": [
+            {
+              "text": "1",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 28.1015625,
+                "y": 19,
+                "width": 7.796875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Authority and assignment",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 52,
+                "y": 18,
+                "width": 169.265625,
+                "height": 17.31787109375
+              }
+            },
+            {
+              "text": "2",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 28.1015625,
+                "y": 78,
+                "width": 7.796875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Competence and required",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 52,
+                "y": 68,
+                "width": 173.453125,
+                "height": 17.12744140625
+              }
+            },
+            {
+              "text": "supervision",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 52,
+                "y": 87,
+                "width": 75.875,
+                "height": 17.12744140625
+              }
+            },
+            {
+              "text": "3",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 28.1015625,
+                "y": 137,
+                "width": 7.796875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Consent and safe conditions",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 52,
+                "y": 136,
+                "width": 189.296875,
+                "height": 17
+              }
+            },
+            {
+              "text": "Missing a check? Pause and clarify.",
+              "fill": "rgb(238, 245, 255)",
+              "font": "13px",
+              "box": {
+                "x": 29.5703125,
+                "y": 194,
+                "width": 220.859375,
+                "height": 15
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)"
+          ],
+          "canvasSampleRgb": [
+            20,
+            35,
+            56
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 146,
+          "viewBox": "0 0 280 146",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 254,
+          "scrollWidth": 280,
+          "surface": "rgb(20, 35, 56)",
+          "labels": [
+            {
+              "text": "Pressure",
+              "fill": "rgb(238, 245, 255)",
+              "font": "16px",
+              "box": {
+                "x": 35.75,
+                "y": 5,
+                "width": 68.5,
+                "height": 18
+              }
+            },
+            {
+              "text": "Shear",
+              "fill": "rgb(238, 245, 255)",
+              "font": "16px",
+              "box": {
+                "x": 187.765625,
+                "y": 5,
+                "width": 44.46875,
+                "height": 18
+              }
+            },
+            {
+              "text": "Compresses",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 30.703125,
+                "y": 116,
+                "width": 78.59375,
+                "height": 16
+              }
+            },
+            {
+              "text": "Layers slide",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 172.6484375,
+                "y": 116,
+                "width": 74.703125,
+                "height": 16.0009765625
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)"
+          ],
+          "canvasSampleRgb": [
+            20,
+            35,
+            56
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 238,
+          "viewBox": "0 0 280 238",
+          "svgOffset": {
+            "x": 0,
+            "y": 13
+          },
+          "viewportWidth": 254,
+          "scrollWidth": 280,
+          "surface": "rgb(20, 35, 56)",
+          "labels": [
+            {
+              "text": "Report change and urgency",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 47.4296875,
+                "y": 19,
+                "width": 185.140625,
+                "height": 17.31787109375
+              }
+            },
+            {
+              "text": "Confirm who will act",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 73.3125,
+                "y": 79,
+                "width": 133.375,
+                "height": 17
+              }
+            },
+            {
+              "text": "Repeat back directions",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 63.703125,
+                "y": 139,
+                "width": 152.59375,
+                "height": 17.12744140625
+              }
+            },
+            {
+              "text": "Follow through and update",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 51.1796875,
+                "y": 199,
+                "width": 177.640625,
+                "height": 17.31787109375
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)"
+          ],
+          "canvasSampleRgb": [
+            20,
+            35,
+            56
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 212,
+          "viewBox": "0 0 280 212",
+          "svgOffset": {
+            "x": 0,
+            "y": 13
+          },
+          "viewportWidth": 254,
+          "scrollWidth": 280,
+          "surface": "rgb(20, 35, 56)",
+          "labels": [
+            {
+              "text": "Source",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 114.5703125,
+                "y": 13,
+                "width": 50.859375,
+                "height": 17
+              }
+            },
+            {
+              "text": "Contain secretions",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 82.0234375,
+                "y": 33,
+                "width": 115.953125,
+                "height": 16
+              }
+            },
+            {
+              "text": "Route of spread",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 82.90625,
+                "y": 86,
+                "width": 114.1875,
+                "height": 17.14208984375
+              }
+            },
+            {
+              "text": "Clean hands and equipment",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 52.4296875,
+                "y": 106,
+                "width": 175.140625,
+                "height": 16
+              }
+            },
+            {
+              "text": "Point of entry",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 91.6640625,
+                "y": 159,
+                "width": 96.671875,
+                "height": 17.22998046875
+              }
+            },
+            {
+              "text": "Protect eyes, skin or wounds",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 50.5078125,
+                "y": 179,
+                "width": 178.984375,
+                "height": 16.0009765625
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)"
+          ],
+          "canvasSampleRgb": [
+            20,
+            35,
+            56
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 209,
+          "viewBox": "0 0 280 209",
+          "svgOffset": {
+            "x": 0,
+            "y": 13
+          },
+          "viewportWidth": 254,
+          "scrollWidth": 280,
+          "surface": "rgb(20, 35, 56)",
+          "labels": [
+            {
+              "text": "Cough or breathing change?",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 37.5,
+                "y": 13,
+                "width": 205,
+                "height": 17.2666015625
+              }
+            },
+            {
+              "text": "Stop food and drink",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 79.2890625,
+                "y": 33,
+                "width": 121.421875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Effective cough",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 22.2578125,
+                "y": 109,
+                "width": 95.484375,
+                "height": 16.0966796875
+              }
+            },
+            {
+              "text": "Able to breathe",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 22.515625,
+                "y": 128,
+                "width": 94.96875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Watch closely",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 23.5703125,
+                "y": 153,
+                "width": 92.859375,
+                "height": 16.0146484375
+              }
+            },
+            {
+              "text": "Get help",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 43.53125,
+                "y": 172,
+                "width": 52.9375,
+                "height": 16
+              }
+            },
+            {
+              "text": "Cannot breathe",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 161.734375,
+                "y": 109,
+                "width": 96.53125,
+                "height": 16
+              }
+            },
+            {
+              "text": "or cough well",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 168.75,
+                "y": 128,
+                "width": 82.5,
+                "height": 16.0966796875
+              }
+            },
+            {
+              "text": "Emergency",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 172.2578125,
+                "y": 153,
+                "width": 75.484375,
+                "height": 16.048828125
+              }
+            },
+            {
+              "text": "Trained first aid",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 162.0078125,
+                "y": 172,
+                "width": 95.984375,
+                "height": 16
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)"
+          ],
+          "canvasSampleRgb": [
+            20,
+            35,
+            56
+          ],
+          "canvasMatchesSurface": true
+        }
+      ],
+      "mathRendered": 13
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "documentWidth": 390,
+      "figures": [
+        {
+          "width": 280,
+          "height": 244,
+          "viewBox": "0 0 280 244",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 318,
+          "scrollWidth": 318,
+          "surface": "rgb(255, 255, 255)",
+          "labels": [
+            {
+              "text": "Immediate danger?",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 71.2265625,
+                "y": 13,
+                "width": 137.546875,
+                "height": 17.2666015625
+              }
+            },
+            {
+              "text": "Protect and activate help",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 62.9453125,
+                "y": 33,
+                "width": 154.109375,
+                "height": 16
+              }
+            },
+            {
+              "text": "No",
+              "fill": "rgb(23, 47, 59)",
+              "font": "13px",
+              "box": {
+                "x": 150,
+                "y": 66,
+                "width": 16.625,
+                "height": 15
+              }
+            },
+            {
+              "text": "New change or unsafe care?",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 38.296875,
+                "y": 99,
+                "width": 203.40625,
+                "height": 17.2666015625
+              }
+            },
+            {
+              "text": "Pause, protect and report",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 61,
+                "y": 120,
+                "width": 158,
+                "height": 16
+              }
+            },
+            {
+              "text": "No",
+              "fill": "rgb(23, 47, 59)",
+              "font": "13px",
+              "box": {
+                "x": 150,
+                "y": 155,
+                "width": 16.625,
+                "height": 15
+              }
+            },
+            {
+              "text": "Stable and ready?",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 75.390625,
+                "y": 191,
+                "width": 129.21875,
+                "height": 17.22998046875
+              }
+            },
+            {
+              "text": "Follow the plan with consent",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 52.0625,
+                "y": 212,
+                "width": 175.875,
+                "height": 16
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)"
+          ],
+          "canvasSampleRgb": [
+            255,
+            255,
+            255
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 228,
+          "viewBox": "0 0 280 228",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 318,
+          "scrollWidth": 318,
+          "surface": "rgb(255, 255, 255)",
+          "labels": [
+            {
+              "text": "1",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 28.1015625,
+                "y": 19,
+                "width": 7.796875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Authority and assignment",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 52,
+                "y": 18,
+                "width": 169.265625,
+                "height": 17.31787109375
+              }
+            },
+            {
+              "text": "2",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 28.1015625,
+                "y": 78,
+                "width": 7.796875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Competence and required",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 52,
+                "y": 68,
+                "width": 173.453125,
+                "height": 17.12744140625
+              }
+            },
+            {
+              "text": "supervision",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 52,
+                "y": 87,
+                "width": 75.875,
+                "height": 17.12744140625
+              }
+            },
+            {
+              "text": "3",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 28.1015625,
+                "y": 137,
+                "width": 7.796875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Consent and safe conditions",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 52,
+                "y": 136,
+                "width": 189.296875,
+                "height": 17
+              }
+            },
+            {
+              "text": "Missing a check? Pause and clarify.",
+              "fill": "rgb(23, 47, 59)",
+              "font": "13px",
+              "box": {
+                "x": 29.5703125,
+                "y": 194,
+                "width": 220.859375,
+                "height": 15
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)"
+          ],
+          "canvasSampleRgb": [
+            255,
+            255,
+            255
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 146,
+          "viewBox": "0 0 280 146",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 318,
+          "scrollWidth": 318,
+          "surface": "rgb(255, 255, 255)",
+          "labels": [
+            {
+              "text": "Pressure",
+              "fill": "rgb(23, 47, 59)",
+              "font": "16px",
+              "box": {
+                "x": 35.75,
+                "y": 5,
+                "width": 68.5,
+                "height": 18
+              }
+            },
+            {
+              "text": "Shear",
+              "fill": "rgb(23, 47, 59)",
+              "font": "16px",
+              "box": {
+                "x": 187.765625,
+                "y": 5,
+                "width": 44.46875,
+                "height": 18
+              }
+            },
+            {
+              "text": "Compresses",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 30.703125,
+                "y": 116,
+                "width": 78.59375,
+                "height": 16
+              }
+            },
+            {
+              "text": "Layers slide",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 172.6484375,
+                "y": 116,
+                "width": 74.703125,
+                "height": 16.0009765625
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)"
+          ],
+          "canvasSampleRgb": [
+            255,
+            255,
+            255
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 238,
+          "viewBox": "0 0 280 238",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 318,
+          "scrollWidth": 318,
+          "surface": "rgb(255, 255, 255)",
+          "labels": [
+            {
+              "text": "Report change and urgency",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 47.4296875,
+                "y": 19,
+                "width": 185.140625,
+                "height": 17.31787109375
+              }
+            },
+            {
+              "text": "Confirm who will act",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 73.3125,
+                "y": 79,
+                "width": 133.375,
+                "height": 17
+              }
+            },
+            {
+              "text": "Repeat back directions",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 63.703125,
+                "y": 139,
+                "width": 152.59375,
+                "height": 17.12744140625
+              }
+            },
+            {
+              "text": "Follow through and update",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 51.1796875,
+                "y": 199,
+                "width": 177.640625,
+                "height": 17.31787109375
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)"
+          ],
+          "canvasSampleRgb": [
+            255,
+            255,
+            255
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 212,
+          "viewBox": "0 0 280 212",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 318,
+          "scrollWidth": 318,
+          "surface": "rgb(255, 255, 255)",
+          "labels": [
+            {
+              "text": "Source",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 114.5703125,
+                "y": 13,
+                "width": 50.859375,
+                "height": 17
+              }
+            },
+            {
+              "text": "Contain secretions",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 82.0234375,
+                "y": 33,
+                "width": 115.953125,
+                "height": 16
+              }
+            },
+            {
+              "text": "Route of spread",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 82.90625,
+                "y": 86,
+                "width": 114.1875,
+                "height": 17.14208984375
+              }
+            },
+            {
+              "text": "Clean hands and equipment",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 52.4296875,
+                "y": 106,
+                "width": 175.140625,
+                "height": 16
+              }
+            },
+            {
+              "text": "Point of entry",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 91.6640625,
+                "y": 159,
+                "width": 96.671875,
+                "height": 17.22998046875
+              }
+            },
+            {
+              "text": "Protect eyes, skin or wounds",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 50.5078125,
+                "y": 179,
+                "width": 178.984375,
+                "height": 16.0009765625
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)"
+          ],
+          "canvasSampleRgb": [
+            255,
+            255,
+            255
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 209,
+          "viewBox": "0 0 280 209",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 318,
+          "scrollWidth": 318,
+          "surface": "rgb(255, 255, 255)",
+          "labels": [
+            {
+              "text": "Cough or breathing change?",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 37.5,
+                "y": 13,
+                "width": 205,
+                "height": 17.2666015625
+              }
+            },
+            {
+              "text": "Stop food and drink",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 79.2890625,
+                "y": 33,
+                "width": 121.421875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Effective cough",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 22.2578125,
+                "y": 109,
+                "width": 95.484375,
+                "height": 16.0966796875
+              }
+            },
+            {
+              "text": "Able to breathe",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 22.515625,
+                "y": 128,
+                "width": 94.96875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Watch closely",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 23.5703125,
+                "y": 153,
+                "width": 92.859375,
+                "height": 16.0146484375
+              }
+            },
+            {
+              "text": "Get help",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 43.53125,
+                "y": 172,
+                "width": 52.9375,
+                "height": 16
+              }
+            },
+            {
+              "text": "Cannot breathe",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 161.734375,
+                "y": 109,
+                "width": 96.53125,
+                "height": 16
+              }
+            },
+            {
+              "text": "or cough well",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 168.75,
+                "y": 128,
+                "width": 82.5,
+                "height": 16.0966796875
+              }
+            },
+            {
+              "text": "Emergency",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 172.2578125,
+                "y": 153,
+                "width": 75.484375,
+                "height": 16.048828125
+              }
+            },
+            {
+              "text": "Trained first aid",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 162.0078125,
+                "y": 172,
+                "width": 95.984375,
+                "height": 16
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)"
+          ],
+          "canvasSampleRgb": [
+            255,
+            255,
+            255
+          ],
+          "canvasMatchesSurface": true
+        }
+      ],
+      "mathRendered": 13
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "documentWidth": 390,
+      "figures": [
+        {
+          "width": 280,
+          "height": 244,
+          "viewBox": "0 0 280 244",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 318,
+          "scrollWidth": 318,
+          "surface": "rgb(20, 35, 56)",
+          "labels": [
+            {
+              "text": "Immediate danger?",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 71.2265625,
+                "y": 13,
+                "width": 137.546875,
+                "height": 17.2666015625
+              }
+            },
+            {
+              "text": "Protect and activate help",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 62.9453125,
+                "y": 33,
+                "width": 154.109375,
+                "height": 16
+              }
+            },
+            {
+              "text": "No",
+              "fill": "rgb(238, 245, 255)",
+              "font": "13px",
+              "box": {
+                "x": 150,
+                "y": 66,
+                "width": 16.625,
+                "height": 15
+              }
+            },
+            {
+              "text": "New change or unsafe care?",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 38.296875,
+                "y": 99,
+                "width": 203.40625,
+                "height": 17.2666015625
+              }
+            },
+            {
+              "text": "Pause, protect and report",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 61,
+                "y": 120,
+                "width": 158,
+                "height": 16
+              }
+            },
+            {
+              "text": "No",
+              "fill": "rgb(238, 245, 255)",
+              "font": "13px",
+              "box": {
+                "x": 150,
+                "y": 155,
+                "width": 16.625,
+                "height": 15
+              }
+            },
+            {
+              "text": "Stable and ready?",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 75.390625,
+                "y": 191,
+                "width": 129.21875,
+                "height": 17.22998046875
+              }
+            },
+            {
+              "text": "Follow the plan with consent",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 52.0625,
+                "y": 212,
+                "width": 175.875,
+                "height": 16
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)"
+          ],
+          "canvasSampleRgb": [
+            20,
+            35,
+            56
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 228,
+          "viewBox": "0 0 280 228",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 318,
+          "scrollWidth": 318,
+          "surface": "rgb(20, 35, 56)",
+          "labels": [
+            {
+              "text": "1",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 28.1015625,
+                "y": 19,
+                "width": 7.796875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Authority and assignment",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 52,
+                "y": 18,
+                "width": 169.265625,
+                "height": 17.31787109375
+              }
+            },
+            {
+              "text": "2",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 28.1015625,
+                "y": 78,
+                "width": 7.796875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Competence and required",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 52,
+                "y": 68,
+                "width": 173.453125,
+                "height": 17.12744140625
+              }
+            },
+            {
+              "text": "supervision",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 52,
+                "y": 87,
+                "width": 75.875,
+                "height": 17.12744140625
+              }
+            },
+            {
+              "text": "3",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 28.1015625,
+                "y": 137,
+                "width": 7.796875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Consent and safe conditions",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 52,
+                "y": 136,
+                "width": 189.296875,
+                "height": 17
+              }
+            },
+            {
+              "text": "Missing a check? Pause and clarify.",
+              "fill": "rgb(238, 245, 255)",
+              "font": "13px",
+              "box": {
+                "x": 29.5703125,
+                "y": 194,
+                "width": 220.859375,
+                "height": 15
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)"
+          ],
+          "canvasSampleRgb": [
+            20,
+            35,
+            56
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 146,
+          "viewBox": "0 0 280 146",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 318,
+          "scrollWidth": 318,
+          "surface": "rgb(20, 35, 56)",
+          "labels": [
+            {
+              "text": "Pressure",
+              "fill": "rgb(238, 245, 255)",
+              "font": "16px",
+              "box": {
+                "x": 35.75,
+                "y": 5,
+                "width": 68.5,
+                "height": 18
+              }
+            },
+            {
+              "text": "Shear",
+              "fill": "rgb(238, 245, 255)",
+              "font": "16px",
+              "box": {
+                "x": 187.765625,
+                "y": 5,
+                "width": 44.46875,
+                "height": 18
+              }
+            },
+            {
+              "text": "Compresses",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 30.703125,
+                "y": 116,
+                "width": 78.59375,
+                "height": 16
+              }
+            },
+            {
+              "text": "Layers slide",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 172.6484375,
+                "y": 116,
+                "width": 74.703125,
+                "height": 16.0009765625
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)"
+          ],
+          "canvasSampleRgb": [
+            20,
+            35,
+            56
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 238,
+          "viewBox": "0 0 280 238",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 318,
+          "scrollWidth": 318,
+          "surface": "rgb(20, 35, 56)",
+          "labels": [
+            {
+              "text": "Report change and urgency",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 47.4296875,
+                "y": 19,
+                "width": 185.140625,
+                "height": 17.31787109375
+              }
+            },
+            {
+              "text": "Confirm who will act",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 73.3125,
+                "y": 79,
+                "width": 133.375,
+                "height": 17
+              }
+            },
+            {
+              "text": "Repeat back directions",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 63.703125,
+                "y": 139,
+                "width": 152.59375,
+                "height": 17.12744140625
+              }
+            },
+            {
+              "text": "Follow through and update",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 51.1796875,
+                "y": 199,
+                "width": 177.640625,
+                "height": 17.31787109375
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)"
+          ],
+          "canvasSampleRgb": [
+            20,
+            35,
+            56
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 212,
+          "viewBox": "0 0 280 212",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 318,
+          "scrollWidth": 318,
+          "surface": "rgb(20, 35, 56)",
+          "labels": [
+            {
+              "text": "Source",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 114.5703125,
+                "y": 13,
+                "width": 50.859375,
+                "height": 17
+              }
+            },
+            {
+              "text": "Contain secretions",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 82.0234375,
+                "y": 33,
+                "width": 115.953125,
+                "height": 16
+              }
+            },
+            {
+              "text": "Route of spread",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 82.90625,
+                "y": 86,
+                "width": 114.1875,
+                "height": 17.14208984375
+              }
+            },
+            {
+              "text": "Clean hands and equipment",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 52.4296875,
+                "y": 106,
+                "width": 175.140625,
+                "height": 16
+              }
+            },
+            {
+              "text": "Point of entry",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 91.6640625,
+                "y": 159,
+                "width": 96.671875,
+                "height": 17.22998046875
+              }
+            },
+            {
+              "text": "Protect eyes, skin or wounds",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 50.5078125,
+                "y": 179,
+                "width": 178.984375,
+                "height": 16.0009765625
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)"
+          ],
+          "canvasSampleRgb": [
+            20,
+            35,
+            56
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 209,
+          "viewBox": "0 0 280 209",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 318,
+          "scrollWidth": 318,
+          "surface": "rgb(20, 35, 56)",
+          "labels": [
+            {
+              "text": "Cough or breathing change?",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 37.5,
+                "y": 13,
+                "width": 205,
+                "height": 17.2666015625
+              }
+            },
+            {
+              "text": "Stop food and drink",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 79.2890625,
+                "y": 33,
+                "width": 121.421875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Effective cough",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 22.2578125,
+                "y": 109,
+                "width": 95.484375,
+                "height": 16.0966796875
+              }
+            },
+            {
+              "text": "Able to breathe",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 22.515625,
+                "y": 128,
+                "width": 94.96875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Watch closely",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 23.5703125,
+                "y": 153,
+                "width": 92.859375,
+                "height": 16.0146484375
+              }
+            },
+            {
+              "text": "Get help",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 43.53125,
+                "y": 172,
+                "width": 52.9375,
+                "height": 16
+              }
+            },
+            {
+              "text": "Cannot breathe",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 161.734375,
+                "y": 109,
+                "width": 96.53125,
+                "height": 16
+              }
+            },
+            {
+              "text": "or cough well",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 168.75,
+                "y": 128,
+                "width": 82.5,
+                "height": 16.0966796875
+              }
+            },
+            {
+              "text": "Emergency",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 172.2578125,
+                "y": 153,
+                "width": 75.484375,
+                "height": 16.048828125
+              }
+            },
+            {
+              "text": "Trained first aid",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 162.0078125,
+                "y": 172,
+                "width": 95.984375,
+                "height": 16
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)"
+          ],
+          "canvasSampleRgb": [
+            20,
+            35,
+            56
+          ],
+          "canvasMatchesSurface": true
+        }
+      ],
+      "mathRendered": 13
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "theme": "light",
+      "documentWidth": 1280,
+      "figures": [
+        {
+          "width": 280,
+          "height": 244,
+          "viewBox": "0 0 280 244",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 318,
+          "scrollWidth": 318,
+          "surface": "rgb(255, 255, 255)",
+          "labels": [
+            {
+              "text": "Immediate danger?",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 71.2265625,
+                "y": 13,
+                "width": 137.546875,
+                "height": 17.2666015625
+              }
+            },
+            {
+              "text": "Protect and activate help",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 62.9453125,
+                "y": 33,
+                "width": 154.109375,
+                "height": 16
+              }
+            },
+            {
+              "text": "No",
+              "fill": "rgb(23, 47, 59)",
+              "font": "13px",
+              "box": {
+                "x": 150,
+                "y": 66,
+                "width": 16.625,
+                "height": 15
+              }
+            },
+            {
+              "text": "New change or unsafe care?",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 38.296875,
+                "y": 99,
+                "width": 203.40625,
+                "height": 17.2666015625
+              }
+            },
+            {
+              "text": "Pause, protect and report",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 61,
+                "y": 120,
+                "width": 158,
+                "height": 16
+              }
+            },
+            {
+              "text": "No",
+              "fill": "rgb(23, 47, 59)",
+              "font": "13px",
+              "box": {
+                "x": 150,
+                "y": 155,
+                "width": 16.625,
+                "height": 15
+              }
+            },
+            {
+              "text": "Stable and ready?",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 75.390625,
+                "y": 191,
+                "width": 129.21875,
+                "height": 17.22998046875
+              }
+            },
+            {
+              "text": "Follow the plan with consent",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 52.0625,
+                "y": 212,
+                "width": 175.875,
+                "height": 16
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)"
+          ],
+          "canvasSampleRgb": [
+            255,
+            255,
+            255
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 228,
+          "viewBox": "0 0 280 228",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 318,
+          "scrollWidth": 318,
+          "surface": "rgb(255, 255, 255)",
+          "labels": [
+            {
+              "text": "1",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 28.1015625,
+                "y": 19,
+                "width": 7.796875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Authority and assignment",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 52,
+                "y": 18,
+                "width": 169.265625,
+                "height": 17.31787109375
+              }
+            },
+            {
+              "text": "2",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 28.1015625,
+                "y": 78,
+                "width": 7.796875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Competence and required",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 52,
+                "y": 68,
+                "width": 173.453125,
+                "height": 17.12744140625
+              }
+            },
+            {
+              "text": "supervision",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 52,
+                "y": 87,
+                "width": 75.875,
+                "height": 17.12744140625
+              }
+            },
+            {
+              "text": "3",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 28.1015625,
+                "y": 137,
+                "width": 7.796875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Consent and safe conditions",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 52,
+                "y": 136,
+                "width": 189.296875,
+                "height": 17
+              }
+            },
+            {
+              "text": "Missing a check? Pause and clarify.",
+              "fill": "rgb(23, 47, 59)",
+              "font": "13px",
+              "box": {
+                "x": 29.5703125,
+                "y": 194,
+                "width": 220.859375,
+                "height": 15
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)"
+          ],
+          "canvasSampleRgb": [
+            255,
+            255,
+            255
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 146,
+          "viewBox": "0 0 280 146",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 318,
+          "scrollWidth": 318,
+          "surface": "rgb(255, 255, 255)",
+          "labels": [
+            {
+              "text": "Pressure",
+              "fill": "rgb(23, 47, 59)",
+              "font": "16px",
+              "box": {
+                "x": 35.75,
+                "y": 5,
+                "width": 68.5,
+                "height": 18
+              }
+            },
+            {
+              "text": "Shear",
+              "fill": "rgb(23, 47, 59)",
+              "font": "16px",
+              "box": {
+                "x": 187.765625,
+                "y": 5,
+                "width": 44.46875,
+                "height": 18
+              }
+            },
+            {
+              "text": "Compresses",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 30.703125,
+                "y": 116,
+                "width": 78.59375,
+                "height": 16
+              }
+            },
+            {
+              "text": "Layers slide",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 172.6484375,
+                "y": 116,
+                "width": 74.703125,
+                "height": 16.0009765625
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)"
+          ],
+          "canvasSampleRgb": [
+            255,
+            255,
+            255
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 238,
+          "viewBox": "0 0 280 238",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 318,
+          "scrollWidth": 318,
+          "surface": "rgb(255, 255, 255)",
+          "labels": [
+            {
+              "text": "Report change and urgency",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 47.4296875,
+                "y": 19,
+                "width": 185.140625,
+                "height": 17.31787109375
+              }
+            },
+            {
+              "text": "Confirm who will act",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 73.3125,
+                "y": 79,
+                "width": 133.375,
+                "height": 17
+              }
+            },
+            {
+              "text": "Repeat back directions",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 63.703125,
+                "y": 139,
+                "width": 152.59375,
+                "height": 17.12744140625
+              }
+            },
+            {
+              "text": "Follow through and update",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 51.1796875,
+                "y": 199,
+                "width": 177.640625,
+                "height": 17.31787109375
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)"
+          ],
+          "canvasSampleRgb": [
+            255,
+            255,
+            255
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 212,
+          "viewBox": "0 0 280 212",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 318,
+          "scrollWidth": 318,
+          "surface": "rgb(255, 255, 255)",
+          "labels": [
+            {
+              "text": "Source",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 114.5703125,
+                "y": 13,
+                "width": 50.859375,
+                "height": 17
+              }
+            },
+            {
+              "text": "Contain secretions",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 82.0234375,
+                "y": 33,
+                "width": 115.953125,
+                "height": 16
+              }
+            },
+            {
+              "text": "Route of spread",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 82.90625,
+                "y": 86,
+                "width": 114.1875,
+                "height": 17.14208984375
+              }
+            },
+            {
+              "text": "Clean hands and equipment",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 52.4296875,
+                "y": 106,
+                "width": 175.140625,
+                "height": 16
+              }
+            },
+            {
+              "text": "Point of entry",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 91.6640625,
+                "y": 159,
+                "width": 96.671875,
+                "height": 17.22998046875
+              }
+            },
+            {
+              "text": "Protect eyes, skin or wounds",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 50.5078125,
+                "y": 179,
+                "width": 178.984375,
+                "height": 16.0009765625
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)"
+          ],
+          "canvasSampleRgb": [
+            255,
+            255,
+            255
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 209,
+          "viewBox": "0 0 280 209",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 318,
+          "scrollWidth": 318,
+          "surface": "rgb(255, 255, 255)",
+          "labels": [
+            {
+              "text": "Cough or breathing change?",
+              "fill": "rgb(23, 47, 59)",
+              "font": "15px",
+              "box": {
+                "x": 37.5,
+                "y": 13,
+                "width": 205,
+                "height": 17.2666015625
+              }
+            },
+            {
+              "text": "Stop food and drink",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 79.2890625,
+                "y": 33,
+                "width": 121.421875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Effective cough",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 22.2578125,
+                "y": 109,
+                "width": 95.484375,
+                "height": 16.0966796875
+              }
+            },
+            {
+              "text": "Able to breathe",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 22.515625,
+                "y": 128,
+                "width": 94.96875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Watch closely",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 23.5703125,
+                "y": 153,
+                "width": 92.859375,
+                "height": 16.0146484375
+              }
+            },
+            {
+              "text": "Get help",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 43.53125,
+                "y": 172,
+                "width": 52.9375,
+                "height": 16
+              }
+            },
+            {
+              "text": "Cannot breathe",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 161.734375,
+                "y": 109,
+                "width": 96.53125,
+                "height": 16
+              }
+            },
+            {
+              "text": "or cough well",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 168.75,
+                "y": 128,
+                "width": 82.5,
+                "height": 16.0966796875
+              }
+            },
+            {
+              "text": "Emergency",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 172.2578125,
+                "y": 153,
+                "width": 75.484375,
+                "height": 16.048828125
+              }
+            },
+            {
+              "text": "Trained first aid",
+              "fill": "rgb(23, 47, 59)",
+              "font": "14px",
+              "box": {
+                "x": 162.0078125,
+                "y": 172,
+                "width": 95.984375,
+                "height": 16
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)",
+            "rgb(229, 242, 236)"
+          ],
+          "canvasSampleRgb": [
+            255,
+            255,
+            255
+          ],
+          "canvasMatchesSurface": true
+        }
+      ],
+      "mathRendered": 13
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "theme": "dark",
+      "documentWidth": 1280,
+      "figures": [
+        {
+          "width": 280,
+          "height": 244,
+          "viewBox": "0 0 280 244",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 318,
+          "scrollWidth": 318,
+          "surface": "rgb(20, 35, 56)",
+          "labels": [
+            {
+              "text": "Immediate danger?",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 71.2265625,
+                "y": 13,
+                "width": 137.546875,
+                "height": 17.2666015625
+              }
+            },
+            {
+              "text": "Protect and activate help",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 62.9453125,
+                "y": 33,
+                "width": 154.109375,
+                "height": 16
+              }
+            },
+            {
+              "text": "No",
+              "fill": "rgb(238, 245, 255)",
+              "font": "13px",
+              "box": {
+                "x": 150,
+                "y": 66,
+                "width": 16.625,
+                "height": 15
+              }
+            },
+            {
+              "text": "New change or unsafe care?",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 38.296875,
+                "y": 99,
+                "width": 203.40625,
+                "height": 17.2666015625
+              }
+            },
+            {
+              "text": "Pause, protect and report",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 61,
+                "y": 120,
+                "width": 158,
+                "height": 16
+              }
+            },
+            {
+              "text": "No",
+              "fill": "rgb(238, 245, 255)",
+              "font": "13px",
+              "box": {
+                "x": 150,
+                "y": 155,
+                "width": 16.625,
+                "height": 15
+              }
+            },
+            {
+              "text": "Stable and ready?",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 75.390625,
+                "y": 191,
+                "width": 129.21875,
+                "height": 17.22998046875
+              }
+            },
+            {
+              "text": "Follow the plan with consent",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 52.0625,
+                "y": 212,
+                "width": 175.875,
+                "height": 16
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)"
+          ],
+          "canvasSampleRgb": [
+            20,
+            35,
+            56
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 228,
+          "viewBox": "0 0 280 228",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 318,
+          "scrollWidth": 318,
+          "surface": "rgb(20, 35, 56)",
+          "labels": [
+            {
+              "text": "1",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 28.1015625,
+                "y": 19,
+                "width": 7.796875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Authority and assignment",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 52,
+                "y": 18,
+                "width": 169.265625,
+                "height": 17.31787109375
+              }
+            },
+            {
+              "text": "2",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 28.1015625,
+                "y": 78,
+                "width": 7.796875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Competence and required",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 52,
+                "y": 68,
+                "width": 173.453125,
+                "height": 17.12744140625
+              }
+            },
+            {
+              "text": "supervision",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 52,
+                "y": 87,
+                "width": 75.875,
+                "height": 17.12744140625
+              }
+            },
+            {
+              "text": "3",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 28.1015625,
+                "y": 137,
+                "width": 7.796875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Consent and safe conditions",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 52,
+                "y": 136,
+                "width": 189.296875,
+                "height": 17
+              }
+            },
+            {
+              "text": "Missing a check? Pause and clarify.",
+              "fill": "rgb(238, 245, 255)",
+              "font": "13px",
+              "box": {
+                "x": 29.5703125,
+                "y": 194,
+                "width": 220.859375,
+                "height": 15
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)"
+          ],
+          "canvasSampleRgb": [
+            20,
+            35,
+            56
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 146,
+          "viewBox": "0 0 280 146",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 318,
+          "scrollWidth": 318,
+          "surface": "rgb(20, 35, 56)",
+          "labels": [
+            {
+              "text": "Pressure",
+              "fill": "rgb(238, 245, 255)",
+              "font": "16px",
+              "box": {
+                "x": 35.75,
+                "y": 5,
+                "width": 68.5,
+                "height": 18
+              }
+            },
+            {
+              "text": "Shear",
+              "fill": "rgb(238, 245, 255)",
+              "font": "16px",
+              "box": {
+                "x": 187.765625,
+                "y": 5,
+                "width": 44.46875,
+                "height": 18
+              }
+            },
+            {
+              "text": "Compresses",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 30.703125,
+                "y": 116,
+                "width": 78.59375,
+                "height": 16
+              }
+            },
+            {
+              "text": "Layers slide",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 172.6484375,
+                "y": 116,
+                "width": 74.703125,
+                "height": 16.0009765625
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)"
+          ],
+          "canvasSampleRgb": [
+            20,
+            35,
+            56
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 238,
+          "viewBox": "0 0 280 238",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 318,
+          "scrollWidth": 318,
+          "surface": "rgb(20, 35, 56)",
+          "labels": [
+            {
+              "text": "Report change and urgency",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 47.4296875,
+                "y": 19,
+                "width": 185.140625,
+                "height": 17.31787109375
+              }
+            },
+            {
+              "text": "Confirm who will act",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 73.3125,
+                "y": 79,
+                "width": 133.375,
+                "height": 17
+              }
+            },
+            {
+              "text": "Repeat back directions",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 63.703125,
+                "y": 139,
+                "width": 152.59375,
+                "height": 17.12744140625
+              }
+            },
+            {
+              "text": "Follow through and update",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 51.1796875,
+                "y": 199,
+                "width": 177.640625,
+                "height": 17.31787109375
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)"
+          ],
+          "canvasSampleRgb": [
+            20,
+            35,
+            56
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 212,
+          "viewBox": "0 0 280 212",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 318,
+          "scrollWidth": 318,
+          "surface": "rgb(20, 35, 56)",
+          "labels": [
+            {
+              "text": "Source",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 114.5703125,
+                "y": 13,
+                "width": 50.859375,
+                "height": 17
+              }
+            },
+            {
+              "text": "Contain secretions",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 82.0234375,
+                "y": 33,
+                "width": 115.953125,
+                "height": 16
+              }
+            },
+            {
+              "text": "Route of spread",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 82.90625,
+                "y": 86,
+                "width": 114.1875,
+                "height": 17.14208984375
+              }
+            },
+            {
+              "text": "Clean hands and equipment",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 52.4296875,
+                "y": 106,
+                "width": 175.140625,
+                "height": 16
+              }
+            },
+            {
+              "text": "Point of entry",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 91.6640625,
+                "y": 159,
+                "width": 96.671875,
+                "height": 17.22998046875
+              }
+            },
+            {
+              "text": "Protect eyes, skin or wounds",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 50.5078125,
+                "y": 179,
+                "width": 178.984375,
+                "height": 16.0009765625
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)"
+          ],
+          "canvasSampleRgb": [
+            20,
+            35,
+            56
+          ],
+          "canvasMatchesSurface": true
+        },
+        {
+          "width": 280,
+          "height": 209,
+          "viewBox": "0 0 280 209",
+          "svgOffset": {
+            "x": 13,
+            "y": 13
+          },
+          "viewportWidth": 318,
+          "scrollWidth": 318,
+          "surface": "rgb(20, 35, 56)",
+          "labels": [
+            {
+              "text": "Cough or breathing change?",
+              "fill": "rgb(238, 245, 255)",
+              "font": "15px",
+              "box": {
+                "x": 37.5,
+                "y": 13,
+                "width": 205,
+                "height": 17.2666015625
+              }
+            },
+            {
+              "text": "Stop food and drink",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 79.2890625,
+                "y": 33,
+                "width": 121.421875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Effective cough",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 22.2578125,
+                "y": 109,
+                "width": 95.484375,
+                "height": 16.0966796875
+              }
+            },
+            {
+              "text": "Able to breathe",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 22.515625,
+                "y": 128,
+                "width": 94.96875,
+                "height": 16
+              }
+            },
+            {
+              "text": "Watch closely",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 23.5703125,
+                "y": 153,
+                "width": 92.859375,
+                "height": 16.0146484375
+              }
+            },
+            {
+              "text": "Get help",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 43.53125,
+                "y": 172,
+                "width": 52.9375,
+                "height": 16
+              }
+            },
+            {
+              "text": "Cannot breathe",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 161.734375,
+                "y": 109,
+                "width": 96.53125,
+                "height": 16
+              }
+            },
+            {
+              "text": "or cough well",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 168.75,
+                "y": 128,
+                "width": 82.5,
+                "height": 16.0966796875
+              }
+            },
+            {
+              "text": "Emergency",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 172.2578125,
+                "y": 153,
+                "width": 75.484375,
+                "height": 16.048828125
+              }
+            },
+            {
+              "text": "Trained first aid",
+              "fill": "rgb(238, 245, 255)",
+              "font": "14px",
+              "box": {
+                "x": 162.0078125,
+                "y": 172,
+                "width": 95.984375,
+                "height": 16
+              }
+            }
+          ],
+          "rectFills": [
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)"
+          ],
+          "canvasSampleRgb": [
+            20,
+            35,
+            56
+          ],
+          "canvasMatchesSurface": true
+        }
+      ],
+      "mathRendered": 13
+    }
+  ],
+  "interactions": {
+    "mouseToggle": true,
+    "keyboardEnterToggle": true,
+    "headingAnchor": "mixed-practice-choose-one-best-answer",
+    "downloadSha256": "4ea9d0e71b2e7da8c644637ca64efe526ee74578b9345d2f6bab7046498aa0da",
+    "downloadContentType": "application/pdf",
+    "hubRoundTrip": true
+  },
+  "rawDownloads": [
+    {
+      "figure": 1,
+      "svg": true,
+      "sha256": "e04f689741729011ffac4df9fb172413f2577c738d62230f7299f9d7660ca647"
+    },
+    {
+      "figure": 2,
+      "svg": true,
+      "sha256": "82b0d05e676e92012a4b84bb34e368fc3d693eb2329d12c36dd01a7ee8011e9c"
+    },
+    {
+      "figure": 3,
+      "svg": true,
+      "sha256": "2e1a13385de1f9c566fdad36166dce37ba15bd058d68d5fbba84e80c2bb7974b"
+    },
+    {
+      "figure": 4,
+      "svg": true,
+      "sha256": "6b75d4c29bf91e61977a1898ecdbd38dc54ad0218dea60e6d4c65ce8bdc020d5"
+    },
+    {
+      "figure": 5,
+      "svg": true,
+      "sha256": "6d00cb0d71a88b0b87df411a1aad7d3260ddd4f6308ec4afe84691aad97adfae"
+    },
+    {
+      "figure": 6,
+      "svg": true,
+      "sha256": "ce180354f6d7b0a7b0f21f283a2e3aadcbb36aaea8806a12c06e8360c2be071b"
+    }
+  ],
+  "enlargedText": {
+    "width": 390,
+    "rootFont": "32px",
+    "documentWidth": 390
+  },
+  "browserPrint": {
+    "pages": 45,
+    "notes": 3,
+    "answerGroups": 1,
+    "allControlLabelsPresent": true,
+    "readingStateRestored": true
+  },
+  "pageErrors": [],
+  "withoutJavaScript": {
+    "bodyAvailable": true,
+    "nativeNotesToggle": true,
+    "tables": 37,
+    "math": "Explicit formula source remains readable; KaTeX enhancement requires JavaScript."
+  },
+  "browserConnectedAfterClose": false,
+  "serverThreadAliveAfterClose": false
+}

@@ -1,0 +1,29 @@
+{
+  "siteHead": "a7261d64dcc9111568fa06aaf826acbdb825e947",
+  "preview": "/Users/fe/Projects/flutter/tokenizer-db/.local-qa/tasks/scrubs-growth/alberta-ahre-article-delivery-20261226/542cbc02-d728-4717-867d-76518cc69b34/website-source/public",
+  "actualOwningRenderer": true,
+  "productionInputsChanged": false,
+  "originalDraftFlagsPreserved": true,
+  "productionOmittedRoutes": [
+    "exams/alberta-ahre/index.html",
+    "exams/alberta-ahre/cheat-sheet/index.html",
+    "exams/alberta-ahre/exam-blueprint/index.html",
+    "exams/alberta-ahre/exam-experience/index.html",
+    "exams/alberta-ahre/study-plan/index.html",
+    "exams/clha/index.html"
+  ],
+  "previewRoutes": [
+    "exams/alberta-ahre/index.html",
+    "exams/alberta-ahre/cheat-sheet/index.html",
+    "exams/alberta-ahre/exam-blueprint/index.html",
+    "exams/alberta-ahre/exam-experience/index.html",
+    "exams/alberta-ahre/study-plan/index.html",
+    "exams/clha/index.html"
+  ],
+  "productionOmittedPdf": true,
+  "previewPdfSha256": "4ea9d0e71b2e7da8c644637ca64efe526ee74578b9345d2f6bab7046498aa0da",
+  "socialCheckPassed": true,
+  "siteTestsPassed": true,
+  "applicationBuild": false,
+  "deployment": false
+}

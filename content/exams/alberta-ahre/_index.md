@@ -25,12 +25,13 @@ In a situational question, identify what care has been assigned, which details m
 ## Study resources
 
 - [Exam blueprint](exam-blueprint/): connect the six domains and their weight ranges to the learning tasks they represent.
+- [Cheat Sheet](cheat-sheet/): review the six blueprint domains, compare care decisions and use the full printable guide.
 - [Study plan](study-plan/): practise checking a care plan, using observations and communicating concerns, then target the errors that recur.
 - [Exam experience](exam-experience/): review timing, test-centre arrangements and candidate-specific requirements.
 
 ## Practice availability
 
-This offering is in preparation. The independent practice bank, worked sample and printable reviews are not yet available for this exam. Use the study resources and official material to plan your preparation.
+This offering is in preparation. The independent practice bank and worked sample are still in preparation. Use the study resources and official material to plan your preparation.
 
 Knowledge practice supports your learning. Clinical training, demonstrated competence, authorized activities and registration are governed separately.
 

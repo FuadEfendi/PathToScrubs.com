@@ -1,0 +1,19 @@
+<svg data-diagram-style="neutral-white-v1" data-diagram-source-hash="ff865ac978a324ebfb8ed0f13c6d99e8a6bf85b831fa6e126b05a42e1dcbfb53" xmlns="http://www.w3.org/2000/svg" width="280" height="228" viewBox="0 0 280 228">
+  <title>Checks before an assigned HCA task</title>
+  <desc>Three numbered checks are shown above a reminder to pause and clarify if any check fails.</desc>
+  <rect x="10" y="6" width="260" height="43" rx="7" fill="#F1F1F1" stroke="#181818"/>
+  <circle cx="32" cy="27" r="12" fill="#F1F1F1" stroke="#181818"/>
+  <text x="32" y="32" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">1</text>
+  <text x="52" y="32" font-family="sans-serif" font-size="15" fill="#111827">Authority and assignment</text>
+  <rect x="10" y="58" width="260" height="57" rx="7" fill="#F1F1F1" stroke="#181818"/>
+  <circle cx="32" cy="86" r="12" fill="#F1F1F1" stroke="#181818"/>
+  <text x="32" y="91" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">2</text>
+  <text x="52" y="82" font-family="sans-serif" font-size="15" fill="#111827">Competence and required</text>
+  <text x="52" y="101" font-family="sans-serif" font-size="15" fill="#111827">supervision</text>
+  <rect x="10" y="124" width="260" height="43" rx="7" fill="#F1F1F1" stroke="#181818"/>
+  <circle cx="32" cy="145" r="12" fill="#F1F1F1" stroke="#181818"/>
+  <text x="32" y="150" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">3</text>
+  <text x="52" y="150" font-family="sans-serif" font-size="15" fill="#111827">Consent and safe conditions</text>
+  <rect x="10" y="181" width="260" height="40" rx="7" fill="#F1F1F1" stroke="#181818"/>
+  <text x="140" y="206" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="13" fill="#111827">Missing a check? Pause and clarify.</text>
+</svg>

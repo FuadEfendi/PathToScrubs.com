@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "editorialAccepted": true,
+  "reviewedBy": "Codex active session / 542cbc02-d728-4717-867d-76518cc69b34",
+  "atUtc": "2026-12-26T05:19:38.203895+00:00",
+  "application": "Scrubs",
+  "examId": "alberta-ahre",
+  "article": "/Users/fe/Projects/flutter/PathToScrubs.com/content/exams/alberta-ahre/cheat-sheet/index.md",
+  "articleSha256": "090acfb38f6387e3c13adf97de70ccd48b363c11e603f24c300e64f74536eb0b",
+  "title": "AHRE Cheat Sheet",
+  "canonical": "https://pathtoscrubs.com/exams/alberta-ahre/cheat-sheet/",
+  "sourceIntegrity": "mastery-scrubs/clha/alberta-ahre/qa/growth-article-delivery-20261226/source-integrity.json",
+  "integrationDecision": "New prelaunch resource with all six domains, six figures and twelve study items and complete rationales. Current official scope and safety corrections applied.",
+  "factualEvidence": "mastery-scrubs/clha/alberta-ahre/qa/growth-article-delivery-20261226/clinical-review.md",
+  "officialEvidence": "mastery-scrubs/clha/alberta-ahre/qa/growth-article-delivery-20261226/official-recheck.json",
+  "renderEvidence": [
+    "mastery-scrubs/clha/alberta-ahre/qa/growth-article-delivery-20261226/browser-qa.json",
+    "mastery-scrubs/clha/alberta-ahre/qa/growth-article-delivery-20261226/pdf-mechanical.json",
+    "mastery-scrubs/clha/alberta-ahre/qa/growth-article-delivery-20261226/draft-build.json",
+    "mastery-scrubs/clha/alberta-ahre/qa/growth-article-delivery-20261226/figure-derivatives.json",
+    "mastery-scrubs/clha/alberta-ahre/qa/growth-article-delivery-20261226/practice-item-review.json"
+  ],
+  "websiteVisualReview": "Primary inspected all six figures across 320/390/1280 light/dark; labels, contrast, full-size links and intentional inner scrolling at 320, readable rationale controls.",
+  "fullPdf": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/content/exams/alberta-ahre/cheat-sheet/alberta-ahre-cheat-sheet-full.pdf",
+    "sha256": "4ea9d0e71b2e7da8c644637ca64efe526ee74578b9345d2f6bab7046498aa0da",
+    "pages": 34,
+    "bytes": 873745,
+    "copyrightAndClickableHubEveryPage": true
+  },
+  "publication": {
+    "article": "accepted private draft",
+    "fullPdf": "accepted private draft",
+    "svgSheets": "pending submission",
+    "compactPdf": "pending SVG delivery",
+    "qbankQuestions": 0,
+    "glossaryCards": 0,
+    "websiteDeployment": false,
+    "companyPost": false,
+    "personalRepost": false,
+    "publicRouteAndPdfHttp": 404,
+    "reason": "Explicit prelaunch draft and submission stops separate under December 26 live-review rule. First accepted bank release remains pending."
+  },
+  "newQuestionSubmission": {
+    "phases": 0,
+    "questions": 0,
+    "additions": 0,
+    "replacements": 0
+  }
+}

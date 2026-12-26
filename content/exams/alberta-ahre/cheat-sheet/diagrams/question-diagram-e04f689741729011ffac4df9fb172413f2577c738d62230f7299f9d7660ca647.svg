@@ -1,0 +1,19 @@
+<svg data-diagram-style="neutral-white-v1" data-diagram-source-hash="9db1222121894a7f1a0b08444aab27768dd6ce6fbe9c53b3523787c96be8f61d" xmlns="http://www.w3.org/2000/svg" width="280" height="244" viewBox="0 0 280 244">
+  <title>A priority ladder for case questions</title>
+  <desc>Three cards show emergency response, pausing unsafe care, and proceeding with planned care, in that order.</desc>
+  <rect x="12" y="6" width="256" height="52" rx="8" fill="#F1F1F1" stroke="#181818"/>
+  <text x="140" y="27" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="15" fill="#111827">Immediate danger?</text>
+  <text x="140" y="46" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Protect and activate help</text>
+  <path d="M140 58 V89" fill="none" stroke="#181818" stroke-width="2"/>
+  <path d="M135 83 L140 90 L145 83" fill="none" stroke="#181818" stroke-width="2"/>
+  <text x="150" y="78" font-family="sans-serif" font-size="13" fill="#111827">No</text>
+  <rect x="12" y="91" width="256" height="54" rx="8" fill="#F1F1F1" stroke="#181818"/>
+  <text x="140" y="113" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="15" fill="#111827">New change or unsafe care?</text>
+  <text x="140" y="133" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Pause, protect and report</text>
+  <path d="M140 145 V181" fill="none" stroke="#181818" stroke-width="2"/>
+  <path d="M135 175 L140 182 L145 175" fill="none" stroke="#181818" stroke-width="2"/>
+  <text x="150" y="167" font-family="sans-serif" font-size="13" fill="#111827">No</text>
+  <rect x="12" y="183" width="256" height="54" rx="8" fill="#F1F1F1" stroke="#181818"/>
+  <text x="140" y="205" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="15" fill="#111827">Stable and ready?</text>
+  <text x="140" y="225" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#111827">Follow the plan with consent</text>
+</svg>
