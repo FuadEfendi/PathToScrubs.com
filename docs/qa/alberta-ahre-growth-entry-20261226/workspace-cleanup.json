@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "workflow": "scrubs-growth",
+  "scope": "alberta-ahre-entry-20261226",
+  "workspace": ".local-qa/tasks/scrubs-growth/alberta-ahre-entry-20261226/542cbc02-d728-4717-867d-76518cc69b34",
+  "createdAt": "2026-12-26T04:19:18.310103+00:00",
+  "status": "complete",
+  "startedAt": "2026-12-26T04:19:18.311187+00:00",
+  "checkpoint": {
+    "path": "docs/qa/alberta-ahre-growth-entry-20261226/review.json",
+    "sha256": "853c5bc9764add95057e5db8baa0c910e31f607abb9b75516ce8de7071ad8dc3"
+  },
+  "relocation": [],
+  "finishedAt": "2026-12-26T04:31:28.697565+00:00",
+  "retained": []
+}
