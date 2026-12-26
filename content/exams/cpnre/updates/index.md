@@ -17,7 +17,7 @@ weight: 60
 
 This first linked-case release adds 300 cases and 1,200 attached questions, with zero replacements or deletions. The separate standalone bank remains available.
 
-[Open linked-case topic selection](/app/#/topic-selection/cpnre-vignette) or [try four free sample vignettes](../linked-cases/sample-cases/). The [shared CPNRE Cheat Sheet](../cheat-sheet/) and both printable PDFs support both formats.
+[Open linked-case topic selection](/app/#/topic-selection/cpnre-vignette) or [try four free sample vignettes](../linked-cases/sample-cases/). The [shared CPNRE Cheat Sheet](../cheat-sheet/) and both printable PDFs support both formats. See [linked-case release details](../linked-cases/updates/#linked-cases-2026-12-26).
 
 ## December 21, 2026: first question release {#release-2026-12-21}
 

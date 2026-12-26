@@ -31,4 +31,4 @@ Fifteen diagrams support selected cases. When using a chart, check the units, ti
 
 Use the [CPNRE study plan](../study-plan/), [blueprint](../exam-blueprint/) and [Cheat Sheet with printable PDFs](../cheat-sheet/) alongside linked cases. For a separate scenario with each question, use [standalone CPNRE topic practice](/app/#/topic-selection/cpnre).
 
-These linked cases are independent learning material based on the January 2022 blueprint. Your regulator determines your assigned examination and eligibility. See the [CPNRE preparation hub](../) for current official resources and the [release update](../updates/#linked-cases-2026-12-26).
+These linked cases are independent learning material based on the January 2022 blueprint. Your regulator determines your assigned examination and eligibility. See the [CPNRE preparation hub](../) for current official resources and the [release update](updates/#linked-cases-2026-12-26).
