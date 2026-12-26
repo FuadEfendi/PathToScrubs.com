@@ -1,0 +1,14 @@
+{
+  "id": "cpnre-vignette",
+  "caseCount": 300,
+  "catalogBankCount": 15,
+  "basis": "Catalog stores exam identity and raw topic routing; case count is the associated exact live serving-index membership.",
+  "catalog": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre-vignette/qa/growth-delivery-20261225/catalog-publication-readback.json",
+    "sha256": "3a4f64f3989fd7e5c3e0f5d733794ab0b1804535159c3ef7afa7d503dcde9744"
+  },
+  "index": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/serving-index.json",
+    "sha256": "5b8e1de847bcd38ca9d9c998d04c850571c6ceba6066df2064768b80e2ca2fd4"
+  }
+}

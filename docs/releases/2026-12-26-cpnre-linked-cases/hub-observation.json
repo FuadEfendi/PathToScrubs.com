@@ -1,0 +1,10 @@
+{
+  "examId": "cpnre-vignette",
+  "visibleCount": 300,
+  "attachedQuestions": 1200,
+  "hubUrl": "https://pathtoscrubs.com/exams/cpnre/linked-cases/",
+  "evidence": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/hub-live.html",
+    "sha256": "ef1b523af401dbc167f83a0e82bcf148791dbefbdfd1864867dbe4f7b0b192b2"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-26T00:42:32.665914+00:00",
+  "environment": "released",
+  "application": "Scrubs",
+  "examId": "cpnre-vignette",
+  "browser": "connected normal Chrome, browser 3",
+  "runtimeVersion": "2.8.0 (91)",
+  "url": "https://pathtoscrubs.com/app/#/topic-selection/cpnre-vignette",
+  "visibleCount": 300,
+  "topicSelectionVerified": true,
+  "checks": {
+    "libraryFound": true,
+    "exactBankLaunch": true,
+    "questionServing": true,
+    "renderSmoke": true
+  },
+  "observations": {
+    "identity": "Designated QA account verified inside app.",
+    "library": "Separate standalone CPNRE 300 questions and linked-case companion 300 vignettes.",
+    "topicCounts": {
+      "t1": 60,
+      "t2": 195,
+      "t3": 45
+    },
+    "practiceRequestId": "785cd762-9e15-4264-8c5f-77e0a665a0b2",
+    "admission": "One ordinary free practice session on t2; four cases, four attached questions per case; 3 to 2 remaining.",
+    "servedCases": [
+      {
+        "caseId": "6b29a71a67288190a6a7bef87be3c118",
+        "heading": "A scheduled dressing change",
+        "attachedQuestionIds": [
+          "d51abfa5-ad97-443e-978a-79af4e1dcaae",
+          "7ff171ab-6a74-4988-9363-f770a0519ad5",
+          "52c7f66a-9b7d-4400-9ab6-c58199a6fa27",
+          "908b2f2f-c24f-4aa5-a158-6d2905bbb93c"
+        ]
+      },
+      {
+        "caseId": "6b29a718155481908ea60a7182983a6f",
+        "heading": "Planning evening fluids on the renal unit",
+        "attachedQuestionIds": [
+          "806eded5-91e8-44bb-9f32-8feae98a09f1",
+          "27add39e-9740-41a0-96d2-2244d829ba8c",
+          "3793775b-057c-4bf8-ad89-75f7078e4560",
+          "539f6e41-6997-4ef2-a422-7f2d693ef559"
+        ]
+      },
+      {
+        "caseId": "6b29a71649cc8190b375ce9f7b8f32ab",
+        "heading": "Mira’s oral rehydration trial",
+        "attachedQuestionIds": [
+          "e6abc40d-a8ad-413f-ad1f-9f5728d827d2",
+          "e03bde8b-1f72-4b8a-941f-5c31176240bd",
+          "f330fe1e-cb1e-4816-ae17-a6349d1d460b",
+          "edcf9719-a88d-465b-b64b-7fb7471f6a49"
+        ]
+      },
+      {
+        "caseId": "6b29a71b2ad88190aff624aa5277c8b0",
+        "heading": "Short-stay rehabilitation after pneumonia",
+        "attachedQuestionIds": [
+          "c2e58896-b7cd-40e1-86f2-4e28a5f5b650",
+          "d3e2d95c-aa46-4830-8099-31b6711548ba",
+          "2aa4fae8-2289-4a03-8935-3529027a8b5c",
+          "50a1d7ce-3165-42e2-81e7-3d0409cdde04"
+        ]
+      }
+    ],
+    "answered": [
+      {
+        "questionId": "d51abfa5-ad97-443e-978a-79af4e1dcaae",
+        "displayedKey": "A",
+        "finding": "Positioning wedge; four rationales and explanation visible."
+      },
+      {
+        "questionId": "806eded5-91e8-44bb-9f32-8feae98a09f1",
+        "displayedKey": "B",
+        "finding": "170 mL; table and KaTeX 440−120−150=170 rendered with all rationales."
+      }
+    ],
+    "drafts": "Exited ordinarily, verified 2 of 16 native answered saved; original CPNRE 2 of 10 answered still saved.",
+    "diagramSmoke": "No SVG in the four served cases; local production-widget QA of all fifteen diagrams and exact production Storage readback independently complete.",
+    "favorites": "Direct route automatic favorite undone; Library confirmed Add favorite.",
+    "pool": {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre-vignette/qa/growth-delivery-20261225/pool-and-glossary-live-readback.json",
+      "sha256": "0a79617ac227554aa950710125c862ee2b36bb486cae96107fa047d8df561cc2"
+    }
+  },
+  "browserCleanup": {
+    "ownedTabs": [
+      "2094061118",
+      "2094061122"
+    ],
+    "closedAndAbsenceVerified": true,
+    "otherTabsPreserved": true
+  },
+  "contentQa": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre-vignette/qa/growth-delivery-20261225/full-acceptance.json",
+    "sha256": "e6fe22979bd56d06d5b92a13d3b0b2a3fb3104087ef521df621e086ed1a008b2"
+  },
+  "publication": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre-vignette/qa/growth-delivery-20261225/native-publication-readback.json",
+    "sha256": "bbbe0e6c4dd370f961c6ab9ce3579513f9e6436555c7c337307f5a06f11fdd4a"
+  }
+}

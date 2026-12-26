@@ -1,0 +1,32 @@
+{
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "reviewedAtUtc": "2026-12-26T00:42:48.032304+00:00",
+  "planSha256": "d2276194bfb1a4edcab8d749f4a9adfce360f5feceb5c991d4df66c6a3d2702b",
+  "evidencePath": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/ce4b2df6ff3073572d01dab298a1c5b663e46fd4b6f6ff351e34766daf057df9/editorial.json",
+  "evidenceSha256": "5f45f84216072e6e7b7343e278ab853e371560f76e330d683adec9bd8eeeec87",
+  "announcementChecks": {
+    "kind": "launch",
+    "subject": "CPNRE linked-case practice",
+    "benefit": "Practise checking medication orders, interpreting clinical evidence and choosing care priorities",
+    "teaser": "Which part of the calculation needs checking first?",
+    "personalShareRequired": true,
+    "counts": {
+      "corrections": 0,
+      "removals": 0,
+      "restorations": 0,
+      "previous": 0,
+      "additions": 300,
+      "replacements": 0
+    },
+    "receiptCountsChecked": [],
+    "total": 300,
+    "unit": "cases",
+    "sampleIdentity": {
+      "url": "https://pathtoscrubs.com/exams/cpnre/linked-cases/sample-cases/#case-2",
+      "itemAnchor": "case-2",
+      "sourceId": "6b29a71509e88190a2084a2c850f7936",
+      "sourceHash": "62c6e5f3521121f86e5fcc2b3f76858d657955f434ceadd43b370e7d6b4f5276",
+      "renderedSha256": "70e57c40cfd0c5241b858e7a8b3add159db0e5d7fc66086ae2656b3674e2944f"
+    }
+  }
+}

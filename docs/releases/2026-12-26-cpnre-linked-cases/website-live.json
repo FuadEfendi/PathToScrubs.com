@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "environment": "production",
+  "origin": "https://pathtoscrubs.com",
+  "sourceCommit": "72cc8fa961a8361ee69a703f57cd6c19cf363399",
+  "versionId": "2159984c-c981-4efa-ac04-942b79acea0c",
+  "checkedAt": "2026-12-26T00:42:32.665914+00:00",
+  "evidence": [
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/deployment.txt",
+      "sha256": "edc103ddf6974bfc2250fb18041926c6a719d284f189053ef69716576fc12e38"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/http-live.json",
+      "sha256": "5e3e5379e1333438fbf38ab9bb9305bad4704f77f81554fc90e8852b1db55b4b"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/browser-live.json",
+      "sha256": "f83badd1bdf0907bd675700b0c9559c7fbb7cd91de911246f59495553733d49e"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/exact-live-files.json",
+      "sha256": "894ea4b7b3e0bedcc24c242467646625a5a13ac584aa152680078714749ceed1"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/linked-sample-live.json",
+      "sha256": "76d0f0483e17b19c4b0108fc5d16ab9b283052287b3c293de94023ad4572087d"
+    }
+  ],
+  "appBundle": "Four exact live app entry files match pre-release deployed 91 bytes. No build or app upload.",
+  "pdfs": "Both existing compact six-page and full 36-page PDFs hash-identical to current build."
+}

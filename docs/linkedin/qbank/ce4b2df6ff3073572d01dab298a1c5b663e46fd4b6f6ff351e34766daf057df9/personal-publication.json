@@ -1,0 +1,31 @@
+{
+  "status": "browser_published_verified",
+  "method": "browser",
+  "resharedCompanyPost": "urn:li:share:7542389435569590272",
+  "authorProfile": "https://www.linkedin.com/in/fuadefendi/",
+  "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7542389646941675520/",
+  "verifiedAtUtc": "2026-12-26T00:44:31.768472+00:00",
+  "message": "An independent medication check starts with the original order. If both nurses start from the same draft, what error might they share? The CPNRE linked case lets you practise checking the dose, syringe reading and hold condition separately.",
+  "messageSha256": "4741e2df889068c2896ff7bdd56bb5698683f4477d85ee2a0dbced6eb1a7f7f3",
+  "sentenceCount": 3,
+  "checks": {
+    "authorAndPublicAudience": true,
+    "reviewedPersonalNote": true,
+    "embeddedTokenizerCompanyPost": true,
+    "directPermalinkReadback": true,
+    "benefitAndTeaserReviewed": true
+  },
+  "browserObservations": {
+    "personalAuthor": "Fuad Efendi Verified Profile You, /in/fuadefendi/",
+    "publicAudience": "Composer Post to Anyone; direct personal permalink Visibility: Global globe.",
+    "embeddedParentActivity": "urn:li:activity:7542389436269932544",
+    "parentAliasResolution": "Opened embedded activity; visible Boost link contains content=urn%3Ali%3Ashare%3A7542389435569590272 and organization=321641. Caption, tags, card and direct exam route match.",
+    "reconciliation": "Recent personal activity most recent post predated new company post; one submit, distinct permalink reopened.",
+    "cleanup": {
+      "ownedTab": "2094061130",
+      "closedAndAbsenceVerified": true,
+      "otherSessionAndUserTabsPreserved": true,
+      "retainedResources": []
+    }
+  }
+}

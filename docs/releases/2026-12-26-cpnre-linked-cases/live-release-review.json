@@ -1,0 +1,105 @@
+{
+  "application": "Scrubs",
+  "examId": "cpnre-vignette",
+  "workflow": "Growth",
+  "firebaseProjectId": "tokenizer-mastery-scrubs",
+  "publishedItemCount": 300,
+  "itemUnit": "cases",
+  "checkedAt": "2026-12-26T00:42:32.665914+00:00",
+  "hubUrl": "https://pathtoscrubs.com/exams/cpnre/linked-cases/",
+  "sampleUrl": "https://pathtoscrubs.com/exams/cpnre/linked-cases/sample-cases/#case-2",
+  "updateUrl": "https://pathtoscrubs.com/exams/cpnre/linked-cases/updates/#linked-cases-2026-12-26",
+  "deployment": {
+    "origin": "https://pathtoscrubs.com",
+    "sourceCommit": "72cc8fa961a8361ee69a703f57cd6c19cf363399",
+    "versionId": "2159984c-c981-4efa-ac04-942b79acea0c"
+  },
+  "checks": {
+    "websitePublished": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/website-live.json",
+      "sha256": "b08e651e333737ec97c8d7efc4a7a067ac96ca8fa397c21b360a78ab667f0db0",
+      "jsonPointer": "/status"
+    },
+    "webAppServing": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/app-browser.json",
+      "sha256": "1105090004d63c29f717c5d3505a11e2b0ab4d2fc3fd0dc1d57a14cea27a5d6f",
+      "jsonPointer": "/status"
+    },
+    "discoveryVerified": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/discovery.json",
+      "sha256": "32512ecd6c84161d2b65d01c50b50954dcb1b6ad0e5e44ca1da9390f57b238c1",
+      "jsonPointer": "/status"
+    },
+    "countsVerified": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/counts.json",
+      "sha256": "16bdb51a9b518b02934e41de0e6d58904d044ad29b228e914d0183e791244dda",
+      "jsonPointer": "/status"
+    },
+    "publicSampleVerified": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/sample.json",
+      "sha256": "ec11788f27ce4e81f02546c8dfbfa83a15eaca25f732210777a151c6f5110d8b",
+      "jsonPointer": "/status"
+    },
+    "socialPreviewVerified": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/social.json",
+      "sha256": "151c1f136f6fd39f63acb293ae36e430269fd6a21018b6a268f1d3ae5fbd3fec",
+      "jsonPointer": "/status"
+    }
+  },
+  "countObservations": {
+    "backendInventory": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/backend-inventory.json",
+      "sha256": "6364d6017e9f8b7f2803d51b9affda38d5bf5e211718d5b89cc6f125c1279a34",
+      "jsonPointer": "/count",
+      "examIdPointer": "/examId",
+      "value": 300,
+      "unit": "cases"
+    },
+    "catalog": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/catalog-count.json",
+      "sha256": "ad28ef9a383a17268944ef42100fe87a949c12d5d654928f2148b79ae9e810b1",
+      "jsonPointer": "/caseCount",
+      "examIdPointer": "/id",
+      "value": 300,
+      "unit": "cases"
+    },
+    "servingIndex": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/serving-index.json",
+      "sha256": "5b8e1de847bcd38ca9d9c998d04c850571c6ceba6066df2064768b80e2ca2fd4",
+      "jsonPointer": "/count",
+      "examIdPointer": "/examId",
+      "value": 300,
+      "unit": "cases"
+    },
+    "websiteHub": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/hub-observation.json",
+      "sha256": "77161f58bd00271abf3e47ee26d86c24e10ec5e6df8a9e666db184828509d4b6",
+      "jsonPointer": "/visibleCount",
+      "examIdPointer": "/examId",
+      "value": 300,
+      "unit": "cases"
+    },
+    "appLibrary": {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/app-browser.json",
+      "sha256": "1105090004d63c29f717c5d3505a11e2b0ab4d2fc3fd0dc1d57a14cea27a5d6f",
+      "jsonPointer": "/visibleCount",
+      "examIdPointer": "/examId",
+      "value": 300,
+      "unit": "cases"
+    }
+  },
+  "socialImages": {
+    "site": {
+      "url": "https://pathtoscrubs.com/images/social/site-01ee8cdf32251b31.png",
+      "sha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "width": 1200,
+      "height": 630
+    },
+    "exam": {
+      "url": "https://pathtoscrubs.com/images/social/cpnre-vignette-4e0cb32fc107e001.png",
+      "sha256": "d559c2dfe1ee73d33d9c3d4b407ae1dcdf2466df14180d2109f628bddde727b0",
+      "width": 1200,
+      "height": 630
+    }
+  }
+}

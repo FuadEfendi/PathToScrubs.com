@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "examId": "cpnre-vignette",
+  "unit": "cases",
+  "count": 300,
+  "attachedQuestions": 1200,
+  "surfaces": [
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/backend-inventory.json",
+      "sha256": "6364d6017e9f8b7f2803d51b9affda38d5bf5e211718d5b89cc6f125c1279a34"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/serving-index.json",
+      "sha256": "5b8e1de847bcd38ca9d9c998d04c850571c6ceba6066df2064768b80e2ca2fd4"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/catalog-count.json",
+      "sha256": "ad28ef9a383a17268944ef42100fe87a949c12d5d654928f2148b79ae9e810b1"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/hub-observation.json",
+      "sha256": "77161f58bd00271abf3e47ee26d86c24e10ec5e6df8a9e666db184828509d4b6"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/app-browser.json",
+      "sha256": "1105090004d63c29f717c5d3505a11e2b0ab4d2fc3fd0dc1d57a14cea27a5d6f"
+    }
+  ]
+}

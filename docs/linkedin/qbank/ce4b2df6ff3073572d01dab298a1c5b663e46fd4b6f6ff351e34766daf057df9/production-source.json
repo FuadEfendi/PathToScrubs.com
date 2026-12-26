@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "checkedAtUtc": "2026-12-26T00:42:47.977689+00:00",
+  "pages": {
+    "hub": {
+      "url": "https://pathtoscrubs.com/exams/cpnre/linked-cases/",
+      "sha256": "ef1b523af401dbc167f83a0e82bcf148791dbefbdfd1864867dbe4f7b0b192b2"
+    },
+    "update": {
+      "url": "https://pathtoscrubs.com/exams/cpnre/linked-cases/updates/#linked-cases-2026-12-26",
+      "sha256": "bfbdc910592f61ad6ebaa367d6fd33c85b666e27bd3a05bc121a14aaf27fffde"
+    },
+    "sample": {
+      "url": "https://pathtoscrubs.com/exams/cpnre/linked-cases/sample-cases/#case-2",
+      "sha256": "1dfe5f5fe6679c856ef8e82f3e37a23c658a77c2a4e695febd89ae4505e21072",
+      "sampleIdentity": {
+        "url": "https://pathtoscrubs.com/exams/cpnre/linked-cases/sample-cases/#case-2",
+        "itemAnchor": "case-2",
+        "sourceId": "6b29a71509e88190a2084a2c850f7936",
+        "sourceHash": "62c6e5f3521121f86e5fcc2b3f76858d657955f434ceadd43b370e7d6b4f5276",
+        "renderedSha256": "70e57c40cfd0c5241b858e7a8b3add159db0e5d7fc66086ae2656b3674e2944f"
+      }
+    },
+    "app": {
+      "url": "https://pathtoscrubs.com/app/#/topic-selection/cpnre-vignette",
+      "sha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "qualification": "HTTP entry only; route execution requires bound released-browser QA"
+    }
+  },
+  "image": {
+    "url": "https://pathtoscrubs.com/images/social/cpnre-vignette-4e0cb32fc107e001.png",
+    "sha256": "d559c2dfe1ee73d33d9c3d4b407ae1dcdf2466df14180d2109f628bddde727b0",
+    "mime": "image/png",
+    "width": 1200,
+    "height": 630
+  }
+}

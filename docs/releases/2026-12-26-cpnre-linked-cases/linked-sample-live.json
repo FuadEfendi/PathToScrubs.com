@@ -1,0 +1,1770 @@
+{
+  "atUtc": "2026-12-26T00:38:07.149Z",
+  "base": "https://pathtoscrubs.com",
+  "route": "/exams/cpnre/linked-cases/sample-cases/",
+  "verifiedCases": 4,
+  "verifiedQuestions": 16,
+  "contextsClosed": 6,
+  "browserClosed": true,
+  "serverClosed": false,
+  "results": [
+    {
+      "width": 320,
+      "height": 568,
+      "theme": "light",
+      "renderedKeys": [
+        {
+          "questionId": "2aeac3f5-4c42-4252-a1f9-8f1fd1712b65",
+          "caseId": "6b29a71171cc81909b26cb247d0379bc",
+          "key": "A"
+        },
+        {
+          "questionId": "792da7ef-ddf1-4cfd-871f-065d18bce414",
+          "caseId": "6b29a71171cc81909b26cb247d0379bc",
+          "key": "C"
+        },
+        {
+          "questionId": "92461875-8c83-41d0-b6af-7cf33866d102",
+          "caseId": "6b29a71171cc81909b26cb247d0379bc",
+          "key": "D"
+        },
+        {
+          "questionId": "6cbef27a-ea57-4a96-a71a-47b00ed79b84",
+          "caseId": "6b29a71171cc81909b26cb247d0379bc",
+          "key": "C"
+        },
+        {
+          "questionId": "3ad1da31-2ae3-48a7-a47a-02e8c1ce85b4",
+          "caseId": "6b29a71509e88190a2084a2c850f7936",
+          "key": "D"
+        },
+        {
+          "questionId": "fe7f314a-a6f6-4bbb-84ba-a0920b4c95cc",
+          "caseId": "6b29a71509e88190a2084a2c850f7936",
+          "key": "D"
+        },
+        {
+          "questionId": "80b4e50c-44a4-4705-bb70-5d82cefb5106",
+          "caseId": "6b29a71509e88190a2084a2c850f7936",
+          "key": "A"
+        },
+        {
+          "questionId": "b46248c8-30a5-42c6-909d-0266a151aca0",
+          "caseId": "6b29a71509e88190a2084a2c850f7936",
+          "key": "B"
+        },
+        {
+          "questionId": "e3e06a4e-ff88-4151-afad-1d21eb55278c",
+          "caseId": "6b29a715fc6081909d0ad625f478e756",
+          "key": "B"
+        },
+        {
+          "questionId": "495cb470-0366-4a39-b5c1-837cc4fe4736",
+          "caseId": "6b29a715fc6081909d0ad625f478e756",
+          "key": "B"
+        },
+        {
+          "questionId": "33aa87c9-d971-48ca-b59f-21e8a5aca065",
+          "caseId": "6b29a715fc6081909d0ad625f478e756",
+          "key": "A"
+        },
+        {
+          "questionId": "d2ec6566-cb32-45cf-99b7-23acb4d98409",
+          "caseId": "6b29a715fc6081909d0ad625f478e756",
+          "key": "C"
+        },
+        {
+          "questionId": "38e82d6d-5c64-4966-ab8b-3b2d1d223632",
+          "caseId": "6b29a71d62748190817f98ca8756f4cb",
+          "key": "C"
+        },
+        {
+          "questionId": "4bf44623-06bc-46d2-9c9e-e25f13755566",
+          "caseId": "6b29a71d62748190817f98ca8756f4cb",
+          "key": "D"
+        },
+        {
+          "questionId": "d6db34fe-3ebd-4d85-a405-66606b866772",
+          "caseId": "6b29a71d62748190817f98ca8756f4cb",
+          "key": "B"
+        },
+        {
+          "questionId": "4fc41313-a00e-4a06-8f82-a4e2d9294959",
+          "caseId": "6b29a71d62748190817f98ca8756f4cb",
+          "key": "A"
+        }
+      ],
+      "math": 8,
+      "mathML": 8,
+      "diagramRows": [
+        {
+          "metrics": {
+            "width": 298,
+            "scrollWidth": 298,
+            "svgWidth": 298,
+            "alt": "Syringe barrel segment with the tip to the left. There are ten equal intervals between 0.40 mL and 0.50 mL. The left and right edges of the stopper align with the third and sixth marks after 0.40 mL, respectively.",
+            "theme": "light",
+            "labels": [
+              {
+                "text": "Tip side",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Plunger side",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "0.40 mL",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "0.50 mL",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              }
+            ]
+          },
+          "raw": "/exams/cpnre/linked-cases/sample-cases/diagrams/question-diagram-12155fd3c24454c7e28c26f25d9686e52adfe19c32114a5a0d565e2ad75aceb1.svg",
+          "hash": "12155fd3c24454c7e28c26f25d9686e52adfe19c32114a5a0d565e2ad75aceb1"
+        },
+        {
+          "metrics": {
+            "width": 298,
+            "scrollWidth": 298,
+            "svgWidth": 298,
+            "alt": "Two aligned plots show respiratory rate in breaths per minute and SpO₂ in percent against clock time. Paired readings are 24 and 91% at 10:00, 22 and 94% at 10:10, 22 and 95% at 10:20, no readings at 10:30, 30 and 95% at 10:40, and 34 and 94% at 10:50. Both lines break at the missed check. A dashed marker shows oxygen started at 10:05.",
+            "theme": "light",
+            "labels": [
+              {
+                "text": "10:05: Oxygen started",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Respiratory rate (breaths/min)",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "16px"
+              },
+              {
+                "text": "Oxygen saturation (SpO₂, %)",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "16px"
+              },
+              {
+                "text": "36",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "32",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "28",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "24",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "20",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "98",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "96",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "94",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "92",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "90",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "88",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "24",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "34",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "91",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "94",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "22",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "22",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "30",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "94",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "95",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "95",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "10:00",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:10",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:20",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:30",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:40",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:50",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "Time (24-hour clock)",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              }
+            ]
+          },
+          "raw": "/exams/cpnre/linked-cases/sample-cases/diagrams/question-diagram-089122275537ddb1d29d27f9320a7838b29bd6e7d0afd821f23c5b7a3230b92b.svg",
+          "hash": "089122275537ddb1d29d27f9320a7838b29bd6e7d0afd821f23c5b7a3230b92b"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "theme": "dark",
+      "renderedKeys": [
+        {
+          "questionId": "2aeac3f5-4c42-4252-a1f9-8f1fd1712b65",
+          "caseId": "6b29a71171cc81909b26cb247d0379bc",
+          "key": "A"
+        },
+        {
+          "questionId": "792da7ef-ddf1-4cfd-871f-065d18bce414",
+          "caseId": "6b29a71171cc81909b26cb247d0379bc",
+          "key": "C"
+        },
+        {
+          "questionId": "92461875-8c83-41d0-b6af-7cf33866d102",
+          "caseId": "6b29a71171cc81909b26cb247d0379bc",
+          "key": "D"
+        },
+        {
+          "questionId": "6cbef27a-ea57-4a96-a71a-47b00ed79b84",
+          "caseId": "6b29a71171cc81909b26cb247d0379bc",
+          "key": "C"
+        },
+        {
+          "questionId": "3ad1da31-2ae3-48a7-a47a-02e8c1ce85b4",
+          "caseId": "6b29a71509e88190a2084a2c850f7936",
+          "key": "D"
+        },
+        {
+          "questionId": "fe7f314a-a6f6-4bbb-84ba-a0920b4c95cc",
+          "caseId": "6b29a71509e88190a2084a2c850f7936",
+          "key": "D"
+        },
+        {
+          "questionId": "80b4e50c-44a4-4705-bb70-5d82cefb5106",
+          "caseId": "6b29a71509e88190a2084a2c850f7936",
+          "key": "A"
+        },
+        {
+          "questionId": "b46248c8-30a5-42c6-909d-0266a151aca0",
+          "caseId": "6b29a71509e88190a2084a2c850f7936",
+          "key": "B"
+        },
+        {
+          "questionId": "e3e06a4e-ff88-4151-afad-1d21eb55278c",
+          "caseId": "6b29a715fc6081909d0ad625f478e756",
+          "key": "B"
+        },
+        {
+          "questionId": "495cb470-0366-4a39-b5c1-837cc4fe4736",
+          "caseId": "6b29a715fc6081909d0ad625f478e756",
+          "key": "B"
+        },
+        {
+          "questionId": "33aa87c9-d971-48ca-b59f-21e8a5aca065",
+          "caseId": "6b29a715fc6081909d0ad625f478e756",
+          "key": "A"
+        },
+        {
+          "questionId": "d2ec6566-cb32-45cf-99b7-23acb4d98409",
+          "caseId": "6b29a715fc6081909d0ad625f478e756",
+          "key": "C"
+        },
+        {
+          "questionId": "38e82d6d-5c64-4966-ab8b-3b2d1d223632",
+          "caseId": "6b29a71d62748190817f98ca8756f4cb",
+          "key": "C"
+        },
+        {
+          "questionId": "4bf44623-06bc-46d2-9c9e-e25f13755566",
+          "caseId": "6b29a71d62748190817f98ca8756f4cb",
+          "key": "D"
+        },
+        {
+          "questionId": "d6db34fe-3ebd-4d85-a405-66606b866772",
+          "caseId": "6b29a71d62748190817f98ca8756f4cb",
+          "key": "B"
+        },
+        {
+          "questionId": "4fc41313-a00e-4a06-8f82-a4e2d9294959",
+          "caseId": "6b29a71d62748190817f98ca8756f4cb",
+          "key": "A"
+        }
+      ],
+      "math": 8,
+      "mathML": 8,
+      "diagramRows": [
+        {
+          "metrics": {
+            "width": 298,
+            "scrollWidth": 298,
+            "svgWidth": 298,
+            "alt": "Syringe barrel segment with the tip to the left. There are ten equal intervals between 0.40 mL and 0.50 mL. The left and right edges of the stopper align with the third and sixth marks after 0.40 mL, respectively.",
+            "theme": "dark",
+            "labels": [
+              {
+                "text": "Tip side",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Plunger side",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "0.40 mL",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "0.50 mL",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              }
+            ]
+          },
+          "raw": "/exams/cpnre/linked-cases/sample-cases/diagrams/question-diagram-12155fd3c24454c7e28c26f25d9686e52adfe19c32114a5a0d565e2ad75aceb1.svg",
+          "hash": "12155fd3c24454c7e28c26f25d9686e52adfe19c32114a5a0d565e2ad75aceb1"
+        },
+        {
+          "metrics": {
+            "width": 298,
+            "scrollWidth": 298,
+            "svgWidth": 298,
+            "alt": "Two aligned plots show respiratory rate in breaths per minute and SpO₂ in percent against clock time. Paired readings are 24 and 91% at 10:00, 22 and 94% at 10:10, 22 and 95% at 10:20, no readings at 10:30, 30 and 95% at 10:40, and 34 and 94% at 10:50. Both lines break at the missed check. A dashed marker shows oxygen started at 10:05.",
+            "theme": "dark",
+            "labels": [
+              {
+                "text": "10:05: Oxygen started",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Respiratory rate (breaths/min)",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "16px"
+              },
+              {
+                "text": "Oxygen saturation (SpO₂, %)",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "16px"
+              },
+              {
+                "text": "36",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "32",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "28",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "24",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "20",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "98",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "96",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "94",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "92",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "90",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "88",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "24",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "34",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "91",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "94",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "22",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "22",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "30",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "94",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "95",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "95",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "10:00",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:10",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:20",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:30",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:40",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:50",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "Time (24-hour clock)",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              }
+            ]
+          },
+          "raw": "/exams/cpnre/linked-cases/sample-cases/diagrams/question-diagram-089122275537ddb1d29d27f9320a7838b29bd6e7d0afd821f23c5b7a3230b92b.svg",
+          "hash": "089122275537ddb1d29d27f9320a7838b29bd6e7d0afd821f23c5b7a3230b92b"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "renderedKeys": [
+        {
+          "questionId": "2aeac3f5-4c42-4252-a1f9-8f1fd1712b65",
+          "caseId": "6b29a71171cc81909b26cb247d0379bc",
+          "key": "A"
+        },
+        {
+          "questionId": "792da7ef-ddf1-4cfd-871f-065d18bce414",
+          "caseId": "6b29a71171cc81909b26cb247d0379bc",
+          "key": "C"
+        },
+        {
+          "questionId": "92461875-8c83-41d0-b6af-7cf33866d102",
+          "caseId": "6b29a71171cc81909b26cb247d0379bc",
+          "key": "D"
+        },
+        {
+          "questionId": "6cbef27a-ea57-4a96-a71a-47b00ed79b84",
+          "caseId": "6b29a71171cc81909b26cb247d0379bc",
+          "key": "C"
+        },
+        {
+          "questionId": "3ad1da31-2ae3-48a7-a47a-02e8c1ce85b4",
+          "caseId": "6b29a71509e88190a2084a2c850f7936",
+          "key": "D"
+        },
+        {
+          "questionId": "fe7f314a-a6f6-4bbb-84ba-a0920b4c95cc",
+          "caseId": "6b29a71509e88190a2084a2c850f7936",
+          "key": "D"
+        },
+        {
+          "questionId": "80b4e50c-44a4-4705-bb70-5d82cefb5106",
+          "caseId": "6b29a71509e88190a2084a2c850f7936",
+          "key": "A"
+        },
+        {
+          "questionId": "b46248c8-30a5-42c6-909d-0266a151aca0",
+          "caseId": "6b29a71509e88190a2084a2c850f7936",
+          "key": "B"
+        },
+        {
+          "questionId": "e3e06a4e-ff88-4151-afad-1d21eb55278c",
+          "caseId": "6b29a715fc6081909d0ad625f478e756",
+          "key": "B"
+        },
+        {
+          "questionId": "495cb470-0366-4a39-b5c1-837cc4fe4736",
+          "caseId": "6b29a715fc6081909d0ad625f478e756",
+          "key": "B"
+        },
+        {
+          "questionId": "33aa87c9-d971-48ca-b59f-21e8a5aca065",
+          "caseId": "6b29a715fc6081909d0ad625f478e756",
+          "key": "A"
+        },
+        {
+          "questionId": "d2ec6566-cb32-45cf-99b7-23acb4d98409",
+          "caseId": "6b29a715fc6081909d0ad625f478e756",
+          "key": "C"
+        },
+        {
+          "questionId": "38e82d6d-5c64-4966-ab8b-3b2d1d223632",
+          "caseId": "6b29a71d62748190817f98ca8756f4cb",
+          "key": "C"
+        },
+        {
+          "questionId": "4bf44623-06bc-46d2-9c9e-e25f13755566",
+          "caseId": "6b29a71d62748190817f98ca8756f4cb",
+          "key": "D"
+        },
+        {
+          "questionId": "d6db34fe-3ebd-4d85-a405-66606b866772",
+          "caseId": "6b29a71d62748190817f98ca8756f4cb",
+          "key": "B"
+        },
+        {
+          "questionId": "4fc41313-a00e-4a06-8f82-a4e2d9294959",
+          "caseId": "6b29a71d62748190817f98ca8756f4cb",
+          "key": "A"
+        }
+      ],
+      "math": 8,
+      "mathML": 8,
+      "diagramRows": [
+        {
+          "metrics": {
+            "width": 350,
+            "scrollWidth": 350,
+            "svgWidth": 350,
+            "alt": "Syringe barrel segment with the tip to the left. There are ten equal intervals between 0.40 mL and 0.50 mL. The left and right edges of the stopper align with the third and sixth marks after 0.40 mL, respectively.",
+            "theme": "light",
+            "labels": [
+              {
+                "text": "Tip side",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Plunger side",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "0.40 mL",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "0.50 mL",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              }
+            ]
+          },
+          "raw": "/exams/cpnre/linked-cases/sample-cases/diagrams/question-diagram-12155fd3c24454c7e28c26f25d9686e52adfe19c32114a5a0d565e2ad75aceb1.svg",
+          "hash": "12155fd3c24454c7e28c26f25d9686e52adfe19c32114a5a0d565e2ad75aceb1"
+        },
+        {
+          "metrics": {
+            "width": 368,
+            "scrollWidth": 368,
+            "svgWidth": 368,
+            "alt": "Two aligned plots show respiratory rate in breaths per minute and SpO₂ in percent against clock time. Paired readings are 24 and 91% at 10:00, 22 and 94% at 10:10, 22 and 95% at 10:20, no readings at 10:30, 30 and 95% at 10:40, and 34 and 94% at 10:50. Both lines break at the missed check. A dashed marker shows oxygen started at 10:05.",
+            "theme": "light",
+            "labels": [
+              {
+                "text": "10:05: Oxygen started",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Respiratory rate (breaths/min)",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "16px"
+              },
+              {
+                "text": "Oxygen saturation (SpO₂, %)",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "16px"
+              },
+              {
+                "text": "36",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "32",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "28",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "24",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "20",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "98",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "96",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "94",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "92",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "90",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "88",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "24",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "34",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "91",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "94",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "22",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "22",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "30",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "94",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "95",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "95",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "10:00",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:10",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:20",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:30",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:40",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:50",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "Time (24-hour clock)",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              }
+            ]
+          },
+          "raw": "/exams/cpnre/linked-cases/sample-cases/diagrams/question-diagram-089122275537ddb1d29d27f9320a7838b29bd6e7d0afd821f23c5b7a3230b92b.svg",
+          "hash": "089122275537ddb1d29d27f9320a7838b29bd6e7d0afd821f23c5b7a3230b92b"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "dark",
+      "renderedKeys": [
+        {
+          "questionId": "2aeac3f5-4c42-4252-a1f9-8f1fd1712b65",
+          "caseId": "6b29a71171cc81909b26cb247d0379bc",
+          "key": "A"
+        },
+        {
+          "questionId": "792da7ef-ddf1-4cfd-871f-065d18bce414",
+          "caseId": "6b29a71171cc81909b26cb247d0379bc",
+          "key": "C"
+        },
+        {
+          "questionId": "92461875-8c83-41d0-b6af-7cf33866d102",
+          "caseId": "6b29a71171cc81909b26cb247d0379bc",
+          "key": "D"
+        },
+        {
+          "questionId": "6cbef27a-ea57-4a96-a71a-47b00ed79b84",
+          "caseId": "6b29a71171cc81909b26cb247d0379bc",
+          "key": "C"
+        },
+        {
+          "questionId": "3ad1da31-2ae3-48a7-a47a-02e8c1ce85b4",
+          "caseId": "6b29a71509e88190a2084a2c850f7936",
+          "key": "D"
+        },
+        {
+          "questionId": "fe7f314a-a6f6-4bbb-84ba-a0920b4c95cc",
+          "caseId": "6b29a71509e88190a2084a2c850f7936",
+          "key": "D"
+        },
+        {
+          "questionId": "80b4e50c-44a4-4705-bb70-5d82cefb5106",
+          "caseId": "6b29a71509e88190a2084a2c850f7936",
+          "key": "A"
+        },
+        {
+          "questionId": "b46248c8-30a5-42c6-909d-0266a151aca0",
+          "caseId": "6b29a71509e88190a2084a2c850f7936",
+          "key": "B"
+        },
+        {
+          "questionId": "e3e06a4e-ff88-4151-afad-1d21eb55278c",
+          "caseId": "6b29a715fc6081909d0ad625f478e756",
+          "key": "B"
+        },
+        {
+          "questionId": "495cb470-0366-4a39-b5c1-837cc4fe4736",
+          "caseId": "6b29a715fc6081909d0ad625f478e756",
+          "key": "B"
+        },
+        {
+          "questionId": "33aa87c9-d971-48ca-b59f-21e8a5aca065",
+          "caseId": "6b29a715fc6081909d0ad625f478e756",
+          "key": "A"
+        },
+        {
+          "questionId": "d2ec6566-cb32-45cf-99b7-23acb4d98409",
+          "caseId": "6b29a715fc6081909d0ad625f478e756",
+          "key": "C"
+        },
+        {
+          "questionId": "38e82d6d-5c64-4966-ab8b-3b2d1d223632",
+          "caseId": "6b29a71d62748190817f98ca8756f4cb",
+          "key": "C"
+        },
+        {
+          "questionId": "4bf44623-06bc-46d2-9c9e-e25f13755566",
+          "caseId": "6b29a71d62748190817f98ca8756f4cb",
+          "key": "D"
+        },
+        {
+          "questionId": "d6db34fe-3ebd-4d85-a405-66606b866772",
+          "caseId": "6b29a71d62748190817f98ca8756f4cb",
+          "key": "B"
+        },
+        {
+          "questionId": "4fc41313-a00e-4a06-8f82-a4e2d9294959",
+          "caseId": "6b29a71d62748190817f98ca8756f4cb",
+          "key": "A"
+        }
+      ],
+      "math": 8,
+      "mathML": 8,
+      "diagramRows": [
+        {
+          "metrics": {
+            "width": 350,
+            "scrollWidth": 350,
+            "svgWidth": 350,
+            "alt": "Syringe barrel segment with the tip to the left. There are ten equal intervals between 0.40 mL and 0.50 mL. The left and right edges of the stopper align with the third and sixth marks after 0.40 mL, respectively.",
+            "theme": "dark",
+            "labels": [
+              {
+                "text": "Tip side",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Plunger side",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "0.40 mL",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "0.50 mL",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              }
+            ]
+          },
+          "raw": "/exams/cpnre/linked-cases/sample-cases/diagrams/question-diagram-12155fd3c24454c7e28c26f25d9686e52adfe19c32114a5a0d565e2ad75aceb1.svg",
+          "hash": "12155fd3c24454c7e28c26f25d9686e52adfe19c32114a5a0d565e2ad75aceb1"
+        },
+        {
+          "metrics": {
+            "width": 368,
+            "scrollWidth": 368,
+            "svgWidth": 368,
+            "alt": "Two aligned plots show respiratory rate in breaths per minute and SpO₂ in percent against clock time. Paired readings are 24 and 91% at 10:00, 22 and 94% at 10:10, 22 and 95% at 10:20, no readings at 10:30, 30 and 95% at 10:40, and 34 and 94% at 10:50. Both lines break at the missed check. A dashed marker shows oxygen started at 10:05.",
+            "theme": "dark",
+            "labels": [
+              {
+                "text": "10:05: Oxygen started",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Respiratory rate (breaths/min)",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "16px"
+              },
+              {
+                "text": "Oxygen saturation (SpO₂, %)",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "16px"
+              },
+              {
+                "text": "36",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "32",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "28",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "24",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "20",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "98",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "96",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "94",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "92",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "90",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "88",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "24",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "34",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "91",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "94",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "22",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "22",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "30",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "94",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "95",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "95",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "10:00",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:10",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:20",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:30",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:40",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:50",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "Time (24-hour clock)",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              }
+            ]
+          },
+          "raw": "/exams/cpnre/linked-cases/sample-cases/diagrams/question-diagram-089122275537ddb1d29d27f9320a7838b29bd6e7d0afd821f23c5b7a3230b92b.svg",
+          "hash": "089122275537ddb1d29d27f9320a7838b29bd6e7d0afd821f23c5b7a3230b92b"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "theme": "light",
+      "renderedKeys": [
+        {
+          "questionId": "2aeac3f5-4c42-4252-a1f9-8f1fd1712b65",
+          "caseId": "6b29a71171cc81909b26cb247d0379bc",
+          "key": "A"
+        },
+        {
+          "questionId": "792da7ef-ddf1-4cfd-871f-065d18bce414",
+          "caseId": "6b29a71171cc81909b26cb247d0379bc",
+          "key": "C"
+        },
+        {
+          "questionId": "92461875-8c83-41d0-b6af-7cf33866d102",
+          "caseId": "6b29a71171cc81909b26cb247d0379bc",
+          "key": "D"
+        },
+        {
+          "questionId": "6cbef27a-ea57-4a96-a71a-47b00ed79b84",
+          "caseId": "6b29a71171cc81909b26cb247d0379bc",
+          "key": "C"
+        },
+        {
+          "questionId": "3ad1da31-2ae3-48a7-a47a-02e8c1ce85b4",
+          "caseId": "6b29a71509e88190a2084a2c850f7936",
+          "key": "D"
+        },
+        {
+          "questionId": "fe7f314a-a6f6-4bbb-84ba-a0920b4c95cc",
+          "caseId": "6b29a71509e88190a2084a2c850f7936",
+          "key": "D"
+        },
+        {
+          "questionId": "80b4e50c-44a4-4705-bb70-5d82cefb5106",
+          "caseId": "6b29a71509e88190a2084a2c850f7936",
+          "key": "A"
+        },
+        {
+          "questionId": "b46248c8-30a5-42c6-909d-0266a151aca0",
+          "caseId": "6b29a71509e88190a2084a2c850f7936",
+          "key": "B"
+        },
+        {
+          "questionId": "e3e06a4e-ff88-4151-afad-1d21eb55278c",
+          "caseId": "6b29a715fc6081909d0ad625f478e756",
+          "key": "B"
+        },
+        {
+          "questionId": "495cb470-0366-4a39-b5c1-837cc4fe4736",
+          "caseId": "6b29a715fc6081909d0ad625f478e756",
+          "key": "B"
+        },
+        {
+          "questionId": "33aa87c9-d971-48ca-b59f-21e8a5aca065",
+          "caseId": "6b29a715fc6081909d0ad625f478e756",
+          "key": "A"
+        },
+        {
+          "questionId": "d2ec6566-cb32-45cf-99b7-23acb4d98409",
+          "caseId": "6b29a715fc6081909d0ad625f478e756",
+          "key": "C"
+        },
+        {
+          "questionId": "38e82d6d-5c64-4966-ab8b-3b2d1d223632",
+          "caseId": "6b29a71d62748190817f98ca8756f4cb",
+          "key": "C"
+        },
+        {
+          "questionId": "4bf44623-06bc-46d2-9c9e-e25f13755566",
+          "caseId": "6b29a71d62748190817f98ca8756f4cb",
+          "key": "D"
+        },
+        {
+          "questionId": "d6db34fe-3ebd-4d85-a405-66606b866772",
+          "caseId": "6b29a71d62748190817f98ca8756f4cb",
+          "key": "B"
+        },
+        {
+          "questionId": "4fc41313-a00e-4a06-8f82-a4e2d9294959",
+          "caseId": "6b29a71d62748190817f98ca8756f4cb",
+          "key": "A"
+        }
+      ],
+      "math": 8,
+      "mathML": 8,
+      "diagramRows": [
+        {
+          "metrics": {
+            "width": 350,
+            "scrollWidth": 350,
+            "svgWidth": 350,
+            "alt": "Syringe barrel segment with the tip to the left. There are ten equal intervals between 0.40 mL and 0.50 mL. The left and right edges of the stopper align with the third and sixth marks after 0.40 mL, respectively.",
+            "theme": "light",
+            "labels": [
+              {
+                "text": "Tip side",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Plunger side",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "0.40 mL",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "0.50 mL",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              }
+            ]
+          },
+          "raw": "/exams/cpnre/linked-cases/sample-cases/diagrams/question-diagram-12155fd3c24454c7e28c26f25d9686e52adfe19c32114a5a0d565e2ad75aceb1.svg",
+          "hash": "12155fd3c24454c7e28c26f25d9686e52adfe19c32114a5a0d565e2ad75aceb1"
+        },
+        {
+          "metrics": {
+            "width": 394,
+            "scrollWidth": 394,
+            "svgWidth": 394,
+            "alt": "Two aligned plots show respiratory rate in breaths per minute and SpO₂ in percent against clock time. Paired readings are 24 and 91% at 10:00, 22 and 94% at 10:10, 22 and 95% at 10:20, no readings at 10:30, 30 and 95% at 10:40, and 34 and 94% at 10:50. Both lines break at the missed check. A dashed marker shows oxygen started at 10:05.",
+            "theme": "light",
+            "labels": [
+              {
+                "text": "10:05: Oxygen started",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Respiratory rate (breaths/min)",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "16px"
+              },
+              {
+                "text": "Oxygen saturation (SpO₂, %)",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "16px"
+              },
+              {
+                "text": "36",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "32",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "28",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "24",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "20",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "98",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "96",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "94",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "92",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "90",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "88",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "24",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "34",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "91",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "94",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "22",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "22",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "30",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "94",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "95",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "95",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "10:00",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:10",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:20",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:30",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:40",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:50",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "Time (24-hour clock)",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              }
+            ]
+          },
+          "raw": "/exams/cpnre/linked-cases/sample-cases/diagrams/question-diagram-089122275537ddb1d29d27f9320a7838b29bd6e7d0afd821f23c5b7a3230b92b.svg",
+          "hash": "089122275537ddb1d29d27f9320a7838b29bd6e7d0afd821f23c5b7a3230b92b"
+        }
+      ],
+      "pageErrors": []
+    },
+    {
+      "width": 1280,
+      "height": 900,
+      "theme": "dark",
+      "renderedKeys": [
+        {
+          "questionId": "2aeac3f5-4c42-4252-a1f9-8f1fd1712b65",
+          "caseId": "6b29a71171cc81909b26cb247d0379bc",
+          "key": "A"
+        },
+        {
+          "questionId": "792da7ef-ddf1-4cfd-871f-065d18bce414",
+          "caseId": "6b29a71171cc81909b26cb247d0379bc",
+          "key": "C"
+        },
+        {
+          "questionId": "92461875-8c83-41d0-b6af-7cf33866d102",
+          "caseId": "6b29a71171cc81909b26cb247d0379bc",
+          "key": "D"
+        },
+        {
+          "questionId": "6cbef27a-ea57-4a96-a71a-47b00ed79b84",
+          "caseId": "6b29a71171cc81909b26cb247d0379bc",
+          "key": "C"
+        },
+        {
+          "questionId": "3ad1da31-2ae3-48a7-a47a-02e8c1ce85b4",
+          "caseId": "6b29a71509e88190a2084a2c850f7936",
+          "key": "D"
+        },
+        {
+          "questionId": "fe7f314a-a6f6-4bbb-84ba-a0920b4c95cc",
+          "caseId": "6b29a71509e88190a2084a2c850f7936",
+          "key": "D"
+        },
+        {
+          "questionId": "80b4e50c-44a4-4705-bb70-5d82cefb5106",
+          "caseId": "6b29a71509e88190a2084a2c850f7936",
+          "key": "A"
+        },
+        {
+          "questionId": "b46248c8-30a5-42c6-909d-0266a151aca0",
+          "caseId": "6b29a71509e88190a2084a2c850f7936",
+          "key": "B"
+        },
+        {
+          "questionId": "e3e06a4e-ff88-4151-afad-1d21eb55278c",
+          "caseId": "6b29a715fc6081909d0ad625f478e756",
+          "key": "B"
+        },
+        {
+          "questionId": "495cb470-0366-4a39-b5c1-837cc4fe4736",
+          "caseId": "6b29a715fc6081909d0ad625f478e756",
+          "key": "B"
+        },
+        {
+          "questionId": "33aa87c9-d971-48ca-b59f-21e8a5aca065",
+          "caseId": "6b29a715fc6081909d0ad625f478e756",
+          "key": "A"
+        },
+        {
+          "questionId": "d2ec6566-cb32-45cf-99b7-23acb4d98409",
+          "caseId": "6b29a715fc6081909d0ad625f478e756",
+          "key": "C"
+        },
+        {
+          "questionId": "38e82d6d-5c64-4966-ab8b-3b2d1d223632",
+          "caseId": "6b29a71d62748190817f98ca8756f4cb",
+          "key": "C"
+        },
+        {
+          "questionId": "4bf44623-06bc-46d2-9c9e-e25f13755566",
+          "caseId": "6b29a71d62748190817f98ca8756f4cb",
+          "key": "D"
+        },
+        {
+          "questionId": "d6db34fe-3ebd-4d85-a405-66606b866772",
+          "caseId": "6b29a71d62748190817f98ca8756f4cb",
+          "key": "B"
+        },
+        {
+          "questionId": "4fc41313-a00e-4a06-8f82-a4e2d9294959",
+          "caseId": "6b29a71d62748190817f98ca8756f4cb",
+          "key": "A"
+        }
+      ],
+      "math": 8,
+      "mathML": 8,
+      "diagramRows": [
+        {
+          "metrics": {
+            "width": 350,
+            "scrollWidth": 350,
+            "svgWidth": 350,
+            "alt": "Syringe barrel segment with the tip to the left. There are ten equal intervals between 0.40 mL and 0.50 mL. The left and right edges of the stopper align with the third and sixth marks after 0.40 mL, respectively.",
+            "theme": "dark",
+            "labels": [
+              {
+                "text": "Tip side",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Plunger side",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "0.40 mL",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "0.50 mL",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              }
+            ]
+          },
+          "raw": "/exams/cpnre/linked-cases/sample-cases/diagrams/question-diagram-12155fd3c24454c7e28c26f25d9686e52adfe19c32114a5a0d565e2ad75aceb1.svg",
+          "hash": "12155fd3c24454c7e28c26f25d9686e52adfe19c32114a5a0d565e2ad75aceb1"
+        },
+        {
+          "metrics": {
+            "width": 394,
+            "scrollWidth": 394,
+            "svgWidth": 394,
+            "alt": "Two aligned plots show respiratory rate in breaths per minute and SpO₂ in percent against clock time. Paired readings are 24 and 91% at 10:00, 22 and 94% at 10:10, 22 and 95% at 10:20, no readings at 10:30, 30 and 95% at 10:40, and 34 and 94% at 10:50. Both lines break at the missed check. A dashed marker shows oxygen started at 10:05.",
+            "theme": "dark",
+            "labels": [
+              {
+                "text": "10:05: Oxygen started",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Respiratory rate (breaths/min)",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "16px"
+              },
+              {
+                "text": "Oxygen saturation (SpO₂, %)",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "16px"
+              },
+              {
+                "text": "36",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "32",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "28",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "24",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "20",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "98",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "96",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "94",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "92",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "90",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "88",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "24",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "34",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "91",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "94",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "22",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "22",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "30",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "94",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "95",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "95",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "10:00",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:10",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:20",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:30",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:40",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "10:50",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "13px"
+              },
+              {
+                "text": "Time (24-hour clock)",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              }
+            ]
+          },
+          "raw": "/exams/cpnre/linked-cases/sample-cases/diagrams/question-diagram-089122275537ddb1d29d27f9320a7838b29bd6e7d0afd821f23c5b7a3230b92b.svg",
+          "hash": "089122275537ddb1d29d27f9320a7838b29bd6e7d0afd821f23c5b7a3230b92b"
+        }
+      ],
+      "pageErrors": []
+    }
+  ]
+}

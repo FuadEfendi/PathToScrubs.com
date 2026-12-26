@@ -1,0 +1,13 @@
+{
+  "examId": "cpnre-vignette",
+  "count": 300,
+  "topics": {
+    "t1": 60,
+    "t2": 195,
+    "t3": 45
+  },
+  "source": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre-vignette/qa/growth-delivery-20261225/native-publication-readback.json",
+    "sha256": "bbbe0e6c4dd370f961c6ab9ce3579513f9e6436555c7c337307f5a06f11fdd4a"
+  }
+}

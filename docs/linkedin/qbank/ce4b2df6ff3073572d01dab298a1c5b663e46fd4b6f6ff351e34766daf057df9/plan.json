@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "application": "Scrubs",
+  "examId": "cpnre-vignette",
+  "author": "urn:li:organization:321641",
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "releaseKey": "qbank:scrubs:cpnre-vignette:linked-cases-2026-12-26",
+  "releaseDate": "2026-12-26",
+  "releaseKind": "first_launch",
+  "hubUrl": "https://pathtoscrubs.com/exams/cpnre/linked-cases/",
+  "updateUrl": "https://pathtoscrubs.com/exams/cpnre/linked-cases/updates/#linked-cases-2026-12-26",
+  "sampleUrl": "https://pathtoscrubs.com/exams/cpnre/linked-cases/sample-cases/#case-2",
+  "personalShareRequired": true,
+  "announcement": {
+    "subject": "CPNRE linked-case practice",
+    "benefit": "Practise checking medication orders, interpreting clinical evidence and choosing care priorities",
+    "teaser": "Which part of the calculation needs checking first?",
+    "counts": {
+      "previous": 0,
+      "additions": 300,
+      "replacements": 0
+    },
+    "tagReasons": {
+      "MeazureLearning": "CPNRE exam delivery organization",
+      "PracticalNursing": "CPNRE assesses practical nursing"
+    }
+  },
+  "appUrl": "https://pathtoscrubs.com/app/#/topic-selection/cpnre-vignette",
+  "appEntryVerification": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/app-browser.json",
+    "sha256": "1105090004d63c29f717c5d3505a11e2b0ab4d2fc3fd0dc1d57a14cea27a5d6f"
+  },
+  "publishedItemCount": 300,
+  "itemUnit": "cases",
+  "postPath": "docs/linkedin/qbank/ce4b2df6ff3073572d01dab298a1c5b663e46fd4b6f6ff351e34766daf057df9/post.txt",
+  "postSha256": "ae6f0cf86a95a301daa610b0d544c8ebe3435b5755d24aa6080de059296fcbd4",
+  "hashtags": [
+    "MeazureLearning",
+    "CPNRE",
+    "PracticalNursing"
+  ],
+  "card": {
+    "title": "CPNRE Linked Case Practice",
+    "description": "Practise 300 original CPNRE linked cases with 1,200 questions and worked explanations. Interpret clinical evidence, medication calculations and care priorities.",
+    "imageUrl": "https://pathtoscrubs.com/images/social/cpnre-vignette-4e0cb32fc107e001.png",
+    "imagePath": "static/images/social/cpnre-vignette-4e0cb32fc107e001.png",
+    "imageSha256": "d559c2dfe1ee73d33d9c3d4b407ae1dcdf2466df14180d2109f628bddde727b0"
+  },
+  "releaseEvidence": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/meazure-learning/cpnre-vignette/qa/growth-delivery-20261225/native-publication-readback.json",
+    "sha256": "bbbe0e6c4dd370f961c6ab9ce3579513f9e6436555c7c337307f5a06f11fdd4a"
+  },
+  "sampleIdentity": {
+    "url": "https://pathtoscrubs.com/exams/cpnre/linked-cases/sample-cases/#case-2",
+    "itemAnchor": "case-2",
+    "sourceId": "6b29a71509e88190a2084a2c850f7936",
+    "sourceHash": "62c6e5f3521121f86e5fcc2b3f76858d657955f434ceadd43b370e7d6b4f5276",
+    "renderedSha256": "70e57c40cfd0c5241b858e7a8b3add159db0e5d7fc66086ae2656b3674e2944f"
+  },
+  "releaseVerification": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/live-release-verified.json",
+    "sha256": "7510d03464e551ccdf37ef6215bd4144c571df90cee52a825a877c065c3ef665"
+  }
+}

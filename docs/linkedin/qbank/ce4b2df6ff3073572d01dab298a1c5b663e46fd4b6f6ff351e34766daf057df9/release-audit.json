@@ -1,0 +1,22 @@
+{
+  "scope": "expected",
+  "offline": true,
+  "counts": {
+    "verified": 1
+  },
+  "issueCount": 0,
+  "sampleCounts": {},
+  "warnings": [],
+  "releases": [
+    {
+      "releaseKey": "qbank:scrubs:cpnre-vignette:linked-cases-2026-12-26",
+      "package": "PathToScrubs.com/docs/linkedin/qbank/ce4b2df6ff3073572d01dab298a1c5b663e46fd4b6f6ff351e34766daf057df9",
+      "postUrn": "urn:li:share:7542389435569590272",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7542389435569590272/",
+      "verifiedAt": "2026-12-26T00:42:53.613250+00:00",
+      "personalPermalink": "https://www.linkedin.com/feed/update/urn:li:activity:7542389646941675520/",
+      "status": "verified",
+      "reason": "Local publication readback"
+    }
+  ]
+}

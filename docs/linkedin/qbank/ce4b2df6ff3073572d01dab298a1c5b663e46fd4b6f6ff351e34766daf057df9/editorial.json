@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "postSha256": "ae6f0cf86a95a301daa610b0d544c8ebe3435b5755d24aa6080de059296fcbd4",
+  "imageSha256": "d559c2dfe1ee73d33d9c3d4b407ae1dcdf2466df14180d2109f628bddde727b0",
+  "captionReviewed": true,
+  "imageReviewed": true,
+  "sourceLinksReviewed": true,
+  "classification": "first_launch of native companion with no former inventory; 300 cases and 1,200 attached questions exact readback",
+  "sample": "Case 2 enoxaparin order / draft calculation, verified from accepted source and all 16 rendered answer associations. The draft halves the prescribed weight-based amount using a daily-dose interpretation. Caption poses the decision without revealing the solution."
+}

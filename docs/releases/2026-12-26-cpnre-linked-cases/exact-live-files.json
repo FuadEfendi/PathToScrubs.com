@@ -1,0 +1,183 @@
+{
+  "status": "PASS",
+  "atUtc": "2026-12-26T00:41:10.348Z",
+  "base": "https://pathtoscrubs.com",
+  "results": [
+    {
+      "path": "/",
+      "status": 200,
+      "sha256": "80d548bbc0d0871f7ec27fd7568948e3d317c2040604251f4c3583fbf9518859",
+      "localSha256": "80d548bbc0d0871f7ec27fd7568948e3d317c2040604251f4c3583fbf9518859",
+      "exact": true,
+      "mime": "text/html"
+    },
+    {
+      "path": "/exams/",
+      "status": 200,
+      "sha256": "d953e0ae2f2e7eb90f9d3bd21edace3ce01e48c7e452255ce7f065fa09c64b5b",
+      "localSha256": "d953e0ae2f2e7eb90f9d3bd21edace3ce01e48c7e452255ce7f065fa09c64b5b",
+      "exact": true,
+      "mime": "text/html"
+    },
+    {
+      "path": "/exams/meazure-learning/",
+      "status": 200,
+      "sha256": "50bdd8f119387d3f2f74c09e488ba7806d0c1ce207240cdbf1b1e713e5d6bfd3",
+      "localSha256": "50bdd8f119387d3f2f74c09e488ba7806d0c1ce207240cdbf1b1e713e5d6bfd3",
+      "exact": true,
+      "mime": "text/html"
+    },
+    {
+      "path": "/exams/cpnre/",
+      "status": 200,
+      "sha256": "0e46c3c7fb45f1b3af26c020cba34105551ad5c534bfd4cbf6328c0a68ad0e85",
+      "localSha256": "0e46c3c7fb45f1b3af26c020cba34105551ad5c534bfd4cbf6328c0a68ad0e85",
+      "exact": true,
+      "mime": "text/html"
+    },
+    {
+      "path": "/exams/cpnre/exam-blueprint/",
+      "status": 200,
+      "sha256": "2f80cf5f9521b15c8ea6acec5ac873d0d9610fad2a35e22a1cd20d3e4d5df87c",
+      "localSha256": "2f80cf5f9521b15c8ea6acec5ac873d0d9610fad2a35e22a1cd20d3e4d5df87c",
+      "exact": true,
+      "mime": "text/html"
+    },
+    {
+      "path": "/exams/cpnre/study-plan/",
+      "status": 200,
+      "sha256": "e2b969536f07facf3c3cfabcf7ee55beedd53afa81d3ee88e125818e7aae568f",
+      "localSha256": "e2b969536f07facf3c3cfabcf7ee55beedd53afa81d3ee88e125818e7aae568f",
+      "exact": true,
+      "mime": "text/html"
+    },
+    {
+      "path": "/exams/cpnre/exam-experience/",
+      "status": 200,
+      "sha256": "24654373f2ebe8b4ef3c2ec5902d01fab5d0ef95af64a9ab0e92b3934a6fc232",
+      "localSha256": "24654373f2ebe8b4ef3c2ec5902d01fab5d0ef95af64a9ab0e92b3934a6fc232",
+      "exact": true,
+      "mime": "text/html"
+    },
+    {
+      "path": "/exams/cpnre/updates/",
+      "status": 200,
+      "sha256": "71b90e5dc1307a4478c64e6312bb7c7c99cfb4b4b328f3147376b45f60548448",
+      "localSha256": "71b90e5dc1307a4478c64e6312bb7c7c99cfb4b4b328f3147376b45f60548448",
+      "exact": true,
+      "mime": "text/html"
+    },
+    {
+      "path": "/exams/cpnre/linked-cases/",
+      "status": 200,
+      "sha256": "ef1b523af401dbc167f83a0e82bcf148791dbefbdfd1864867dbe4f7b0b192b2",
+      "localSha256": "ef1b523af401dbc167f83a0e82bcf148791dbefbdfd1864867dbe4f7b0b192b2",
+      "exact": true,
+      "mime": "text/html"
+    },
+    {
+      "path": "/exams/cpnre/linked-cases/updates/",
+      "status": 200,
+      "sha256": "bfbdc910592f61ad6ebaa367d6fd33c85b666e27bd3a05bc121a14aaf27fffde",
+      "localSha256": "bfbdc910592f61ad6ebaa367d6fd33c85b666e27bd3a05bc121a14aaf27fffde",
+      "exact": true,
+      "mime": "text/html"
+    },
+    {
+      "path": "/exams/cpnre/linked-cases/sample-cases/",
+      "status": 200,
+      "sha256": "1dfe5f5fe6679c856ef8e82f3e37a23c658a77c2a4e695febd89ae4505e21072",
+      "localSha256": "1dfe5f5fe6679c856ef8e82f3e37a23c658a77c2a4e695febd89ae4505e21072",
+      "exact": true,
+      "mime": "text/html"
+    },
+    {
+      "path": "/exams/cpnre/free-practice-exam/",
+      "status": 200,
+      "sha256": "fe6353450eb6c31f81c41b9dc3a1399978fe2470523d7019cc91fda2554082ea",
+      "localSha256": "fe6353450eb6c31f81c41b9dc3a1399978fe2470523d7019cc91fda2554082ea",
+      "exact": true,
+      "mime": "text/html"
+    },
+    {
+      "path": "/exams/cpnre/cheat-sheet/",
+      "status": 200,
+      "sha256": "d51262a42b9e447e7e46384f2a6ebc2b19dde22dbe52ef3b15774a88c5e9d84c",
+      "localSha256": "d51262a42b9e447e7e46384f2a6ebc2b19dde22dbe52ef3b15774a88c5e9d84c",
+      "exact": true,
+      "mime": "text/html"
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "sha256": "32926c6ec3c90ae20efd44757b3d336401c8239804ee068b78c43936baa06607",
+      "localSha256": "32926c6ec3c90ae20efd44757b3d336401c8239804ee068b78c43936baa06607",
+      "exact": true,
+      "mime": "application/xml"
+    },
+    {
+      "path": "/exams/cpnre/cheat-sheet/cpnre-cheat-sheet.pdf",
+      "status": 200,
+      "sha256": "629997d75a06774bde865019d7d1ec17d177be03a9ccb12e52cc043a0e114fb0",
+      "localSha256": "629997d75a06774bde865019d7d1ec17d177be03a9ccb12e52cc043a0e114fb0",
+      "exact": true,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/exams/cpnre/cheat-sheet/cpnre-cheat-sheet-full.pdf",
+      "status": 200,
+      "sha256": "b540320a1454c56ae643534bab54e0475162bb1467e8c5cf3054741fe28156c2",
+      "localSha256": "b540320a1454c56ae643534bab54e0475162bb1467e8c5cf3054741fe28156c2",
+      "exact": true,
+      "mime": "application/pdf"
+    },
+    {
+      "path": "/images/social/site-01ee8cdf32251b31.png",
+      "status": 200,
+      "sha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "localSha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "exact": true,
+      "mime": "image/png"
+    },
+    {
+      "path": "/images/social/cpnre-vignette-4e0cb32fc107e001.png",
+      "status": 200,
+      "sha256": "d559c2dfe1ee73d33d9c3d4b407ae1dcdf2466df14180d2109f628bddde727b0",
+      "localSha256": "d559c2dfe1ee73d33d9c3d4b407ae1dcdf2466df14180d2109f628bddde727b0",
+      "exact": true,
+      "mime": "image/png"
+    },
+    {
+      "path": "/app/",
+      "status": 200,
+      "sha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "localSha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "exact": true,
+      "mime": "text/html"
+    },
+    {
+      "path": "/app/flutter_bootstrap.js",
+      "status": 200,
+      "sha256": "19dbcead5015e767ecc53cd942694c4a71ab0ca399dd68432510271226c568cd",
+      "localSha256": "19dbcead5015e767ecc53cd942694c4a71ab0ca399dd68432510271226c568cd",
+      "exact": true,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "/app/main.dart.js",
+      "status": 200,
+      "sha256": "eb219f9ef844f818a3c0bf4a79949ec2bc8744ae5ab46523c5f04ada79abe6b6",
+      "localSha256": "eb219f9ef844f818a3c0bf4a79949ec2bc8744ae5ab46523c5f04ada79abe6b6",
+      "exact": true,
+      "mime": "text/javascript"
+    },
+    {
+      "path": "/app/version.json",
+      "status": 200,
+      "sha256": "5f3b5fda1c7e90392936f8525add00edd7da8b53dc840310533bd838e5200ec4",
+      "localSha256": "5f3b5fda1c7e90392936f8525add00edd7da8b53dc840310533bd838e5200ec4",
+      "exact": true,
+      "mime": "application/json"
+    }
+  ]
+}

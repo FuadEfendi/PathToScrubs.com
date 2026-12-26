@@ -1,0 +1,10 @@
+{
+  "status": "reviewed_pending_personal_publication",
+  "message": "An independent medication check starts with the original order. If both nurses start from the same draft, what error might they share? The CPNRE linked case lets you practise checking the dose, syringe reading and hold condition separately.",
+  "messageSha256": "4741e2df889068c2896ff7bdd56bb5698683f4477d85ee2a0dbced6eb1a7f7f3",
+  "sentenceCount": 3,
+  "publicAudienceRequired": true,
+  "method": "connected browser only",
+  "review": "Distinct angle on independent double-check in exact case 2; question poses risk of sharing the draft interpretation.",
+  "parentReleaseKey": "qbank:scrubs:cpnre-vignette:linked-cases-2026-12-26"
+}

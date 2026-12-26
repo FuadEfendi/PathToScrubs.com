@@ -1,0 +1,25 @@
+{
+  "status": "browser_submit_pending",
+  "message": "An independent medication check starts with the original order. If both nurses start from the same draft, what error might they share? The CPNRE linked case lets you practise checking the dose, syringe reading and hold condition separately.",
+  "messageSha256": "4741e2df889068c2896ff7bdd56bb5698683f4477d85ee2a0dbced6eb1a7f7f3",
+  "sentenceCount": 3,
+  "publicAudienceRequired": true,
+  "method": "connected browser only",
+  "review": "Distinct angle on independent double-check in exact case 2; question poses risk of sharing the draft interpretation.",
+  "parentReleaseKey": "qbank:scrubs:cpnre-vignette:linked-cases-2026-12-26",
+  "resharedCompanyPost": "urn:li:share:7542389435569590272",
+  "companyPermalink": "https://www.linkedin.com/feed/update/urn:li:share:7542389435569590272/",
+  "checkedAtUtc": "2026-12-26T00:43:37.274275+00:00",
+  "authorProfile": "https://www.linkedin.com/in/fuadefendi/",
+  "reconciliation": "Recent activity newest CCM post predates this company release; no matching parent or note. Composer shows exact company card and text.",
+  "composerChecks": {
+    "personalAuthor": true,
+    "audienceAnyone": true,
+    "exactReviewedNote": true,
+    "embeddedExactParent": true
+  },
+  "retainedBrowser": {
+    "id": "2094061130",
+    "reason": "Composer retained during local before-submit record"
+  }
+}

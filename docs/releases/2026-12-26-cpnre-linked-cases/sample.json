@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "examId": "cpnre-vignette",
+  "exactSampleUrl": "https://pathtoscrubs.com/exams/cpnre/linked-cases/sample-cases/#case-2",
+  "cases": 4,
+  "questions": 16,
+  "manifest": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/public-samples/cpnre-vignette-initial-20261226.json",
+    "sha256": "167a2e0dbcf578997a88e6b20fa9b83ac058d0f63753136c205c59d1e29b9def"
+  },
+  "rendered": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/linked-sample-live.json",
+    "sha256": "76d0f0483e17b19c4b0108fc5d16ab9b283052287b3c293de94023ad4572087d"
+  },
+  "liveHtml": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/sample-live.html",
+    "sha256": "1dfe5f5fe6679c856ef8e82f3e37a23c658a77c2a4e695febd89ae4505e21072"
+  },
+  "crossDeployment": "Follow-up deployment changed three HTML files and sitemap; exact sample HTML bytes checked again."
+}

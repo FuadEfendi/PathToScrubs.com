@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "examId": "cpnre-vignette",
+  "checkedAt": "2026-12-26T00:42:32.665914+00:00",
+  "evidence": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/exact-live-files.json",
+    "sha256": "894ea4b7b3e0bedcc24c242467646625a5a13ac584aa152680078714749ceed1"
+  },
+  "routes": [
+    "/",
+    "/exams/",
+    "/exams/meazure-learning/",
+    "/exams/cpnre/",
+    "/exams/cpnre/linked-cases/",
+    "/sitemap.xml"
+  ],
+  "basis": "Exact live bytes for reviewed home, directory, provider and hub sources; both current bank formats linked."
+}

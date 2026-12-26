@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-26T00:42:32.665914+00:00",
+  "site": {
+    "url": "https://pathtoscrubs.com/images/social/site-01ee8cdf32251b31.png",
+    "sha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+    "width": 1200,
+    "height": 630
+  },
+  "exam": {
+    "url": "https://pathtoscrubs.com/images/social/cpnre-vignette-4e0cb32fc107e001.png",
+    "sha256": "d559c2dfe1ee73d33d9c3d4b407ae1dcdf2466df14180d2109f628bddde727b0",
+    "width": 1200,
+    "height": 630
+  },
+  "source": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-cpnre-linked-cases/social-live.json",
+    "sha256": "ba9f71cce63c127284b29a69427a2467729b6c2e523d1b779d1fddd50cf06676"
+  },
+  "manualReview": "Reviewed distinct companion card and site card at 1200×630; feed artwork verified visually with actual exam identity and phrase Shared evidence. Clinical decisions."
+}
