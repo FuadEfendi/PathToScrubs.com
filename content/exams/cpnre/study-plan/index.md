@@ -43,7 +43,7 @@ Review children, adults and older adults. Include routine care and subtle change
 
 ## Read a linked case deliberately
 
-Write a short mental summary of the client's baseline, current problem, goals and constraints. Read each attached question for its own task. Return to the shared evidence when necessary; a previous answer is not new clinical evidence.
+Use the [linked-case practice bank](/app/#/topic-selection/cpnre-vignette) or [four sample vignettes](../linked-cases/sample-cases/). Write a short mental summary of the client's baseline, current problem, goals and constraints. Read each attached question for its own task. Return to the shared evidence when necessary; a previous answer is not new clinical evidence.
 
 Use timed practice only after you can explain your decisions. Confirm the official duration, break rules and appointment instructions with your regulator and booking information rather than infer them from another nursing examination.
 

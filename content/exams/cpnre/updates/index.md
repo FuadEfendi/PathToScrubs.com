@@ -11,6 +11,14 @@ draft: false
 weight: 60
 ---
 
+## December 26, 2026: linked-case release {#linked-cases-2026-12-26}
+
+**300 new linked cases and 1,200 attached questions are available** in the CPNRE linked-case practice bank. Each case has four independent single-answer questions and complete rationales. Practise interpreting clinical records, checking medication calculations, choosing safe nursing priorities and confirming handoffs. Fifteen diagrams support selected cases.
+
+This first linked-case release adds 300 cases and 1,200 attached questions, with zero replacements or deletions. The separate standalone bank remains available.
+
+[Open linked-case topic selection](/app/#/topic-selection/cpnre-vignette) or [try four free sample vignettes](../linked-cases/sample-cases/). The [shared CPNRE Cheat Sheet](../cheat-sheet/) and both printable PDFs support both formats.
+
 ## December 21, 2026: first question release {#release-2026-12-21}
 
 **300 original single-answer CPNRE practice questions are available**, with worked explanations and a rationale for every alternative. The bank covers Professional, ethical and legal practice (60), Foundations of practice (195) and Collaborative practice (45), using the currently linked January 2022 blueprint.

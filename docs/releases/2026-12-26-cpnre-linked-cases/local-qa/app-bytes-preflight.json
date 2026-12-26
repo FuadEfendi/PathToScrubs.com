@@ -1,0 +1,35 @@
+{
+  "atUtc": "2026-12-26T00:32:08.266Z",
+  "files": [
+    {
+      "file": "index.html",
+      "status": 200,
+      "stagedSha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "liveSha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "exact": true,
+      "originalIndexRouteStatus": 307,
+      "liveRoute": "/app/"
+    },
+    {
+      "file": "flutter_bootstrap.js",
+      "status": 200,
+      "stagedSha256": "19dbcead5015e767ecc53cd942694c4a71ab0ca399dd68432510271226c568cd",
+      "liveSha256": "19dbcead5015e767ecc53cd942694c4a71ab0ca399dd68432510271226c568cd",
+      "exact": true
+    },
+    {
+      "file": "main.dart.js",
+      "status": 200,
+      "stagedSha256": "eb219f9ef844f818a3c0bf4a79949ec2bc8744ae5ab46523c5f04ada79abe6b6",
+      "liveSha256": "eb219f9ef844f818a3c0bf4a79949ec2bc8744ae5ab46523c5f04ada79abe6b6",
+      "exact": true
+    },
+    {
+      "file": "version.json",
+      "status": 200,
+      "stagedSha256": "5f3b5fda1c7e90392936f8525add00edd7da8b53dc840310533bd838e5200ec4",
+      "liveSha256": "5f3b5fda1c7e90392936f8525add00edd7da8b53dc840310533bd838e5200ec4",
+      "exact": true
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "atUtc": "2026-12-26T00:32:33.826188+00:00",
+  "examId": "cpnre-vignette",
+  "sharedHub": "/exams/cpnre/",
+  "companionLanding": "/exams/cpnre/linked-cases/",
+  "sample": "/exams/cpnre/linked-cases/sample-cases/",
+  "directApp": "https://pathtoscrubs.com/app/#/topic-selection/cpnre-vignette",
+  "publicationCounts": {
+    "cases": 300,
+    "attachedQuestions": 1200,
+    "topics": {
+      "t1": 60,
+      "t2": 195,
+      "t3": 45
+    }
+  },
+  "sourceSample": "3465e4a23d79419859d0e2fdd0d0adb44921475d0552df67a6207a11e5836f8d",
+  "verifiedSampleCases": 4,
+  "verifiedSampleQuestions": 16,
+  "selectedIds": [
+    "6b29a71171cc81909b26cb247d0379bc",
+    "6b29a71509e88190a2084a2c850f7936",
+    "6b29a715fc6081909d0ad625f478e756",
+    "6b29a71d62748190817f98ca8756f4cb"
+  ],
+  "wholeSectionReview": {
+    "hub": "Updated release counts, study resources and direct links; existing title retained.",
+    "blueprint": "Official 2022 scope retained; case format and exact entry linked.",
+    "studyPlan": "Added linked practice and sample to relevant existing instruction.",
+    "examExperience": "Removed outdated planned status; current linked-case release and sample entry.",
+    "standaloneSample": "Existing ten exact reviewed questions retained at original route; new four-case sample separate.",
+    "cheatSheet": "Existing shared 36-page full PDF and six-page compact PDF still apply to January 2022 scope; no content or edition change.",
+    "officialResources": "Reused fresh Dec25 official check; links and source distinctions retained.",
+    "updates": "New dated 300-case release entry; existing regular release preserved."
+  },
+  "discoveryReview": {
+    "directory": "/exams/ includes CPNRE standalone and companion counts",
+    "familyProvider": "/exams/meazure-learning/ updated direct companion entry",
+    "home": "Adds CPNRE linked-case availability",
+    "sharedHub": "/exams/cpnre/ links to distinct exact companion landing and sample",
+    "sitemap": "New landing and sample built; inspect live after deploy."
+  },
+  "socialCard": {
+    "examId": "cpnre-vignette",
+    "title": "CPNRE Linked Case Practice",
+    "label": "CPNRE Linked Cases",
+    "route": "/exams/cpnre/linked-cases/",
+    "source": "content/exams/cpnre/linked-cases/_index.md",
+    "subtitle": "Shared evidence. Clinical decisions.",
+    "alt": "CPNRE Linked Case Practice preparation with Path to Scrubs",
+    "image": "/images/social/cpnre-vignette-4e0cb32fc107e001.png",
+    "svg": "/images/social/cpnre-vignette-4e0cb32fc107e001.svg",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png",
+    "svgSha256": "4e0cb32fc107e0011cbac9c326225d7bdaf275c8ff1b9eccf86c9942326e5ab4",
+    "pngSha256": "d559c2dfe1ee73d33d9c3d4b407ae1dcdf2466df14180d2109f628bddde727b0"
+  },
+  "practiceDirectory": "Nine practice directories inapplicable to Scrubs; paired domain owns delivery.",
+  "localQA": {
+    "siteTests": 19,
+    "generalBrowser": "PASS",
+    "focusedBrowser": {
+      "contexts": 6,
+      "all16AnswerAssociationsVerified": true,
+      "mathMLCounts": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "diagrams": 2,
+      "actualVisualReview": "Both exact diagrams in light/dark at 320 and 390 and wider; explicit math and choice answer views inspected; raw hashed SVG links verified."
+    },
+    "socialBuild": "PASS 16 cards and 121 pages"
+  },
+  "stagedAppLiveMatch": [
+    {
+      "file": "index.html",
+      "status": 200,
+      "stagedSha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "liveSha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "exact": true,
+      "originalIndexRouteStatus": 307,
+      "liveRoute": "/app/"
+    },
+    {
+      "file": "flutter_bootstrap.js",
+      "status": 200,
+      "stagedSha256": "19dbcead5015e767ecc53cd942694c4a71ab0ca399dd68432510271226c568cd",
+      "liveSha256": "19dbcead5015e767ecc53cd942694c4a71ab0ca399dd68432510271226c568cd",
+      "exact": true
+    },
+    {
+      "file": "main.dart.js",
+      "status": 200,
+      "stagedSha256": "eb219f9ef844f818a3c0bf4a79949ec2bc8744ae5ab46523c5f04ada79abe6b6",
+      "liveSha256": "eb219f9ef844f818a3c0bf4a79949ec2bc8744ae5ab46523c5f04ada79abe6b6",
+      "exact": true
+    },
+    {
+      "file": "version.json",
+      "status": 200,
+      "stagedSha256": "5f3b5fda1c7e90392936f8525add00edd7da8b53dc840310533bd838e5200ec4",
+      "liveSha256": "5f3b5fda1c7e90392936f8525add00edd7da8b53dc840310533bd838e5200ec4",
+      "exact": true
+    }
+  ],
+  "releasedClientPreDeploy": {
+    "version": "2.8.0+91",
+    "libraryCodeSearch": "CPNRE showed original 300 questions and linked-case bank 300 vignettes; separate identity, correct 60/195/45 topic counts.",
+    "ownedTab": "2094061118 closed, verified",
+    "favorite": "Automatic addition reversed through Undo and verified Add favorite in Library.",
+    "practiceServing": "Pending ordinary QA."
+  },
+  "appBuild": false,
+  "infrastructureChanges": false
+}

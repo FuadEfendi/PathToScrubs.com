@@ -197,11 +197,11 @@
   resources_available: true
   provider_url: /exams/meazure-learning/
   provider_label: Meazure Learning CPNRE practice
-  status: 300 questions available
+  status: 300 questions + 300 linked cases
   practice_available: true
   short: Connect clinical evidence with accountable practical nursing decisions.
-  description: Practise with 300 original CPNRE questions, complete explanations, clinical records, calculations and diagrams. Start with ten worked samples and reviewed printable resources.
+  description: Practise with 300 original standalone CPNRE questions and 300 linked cases containing 1,200 attached questions. Start with ten worked questions, four sample vignettes and reviewed printable resources.
   subjects: [Professional Ethical and Legal Practice, Foundations of Practice, Collaborative Practice]
-  focus: 300 questions across professional practice (60), foundations (195) and collaboration (45), plus 11 diagrams, ten worked samples and both printable PDFs
+  focus: 300 questions across professional practice (60), foundations (195) and collaboration (45), plus 300 linked cases in the same categories, 15 case diagrams, four sample vignettes and both printable PDFs
   guidance: Confirm your regulator's assigned examination, eligibility and appointment instructions; Ontario and B.C. use REx-PN.
   official: https://www.cpnre.ca/about-the-exam/exam-blueprint/

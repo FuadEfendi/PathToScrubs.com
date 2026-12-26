@@ -38,7 +38,7 @@ These specifications describe official exam assembly. The released 300-question 
 
 The official blueprint specifies **160–170 questions**, with **40–60% independent items** and **40–60% case-based items**. A case has approximately **three to five associated questions**. Some items are experimental and do not contribute to the total score; the blueprint allows experimental formats beyond the usual multiple-choice questions.
 
-When practising a linked case, keep the shared client information separate from each question's requested decision. Do not let a guessed answer to one question become an invented fact for the next. A standalone clinical scenario develops useful reasoning but does not by itself reproduce a linked-case session.
+When practising a linked case, keep the shared client information separate from each question's requested decision. Do not let a guessed answer to one question become an invented fact for the next. A standalone clinical scenario develops useful reasoning. The [linked-case companion](../linked-cases/) uses shared client records and four independently keyed questions per case. [Try four worked cases](../linked-cases/sample-cases/).
 
 ## Lifespan and context
 

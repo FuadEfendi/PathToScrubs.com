@@ -1,0 +1,31 @@
+
+> test
+> node --test tests/*.test.mjs
+
+✔ website queries carry campaign fields through study links and into the original Flutter route (2.275084ms)
+✔ the direct app hop alone can carry a Google linker, with exam identity from the authored route (0.355292ms)
+✔ leave downloads, private routes, independent queries and external destinations unchanged (0.613333ms)
+✔ reject malformed, duplicate, oversized, private and nested parameters (0.1265ms)
+✔ Analytics config and links stay independent when no measurement ID is set (0.130333ms)
+✔ HTTP redirects to HTTPS preserving an encoded path and query (26.706208ms)
+✔ HTTPS delegates the original request and preserves asset or 404 responses (1.363042ms)
+✔ incoming math heading is revealed after fonts and layout settle (2.746375ms)
+✔ a reader action prevents a delayed jump (0.620917ms)
+✔ a newer destination takes precedence over the incoming hash (0.627792ms)
+✔ ordinary pages and malformed fragments remain usable (0.916417ms)
+✔ actual KNAT typed geometry themes only exact canvases, keeps regions and raw bytes, and contains branch and 16-label exhibits (129.722709ms)
+✔ transparent canvas, bounded white region and inverse white labels are preserved (29.096292ms)
+✔ transforms and unspecified font geometry keep native-size full-size access (56.027375ms)
+✔ scientific white compatibility is preserved and approved local glyph IDs are namespaced per embed (140.631167ms)
+✔ actual PlantUML uses the existing neutral mapping without typed containment (28.100083ms)
+✔ compiled Vega chart containment requires contract, marks class and matching intrinsic viewBox; white/raw presentation stays exact (114.091709ms)
+✔ Web terms cover all current and newly published banks with one non-renewing 365-day purchase (2.5445ms)
+✔ Entrance exam pass links point to the current terms (1.333125ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 599.11325

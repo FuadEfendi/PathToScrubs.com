@@ -47,6 +47,22 @@
       "svgSha256": "3bad304d1d24ed39fb75d017901b77955b9146f843944587f6ae062bc27fb624",
       "pngSha256": "68db587994d8ea3b1843a558c1c7f6e9f13faf11b5583e467bdeb7ecae7cdc98"
     },
+    "cpnre-vignette": {
+      "examId": "cpnre-vignette",
+      "title": "CPNRE Linked Case Practice",
+      "label": "CPNRE Linked Cases",
+      "route": "/exams/cpnre/linked-cases/",
+      "source": "content/exams/cpnre/linked-cases/_index.md",
+      "subtitle": "Shared evidence. Clinical decisions.",
+      "alt": "CPNRE Linked Case Practice preparation with Path to Scrubs",
+      "image": "/images/social/cpnre-vignette-4e0cb32fc107e001.png",
+      "svg": "/images/social/cpnre-vignette-4e0cb32fc107e001.svg",
+      "width": 1200,
+      "height": 630,
+      "type": "image/png",
+      "svgSha256": "4e0cb32fc107e0011cbac9c326225d7bdaf275c8ff1b9eccf86c9942326e5ab4",
+      "pngSha256": "d559c2dfe1ee73d33d9c3d4b407ae1dcdf2466df14180d2109f628bddde727b0"
+    },
     "csmls-mla": {
       "examId": "csmls-mla",
       "title": "CSMLS MLA Exam Preparation",

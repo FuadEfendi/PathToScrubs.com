@@ -1,0 +1,14 @@
+import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';
+import {validatePublicSamplePlan} from '/Users/fe/Projects/flutter/MasteryExamPrep.com/scripts/lib/public-sample-standard.mjs';
+import {renderReviewedVignetteSample} from '/Users/fe/Projects/flutter/MasteryExamPrep.com/scripts/render-reviewed-vignette-sample.mjs';
+import {nativeDiagramExamDirectory} from '/Users/fe/Projects/flutter/MasteryExamPrep.com/scripts/lib/public-native-diagrams.mjs';
+const root='/Users/fe/Projects/flutter/PathToScrubs.com',manifestPath=path.join(root,'docs/public-samples/cpnre-vignette-initial-20261226.json');
+const plan=JSON.parse(fs.readFileSync(manifestPath,'utf8'));assert.equal(plan.examId,'cpnre-vignette');
+const reviewed=validatePublicSamplePlan(plan,{root,manifestPath});assert.equal(reviewed.count,4);assert.equal(reviewed.attachedQuestionCount,16);
+const pageDir=path.join(root,plan.pagePath),page=path.join(pageDir,'index.md');
+assert((fs.readFileSync(page,'utf8')).includes('exam_id: "cpnre-vignette"'));
+const assetPreparations=[];const content=renderReviewedVignetteSample(plan,reviewed,{examDir:nativeDiagramExamDirectory(plan,root),pageDir,assetPreparations});
+assert.equal((content.match(/^### Case \d+/gm)||[]).length,4);assert.equal((content.match(/^#### Question \d+/gm)||[]).length,16);assert.equal((content.match(/<details class="practice-answer">/g)||[]).length,16);assert.equal((content.match(/Answer choices explained/g)||[]).length,16);assert(!content.includes('diagram://'));
+for(const a of assetPreparations)a.writeAssets();
+fs.appendFileSync(page,content+'\n[Return to CPNRE linked-case practice](../) or [open the exact bank in the app](/app/#/topic-selection/cpnre-vignette).\n');
+console.log(JSON.stringify({count:reviewed.count,attachedQuestions:reviewed.attachedQuestionCount,selectedIds:reviewed.selected.map(c=>c.id),assets:assetPreparations.flatMap(p=>p.assets).length}));

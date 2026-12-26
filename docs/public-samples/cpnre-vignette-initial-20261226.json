@@ -1,0 +1,74 @@
+{
+  "sampleStandard": "2026-11-21",
+  "application": "Scrubs",
+  "examId": "cpnre-vignette",
+  "format": "vignette",
+  "selectionMode": "initial",
+  "seed": "scrubs:cpnre-vignette:initial:2026-12-26",
+  "pagePath": "content/exams/cpnre/linked-cases/sample-cases",
+  "sourcePath": "../tokenizer-db/mastery-scrubs/meazure-learning/cpnre-vignette/questions/meazure-learning_cpnre-vignette_vignettes.json",
+  "sourceSha256": "3465e4a23d79419859d0e2fdd0d0adb44921475d0552df67a6207a11e5836f8d",
+  "questionNumbering": "per-case",
+  "qaEvidence": "../tokenizer-db/mastery-scrubs/meazure-learning/cpnre-vignette/qa/growth-delivery-20261225/full-acceptance.json",
+  "acceptanceEvidence": "../tokenizer-db/mastery-scrubs/meazure-learning/cpnre-vignette/qa/growth-delivery-20261225/full-acceptance.json",
+  "publicationEvidence": "../tokenizer-db/mastery-scrubs/meazure-learning/cpnre-vignette/qa/growth-delivery-20261225/native-publication-readback.json",
+  "curationEvidence": "docs/releases/2026-12-26-cpnre-linked-cases/native-sample-curation.json",
+  "cases": [
+    {
+      "number": 1,
+      "caseId": "6b29a71171cc81909b26cb247d0379bc",
+      "sourceHash": "b59c7568d2d466aeb38b460b28d8857ba898b9d55f063394979b834410120c5b",
+      "topicId": "cpnre-vignette_t1",
+      "topicLabel": "Professional, ethical and legal practice",
+      "reason": "Boundary decisions across distinct gifts, monetary thresholds and ongoing relationships; different questions share a clinic policy.",
+      "attachedQuestionIds": [
+        "2aeac3f5-4c42-4252-a1f9-8f1fd1712b65",
+        "792da7ef-ddf1-4cfd-871f-065d18bce414",
+        "92461875-8c83-41d0-b6af-7cf33866d102",
+        "6cbef27a-ea57-4a96-a71a-47b00ed79b84"
+      ]
+    },
+    {
+      "number": 2,
+      "caseId": "6b29a71509e88190a2084a2c850f7936",
+      "sourceHash": "62c6e5f3521121f86e5fcc2b3f76858d657955f434ceadd43b370e7d6b4f5276",
+      "topicId": "cpnre-vignette_t2",
+      "topicLabel": "Foundations of practice",
+      "reason": "Weight-based enoxaparin order versus flawed draft, syringe-volume reading and safety recheck before administration.",
+      "attachedQuestionIds": [
+        "3ad1da31-2ae3-48a7-a47a-02e8c1ce85b4",
+        "fe7f314a-a6f6-4bbb-84ba-a0920b4c95cc",
+        "80b4e50c-44a4-4705-bb70-5d82cefb5106",
+        "b46248c8-30a5-42c6-909d-0266a151aca0"
+      ]
+    },
+    {
+      "number": 3,
+      "caseId": "6b29a715fc6081909d0ad625f478e756",
+      "sourceHash": "2eef381933a5d0ca698e46b3720108007cce555b47b7246783ae7ced93cb085b",
+      "topicId": "cpnre-vignette_t2",
+      "topicLabel": "Foundations of practice",
+      "reason": "Interpret respiratory rate and saturation together, distinguish missing readings, react to increased work of breathing despite saturation.",
+      "attachedQuestionIds": [
+        "e3e06a4e-ff88-4151-afad-1d21eb55278c",
+        "495cb470-0366-4a39-b5c1-837cc4fe4736",
+        "33aa87c9-d971-48ca-b59f-21e8a5aca065",
+        "d2ec6566-cb32-45cf-99b7-23acb4d98409"
+      ]
+    },
+    {
+      "number": 4,
+      "caseId": "6b29a71d62748190817f98ca8756f4cb",
+      "sourceHash": "4628e5d51400e263efc3f0657861be3bfed9ffa1c2c281edb158af2d94dff3aa",
+      "topicId": "cpnre-vignette_t3",
+      "topicLabel": "Collaborative practice",
+      "reason": "Prioritize sudden breathing distress, assign safe toileting, secure time-critical medication coverage and verify administration.",
+      "attachedQuestionIds": [
+        "38e82d6d-5c64-4966-ab8b-3b2d1d223632",
+        "4bf44623-06bc-46d2-9c9e-e25f13755566",
+        "d6db34fe-3ebd-4d85-a405-66606b866772",
+        "4fc41313-a00e-4a06-8f82-a4e2d9294959"
+      ]
+    }
+  ]
+}
