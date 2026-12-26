@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "application": "Scrubs",
+  "examId": "nha-cpt",
+  "environment": "released",
+  "browser": "Connected normal Chrome for Library and direct route, separate ChatGPT in-app browser guest for actual free admission and rendered question",
+  "runtimeVersion": "2.8.0 (91)",
+  "url": "https://pathtoscrubs.com/app/#/topic-selection/nha-cpt",
+  "checkedAt": "2026-12-26T06:29:37.363860+00:00",
+  "visibleCount": 600,
+  "checks": {
+    "libraryFound": true,
+    "exactBankLaunch": true,
+    "questionServing": true,
+    "renderSmoke": true
+  },
+  "guestPractice": {
+    "topicId": "t3",
+    "sourceId": "nha_nha-cpt_t3_s7_lo1_COMPARE-MCQ-P",
+    "questionPosition": 1,
+    "sessionSize": 10,
+    "observedChoicesSourcePositions": [
+      1,
+      0,
+      2,
+      3
+    ],
+    "correctDisplayLetter": "C",
+    "rationalesAndGeneralExplanationMatched": true,
+    "sourceRecordSha256": "6ab7c1cfb830a4523e2d342459b1e32597c83bb95fae2e03a35a7d0a9d8efabb",
+    "exactRecreatedTopicPoolMember": true,
+    "guestStartedOneSession": true,
+    "guestAnsweredOneQuestion": true,
+    "noFullSessionSubmitted": true,
+    "guestTabClosed": true,
+    "existingChromeDraftAndAllowancesPreserved": true
+  },
+  "entryEvidence": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/app-entry-verification.json",
+    "sha256": "345b34b97355543e508dd88c6f6f51d21c8626ce2d998c70085c690f4903de91"
+  },
+  "poolEvidence": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/publication/recreated-pools.json",
+    "sha256": "63f606b746f091dd72f19d7269b8799bed32935421505e6ae8c193f7f5048801"
+  }
+}

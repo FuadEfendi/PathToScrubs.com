@@ -1,0 +1,29 @@
+{
+  "status": "browser_published_verified",
+  "method": "browser",
+  "checkedAtUtc": "2026-12-26T06:30:52.433547+00:00",
+  "releaseKey": "qbank:scrubs:nha-cpt:release-2026-12-26",
+  "resharedCompanyPost": "urn:li:share:7542476839362166784",
+  "companyPermalink": "https://www.linkedin.com/feed/update/urn:li:share:7542476839362166784/",
+  "authorProfile": "https://www.linkedin.com/in/fuadefendi/",
+  "message": "A correct tube is only part of a collection decision. Timing, fill volume and observations at the puncture site can all change the next step. These side-by-side phlebotomy questions give learners practice making that judgment.",
+  "messageSha256": "a6f9640dd2b01742a71fa9969883393e2813771bc3cb759007ae1c39c3cf4d6c",
+  "personalStatus": "complete",
+  "postUrl": "https://www.linkedin.com/feed/update/urn:li:share:7542477092739891200/",
+  "verifiedAtUtc": "2026-12-26T06:32:31.869138+00:00",
+  "sentenceCount": 3,
+  "embeddedCompanyActivityAlias": "https://www.linkedin.com/feed/update/urn:li:activity:7542476840368721920/",
+  "checks": {
+    "authorAndPublicAudience": true,
+    "reviewedPersonalNote": true,
+    "embeddedTokenizerCompanyPost": true,
+    "directPermalinkReadback": true,
+    "benefitAndTeaserReviewed": true
+  },
+  "observations": [
+    "Owner profile and recent activity checked before creation, no exact CPT parent repost.",
+    "Composer showed Fuad Efendi, Anyone, reviewed note and correct embedded Tokenizer Inc. parent; submitted once and saw Repost successful.",
+    "Refreshed owner activity displayed new exact note and exact company share link. Copied short permalink and reopened, verified owner author and public globe, exact note and embedded company card. Resolved embedded activity alias to identical company author, caption and direct app article. Reopened stable personal share URL successfully.",
+    "Both owned Chrome tabs closed and verified absent."
+  ]
+}

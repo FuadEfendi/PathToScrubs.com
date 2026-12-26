@@ -1,0 +1,36 @@
+{
+  "owner": "scrubs-coverage-3f3aa4e2-ed08-4f5a-a4de-e51f3d8aa617",
+  "reviewedAtUtc": "2026-12-26T06:30:06.142909+00:00",
+  "planSha256": "f3b7327bedf9b5c01b05c9b4ef59691819825fb8840254d3b1d1aa83bcd077b3",
+  "evidencePath": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/fa33e0e2936befb884c7187ecb12bf48777f328a1c5d00e0a2f8c41cf4829259/editorial.json",
+  "evidenceSha256": "76458372452677a446ea2b5b96adebe4243a438ca710d15f0c23998f7a445c01",
+  "announcementChecks": {
+    "kind": "expansion",
+    "subject": "NHA CPT Phlebotomy",
+    "benefit": "Practise comparing collection decisions using specimen requirements, safety evidence and usable volumes",
+    "teaser": "Which reference line matters?",
+    "personalShareRequired": true,
+    "counts": {
+      "corrections": 0,
+      "removals": 0,
+      "restorations": 0,
+      "previous": 300,
+      "additions": 300,
+      "replacements": 0
+    },
+    "receiptCountsChecked": [
+      "additions",
+      "replacements",
+      "total"
+    ],
+    "total": 600,
+    "unit": "questions",
+    "sampleIdentity": {
+      "url": "https://pathtoscrubs.com/exams/nha-cpt/free-practice-exam/#question-nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+      "itemAnchor": "question-nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+      "sourceId": "nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+      "sourceHash": "3235f26fe9362865b7fe9e11a78d4001cce07aa663569c4ab1a7b81e03473c3f",
+      "renderedSha256": "8e8228c2e49618dc4b02d247fb7ef1d4aaa8a9d5c6f9c437498e35c3e50fca1a"
+    }
+  }
+}

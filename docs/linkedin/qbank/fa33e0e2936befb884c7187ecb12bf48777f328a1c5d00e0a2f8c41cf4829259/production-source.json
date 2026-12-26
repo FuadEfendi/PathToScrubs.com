@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "checkedAtUtc": "2026-12-26T06:29:44.027480+00:00",
+  "pages": {
+    "hub": {
+      "url": "https://pathtoscrubs.com/exams/nha-cpt/",
+      "sha256": "1730e9ab54b23c803e8524582eed4be98b1be23d8e8078b4853c0f227581b8bb"
+    },
+    "update": {
+      "url": "https://pathtoscrubs.com/exams/nha-cpt/updates/#release-2026-12-26",
+      "sha256": "3858de993c6af5d65fc94de5fe584ee20a3354bacb61c54c8d080a227f9f2e9e"
+    },
+    "sample": {
+      "url": "https://pathtoscrubs.com/exams/nha-cpt/free-practice-exam/#question-nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+      "sha256": "d67b791df003e5eacbcc7a692b54fa181b29c7660031b167db0dfb34d2ff8c77",
+      "sampleIdentity": {
+        "url": "https://pathtoscrubs.com/exams/nha-cpt/free-practice-exam/#question-nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+        "itemAnchor": "question-nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+        "sourceId": "nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+        "sourceHash": "3235f26fe9362865b7fe9e11a78d4001cce07aa663569c4ab1a7b81e03473c3f",
+        "renderedSha256": "8e8228c2e49618dc4b02d247fb7ef1d4aaa8a9d5c6f9c437498e35c3e50fca1a"
+      }
+    },
+    "app": {
+      "url": "https://pathtoscrubs.com/app/#/topic-selection/nha-cpt",
+      "sha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+      "qualification": "HTTP entry only; route execution requires bound released-browser QA"
+    }
+  },
+  "image": {
+    "url": "https://pathtoscrubs.com/images/social/nha-cpt-02600b652a1b44e2.png",
+    "sha256": "0d35ea753991d7a1e10837f9513b3803ca8a304bf59426f37bbc0ebf6241f494",
+    "mime": "image/png",
+    "width": 1200,
+    "height": 630
+  }
+}

@@ -1,0 +1,1851 @@
+{
+  "checkedAtUtc": "2026-12-26T06:23:13.604Z",
+  "examId": "nha-cpt",
+  "scope": "local built website; exact canonical sample, rendered answers, rationales, SVGs, entry links and PDFs; no app runtime",
+  "canonicalSha256": "cf09021d81f78e7267b87cfdc85d015bf58158e5b9b52b4b4a74b4b3fea7268f",
+  "manifestSha256": "56a37770eb3dd8e27dfdf337736e4273f07eefcd93569c2b8c33e95d42b7f1ef",
+  "pageBundleSha256": "c4255a3beaa2de093d572e8eab82ee61a7efa50be036d5b9b36008836da18545",
+  "builtPageSha256": "d67b791df003e5eacbcc7a692b54fa181b29c7660031b167db0dfb34d2ff8c77",
+  "bankCount": 600,
+  "selected": 10,
+  "retained": 6,
+  "replaced": 4,
+  "keys": "BDCACBADBD",
+  "canonicalExportMatches": true,
+  "diagrams": [
+    {
+      "questionId": "nha_nha-cpt_t1_s5_lo1_COMPARE-MCQ-P",
+      "id": "visual_8fce1535449c7dbf3b4415a1",
+      "href": "/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-ea6e44477f77acc956773749e2bc2e8a408f4dc774fcb8a6d213479f9fc44690.svg",
+      "hash": "ea6e44477f77acc956773749e2bc2e8a408f4dc774fcb8a6d213479f9fc44690",
+      "sourceHash": "8fce1535449c7dbf3b4415a186dc07d2576dfb9ab60a53936b794c7f0b80100c",
+      "alt": "At Chair 1, the wall opening is 50 cm from the draw position along a clear path, and the cart opening is 40 cm away on the other side of the patient. At Chair 2, the wall opening is 75 cm away and the cart opening is 45 cm away, both along clear paths."
+    },
+    {
+      "questionId": "nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+      "id": "visual_6865fbab07ac44076acbaf69",
+      "href": "/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-bff51382a0d3b097e0e9d26c22c75c391bb849e1df6427be7998093a15426644.svg",
+      "hash": "bff51382a0d3b097e0e9d26c22c75c391bb849e1df6427be7998093a15426644",
+      "sourceHash": "6865fbab07ac44076acbaf69c168daf79be018e21e21dff624a398030827c002",
+      "alt": "Two side-view schematics show a straight needle and an aligned evacuated tube in its holder. In setup P, the 25° arc runs from the skin surface to the needle shaft, and the bevel faces the skin. In setup Q, the 25° arc runs from the perpendicular guide to the needle shaft, and the bevel faces away from the skin."
+    },
+    {
+      "questionId": "nha_nha-cpt_t4_s3_lo2_COMPARE-MCQ-P",
+      "id": "visual_702cc6bfc36c8c92e53fcb07",
+      "href": "/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-2b0f2c0804a26e6e2ed5caed1594d91f6daf4087a6b98ab65326900e3c850e81.svg",
+      "hash": "2b0f2c0804a26e6e2ed5caed1594d91f6daf4087a6b98ab65326900e3c850e81",
+      "sourceHash": "702cc6bfc36c8c92e53fcb07be9229612dca2ebb7ebc3308bb97889bf14c2611",
+      "alt": "Spot A is shaded to the circle boundary on both sides. Spot B is shaded to the boundary and has an inner ring on both sides. Spot C is shaded to the boundary on the front and has a smaller shaded patch on the reverse."
+    }
+  ],
+  "pdfs": [
+    {
+      "href": "/exams/nha-cpt/cheat-sheet/nha-cpt-cheat-sheet.pdf",
+      "kind": "cheat-sheet-compact",
+      "hash": "3cff61fcfbd7a93c2e0b597a4125f17230693d4098434254a6f604220e1d9e6e",
+      "pages": 6,
+      "matchesPriorAcceptedBytes": true
+    },
+    {
+      "href": "/exams/nha-cpt/cheat-sheet/nha-cpt-cheat-sheet-full.pdf",
+      "kind": "cheat-sheet-full",
+      "hash": "b0da2dac37f82de03307c61d1f661c8c72bd5c2f8e090fa2a52528cf4d3d0625",
+      "pages": 32,
+      "matchesPriorAcceptedBytes": true
+    }
+  ],
+  "checks": [
+    {
+      "width": 320,
+      "theme": "light",
+      "questions": [
+        {
+          "questionId": "nha_nha-cpt_t1_s2_lo6_APPLY-MCQ-P",
+          "sourceHash": "c01867914eadd93148b9c0c6f3ad756470fc777be595b7d4ae76dc6f94be9b47",
+          "key": "B",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t1_s3_lo1_APPLY-MCQ-P",
+          "sourceHash": "4a401c3f8ae024af3dc3806d1d98714f4d348907ab6c54e38fc01c29890d5fd3",
+          "key": "D",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t1_s5_lo1_COMPARE-MCQ-P",
+          "sourceHash": "9645734940146cb99f4d352bcc4b8192c6e0283a6f805627048c2147d2d67f88",
+          "key": "C",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t2_s1_lo1_APPLY-MCQ-P",
+          "sourceHash": "c6fe491952953a4f58f6d4215786bf8f685c0992c21eb2f6c7f01b14cd2084d9",
+          "key": "A",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t2_s2_lo8_APPLY-MCQ-P",
+          "sourceHash": "88b2e648162e71718b217686b02dfe45002e5917db9d186ea47d9fde2847c07d",
+          "key": "C",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t3_s1_lo7_APPLY-MCQ-P",
+          "sourceHash": "8acb95c658b7dbe2f8821215e3b63f85da11daf462c4022f2d880496aa6c79c1",
+          "key": "B",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+          "sourceHash": "3235f26fe9362865b7fe9e11a78d4001cce07aa663569c4ab1a7b81e03473c3f",
+          "key": "A",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t3_s8_lo5_APPLY-MCQ-P",
+          "sourceHash": "34190f3c88ed040f1a77ce4ba284a7a09cf55fe8be8c89aa47049e5360627419",
+          "key": "D",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t4_s3_lo2_COMPARE-MCQ-P",
+          "sourceHash": "aefa670cb3688b8e53f587f7ba7eff7a1c298477e1556ae103630b3d112e5e73",
+          "key": "B",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t5_s2_lo3_COMPARE-MCQ-P",
+          "sourceHash": "dcb75112763a31ea9e0c37e1b8df12618f0c4c6f28e18dbb98e19c957a089eab",
+          "key": "D",
+          "exactOptions": 4,
+          "exactRationales": 4
+        }
+      ],
+      "figures": [
+        {
+          "questionId": "nha_nha-cpt_t1_s5_lo1_COMPARE-MCQ-P",
+          "id": "visual_8fce1535449c7dbf3b4415a1",
+          "href": "/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-ea6e44477f77acc956773749e2bc2e8a408f4dc774fcb8a6d213479f9fc44690.svg",
+          "hash": "ea6e44477f77acc956773749e2bc2e8a408f4dc774fcb8a6d213479f9fc44690",
+          "sourceHash": "8fce1535449c7dbf3b4415a186dc07d2576dfb9ab60a53936b794c7f0b80100c",
+          "alt": "At Chair 1, the wall opening is 50 cm from the draw position along a clear path, and the cart opening is 40 cm away on the other side of the patient. At Chair 2, the wall opening is 75 cm away and the cart opening is 45 cm away, both along clear paths.",
+          "metrics": {
+            "width": 298,
+            "scrollWidth": 298,
+            "svgWidth": 298,
+            "labels": [
+              {
+                "text": "Chair 1",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "17px"
+              },
+              {
+                "text": "Patient",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Wall container",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Cart container",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Draw position",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "50 cm",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "40 cm",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Chair 2",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "17px"
+              },
+              {
+                "text": "Patient",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Wall container",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Cart container",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Draw position",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "75 cm",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "45 cm",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              }
+            ],
+            "theme": "light"
+          }
+        },
+        {
+          "questionId": "nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+          "id": "visual_6865fbab07ac44076acbaf69",
+          "href": "/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-bff51382a0d3b097e0e9d26c22c75c391bb849e1df6427be7998093a15426644.svg",
+          "hash": "bff51382a0d3b097e0e9d26c22c75c391bb849e1df6427be7998093a15426644",
+          "sourceHash": "6865fbab07ac44076acbaf69c168daf79be018e21e21dff624a398030827c002",
+          "alt": "Two side-view schematics show a straight needle and an aligned evacuated tube in its holder. In setup P, the 25° arc runs from the skin surface to the needle shaft, and the bevel faces the skin. In setup Q, the 25° arc runs from the perpendicular guide to the needle shaft, and the bevel faces away from the skin.",
+          "metrics": {
+            "width": 298,
+            "scrollWidth": 298,
+            "svgWidth": 298,
+            "labels": [
+              {
+                "text": "Setup P",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "16px"
+              },
+              {
+                "text": "Skin surface",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "25°",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Bevel faces skin",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Setup Q",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "16px"
+              },
+              {
+                "text": "Skin surface",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "25°",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Perpendicular",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "to skin",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Bevel faces away",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              }
+            ],
+            "theme": "light"
+          }
+        },
+        {
+          "questionId": "nha_nha-cpt_t4_s3_lo2_COMPARE-MCQ-P",
+          "id": "visual_702cc6bfc36c8c92e53fcb07",
+          "href": "/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-2b0f2c0804a26e6e2ed5caed1594d91f6daf4087a6b98ab65326900e3c850e81.svg",
+          "hash": "2b0f2c0804a26e6e2ed5caed1594d91f6daf4087a6b98ab65326900e3c850e81",
+          "sourceHash": "702cc6bfc36c8c92e53fcb07be9229612dca2ebb7ebc3308bb97889bf14c2611",
+          "alt": "Spot A is shaded to the circle boundary on both sides. Spot B is shaded to the boundary and has an inner ring on both sides. Spot C is shaded to the boundary on the front and has a smaller shaded patch on the reverse.",
+          "metrics": {
+            "width": 298,
+            "scrollWidth": 298,
+            "svgWidth": 298,
+            "labels": [
+              {
+                "text": "Filter-paper model | front / reverse",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "30px"
+              },
+              {
+                "text": "Front",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "28px"
+              },
+              {
+                "text": "Reverse",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "28px"
+              },
+              {
+                "text": "A",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "32px"
+              },
+              {
+                "text": "B",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "32px"
+              },
+              {
+                "text": "C",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "32px"
+              },
+              {
+                "text": "Neutral patterns; not patient specimens.",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "28px"
+              }
+            ],
+            "theme": "light"
+          }
+        }
+      ],
+      "math": 3,
+      "mathML": 3,
+      "practiceLinks": [
+        {
+          "href": "http://127.0.0.1:64429/app/?landing_exam_id=nha-cpt&landing_app_family=scrubs&landing_page=%2Fexams%2Fnha-cpt%2Ffree-practice-exam%2F#/topic-selection/nha-cpt?autoFavorite=1",
+          "label": "Practice by topic\nAdds to Favorites"
+        },
+        {
+          "href": "http://127.0.0.1:64429/app/?landing_exam_id=nha-cpt&landing_app_family=scrubs&landing_page=%2Fexams%2Fnha-cpt%2Ffree-practice-exam%2F#/topic-selection/nha-cpt",
+          "label": "Open NHA CPT topic selection"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 320,
+      "theme": "dark",
+      "questions": [
+        {
+          "questionId": "nha_nha-cpt_t1_s2_lo6_APPLY-MCQ-P",
+          "sourceHash": "c01867914eadd93148b9c0c6f3ad756470fc777be595b7d4ae76dc6f94be9b47",
+          "key": "B",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t1_s3_lo1_APPLY-MCQ-P",
+          "sourceHash": "4a401c3f8ae024af3dc3806d1d98714f4d348907ab6c54e38fc01c29890d5fd3",
+          "key": "D",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t1_s5_lo1_COMPARE-MCQ-P",
+          "sourceHash": "9645734940146cb99f4d352bcc4b8192c6e0283a6f805627048c2147d2d67f88",
+          "key": "C",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t2_s1_lo1_APPLY-MCQ-P",
+          "sourceHash": "c6fe491952953a4f58f6d4215786bf8f685c0992c21eb2f6c7f01b14cd2084d9",
+          "key": "A",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t2_s2_lo8_APPLY-MCQ-P",
+          "sourceHash": "88b2e648162e71718b217686b02dfe45002e5917db9d186ea47d9fde2847c07d",
+          "key": "C",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t3_s1_lo7_APPLY-MCQ-P",
+          "sourceHash": "8acb95c658b7dbe2f8821215e3b63f85da11daf462c4022f2d880496aa6c79c1",
+          "key": "B",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+          "sourceHash": "3235f26fe9362865b7fe9e11a78d4001cce07aa663569c4ab1a7b81e03473c3f",
+          "key": "A",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t3_s8_lo5_APPLY-MCQ-P",
+          "sourceHash": "34190f3c88ed040f1a77ce4ba284a7a09cf55fe8be8c89aa47049e5360627419",
+          "key": "D",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t4_s3_lo2_COMPARE-MCQ-P",
+          "sourceHash": "aefa670cb3688b8e53f587f7ba7eff7a1c298477e1556ae103630b3d112e5e73",
+          "key": "B",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t5_s2_lo3_COMPARE-MCQ-P",
+          "sourceHash": "dcb75112763a31ea9e0c37e1b8df12618f0c4c6f28e18dbb98e19c957a089eab",
+          "key": "D",
+          "exactOptions": 4,
+          "exactRationales": 4
+        }
+      ],
+      "figures": [
+        {
+          "questionId": "nha_nha-cpt_t1_s5_lo1_COMPARE-MCQ-P",
+          "id": "visual_8fce1535449c7dbf3b4415a1",
+          "href": "/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-ea6e44477f77acc956773749e2bc2e8a408f4dc774fcb8a6d213479f9fc44690.svg",
+          "hash": "ea6e44477f77acc956773749e2bc2e8a408f4dc774fcb8a6d213479f9fc44690",
+          "sourceHash": "8fce1535449c7dbf3b4415a186dc07d2576dfb9ab60a53936b794c7f0b80100c",
+          "alt": "At Chair 1, the wall opening is 50 cm from the draw position along a clear path, and the cart opening is 40 cm away on the other side of the patient. At Chair 2, the wall opening is 75 cm away and the cart opening is 45 cm away, both along clear paths.",
+          "metrics": {
+            "width": 298,
+            "scrollWidth": 298,
+            "svgWidth": 298,
+            "labels": [
+              {
+                "text": "Chair 1",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "17px"
+              },
+              {
+                "text": "Patient",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Wall container",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Cart container",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Draw position",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "50 cm",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "40 cm",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Chair 2",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "17px"
+              },
+              {
+                "text": "Patient",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Wall container",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Cart container",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Draw position",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "75 cm",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "45 cm",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              }
+            ],
+            "theme": "dark"
+          }
+        },
+        {
+          "questionId": "nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+          "id": "visual_6865fbab07ac44076acbaf69",
+          "href": "/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-bff51382a0d3b097e0e9d26c22c75c391bb849e1df6427be7998093a15426644.svg",
+          "hash": "bff51382a0d3b097e0e9d26c22c75c391bb849e1df6427be7998093a15426644",
+          "sourceHash": "6865fbab07ac44076acbaf69c168daf79be018e21e21dff624a398030827c002",
+          "alt": "Two side-view schematics show a straight needle and an aligned evacuated tube in its holder. In setup P, the 25° arc runs from the skin surface to the needle shaft, and the bevel faces the skin. In setup Q, the 25° arc runs from the perpendicular guide to the needle shaft, and the bevel faces away from the skin.",
+          "metrics": {
+            "width": 298,
+            "scrollWidth": 298,
+            "svgWidth": 298,
+            "labels": [
+              {
+                "text": "Setup P",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "16px"
+              },
+              {
+                "text": "Skin surface",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "25°",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Bevel faces skin",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Setup Q",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "16px"
+              },
+              {
+                "text": "Skin surface",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "25°",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Perpendicular",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "to skin",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Bevel faces away",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              }
+            ],
+            "theme": "dark"
+          }
+        },
+        {
+          "questionId": "nha_nha-cpt_t4_s3_lo2_COMPARE-MCQ-P",
+          "id": "visual_702cc6bfc36c8c92e53fcb07",
+          "href": "/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-2b0f2c0804a26e6e2ed5caed1594d91f6daf4087a6b98ab65326900e3c850e81.svg",
+          "hash": "2b0f2c0804a26e6e2ed5caed1594d91f6daf4087a6b98ab65326900e3c850e81",
+          "sourceHash": "702cc6bfc36c8c92e53fcb07be9229612dca2ebb7ebc3308bb97889bf14c2611",
+          "alt": "Spot A is shaded to the circle boundary on both sides. Spot B is shaded to the boundary and has an inner ring on both sides. Spot C is shaded to the boundary on the front and has a smaller shaded patch on the reverse.",
+          "metrics": {
+            "width": 298,
+            "scrollWidth": 298,
+            "svgWidth": 298,
+            "labels": [
+              {
+                "text": "Filter-paper model | front / reverse",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "30px"
+              },
+              {
+                "text": "Front",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "28px"
+              },
+              {
+                "text": "Reverse",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "28px"
+              },
+              {
+                "text": "A",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "32px"
+              },
+              {
+                "text": "B",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "32px"
+              },
+              {
+                "text": "C",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "32px"
+              },
+              {
+                "text": "Neutral patterns; not patient specimens.",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "28px"
+              }
+            ],
+            "theme": "dark"
+          }
+        }
+      ],
+      "math": 3,
+      "mathML": 3,
+      "practiceLinks": [
+        {
+          "href": "http://127.0.0.1:64429/app/?landing_exam_id=nha-cpt&landing_app_family=scrubs&landing_page=%2Fexams%2Fnha-cpt%2Ffree-practice-exam%2F#/topic-selection/nha-cpt?autoFavorite=1",
+          "label": "Practice by topic\nAdds to Favorites"
+        },
+        {
+          "href": "http://127.0.0.1:64429/app/?landing_exam_id=nha-cpt&landing_app_family=scrubs&landing_page=%2Fexams%2Fnha-cpt%2Ffree-practice-exam%2F#/topic-selection/nha-cpt",
+          "label": "Open NHA CPT topic selection"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "questions": [
+        {
+          "questionId": "nha_nha-cpt_t1_s2_lo6_APPLY-MCQ-P",
+          "sourceHash": "c01867914eadd93148b9c0c6f3ad756470fc777be595b7d4ae76dc6f94be9b47",
+          "key": "B",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t1_s3_lo1_APPLY-MCQ-P",
+          "sourceHash": "4a401c3f8ae024af3dc3806d1d98714f4d348907ab6c54e38fc01c29890d5fd3",
+          "key": "D",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t1_s5_lo1_COMPARE-MCQ-P",
+          "sourceHash": "9645734940146cb99f4d352bcc4b8192c6e0283a6f805627048c2147d2d67f88",
+          "key": "C",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t2_s1_lo1_APPLY-MCQ-P",
+          "sourceHash": "c6fe491952953a4f58f6d4215786bf8f685c0992c21eb2f6c7f01b14cd2084d9",
+          "key": "A",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t2_s2_lo8_APPLY-MCQ-P",
+          "sourceHash": "88b2e648162e71718b217686b02dfe45002e5917db9d186ea47d9fde2847c07d",
+          "key": "C",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t3_s1_lo7_APPLY-MCQ-P",
+          "sourceHash": "8acb95c658b7dbe2f8821215e3b63f85da11daf462c4022f2d880496aa6c79c1",
+          "key": "B",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+          "sourceHash": "3235f26fe9362865b7fe9e11a78d4001cce07aa663569c4ab1a7b81e03473c3f",
+          "key": "A",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t3_s8_lo5_APPLY-MCQ-P",
+          "sourceHash": "34190f3c88ed040f1a77ce4ba284a7a09cf55fe8be8c89aa47049e5360627419",
+          "key": "D",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t4_s3_lo2_COMPARE-MCQ-P",
+          "sourceHash": "aefa670cb3688b8e53f587f7ba7eff7a1c298477e1556ae103630b3d112e5e73",
+          "key": "B",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t5_s2_lo3_COMPARE-MCQ-P",
+          "sourceHash": "dcb75112763a31ea9e0c37e1b8df12618f0c4c6f28e18dbb98e19c957a089eab",
+          "key": "D",
+          "exactOptions": 4,
+          "exactRationales": 4
+        }
+      ],
+      "figures": [
+        {
+          "questionId": "nha_nha-cpt_t1_s5_lo1_COMPARE-MCQ-P",
+          "id": "visual_8fce1535449c7dbf3b4415a1",
+          "href": "/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-ea6e44477f77acc956773749e2bc2e8a408f4dc774fcb8a6d213479f9fc44690.svg",
+          "hash": "ea6e44477f77acc956773749e2bc2e8a408f4dc774fcb8a6d213479f9fc44690",
+          "sourceHash": "8fce1535449c7dbf3b4415a186dc07d2576dfb9ab60a53936b794c7f0b80100c",
+          "alt": "At Chair 1, the wall opening is 50 cm from the draw position along a clear path, and the cart opening is 40 cm away on the other side of the patient. At Chair 2, the wall opening is 75 cm away and the cart opening is 45 cm away, both along clear paths.",
+          "metrics": {
+            "width": 368,
+            "scrollWidth": 368,
+            "svgWidth": 360,
+            "labels": [
+              {
+                "text": "Chair 1",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "17px"
+              },
+              {
+                "text": "Patient",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Wall container",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Cart container",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Draw position",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "50 cm",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "40 cm",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Chair 2",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "17px"
+              },
+              {
+                "text": "Patient",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Wall container",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Cart container",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Draw position",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "75 cm",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "45 cm",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              }
+            ],
+            "theme": "light"
+          }
+        },
+        {
+          "questionId": "nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+          "id": "visual_6865fbab07ac44076acbaf69",
+          "href": "/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-bff51382a0d3b097e0e9d26c22c75c391bb849e1df6427be7998093a15426644.svg",
+          "hash": "bff51382a0d3b097e0e9d26c22c75c391bb849e1df6427be7998093a15426644",
+          "sourceHash": "6865fbab07ac44076acbaf69c168daf79be018e21e21dff624a398030827c002",
+          "alt": "Two side-view schematics show a straight needle and an aligned evacuated tube in its holder. In setup P, the 25° arc runs from the skin surface to the needle shaft, and the bevel faces the skin. In setup Q, the 25° arc runs from the perpendicular guide to the needle shaft, and the bevel faces away from the skin.",
+          "metrics": {
+            "width": 368,
+            "scrollWidth": 368,
+            "svgWidth": 320,
+            "labels": [
+              {
+                "text": "Setup P",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "16px"
+              },
+              {
+                "text": "Skin surface",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "25°",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Bevel faces skin",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Setup Q",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "16px"
+              },
+              {
+                "text": "Skin surface",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "25°",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Perpendicular",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "to skin",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Bevel faces away",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              }
+            ],
+            "theme": "light"
+          }
+        },
+        {
+          "questionId": "nha_nha-cpt_t4_s3_lo2_COMPARE-MCQ-P",
+          "id": "visual_702cc6bfc36c8c92e53fcb07",
+          "href": "/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-2b0f2c0804a26e6e2ed5caed1594d91f6daf4087a6b98ab65326900e3c850e81.svg",
+          "hash": "2b0f2c0804a26e6e2ed5caed1594d91f6daf4087a6b98ab65326900e3c850e81",
+          "sourceHash": "702cc6bfc36c8c92e53fcb07be9229612dca2ebb7ebc3308bb97889bf14c2611",
+          "alt": "Spot A is shaded to the circle boundary on both sides. Spot B is shaded to the boundary and has an inner ring on both sides. Spot C is shaded to the boundary on the front and has a smaller shaded patch on the reverse.",
+          "metrics": {
+            "width": 368,
+            "scrollWidth": 368,
+            "svgWidth": 368,
+            "labels": [
+              {
+                "text": "Filter-paper model | front / reverse",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "30px"
+              },
+              {
+                "text": "Front",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "28px"
+              },
+              {
+                "text": "Reverse",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "28px"
+              },
+              {
+                "text": "A",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "32px"
+              },
+              {
+                "text": "B",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "32px"
+              },
+              {
+                "text": "C",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "32px"
+              },
+              {
+                "text": "Neutral patterns; not patient specimens.",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "28px"
+              }
+            ],
+            "theme": "light"
+          }
+        }
+      ],
+      "math": 3,
+      "mathML": 3,
+      "practiceLinks": [
+        {
+          "href": "http://127.0.0.1:64429/app/?landing_exam_id=nha-cpt&landing_app_family=scrubs&landing_page=%2Fexams%2Fnha-cpt%2Ffree-practice-exam%2F#/topic-selection/nha-cpt?autoFavorite=1",
+          "label": "Practice by topic\nAdds to Favorites"
+        },
+        {
+          "href": "http://127.0.0.1:64429/app/?landing_exam_id=nha-cpt&landing_app_family=scrubs&landing_page=%2Fexams%2Fnha-cpt%2Ffree-practice-exam%2F#/topic-selection/nha-cpt",
+          "label": "Open NHA CPT topic selection"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "questions": [
+        {
+          "questionId": "nha_nha-cpt_t1_s2_lo6_APPLY-MCQ-P",
+          "sourceHash": "c01867914eadd93148b9c0c6f3ad756470fc777be595b7d4ae76dc6f94be9b47",
+          "key": "B",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t1_s3_lo1_APPLY-MCQ-P",
+          "sourceHash": "4a401c3f8ae024af3dc3806d1d98714f4d348907ab6c54e38fc01c29890d5fd3",
+          "key": "D",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t1_s5_lo1_COMPARE-MCQ-P",
+          "sourceHash": "9645734940146cb99f4d352bcc4b8192c6e0283a6f805627048c2147d2d67f88",
+          "key": "C",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t2_s1_lo1_APPLY-MCQ-P",
+          "sourceHash": "c6fe491952953a4f58f6d4215786bf8f685c0992c21eb2f6c7f01b14cd2084d9",
+          "key": "A",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t2_s2_lo8_APPLY-MCQ-P",
+          "sourceHash": "88b2e648162e71718b217686b02dfe45002e5917db9d186ea47d9fde2847c07d",
+          "key": "C",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t3_s1_lo7_APPLY-MCQ-P",
+          "sourceHash": "8acb95c658b7dbe2f8821215e3b63f85da11daf462c4022f2d880496aa6c79c1",
+          "key": "B",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+          "sourceHash": "3235f26fe9362865b7fe9e11a78d4001cce07aa663569c4ab1a7b81e03473c3f",
+          "key": "A",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t3_s8_lo5_APPLY-MCQ-P",
+          "sourceHash": "34190f3c88ed040f1a77ce4ba284a7a09cf55fe8be8c89aa47049e5360627419",
+          "key": "D",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t4_s3_lo2_COMPARE-MCQ-P",
+          "sourceHash": "aefa670cb3688b8e53f587f7ba7eff7a1c298477e1556ae103630b3d112e5e73",
+          "key": "B",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t5_s2_lo3_COMPARE-MCQ-P",
+          "sourceHash": "dcb75112763a31ea9e0c37e1b8df12618f0c4c6f28e18dbb98e19c957a089eab",
+          "key": "D",
+          "exactOptions": 4,
+          "exactRationales": 4
+        }
+      ],
+      "figures": [
+        {
+          "questionId": "nha_nha-cpt_t1_s5_lo1_COMPARE-MCQ-P",
+          "id": "visual_8fce1535449c7dbf3b4415a1",
+          "href": "/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-ea6e44477f77acc956773749e2bc2e8a408f4dc774fcb8a6d213479f9fc44690.svg",
+          "hash": "ea6e44477f77acc956773749e2bc2e8a408f4dc774fcb8a6d213479f9fc44690",
+          "sourceHash": "8fce1535449c7dbf3b4415a186dc07d2576dfb9ab60a53936b794c7f0b80100c",
+          "alt": "At Chair 1, the wall opening is 50 cm from the draw position along a clear path, and the cart opening is 40 cm away on the other side of the patient. At Chair 2, the wall opening is 75 cm away and the cart opening is 45 cm away, both along clear paths.",
+          "metrics": {
+            "width": 368,
+            "scrollWidth": 368,
+            "svgWidth": 360,
+            "labels": [
+              {
+                "text": "Chair 1",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "17px"
+              },
+              {
+                "text": "Patient",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Wall container",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Cart container",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Draw position",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "50 cm",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "40 cm",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Chair 2",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "17px"
+              },
+              {
+                "text": "Patient",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Wall container",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Cart container",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Draw position",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "75 cm",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "45 cm",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              }
+            ],
+            "theme": "dark"
+          }
+        },
+        {
+          "questionId": "nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+          "id": "visual_6865fbab07ac44076acbaf69",
+          "href": "/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-bff51382a0d3b097e0e9d26c22c75c391bb849e1df6427be7998093a15426644.svg",
+          "hash": "bff51382a0d3b097e0e9d26c22c75c391bb849e1df6427be7998093a15426644",
+          "sourceHash": "6865fbab07ac44076acbaf69c168daf79be018e21e21dff624a398030827c002",
+          "alt": "Two side-view schematics show a straight needle and an aligned evacuated tube in its holder. In setup P, the 25° arc runs from the skin surface to the needle shaft, and the bevel faces the skin. In setup Q, the 25° arc runs from the perpendicular guide to the needle shaft, and the bevel faces away from the skin.",
+          "metrics": {
+            "width": 368,
+            "scrollWidth": 368,
+            "svgWidth": 320,
+            "labels": [
+              {
+                "text": "Setup P",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "16px"
+              },
+              {
+                "text": "Skin surface",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "25°",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Bevel faces skin",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Setup Q",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "16px"
+              },
+              {
+                "text": "Skin surface",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "25°",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Perpendicular",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "to skin",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Bevel faces away",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              }
+            ],
+            "theme": "dark"
+          }
+        },
+        {
+          "questionId": "nha_nha-cpt_t4_s3_lo2_COMPARE-MCQ-P",
+          "id": "visual_702cc6bfc36c8c92e53fcb07",
+          "href": "/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-2b0f2c0804a26e6e2ed5caed1594d91f6daf4087a6b98ab65326900e3c850e81.svg",
+          "hash": "2b0f2c0804a26e6e2ed5caed1594d91f6daf4087a6b98ab65326900e3c850e81",
+          "sourceHash": "702cc6bfc36c8c92e53fcb07be9229612dca2ebb7ebc3308bb97889bf14c2611",
+          "alt": "Spot A is shaded to the circle boundary on both sides. Spot B is shaded to the boundary and has an inner ring on both sides. Spot C is shaded to the boundary on the front and has a smaller shaded patch on the reverse.",
+          "metrics": {
+            "width": 368,
+            "scrollWidth": 368,
+            "svgWidth": 368,
+            "labels": [
+              {
+                "text": "Filter-paper model | front / reverse",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "30px"
+              },
+              {
+                "text": "Front",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "28px"
+              },
+              {
+                "text": "Reverse",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "28px"
+              },
+              {
+                "text": "A",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "32px"
+              },
+              {
+                "text": "B",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "32px"
+              },
+              {
+                "text": "C",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "32px"
+              },
+              {
+                "text": "Neutral patterns; not patient specimens.",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "28px"
+              }
+            ],
+            "theme": "dark"
+          }
+        }
+      ],
+      "math": 3,
+      "mathML": 3,
+      "practiceLinks": [
+        {
+          "href": "http://127.0.0.1:64429/app/?landing_exam_id=nha-cpt&landing_app_family=scrubs&landing_page=%2Fexams%2Fnha-cpt%2Ffree-practice-exam%2F#/topic-selection/nha-cpt?autoFavorite=1",
+          "label": "Practice by topic\nAdds to Favorites"
+        },
+        {
+          "href": "http://127.0.0.1:64429/app/?landing_exam_id=nha-cpt&landing_app_family=scrubs&landing_page=%2Fexams%2Fnha-cpt%2Ffree-practice-exam%2F#/topic-selection/nha-cpt",
+          "label": "Open NHA CPT topic selection"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 1280,
+      "theme": "light",
+      "questions": [
+        {
+          "questionId": "nha_nha-cpt_t1_s2_lo6_APPLY-MCQ-P",
+          "sourceHash": "c01867914eadd93148b9c0c6f3ad756470fc777be595b7d4ae76dc6f94be9b47",
+          "key": "B",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t1_s3_lo1_APPLY-MCQ-P",
+          "sourceHash": "4a401c3f8ae024af3dc3806d1d98714f4d348907ab6c54e38fc01c29890d5fd3",
+          "key": "D",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t1_s5_lo1_COMPARE-MCQ-P",
+          "sourceHash": "9645734940146cb99f4d352bcc4b8192c6e0283a6f805627048c2147d2d67f88",
+          "key": "C",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t2_s1_lo1_APPLY-MCQ-P",
+          "sourceHash": "c6fe491952953a4f58f6d4215786bf8f685c0992c21eb2f6c7f01b14cd2084d9",
+          "key": "A",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t2_s2_lo8_APPLY-MCQ-P",
+          "sourceHash": "88b2e648162e71718b217686b02dfe45002e5917db9d186ea47d9fde2847c07d",
+          "key": "C",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t3_s1_lo7_APPLY-MCQ-P",
+          "sourceHash": "8acb95c658b7dbe2f8821215e3b63f85da11daf462c4022f2d880496aa6c79c1",
+          "key": "B",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+          "sourceHash": "3235f26fe9362865b7fe9e11a78d4001cce07aa663569c4ab1a7b81e03473c3f",
+          "key": "A",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t3_s8_lo5_APPLY-MCQ-P",
+          "sourceHash": "34190f3c88ed040f1a77ce4ba284a7a09cf55fe8be8c89aa47049e5360627419",
+          "key": "D",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t4_s3_lo2_COMPARE-MCQ-P",
+          "sourceHash": "aefa670cb3688b8e53f587f7ba7eff7a1c298477e1556ae103630b3d112e5e73",
+          "key": "B",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t5_s2_lo3_COMPARE-MCQ-P",
+          "sourceHash": "dcb75112763a31ea9e0c37e1b8df12618f0c4c6f28e18dbb98e19c957a089eab",
+          "key": "D",
+          "exactOptions": 4,
+          "exactRationales": 4
+        }
+      ],
+      "figures": [
+        {
+          "questionId": "nha_nha-cpt_t1_s5_lo1_COMPARE-MCQ-P",
+          "id": "visual_8fce1535449c7dbf3b4415a1",
+          "href": "/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-ea6e44477f77acc956773749e2bc2e8a408f4dc774fcb8a6d213479f9fc44690.svg",
+          "hash": "ea6e44477f77acc956773749e2bc2e8a408f4dc774fcb8a6d213479f9fc44690",
+          "sourceHash": "8fce1535449c7dbf3b4415a186dc07d2576dfb9ab60a53936b794c7f0b80100c",
+          "alt": "At Chair 1, the wall opening is 50 cm from the draw position along a clear path, and the cart opening is 40 cm away on the other side of the patient. At Chair 2, the wall opening is 75 cm away and the cart opening is 45 cm away, both along clear paths.",
+          "metrics": {
+            "width": 573,
+            "scrollWidth": 573,
+            "svgWidth": 360,
+            "labels": [
+              {
+                "text": "Chair 1",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "17px"
+              },
+              {
+                "text": "Patient",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Wall container",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Cart container",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Draw position",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "50 cm",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "40 cm",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Chair 2",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "17px"
+              },
+              {
+                "text": "Patient",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Wall container",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Cart container",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Draw position",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "75 cm",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "45 cm",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "15px"
+              }
+            ],
+            "theme": "light"
+          }
+        },
+        {
+          "questionId": "nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+          "id": "visual_6865fbab07ac44076acbaf69",
+          "href": "/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-bff51382a0d3b097e0e9d26c22c75c391bb849e1df6427be7998093a15426644.svg",
+          "hash": "bff51382a0d3b097e0e9d26c22c75c391bb849e1df6427be7998093a15426644",
+          "sourceHash": "6865fbab07ac44076acbaf69c168daf79be018e21e21dff624a398030827c002",
+          "alt": "Two side-view schematics show a straight needle and an aligned evacuated tube in its holder. In setup P, the 25° arc runs from the skin surface to the needle shaft, and the bevel faces the skin. In setup Q, the 25° arc runs from the perpendicular guide to the needle shaft, and the bevel faces away from the skin.",
+          "metrics": {
+            "width": 573,
+            "scrollWidth": 573,
+            "svgWidth": 320,
+            "labels": [
+              {
+                "text": "Setup P",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "16px"
+              },
+              {
+                "text": "Skin surface",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "25°",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Bevel faces skin",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Setup Q",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "16px"
+              },
+              {
+                "text": "Skin surface",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "25°",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Perpendicular",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "to skin",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Bevel faces away",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "14px"
+              }
+            ],
+            "theme": "light"
+          }
+        },
+        {
+          "questionId": "nha_nha-cpt_t4_s3_lo2_COMPARE-MCQ-P",
+          "id": "visual_702cc6bfc36c8c92e53fcb07",
+          "href": "/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-2b0f2c0804a26e6e2ed5caed1594d91f6daf4087a6b98ab65326900e3c850e81.svg",
+          "hash": "2b0f2c0804a26e6e2ed5caed1594d91f6daf4087a6b98ab65326900e3c850e81",
+          "sourceHash": "702cc6bfc36c8c92e53fcb07be9229612dca2ebb7ebc3308bb97889bf14c2611",
+          "alt": "Spot A is shaded to the circle boundary on both sides. Spot B is shaded to the boundary and has an inner ring on both sides. Spot C is shaded to the boundary on the front and has a smaller shaded patch on the reverse.",
+          "metrics": {
+            "width": 710,
+            "scrollWidth": 720,
+            "svgWidth": 720,
+            "labels": [
+              {
+                "text": "Filter-paper model | front / reverse",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "30px"
+              },
+              {
+                "text": "Front",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "28px"
+              },
+              {
+                "text": "Reverse",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "28px"
+              },
+              {
+                "text": "A",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "32px"
+              },
+              {
+                "text": "B",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "32px"
+              },
+              {
+                "text": "C",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "32px"
+              },
+              {
+                "text": "Neutral patterns; not patient specimens.",
+                "fill": "rgb(31, 41, 55)",
+                "fontSize": "28px"
+              }
+            ],
+            "theme": "light"
+          }
+        }
+      ],
+      "math": 3,
+      "mathML": 3,
+      "practiceLinks": [
+        {
+          "href": "http://127.0.0.1:64429/app/?landing_exam_id=nha-cpt&landing_app_family=scrubs&landing_page=%2Fexams%2Fnha-cpt%2Ffree-practice-exam%2F#/topic-selection/nha-cpt?autoFavorite=1",
+          "label": "Practice by topic\nAdds to Favorites"
+        },
+        {
+          "href": "http://127.0.0.1:64429/app/?landing_exam_id=nha-cpt&landing_app_family=scrubs&landing_page=%2Fexams%2Fnha-cpt%2Ffree-practice-exam%2F#/topic-selection/nha-cpt",
+          "label": "Open NHA CPT topic selection"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 1280,
+      "theme": "dark",
+      "questions": [
+        {
+          "questionId": "nha_nha-cpt_t1_s2_lo6_APPLY-MCQ-P",
+          "sourceHash": "c01867914eadd93148b9c0c6f3ad756470fc777be595b7d4ae76dc6f94be9b47",
+          "key": "B",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t1_s3_lo1_APPLY-MCQ-P",
+          "sourceHash": "4a401c3f8ae024af3dc3806d1d98714f4d348907ab6c54e38fc01c29890d5fd3",
+          "key": "D",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t1_s5_lo1_COMPARE-MCQ-P",
+          "sourceHash": "9645734940146cb99f4d352bcc4b8192c6e0283a6f805627048c2147d2d67f88",
+          "key": "C",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t2_s1_lo1_APPLY-MCQ-P",
+          "sourceHash": "c6fe491952953a4f58f6d4215786bf8f685c0992c21eb2f6c7f01b14cd2084d9",
+          "key": "A",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t2_s2_lo8_APPLY-MCQ-P",
+          "sourceHash": "88b2e648162e71718b217686b02dfe45002e5917db9d186ea47d9fde2847c07d",
+          "key": "C",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t3_s1_lo7_APPLY-MCQ-P",
+          "sourceHash": "8acb95c658b7dbe2f8821215e3b63f85da11daf462c4022f2d880496aa6c79c1",
+          "key": "B",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+          "sourceHash": "3235f26fe9362865b7fe9e11a78d4001cce07aa663569c4ab1a7b81e03473c3f",
+          "key": "A",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t3_s8_lo5_APPLY-MCQ-P",
+          "sourceHash": "34190f3c88ed040f1a77ce4ba284a7a09cf55fe8be8c89aa47049e5360627419",
+          "key": "D",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t4_s3_lo2_COMPARE-MCQ-P",
+          "sourceHash": "aefa670cb3688b8e53f587f7ba7eff7a1c298477e1556ae103630b3d112e5e73",
+          "key": "B",
+          "exactOptions": 4,
+          "exactRationales": 4
+        },
+        {
+          "questionId": "nha_nha-cpt_t5_s2_lo3_COMPARE-MCQ-P",
+          "sourceHash": "dcb75112763a31ea9e0c37e1b8df12618f0c4c6f28e18dbb98e19c957a089eab",
+          "key": "D",
+          "exactOptions": 4,
+          "exactRationales": 4
+        }
+      ],
+      "figures": [
+        {
+          "questionId": "nha_nha-cpt_t1_s5_lo1_COMPARE-MCQ-P",
+          "id": "visual_8fce1535449c7dbf3b4415a1",
+          "href": "/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-ea6e44477f77acc956773749e2bc2e8a408f4dc774fcb8a6d213479f9fc44690.svg",
+          "hash": "ea6e44477f77acc956773749e2bc2e8a408f4dc774fcb8a6d213479f9fc44690",
+          "sourceHash": "8fce1535449c7dbf3b4415a186dc07d2576dfb9ab60a53936b794c7f0b80100c",
+          "alt": "At Chair 1, the wall opening is 50 cm from the draw position along a clear path, and the cart opening is 40 cm away on the other side of the patient. At Chair 2, the wall opening is 75 cm away and the cart opening is 45 cm away, both along clear paths.",
+          "metrics": {
+            "width": 573,
+            "scrollWidth": 573,
+            "svgWidth": 360,
+            "labels": [
+              {
+                "text": "Chair 1",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "17px"
+              },
+              {
+                "text": "Patient",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Wall container",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Cart container",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Draw position",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "50 cm",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "40 cm",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Chair 2",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "17px"
+              },
+              {
+                "text": "Patient",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Wall container",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Cart container",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "Draw position",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "75 cm",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              },
+              {
+                "text": "45 cm",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "15px"
+              }
+            ],
+            "theme": "dark"
+          }
+        },
+        {
+          "questionId": "nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+          "id": "visual_6865fbab07ac44076acbaf69",
+          "href": "/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-bff51382a0d3b097e0e9d26c22c75c391bb849e1df6427be7998093a15426644.svg",
+          "hash": "bff51382a0d3b097e0e9d26c22c75c391bb849e1df6427be7998093a15426644",
+          "sourceHash": "6865fbab07ac44076acbaf69c168daf79be018e21e21dff624a398030827c002",
+          "alt": "Two side-view schematics show a straight needle and an aligned evacuated tube in its holder. In setup P, the 25° arc runs from the skin surface to the needle shaft, and the bevel faces the skin. In setup Q, the 25° arc runs from the perpendicular guide to the needle shaft, and the bevel faces away from the skin.",
+          "metrics": {
+            "width": 573,
+            "scrollWidth": 573,
+            "svgWidth": 320,
+            "labels": [
+              {
+                "text": "Setup P",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "16px"
+              },
+              {
+                "text": "Skin surface",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "25°",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Bevel faces skin",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Setup Q",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "16px"
+              },
+              {
+                "text": "Skin surface",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "25°",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Perpendicular",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "to skin",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              },
+              {
+                "text": "Bevel faces away",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "14px"
+              }
+            ],
+            "theme": "dark"
+          }
+        },
+        {
+          "questionId": "nha_nha-cpt_t4_s3_lo2_COMPARE-MCQ-P",
+          "id": "visual_702cc6bfc36c8c92e53fcb07",
+          "href": "/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-2b0f2c0804a26e6e2ed5caed1594d91f6daf4087a6b98ab65326900e3c850e81.svg",
+          "hash": "2b0f2c0804a26e6e2ed5caed1594d91f6daf4087a6b98ab65326900e3c850e81",
+          "sourceHash": "702cc6bfc36c8c92e53fcb07be9229612dca2ebb7ebc3308bb97889bf14c2611",
+          "alt": "Spot A is shaded to the circle boundary on both sides. Spot B is shaded to the boundary and has an inner ring on both sides. Spot C is shaded to the boundary on the front and has a smaller shaded patch on the reverse.",
+          "metrics": {
+            "width": 710,
+            "scrollWidth": 720,
+            "svgWidth": 720,
+            "labels": [
+              {
+                "text": "Filter-paper model | front / reverse",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "30px"
+              },
+              {
+                "text": "Front",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "28px"
+              },
+              {
+                "text": "Reverse",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "28px"
+              },
+              {
+                "text": "A",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "32px"
+              },
+              {
+                "text": "B",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "32px"
+              },
+              {
+                "text": "C",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "32px"
+              },
+              {
+                "text": "Neutral patterns; not patient specimens.",
+                "fill": "rgb(241, 245, 249)",
+                "fontSize": "28px"
+              }
+            ],
+            "theme": "dark"
+          }
+        }
+      ],
+      "math": 3,
+      "mathML": 3,
+      "practiceLinks": [
+        {
+          "href": "http://127.0.0.1:64429/app/?landing_exam_id=nha-cpt&landing_app_family=scrubs&landing_page=%2Fexams%2Fnha-cpt%2Ffree-practice-exam%2F#/topic-selection/nha-cpt?autoFavorite=1",
+          "label": "Practice by topic\nAdds to Favorites"
+        },
+        {
+          "href": "http://127.0.0.1:64429/app/?landing_exam_id=nha-cpt&landing_app_family=scrubs&landing_page=%2Fexams%2Fnha-cpt%2Ffree-practice-exam%2F#/topic-selection/nha-cpt",
+          "label": "Open NHA CPT topic selection"
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "screenshots": [
+    "screenshots/320-light-diagram-1.png",
+    "screenshots/320-light-diagram-2.png",
+    "screenshots/320-light-diagram-3.png",
+    "screenshots/320-dark-diagram-1.png",
+    "screenshots/320-dark-diagram-2.png",
+    "screenshots/320-dark-diagram-3.png",
+    "screenshots/390-light-diagram-1.png",
+    "screenshots/390-light-diagram-2.png",
+    "screenshots/390-light-diagram-3.png",
+    "screenshots/390-dark-diagram-1.png",
+    "screenshots/390-dark-diagram-2.png",
+    "screenshots/390-dark-diagram-3.png",
+    "screenshots/1280-light-diagram-1.png",
+    "screenshots/1280-light-diagram-2.png",
+    "screenshots/1280-light-diagram-3.png",
+    "screenshots/1280-light-diagram-3-end.png",
+    "screenshots/1280-dark-diagram-1.png",
+    "screenshots/1280-dark-diagram-2.png",
+    "screenshots/1280-dark-diagram-3.png",
+    "screenshots/1280-dark-diagram-3-end.png"
+  ],
+  "cleanup": {
+    "contextsClosed": 6,
+    "browserClosed": true,
+    "serverClosed": true
+  },
+  "status": "PASS"
+}

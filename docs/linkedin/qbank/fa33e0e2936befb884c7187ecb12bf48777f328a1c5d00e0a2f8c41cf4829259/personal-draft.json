@@ -1,0 +1,9 @@
+{
+  "status": "reviewed_draft",
+  "releaseKey": "qbank:scrubs:nha-cpt:release-2026-12-26",
+  "message": "A correct tube is only part of a collection decision. Timing, fill volume and observations at the puncture site can all change the next step. These side-by-side phlebotomy questions give learners practice making that judgment.",
+  "messageSha256": "a6f9640dd2b01742a71fa9969883393e2813771bc3cb759007ae1c39c3cf4d6c",
+  "sentenceCount": 3,
+  "hashtags": [],
+  "distinctTeaser": "Timing, fill volume and observations at the puncture site can all change the next step."
+}

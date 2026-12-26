@@ -1,0 +1,83 @@
+{
+  "releaseKey": "qbank:scrubs:nha-cpt:release-2026-12-26",
+  "application": "Scrubs",
+  "examId": "nha-cpt",
+  "author": "urn:li:organization:321641",
+  "owner": "scrubs-coverage-3f3aa4e2-ed08-4f5a-a4de-e51f3d8aa617",
+  "status": "published_verified",
+  "planSha256": "f3b7327bedf9b5c01b05c9b4ef59691819825fb8840254d3b1d1aa83bcd077b3",
+  "postSha256": "01b7bb49fa170661d5cd19d472d1e6a3564d5e17f814522619a3b956b14f225a",
+  "imageSha256": "0d35ea753991d7a1e10837f9513b3803ca8a304bf59426f37bbc0ebf6241f494",
+  "apiVersion": "202610",
+  "feedReconciledAtUtc": "2026-12-26T06:30:08.468001+00:00",
+  "sourceVerification": {
+    "status": "PASS",
+    "checkedAtUtc": "2026-12-26T06:30:08.686324+00:00",
+    "pages": {
+      "hub": {
+        "url": "https://pathtoscrubs.com/exams/nha-cpt/",
+        "sha256": "1730e9ab54b23c803e8524582eed4be98b1be23d8e8078b4853c0f227581b8bb"
+      },
+      "update": {
+        "url": "https://pathtoscrubs.com/exams/nha-cpt/updates/#release-2026-12-26",
+        "sha256": "3858de993c6af5d65fc94de5fe584ee20a3354bacb61c54c8d080a227f9f2e9e"
+      },
+      "sample": {
+        "url": "https://pathtoscrubs.com/exams/nha-cpt/free-practice-exam/#question-nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+        "sha256": "d67b791df003e5eacbcc7a692b54fa181b29c7660031b167db0dfb34d2ff8c77",
+        "sampleIdentity": {
+          "url": "https://pathtoscrubs.com/exams/nha-cpt/free-practice-exam/#question-nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+          "itemAnchor": "question-nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+          "sourceId": "nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+          "sourceHash": "3235f26fe9362865b7fe9e11a78d4001cce07aa663569c4ab1a7b81e03473c3f",
+          "renderedSha256": "8e8228c2e49618dc4b02d247fb7ef1d4aaa8a9d5c6f9c437498e35c3e50fca1a"
+        }
+      },
+      "app": {
+        "url": "https://pathtoscrubs.com/app/#/topic-selection/nha-cpt",
+        "sha256": "e4971c205c1e565f6d002af8c9123d444016f1405511c757766348dd4e088575",
+        "qualification": "HTTP entry only; route execution requires bound released-browser QA"
+      }
+    },
+    "image": {
+      "url": "https://pathtoscrubs.com/images/social/nha-cpt-02600b652a1b44e2.png",
+      "sha256": "0d35ea753991d7a1e10837f9513b3803ca8a304bf59426f37bbc0ebf6241f494",
+      "mime": "image/png",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "imageUrn": "urn:li:image:D5610AQFr7Pn-OwcHGg",
+  "imageInitializedAtUtc": "2026-12-26T06:30:08.927345+00:00",
+  "imageUploadedAtUtc": "2026-12-26T06:30:09.387588+00:00",
+  "requestedAtUtc": "2026-12-26T06:30:10.806299+00:00",
+  "requestSha256": "ff6a9b298556d0fdd5dc1d4e2c5caf16533468d529ee3ffa0e156d21d83b0f36",
+  "postUrn": "urn:li:share:7542476839362166784",
+  "createdAtUtc": "2026-12-26T06:30:11.366230+00:00",
+  "permalink": "https://www.linkedin.com/feed/update/urn:li:share:7542476839362166784/",
+  "verifiedAtUtc": "2026-12-26T06:30:12.755539+00:00",
+  "copyVerified": true,
+  "authorVerified": true,
+  "visibilityVerified": true,
+  "articleVerified": true,
+  "imageVerified": true,
+  "postObservation": {
+    "id": "urn:li:share:7542476839362166784",
+    "author": "urn:li:organization:321641",
+    "visibility": "PUBLIC",
+    "lifecycleState": "PUBLISHED",
+    "content": {
+      "article": {
+        "description": "Practise NHA CPT phlebotomy knowledge with 600 original questions, worked explanations, ten free samples, a full review and printable reference sheets.",
+        "thumbnail": "urn:li:image:D5610AQFr7Pn-OwcHGg",
+        "source": "https://pathtoscrubs.com/app/#/topic-selection/nha-cpt",
+        "title": "NHA Certified Phlebotomy Technician (CPT)"
+      }
+    }
+  },
+  "imageObservation": {
+    "id": "urn:li:image:D5610AQFr7Pn-OwcHGg",
+    "owner": "urn:li:organization:321641",
+    "status": "AVAILABLE"
+  }
+}

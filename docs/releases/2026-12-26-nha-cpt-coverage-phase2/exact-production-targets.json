@@ -1,0 +1,2828 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-26T06:25:07.231097+00:00",
+  "environment": "production",
+  "origin": "https://pathtoscrubs.com",
+  "sourceCommit": "74e424f3d387df6f589510ede666c1b12f0450c6",
+  "versionId": "c49fbe71-f9ec-40a1-8ad7-baf79a1452d8",
+  "examId": "nha-cpt",
+  "directory": {
+    "cards": 14,
+    "providers": 10,
+    "formats": 15,
+    "standaloneQuestions": 4800,
+    "linkedCases": 300,
+    "attachedQuestions": 1200,
+    "studyPages": 94,
+    "downloads": 28,
+    "modelSha256": "ebd4845e7e4f5c4058184e9516a64a16914495ae284fd3d3c83883af25bccc52"
+  },
+  "checks": [
+    {
+      "path": "/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "49100",
+        "ETag": "\"034830f10215854dfadb1f6332e88cf4\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 49100,
+      "sha256": "b1776b1d4837f1c9a3a34779d462221f13dc1c9d9182e3f7822463c1e4946b0b",
+      "buildMatch": true,
+      "capture": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/target-http/home.html",
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/index.html"
+    },
+    {
+      "path": "/app/version.json",
+      "httpStatus": 200,
+      "mime": "application/json",
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "99",
+        "ETag": "\"ea7c2ca1d1678fbd2f9118b0450c3546\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 99,
+      "sha256": "5f3b5fda1c7e90392936f8525add00edd7da8b53dc840310533bd838e5200ec4",
+      "buildMatch": true,
+      "capture": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/target-http/app__version.json",
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/app/version.json"
+    },
+    {
+      "path": "/exam-directory.json",
+      "httpStatus": 200,
+      "mime": "application/json",
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "40908",
+        "ETag": "\"17af614d9ce6f457a26140c36c75abb0\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 40908,
+      "sha256": "ebd4845e7e4f5c4058184e9516a64a16914495ae284fd3d3c83883af25bccc52",
+      "buildMatch": true,
+      "capture": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/target-http/exam-directory.json",
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exam-directory.json"
+    },
+    {
+      "path": "/exams/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "22438",
+        "ETag": "\"99efb33ec1f0e5c41b4bbb42013ba958\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 22438,
+      "sha256": "3edc24f94a393ef4da69ee315aec3b20cc85497191fac2e57e6f4b9cd85a4656",
+      "buildMatch": true,
+      "capture": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/target-http/exams.html",
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/index.html"
+    },
+    {
+      "path": "/exams/ati-teas-7/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "15636",
+        "ETag": "\"9b7c0c337b47e1284d1d6874c520173a\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 15636,
+      "sha256": "7dab6bc4e3b354053ca88624b1390682cb5d150585c9657672ab9b6bcff2f7bc",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/ati-teas-7/index.html"
+    },
+    {
+      "path": "/exams/ati-teas-7/cheat-sheet/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "143602",
+        "ETag": "\"4200473866c3a16562382f5bfc8ef964\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 143602,
+      "sha256": "4018d5ad71997e7fec0c37ab9a62cc9db5f8e8f9585e441e5e06345bb485df0f",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/ati-teas-7/cheat-sheet/index.html"
+    },
+    {
+      "path": "/exams/ati-teas-7/cheat-sheet/ati-teas-7-cheat-sheet-full.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "1664550",
+        "ETag": "\"32ae262770dd70f66c5cc02845d53e11\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 1664550,
+      "sha256": "f30de07f9ed1fa6408bf22c2813f066a0b91609e66b8d9c12552d938d065f515",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/ati-teas-7/cheat-sheet/ati-teas-7-cheat-sheet-full.pdf"
+    },
+    {
+      "path": "/exams/ati-teas-7/cheat-sheet/ati-teas-7-cheat-sheet.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "1097822",
+        "ETag": "\"a598112c7a4241a985fee2088088cd22\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 1097822,
+      "sha256": "04e4996543fe58bffc941e876331c3f527e6057a11d7df1a2d0812d4e26fbee9",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/ati-teas-7/cheat-sheet/ati-teas-7-cheat-sheet.pdf"
+    },
+    {
+      "path": "/exams/ati-teas-7/exam-blueprint/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "12602",
+        "ETag": "\"54a1828438713d694a4566622b6862b7\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 12602,
+      "sha256": "45ed6a4cfcb59b733972301e43464784b23ff763ae2cd101d07ac87a0bce9ced",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/ati-teas-7/exam-blueprint/index.html"
+    },
+    {
+      "path": "/exams/ati-teas-7/exam-experience/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "12643",
+        "ETag": "\"ae318ca8f0e2857d56bd12cfbf14c792\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 12643,
+      "sha256": "42777eb7672dd37a9105b38577eef1eca051620e13777a2f01185197133ac1f5",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/ati-teas-7/exam-experience/index.html"
+    },
+    {
+      "path": "/exams/ati-teas-7/free-practice-exam/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "47681",
+        "ETag": "\"3e7d1cb727688125a5d51288bf5a2630\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 47681,
+      "sha256": "757582f92a68a274d9ebc4d8c0baf9bb2c5c31569fe336aebda9501411d822dc",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/ati-teas-7/free-practice-exam/index.html"
+    },
+    {
+      "path": "/exams/ati-teas-7/official-resources/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "12067",
+        "ETag": "\"a00cf39063f63f8ddd16f567d4a6b373\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 12067,
+      "sha256": "7edf511a9e1bf870bfcce87d0e512dcd202ab23c0a292d897449c6a23ff1994f",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/ati-teas-7/official-resources/index.html"
+    },
+    {
+      "path": "/exams/ati-teas-7/scenario-guide/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "12175",
+        "ETag": "\"af5fc225037f982e804ec7bf3ae39923\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 12175,
+      "sha256": "97b72e2da053aef5c7fca0e9799d1c24b39db136efac70be00ae7b8c91b99ba7",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/ati-teas-7/scenario-guide/index.html"
+    },
+    {
+      "path": "/exams/ati-teas-7/study-plan/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "12393",
+        "ETag": "\"eb56ad209dc1791c236e256caf3c6d4d\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 12393,
+      "sha256": "a45cfea3367de9e431171e4c7246868e17201605a3ff5108b7f0e72b449474f2",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/ati-teas-7/study-plan/index.html"
+    },
+    {
+      "path": "/exams/ati-teas-7/updates/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "11338",
+        "ETag": "\"406e6799e39b7fc138e9d5760b89c959\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 11338,
+      "sha256": "353a9603d9b44fad1df774b96e649bf01e925121103b91fd1f1feadd2219c834",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/ati-teas-7/updates/index.html"
+    },
+    {
+      "path": "/exams/clinical-resources/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "14261",
+        "ETag": "\"cc60af93458dd00df579181eb2bf608d\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 14261,
+      "sha256": "2d0e05bd34235ccd2a64ab0149b60654e1d31e6941310787ab83f1bb6ba5ed6d",
+      "buildMatch": true,
+      "capture": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/target-http/exams__clinical-resources.html",
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/clinical-resources/index.html"
+    },
+    {
+      "path": "/exams/cpnre/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "17307",
+        "ETag": "\"1de5b271c75d64f84a17960ec03848b5\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 17307,
+      "sha256": "fdc737c913d6f5949815432009c9202409a688b3388ef895d44f8653087b347a",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/cpnre/index.html"
+    },
+    {
+      "path": "/exams/cpnre/cheat-sheet/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "146725",
+        "ETag": "\"f17eb3d089cd2f8fc6e55cdd7682775d\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 146725,
+      "sha256": "726f375f095ec422a3c4e83094a9b4ecf7fcf02591dd2a64a73afba13187d893",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/cpnre/cheat-sheet/index.html"
+    },
+    {
+      "path": "/exams/cpnre/cheat-sheet/cpnre-cheat-sheet-full.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "959496",
+        "ETag": "\"1d358245f955b1a0839b14146a2df47d\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 959496,
+      "sha256": "b540320a1454c56ae643534bab54e0475162bb1467e8c5cf3054741fe28156c2",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/cpnre/cheat-sheet/cpnre-cheat-sheet-full.pdf"
+    },
+    {
+      "path": "/exams/cpnre/cheat-sheet/cpnre-cheat-sheet.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "1046014",
+        "ETag": "\"3167e1c5e3d58bfa448b07f20b8d7833\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 1046014,
+      "sha256": "629997d75a06774bde865019d7d1ec17d177be03a9ccb12e52cc043a0e114fb0",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/cpnre/cheat-sheet/cpnre-cheat-sheet.pdf"
+    },
+    {
+      "path": "/exams/cpnre/exam-blueprint/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "15920",
+        "ETag": "\"72857a7eb347be4922f7552d55ead600\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 15920,
+      "sha256": "79b37e4a256e44d52814d3af79f2d2d5713cdd589f90f12fea8bd270ce207a4c",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/cpnre/exam-blueprint/index.html"
+    },
+    {
+      "path": "/exams/cpnre/exam-experience/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "15498",
+        "ETag": "\"cd46ce53060088e6aa7785b66b42696f\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 15498,
+      "sha256": "abd1754cec469fbba5dbb9fb599126fcf3bb890f9ad875d127d86cf535d0f1e4",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/cpnre/exam-experience/index.html"
+    },
+    {
+      "path": "/exams/cpnre/free-practice-exam/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "46243",
+        "ETag": "\"3fc36fccbe62aa1ba8b7aca84b362e88\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 46243,
+      "sha256": "215120e58cbadc2e030d8ece1b57fa848b99d7e9237133ecb8bd3bbc99d3a22d",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/cpnre/free-practice-exam/index.html"
+    },
+    {
+      "path": "/exams/cpnre/linked-cases/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "12039",
+        "ETag": "\"c6f16db4e668f87e47223ede110c30f5\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 12039,
+      "sha256": "39e0ce8b6b18b70479520e31453db7e8974945aa063460ebb37c73b010f58787",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/cpnre/linked-cases/index.html"
+    },
+    {
+      "path": "/exams/cpnre/linked-cases/sample-cases/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "55706",
+        "ETag": "\"24960fcd10b551d9073c33536aa91796\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 55706,
+      "sha256": "1ca295890b5b361f5539b73602aaf21bcea2130c957a77927c819c09ca6d09c7",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/cpnre/linked-cases/sample-cases/index.html"
+    },
+    {
+      "path": "/exams/cpnre/linked-cases/updates/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "10651",
+        "ETag": "\"b47d18f203d2532be60d6847275a9845\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 10651,
+      "sha256": "57fcbcb4918980f37c92ec4a7d7b9b92bdc935b7d47d7cac00f4c5b35711a8d6",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/cpnre/linked-cases/updates/index.html"
+    },
+    {
+      "path": "/exams/cpnre/study-plan/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "14426",
+        "ETag": "\"f60d8d6e61c06d7731a08d2f8476113b\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 14426,
+      "sha256": "eced810e5feabc28e5181ad9016c46752691f1d7fcbf009d320477c6f20afb25",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/cpnre/study-plan/index.html"
+    },
+    {
+      "path": "/exams/cpnre/updates/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "12445",
+        "ETag": "\"04defcf2ff9da0f886dc89f6e2abc064\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 12445,
+      "sha256": "d1e622cb0da397b6f14f863c525951c0fc0ac9ab0884eb12567e620683e31df1",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/cpnre/updates/index.html"
+    },
+    {
+      "path": "/exams/credentia/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "12537",
+        "ETag": "\"dbc862490cd495d94ffc1974b5fc706c\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 12537,
+      "sha256": "e1c49e93d822a4e55397e0fa75c647b2d12163fa9ad8e76b7f5360eac8e95ce6",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/credentia/index.html"
+    },
+    {
+      "path": "/exams/csmls-mla/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "15336",
+        "ETag": "\"e22aab1ec8636ef803546b26a4ab2f05\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 15336,
+      "sha256": "137f96f85af325781ac42a16844f757a6d27a4324ea86b7f8a27a383911f85fe",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/csmls-mla/index.html"
+    },
+    {
+      "path": "/exams/csmls-mla/cheat-sheet/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "120979",
+        "ETag": "\"0087b92dc3090f229eeaa75450ef986d\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 120979,
+      "sha256": "e3dac9d6011d0e10a7a880e73636490cec02677600785450b3ce6e360e041450",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/csmls-mla/cheat-sheet/index.html"
+    },
+    {
+      "path": "/exams/csmls-mla/cheat-sheet/csmls-mla-cheat-sheet-full.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "893642",
+        "ETag": "\"7595d11a07761f418b7dce6b7520deb7\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 893642,
+      "sha256": "c85323a4edf2f0d3873b7c7cab8ab7d13b8597fb79b103fe0e94de6da276197a",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/csmls-mla/cheat-sheet/csmls-mla-cheat-sheet-full.pdf"
+    },
+    {
+      "path": "/exams/csmls-mla/cheat-sheet/csmls-mla-cheat-sheet.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "1219786",
+        "ETag": "\"91f873df65bc1fe0361a6e14792cce9c\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 1219786,
+      "sha256": "755890bea13dc26270dd937188df3a481b891283451f8cf5f56f79ef2180d3dc",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/csmls-mla/cheat-sheet/csmls-mla-cheat-sheet.pdf"
+    },
+    {
+      "path": "/exams/csmls-mla/exam-blueprint/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "14273",
+        "ETag": "\"1a47fd86b30c8d9a9195588d77877e8b\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 14273,
+      "sha256": "c8fd6603b71f72eabef00640cd55ffd2d7b23cb7bc647109317f95c12802392a",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/csmls-mla/exam-blueprint/index.html"
+    },
+    {
+      "path": "/exams/csmls-mla/exam-experience/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "13733",
+        "ETag": "\"10c8280490e87855624a77b0be4f4ef4\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 13733,
+      "sha256": "f10202923d8c336b4b298aad34214d2b6b6ac2cfad5228e2461dc5c036d5d6b1",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/csmls-mla/exam-experience/index.html"
+    },
+    {
+      "path": "/exams/csmls-mla/free-practice-exam/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "60294",
+        "ETag": "\"107442fbcd70ab0df4842d795e16d95a\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 60294,
+      "sha256": "05b2ec2e9a88c380381af4c8eed2adcf721b8249f5a18882a662ba45648a54e7",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/csmls-mla/free-practice-exam/index.html"
+    },
+    {
+      "path": "/exams/csmls-mla/study-plan/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "14217",
+        "ETag": "\"fac4ed817fbb54e349bb0470207b7556\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 14217,
+      "sha256": "5d9f9c57fe9b94769fed1f054c388e3b85e24e9883c498ed93c74d673294cb85",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/csmls-mla/study-plan/index.html"
+    },
+    {
+      "path": "/exams/csmls-mla/updates/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "12960",
+        "ETag": "\"b96194669fa237ef664c37b8ab15a7eb\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 12960,
+      "sha256": "fca476d44422a8424be35e3350fd579fa0f3af4406c79c54db1adb2688d31bb4",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/csmls-mla/updates/index.html"
+    },
+    {
+      "path": "/exams/csmls/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "12154",
+        "ETag": "\"39e1cb0419613ddaef2faf2a278e5141\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 12154,
+      "sha256": "91c9f55e34dfc99f89047f1b6ce7f2eb4cfdf9e24693b52994e5dc2a77f1318b",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/csmls/index.html"
+    },
+    {
+      "path": "/exams/hesi-a2/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "15802",
+        "ETag": "\"977eb72cb62d2832cc3500d6b0b01b9f\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 15802,
+      "sha256": "628deaf85447750dd20b06c2a99ef41df5f5f0f7e10c49283e5be1dd0a5c64d7",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/hesi-a2/index.html"
+    },
+    {
+      "path": "/exams/hesi-a2/cheat-sheet/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "138990",
+        "ETag": "\"25dad3b7e34f7e647852f7cbf945f910\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 138990,
+      "sha256": "fcbdc26c621f4e8dfeb2ca8e58f7f8d2c25e39a48a228f3bd9fb98055068fe1c",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/hesi-a2/cheat-sheet/index.html"
+    },
+    {
+      "path": "/exams/hesi-a2/cheat-sheet/hesi-a2-cheat-sheet-full.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "1667663",
+        "ETag": "\"ef9c7167679d557ffa58eaeda98651f6\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 1667663,
+      "sha256": "213681a4f08cfe4a499e3600c53d1791aff06d8b0f232cab036b42d31e14b150",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/hesi-a2/cheat-sheet/hesi-a2-cheat-sheet-full.pdf"
+    },
+    {
+      "path": "/exams/hesi-a2/cheat-sheet/hesi-a2-cheat-sheet.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "1405691",
+        "ETag": "\"676436a8699352c818fbbf28f45135c9\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 1405691,
+      "sha256": "85e51bc059a45d00cf31219482b05454919535d42b5815e7c7944126111a935b",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/hesi-a2/cheat-sheet/hesi-a2-cheat-sheet.pdf"
+    },
+    {
+      "path": "/exams/hesi-a2/exam-blueprint/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "13609",
+        "ETag": "\"7d88bbb57be45c41dbef8337a2b0ed2b\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 13609,
+      "sha256": "aa1c230de63da2185fb6b5ee79a457ea0a929e28272e98b068301422999498e9",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/hesi-a2/exam-blueprint/index.html"
+    },
+    {
+      "path": "/exams/hesi-a2/exam-experience/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "13127",
+        "ETag": "\"47d7d6e39917550c7ed1915b6d61dff3\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 13127,
+      "sha256": "7bfe07e66080777f31e7c3898b6ada999b6089182a344f0c64b641a61e333fcd",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/hesi-a2/exam-experience/index.html"
+    },
+    {
+      "path": "/exams/hesi-a2/free-practice-exam/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "37122",
+        "ETag": "\"0d6048bdcc0464c6dad607bdcb1712cc\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 37122,
+      "sha256": "eb98a56d6f3f7ff7b3fbdafb75615dbf478d272b8643f3ed747a2908331bfa39",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/hesi-a2/free-practice-exam/index.html"
+    },
+    {
+      "path": "/exams/hesi-a2/official-resources/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "13437",
+        "ETag": "\"52da31a24b84e54e2ce3bfb264094b0b\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 13437,
+      "sha256": "aa5a19843dbdeb65bdf5b2adf30bb036258f5a546d272f3abb8dfe96e6c991ec",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/hesi-a2/official-resources/index.html"
+    },
+    {
+      "path": "/exams/hesi-a2/scenario-guide/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "13878",
+        "ETag": "\"a622fcbafbdf25c5f2081e4c88610c99\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 13878,
+      "sha256": "4695796455c5c4d8ebed86ba304cbfa4bb9d4e299d5d93d39f8459334575ff3c",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/hesi-a2/scenario-guide/index.html"
+    },
+    {
+      "path": "/exams/hesi-a2/study-plan/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "14144",
+        "ETag": "\"b4b08eb3382ddfa7a517d4a67f784b6d\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 14144,
+      "sha256": "5f1d510615eacf4dff6f15fb88c13183aa9207e04c624ed039e3a141dbd77c39",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/hesi-a2/study-plan/index.html"
+    },
+    {
+      "path": "/exams/hesi-a2/updates/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "11431",
+        "ETag": "\"af2de21265aa1a16045dcad7605d9066\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 11431,
+      "sha256": "c00c85321a9f17ba1b77092f7aac523ca451b8a9415a779a1f6890b63999a525",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/hesi-a2/updates/index.html"
+    },
+    {
+      "path": "/exams/kaplan-knat/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "18568",
+        "ETag": "\"069c78cb29b3e4059006054dea088351\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 18568,
+      "sha256": "9ab956a2db3be4a2bf513f12fe130a6d83eb68e4275c7e4257cb523138f13ada",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/index.html"
+    },
+    {
+      "path": "/exams/kaplan-knat/cheat-sheet/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "135612",
+        "ETag": "\"d44eedaf022b697f918fbae46be1fca8\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 135612,
+      "sha256": "fabf66d16fdd9274bf239604f3c7fe20f2f98e4f1c44a37fd159b9e3e3ef8bce",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/cheat-sheet/index.html"
+    },
+    {
+      "path": "/exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet-full.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "1271281",
+        "ETag": "\"afedf8924517b49139249d8db0664953\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 1271281,
+      "sha256": "3827105a2b5169689c794707dd3f339ab9839714b858348700ca73c41fc0957a",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet-full.pdf"
+    },
+    {
+      "path": "/exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "1129334",
+        "ETag": "\"f2c756999ae6dc6ceb924c7cef07d4bb\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 1129334,
+      "sha256": "6ebdf2a09be7ad211f939306e8d17ec1c08627214dcc1b50ee03bf23d2cf41e7",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet.pdf"
+    },
+    {
+      "path": "/exams/kaplan-knat/exam-blueprint/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "17235",
+        "ETag": "\"2aabbdfe622579dabe341a63838a5a4b\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 17235,
+      "sha256": "c44e37c6db27d8c5be596faf84ad725aabe0a1cd682b3b681b0ed1eff2ba3192",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/exam-blueprint/index.html"
+    },
+    {
+      "path": "/exams/kaplan-knat/exam-experience/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "15658",
+        "ETag": "\"2c0a4257bd738e7133ef1285c817efb3\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 15658,
+      "sha256": "3179d178c63ebf198c70084997516581d85c6762ee3660a1b865c6bbaeb212ea",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/exam-experience/index.html"
+    },
+    {
+      "path": "/exams/kaplan-knat/free-practice-exam/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "39705",
+        "ETag": "\"8c4f60bb2804161816759ecd359c7dd4\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 39705,
+      "sha256": "4c36f5d006c166bbe4755e2fe30cb947dc61eb6a7b3d16fc3a9b6ea39c9df2df",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/free-practice-exam/index.html"
+    },
+    {
+      "path": "/exams/kaplan-knat/official-resources/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "16533",
+        "ETag": "\"d038a2e5d7272db3184983c96bd2e15e\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 16533,
+      "sha256": "638dec5aa4af0e36960d81454d44702ab1182d7262c33bd119bbc177c57a507d",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/official-resources/index.html"
+    },
+    {
+      "path": "/exams/kaplan-knat/study-plan/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "18363",
+        "ETag": "\"9fe24e342fdb9363b9c31a63b6318071\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 18363,
+      "sha256": "3a1a4fae1985a42f2c4dede26e9be55514af0e72d6774cf388d115f1ee761502",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/study-plan/index.html"
+    },
+    {
+      "path": "/exams/kaplan-knat/updates/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "11549",
+        "ETag": "\"120326e4a1ec525ab1c1890a6a608ba4\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 11549,
+      "sha256": "46897877492bb166cd803c78e4a62d84db10ba3c82e31d2755b77981c1317d0b",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/kaplan-knat/updates/index.html"
+    },
+    {
+      "path": "/exams/meazure-learning/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "12098",
+        "ETag": "\"e03c5465af902686850e9693aeffd28b\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 12098,
+      "sha256": "b6540a27cd2254b42c012c8b4d92a7f8a4b6bf7daf2b1ec0865c8ff209be482d",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/meazure-learning/index.html"
+    },
+    {
+      "path": "/exams/ncsbn/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "12142",
+        "ETag": "\"a8b195501f1b2f90d5488d22eca8449b\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 12142,
+      "sha256": "4df7040cad0b99274a10a5b2e65fbe9dcd319a9a8ea1c0cd2a889ca86a4d3509",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/ncsbn/index.html"
+    },
+    {
+      "path": "/exams/nha-ccma/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "18550",
+        "ETag": "\"a6c0ea52ba3ac966e6c12c822a9ee617\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 18550,
+      "sha256": "0470209bfdb24b5ef3a7dae4ff31b7c5b8e3edd9f625cac58ad8e0ebc2463ea0",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-ccma/index.html"
+    },
+    {
+      "path": "/exams/nha-ccma/cheat-sheet/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "141688",
+        "ETag": "\"186337b68a78e1471e3bcd0d2c0c1a33\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 141688,
+      "sha256": "4cd813a3d22bff609a0edf454b9c6c226a0616c95da7bb928cad172d143ed941",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-ccma/cheat-sheet/index.html"
+    },
+    {
+      "path": "/exams/nha-ccma/cheat-sheet/nha-ccma-cheat-sheet-full.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "1099722",
+        "ETag": "\"e056e7069c3cc56490f5317cd271d6e5\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 1099722,
+      "sha256": "2d5a54ac3883e96f8045ef95270bb5c6ad23833b6b2297f8f2b223d6619d0050",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-ccma/cheat-sheet/nha-ccma-cheat-sheet-full.pdf"
+    },
+    {
+      "path": "/exams/nha-ccma/cheat-sheet/nha-ccma-cheat-sheet.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "1338561",
+        "ETag": "\"5ee1b74769ca39946ef5f2bf405cbeaf\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 1338561,
+      "sha256": "20e437efeaed7461147c1ce57b0f49b00c958d00996a6ac7ff676b08daa55ec5",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-ccma/cheat-sheet/nha-ccma-cheat-sheet.pdf"
+    },
+    {
+      "path": "/exams/nha-ccma/exam-blueprint/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "20820",
+        "ETag": "\"0d0235e7ada8d055003eb4f88f3dbe0f\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 20820,
+      "sha256": "145ae8765884dc321146c6cdfa25091b3c080ac264b188d18f24c57c5cf641fd",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-ccma/exam-blueprint/index.html"
+    },
+    {
+      "path": "/exams/nha-ccma/exam-experience/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "17128",
+        "ETag": "\"e5ae4d03c1ca83b58ee09c7bf6afb69e\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 17128,
+      "sha256": "2a5bb9627627034932b49e7a5db66020134a6feda8a0a6ecae23682ff220bf0c",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-ccma/exam-experience/index.html"
+    },
+    {
+      "path": "/exams/nha-ccma/free-practice-exam/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "50423",
+        "ETag": "\"26dfedbe818c5bb2c0a872e2eb4c1b92\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 50423,
+      "sha256": "e3a2736db0479aebdf7eaaa01e9d8621e3466b490ef16decce3083084b7e8b2e",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-ccma/free-practice-exam/index.html"
+    },
+    {
+      "path": "/exams/nha-ccma/study-plan/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "17041",
+        "ETag": "\"72a0a61cdbf72a5788caa9974854c627\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 17041,
+      "sha256": "620148bba17684ff4fdae802feb1acc13ebf7a04195c4696582a3d4af556e002",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-ccma/study-plan/index.html"
+    },
+    {
+      "path": "/exams/nha-ccma/updates/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "11165",
+        "ETag": "\"a9364b6a451d38ae05e4e0bc62237daa\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 11165,
+      "sha256": "51f92ca962280de31fce5a9988906c69d2154c48dcb6739ac20b00e7b5ee30b5",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-ccma/updates/index.html"
+    },
+    {
+      "path": "/exams/nha-cet/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "16413",
+        "ETag": "\"a167824938de16cba2ff07c2ee8ebdd0\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 16413,
+      "sha256": "36d713f9619c70eb32d4c51c984c4d6f59561bc776e6d186c3cdfcd6f6441489",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cet/index.html"
+    },
+    {
+      "path": "/exams/nha-cet/cheat-sheet/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "133400",
+        "ETag": "\"6d4b85916b6885eebede9ec003463f1d\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 133400,
+      "sha256": "9999e7417bd63ead269333a0f6ad6a7d8a9300acec65a3ac46c7b9164e6f6702",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cet/cheat-sheet/index.html"
+    },
+    {
+      "path": "/exams/nha-cet/cheat-sheet/nha-cet-cheat-sheet-full.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "864772",
+        "ETag": "\"ef4fb089559a85467e954d1ee21062f0\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 864772,
+      "sha256": "434d89027a86ea90e808539a8d77bd1046c231c59a2c79fcfd9520f59f833b52",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cet/cheat-sheet/nha-cet-cheat-sheet-full.pdf"
+    },
+    {
+      "path": "/exams/nha-cet/cheat-sheet/nha-cet-cheat-sheet.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "1445077",
+        "ETag": "\"a313bad1736bf1f890e35ac3911cb260\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 1445077,
+      "sha256": "3f8df1fb10f523a71d10a80c9143f96c38ebc34fa4ec6503d452a4dd55ad9f3f",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cet/cheat-sheet/nha-cet-cheat-sheet.pdf"
+    },
+    {
+      "path": "/exams/nha-cet/exam-blueprint/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "15133",
+        "ETag": "\"4a42bbb1f8ab1e32c359b0d1c897f614\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 15133,
+      "sha256": "4a7298d9d40528fb6d03b0e7767f3899937c7c02f934dae20e00c98129a227de",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cet/exam-blueprint/index.html"
+    },
+    {
+      "path": "/exams/nha-cet/exam-experience/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "13684",
+        "ETag": "\"edcb5ce490c4c91b3548758885ce0a62\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 13684,
+      "sha256": "34e41353a83554e34dbfbc4ddc42e916378e07fa4d532b91d0df91de30e96251",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cet/exam-experience/index.html"
+    },
+    {
+      "path": "/exams/nha-cet/free-practice-exam/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "96275",
+        "ETag": "\"2d521b17ea0b8dd0ad618927ec02b5ae\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 96275,
+      "sha256": "7afe8164e89d39d0ed1b6126aac456f148908df3e71f0c6b23acfc7fc5e25fc6",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cet/free-practice-exam/index.html"
+    },
+    {
+      "path": "/exams/nha-cet/study-plan/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "14811",
+        "ETag": "\"dd26497850da59d918d5e8c40ff0f357\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 14811,
+      "sha256": "6bd1449e5a4f919c71d90dff98b534ce211568f6370e14400bafc817fa13a141",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cet/study-plan/index.html"
+    },
+    {
+      "path": "/exams/nha-cet/updates/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "11811",
+        "ETag": "\"f1eab47fef47cf82254fab43a0491597\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 11811,
+      "sha256": "d6affbaed8ed208fe3c57e05e8991de11d67e9b8a24842f9a3e9827580d652c5",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cet/updates/index.html"
+    },
+    {
+      "path": "/exams/nha-cpct-a/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "15169",
+        "ETag": "\"885ac2de11bd9563fa127590ae5b2d5e\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 15169,
+      "sha256": "8f8249738e060b34fa3ee157293677c9d6c0938d9cb43843899cbf0dec574185",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpct-a/index.html"
+    },
+    {
+      "path": "/exams/nha-cpct-a/cheat-sheet/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "155543",
+        "ETag": "\"b9dc3b405bf87329391a430b8862b4c0\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 155543,
+      "sha256": "888006da2faf95b683946572a0e5b0bf9636be00618bf842634bf006c24b256b",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpct-a/cheat-sheet/index.html"
+    },
+    {
+      "path": "/exams/nha-cpct-a/cheat-sheet/nha-cpct-a-cheat-sheet-full.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "1097980",
+        "ETag": "\"adaa6cdc814d3cb67a328374c7978687\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 1097980,
+      "sha256": "37731730f934a1dd60c2dcc27ecb4033ffb33e811c5a5f288e5442ad1fa9a76f",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpct-a/cheat-sheet/nha-cpct-a-cheat-sheet-full.pdf"
+    },
+    {
+      "path": "/exams/nha-cpct-a/cheat-sheet/nha-cpct-a-cheat-sheet.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "2507121",
+        "ETag": "\"cc19d20290ed3104ac42fe50a4207a1e\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 2507121,
+      "sha256": "ce5ceb2ef0047485c577a5511a255012629fad991119b619fd8cade2ce8ce6f8",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpct-a/cheat-sheet/nha-cpct-a-cheat-sheet.pdf"
+    },
+    {
+      "path": "/exams/nha-cpct-a/exam-blueprint/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "14829",
+        "ETag": "\"eb6c0a8306c6208b5e064388961af070\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 14829,
+      "sha256": "4a5c8bbc4ec4e65713e44de50f3f06d68781dc920a50d2327aaa238c9598cd68",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpct-a/exam-blueprint/index.html"
+    },
+    {
+      "path": "/exams/nha-cpct-a/exam-experience/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "13383",
+        "ETag": "\"b2f89dc52b3684d73cc7bf596bd0956b\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 13383,
+      "sha256": "c500efa71d74788a83295c2afece10ea4d97c75178eef65c849ce35c44c5d97e",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpct-a/exam-experience/index.html"
+    },
+    {
+      "path": "/exams/nha-cpct-a/free-practice-exam/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "60681",
+        "ETag": "\"c1f8f43e229c327f7d36a82a0724b3f9\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 60681,
+      "sha256": "57965577ef367f718ac1caa48f794a96eceb7762b9ddcc20890747553f69bcee",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpct-a/free-practice-exam/index.html"
+    },
+    {
+      "path": "/exams/nha-cpct-a/study-plan/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "14841",
+        "ETag": "\"1fafcaba7ecf2f320459add78257e9f2\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 14841,
+      "sha256": "07ada768be0bc7e89d1b60d2b9ee366b06376a8d830392ad4a8c9ab7bb2638c4",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpct-a/study-plan/index.html"
+    },
+    {
+      "path": "/exams/nha-cpct-a/updates/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "11694",
+        "ETag": "\"7271bcf597597d939f4dcec8cb43f72e\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 11694,
+      "sha256": "126941243f3af75a4ae83e098964f8dfdca5a9fad5f6e4744bbcbc5d1d257f05",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpct-a/updates/index.html"
+    },
+    {
+      "path": "/exams/nha-cpt/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "15079",
+        "ETag": "\"8c54e2665777665e13240fbf386f41cd\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 15079,
+      "sha256": "1730e9ab54b23c803e8524582eed4be98b1be23d8e8078b4853c0f227581b8bb",
+      "buildMatch": true,
+      "capture": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/target-http/exams__nha-cpt.html",
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpt/index.html"
+    },
+    {
+      "path": "/exams/nha-cpt/cheat-sheet/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "134100",
+        "ETag": "\"93ed74b4c74c853b76c6187471aaa9e5\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 134100,
+      "sha256": "b371734d6c4d88b463cc9e604a0956ba4d6934aa4fec4d05b0c6f218e1cfbee6",
+      "buildMatch": true,
+      "capture": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/target-http/exams__nha-cpt__cheat-sheet.html",
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpt/cheat-sheet/index.html"
+    },
+    {
+      "path": "/exams/nha-cpt/cheat-sheet/diagrams/question-diagram-1b32457eba5a40d964a4c5bc4809b5951a3c36a952d52deac9723ac13c36272d.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "headers": {
+        "Content-Type": "image/svg+xml",
+        "Content-Length": "1926",
+        "ETag": "\"95f3f91897f1511e1e20be0dbf2546a6\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 1926,
+      "sha256": "1b32457eba5a40d964a4c5bc4809b5951a3c36a952d52deac9723ac13c36272d",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpt/cheat-sheet/diagrams/question-diagram-1b32457eba5a40d964a4c5bc4809b5951a3c36a952d52deac9723ac13c36272d.svg"
+    },
+    {
+      "path": "/exams/nha-cpt/cheat-sheet/diagrams/question-diagram-88e339fc1fc6238eeb63fec17c44c8b6f44720729bc1ca2f89b95f0570b641df.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "headers": {
+        "Content-Type": "image/svg+xml",
+        "Content-Length": "3386",
+        "ETag": "\"a5d04d4822a5e2e525bc3f1d1ce7b3a1\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 3386,
+      "sha256": "88e339fc1fc6238eeb63fec17c44c8b6f44720729bc1ca2f89b95f0570b641df",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpt/cheat-sheet/diagrams/question-diagram-88e339fc1fc6238eeb63fec17c44c8b6f44720729bc1ca2f89b95f0570b641df.svg"
+    },
+    {
+      "path": "/exams/nha-cpt/cheat-sheet/diagrams/question-diagram-b1cd67b417dda96ba9f009303997c7c3a00a066e216f1e41c2851a71853391b9.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "headers": {
+        "Content-Type": "image/svg+xml",
+        "Content-Length": "3671",
+        "ETag": "\"ec1d48df1f6cfb932e6bed26631823cc\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 3671,
+      "sha256": "b1cd67b417dda96ba9f009303997c7c3a00a066e216f1e41c2851a71853391b9",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpt/cheat-sheet/diagrams/question-diagram-b1cd67b417dda96ba9f009303997c7c3a00a066e216f1e41c2851a71853391b9.svg"
+    },
+    {
+      "path": "/exams/nha-cpt/cheat-sheet/diagrams/question-diagram-b57f5fe4217a9c18c2a1bf4f7175bcd5ed36cff103c3e6b6729b33893d1c6482.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "headers": {
+        "Content-Type": "image/svg+xml",
+        "Content-Length": "2604",
+        "ETag": "\"4897da7a3202da6b4d61f1e97defbba0\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 2604,
+      "sha256": "b57f5fe4217a9c18c2a1bf4f7175bcd5ed36cff103c3e6b6729b33893d1c6482",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpt/cheat-sheet/diagrams/question-diagram-b57f5fe4217a9c18c2a1bf4f7175bcd5ed36cff103c3e6b6729b33893d1c6482.svg"
+    },
+    {
+      "path": "/exams/nha-cpt/cheat-sheet/figures/sheet-preparation.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "headers": {
+        "Content-Type": "image/svg+xml",
+        "Content-Length": "9893",
+        "ETag": "\"9e5589ee4693e97a369c96c6d698fd3b\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 9893,
+      "sha256": "c5c894b1a61aeb70a98aca2ba2b2148376e52d92d2645bff89197590a494f390",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpt/cheat-sheet/figures/sheet-preparation.svg"
+    },
+    {
+      "path": "/exams/nha-cpt/cheat-sheet/figures/sheet-processing.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "headers": {
+        "Content-Type": "image/svg+xml",
+        "Content-Length": "11297",
+        "ETag": "\"a278c34bd735379fa31d63dcce7b9722\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 11297,
+      "sha256": "0fbfa141fd924ae2c4bdf050a9c99eb372fead2b04230ea0b96fc5fd5756cbd8",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpt/cheat-sheet/figures/sheet-processing.svg"
+    },
+    {
+      "path": "/exams/nha-cpt/cheat-sheet/figures/sheet-safety.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "headers": {
+        "Content-Type": "image/svg+xml",
+        "Content-Length": "10093",
+        "ETag": "\"aa1ef41f14c46c8ead6669ac9681bd3c\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 10093,
+      "sha256": "44bac0e013b6443fddfd12808e3124dfb56e6c014b83cbae88e2ced7b3352274",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpt/cheat-sheet/figures/sheet-safety.svg"
+    },
+    {
+      "path": "/exams/nha-cpt/cheat-sheet/figures/sheet-special-collections.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "headers": {
+        "Content-Type": "image/svg+xml",
+        "Content-Length": "9804",
+        "ETag": "\"134d02d8b603d21dcf66626c703294b4\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 9804,
+      "sha256": "b7e77702bc9bd09e6ba2dd29ce682d50b8be0a0fbd6f3d0954dd8a36f2fef6e3",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpt/cheat-sheet/figures/sheet-special-collections.svg"
+    },
+    {
+      "path": "/exams/nha-cpt/cheat-sheet/figures/sheet-tubes-capillary.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "headers": {
+        "Content-Type": "image/svg+xml",
+        "Content-Length": "10347",
+        "ETag": "\"0a951b27ec0c7de4e034d6af149b1d0d\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 10347,
+      "sha256": "4acc172411b7aa521b81a17be4effec85a1c7dd19fcd7db27a0fe0f8dd697716",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpt/cheat-sheet/figures/sheet-tubes-capillary.svg"
+    },
+    {
+      "path": "/exams/nha-cpt/cheat-sheet/figures/sheet-venipuncture.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "headers": {
+        "Content-Type": "image/svg+xml",
+        "Content-Length": "8878",
+        "ETag": "\"9a1b68b001e40f6c6cd874049629139c\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 8878,
+      "sha256": "9c29ff24e8dc1c84f8624d740907a558c379360f597e4a8bb78a797b0c16848b",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpt/cheat-sheet/figures/sheet-venipuncture.svg"
+    },
+    {
+      "path": "/exams/nha-cpt/cheat-sheet/nha-cpt-cheat-sheet-full.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "879926",
+        "ETag": "\"9e6655c7a27757fbb91b882b9aadc4d9\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 879926,
+      "sha256": "b0da2dac37f82de03307c61d1f661c8c72bd5c2f8e090fa2a52528cf4d3d0625",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpt/cheat-sheet/nha-cpt-cheat-sheet-full.pdf"
+    },
+    {
+      "path": "/exams/nha-cpt/cheat-sheet/nha-cpt-cheat-sheet.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "1112999",
+        "ETag": "\"aac2a0b8a7f6348e1508fdf96e973a45\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 1112999,
+      "sha256": "3cff61fcfbd7a93c2e0b597a4125f17230693d4098434254a6f604220e1d9e6e",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpt/cheat-sheet/nha-cpt-cheat-sheet.pdf"
+    },
+    {
+      "path": "/exams/nha-cpt/exam-blueprint/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "16247",
+        "ETag": "\"c0adab6375dd50eadff0d7452d9f5718\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 16247,
+      "sha256": "99f389ee04b2c0b5ade05611b065976814799e83820375a92aaeb8e8e2d39449",
+      "buildMatch": true,
+      "capture": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/target-http/exams__nha-cpt__exam-blueprint.html",
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpt/exam-blueprint/index.html"
+    },
+    {
+      "path": "/exams/nha-cpt/exam-experience/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "13707",
+        "ETag": "\"d85c24ef554ce8fa7b6549868ee32c6d\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 13707,
+      "sha256": "2524b19b6766a627e5d7d6186b701379df2d399b89218f861e0ee4a6b4862c60",
+      "buildMatch": true,
+      "capture": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/target-http/exams__nha-cpt__exam-experience.html",
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpt/exam-experience/index.html"
+    },
+    {
+      "path": "/exams/nha-cpt/free-practice-exam/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "49274",
+        "ETag": "\"22d0ca614ea9b869d19553ef9008ad05\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 49274,
+      "sha256": "d67b791df003e5eacbcc7a692b54fa181b29c7660031b167db0dfb34d2ff8c77",
+      "buildMatch": true,
+      "capture": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/target-http/exams__nha-cpt__free-practice-exam.html",
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpt/free-practice-exam/index.html"
+    },
+    {
+      "path": "/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-2b0f2c0804a26e6e2ed5caed1594d91f6daf4087a6b98ab65326900e3c850e81.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "headers": {
+        "Content-Type": "image/svg+xml",
+        "Content-Length": "1983",
+        "ETag": "\"471ce74b92ffba55eddb7aaff5fe5c6c\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 1983,
+      "sha256": "2b0f2c0804a26e6e2ed5caed1594d91f6daf4087a6b98ab65326900e3c850e81",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-2b0f2c0804a26e6e2ed5caed1594d91f6daf4087a6b98ab65326900e3c850e81.svg"
+    },
+    {
+      "path": "/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-bff51382a0d3b097e0e9d26c22c75c391bb849e1df6427be7998093a15426644.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "headers": {
+        "Content-Type": "image/svg+xml",
+        "Content-Length": "3115",
+        "ETag": "\"0a8244b3e88725f4fae90a6ad87b666d\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 3115,
+      "sha256": "bff51382a0d3b097e0e9d26c22c75c391bb849e1df6427be7998093a15426644",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-bff51382a0d3b097e0e9d26c22c75c391bb849e1df6427be7998093a15426644.svg"
+    },
+    {
+      "path": "/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-ea6e44477f77acc956773749e2bc2e8a408f4dc774fcb8a6d213479f9fc44690.svg",
+      "httpStatus": 200,
+      "mime": "image/svg+xml",
+      "headers": {
+        "Content-Type": "image/svg+xml",
+        "Content-Length": "2400",
+        "ETag": "\"9700c9d38a7cdbe5d7128c8c9453c92a\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 2400,
+      "sha256": "ea6e44477f77acc956773749e2bc2e8a408f4dc774fcb8a6d213479f9fc44690",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpt/free-practice-exam/diagrams/question-diagram-ea6e44477f77acc956773749e2bc2e8a408f4dc774fcb8a6d213479f9fc44690.svg"
+    },
+    {
+      "path": "/exams/nha-cpt/free-practice-exam/questions.json",
+      "httpStatus": 200,
+      "mime": "application/json",
+      "headers": {
+        "Content-Type": "application/json",
+        "Content-Length": "32211",
+        "ETag": "\"64b864b4253413bafa98410b1a95de2c\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 32211,
+      "sha256": "c4255a3beaa2de093d572e8eab82ee61a7efa50be036d5b9b36008836da18545",
+      "buildMatch": true,
+      "capture": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/target-http/exams__nha-cpt__free-practice-exam__questions.json",
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpt/free-practice-exam/questions.json"
+    },
+    {
+      "path": "/exams/nha-cpt/study-plan/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "15630",
+        "ETag": "\"71942ebd73111f7c5d95e707ce8a61d1\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 15630,
+      "sha256": "c588337345d00b884b572b12231c8f9e1d7b9be964341b5d0f600542dec231c3",
+      "buildMatch": true,
+      "capture": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/target-http/exams__nha-cpt__study-plan.html",
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpt/study-plan/index.html"
+    },
+    {
+      "path": "/exams/nha-cpt/updates/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "13033",
+        "ETag": "\"703759b05b088121a6b9059854d70025\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 13033,
+      "sha256": "3858de993c6af5d65fc94de5fe584ee20a3354bacb61c54c8d080a227f9f2e9e",
+      "buildMatch": true,
+      "capture": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/target-http/exams__nha-cpt__updates.html",
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha-cpt/updates/index.html"
+    },
+    {
+      "path": "/exams/nha/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "15504",
+        "ETag": "\"64858f097095806822b356274cf04535\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 15504,
+      "sha256": "eb4a0c93826572c3ca3aa7fcfbc08b8b4b42f097daacfc39e717a9c4108af650",
+      "buildMatch": true,
+      "capture": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/target-http/exams__nha.html",
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nha/index.html"
+    },
+    {
+      "path": "/exams/nln-nace-fon/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "14095",
+        "ETag": "\"0cb7578f0630a501e0b57a4ccba81df3\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 14095,
+      "sha256": "8235da173d722e04f709aadcdbd5672b619c6a93652cc13422959afc7c95cab6",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nln-nace-fon/index.html"
+    },
+    {
+      "path": "/exams/nln-nace-fon/cheat-sheet/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "147377",
+        "ETag": "\"07a97181a0cb8a5a1791672332ced992\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 147377,
+      "sha256": "d98ff51f069651dcf4146a83d50ca73f44ff7c427c60fd7867efcb9d4f3fa65d",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nln-nace-fon/cheat-sheet/index.html"
+    },
+    {
+      "path": "/exams/nln-nace-fon/cheat-sheet/nln-nace-fon-cheat-sheet-full.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "965623",
+        "ETag": "\"b371143645745089ed13f1414bc06579\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 965623,
+      "sha256": "09c05085c01535f2eb732c72c70ff7b627ac82e104461ea9f4a40c71a87e05d5",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nln-nace-fon/cheat-sheet/nln-nace-fon-cheat-sheet-full.pdf"
+    },
+    {
+      "path": "/exams/nln-nace-fon/cheat-sheet/nln-nace-fon-cheat-sheet.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "1176203",
+        "ETag": "\"ca3d97184474e2dde28920a1de1cc2dc\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 1176203,
+      "sha256": "abb3f56f923dfa90b506fcce07f3ff6483001155a037ace4dd647417d771a925",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nln-nace-fon/cheat-sheet/nln-nace-fon-cheat-sheet.pdf"
+    },
+    {
+      "path": "/exams/nln-nace-fon/exam-blueprint/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "14033",
+        "ETag": "\"7a85ab09c315a94b0c831836a2bcefb9\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 14033,
+      "sha256": "696d0c55ce3136ee4a69502cf2e00a4c5be7f453cd09bd1d191af5920343a24c",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nln-nace-fon/exam-blueprint/index.html"
+    },
+    {
+      "path": "/exams/nln-nace-fon/exam-experience/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "12841",
+        "ETag": "\"a3e8294908af3adb58c3f86dfef1e294\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 12841,
+      "sha256": "a1b28500c78d631c5331c3bcfb7079b2c0882c6d98e97b0450d72789feb03372",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nln-nace-fon/exam-experience/index.html"
+    },
+    {
+      "path": "/exams/nln-nace-fon/free-practice-exam/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "47279",
+        "ETag": "\"6abe2214c4a8d2b5c468f2bd816d2276\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 47279,
+      "sha256": "fcd78b5c267004dba527f479fbad1b990a5fb466d1516588779b7f156d8493a9",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nln-nace-fon/free-practice-exam/index.html"
+    },
+    {
+      "path": "/exams/nln-nace-fon/study-plan/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "13215",
+        "ETag": "\"6a15f61b348274e4cdd1b654b2293d60\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 13215,
+      "sha256": "ec67a2d07211d523c7cf7686f32c604c8d58699f31a9306a9cfc10f6ef474d79",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nln-nace-fon/study-plan/index.html"
+    },
+    {
+      "path": "/exams/nln-nace-fon/updates/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "11383",
+        "ETag": "\"d1b7980e8d3377076f2329be3c1c46af\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 11383,
+      "sha256": "e428430363521273191d4ff5b3a646d5f00eabd52c27c5e603bb43286f8fc580",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nln-nace-fon/updates/index.html"
+    },
+    {
+      "path": "/exams/nln-nex/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "16047",
+        "ETag": "\"d53f7955e75fc0f1162648f363aabd27\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 16047,
+      "sha256": "a93d41cfa51b791fe185d74228bca44d9c183b6e5460ffaefc084abbb3483b93",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nln-nex/index.html"
+    },
+    {
+      "path": "/exams/nln-nex/cheat-sheet/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "142650",
+        "ETag": "\"235c2691dcdd26019567342cb29b57e4\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 142650,
+      "sha256": "8a3d2f2b8087c85c215ee42ad36760f2b3cce6914dace43241b0257db45628b0",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nln-nex/cheat-sheet/index.html"
+    },
+    {
+      "path": "/exams/nln-nex/cheat-sheet/nln-nex-cheat-sheet-full.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "1521158",
+        "ETag": "\"47a8bdbaa7ee88944222c598ec3cd340\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 1521158,
+      "sha256": "e07a2846a035b8fd7b63a8eb3895e9f58256f71ca2faca980446960dcb60bf4c",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nln-nex/cheat-sheet/nln-nex-cheat-sheet-full.pdf"
+    },
+    {
+      "path": "/exams/nln-nex/cheat-sheet/nln-nex-cheat-sheet.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "1117833",
+        "ETag": "\"f7ef99411ebecdcae3b406f2f95661b0\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 1117833,
+      "sha256": "9715d2504ebd8586eec456036475a1a5c0799afa017fd0c3f8bf6d5ac0a4687f",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nln-nex/cheat-sheet/nln-nex-cheat-sheet.pdf"
+    },
+    {
+      "path": "/exams/nln-nex/exam-blueprint/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "17519",
+        "ETag": "\"68d806455feda8387a32fc3e373086eb\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 17519,
+      "sha256": "f966efe04ca465564b5f55fde358706f46141100fda93ffcfb8d8351a3d7d1c6",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nln-nex/exam-blueprint/index.html"
+    },
+    {
+      "path": "/exams/nln-nex/exam-experience/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "16419",
+        "ETag": "\"45f6745a54f56c8999306cd20a4eb2d5\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 16419,
+      "sha256": "d3ada5975f26fc57b4830cde3a133a1b48e33f5885cb4d04fc0bf80a8a7a0a34",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nln-nex/exam-experience/index.html"
+    },
+    {
+      "path": "/exams/nln-nex/free-practice-exam/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "66136",
+        "ETag": "\"5e11b0275c357e6a81f79b5fdd5ff890\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 66136,
+      "sha256": "46d93fa716786c2c58d10a57738fa247a4fc3b1997816e20ab097bd4c2e0b652",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nln-nex/free-practice-exam/index.html"
+    },
+    {
+      "path": "/exams/nln-nex/official-resources/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "15354",
+        "ETag": "\"7d4f5964b92906c276dd6d148ae19810\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 15354,
+      "sha256": "9ee437f4edbec2909936a1019c048a55e2c20b424f0f0fdbfb0994a37c91d45f",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nln-nex/official-resources/index.html"
+    },
+    {
+      "path": "/exams/nln-nex/study-plan/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "18955",
+        "ETag": "\"a8b5a02ca0c07855397656bfbc3b4c94\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 18955,
+      "sha256": "29af09b077e562c942dde67ce19855a44893a9bfa214fa18c1ad8767183ba48f",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nln-nex/study-plan/index.html"
+    },
+    {
+      "path": "/exams/nln-nex/updates/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "11388",
+        "ETag": "\"5c44686955454379ad14933da7c0b3b5\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 11388,
+      "sha256": "0b488ed3bd0de6b004bd186c2a1d5327d8ae826bc8d90edae52d1d9ed57849c8",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nln-nex/updates/index.html"
+    },
+    {
+      "path": "/exams/nln/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "11769",
+        "ETag": "\"5d803c5e0ffb414e7a52f788579b2614\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 11769,
+      "sha256": "2399629071080cf05eb033e9174e66a10b32989d7382513b442dc911bf054a6d",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nln/index.html"
+    },
+    {
+      "path": "/exams/nmc-cbt-rna/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "17473",
+        "ETag": "\"07a39b35ba14bc4d6baaeff94f5d96f1\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 17473,
+      "sha256": "ae9543058cee6c5fdf098b5cec5da39b7a5dee9f0115fb313ddd08ff2c0ae726",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nmc-cbt-rna/index.html"
+    },
+    {
+      "path": "/exams/nmc-cbt-rna/cheat-sheet/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "134990",
+        "ETag": "\"29207f9608f9ac697ffacc148d7f5ad4\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 134990,
+      "sha256": "de13cc4401e59020b8aadb42af752645d865d43c7713323a9838548c2ef2c1a1",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nmc-cbt-rna/cheat-sheet/index.html"
+    },
+    {
+      "path": "/exams/nmc-cbt-rna/cheat-sheet/nmc-cbt-rna-cheat-sheet-full.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "1039569",
+        "ETag": "\"84d1c486b01021727b66f3a5e5fc29c8\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 1039569,
+      "sha256": "69e11bb331d74b24945a3ea8431d685402628fd4e51c5ebf628e81b5bf6a8012",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nmc-cbt-rna/cheat-sheet/nmc-cbt-rna-cheat-sheet-full.pdf"
+    },
+    {
+      "path": "/exams/nmc-cbt-rna/cheat-sheet/nmc-cbt-rna-cheat-sheet.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "1146922",
+        "ETag": "\"af8d572a80756a553f77753fdc3b81ab\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 1146922,
+      "sha256": "c05ed1260f2c1ba0a790d90400195db07185aaebf0513679edb29c1f1797d796",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nmc-cbt-rna/cheat-sheet/nmc-cbt-rna-cheat-sheet.pdf"
+    },
+    {
+      "path": "/exams/nmc-cbt-rna/exam-blueprint/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "15675",
+        "ETag": "\"9d08741f7c7fd8a78c362749d661cd57\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 15675,
+      "sha256": "6765d3cfc3d776471ce7017c452fbedee0c2bee5a84ceff01b64abd4ccae0e17",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nmc-cbt-rna/exam-blueprint/index.html"
+    },
+    {
+      "path": "/exams/nmc-cbt-rna/exam-experience/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "13246",
+        "ETag": "\"e313d142941df373760239bc9a5f42b5\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 13246,
+      "sha256": "e12a4e550205952dae2725296bb4ff42775bfa38d9ecca08429b4413eeb7ff2c",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nmc-cbt-rna/exam-experience/index.html"
+    },
+    {
+      "path": "/exams/nmc-cbt-rna/free-practice-exam/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "55987",
+        "ETag": "\"5f0fa0765923bb5490745e22fa87a39b\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 55987,
+      "sha256": "b393960245a10cbb984ba1716633b7347949171d3341a3e45d321d0999e16b19",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nmc-cbt-rna/free-practice-exam/index.html"
+    },
+    {
+      "path": "/exams/nmc-cbt-rna/numeracy-guide/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "16221",
+        "ETag": "\"7e0212197709c8e916215855b70496c8\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 16221,
+      "sha256": "13660cc58fc3e17bae54b2b6894102b10a59701c867495b4fc3b03d95e7c2c7f",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nmc-cbt-rna/numeracy-guide/index.html"
+    },
+    {
+      "path": "/exams/nmc-cbt-rna/study-plan/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "15834",
+        "ETag": "\"7f50a97631263240020c025eae30e2f1\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 15834,
+      "sha256": "f290d5362f9fdc677f971e3fc455fc7d6f401652898706e42b453d033484d70d",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nmc-cbt-rna/study-plan/index.html"
+    },
+    {
+      "path": "/exams/nmc-cbt-rna/updates/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "13543",
+        "ETag": "\"c2a280d4caf6ab1ee5d896c5c89598e7\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 13543,
+      "sha256": "8165c978d6371aa98c7b0d1ed237eb0d60fe25eda319602e397ac70f6a714868",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nmc-cbt-rna/updates/index.html"
+    },
+    {
+      "path": "/exams/nmc/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "12413",
+        "ETag": "\"4a2f8eae29e9b8b29ea7bd99297f0b80\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 12413,
+      "sha256": "c3a76a3069caa81ee49a57dd8b21b91b0601934d2aedd5e138320e207a68f4cc",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nmc/index.html"
+    },
+    {
+      "path": "/exams/nnaap-written/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "17501",
+        "ETag": "\"b892a775157d442400d5e716deb566f3\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 17501,
+      "sha256": "b126ff9814a0b9bf71432bd21ee91d9d81fe27bac9c855b10764706eee1ab149",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nnaap-written/index.html"
+    },
+    {
+      "path": "/exams/nnaap-written/cheat-sheet/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "139293",
+        "ETag": "\"a7be68731b161bc8573cd37da08ddff2\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 139293,
+      "sha256": "e2fba70b2a9066ced6edbe2851e37ac2f0b3bb4acb7e600e07f77153772fd14c",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nnaap-written/cheat-sheet/index.html"
+    },
+    {
+      "path": "/exams/nnaap-written/cheat-sheet/nnaap-written-cheat-sheet-full.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "1016132",
+        "ETag": "\"9eb98ac16722ab752411b94c93dbcdc9\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 1016132,
+      "sha256": "8065f1f062bb3930f427225664a81ab242a59b76647d759ae9282607c61c1391",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nnaap-written/cheat-sheet/nnaap-written-cheat-sheet-full.pdf"
+    },
+    {
+      "path": "/exams/nnaap-written/cheat-sheet/nnaap-written-cheat-sheet.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "1421496",
+        "ETag": "\"91851f44883a6706f8cf9fc4bdd2cbe3\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 1421496,
+      "sha256": "12a48440f458e0bc4671a824394ad52c1d6faca29f8797717ca2db882c13ff4b",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nnaap-written/cheat-sheet/nnaap-written-cheat-sheet.pdf"
+    },
+    {
+      "path": "/exams/nnaap-written/exam-blueprint/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "15422",
+        "ETag": "\"e9d517b673dd003017e6085bf329ceac\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 15422,
+      "sha256": "b04e958aba96d2b63723bda399087ed02e23f7cdb5d20b2b753af954b9d34f8b",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nnaap-written/exam-blueprint/index.html"
+    },
+    {
+      "path": "/exams/nnaap-written/exam-experience/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "14620",
+        "ETag": "\"e4d6886189ed3b10dada26b002596fcd\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 14620,
+      "sha256": "e03cf44e83cc7fea90ae4278c2c80a2fc18aaa0bb31742a79c8aea70a06afe42",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nnaap-written/exam-experience/index.html"
+    },
+    {
+      "path": "/exams/nnaap-written/free-practice-exam/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "41746",
+        "ETag": "\"ac0dc30e4950b245b5f69f3f2b98610d\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 41746,
+      "sha256": "36791cb3136d08558b97261f47333f8e82ce4862bcb7222576b203ebe3e9570a",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nnaap-written/free-practice-exam/index.html"
+    },
+    {
+      "path": "/exams/nnaap-written/study-plan/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "15495",
+        "ETag": "\"735f5b94685b57bef608c8c6f9293037\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 15495,
+      "sha256": "7faa9f39148314f4097024e1af5834dac7c48acfb15f397753cb56fcad20e2a1",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nnaap-written/study-plan/index.html"
+    },
+    {
+      "path": "/exams/nnaap-written/updates/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "12033",
+        "ETag": "\"5f9f5770aa7ce4dfa31af024ef0f1b4b\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 12033,
+      "sha256": "e1adb5dab5f9650292c505c2d0a0227612215378092c301c4e3b78cde397723f",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/nnaap-written/updates/index.html"
+    },
+    {
+      "path": "/exams/rex-pn/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "15516",
+        "ETag": "\"eac76f444df4be4699acaa8a9ef99d91\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 15516,
+      "sha256": "4fe98bffbd279902df1151efd913c3391354f023fb58126055c466608b20e39f",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/rex-pn/index.html"
+    },
+    {
+      "path": "/exams/rex-pn/cheat-sheet/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "141447",
+        "ETag": "\"2aa38be95c1d23e626c888e6c3f72495\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 141447,
+      "sha256": "ffc4a51550cf0059eef60948a54406120e8c58de8c165b082364d64a11d20c39",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/rex-pn/cheat-sheet/index.html"
+    },
+    {
+      "path": "/exams/rex-pn/cheat-sheet/rex-pn-cheat-sheet-full.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "1124844",
+        "ETag": "\"5916e56b82917ce1eb0b371c0cf6023a\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 1124844,
+      "sha256": "ce9e0e416053c44563931dd85ba4b7fd29cb06517c57c6d476386590b7d25b34",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/rex-pn/cheat-sheet/rex-pn-cheat-sheet-full.pdf"
+    },
+    {
+      "path": "/exams/rex-pn/cheat-sheet/rex-pn-cheat-sheet.pdf",
+      "httpStatus": 200,
+      "mime": "application/pdf",
+      "headers": {
+        "Content-Type": "application/pdf",
+        "Content-Length": "1931110",
+        "ETag": "\"9ec320f60b582fc2315de4677cc6a469\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 1931110,
+      "sha256": "21a1c4416d5a9780bb4b64647ace58d3d2b55d07e6f74375b289fbb7fdadc90f",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/rex-pn/cheat-sheet/rex-pn-cheat-sheet.pdf"
+    },
+    {
+      "path": "/exams/rex-pn/exam-blueprint/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "15411",
+        "ETag": "\"e47270c4b95e3e897e3ad964693053ef\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 15411,
+      "sha256": "1adc38c75c68027f22e20e237065b480242179906949ef779f99c03b2d161834",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/rex-pn/exam-blueprint/index.html"
+    },
+    {
+      "path": "/exams/rex-pn/exam-experience/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "14194",
+        "ETag": "\"ebaf27cadd87511d0c1f8e1ecd3149d3\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 14194,
+      "sha256": "968fab0e09a0dd6b10f1f4b7fb43375536330d1ef639a73e05648cd2a8fe88a5",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/rex-pn/exam-experience/index.html"
+    },
+    {
+      "path": "/exams/rex-pn/free-practice-exam/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "50588",
+        "ETag": "\"33fd87cfe0c438564bea4c3403ff62fa\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 50588,
+      "sha256": "1bd977cab45ecfce308b32d9df5b01f20d9527829ec99a72b3b677fba83faa33",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/rex-pn/free-practice-exam/index.html"
+    },
+    {
+      "path": "/exams/rex-pn/study-plan/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "15358",
+        "ETag": "\"ab98acc79f9daf86469a6eace11e5979\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 15358,
+      "sha256": "bb9264ca446e5b9dfd9ddf39ac5b0e0c38c9b10b5d897aa0efff6d06dfba7596",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/rex-pn/study-plan/index.html"
+    },
+    {
+      "path": "/exams/rex-pn/updates/",
+      "httpStatus": 200,
+      "mime": "text/html",
+      "headers": {
+        "Content-Type": "text/html",
+        "Content-Length": "13321",
+        "ETag": "\"cb77dab251324006d89b259b1db192c8\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "MISS"
+      },
+      "bytes": 13321,
+      "sha256": "cb00046217170f9034d0c79574a32315dccd1fb12ac03e80f6e13770be08eb6f",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/exams/rex-pn/updates/index.html"
+    },
+    {
+      "path": "/images/social/nha-cpt-02600b652a1b44e2.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "headers": {
+        "Content-Type": "image/png",
+        "Content-Length": "86648",
+        "ETag": "\"e1a48c2bef5f867294c2e6825da21101\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 86648,
+      "sha256": "0d35ea753991d7a1e10837f9513b3803ca8a304bf59426f37bbc0ebf6241f494",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/images/social/nha-cpt-02600b652a1b44e2.png"
+    },
+    {
+      "path": "/images/social/site-01ee8cdf32251b31.png",
+      "httpStatus": 200,
+      "mime": "image/png",
+      "headers": {
+        "Content-Type": "image/png",
+        "Content-Length": "104872",
+        "ETag": "\"9c7fd222e251115c31f199cc86b8aa21\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 104872,
+      "sha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "buildMatch": true,
+      "capture": null,
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/images/social/site-01ee8cdf32251b31.png"
+    },
+    {
+      "path": "/sitemap.xml",
+      "httpStatus": 200,
+      "mime": "application/xml",
+      "headers": {
+        "Content-Type": "application/xml",
+        "Content-Length": "13610",
+        "ETag": "\"245c5597a63f1d0e5f1c15bee9eb4007\"",
+        "Last-Modified": null,
+        "CF-Cache-Status": "HIT"
+      },
+      "bytes": 13610,
+      "sha256": "631c9195a2f842a58b174c362810072a0c7120b65b144d3825181c4c8ef14925",
+      "buildMatch": true,
+      "capture": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/target-http/sitemap.xml",
+      "exactAcceptedBuildArtifact": "/Users/fe/Projects/flutter/PathToScrubs.com/public/sitemap.xml"
+    }
+  ],
+  "qualification": "Successful deployment CLI and exact production HTTP bytes bind the reviewed build. Actual running-client, navigation, PDF browser checks and social verification are separately recorded."
+}

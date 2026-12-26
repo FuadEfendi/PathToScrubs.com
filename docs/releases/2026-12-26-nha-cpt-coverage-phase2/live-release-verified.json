@@ -1,0 +1,86 @@
+{
+  "status": "PASS",
+  "application": "Scrubs",
+  "examId": "nha-cpt",
+  "publishedItemCount": 600,
+  "itemUnit": "questions",
+  "checkedAt": "2026-12-26T06:29:37.363860+00:00",
+  "workflow": "Coverage",
+  "checks": {
+    "websitePublished": true,
+    "webAppServing": true,
+    "discoveryVerified": true,
+    "countsVerified": true,
+    "publicSampleVerified": true,
+    "socialPreviewVerified": true
+  },
+  "hubUrl": "https://pathtoscrubs.com/exams/nha-cpt/",
+  "sampleUrl": "https://pathtoscrubs.com/exams/nha-cpt/free-practice-exam/#question-nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+  "updateUrl": "https://pathtoscrubs.com/exams/nha-cpt/updates/#release-2026-12-26",
+  "deployment": {
+    "origin": "https://pathtoscrubs.com",
+    "sourceCommit": "74e424f3d387df6f589510ede666c1b12f0450c6",
+    "versionId": "c49fbe71-f9ec-40a1-8ad7-baf79a1452d8"
+  },
+  "socialImages": {
+    "site": {
+      "url": "https://pathtoscrubs.com/images/social/site-01ee8cdf32251b31.png",
+      "sha256": "561f08b4bcf4494ae69652ff5b6b2847d6e349cf94a5974ab65a391f7d0aa29a",
+      "width": 1200,
+      "height": 630
+    },
+    "exam": {
+      "url": "https://pathtoscrubs.com/images/social/nha-cpt-02600b652a1b44e2.png",
+      "sha256": "0d35ea753991d7a1e10837f9513b3803ca8a304bf59426f37bbc0ebf6241f494",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "evidence": [
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/website-live.json",
+      "sha256": "4bf5a7e52036de344325a5d26f96ac4943c2fd68d1eecee6c9c7ac0150b430c1"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/app-browser.json",
+      "sha256": "895b9a107069555b4f00ec12001158884770b14befe2bc52665d19a23a7092b2"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/website-live.json",
+      "sha256": "4bf5a7e52036de344325a5d26f96ac4943c2fd68d1eecee6c9c7ac0150b430c1"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/current-bank-counts.json",
+      "sha256": "6942eaee087a0661b4ab728697d9804163e15d6a28a0fdbd002b22f36b60e1b4"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/qa/2026-12-26-nha-cpt-coverage-phase2-website/cpt-sample-live-review.json",
+      "sha256": "a9c3441d170a17e5f73e6db4338fed32302dc96c0123c498e1842440cb0861f3"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/releases/2026-12-26-nha-cpt-coverage-phase2/social-review.json",
+      "sha256": "77fc191439677dba1d07844baeddbfc917b32d127de99221f58870640e43977d"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/current-bank-counts.json",
+      "sha256": "6942eaee087a0661b4ab728697d9804163e15d6a28a0fdbd002b22f36b60e1b4"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/current-bank-counts.json",
+      "sha256": "6942eaee087a0661b4ab728697d9804163e15d6a28a0fdbd002b22f36b60e1b4"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/current-bank-counts.json",
+      "sha256": "6942eaee087a0661b4ab728697d9804163e15d6a28a0fdbd002b22f36b60e1b4"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/website-hub-observation.json",
+      "sha256": "eff6e0255472f0c292944563907bf05a8bb8b2aad9d4c66b3888a5f5280aeed8"
+    },
+    {
+      "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/app-browser.json",
+      "sha256": "895b9a107069555b4f00ec12001158884770b14befe2bc52665d19a23a7092b2"
+    }
+  ],
+  "linkedinPublication": "Separate REST publisher and published_verified receipt required after this gate."
+}

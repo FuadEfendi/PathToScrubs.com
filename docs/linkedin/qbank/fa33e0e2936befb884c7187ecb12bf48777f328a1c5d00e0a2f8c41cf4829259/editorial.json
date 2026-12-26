@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-26T06:30:06.053077+00:00",
+  "postSha256": "01b7bb49fa170661d5cd19d472d1e6a3564d5e17f814522619a3b956b14f225a",
+  "imageSha256": "0d35ea753991d7a1e10837f9513b3803ca8a304bf59426f37bbc0ebf6241f494",
+  "captionReviewed": true,
+  "imageReviewed": true,
+  "sourceLinksReviewed": true,
+  "classification": "Expansion, 300 prior + 300 additions, 0 replacements, 600 total verified.",
+  "teaser": "Which reference line matters?",
+  "sampleReview": "Exact accepted new Phase2 comparison at question 7; setup P 25° relative to skin with bevel facing skin; setup Q 25° relative to perpendicular guide equals 65° relative to skin; full source, all options, key and rationale matched actual live sample plus three SVGs and alt descriptions.",
+  "sampleIdentity": {
+    "url": "https://pathtoscrubs.com/exams/nha-cpt/free-practice-exam/#question-nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+    "itemAnchor": "question-nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+    "sourceId": "nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+    "sourceHash": "3235f26fe9362865b7fe9e11a78d4001cce07aa663569c4ab1a7b81e03473c3f",
+    "renderedSha256": "8e8228c2e49618dc4b02d247fb7ef1d4aaa8a9d5c6f9c437498e35c3e50fca1a"
+  },
+  "cardReview": "Viewed actual 1200x630 CPT image; proper CPT label, app-specific branding, readable dark text and recognizable original illustration; no unsupported clinical certainty. Exact live social image and metadata verified.",
+  "linksReview": "Exact direct topic selection opened in connected Chrome; sample and update anchor checks, both exact PDF files and cheat sheet reviewed live.",
+  "personalDraft": {
+    "path": "/Users/fe/Projects/flutter/PathToScrubs.com/docs/linkedin/qbank/fa33e0e2936befb884c7187ecb12bf48777f328a1c5d00e0a2f8c41cf4829259/personal-draft.json",
+    "sha256": "aa63c989945ce2623fb159088ac5a5e51643abbbcb7397f0dfa2a557b95070f2"
+  },
+  "authority": "Standing Scrubs Coverage release and owner company post and personal repost authorization."
+}

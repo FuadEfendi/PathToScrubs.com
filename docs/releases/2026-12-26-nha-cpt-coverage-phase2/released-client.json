@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "environment": "released",
+  "application": "Scrubs",
+  "examId": "nha-cpt",
+  "url": "https://pathtoscrubs.com/app/#/topic-selection/nha-cpt",
+  "browser": "Connected normal Chrome browser 3, designated QA account",
+  "checkedAt": "2026-12-26T06:20:38.683813+00:00",
+  "clientVersion": "2.8.0 (91)",
+  "topicSelectionVerified": true,
+  "libraryQuestionCount": 600,
+  "topics": {
+    "Safety and Compliance": 156,
+    "Patient Preparation": 120,
+    "Routine Blood Collections": 168,
+    "Special Collections": 72,
+    "Processing": 84
+  },
+  "observations": [
+    "Phlebotomy category contained NHA CPT with 600 questions; card opened quiz setup and Choose another opened exact topic selection route. Direct topic-selection link also opened and displayed all five counts.",
+    "Electrocardiography category contained NHA CET EKG Technician, 300 questions; setup and Choose another opened exact CET topic selection, 102/120/78 counts.",
+    "CPT and CET displayed three free practice sessions remaining. No admission started, existing native CPNRE draft (2 of 16 answered) and prior five favorites confirmed at close.",
+    "All eight library categories appeared, with 15 total exam format entries (4+1+2+1+1+4+1+1). The earlier Chrome/Firefox route audit of 14 standalone banks and separately delivered native CPNRE verify full catalog."
+  ],
+  "backendServing": "Verified separately in free-pool/backend-reader-raw.json; no fresh question admission through this existing learner browser in this visit.",
+  "browserCleanup": {
+    "ownedTabId": "2094061784",
+    "closed": true,
+    "closureVerified": true,
+    "otherTabsPreserved": true
+  },
+  "evidence": [
+    "app-entry-observations.txt"
+  ]
+}

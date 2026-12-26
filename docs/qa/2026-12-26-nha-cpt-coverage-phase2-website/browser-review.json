@@ -1,0 +1,708 @@
+{
+  "generatedAt": "2026-12-26T06:19:16.425Z",
+  "build": "/Users/fe/Projects/flutter/PathToScrubs.com/.local-qa/tasks/scrubs-coverage-website/nha-cpt-phase2-20261226/metadata-review-final-website/public",
+  "target": "local build",
+  "browser": "isolated Playwright Chromium",
+  "scope": "Public website, checklist, and handoff to the Flutter app document. App runtime is checked separately.",
+  "checks": [
+    {
+      "name": "Exam practice links at 1280px",
+      "status": "pass"
+    },
+    {
+      "name": "Exam practice links at 390px",
+      "status": "pass"
+    },
+    {
+      "name": "Exam practice links at 320px",
+      "status": "pass"
+    },
+    {
+      "name": "All website routes at 1280px",
+      "status": "pass",
+      "details": {
+        "width": 1280,
+        "routes": [
+          "/",
+          "/exams/",
+          "/exams/ati-teas-7/",
+          "/exams/hesi-a2/",
+          "/exams/nln-nex/",
+          "/getting-started/",
+          "/about/",
+          "/privacy/"
+        ]
+      }
+    },
+    {
+      "name": "All website routes at 768px",
+      "status": "pass",
+      "details": {
+        "width": 768,
+        "routes": [
+          "/",
+          "/exams/",
+          "/exams/ati-teas-7/",
+          "/exams/hesi-a2/",
+          "/exams/nln-nex/",
+          "/getting-started/",
+          "/about/",
+          "/privacy/"
+        ]
+      }
+    },
+    {
+      "name": "All website routes at 390px",
+      "status": "pass",
+      "details": {
+        "width": 390,
+        "routes": [
+          "/",
+          "/exams/",
+          "/exams/ati-teas-7/",
+          "/exams/hesi-a2/",
+          "/exams/nln-nex/",
+          "/getting-started/",
+          "/about/",
+          "/privacy/"
+        ]
+      }
+    },
+    {
+      "name": "All website routes at 320px",
+      "status": "pass",
+      "details": {
+        "width": 320,
+        "routes": [
+          "/",
+          "/exams/",
+          "/exams/ati-teas-7/",
+          "/exams/hesi-a2/",
+          "/exams/nln-nex/",
+          "/getting-started/",
+          "/about/",
+          "/privacy/"
+        ]
+      }
+    },
+    {
+      "name": "Homepage directory at 1280px",
+      "status": "pass",
+      "details": {
+        "exams": 14,
+        "providers": 10,
+        "formats": 15,
+        "modelAndMarkupMatch": true,
+        "aliases": [
+          "Electrocardiography",
+          "ECG",
+          "CPCTA"
+        ],
+        "providerFilter": true,
+        "nativeStudyMaterials": true,
+        "emptyAndClear": true
+      }
+    },
+    {
+      "name": "Homepage directory at 390px",
+      "status": "pass",
+      "details": {
+        "exams": 14,
+        "providers": 10,
+        "formats": 15,
+        "modelAndMarkupMatch": true,
+        "aliases": [
+          "Electrocardiography",
+          "ECG",
+          "CPCTA"
+        ],
+        "providerFilter": true,
+        "nativeStudyMaterials": true,
+        "emptyAndClear": true
+      }
+    },
+    {
+      "name": "Homepage directory at 320px",
+      "status": "pass",
+      "details": {
+        "exams": 14,
+        "providers": 10,
+        "formats": 15,
+        "modelAndMarkupMatch": true,
+        "aliases": [
+          "Electrocardiography",
+          "ECG",
+          "CPCTA"
+        ],
+        "providerFilter": true,
+        "nativeStudyMaterials": true,
+        "emptyAndClear": true
+      }
+    },
+    {
+      "name": "Homepage directory links and native materials without JavaScript",
+      "status": "pass",
+      "details": {
+        "allCardsVisible": true,
+        "filtersProgressive": true,
+        "guide": "/exams/nha-cet/",
+        "materials": "/exams/nha-cet/cheat-sheet/"
+      }
+    },
+    {
+      "name": "Keyboard navigation and FAQ at 1280px",
+      "status": "pass",
+      "details": {
+        "width": 1280,
+        "mobileMenuChecked": false,
+        "skipLink": true,
+        "mainAction": true,
+        "faq": true
+      }
+    },
+    {
+      "name": "Keyboard navigation and FAQ at 390px",
+      "status": "pass",
+      "details": {
+        "width": 390,
+        "mobileMenuChecked": true,
+        "skipLink": true,
+        "mainAction": true,
+        "faq": true
+      }
+    },
+    {
+      "name": "School checklist works with keyboard and resets on refresh",
+      "status": "pass",
+      "details": {
+        "items": 5,
+        "keyboard": true,
+        "reset": true,
+        "refreshReset": true,
+        "math": {
+          "checked": true,
+          "equations": 1
+        }
+      }
+    },
+    {
+      "name": "Worked example and neutral SVG are readable and keyboard-scrollable",
+      "status": "pass",
+      "details": {
+        "mathResult": "75 minutes",
+        "rawSVG": "/getting-started/diagrams/question-diagram-cb37e1ed6e9f656dd82a45ecae6a6774303ff438e358ada0f1d7f1d16723f18e.svg",
+        "keyboardScroll": true,
+        "metrics": {
+          "width": 324,
+          "scrollWidth": 560,
+          "svgWidth": 560,
+          "intrinsicWidth": 560,
+          "labels": [
+            {
+              "text": "1.25 hours",
+              "size": 22,
+              "inside": true
+            },
+            {
+              "text": "75 minutes",
+              "size": 22,
+              "inside": true
+            },
+            {
+              "text": "Multiply by 60",
+              "size": 19,
+              "inside": true
+            },
+            {
+              "text": "1 hour = 60 minutes",
+              "size": 18,
+              "inside": true
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Dark diagram labels contrast with opaque nodes and the transparent canvas surface",
+      "status": "pass",
+      "details": {
+        "paints": {
+          "bodyBackground": "rgb(255, 255, 255)",
+          "surface": "rgb(20, 35, 56)",
+          "svgBackground": "rgba(0, 0, 0, 0)",
+          "canvasFill": "rgba(0, 0, 0, 0)",
+          "nodeFills": [
+            "rgb(36, 54, 78)",
+            "rgb(36, 54, 78)"
+          ],
+          "labels": [
+            {
+              "text": "1.25 hours",
+              "fill": "rgb(238, 245, 255)"
+            },
+            {
+              "text": "75 minutes",
+              "fill": "rgb(238, 245, 255)"
+            },
+            {
+              "text": "Multiply by 60",
+              "fill": "rgb(238, 245, 255)"
+            },
+            {
+              "text": "1 hour = 60 minutes",
+              "fill": "rgb(238, 245, 255)"
+            }
+          ],
+          "supportingText": [
+            {
+              "text": "Scroll sideways if needed. Open full-size diagram in a new tab",
+              "color": "rgb(196, 212, 231)"
+            },
+            {
+              "text": "Open full-size diagram in a new tab",
+              "color": "rgb(170, 209, 255)"
+            },
+            {
+              "text": "Text description",
+              "color": "rgb(170, 209, 255)"
+            },
+            {
+              "text": "To convert hours to minutes, multiply the number of hours by 60. Example: 1.25 hours multiplied by 60 equals 75 minutes.",
+              "color": "rgb(196, 212, 231)"
+            }
+          ]
+        },
+        "labelContrasts": [
+          {
+            "text": "1.25 hours",
+            "surface": 14.420960139768916,
+            "nodes": [
+              11.175618213806164,
+              11.175618213806164
+            ]
+          },
+          {
+            "text": "75 minutes",
+            "surface": 14.420960139768916,
+            "nodes": [
+              11.175618213806164,
+              11.175618213806164
+            ]
+          },
+          {
+            "text": "Multiply by 60",
+            "surface": 14.420960139768916,
+            "nodes": [
+              11.175618213806164,
+              11.175618213806164
+            ]
+          },
+          {
+            "text": "1 hour = 60 minutes",
+            "surface": 14.420960139768916,
+            "nodes": [
+              11.175618213806164,
+              11.175618213806164
+            ]
+          }
+        ],
+        "minimumTextContrast": 4.5,
+        "pageThemeUnchanged": true
+      }
+    },
+    {
+      "name": "Practice app link at 1280px",
+      "status": "pass",
+      "details": {
+        "width": 1280,
+        "appPreview": true,
+        "keyboard": true
+      }
+    },
+    {
+      "name": "Practice app link at 390px",
+      "status": "pass",
+      "details": {
+        "width": 390,
+        "appPreview": true,
+        "keyboard": true
+      }
+    },
+    {
+      "name": "Missing pages use the authored recovery response",
+      "status": "pass",
+      "details": {
+        "missingPageStatus": 404,
+        "robots": "noindex"
+      }
+    },
+    {
+      "name": "Mobile pages support 200% text resize",
+      "status": "pass",
+      "details": {
+        "viewport": 390,
+        "textScale": 2,
+        "routes": 8
+      }
+    },
+    {
+      "name": "No-JavaScript navigation, checklist and content remain usable",
+      "status": "pass",
+      "details": {
+        "visibleNavigation": true,
+        "nativeFAQ": true,
+        "usableChecklist": true
+      }
+    },
+    {
+      "name": "Campaign attribution from study pages to the matching app quiz",
+      "status": "pass",
+      "details": {
+        "results": [
+          {
+            "examId": "ati-teas-7",
+            "source": "/exams/ati-teas-7/free-practice-exam/",
+            "route": "#/quiz-setup/ati-teas-7"
+          },
+          {
+            "examId": "cpnre",
+            "source": "/exams/cpnre/free-practice-exam/",
+            "route": "#/topic-selection/cpnre"
+          },
+          {
+            "examId": "csmls-mla",
+            "source": "/exams/csmls-mla/free-practice-exam/",
+            "route": "#/topic-selection/csmls-mla"
+          },
+          {
+            "examId": "hesi-a2",
+            "source": "/exams/hesi-a2/free-practice-exam/",
+            "route": "#/quiz-setup/hesi-a2"
+          },
+          {
+            "examId": "kaplan-knat",
+            "source": "/exams/kaplan-knat/free-practice-exam/",
+            "route": "#/quiz-setup/kaplan-knat"
+          },
+          {
+            "examId": "nha-ccma",
+            "source": "/exams/nha-ccma/free-practice-exam/",
+            "route": "#/quiz-setup/nha-ccma"
+          },
+          {
+            "examId": "nha-cet",
+            "source": "/exams/nha-cet/free-practice-exam/",
+            "route": "#/topic-selection/nha-cet"
+          },
+          {
+            "examId": "nha-cpct-a",
+            "source": "/exams/nha-cpct-a/free-practice-exam/",
+            "route": "#/quiz-setup/nha-cpct-a"
+          },
+          {
+            "examId": "nha-cpt",
+            "source": "/exams/nha-cpt/free-practice-exam/",
+            "route": "#/topic-selection/nha-cpt"
+          },
+          {
+            "examId": "nln-nace-fon",
+            "source": "/exams/nln-nace-fon/free-practice-exam/",
+            "route": "#/topic-selection/nln-nace-fon"
+          },
+          {
+            "examId": "nln-nex",
+            "source": "/exams/nln-nex/free-practice-exam/",
+            "route": "#/quiz-setup/nln-nex"
+          },
+          {
+            "examId": "nmc-cbt-rna",
+            "source": "/exams/nmc-cbt-rna/free-practice-exam/",
+            "route": "#/topic-selection/nmc-cbt-rna"
+          },
+          {
+            "examId": "nnaap-written",
+            "source": "/exams/nnaap-written/free-practice-exam/",
+            "route": "#/topic-selection/nnaap-written"
+          },
+          {
+            "examId": "rex-pn",
+            "source": "/exams/rex-pn/free-practice-exam/",
+            "route": "#/topic-selection/rex-pn"
+          }
+        ],
+        "analyticsStubbed": true,
+        "flutterBootstrapPaused": true
+      }
+    },
+    {
+      "name": "Every internal link and fragment resolves",
+      "status": "pass",
+      "details": {
+        "links": [
+          "/",
+          "/#directory",
+          "/#main-content",
+          "/about/",
+          "/about/#free-practice-in-the-app",
+          "/about/#main-content",
+          "/about/#practice-ratings",
+          "/app/",
+          "/app/?landing_exam_id=ati-teas-7&landing_app_family=scrubs&landing_page=%2F#/topic-selection/ati-teas-7?autoFavorite=1",
+          "/app/?landing_exam_id=ati-teas-7&landing_app_family=scrubs&landing_page=%2Fabout%2F#/quiz-setup/ati-teas-7",
+          "/app/?landing_exam_id=ati-teas-7&landing_app_family=scrubs&landing_page=%2Fexams%2Fati-teas-7%2F#/quiz-setup/ati-teas-7",
+          "/app/?landing_exam_id=ati-teas-7&landing_app_family=scrubs&landing_page=%2Fexams%2Fati-teas-7%2F#/topic-selection/ati-teas-7?autoFavorite=1",
+          "/app/?landing_exam_id=cpnre&landing_app_family=scrubs&landing_page=%2F#/topic-selection/cpnre?autoFavorite=1",
+          "/app/?landing_exam_id=cpnre-vignette&landing_app_family=scrubs&landing_page=%2F#/topic-selection/cpnre-vignette",
+          "/app/?landing_exam_id=csmls-mla&landing_app_family=scrubs&landing_page=%2F#/topic-selection/csmls-mla?autoFavorite=1",
+          "/app/?landing_exam_id=hesi-a2&landing_app_family=scrubs&landing_page=%2F#/topic-selection/hesi-a2?autoFavorite=1",
+          "/app/?landing_exam_id=hesi-a2&landing_app_family=scrubs&landing_page=%2Fexams%2Fhesi-a2%2F#/quiz-setup/hesi-a2",
+          "/app/?landing_exam_id=hesi-a2&landing_app_family=scrubs&landing_page=%2Fexams%2Fhesi-a2%2F#/topic-selection/hesi-a2?autoFavorite=1",
+          "/app/?landing_exam_id=kaplan-knat&landing_app_family=scrubs&landing_page=%2F#/topic-selection/kaplan-knat?autoFavorite=1",
+          "/app/?landing_exam_id=nha-ccma&landing_app_family=scrubs&landing_page=%2F#/topic-selection/nha-ccma?autoFavorite=1",
+          "/app/?landing_exam_id=nha-cet&landing_app_family=scrubs&landing_page=%2F#/topic-selection/nha-cet?autoFavorite=1",
+          "/app/?landing_exam_id=nha-cpct-a&landing_app_family=scrubs&landing_page=%2F#/topic-selection/nha-cpct-a?autoFavorite=1",
+          "/app/?landing_exam_id=nha-cpt&landing_app_family=scrubs&landing_page=%2F#/topic-selection/nha-cpt?autoFavorite=1",
+          "/app/?landing_exam_id=nln-nace-fon&landing_app_family=scrubs&landing_page=%2F#/topic-selection/nln-nace-fon?autoFavorite=1",
+          "/app/?landing_exam_id=nln-nex&landing_app_family=scrubs&landing_page=%2F#/topic-selection/nln-nex?autoFavorite=1",
+          "/app/?landing_exam_id=nln-nex&landing_app_family=scrubs&landing_page=%2Fexams%2Fnln-nex%2F#/quiz-setup/nln-nex",
+          "/app/?landing_exam_id=nln-nex&landing_app_family=scrubs&landing_page=%2Fexams%2Fnln-nex%2F#/topic-selection/nln-nex?autoFavorite=1",
+          "/app/?landing_exam_id=nmc-cbt-rna&landing_app_family=scrubs&landing_page=%2F#/topic-selection/nmc-cbt-rna?autoFavorite=1",
+          "/app/?landing_exam_id=nnaap-written&landing_app_family=scrubs&landing_page=%2F#/topic-selection/nnaap-written?autoFavorite=1",
+          "/app/?landing_exam_id=rex-pn&landing_app_family=scrubs&landing_page=%2F#/topic-selection/rex-pn?autoFavorite=1",
+          "/exams/",
+          "/exams/#main-content",
+          "/exams/ati-teas-7/",
+          "/exams/ati-teas-7/#main-content",
+          "/exams/ati-teas-7/cheat-sheet/",
+          "/exams/ati-teas-7/cheat-sheet/ati-teas-7-cheat-sheet-full.pdf",
+          "/exams/ati-teas-7/cheat-sheet/ati-teas-7-cheat-sheet.pdf",
+          "/exams/ati-teas-7/exam-blueprint/",
+          "/exams/ati-teas-7/exam-experience/",
+          "/exams/ati-teas-7/free-practice-exam/",
+          "/exams/ati-teas-7/official-resources/",
+          "/exams/ati-teas-7/scenario-guide/",
+          "/exams/ati-teas-7/study-plan/",
+          "/exams/ati-teas-7/updates/",
+          "/exams/clinical-resources/",
+          "/exams/cpnre/",
+          "/exams/cpnre/cheat-sheet/",
+          "/exams/cpnre/cheat-sheet/cpnre-cheat-sheet-full.pdf",
+          "/exams/cpnre/cheat-sheet/cpnre-cheat-sheet.pdf",
+          "/exams/cpnre/exam-blueprint/",
+          "/exams/cpnre/exam-experience/",
+          "/exams/cpnre/free-practice-exam/",
+          "/exams/cpnre/linked-cases/",
+          "/exams/cpnre/linked-cases/sample-cases/",
+          "/exams/cpnre/linked-cases/updates/",
+          "/exams/cpnre/study-plan/",
+          "/exams/cpnre/updates/",
+          "/exams/credentia/",
+          "/exams/csmls-mla/",
+          "/exams/csmls-mla/cheat-sheet/",
+          "/exams/csmls-mla/cheat-sheet/csmls-mla-cheat-sheet-full.pdf",
+          "/exams/csmls-mla/cheat-sheet/csmls-mla-cheat-sheet.pdf",
+          "/exams/csmls-mla/exam-blueprint/",
+          "/exams/csmls-mla/exam-experience/",
+          "/exams/csmls-mla/free-practice-exam/",
+          "/exams/csmls-mla/study-plan/",
+          "/exams/csmls-mla/updates/",
+          "/exams/csmls/",
+          "/exams/hesi-a2/",
+          "/exams/hesi-a2/#main-content",
+          "/exams/hesi-a2/cheat-sheet/",
+          "/exams/hesi-a2/cheat-sheet/hesi-a2-cheat-sheet-full.pdf",
+          "/exams/hesi-a2/cheat-sheet/hesi-a2-cheat-sheet.pdf",
+          "/exams/hesi-a2/exam-blueprint/",
+          "/exams/hesi-a2/exam-experience/",
+          "/exams/hesi-a2/free-practice-exam/",
+          "/exams/hesi-a2/official-resources/",
+          "/exams/hesi-a2/scenario-guide/",
+          "/exams/hesi-a2/study-plan/",
+          "/exams/hesi-a2/updates/",
+          "/exams/kaplan-knat/",
+          "/exams/kaplan-knat/cheat-sheet/",
+          "/exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet-full.pdf",
+          "/exams/kaplan-knat/cheat-sheet/kaplan-knat-cheat-sheet.pdf",
+          "/exams/kaplan-knat/exam-blueprint/",
+          "/exams/kaplan-knat/exam-experience/",
+          "/exams/kaplan-knat/free-practice-exam/",
+          "/exams/kaplan-knat/official-resources/",
+          "/exams/kaplan-knat/study-plan/",
+          "/exams/kaplan-knat/updates/",
+          "/exams/meazure-learning/",
+          "/exams/ncsbn/",
+          "/exams/nha-ccma/",
+          "/exams/nha-ccma/cheat-sheet/",
+          "/exams/nha-ccma/cheat-sheet/nha-ccma-cheat-sheet-full.pdf",
+          "/exams/nha-ccma/cheat-sheet/nha-ccma-cheat-sheet.pdf",
+          "/exams/nha-ccma/exam-blueprint/",
+          "/exams/nha-ccma/exam-experience/",
+          "/exams/nha-ccma/free-practice-exam/",
+          "/exams/nha-ccma/study-plan/",
+          "/exams/nha-ccma/updates/",
+          "/exams/nha-cet/",
+          "/exams/nha-cet/cheat-sheet/",
+          "/exams/nha-cet/cheat-sheet/nha-cet-cheat-sheet-full.pdf",
+          "/exams/nha-cet/cheat-sheet/nha-cet-cheat-sheet.pdf",
+          "/exams/nha-cet/exam-blueprint/",
+          "/exams/nha-cet/exam-experience/",
+          "/exams/nha-cet/free-practice-exam/",
+          "/exams/nha-cet/study-plan/",
+          "/exams/nha-cet/updates/",
+          "/exams/nha-cpct-a/",
+          "/exams/nha-cpct-a/cheat-sheet/",
+          "/exams/nha-cpct-a/cheat-sheet/nha-cpct-a-cheat-sheet-full.pdf",
+          "/exams/nha-cpct-a/cheat-sheet/nha-cpct-a-cheat-sheet.pdf",
+          "/exams/nha-cpct-a/exam-blueprint/",
+          "/exams/nha-cpct-a/exam-experience/",
+          "/exams/nha-cpct-a/free-practice-exam/",
+          "/exams/nha-cpct-a/study-plan/",
+          "/exams/nha-cpct-a/updates/",
+          "/exams/nha-cpt/",
+          "/exams/nha-cpt/cheat-sheet/",
+          "/exams/nha-cpt/cheat-sheet/nha-cpt-cheat-sheet-full.pdf",
+          "/exams/nha-cpt/cheat-sheet/nha-cpt-cheat-sheet.pdf",
+          "/exams/nha-cpt/exam-blueprint/",
+          "/exams/nha-cpt/exam-experience/",
+          "/exams/nha-cpt/free-practice-exam/",
+          "/exams/nha-cpt/study-plan/",
+          "/exams/nha-cpt/updates/",
+          "/exams/nha/",
+          "/exams/nln-nace-fon/",
+          "/exams/nln-nace-fon/cheat-sheet/",
+          "/exams/nln-nace-fon/cheat-sheet/nln-nace-fon-cheat-sheet-full.pdf",
+          "/exams/nln-nace-fon/cheat-sheet/nln-nace-fon-cheat-sheet.pdf",
+          "/exams/nln-nace-fon/exam-blueprint/",
+          "/exams/nln-nace-fon/exam-experience/",
+          "/exams/nln-nace-fon/free-practice-exam/",
+          "/exams/nln-nace-fon/study-plan/",
+          "/exams/nln-nace-fon/updates/",
+          "/exams/nln-nex/",
+          "/exams/nln-nex/#main-content",
+          "/exams/nln-nex/cheat-sheet/",
+          "/exams/nln-nex/cheat-sheet/nln-nex-cheat-sheet-full.pdf",
+          "/exams/nln-nex/cheat-sheet/nln-nex-cheat-sheet.pdf",
+          "/exams/nln-nex/exam-blueprint/",
+          "/exams/nln-nex/exam-experience/",
+          "/exams/nln-nex/free-practice-exam/",
+          "/exams/nln-nex/official-resources/",
+          "/exams/nln-nex/study-plan/",
+          "/exams/nln-nex/updates/",
+          "/exams/nln/",
+          "/exams/nmc-cbt-rna/",
+          "/exams/nmc-cbt-rna/cheat-sheet/",
+          "/exams/nmc-cbt-rna/cheat-sheet/nmc-cbt-rna-cheat-sheet-full.pdf",
+          "/exams/nmc-cbt-rna/cheat-sheet/nmc-cbt-rna-cheat-sheet.pdf",
+          "/exams/nmc-cbt-rna/exam-blueprint/",
+          "/exams/nmc-cbt-rna/exam-experience/",
+          "/exams/nmc-cbt-rna/free-practice-exam/",
+          "/exams/nmc-cbt-rna/numeracy-guide/",
+          "/exams/nmc-cbt-rna/study-plan/",
+          "/exams/nmc-cbt-rna/updates/",
+          "/exams/nmc/",
+          "/exams/nnaap-written/",
+          "/exams/nnaap-written/cheat-sheet/",
+          "/exams/nnaap-written/cheat-sheet/nnaap-written-cheat-sheet-full.pdf",
+          "/exams/nnaap-written/cheat-sheet/nnaap-written-cheat-sheet.pdf",
+          "/exams/nnaap-written/exam-blueprint/",
+          "/exams/nnaap-written/exam-experience/",
+          "/exams/nnaap-written/free-practice-exam/",
+          "/exams/nnaap-written/study-plan/",
+          "/exams/nnaap-written/updates/",
+          "/exams/rex-pn/",
+          "/exams/rex-pn/cheat-sheet/",
+          "/exams/rex-pn/cheat-sheet/rex-pn-cheat-sheet-full.pdf",
+          "/exams/rex-pn/cheat-sheet/rex-pn-cheat-sheet.pdf",
+          "/exams/rex-pn/exam-blueprint/",
+          "/exams/rex-pn/exam-experience/",
+          "/exams/rex-pn/free-practice-exam/",
+          "/exams/rex-pn/study-plan/",
+          "/exams/rex-pn/updates/",
+          "/getting-started/",
+          "/getting-started/#main-content",
+          "/getting-started/diagrams/question-diagram-cb37e1ed6e9f656dd82a45ecae6a6774303ff438e358ada0f1d7f1d16723f18e.svg",
+          "/privacy/",
+          "/privacy/#main-content",
+          "/terms/"
+        ],
+        "pages": 171
+      }
+    },
+    {
+      "name": "Assets stay local with no browser or network errors",
+      "status": "pass",
+      "details": {
+        "localFontFiles": 4,
+        "externalRequests": 0,
+        "browserErrors": 0,
+        "optionalRatingUnavailableResponses": 31
+      }
+    }
+  ],
+  "screenshots": [
+    "1280-practice-link.png",
+    "390-practice-link.png",
+    "320-practice-link.png",
+    "1280-home.png",
+    "1280-exams.png",
+    "1280-teas.png",
+    "1280-hesi.png",
+    "1280-nex.png",
+    "1280-getting-started.png",
+    "1280-about.png",
+    "1280-privacy.png",
+    "768-home.png",
+    "768-exams.png",
+    "768-teas.png",
+    "768-hesi.png",
+    "768-nex.png",
+    "768-getting-started.png",
+    "768-about.png",
+    "768-privacy.png",
+    "390-home.png",
+    "390-exams.png",
+    "390-teas.png",
+    "390-hesi.png",
+    "390-nex.png",
+    "390-getting-started.png",
+    "390-about.png",
+    "390-privacy.png",
+    "320-home.png",
+    "320-exams.png",
+    "320-teas.png",
+    "320-hesi.png",
+    "320-nex.png",
+    "320-getting-started.png",
+    "320-about.png",
+    "320-privacy.png",
+    "1280-homepage-directory.png",
+    "390-homepage-directory.png",
+    "320-homepage-directory.png",
+    "390-checklist-complete.png",
+    "390-worked-example.png",
+    "worked-example-raw-svg.png",
+    "320-dark-worked-example.png",
+    "1280-app-entry.png",
+    "390-app-entry.png",
+    "390-text-200-home.png",
+    "390-text-200-teas.png",
+    "390-text-200-getting-started.png",
+    "390-no-javascript-home.png",
+    "390-no-javascript-checklist.png"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "failedRequests": [],
+  "httpFailures": [],
+  "stubbedAnalyticsRequests": 117,
+  "stubbedRatingRequests": 31,
+  "ratingScope": "The optional public ratings feed is stubbed as unavailable (204); this runner checks its hidden fallback, not live rating values.",
+  "cleanup": {
+    "contextsClosed": 23,
+    "browserClosed": true,
+    "serverStarted": true,
+    "serverClosed": true
+  },
+  "browserVersion": "145.0.7632.6",
+  "status": "pass"
+}

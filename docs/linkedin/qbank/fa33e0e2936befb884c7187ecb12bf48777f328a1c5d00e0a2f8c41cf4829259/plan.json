@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 2,
+  "application": "Scrubs",
+  "examId": "nha-cpt",
+  "author": "urn:li:organization:321641",
+  "owner": "scrubs-coverage-3f3aa4e2-ed08-4f5a-a4de-e51f3d8aa617",
+  "releaseKey": "qbank:scrubs:nha-cpt:release-2026-12-26",
+  "releaseDate": "2026-12-26",
+  "releaseKind": "substantive_update",
+  "hubUrl": "https://pathtoscrubs.com/exams/nha-cpt/",
+  "updateUrl": "https://pathtoscrubs.com/exams/nha-cpt/updates/#release-2026-12-26",
+  "sampleUrl": "https://pathtoscrubs.com/exams/nha-cpt/free-practice-exam/#question-nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+  "announcement": {
+    "subject": "NHA CPT Phlebotomy",
+    "benefit": "Practise comparing collection decisions using specimen requirements, safety evidence and usable volumes",
+    "counts": {
+      "previous": 300,
+      "additions": 300,
+      "replacements": 0
+    },
+    "teaser": "Which reference line matters?"
+  },
+  "appUrl": "https://pathtoscrubs.com/app/#/topic-selection/nha-cpt",
+  "appEntryVerification": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/app-entry-verification.json",
+    "sha256": "345b34b97355543e508dd88c6f6f51d21c8626ce2d998c70085c690f4903de91"
+  },
+  "publishedItemCount": 600,
+  "itemUnit": "questions",
+  "postPath": "docs/linkedin/qbank/fa33e0e2936befb884c7187ecb12bf48777f328a1c5d00e0a2f8c41cf4829259/post.txt",
+  "postSha256": "01b7bb49fa170661d5cd19d472d1e6a3564d5e17f814522619a3b956b14f225a",
+  "hashtags": [
+    "NHA",
+    "CPT",
+    "Phlebotomy"
+  ],
+  "card": {
+    "title": "NHA Certified Phlebotomy Technician (CPT)",
+    "description": "Practise NHA CPT phlebotomy knowledge with 600 original questions, worked explanations, ten free samples, a full review and printable reference sheets.",
+    "imageUrl": "https://pathtoscrubs.com/images/social/nha-cpt-02600b652a1b44e2.png",
+    "imagePath": "static/images/social/nha-cpt-02600b652a1b44e2.png",
+    "imageSha256": "0d35ea753991d7a1e10837f9513b3803ca8a304bf59426f37bbc0ebf6241f494"
+  },
+  "releaseEvidence": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/delivery-acceptance.json",
+    "sha256": "437381c8ad2dbb3c05238f42b3a57afca3f7cc1e7edc6cae9e5f7cc9f0a71f2f"
+  },
+  "releaseVerification": {
+    "path": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/release/live-release-verified.json",
+    "sha256": "4951c20054415b3e64e1060eebe13fcd24dc23b080ce1c9b2d05f020a43ed613"
+  },
+  "personalShareRequired": true,
+  "sampleIdentity": {
+    "url": "https://pathtoscrubs.com/exams/nha-cpt/free-practice-exam/#question-nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+    "itemAnchor": "question-nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+    "sourceId": "nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+    "sourceHash": "3235f26fe9362865b7fe9e11a78d4001cce07aa663569c4ab1a7b81e03473c3f",
+    "renderedSha256": "8e8228c2e49618dc4b02d247fb7ef1d4aaa8a9d5c6f9c437498e35c3e50fca1a"
+  }
+}
