@@ -1,0 +1,16 @@
+@startuml
+skinparam backgroundColor transparent
+skinparam defaultFontColor #111827
+skinparam ArrowColor #181818
+skinparam activity {
+  BackgroundColor #E2E8F0
+  BorderColor #181818
+  FontColor #111827
+}
+start
+:Report the change\nand urgency;
+:Confirm who\nwill act;
+:Repeat back\ndirections;
+:Follow through\nand update;
+stop
+@enduml

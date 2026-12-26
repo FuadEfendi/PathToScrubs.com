@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "owner": "542cbc02-d728-4717-867d-76518cc69b34",
+  "workflow": "scrubs-growth",
+  "scope": "alberta-ahre-article-delivery-20261226",
+  "workspace": ".local-qa/tasks/scrubs-growth/alberta-ahre-article-delivery-20261226/542cbc02-d728-4717-867d-76518cc69b34",
+  "createdAt": "2026-12-26T05:13:09.166645+00:00",
+  "status": "waiting",
+  "startedAt": "2026-12-26T05:13:09.167393+00:00",
+  "checkpoint": {
+    "path": "docs/reviews/alberta-ahre-growth-article-20261226/article-acceptance.json",
+    "sha256": "f2c16231009894a12e906cd3368c83f74c7f2e481058ae864894b8620f70d527"
+  },
+  "relocation": [],
+  "finishedAt": "2026-12-26T05:20:59.302324+00:00",
+  "retained": []
+}
