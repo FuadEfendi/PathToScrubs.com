@@ -1,0 +1,35 @@
+{{- /* Link only PDFs actually advertised by a published study page. */ -}}
+{{- $page := . -}}
+{{- $downloads := slice -}}
+{{- $seen := slice -}}
+{{- range findRESubmatch `(?i)\[([^\]]+)\]\(\s*<?([^<>\s)]+\.pdf)>?(?:\s+"[^"]+")?\s*\)` $page.RawContent -}}
+  {{- $label := plainify (index . 1) | htmlUnescape -}}
+  {{- $target := htmlUnescape (index . 2) -}}
+  {{- $url := urls.Parse $target -}}
+  {{- if and (not $url.Scheme) (not $url.Host) (not $url.RawQuery) (not $url.Fragment) (not (hasPrefix $url.Path "/")) -}}
+    {{- $file := path.Clean $url.Path -}}
+    {{- if not (or (hasPrefix $file "../") (in $seen $file)) -}}
+      {{- $seen = $seen | append $file -}}
+      {{- with $page.Resources.Get $file -}}
+        {{- if ne .MediaType.Type "application/pdf" -}}
+          {{- errorf "Directory download is not a PDF: %s/%s" $page.Path $file -}}
+        {{- end -}}
+        {{- $kind := "other" -}}
+        {{- if hasSuffix $file "-cheat-sheet-full.pdf" -}}
+          {{- $kind = "cheat-sheet-full" -}}
+          {{- $label = "Full Cheat Sheet (PDF)" -}}
+        {{- else if hasSuffix $file "-cheat-sheet.pdf" -}}
+          {{- $kind = "cheat-sheet-compact" -}}
+          {{- $label = "Compact reference sheets (PDF)" -}}
+        {{- else if in $file "handbook" -}}
+          {{- $kind = "handbook" -}}
+          {{- $label = "Handbook (PDF)" -}}
+        {{- end -}}
+        {{- $downloads = $downloads | append (dict "href" .RelPermalink "label" $label "type" "pdf" "kind" $kind) -}}
+      {{- else -}}
+        {{- errorf "Directory study page links a missing PDF: %s/%s" $page.Path $file -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $downloads -}}

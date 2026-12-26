@@ -284,6 +284,108 @@ try {
     return { width, routes: routes.map(([, route]) => route) };
   }));
 
+  for (const width of [1280, 390, 320]) await check(`Homepage directory at ${width}px`, () => usePage(width, async (page) => {
+    await ready(page, '/#directory');
+    const response = await page.request.get(new URL('/exam-directory.json', baseURL).href);
+    assert(response.ok(), 'Generated directory model is accessible');
+    const model = await response.json();
+    const cards = model.groups.flatMap((group) => group.exams);
+    assert.equal(model.examCount, cards.length);
+    assert.equal(model.providerCount, model.groups.length);
+    assert.equal(new Set(cards.map((card) => card.id)).size, cards.length);
+    const directory = page.locator('#directory');
+    const visible = () => directory.locator('[data-exam-id]:visible').evaluateAll((elements) => elements.map((element) => element.dataset.examId));
+    assert.deepEqual(await visible(), cards.map((card) => card.id));
+    for (const group of model.groups) {
+      const section = directory.locator(`[data-provider-group="${group.id}"]`);
+      assert.equal(await section.locator('[data-provider-count]').innerText(), `${group.exams.length} exam${group.exams.length === 1 ? '' : 's'}`);
+      if (group.href) assert.equal(await section.locator('h3 > a').getAttribute('href'), group.href);
+      for (const offering of group.exams) {
+        const card = section.locator(`[data-exam-id="${offering.id}"]`);
+        assert.equal(await card.locator('h4 > a').getAttribute('href'), offering.hub);
+        assert.equal(await card.locator('h4 > a').innerText(), offering.name);
+        assert.equal(await card.locator('.pts-directory__description').innerText(), offering.description);
+        assert.equal(await card.locator('[data-bank-id]').count(), offering.formats.length);
+        for (const format of offering.formats) {
+          const item = card.locator(`[data-bank-id="${format.id}"]`);
+          assert.equal(await item.getAttribute('data-practice-count'), String(format.count));
+          assert.equal(await item.getAttribute('data-practice-unit'), format.unit);
+          assert.equal(await item.getAttribute('data-attached-question-count'), format.attachedQuestionCount == null ? null : String(format.attachedQuestionCount));
+          if (format.attachedQuestionCount) {
+            assert(await item.getByText(`${format.attachedQuestionCount.toLocaleString('en-US')} attached questions`, { exact: true }).isVisible());
+          }
+          if (format.action) {
+            const authored = new URL(format.action, baseURL);
+            const target = new URL(await item.locator('a').getAttribute('href'), baseURL);
+            assert.equal(target.pathname, authored.pathname);
+            assert.equal(target.hash, authored.hash);
+            assert.equal(target.searchParams.get('landing_exam_id'), format.id);
+            assert.equal(target.searchParams.get('landing_app_family'), 'scrubs');
+            assert.equal(target.searchParams.get('landing_page'), '/');
+            const disclosure = item.locator('small').last();
+            if (authored.hash.includes('?autoFavorite=1')) assert.match(await disclosure.innerText(), /adds this exam to Favorites/);
+            else assert.match(await disclosure.innerText(), /fresh app session may add this exam to Favorites/);
+          } else assert.equal(await item.locator('a').count(), 0);
+        }
+        const resources = await card.locator('details a').evaluateAll((links) => links.map((link) => ({ href: link.getAttribute('href'), label: link.textContent, kind: link.getAttribute('data-pdf-kind') })));
+        assert.deepEqual(resources, offering.resources.map((resource) => ({ href: resource.href, label: resource.label, kind: resource.kind ?? null })));
+      }
+    }
+    assert.equal(await page.locator('#primary-navigation a[href="/#directory"]').count(), 1);
+    const provider = directory.locator('#directory-provider');
+    const query = directory.locator('#directory-query');
+    const count = directory.locator('[data-directory-count]');
+    await provider.selectOption('nha');
+    const nha = model.groups.find((group) => group.id === 'nha');
+    assert.deepEqual(await visible(), nha.exams.map((card) => card.id));
+    assert.match(await count.innerText(), new RegExp(`Showing ${nha.exams.length} of ${cards.length} exams across 1 provider`));
+    await query.fill('Electrocardiography');
+    assert.deepEqual(await visible(), ['nha-cet']);
+    await query.fill('ECG');
+    assert.deepEqual(await visible(), ['nha-cet']);
+    await query.fill('CPCTA');
+    assert.deepEqual(await visible(), ['nha-cpct-a']);
+    await query.fill('not-an-offering-123');
+    assert.equal((await visible()).length, 0);
+    assert(await directory.locator('[data-directory-empty]').isVisible());
+    await activate(directory.locator('[data-directory-clear]'));
+    await focused(query, 'Clear filters returns to search');
+    assert.deepEqual(await visible(), cards.map((card) => card.id));
+    const study = directory.locator('[data-exam-id="nha-cet"] details');
+    await activate(study.locator('summary'));
+    assert(await study.evaluate((element) => element.open));
+    await study.locator('summary').press('Space');
+    assert(!(await study.evaluate((element) => element.open)));
+    await noOverflow(page, `${width}px homepage directory`);
+    const screenshotFile = `${width}-homepage-directory.png`;
+    await directory.scrollIntoViewIfNeeded();
+    await page.evaluate(() => document.querySelector('#directory').scrollIntoView({ block: 'start' }));
+    await page.screenshot({ path: path.join(output, screenshotFile), animations: 'disabled' });
+    report.screenshots.push(screenshotFile);
+    return { exams: cards.length, providers: model.groups.length, formats: cards.reduce((sum, card) => sum + card.formats.length, 0), modelAndMarkupMatch: true, aliases: ['Electrocardiography', 'ECG', 'CPCTA'], providerFilter: true, nativeStudyMaterials: true, emptyAndClear: true };
+  }));
+
+  await check('Homepage directory links and native materials without JavaScript', () => usePage(390, async (page) => {
+    await ready(page, '/#directory');
+    const directory = page.locator('#directory');
+    assert.equal(await directory.locator('[data-exam-id]:visible').count(), await directory.locator('[data-exam-id]').count());
+    assert(await directory.locator('[data-directory-filters]').isHidden());
+    const response = await page.request.get(new URL('/exam-directory.json', baseURL).href);
+    const model = await response.json();
+    for (const format of model.groups.flatMap((group) => group.exams.flatMap((card) => card.formats))) {
+      if (format.action) assert.equal(await directory.locator(`[data-bank-id="${format.id}"] a`).getAttribute('href'), format.action);
+    }
+    const card = directory.locator('[data-exam-id="nha-cet"]');
+    await activate(card.locator('details summary'));
+    assert(await card.locator('details').evaluate((element) => element.open));
+    await activate(card.locator('details a[href="/exams/nha-cet/cheat-sheet/"]'));
+    await page.waitForURL('**/exams/nha-cet/cheat-sheet/');
+    await ready(page, '/#directory');
+    await activate(card.locator('h4 a'));
+    await page.waitForURL('**/exams/nha-cet/');
+    return { allCardsVisible: true, filtersProgressive: true, guide: '/exams/nha-cet/', materials: '/exams/nha-cet/cheat-sheet/' };
+  }, { javaScriptEnabled: false }));
+
   for (const width of [1280, 390]) await check(`Keyboard navigation and FAQ at ${width}px`, () => usePage(width, async (page) => {
     await ready(page, '/');
     await page.keyboard.press('Tab');
@@ -312,10 +414,11 @@ try {
       await focused(menu, 'Escape returns focus to menu toggle');
       assert(await links.first().isHidden(), 'Closed mobile menu does not leave hidden links focusable');
       await activate(menu); await activate(links.first());
-      assert.notEqual(new URL(page.url()).pathname, '/', 'Menu links navigate');
+      assert.equal(new URL(page.url()).hash, '#directory', 'Find an exam navigates to the homepage directory');
+      assert.equal(await menu.getAttribute('aria-expanded'), 'false', 'Selecting a same-page link closes the menu');
       await ready(page, '/');
     }
-    const faq = page.locator('main details').first();
+    const faq = page.locator('.pts-faq details').first();
     assert(await faq.count() > 0, 'Home includes a native FAQ disclosure');
     const summary = faq.locator('summary');
     await activate(summary); assert(await faq.evaluate((node) => node.open), 'Enter expands the FAQ');
@@ -535,7 +638,7 @@ try {
     const links = nav.locator('a');
     assert(await links.count() > 0);
     for (const link of await links.all()) assert(await link.isVisible(), 'All navigation links remain visible without JavaScript');
-    const faq = page.locator('main details').first();
+    const faq = page.locator('.pts-faq details').first();
     await activate(faq.locator('summary'));
     assert(await faq.evaluate((node) => node.open), 'Native FAQ does not require JavaScript');
     await noOverflow(page, 'No-JavaScript home');

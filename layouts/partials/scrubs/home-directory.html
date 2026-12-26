@@ -1,0 +1,73 @@
+{{- $catalog := . -}}
+{{- $published := resources.FromString "exam-directory.json" (jsonify (dict "indent" "  ") $catalog) -}}
+{{- $exported := $published.RelPermalink -}}
+<section class="pts-section pts-container pts-directory" id="directory" aria-labelledby="directory-heading" data-exam-directory>
+  <span id="planned-exams"></span><span id="exam-heading"></span>
+  <div class="pts-section-heading">
+    <div><p class="pts-eyebrow">Nursing and allied health</p><h2 id="directory-heading">Find your exam</h2></div>
+    <p>Choose the preparation guide for your exam. Check the available practice formats, sample questions and printable study materials.</p>
+  </div>
+  <div class="pts-directory__filters" data-directory-filters role="search" aria-label="Filter exams" hidden>
+    <label for="directory-query">Search by exam, code or topic
+      <input type="search" id="directory-query" name="exam-query" autocomplete="off" placeholder="Try NHA, ECG or CPNRE" aria-controls="directory-results">
+    </label>
+    <label for="directory-provider">Provider
+      <select id="directory-provider" name="exam-provider" aria-controls="directory-results">
+        <option value="">All providers</option>
+        {{ range $catalog.groups }}<option value="{{ .id }}">{{ .name }} ({{ len .exams }})</option>{{ end }}
+      </select>
+    </label>
+    <button type="button" class="pts-outline-button" data-directory-clear>Clear filters</button>
+  </div>
+  <p class="pts-directory__count" data-directory-count aria-live="polite" aria-atomic="true">{{ $catalog.examCount }} exams across {{ $catalog.providerCount }} providers</p>
+  <p data-directory-empty hidden>There are no matching exams. Try a shorter name or code, or clear the filters.</p>
+  <div id="directory-results">
+    {{ range $catalog.groups }}
+    <section class="pts-directory__group{{ if gt (len .exams) 2 }} pts-directory__group--wide{{ end }}" data-provider-group="{{ .id }}" aria-labelledby="directory-provider-{{ .id }}">
+      {{ if eq .id "nha" }}<span id="clinical-resources-heading"></span>{{ end }}
+      {{ if eq .id "nmc" }}<span id="registration-heading"></span>{{ end }}
+      <h3 id="directory-provider-{{ .id }}">
+        {{ if .href }}<a href="{{ .href }}">{{ .name }}</a>{{ else }}{{ .name }}{{ end }}
+        <span class="pts-directory__group-count" data-provider-count>{{ len .exams }} {{ cond (eq (len .exams) 1) "exam" "exams" }}</span>
+      </h3>
+      <div class="pts-directory__cards">
+        {{ range .exams }}
+        <article class="pts-directory__card" data-exam-id="{{ .id }}" data-exam-terms="{{ .terms }}" aria-labelledby="directory-exam-{{ .id }}">
+          <div class="pts-directory__identity">
+            <h4 id="directory-exam-{{ .id }}"><a href="{{ .hub }}">{{ .name }}</a></h4>
+            <p class="pts-directory__name">{{ .fullName }}</p>
+          </div>
+          <p class="pts-directory__description">{{ .description }}</p>
+          {{ $name := .name }}
+          {{ if .formats }}
+          <ul class="pts-directory__formats">
+            {{ range .formats }}
+              <li data-bank-id="{{ .id }}" data-practice-count="{{ .count }}" data-practice-unit="{{ .unit }}"{{ with .attachedQuestionCount }} data-attached-question-count="{{ . }}"{{ end }}>
+                <strong>{{ lang.FormatNumber 0 (float .count) }} {{ .unit }}</strong>
+                {{ with .attachedQuestionCount }}<small>{{ lang.FormatNumber 0 (float .) }} attached questions</small>{{ end }}
+                {{ if .action }}
+                  <a class="pts-button" href="{{ .action }}">Practice {{ $name }}{{ if eq .unit "cases" }} linked cases{{ else }} questions{{ end }}</a>
+                  {{ if in .action "?autoFavorite=1" }}<small>Opens the app and adds this exam to Favorites.</small>
+                  {{ else }}<small>Opens the app. A fresh app session may add this exam to Favorites.</small>{{ end }}
+                {{ else }}
+                  <small>Practice is currently unavailable from this site.</small>
+                {{ end }}
+              </li>
+            {{ end }}
+          </ul>
+          {{ else }}
+          <p class="pts-directory__guide-only">Study resources available</p>
+          {{ end }}
+          {{ with .resources }}
+            <details class="pts-directory__materials">
+              <summary>Study materials</summary>
+              <ul>{{ range . }}<li><a href="{{ .href }}"{{ if eq .type "pdf" }} data-pdf-kind="{{ .kind }}"{{ end }}>{{ .label }}</a></li>{{ end }}</ul>
+            </details>
+          {{ end }}
+        </article>
+        {{ end }}
+      </div>
+    </section>
+    {{ end }}
+  </div>
+</section>

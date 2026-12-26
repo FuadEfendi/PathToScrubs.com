@@ -1,0 +1,153 @@
+{{- /* Build from the existing reviewed offering rows and published guides.
+      Provider names cover the catalog's current issuers, not a second exam list. */ -}}
+{{- $providerNames := dict "ati" "ATI" "hesi" "Elsevier" "nln" "NLN" "kaplan" "Kaplan" "nha" "NHA" "credentia" "Credentia" "nmc" "NMC" "ncsbn" "NCSBN" "csmls" "CSMLS" "meazure-learning" "Meazure Learning" -}}
+{{- $groups := slice -}}
+{{- $providers := slice -}}
+{{- $cards := slice -}}
+{{- $seenHubs := slice -}}
+{{- $seenBanks := slice -}}
+{{- $examSection := site.GetPage "/exams/" -}}
+{{- range $entry := site.Data.exams -}}
+  {{- with site.GetPage $entry.url -}}
+    {{- $guide := . -}}
+    {{- if and .IsSection .Params.exam_id (not .Draft) (not .Params.archived_exam) (not .Params.noindex) -}}
+      {{- $id := .Params.exam_id -}}
+      {{- if or (not (findRE "^[A-Za-z0-9_-]+$" $id)) (in $seenBanks $id) (in $seenHubs .RelPermalink) -}}
+        {{- errorf "Invalid or duplicate directory bank/hub: %s (%s)" .RelPermalink $id -}}
+      {{- end -}}
+      {{- $seenHubs = $seenHubs | append .RelPermalink -}}
+      {{- $seenBanks = $seenBanks | append $id -}}
+      {{- $providerId := "" -}}
+      {{- with $entry.provider_url -}}
+        {{- $providerId = path.Base . -}}
+      {{- else -}}
+        {{- $providerId = index (split $id "-") 0 -}}
+      {{- end -}}
+      {{- $provider := $entry.provider_name | default (index $providerNames $providerId) -}}
+      {{- if not $provider -}}
+        {{- errorf "Directory offering needs a reviewed provider name: %s" $guide.RelPermalink -}}
+      {{- end -}}
+      {{- $providerHref := "" -}}
+      {{- with site.GetPage ($entry.provider_url | default (printf "/exams/%s/" $providerId)) -}}
+        {{- if and (not .Params.exam_id) (not .Draft) (not .Params.archived_exam) (not .Params.noindex) -}}
+          {{- $providerHref = .RelPermalink -}}
+        {{- end -}}
+      {{- end -}}
+      {{- if and $entry.provider_url (not $providerHref) -}}
+        {{- errorf "Directory provider page is missing or ineligible: %s" $entry.provider_url -}}
+      {{- end -}}
+      {{- $formats := slice -}}
+      {{- if $entry.practice_available -}}
+        {{- /* Existing catalog focus starts with the verified question inventory.
+              A structured practice_count is optional for newer entries. */ -}}
+        {{- $count := $entry.practice_count | default 0 -}}
+        {{- if not $count -}}
+          {{- with findRESubmatch `^([1-9][0-9]*) (?:single-answer )?(?:practice )?questions\b` ($entry.focus | default "") -}}
+            {{- $count = index (index . 0) 1 -}}
+          {{- end -}}
+        {{- end -}}
+        {{- if not (findRE "^[1-9][0-9]*$" (printf "%v" $count)) -}}
+          {{- errorf "Released directory offering needs an exact positive question count: %s" $guide.RelPermalink -}}
+        {{- end -}}
+        {{- $format := dict "id" $id "count" (int $count) "unit" "questions" "label" "Questions" -}}
+        {{- if ne $entry.practice_openable false -}}
+          {{- with partial "scrubs/practice-link.html" $guide -}}
+            {{- $homeHref := replace .href (printf "landing_page=%s" ($guide.RelPermalink | urlquery)) "landing_page=%2F" -}}
+            {{- $format = merge $format (dict "action" $homeHref) -}}
+          {{- end -}}
+        {{- end -}}
+        {{- $formats = $formats | append $format -}}
+      {{- end -}}
+      {{- $resources := slice -}}
+      {{- $pages := slice -}}
+      {{- $cardBanks := slice $id -}}
+      {{- /* A separately published format section shares its parent card. Its
+            positive case count is reconciled with the owning offering's focus,
+            and its exact topic-selection URL must already occur in that page. */ -}}
+      {{- range $guide.Sections.ByWeight -}}
+        {{- $companion := . -}}
+        {{- $companionId := .Params.exam_id -}}
+        {{- if and $companionId (ne $companionId $id) (not .Draft) (not .Params.archived_exam) (not .Params.noindex) -}}
+          {{- if or (not (findRE "^[A-Za-z0-9_-]+$" $companionId)) (in $seenBanks $companionId) -}}
+            {{- errorf "Invalid or duplicate directory companion bank: %s" $companionId -}}
+          {{- end -}}
+          {{- $seenBanks = $seenBanks | append $companionId -}}
+          {{- $cardBanks = $cardBanks | append $companionId -}}
+          {{- $pages = $pages | append $companion -}}
+          {{- if $entry.practice_available -}}
+            {{- $cases := findRESubmatch `\b([1-9][0-9]*) linked cases\b` ($entry.focus | default "") -}}
+            {{- $pageCases := findRESubmatch `\b([1-9][0-9]*) (?:original )?[^.]*?cases\b` $companion.Description -}}
+            {{- if or (ne (len $cases) 1) (ne (len $pageCases) 1) -}}
+              {{- errorf "Directory companion needs an unambiguous complete-case count: %s" $companion.RelPermalink -}}
+            {{- else -}}
+              {{- $caseCount := int (index (index $cases 0) 1) -}}
+              {{- if ne $caseCount (int (index (index $pageCases 0) 1)) -}}
+                {{- errorf "Directory companion count disagrees with its offering: %s" $companion.RelPermalink -}}
+              {{- end -}}
+              {{- $format := dict "id" $companionId "count" $caseCount "unit" "cases" "label" "Linked cases" -}}
+              {{- $attached := findRESubmatch `\b([1-9][0-9,]*) attached questions\b` ($entry.description | default "") -}}
+              {{- $pageAttached := findRESubmatch `\b([1-9][0-9,]*) attached (?:single-answer )?questions\b` $companion.RawContent -}}
+              {{- if or $attached $pageAttached -}}
+                {{- if or (ne (len $attached) 1) (ne (len $pageAttached) 1) -}}
+                  {{- errorf "Directory companion needs a reconciled attached-question count: %s" $companion.RelPermalink -}}
+                {{- else -}}
+                  {{- $attachedCount := int (replace (index (index $attached 0) 1) "," "") -}}
+                  {{- $pageAttachedCount := int (replace (index (index $pageAttached 0) 1) "," "") -}}
+                  {{- if ne $attachedCount $pageAttachedCount -}}
+                    {{- errorf "Directory attached-question count disagrees with its offering: %s" $companion.RelPermalink -}}
+                  {{- end -}}
+                  {{- $format = merge $format (dict "attachedQuestionCount" $attachedCount) -}}
+                {{- end -}}
+              {{- end -}}
+              {{- $href := printf "/app/#/topic-selection/%s" $companionId -}}
+              {{- if and site.Params.flutterpreview (ne .Params.practice_openable false) (ne $entry.practice_openable false) -}}
+                {{- if not (in $companion.RawContent (printf "(%s)" $href)) -}}
+                  {{- errorf "Directory companion has no verified exact practice destination: %s" $companion.RelPermalink -}}
+                {{- end -}}
+                {{- $format = merge $format (dict "action" $href) -}}
+              {{- end -}}
+              {{- $formats = $formats | append $format -}}
+            {{- end -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+      {{- range $guide.RegularPagesRecursive.ByWeight -}}
+        {{- $pageId := .Params.exam_id | default .CurrentSection.Params.exam_id -}}
+        {{- if and (in $cardBanks $pageId) (not .Draft) (not .Params.archived_exam) (not .Params.noindex) -}}
+          {{- $pages = $pages | append . -}}
+        {{- end -}}
+      {{- end -}}
+      {{- range $pages -}}
+        {{- $label := .LinkTitle -}}
+        {{- if and (not .IsSection) (ne .CurrentSection.Params.exam_id $id) .CurrentSection.Params.exam_id -}}
+          {{- $label = printf "%s: %s" .CurrentSection.LinkTitle .LinkTitle -}}
+        {{- end -}}
+        {{- $resources = $resources | append (dict "href" .RelPermalink "label" $label "type" "page") -}}
+        {{- range partial "scrubs/directory-pdfs.html" . -}}
+          {{- $resources = $resources | append . -}}
+        {{- end -}}
+      {{- end -}}
+      {{- $terms := slice $entry.title $entry.full_name $entry.description $guide.Title $id $provider -}}
+      {{- range (slice $entry.subjects $entry.search_aliases $guide.Params.search_aliases) -}}
+        {{- range . -}}
+          {{- $terms = $terms | append . -}}
+        {{- end -}}
+      {{- end -}}
+      {{- $card := dict "id" $id "hub" $guide.RelPermalink "name" $entry.title "fullName" $entry.full_name "description" $entry.description "providerId" $providerId "providerName" $provider "providerHref" $providerHref "terms" (delimit $terms " ") "formats" $formats "resources" $resources -}}
+      {{- $cards = $cards | append $card -}}
+      {{- $providers = $providers | append $providerId -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- /* Check for an accidentally omitted eligible canonical guide. */ -}}
+{{- range $examSection.Sections -}}
+  {{- if and .Params.exam_id (not .Draft) (not .Params.archived_exam) (not .Params.noindex) (not (in $seenHubs .RelPermalink)) -}}
+    {{- errorf "Published exam guide has no directory offering: %s" .RelPermalink -}}
+  {{- end -}}
+{{- end -}}
+{{- range ($providers | uniq) -}}
+  {{- $exams := where $cards "providerId" . -}}
+  {{- $first := index $exams 0 -}}
+  {{- $groups = $groups | append (dict "id" . "name" $first.providerName "href" $first.providerHref "exams" $exams) -}}
+{{- end -}}
+{{- return (dict "schemaVersion" 1 "examCount" (len $cards) "providerCount" (len $groups) "groups" $groups) -}}

@@ -44,6 +44,10 @@ Suppose a laboratory instruction requires a specimen to be separated within 60 m
 
 The next exercise should use a different instruction and ask you to choose or calculate the relevant interval before checking the explanation. The goal is to identify the correct events, not memorize these example times. Actual assays use their own validated requirements.
 
+## Compare two records before choosing a next step
+
+The expanded practice bank includes paired situations that share a procedure but differ in one decisive condition. For each case, identify the applicable instruction, then check the actual observation or value. For example, two tubes can both contain enough specimen for an analyzer while only one meets its device fill requirement. Treat each condition independently and explain the difference before moving on.
+
 ## Recheck before adding speed
 
 After reviewing a missed concept, answer a fresh question that changes the evidence or constraint. If you can justify the answer and explain why a close alternative fails, return to mixed practice. If not, review the underlying rule with an authoritative course, laboratory or manufacturer source.
@@ -54,4 +58,4 @@ Later, rehearse sustained attention against the official **120 administered item
 
 ## Use the released practice bank
 
-[Open the 300-question NHA CPT bank](/app/#/quiz-setup/nha-cpt) and choose a domain that matches your current error pattern. The [ten-question public sample](../free-practice-exam/) shows how the explanations distinguish close alternatives before you begin an app session.
+[Open the 600-question NHA CPT bank](/app/#/quiz-setup/nha-cpt) and choose a domain that matches your current error pattern. The [ten-question public sample](../free-practice-exam/) shows how the explanations distinguish close alternatives before you begin an app session.

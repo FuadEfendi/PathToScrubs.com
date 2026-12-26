@@ -90,49 +90,62 @@
     "shuffleKey": 738064755
   },
   {
-    "questionText": "Before a scheduled complete blood count (CBC) draw, a phlebotomy technician verifies an adult patient's identity using two approved identifiers. The patient asks, \"Can you come back after breakfast?\" The technician explains that a CBC measures blood cell counts and that the sample would be drawn from an arm vein. The patient then says, \"I don't want my blood drawn today.\"\n\nThe technician does not insert a needle or collect a specimen. The technician notifies the assigned nurse, J. Morales, RN, at 07:15. The CBC order is still active when the technician opens the collection record.\n\nThe procedure explanation and nurse notification are already documented. Which collection-outcome and order-status entry should the technician add?",
+    "questionText": "Before routine venipuncture, a phlebotomy technician checks the sharps container placement at two draw chairs. All four containers are secured, below their fill lines, and ready for use. From either marked draw position, this technician can comfortably reach an opening up to 60 cm away along a clear path. The views are schematic; use the labeled distances.\n\n![At Chair 1, the wall opening is 50 cm from the draw position along a clear path, and the cart opening is 40 cm away on the other side of the patient. At Chair 2, the wall opening is 75 cm away and the cart opening is 45 cm away, both along clear paths.](diagram://visual_8fce1535449c7dbf3b4415a1)\n\nWhich pair of containers allows immediate disposal of each used device without stepping away from the draw position or reaching across the patient?",
     "answers": [
       {
-        "text": "Patient asked, \"Can you come back after breakfast?\" Draw deferred until after breakfast; no specimen collected. CBC order active.",
+        "text": "Use the cart container at Chair 1 and the cart container at Chair 2.",
         "isCorrect": false,
-        "explanation": "The initial request to return after breakfast does not capture the patient's final decision to decline the draw for the day."
+        "explanation": "At Chair 1, the path to the cart opening crosses the patient even though the opening is only 40 cm away."
       },
       {
-        "text": "Patient stated, \"I don't want my blood drawn today.\" Draw refused; no specimen collected. CBC order canceled.",
+        "text": "Use the wall container at Chair 1 and the wall container at Chair 2.",
         "isCorrect": false,
-        "explanation": "The patient refused the draw, but the order was still active when the technician documented the encounter."
+        "explanation": "At Chair 2, the wall opening is 75 cm away, beyond the technician's 60 cm reach."
       },
       {
-        "text": "Patient stated, \"I don't want my blood drawn today.\" Draw refused; no specimen collected. CBC order active.",
+        "text": "Use the wall container at Chair 1 and the cart container at Chair 2.",
         "isCorrect": true,
-        "explanation": "This entry records the patient's final decision in their own words and distinguishes the refused draw from the still-active order."
+        "explanation": "The wall opening at Chair 1 and the cart opening at Chair 2 are both within reach along clear paths."
       },
       {
-        "text": "Patient stated, \"I don't want my blood drawn today.\" Venipuncture unsuccessful; no specimen collected. CBC order active.",
+        "text": "Use the cart container at Chair 1 and the wall container at Chair 2.",
         "isCorrect": false,
-        "explanation": "An unsuccessful venipuncture implies an attempt was made, but the technician stopped without inserting a needle."
+        "explanation": "The cart opening at Chair 1 is across the patient, and the wall opening at Chair 2 is beyond reach."
       }
     ],
     "explanation": {
-      "generalExplanation": "Document a refusal by recording what you explained, quoting the patient's final decision, and stating what happened to the collection. Here, the technician explained the purpose of the CBC and how the sample would be drawn. The patient declined the draw for the day, so no venipuncture was attempted and no specimen was collected. Record who was notified and when: J. Morales, RN, at 07:15. Keep the collection outcome separate from the order status. The draw was refused, not completed, and the order remained active. Refusal alone does not establish that a patient lacks decision-making capacity.",
+      "generalExplanation": "Check sharps container placement from the position where you will perform the draw. The closest container is not necessarily the safest one to use: at Chair 1, the cart opening is closer, but the patient is in the path to it. The wall opening is 50 cm away along a clear path. At Chair 2, the cart opening is 45 cm away along a clear path, while the wall opening is beyond reach. Engage the needle's safety feature according to the device instructions and discard the device directly into the container. If no opening is reachable along a clear path, position a container before starting the draw.",
       "relatedTerms": [
-        "Patient refusal",
-        "Objective documentation",
-        "Order status",
-        "Decision-making capacity"
+        "Point-of-use sharps disposal",
+        "Needle safety features",
+        "Needlestick injury prevention"
       ]
     },
-    "id": "nha_nha-cpt_t1_s9_lo7_APPLY-MCQ-P",
-    "customId": "t1_s9_lo7_APPLY-MCQ-P",
-    "version": "2026-12-14-gpt-6.2-sol-xhigh-phase1",
+    "id": "nha_nha-cpt_t1_s5_lo1_COMPARE-MCQ-P",
+    "customId": "t1_s5_lo1_COMPARE-MCQ-P",
+    "version": "2026-12-26-gpt-6.2-sol-xhigh-phase2",
     "vendorId": "nha",
     "examId": "nha-cpt",
     "topicId": "t1",
-    "sectionId": "s9",
-    "loId": "lo7",
-    "styleId": "APPLY-MCQ-P",
+    "sectionId": "s5",
+    "loId": "lo1",
+    "styleId": "COMPARE-MCQ-P",
     "difficulty": 1,
-    "shuffleKey": 1152994849
+    "shuffleKey": 2106067646,
+    "diagrams": [
+      {
+        "id": "visual_8fce1535449c7dbf3b4415a1",
+        "renderer": "visual",
+        "format": "svg",
+        "contentType": "image/svg+xml",
+        "sourceHash": "8fce1535449c7dbf3b4415a186dc07d2576dfb9ab60a53936b794c7f0b80100c",
+        "rendererVersion": "typed-visual-v1",
+        "storagePath": "question-diagrams/8fce1535449c7dbf3b4415a1.svg",
+        "alt": "At Chair 1, the wall opening is 50 cm from the draw position along a clear path, and the cart opening is 40 cm away on the other side of the patient. At Chair 2, the wall opening is 75 cm away and the cart opening is 45 cm away, both along clear paths.",
+        "background": "#FFFFFF",
+        "storageBucket": "tokenizer-mastery-scrubs.firebasestorage.app"
+      }
+    ]
   },
   {
     "questionText": "At the start of a first visit, a phlebotomy technician reviews an authorized order for a complete blood count (CBC). Before drawing blood, the technician will verify the patient's full name and date of birth and ask permission to proceed. The patient says:\n\n> Needles make me nervous. I'm hoping this test will tell me why I'm so tired.\n\nThe technician begins, \"I'm Sam, the phlebotomy technician. With your permission, I'll use a needle to take a small blood sample from a vein.\" Which statement should follow to explain the test's purpose?",
@@ -269,48 +282,62 @@
     "shuffleKey": 1826371562
   },
   {
-    "questionText": "After verifying the patient's identity and obtaining consent, a phlebotomist begins a routine venous blood collection. The facility counts attempts by skin puncture and allows up to two attempts per collector and three total for the collection.\n\nAt the first site, the phlebotomist makes one permitted adjustment while the needle is still in the skin, then removes it. At a second site, the same phlebotomist tries again with a new needle. Neither puncture yields blood.\n\nBleeding has stopped at both sites, the patient agrees to continue, and another qualified phlebotomist is available. What should the phlebotomist do next?",
+    "questionText": "After verifying an adult patient's identity with two identifiers and obtaining consent, a phlebotomy technician selects a straight, palpable segment of the median cubital vein. The technician will use a straight multisample needle with an evacuated-tube holder.\n\n**Approved entry instructions:** Keep the bevel facing up, away from the skin, and hold the needle shaft at 15° to 30° to the skin surface.\n\nThe sketches show two proposed setups before puncture. In both, the evacuated tube is aligned inside the holder and has not been engaged.\n\n![Two side-view schematics show a straight needle and an aligned evacuated tube in its holder. In setup P, the 25° arc runs from the skin surface to the needle shaft, and the bevel faces the skin. In setup Q, the 25° arc runs from the perpendicular guide to the needle shaft, and the bevel faces away from the skin.](diagram://visual_6865fbab07ac44076acbaf69)\n\nWhich pairing identifies what must be adjusted in each setup to meet the approved entry instructions?",
     "answers": [
       {
-        "text": "Use the remaining attempt personally at a different venipuncture site.",
+        "text": "Setup P: Adjust the shaft angle only. Setup Q: Adjust the shaft angle only.",
         "isCorrect": false,
-        "explanation": "The collection has one attempt left, but the first phlebotomist has already reached the two-attempt limit per collector."
+        "explanation": "Setup P's shaft is already at 25° to the skin; adjusting it would leave the bevel facing the skin."
       },
       {
-        "text": "Hand off the collection to the available phlebotomist for up to two more attempts.",
+        "text": "Setup P: Adjust the bevel orientation only. Setup Q: Adjust the bevel orientation only.",
         "isCorrect": false,
-        "explanation": "The two punctures already made count toward the overall limit even when a different phlebotomist takes over."
+        "explanation": "Setup Q's bevel already faces away from the skin; its shaft is at 65° to the skin and needs to be lowered."
       },
       {
-        "text": "End the collection and report that the overall attempt limit has been reached.",
-        "isCorrect": false,
-        "explanation": "The adjustment did not create a new skin puncture, so only two of the three total attempts have been used."
-      },
-      {
-        "text": "Hand off the collection to the available phlebotomist for one more attempt.",
+        "text": "Setup P: Adjust the bevel orientation only. Setup Q: Adjust the shaft angle only.",
         "isCorrect": true,
-        "explanation": "Two punctures exhaust the first phlebotomist's allowance and leave one attempt that another qualified collector can make."
+        "explanation": "Setup P is within the angle range with its bevel facing down, while setup Q has its bevel up with the shaft angled too steeply."
+      },
+      {
+        "text": "Setup P: Adjust the shaft angle only. Setup Q: Adjust the bevel orientation only.",
+        "isCorrect": false,
+        "explanation": "The marked angle in setup P is measured from the skin, so its shaft angle is acceptable; setup Q already has its bevel facing up."
       }
     ],
     "explanation": {
-      "generalExplanation": "Apply both limits before making another puncture. Under this facility's policy, repositioning a needle that remains in the skin does not count as another attempt. The first insertion and the insertion at the second site are two attempts, so the first phlebotomist must stop. A handoff changes who can attempt the draw, not how many total attempts have been used. Tell the receiving phlebotomist that two punctures have already been made and only one remains under the collection limit.",
+      "generalExplanation": "Measure the entry angle between the needle shaft and the patient's skin surface. The tube's position inside the holder is not the angle reference, and turning the tube does not reorient the needle bevel.\n\nIn setup P, the marked 25° is measured from the skin surface and is within the approved range. Turn the bevel up while keeping that shaft angle. In setup Q, the marked 25° is measured from a line perpendicular to the skin, so the angle to the skin is \\(90^\\circ - 25^\\circ = 65^\\circ\\). Keep the bevel up and lower the shaft into the approved 15° to 30° range before puncturing the skin.",
       "relatedTerms": [
-        "Venipuncture attempt limits",
-        "Needle adjustment",
-        "Collection handoff"
+        "Venipuncture bevel orientation",
+        "Needle insertion angle",
+        "Evacuated-tube holder"
       ]
     },
-    "id": "nha_nha-cpt_t3_s5_lo8_APPLY-MCQ-P",
-    "customId": "t3_s5_lo8_APPLY-MCQ-P",
-    "version": "2026-12-14-gpt-6.2-sol-xhigh-phase1",
+    "id": "nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+    "customId": "t3_s5_lo2_COMPARE-MCQ-P",
+    "version": "2026-12-26-gpt-6.2-sol-xhigh-phase2",
     "vendorId": "nha",
     "examId": "nha-cpt",
     "topicId": "t3",
     "sectionId": "s5",
-    "loId": "lo8",
-    "styleId": "APPLY-MCQ-P",
+    "loId": "lo2",
+    "styleId": "COMPARE-MCQ-P",
     "difficulty": 1,
-    "shuffleKey": 1060683425
+    "shuffleKey": 1187364979,
+    "diagrams": [
+      {
+        "id": "visual_6865fbab07ac44076acbaf69",
+        "renderer": "visual",
+        "format": "svg",
+        "contentType": "image/svg+xml",
+        "sourceHash": "6865fbab07ac44076acbaf69c168daf79be018e21e21dff624a398030827c002",
+        "rendererVersion": "typed-visual-v1",
+        "storagePath": "question-diagrams/6865fbab07ac44076acbaf69.svg",
+        "alt": "Two side-view schematics show a straight needle and an aligned evacuated tube in its holder. In setup P, the 25° arc runs from the skin surface to the needle shaft, and the bevel faces the skin. In setup Q, the 25° arc runs from the perpendicular guide to the needle shaft, and the bevel faces away from the skin.",
+        "background": "#FFFFFF",
+        "storageBucket": "tokenizer-mastery-scrubs.firebasestorage.app"
+      }
+    ]
   },
   {
     "questionText": "An adult at an outpatient clinic needs point-of-care glucose and hemoglobin tests. The patient has washed their hands with soap and water and dried them completely. The technician will use a separate fingerstick for each test.\n\n**Collection instructions:**\n\n- Glucose meter: Use the first drop when the patient's hands have been washed and dried.\n- HemoCue Hb 201+: Wipe away the first two or three drops before filling the microcuvette.\n\nIf each drop forms freely and is large enough for testing, which pair of drops should the technician use?",
@@ -358,93 +385,107 @@
     "shuffleKey": 335493169
   },
   {
-    "questionText": "A 4-year-old who has had several blood draws has 2.20 mL remaining in the facility's current 24-hour collection allowance. The phlebotomist will collect specimens for a CBC, potassium, and creatinine by venipuncture. No discard is needed.\n\n**Laboratory requirements:**\n\n- The CBC requires at least 0.25 mL of EDTA whole blood.\n- Potassium and creatinine each require a separate 0.20 mL aliquot of lithium heparin plasma. The aliquots may come from the same tube or from separate tubes.\n\n**Available tubes:** The laboratory approves these devices for venous collection of the required specimen types. Use the plasma yields shown for collection planning.\n\n| Tube | Required blood fill | Usable plasma |\n| --- | --- | --- |\n| EDTA microtube | 0.30 mL | N/A |\n| EDTA low-draw tube | 1.00 mL | N/A |\n| Lithium heparin microtube | 0.60 mL | 0.25 mL |\n| Lithium heparin low-draw tube | 2.00 mL | 0.90 mL |\n\nWhich tube set meets all specimen requirements and uses the least blood within the child's remaining allowance?",
+    "questionText": "A phlebotomy technician reviews three model dried blood spots before submitting a newborn screening card.\n\n- **Program rule:** A usable spot must fill the printed circle and soak through to the reverse across the entire circle after a single application of blood to the front.\n- **Collection log:** Blood was applied more than once to the same circle for spot B.\n\n![Spot A is shaded to the circle boundary on both sides. Spot B is shaded to the boundary and has an inner ring on both sides. Spot C is shaded to the boundary on the front and has a smaller shaded patch on the reverse.](diagram://visual_702cc6bfc36c8c92e53fcb07)\n\nWhich assessment correctly applies the program's rule to spots B and C?",
     "answers": [
       {
-        "text": "One EDTA microtube and one lithium heparin low-draw tube.",
+        "text": "Spot B is usable because it fills the circle on both sides; spot C is unusable because it did not soak through the full circle.",
         "isCorrect": false,
-        "explanation": "Both specimen types would be adequate, but the required fills total 2.30 mL, exceeding the child's remaining allowance."
+        "explanation": "Spot B's full reverse coverage does not override the single-application requirement."
       },
       {
-        "text": "One EDTA microtube and one lithium heparin microtube.",
+        "text": "Spot B is unusable because the blood was layered; spot C is usable because it fills the circle on the front.",
         "isCorrect": false,
-        "explanation": "One lithium heparin microtube yields 0.25 mL of plasma, less than the 0.40 mL needed for both chemistry aliquots."
+        "explanation": "Spot C's full front circle does not compensate for the smaller patch on the reverse."
       },
       {
-        "text": "One EDTA microtube and two lithium heparin microtubes.",
+        "text": "Spot B is unusable because the blood was layered; spot C is unusable because it did not soak through the full circle.",
         "isCorrect": true,
-        "explanation": "The EDTA microtube meets the CBC minimum, and each lithium heparin microtube supplies one chemistry aliquot, for a total draw of 1.50 mL."
+        "explanation": "The log establishes repeated application for spot B, and the partial reverse coverage shows incomplete saturation for spot C."
       },
       {
-        "text": "One EDTA low-draw tube and two lithium heparin microtubes.",
+        "text": "Spot B is usable because it fills the circle on both sides; spot C is usable because it fills the circle on the front.",
         "isCorrect": false,
-        "explanation": "This set fits the allowance, but the EDTA low-draw tube uses 0.70 mL more blood than the EDTA microtube, which already meets the CBC minimum."
+        "explanation": "Visible fill alone misses both defects: repeated application for spot B and incomplete soak-through for spot C."
       }
     ],
     "explanation": {
-      "generalExplanation": "Use the required tube fill to calculate how much blood will be drawn, and use the usable specimen volume to determine whether the lab can run the tests. The 0.30 mL EDTA microtube provides enough whole blood for the CBC. A filled lithium heparin microtube yields 0.25 mL of usable plasma, enough for one 0.20 mL aliquot. Using one microtube for potassium and one for creatinine meets both plasma requirements.\n\nThe total blood draw is \\(0.30 + 0.60 + 0.60 = 1.50\\) mL. That is within the child's 2.20 mL allowance and is the smallest draw that meets all three test requirements with the available tubes.",
+      "generalExplanation": "A spot must meet both the application and saturation requirements to be usable. Spot A illustrates full coverage on the front and reverse. Spot B also looks filled on both sides, but the collection log documents repeated application to the same circle, which is layering. The rings alone would not establish that blood was layered. Spot C fills the front circle, but the small shaded patch on the reverse shows that blood did not saturate the whole circle. Layering and incomplete saturation can each change how much blood is in a standard-size filter-paper punch, making the sample unreliable for screening. Neither spot B nor spot C counts as usable.",
       "relatedTerms": [
-        "Microcollection tubes",
-        "Minimum specimen volume",
-        "Lithium heparin plasma",
-        "Pediatric blood-draw limits"
+        "Newborn blood spot screening",
+        "Dried blood spot saturation",
+        "Blood spot layering",
+        "Filter-paper punch"
       ]
     },
-    "id": "nha_nha-cpt_t4_s2_lo5_APPLY-MCQ-P",
-    "customId": "t4_s2_lo5_APPLY-MCQ-P",
-    "version": "2026-12-14-gpt-6.2-sol-xhigh-phase1",
+    "id": "nha_nha-cpt_t4_s3_lo2_COMPARE-MCQ-P",
+    "customId": "t4_s3_lo2_COMPARE-MCQ-P",
+    "version": "2026-12-26-gpt-6.2-sol-xhigh-phase2",
     "vendorId": "nha",
     "examId": "nha-cpt",
     "topicId": "t4",
-    "sectionId": "s2",
-    "loId": "lo5",
-    "styleId": "APPLY-MCQ-P",
+    "sectionId": "s3",
+    "loId": "lo2",
+    "styleId": "COMPARE-MCQ-P",
     "difficulty": 1,
-    "shuffleKey": 1898246209
+    "shuffleKey": 995259552,
+    "diagrams": [
+      {
+        "id": "visual_702cc6bfc36c8c92e53fcb07",
+        "renderer": "visual",
+        "format": "svg",
+        "contentType": "image/svg+xml",
+        "sourceHash": "702cc6bfc36c8c92e53fcb07be9229612dca2ebb7ebc3308bb97889bf14c2611",
+        "rendererVersion": "typed-visual-v1",
+        "storagePath": "question-diagrams/702cc6bfc36c8c92e53fcb07.svg",
+        "alt": "Spot A is shaded to the circle boundary on both sides. Spot B is shaded to the boundary and has an inner ring on both sides. Spot C is shaded to the boundary on the front and has a smaller shaded patch on the reverse.",
+        "background": "#FFFFFF",
+        "storageBucket": "tokenizer-mastery-scrubs.firebasestorage.app"
+      }
+    ]
   },
   {
-    "questionText": "A phlebotomy technician prepares three serum aliquots from a light-protected primary tube, accession `P417`. Each secondary container has a temporary ID that the technician scanned to `P417` at aliquoting. The three unused destination labels show the same verified patient identifiers and primary accession.\n\nThe lab assigns destination labels using the volume and handling recorded for each temporary ID. The handling requirements apply from aliquoting through handoff.\n\n**Destination requirements:**\n\n| Test | Minimum serum volume | Handling |\n| --- | --- | --- |\n| Lipid panel | 0.8 mL | Refrigerated |\n| TSH | 0.5 mL | Room temperature or refrigerated |\n| Total bilirubin | 0.5 mL | Room temperature or refrigerated; protect from light |\n\n**Aliquot preparation log:**\n\n| Temporary ID | Serum volume | Handling since aliquoting |\n| --- | --- | --- |\n| `S4` | 0.6 mL | Refrigerated, protected from light |\n| `S7` | 1.0 mL | Refrigerated, protected from light |\n| `S9` | 0.9 mL | Room temperature, not protected from light |\n\nWhich assignment of destination labels matches the three aliquots as prepared?",
+    "questionText": "A phlebotomy technician is preparing aliquots from two centrifuged serum specimens for the same chemistry assay. Each aliquot will go into a labeled secondary tube matched to its primary specimen.\n\n- The assay requires at least 0.50 mL of serum that the analyzer can aspirate.\n- The secondary tube has a dead volume of 0.20 mL that the analyzer cannot aspirate.\n- The laboratory requires at least 0.30 mL of usable serum to remain in the primary tube after transfer.\n\n| Volume | Specimen 241 | Specimen 242 |\n|---|---|---|\n| Whole blood before centrifugation | 3.20 mL | 4.00 mL |\n| Usable serum after centrifugation | 1.15 mL | 0.95 mL |\n\nFor each specimen, what is the smallest acceptable transfer volume, or is the usable serum insufficient?",
     "answers": [
       {
-        "text": "`S4`: TSH; `S7`: lipid panel; `S9`: total bilirubin.",
+        "text": "Specimen 241: transfer 0.50 mL; specimen 242: transfer 0.50 mL.",
         "isCorrect": false,
-        "explanation": "`S9` has enough serum for total bilirubin, but it has not been protected from light since aliquoting."
+        "explanation": "A 0.50 mL transfer leaves only 0.30 mL available for aspiration after accounting for dead volume."
       },
       {
-        "text": "`S4`: lipid panel; `S7`: total bilirubin; `S9`: TSH.",
+        "text": "Specimen 241: transfer 0.85 mL; specimen 242: insufficient.",
         "isCorrect": false,
-        "explanation": "`S4` was refrigerated, but its 0.6 mL of serum is below the lipid panel's 0.8 mL minimum."
+        "explanation": "Specimen 241 can spare 0.85 mL, but the question asks for the smallest acceptable transfer, which is 0.70 mL."
       },
       {
-        "text": "`S4`: total bilirubin; `S7`: lipid panel; `S9`: TSH.",
+        "text": "Specimen 241: transfer 0.70 mL; specimen 242: insufficient.",
         "isCorrect": true,
-        "explanation": "`S7` is the only refrigerated aliquot with at least 0.8 mL, leaving light-protected `S4` for total bilirubin and room-temperature `S9` for TSH."
+        "explanation": "A 0.70 mL transfer meets the assay requirement and leaves 0.45 mL in specimen 241, while specimen 242 can spare only 0.65 mL."
       },
       {
-        "text": "`S4`: total bilirubin; `S7`: TSH; `S9`: lipid panel.",
+        "text": "Specimen 241: transfer 0.70 mL; specimen 242: transfer 0.70 mL.",
         "isCorrect": false,
-        "explanation": "`S9` meets the lipid panel's volume minimum, but it was held at room temperature rather than refrigerated."
+        "explanation": "Transferring 0.70 mL from specimen 242 leaves only 0.25 mL in the primary tube, below the required reserve."
       }
     ],
     "explanation": {
-      "generalExplanation": "Aliquot reconciliation requires two checks: trace each secondary container to the primary specimen, then verify that its volume and handling meet the destination test's requirements. The temporary IDs link each container to accession `P417` and to its own preparation record. The shared patient identifiers and accession do not distinguish how the three aliquots were handled.\n\nStart with the lipid panel: only `S7` meets both the 0.8 mL minimum and the refrigeration requirement. Of the remaining aliquots, `S4` has enough serum for total bilirubin and was protected from light. `S9` meets the TSH volume minimum, and room-temperature handling is acceptable for that test.",
+      "generalExplanation": "Add the assay minimum and the analyzer dead volume to find the smallest acceptable aliquot: \\(0.50 + 0.20 = 0.70\\) mL. The reserve stays in the primary tube, so a specimen needs at least \\(0.70 + 0.30 = 1.00\\) mL of usable serum before transfer.\n\nSpecimen 241 has 1.15 mL of usable serum and can supply the 0.70 mL aliquot. Specimen 242 has 0.95 mL of usable serum, so it is 0.05 mL short. Even though specimen 242 started with more whole blood, the amount of usable serum after centrifugation determines whether there is enough to transfer.",
       "relatedTerms": [
-        "Specimen aliquoting",
-        "Secondary-container labeling",
-        "Laboratory accession number",
-        "Specimen light protection"
+        "Serum aliquot",
+        "Analyzer dead volume",
+        "Minimum specimen volume",
+        "Primary tube reserve"
       ]
     },
-    "id": "nha_nha-cpt_t5_s2_lo6_APPLY-MCQ-P",
-    "customId": "t5_s2_lo6_APPLY-MCQ-P",
-    "version": "2026-12-14-gpt-6.2-sol-xhigh-phase1",
+    "id": "nha_nha-cpt_t5_s2_lo3_COMPARE-MCQ-P",
+    "customId": "t5_s2_lo3_COMPARE-MCQ-P",
+    "version": "2026-12-26-gpt-6.2-sol-xhigh-phase2",
     "vendorId": "nha",
     "examId": "nha-cpt",
     "topicId": "t5",
     "sectionId": "s2",
-    "loId": "lo6",
-    "styleId": "APPLY-MCQ-P",
+    "loId": "lo3",
+    "styleId": "COMPARE-MCQ-P",
     "difficulty": 1,
-    "shuffleKey": 1777256415
+    "shuffleKey": 1791970639
   }
 ]

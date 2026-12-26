@@ -58,6 +58,6 @@ Trace one specimen from collection to its destination. Collection time, laborato
 
 NHA lists supporting core knowledge separately, including blood components, ABO/Rh, cardiovascular and vascular anatomy, hemostasis, pre-analytical errors, asepsis, privacy, patient rights, communication, respectful care, computer systems, labeling and reporting. These are **not a sixth weighted domain**. Apply them to the tasks in the five domains.
 
-Path to Scrubs has **300 original single-answer practice questions**, with the available five-domain counts listed on the [CPT overview](../). Try [ten sample questions](../free-practice-exam/) with complete explanations. Knowledge practice does not supply NHA's official examination, a practical-skills assessment or required live collection experience.
+Path to Scrubs has **600 original single-answer practice questions**, with the available five-domain counts listed on the [CPT overview](../). Try [ten sample questions](../free-practice-exam/) with complete explanations. Knowledge practice does not supply NHA's official examination, a practical-skills assessment or required live collection experience.
 
 [Build a study routine](../study-plan/) or [return to NHA CPT](../).

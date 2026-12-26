@@ -1,7 +1,7 @@
 ---
 title: NHA Certified Phlebotomy Technician (CPT)
 linkTitle: NHA CPT
-description: Practise NHA CPT phlebotomy knowledge with 300 original questions, worked explanations, ten free samples, a full review and printable reference sheets.
+description: Practise NHA CPT phlebotomy knowledge with 600 original questions, worked explanations, ten free samples, a full review and printable reference sheets.
 layout: single
 exam_id: nha-cpt
 app_family: scrubs
@@ -20,20 +20,20 @@ Use the [exam blueprint](exam-blueprint/) to connect each domain to work you can
 
 ## Practise the five domains
 
-The released Path to Scrubs CPT bank has **300 original single-answer questions** with explanations for the best answer and every alternative. [Open NHA CPT practice](/app/#/quiz-setup/nha-cpt) or start with [ten free sample questions](free-practice-exam/).
+The released Path to Scrubs CPT bank has **600 original single-answer questions** with explanations for the best answer and every alternative. [Open NHA CPT practice](/app/#/quiz-setup/nha-cpt) or start with [ten free sample questions](free-practice-exam/).
 
 | Practice domain | Available questions |
 | --- | ---: |
-| Safety and Compliance | 78 |
-| Patient Preparation | 60 |
-| Routine Blood Collections | 84 |
-| Special Collections | 36 |
-| Processing | 42 |
-| **Total** | **300** |
+| Safety and Compliance | 156 |
+| Patient Preparation | 120 |
+| Routine Blood Collections | 168 |
+| Special Collections | 72 |
+| Processing | 84 |
+| **Total** | **600** |
 
-These are the available practice counts, separate from NHA's official scored-item weights. Use the explanations to check the observation, technique, time, volume or local requirement that determines an answer.
+These are the available practice counts, separate from NHA's official scored-item weights. The second practice phase compares two collection or processing situations under supplied requirements. Use the explanations to check the observation, technique, time, volume or local requirement that determines each answer.
 
-The [Quick Review and Quick Reference](cheat-sheet/) includes the **32-page full review PDF**, **six-page printable reference PDF** and six individual A4 SVG sheets. See [Updates & Feedback](updates/#release-2026-12-14) for this release's changes.
+The [Quick Review and Quick Reference](cheat-sheet/) includes the **32-page full review PDF**, **six-page printable reference PDF** and six individual A4 SVG sheets. See [Updates & Feedback](updates/#release-2026-12-26) for this release's changes.
 
 ## Check eligibility separately from studying
 
@@ -46,6 +46,6 @@ NHA's [current credential page](https://www.nhanow.com/certification/nha-certifi
 - [NHA Candidate Handbook](https://www.nhanow.com/docs/default-source/test-plans/candidate_handbook.pdf): eligibility, examination policies and candidate responsibilities.
 - [NHA product and certification notices](https://knowledge.nhanow.com/product-changes): the January 2026 CPT update and June 2026 PSI testing-tool changes.
 
-Official information checked December 14, 2026. Confirm your actual appointment instructions, identification, accommodations and collection-experience requirements with NHA and your testing provider. Path to Scrubs creates independent study materials and is not the certification issuer.
+Official information checked December 26, 2026. Confirm your actual appointment instructions, identification, accommodations and collection-experience requirements with NHA and your testing provider. Path to Scrubs creates independent study materials and is not the certification issuer.
 
 [Explore the exam directory](/exams/).

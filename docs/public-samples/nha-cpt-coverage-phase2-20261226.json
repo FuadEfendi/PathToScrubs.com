@@ -1,0 +1,131 @@
+{
+  "sampleStandard": "2026-11-21",
+  "application": "Scrubs",
+  "examId": "nha-cpt",
+  "format": "questions",
+  "selectionMode": "refresh",
+  "previousManifest": "docs/public-samples/nha-cpt-initial-20261214.json",
+  "seed": "scrubs:nha-cpt:coverage-phase2:2026-12-26",
+  "pagePath": "content/exams/nha-cpt/free-practice-exam",
+  "sourcePath": "../tokenizer-db/mastery-scrubs/nha/nha-cpt/questions/nha_nha-cpt_questions.json",
+  "sourceSha256": "cf09021d81f78e7267b87cfdc85d015bf58158e5b9b52b4b4a74b4b3fea7268f",
+  "qaEvidence": [
+    "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/growth-phase1-delivery-20261214/question-acceptance.json",
+    "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/question-acceptance.json"
+  ],
+  "acceptanceEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/question-acceptance.json",
+  "publicationEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/backend-readback/readback-summary.json",
+  "curationEvidence": "/Users/fe/Projects/flutter/tokenizer-db/mastery-scrubs/nha/nha-cpt/qa/coverage-phase2-delivery-20261226/website-preparation/primary-sample-curation.json",
+  "questions": [
+    {
+      "number": 1,
+      "questionId": "nha_nha-cpt_t1_s2_lo6_APPLY-MCQ-P",
+      "sourceHash": "c01867914eadd93148b9c0c6f3ad756470fc777be595b7d4ae76dc6f94be9b47",
+      "topicId": "t1",
+      "sectionId": "s2",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Safety and Compliance",
+      "interaction": "single-select",
+      "reason": "Respect the stated name/pronouns while applying an explicit verified specimen-label policy."
+    },
+    {
+      "number": 2,
+      "questionId": "nha_nha-cpt_t1_s3_lo1_APPLY-MCQ-P",
+      "sourceHash": "4a401c3f8ae024af3dc3806d1d98714f4d348907ab6c54e38fc01c29890d5fd3",
+      "topicId": "t1",
+      "sectionId": "s3",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Safety and Compliance",
+      "interaction": "single-select",
+      "reason": "Match a temperature excursion interval to actual specimen storage times rather than the current refrigerator reading."
+    },
+    {
+      "number": 3,
+      "questionId": "nha_nha-cpt_t1_s5_lo1_COMPARE-MCQ-P",
+      "sourceHash": "9645734940146cb99f4d352bcc4b8192c6e0283a6f805627048c2147d2d67f88",
+      "topicId": "t1",
+      "sectionId": "s5",
+      "styleId": "COMPARE-MCQ-P",
+      "topicLabel": "Safety and Compliance",
+      "interaction": "single-select",
+      "reason": "Compare actual reach and movement path for point-of-use sharps placement; one concise spatial safety task."
+    },
+    {
+      "number": 4,
+      "questionId": "nha_nha-cpt_t2_s1_lo1_APPLY-MCQ-P",
+      "sourceHash": "c6fe491952953a4f58f6d4215786bf8f685c0992c21eb2f6c7f01b14cd2084d9",
+      "topicId": "t2",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Patient Preparation",
+      "interaction": "single-select",
+      "reason": "Explain a CBC honestly to an anxious patient without promising a diagnosis."
+    },
+    {
+      "number": 5,
+      "questionId": "nha_nha-cpt_t2_s2_lo8_APPLY-MCQ-P",
+      "sourceHash": "88b2e648162e71718b217686b02dfe45002e5917db9d186ea47d9fde2847c07d",
+      "topicId": "t2",
+      "sectionId": "s2",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Patient Preparation",
+      "interaction": "single-select",
+      "reason": "Check specimen type, testing deadline and remaining volume before an avoidable redraw."
+    },
+    {
+      "number": 6,
+      "questionId": "nha_nha-cpt_t3_s1_lo7_APPLY-MCQ-P",
+      "sourceHash": "8acb95c658b7dbe2f8821215e3b63f85da11daf462c4022f2d880496aa6c79c1",
+      "topicId": "t3",
+      "sectionId": "s1",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Routine Blood Collections",
+      "interaction": "single-select",
+      "reason": "Interpret anti-A/anti-B/anti-D results from the actual accepted reaction table."
+    },
+    {
+      "number": 7,
+      "questionId": "nha_nha-cpt_t3_s5_lo2_COMPARE-MCQ-P",
+      "sourceHash": "3235f26fe9362865b7fe9e11a78d4001cce07aa663569c4ab1a7b81e03473c3f",
+      "topicId": "t3",
+      "sectionId": "s5",
+      "styleId": "COMPARE-MCQ-P",
+      "topicLabel": "Routine Blood Collections",
+      "interaction": "single-select",
+      "reason": "Compare bevel orientation and reference angle, including complement from perpendicular; meaningful needle-entry visual."
+    },
+    {
+      "number": 8,
+      "questionId": "nha_nha-cpt_t3_s8_lo5_APPLY-MCQ-P",
+      "sourceHash": "34190f3c88ed040f1a77ce4ba284a7a09cf55fe8be8c89aa47049e5360627419",
+      "topicId": "t3",
+      "sectionId": "s8",
+      "styleId": "APPLY-MCQ-P",
+      "topicLabel": "Routine Blood Collections",
+      "interaction": "single-select",
+      "reason": "Follow separate supplied glucose-meter and HemoCue collection instructions rather than a universal first-drop rule."
+    },
+    {
+      "number": 9,
+      "questionId": "nha_nha-cpt_t4_s3_lo2_COMPARE-MCQ-P",
+      "sourceHash": "aefa670cb3688b8e53f587f7ba7eff7a1c298477e1556ae103630b3d112e5e73",
+      "topicId": "t4",
+      "sectionId": "s3",
+      "styleId": "COMPARE-MCQ-P",
+      "topicLabel": "Special Collections",
+      "interaction": "single-select",
+      "reason": "Distinguish repeat application from incomplete reverse saturation in newborn screening; explicit logged evidence and visual."
+    },
+    {
+      "number": 10,
+      "questionId": "nha_nha-cpt_t5_s2_lo3_COMPARE-MCQ-P",
+      "sourceHash": "dcb75112763a31ea9e0c37e1b8df12618f0c4c6f28e18dbb98e19c957a089eab",
+      "topicId": "t5",
+      "sectionId": "s2",
+      "styleId": "COMPARE-MCQ-P",
+      "topicLabel": "Processing",
+      "interaction": "single-select",
+      "reason": "Calculate minimum aliquot accounting for analyzer dead volume and primary-tube reserve."
+    }
+  ]
+}

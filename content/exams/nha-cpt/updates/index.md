@@ -11,6 +11,15 @@ date: 2026-12-14
 draft: false
 ---
 
+
+## December 26, 2026 — Compare collection and processing decisions {#release-2026-12-26}
+
+The second CPT practice phase adds **300 original single-answer questions**, with **0 replacements**, bringing the bank to **600 questions** across all five domains. The available counts are Safety and Compliance (156), Patient Preparation (120), Routine Blood Collections (168), Special Collections (72) and Processing (84).
+
+Practice includes paired safety and collection situations, verification of specimen identity and suitability, calculations using actual time and usable volume, and original figures showing needle entry, newborn collection and processing. Each question has worked explanations for all alternatives. The ten-question public sample includes four new comparison exercises.
+
+[Open NHA CPT topic selection](/app/#/topic-selection/nha-cpt), [try the free sample](../free-practice-exam/) or [use the full study resources](../cheat-sheet/).
+
 ## December 14, 2026: first question release {#release-2026-12-14}
 
 The NHA CPT bank now offers **300 original single-answer questions** covering Safety and Compliance (78), Patient Preparation (60), Routine Blood Collections (84), Special Collections (36) and Processing (42).

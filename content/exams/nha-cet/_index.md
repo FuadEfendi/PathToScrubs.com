@@ -6,6 +6,7 @@ layout: single
 exam_id: nha-cet
 app_family: scrubs
 resource_category: clinical-certification
+search_aliases: [Electrocardiography, ECG]
 date: 2026-12-14
 draft: false
 ---
